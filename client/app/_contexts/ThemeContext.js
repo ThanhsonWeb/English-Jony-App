@@ -20,14 +20,14 @@ const VALID_THEMES = new Set(THEME_VALUES);
 const ThemeContext = createContext(null);
 
 function getSavedTheme() {
-	if (typeof window === "undefined") return "system";
+	if (typeof window === "undefined") return "light";
 	if (temporaryTheme) return temporaryTheme;
 
 	try {
 		const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
-		return VALID_THEMES.has(savedTheme) ? savedTheme : "system";
+		return VALID_THEMES.has(savedTheme) ? savedTheme : "light";
 	} catch {
-		return "system";
+		return "light";
 	}
 }
 

@@ -29,13 +29,13 @@ test("all saved preferences survive bootstrap under either OS setting", () => {
 	}
 });
 
-test("missing, invalid and inaccessible storage still resolve the OS before paint", () => {
+test("missing, invalid and inaccessible storage default to soft light before paint", () => {
 	for (const saved of [null, "invalid"]) {
 		for (const dark of [false, true]) {
 			for (const blocked of [false, true]) {
 				const root = bootstrap(saved, dark, blocked);
-				assert.equal(root.dataset.theme, dark ? "dark" : "light");
-				assert.equal(root.dataset.themePreference, "system");
+				assert.equal(root.dataset.theme, "light");
+				assert.equal(root.dataset.themePreference, "light");
 			}
 		}
 	}
@@ -50,7 +50,7 @@ test("account theme follows the signed-in user and guests keep their local prefe
 	assert.equal(getThemePreference(null, guestTheme), "cream");
 	assert.equal(getThemePreference(userB, guestTheme), "light");
 	assert.equal(getThemePreference(userA, guestTheme), "dark");
-	assert.equal(getThemePreference({ _id: "legacy" }, guestTheme), "system");
+	assert.equal(getThemePreference({ _id: "legacy" }, guestTheme), "light");
 });
 
 function luminance(hex) {
