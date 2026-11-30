@@ -34,15 +34,17 @@ function reconstructFillBlankSentence(task) {
 }
 
 export function findGrammarNoteForTask(draft, task) {
-	if (task.type !== "fillBlank") return undefined;
-
-	const completedQuestion = reconstructFillBlankSentence(task);
-	if (!completedQuestion) return undefined;
-	const normalizedQuestion = normalizeGrammarSentence(completedQuestion);
+	const taskSentences = task.type === "fillBlank"
+		? [reconstructFillBlankSentence(task), task.transcript]
+		: [task.transcript];
+	const normalizedQuestions = taskSentences
+		.filter(Boolean)
+		.map(normalizeGrammarSentence);
+	if (normalizedQuestions.length === 0) return undefined;
 
 	return draft.grammarNotes?.find((note) => {
-		const englishExample = note.example?.split("=")[0] || "";
-		return normalizeGrammarSentence(englishExample) === normalizedQuestion;
+		const englishExample = note.example?.split(/[=—]/)[0] || "";
+		return normalizedQuestions.includes(normalizeGrammarSentence(englishExample));
 	});
 }
 
@@ -57,6 +59,7 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 				return {
 					...task,
 					id: String(task.id),
+					grammar: findGrammarNoteForTask(draft, task),
 				};
 			}
 
