@@ -2,7 +2,7 @@ const coffeeShop = {
 	courseId: "coffee-shop",
 	contentType: "dialogue",
 
-	level: "beginner",
+	level: "a1",
 
 	characters: ["Ben", "Emma", "Alex"],
 

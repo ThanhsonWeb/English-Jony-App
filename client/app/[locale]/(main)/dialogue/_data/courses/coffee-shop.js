@@ -67,7 +67,7 @@ const coffeeShopCourse = {
 	title: "Quán cà phê",
 	description:
 		"Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
-	level: "beginner",
+	level: "a1",
 	duration: "10 phút",
 	dialogues: [
 		buildCourseDialogue(orderingACoffee),

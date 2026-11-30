@@ -16,6 +16,11 @@ const practicePriorityRanges = Object.freeze({
 	veryImportant: { min: 2, max: 3 },
 });
 
+const a1V3PracticePriorityRanges = Object.freeze({
+	...practicePriorityRanges,
+	veryImportant: { min: 2, max: 2 },
+});
+
 function isPresent(value) {
 	return typeof value === "string" ? value.trim().length > 0 : value != null;
 }
@@ -151,6 +156,10 @@ function countAnswerWords(answer) {
 	return (
 		String(answer || "").match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu) || []
 	).length;
+}
+
+function countDialogueWords(text) {
+	return (String(text || "").match(/[\p{L}\p{N}]+(?:['\u2019][\p{L}\p{N}]+)*/gu) || []).length;
 }
 
 function normalizeA1Phrase(value) {
@@ -334,6 +343,8 @@ export function validateDialogue(data, options = {}) {
 	const isA2 = normalizedLevel === "a2";
 	const strictA1Rules =
 		isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 2;
+	const strictA1V3Rules =
+		isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 3;
 	const fillBlankRange =
 		normalizedLevel === "a1" || normalizedLevel === "beginner"
 			? structureRules.a1FillBlankRange
@@ -387,6 +398,19 @@ export function validateDialogue(data, options = {}) {
 
 		dialogueLines.forEach((line, index) => {
 			const label = `Dialogue line ${index + 1}`;
+			if (strictA1V3Rules && typeof line.text === "string") {
+				const wordCount = countDialogueWords(line.text);
+				if (wordCount > structureRules.a1MaxWordsPerLine) {
+					errors.push(
+						`${label}: A1 v3 dialogue lines may contain at most ${structureRules.a1MaxWordsPerLine} words; found ${wordCount}.`,
+					);
+				}
+				if (/\b(?:will|won't|shall|shan't|did|didn't|was|wasn't|were|weren't|had|hadn't)\b|\bwould\b(?!\s+like\b)/iu.test(line.text)) {
+					errors.push(
+						`${label}: A1 v3 allows only Present Simple, Present Continuous, and simple can, would like, or going to patterns.`,
+					);
+				}
+			}
 			if (strictA1Rules && typeof line.text === "string") {
 				for (const match of line.text.matchAll(restrictedA1ContractionPattern)) {
 					const contraction = normalizeA1Phrase(match[0]);
@@ -692,6 +716,14 @@ export function validateDialogue(data, options = {}) {
 						`${taskLabel}: Fill Blank must contain ${fillBlankRange.min}-${fillBlankRange.max} blanks for level ${normalizedLevel || "unknown"}.`,
 					);
 				}
+				if (strictA1V3Rules) {
+					const maxBlanks = sourceLine.practicePriority === "simple" ? 1 : 2;
+					if (blankCount > maxBlanks) {
+						errors.push(
+							`${taskLabel}: A1 v3 Fill Blank may contain at most ${maxBlanks} blank${maxBlanks === 1 ? "" : "s"} for a ${sourceLine.practicePriority || "simple"} line.`,
+						);
+					}
+				}
 
 				const hasParts = Array.isArray(task.parts);
 				const hasAnswers = Array.isArray(task.answers);
@@ -735,12 +767,15 @@ export function validateDialogue(data, options = {}) {
 							if (/[\p{L}\p{N}]/u.test(separator)) {
 								consecutiveHiddenWords = 0;
 							}
-							const answerWordCount = countAnswerWords(answer);
-							if (
-								answerWordCount > structureRules.a1FillBlankMaxAnswerWords
-							) {
+							const answerWordCount = strictA1V3Rules
+								? countDialogueWords(answer)
+								: countAnswerWords(answer);
+							const maxAnswerWords = strictA1V3Rules
+								? structureRules.a1V3FillBlankMaxAnswerWords
+								: structureRules.a1FillBlankMaxAnswerWords;
+							if (answerWordCount > maxAnswerWords) {
 								errors.push(
-									`${taskLabel}: A1 Fill Blank answers may contain at most ${structureRules.a1FillBlankMaxAnswerWords} words; found ${answerWordCount} in "${answer}".`,
+									`${taskLabel}: A1 Fill Blank answers may contain at most ${maxAnswerWords} word${maxAnswerWords === 1 ? "" : "s"}; found ${answerWordCount} in "${answer}".`,
 								);
 							}
 							consecutiveHiddenWords += answerWordCount;
@@ -998,14 +1033,16 @@ export function validateDialogue(data, options = {}) {
 		}
 
 		// ------------------------------------------------------------
-		// Every dialogue line: 1–3 practice tasks
+		// Fill Blank task counts follow the versioned practice-priority ranges.
 		// ------------------------------------------------------------
 
 		if (!isA2) dialogueLines?.forEach((line, index) => {
 			const count = fillBlankTasksPerLine.get(String(line.id)) || 0;
 			const priority = line.practicePriority || "simple";
-			const range =
-				practicePriorityRanges[priority] || practicePriorityRanges.simple;
+			const priorityRanges = strictA1V3Rules
+				? a1V3PracticePriorityRanges
+				: practicePriorityRanges;
+			const range = priorityRanges[priority] || priorityRanges.simple;
 
 			if (count < range.min || count > range.max) {
 				errors.push(

@@ -52,22 +52,25 @@ function fixture() {
 	return dialogue;
 }
 
-test("A1 generation prompt defines short blanks, MC variety, and contractions", () => {
+test("A1 generation prompt defines v3 length, grammar, blanks, MC, and contractions", () => {
 	const prompt = buildDialoguePrompt({
 		...coffeeShop,
 		...coffeeShop.dialogues[0],
 	});
 
 	for (const rule of [
-		"at most 2 words total",
-		"Never hide 3 or more consecutive words",
-		"Prefer a one-word answer most of the time",
+		"Use exactly 1 blank with 1 word by default",
+		"each blank must hide exactly 1 word",
+		"aim for 8 words or fewer per dialogue line",
+		"never exceed 10 words",
+		"Present Simple, Present Continuous",
+		"must never receive a third task",
 		"50–60% comprehension and 40–50% grammar plus usage",
 		'"mcCategory"',
 		'"mcTarget"',
 		"I'm, you're, he's, she's, it's, don't, can't, isn't, aren't",
 		"I'll, we'll, I'd, you'd, I've, we've",
-		'"a1ContentRulesVersion": 2',
+		'"a1ContentRulesVersion": 3',
 	]) {
 		assert.ok(prompt.includes(rule), `Missing A1 prompt rule: ${rule}`);
 	}
@@ -136,4 +139,43 @@ test("strict A1 validator requires harder contractions to be taught", () => {
 	assert.ok(
 		result.errors.some((error) => error.includes('harder A1 contraction "I\'ll"')),
 	);
+});
+
+
+test("A1 v3 validator rejects dialogue lines over ten words", () => {
+	const dialogue = fixture();
+	dialogue.metadata.a1ContentRulesVersion = 3;
+	dialogue.dialogue[0].text += " right now with my good friend";
+	const result = validateDialogue(dialogue);
+	assert.ok(result.errors.some((error) => error.includes("at most 10 words")));
+});
+
+test("A1 v3 validator rejects unsupported explicit tense auxiliaries", () => {
+	const dialogue = fixture();
+	dialogue.metadata.a1ContentRulesVersion = 3;
+	dialogue.dialogue[0].text += " I will go";
+	const result = validateDialogue(dialogue);
+	assert.ok(result.errors.some((error) => error.includes("A1 v3 allows only")));
+});
+
+test("A1 v3 validator rejects multi-word blanks while allowing would like", () => {
+	const dialogue = fixture();
+	dialogue.metadata.a1ContentRulesVersion = 3;
+	const task = dialogue.tasks.find((item) => item.type === "fillBlank" && item.answers.some((answer) => answer.includes(" ")));
+	assert.ok(task, "fixture should include a two-word v2 answer");
+	const result = validateDialogue(dialogue);
+	assert.ok(result.errors.some((error) => error.includes("at most 1 word")));
+	assert.equal(result.errors.some((error) => error.includes("A1 v3 allows only")), false);
+});
+
+test("A1 v3 limits veryImportant lines to two Fill Blank tasks", () => {
+	const dialogue = fixture();
+	dialogue.metadata.a1ContentRulesVersion = 3;
+	const line = dialogue.dialogue.find((item) => item.practicePriority === "veryImportant");
+	const existing = dialogue.tasks.find((item) => item.type === "fillBlank" && item.dialogueLineId === line.id);
+	const cloze = dialogue.tasks.at(-1);
+	dialogue.tasks.splice(-1, 0, { ...existing, id: cloze.id });
+	cloze.id += 1;
+	const result = validateDialogue(dialogue);
+	assert.ok(result.errors.some((error) => error.includes("veryImportant): expected 2-2")));
 });

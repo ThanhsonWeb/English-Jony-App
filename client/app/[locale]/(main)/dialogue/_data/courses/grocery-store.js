@@ -73,7 +73,7 @@ const groceryStoreCourse = {
    title: "Đi siêu thị",
    description:
       "Học cách lập danh sách mua sắm và giao tiếp trong những tình huống quen thuộc tại siêu thị.",
-   level: "beginner",
+   level: "a1",
    dialogues: [
       buildCourseDialogue(makingAShoppingList),
       buildCourseDialogue(findingItems),

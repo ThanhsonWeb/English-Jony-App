@@ -70,23 +70,21 @@ export function buildDialoguePrompt(lessonConfig) {
 			? `
 A1 Fill Blank rules:
 
-- Usually use only 1–2 blanks per task.
-- Every answer may contain at most ${structureRules.a1FillBlankMaxAnswerWords} words total.
-- Never hide 3 or more consecutive words in one blank. If two answer slots have only spaces or punctuation between them, count their words together.
-- Prefer a one-word answer most of the time.
-- Use a two-word answer only for a natural beginner chunk such as "thank you", "how much", or "would like".
-- Prefer meaningful content words or useful short chunks.
+- Use exactly 1 blank with 1 word by default.
+- On key lines only, use at most 2 blanks; each blank must hide exactly 1 word.
+- Never use a multi-word answer or hide 3 or more consecutive words across adjacent blanks.
+- Prefer meaningful content words.
 - Keep enough words around each blank so its meaning is clear.
 - Keep most of the sentence visible; do NOT make learners reconstruct a sentence.
 - Do NOT hide a long phrase just because it is useful.
 
 GOOD:
+"There are so many drinks on this ____."
+Answer: ["menu"]
+
+GOOD key line with two single-word blanks:
 "There are so many ____ on this ____."
 Answers: ["drinks", "menu"]
-
-GOOD two-word chunk:
-"____ very much."
-Answer: ["Thank you"]
 
 BAD:
 "____ the bread for this week."
@@ -121,7 +119,7 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 			: "";
 	const a1MetadataFields =
 		normalizedLevel === "a1"
-			? `\n\t\t"a1ContentRulesVersion": 2,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
+			? `\n\t\t"a1ContentRulesVersion": 3,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
 			: "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
@@ -210,6 +208,8 @@ Dialogue length should depend on the situation.
 - Do not add filler just to reach a target.
 - Do not cut useful dialogue just to stay under a limit.
 - Keep the language appropriate for the configured CEFR level.
+- For A1, aim for 8 words or fewer per dialogue line and never exceed ${structureRules.a1MaxWordsPerLine} words. Count contractions as one word.
+- For A1, use only Present Simple, Present Continuous, and simple can + base verb, would like, and be going to + base verb patterns. Avoid past tenses, present perfect, will-future, passive voice, conditionals, and complex clauses.
 - Most dialogues may naturally fall around 8–16 lines, but this is guidance, not a strict requirement.
 - Use short sentences, common vocabulary, and simple structures.
 - Give the dialogue ONE clear communication goal.
@@ -296,7 +296,7 @@ ${normalizedLevel === "a2" ? `- Build a purposeful learning sequence: listen to 
 - The final Dialogue Cloze is review and does NOT count toward per-line practice.
 - A simple line must receive exactly 1 Fill Blank task.
 - An important line must receive exactly 2 distinct Fill Blank tasks.
-- A very important line must receive 2 distinct Fill Blank tasks and may receive a third only when the line contains a third meaningful target.
+- A very important line must receive 2 distinct Fill Blank tasks${normalizedLevel === "a1" ? " and must never receive a third task" : " and may receive a third only when the line contains a third meaningful target"}.
 - Keep repeated practice directly in the natural dialogue flow.
 - Do NOT create a separate review section just for repetition.
 - Avoid two tasks that test exactly the same thing.

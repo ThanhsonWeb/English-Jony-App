@@ -2,7 +2,7 @@
 const narutoSeason1 = {
   courseId: "naruto-season-1",
   contentType: "story",
-  level: "beginner",
+  level: "a2",
   category: "anime",
 
   characters: [

@@ -2,7 +2,7 @@
 const conanSeason1 = {
   courseId: "conan-season-1",
   contentType: "story",
-  level: "beginner",
+  level: "a2",
   category: "anime",
 
   characters: [

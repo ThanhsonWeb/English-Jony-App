@@ -2,7 +2,7 @@ const groceryStore = {
 	courseId: "grocery-store",
 	contentType: "dialogue",
 
-	level: "beginner",
+	level: "a1",
 
 	characters: ["Ben", "Emma", "Lee"],
 

@@ -2,7 +2,7 @@ const askingForDirections = {
 	courseId: "asking-for-directions",
 	contentType: "dialogue",
 
-	level: "beginner",
+	level: "a1",
 
 	characters: ["Ben", "Emma"],
 

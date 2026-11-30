@@ -2,7 +2,7 @@ const restaurant = {
 	courseId: "restaurant",
 	contentType: "dialogue",
 
-	level: "beginner",
+	level: "a1",
 
 	characters: ["Ben", "Emma", "Alex"],
 

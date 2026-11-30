@@ -37,7 +37,7 @@ const askingForDirectionsCourse = {
   image: findingTheBusStop.metadata.scene,
   title: "Hỏi đường",
   description: "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
-  level: "beginner",
+  level: "a1",
   duration: "10 phút",
   dialogues: [
     buildCourseDialogue(findingTheBusStop),

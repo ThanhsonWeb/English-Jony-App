@@ -1,8 +1,11 @@
 export const structureRules = Object.freeze({
 	usefulWords: { min: 4, max: 10 },
 
+	a1MaxWordsPerLine: 10,
+	a1PreferredMaxWordsPerLine: 8,
 	a1FillBlankRange: { min: 1, max: 2 },
 	a1FillBlankMaxAnswerWords: 2,
+	a1V3FillBlankMaxAnswerWords: 1,
 	fillBlankRange: { min: 1, max: 3 },
 	a1McComprehensionShare: { min: 0.5, max: 0.6 },
 	a1AllowedContractions: [
@@ -22,7 +25,8 @@ export const structureRules = Object.freeze({
 export const levelRules = Object.freeze({
 	a1: [
 		"Use very common everyday vocabulary.",
-		"Use short, clear sentences with simple grammar and usually one idea per sentence.",
+		"Use short, clear sentences of no more than 10 words, with simple grammar and usually one idea per sentence.",
+		"Use only Present Simple, Present Continuous, and simple can + base verb, would like, and be going to + base verb patterns.",
 		"Avoid unnecessary idioms, slang, and difficult words.",
 		"Make the language very easy for beginners.",
 		"Use one clear communication goal for the dialogue.",

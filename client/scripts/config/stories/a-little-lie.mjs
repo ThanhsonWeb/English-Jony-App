@@ -3,7 +3,7 @@ const aLittleLie = {
 
 	contentType: "story",
 
-	level: "beginner",
+	level: "a2",
 
 	category: "story-of-life",
 

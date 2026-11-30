@@ -66,6 +66,13 @@ const courseLevelsByFilter = {
 	advanced: ["advanced", "c1", "c2"],
 };
 
+function getCourseLevelFilter(level) {
+	const normalizedLevel = level?.toLowerCase();
+	return Object.entries(courseLevelsByFilter).find(([, levels]) =>
+		levels.includes(normalizedLevel),
+	)?.[0];
+}
+
 const dialogueCategories = [
 	"all",
 	"travel",
@@ -255,11 +262,16 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const normalizedSearch = search.trim().toLocaleLowerCase(locale);
 	const courseMatchesSearch = (course) => {
 		if (!normalizedSearch) return true;
+		const normalizedLevel = course.level?.toLowerCase();
+		const levelFilter = getCourseLevelFilter(normalizedLevel);
 
 		return [
 			getLocalizedCourseValue(course, "title"),
 			getLocalizedCourseValue(course, "description"),
-			levelLabels[course.level],
+			normalizedLevel,
+			getCefrLevelLabel(normalizedLevel),
+			levelFilter,
+			levelLabels[levelFilter],
 		].some((value) =>
 			value?.toLocaleLowerCase(locale).includes(normalizedSearch),
 		);
