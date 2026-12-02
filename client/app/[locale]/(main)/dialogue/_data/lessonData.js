@@ -15,6 +15,8 @@ import narutoSeason1Course from "./courses/naruto-season-1";
 import aLittleLieCourse from "./courses/a-little-lie";
 import conanSeason1Course from "./courses/conan-season-1";
 import everydayPlansCourse from "./courses/everyday-plans";
+import greetingsAndIntroductionsCourse from "./courses/greetings-and-introductions";
+import greetingsAndIntroductionsA2Course from "./courses/greetings-and-introductions-a2";
 
 export const lessonData = {
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
@@ -32,4 +34,6 @@ export const lessonData = {
    [aLittleLieCourse.id]: withDialogueLocalization(aLittleLieCourse),
    [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
    [everydayPlansCourse.id]: withDialogueLocalization(everydayPlansCourse),
+   [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
+   [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
 };

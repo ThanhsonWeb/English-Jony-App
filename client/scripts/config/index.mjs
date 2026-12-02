@@ -1,6 +1,8 @@
 import askingForDirections from "./dialogues/asking-for-directions.mjs";
 import atAHotel from "./dialogues/at-a-hotel.mjs";
 import coffeeShop from "./dialogues/coffee-shop.mjs";
+import greetingsAndIntroductions from "./dialogues/greetings-and-introductions.mjs";
+import greetingsAndIntroductionsA2 from "./dialogues/greetings-and-introductions-a2.mjs";
 import everydayPlans from "./dialogues/everyday-plans.mjs";
 import groceryStore from "./dialogues/grocery-store.mjs";
 import restaurant from "./dialogues/restaurant.mjs";
@@ -23,6 +25,8 @@ export const dialogueCourseConfigs = [
 	groceryStore,
 	restaurant,
 	walkInThePark,
+	greetingsAndIntroductions,
+	greetingsAndIntroductionsA2,
 ];
 
 export const storyCourseConfigs = [

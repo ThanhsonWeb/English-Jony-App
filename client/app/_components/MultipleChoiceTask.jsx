@@ -25,9 +25,6 @@ function MultipleChoiceTask({
 	const [selected, setSelected] = useState("");
 	const [result, setResult] = useState(null);
 	const [started, setStarted] = useState(false);
-	const selectedIndex = task.options.indexOf(selected);
-	const optionFeedback = task.localized?.optionFeedback?.[selectedIndex]?.[locale] ??
-		(locale === "vi" ? task.optionFeedback?.[selectedIndex] : undefined);
 	const review = confirmedCompleted && !started && !result;
 	const autoAdvance = useDialogueAutoAdvance({
 		onComplete,
@@ -56,7 +53,7 @@ function MultipleChoiceTask({
 	}
 
 	return (
-		<div className="px-4 py-3 text-white sm:px-8">
+		<div className="px-4 py-3 text-main sm:px-8">
 			<div className="mx-auto max-w-6xl">
 
 				<h1 className="sr-only">{task.title}</h1>
@@ -74,26 +71,33 @@ function MultipleChoiceTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
-						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-white">
+						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-main">
 							{task.question}
 						</h2>
-						{locale === "en" && !task.localizedOptions && <p className="mt-2 text-sm text-slate-400">{t("vietnameseChoices")}</p>}
+						{locale === "en" && !task.localizedOptions && <p className="mt-2 text-sm text-secondary">{t("vietnameseChoices")}</p>}
 
 						{task.context && (
-							<div className="mt-4 rounded-xl border border-slate-800 bg-slate-900/60 px-5 py-4">
-								<p className="text-sm text-slate-400">{t("inDialogue")}</p>
-								<p className="mt-2 text-lg font-medium text-white">
+							<div className="mt-4 rounded-xl border border-app bg-surface px-5 py-4">
+								<p className="text-sm text-secondary">{t("inDialogue")}</p>
+								<p className="mt-2 text-lg font-medium text-main">
 									“{task.context}”
 								</p>
 							</div>
 						)}
 
-						<div className="mt-6 overflow-hidden rounded-xl border border-slate-800">
+						<div className="mt-6 overflow-hidden rounded-xl border border-app">
 							{task.options.map((option, optionIndex) => {
 								const isSelected = review ? option === task.answer : selected === option;
 								const isCorrectAnswer =
 									(result === "correct" || review) && option === task.answer;
 								const isWrongSelection = result === "wrong" && isSelected;
+								const feedbackState = isWrongSelection
+									? "wrong"
+									: isCorrectAnswer
+										? "correct"
+										: null;
+								const optionFeedback = task.localized?.optionFeedback?.[optionIndex]?.[locale] ??
+									(locale === "vi" ? task.optionFeedback?.[optionIndex] : undefined);
 
 								return (
 									<button
@@ -107,52 +111,56 @@ function MultipleChoiceTask({
 											setResult(null);
 											if (event.detail > 0) event.currentTarget.blur();
 										}}
-										className={`flex w-full items-start gap-3 border-b border-slate-800 px-5 py-4 text-left transition last:border-b-0 ${
+										className={`flex w-full items-start gap-3 border-b border-app px-5 py-4 text-left text-main transition last:border-b-0 ${
 											isWrongSelection
-												? "bg-red-500/10 ring-1 ring-inset ring-red-500/50"
+												? "bg-rose-500/[0.06]"
 												: isCorrectAnswer
-												? "bg-emerald-500/10"
+												? "bg-emerald-500/[0.08]"
 												: isSelected
-													? "bg-violet-500/10"
-													: "bg-slate-950/40 hover:bg-slate-900"
+													? "bg-violet-500/10 ring-1 ring-inset ring-violet-500/30"
+													: "bg-surface hover:bg-hover"
 										}`}
 									>
 										{isWrongSelection ? (
-											<XCircle size={20} className="mt-0.5 shrink-0 text-red-400" />
+											<XCircle size={20} className="mt-0.5 shrink-0 text-rose-600 dark:text-rose-400" />
 										) : isSelected ? (
 											<CheckCircle2
 												size={20}
-												className={`mt-0.5 shrink-0 ${isCorrectAnswer ? "text-emerald-400" : "text-violet-400"}`}
+												className={`mt-0.5 shrink-0 ${isCorrectAnswer ? "text-emerald-600 dark:text-emerald-400" : "text-violet-600 dark:text-violet-400"}`}
 											/>
 										) : (
 											<Circle
 												size={20}
-												className="mt-0.5 shrink-0 text-slate-500"
+												className="mt-0.5 shrink-0 text-secondary"
 											/>
 										)}
-										<span className="leading-relaxed">{task.localizedOptions?.[optionIndex] || option}</span>
+										<div className="min-w-0 flex-1">
+											<p className="leading-relaxed">{task.localizedOptions?.[optionIndex] || option}</p>
+											{feedbackState && (
+												<div
+													role="status"
+													aria-live="polite"
+													className={`mt-3 border-l-2 py-1 pl-3 ${
+														feedbackState === "wrong"
+															? "border-rose-400"
+															: "border-emerald-400"
+													}`}
+												>
+													<p className={`font-semibold ${feedbackState === "wrong" ? "text-rose-600 dark:text-rose-400" : "text-emerald-600 dark:text-emerald-400"}`}>
+														{t(feedbackState === "wrong" ? "wrongTryAgain" : "correct")}
+													</p>
+													{optionFeedback && <p className="mt-1 leading-relaxed text-slate-700 dark:text-slate-200">{optionFeedback}</p>}
+												</div>
+											)}
+										</div>
 										{optionIndex < 4 && (
-                            <kbd className="ml-auto hidden h-6 min-w-6 shrink-0 items-center justify-center rounded border border-slate-700 bg-slate-900/70 px-1.5 font-mono text-xs text-slate-500 sm:flex">
+											<kbd className="ml-auto hidden h-6 min-w-6 shrink-0 items-center justify-center rounded border border-app bg-hover px-1.5 font-mono text-xs text-secondary sm:flex">
 												{optionIndex + 1}
 											</kbd>
 										)}
 									</button>
 								);
 							})}
-						</div>
-						{result === "wrong" && (
-							<div className="mt-5 rounded-xl border border-red-500/30 bg-red-500/10 p-5">
-								<p className="font-semibold text-red-400">{t("wrongTryAgain")}</p>
-								{optionFeedback && <p className="mt-2 leading-relaxed text-slate-300">{optionFeedback}</p>}
-							</div>
-						)}
-
-						<div role="status" aria-live="polite">
-							{(result === "correct" || review) && (
-								<div className="mt-5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-5">
-									<p className="font-semibold text-emerald-400">{t(review ? "completedCorrectOption" : "correct")}</p>
-								</div>
-							)}
 						</div>
 						<div className="mt-4 flex items-start justify-between gap-4">
 							{(result || review) && <GrammarNote grammar={task.grammar} />}

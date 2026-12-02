@@ -1,0 +1,968 @@
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions",
+    "dialogueId": "meeting-for-the-first-time",
+    "contextualGlossaryVersion": 1,
+    "title": "Gặp nhau lần đầu",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Chào hỏi & Giới thiệu bản thân",
+        "en": "Greetings and Introductions"
+      },
+      "courseDescription": {
+        "vi": "Luyện cách chào hỏi, giới thiệu tên và quê quán, hỏi về công việc và nói lời tạm biệt trong các cuộc gặp thường ngày.",
+        "en": "Practice greeting people, introducing yourself, asking simple questions, and saying goodbye."
+      },
+      "title": {
+        "vi": "Gặp nhau lần đầu",
+        "en": "Meeting for the First Time"
+      },
+      "description": {
+        "vi": "Emma và Ben lần đầu gặp nhau trong lớp tiếng Anh. Họ chào hỏi, giới thiệu bản thân và nói rằng họ rất vui được gặp nhau.",
+        "en": "Emma and Ben meet for the first time at an English class. They greet each other, introduce themselves, and say that they are happy to meet."
+      }
+    },
+    "level": "a1",
+    "a1ContentRulesVersion": 3,
+    "teachesContractions": [],
+    "situation": "Emma và Ben lần đầu gặp nhau trong lớp tiếng Anh. Họ chào hỏi, giới thiệu bản thân và nói rằng họ rất vui được gặp nhau.",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp"
+  },
+  "dialogue": [
+    {
+      "speaker": "Emma",
+      "text": "Hi, I'm Emma. I am new here.",
+      "translation": "Chào bạn, mình là Emma. Mình mới đến đây.",
+      "practicePriority": "important",
+      "id": 1,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-01.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Hello, Emma. I'm Ben.",
+      "translation": "Chào Emma. Mình là Ben.",
+      "practicePriority": "simple",
+      "id": 2,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-01.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "practicePriority": "veryImportant",
+      "id": 3,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-02.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma.",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma.",
+      "practicePriority": "important",
+      "id": 4,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-02.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Is this your first English class?",
+      "translation": "Đây có phải là lớp tiếng Anh đầu tiên của bạn không?",
+      "practicePriority": "important",
+      "id": 5,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-03.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Yes, it is. I study English here.",
+      "translation": "Đúng vậy. Mình học tiếng Anh ở đây.",
+      "practicePriority": "important",
+      "id": 6,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-03.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Where are you from, Emma?",
+      "translation": "Bạn đến từ đâu, Emma?",
+      "practicePriority": "veryImportant",
+      "id": 7,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-04.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "I'm from Da Nang. Where are you from?",
+      "translation": "Mình đến từ Đà Nẵng. Còn bạn đến từ đâu?",
+      "practicePriority": "important",
+      "id": 8,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-04.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "I am from Canada. I like this class.",
+      "translation": "Mình đến từ Canada. Mình thích lớp học này.",
+      "practicePriority": "important",
+      "id": 9,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-05.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Thank you. See you in class.",
+      "translation": "Cảm ơn bạn. Hẹn gặp bạn trong lớp nhé.",
+      "practicePriority": "simple",
+      "id": 10,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-05.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Goodbye, Emma. Have a good day.",
+      "translation": "Tạm biệt, Emma. Chúc bạn một ngày tốt lành.",
+      "practicePriority": "simple",
+      "id": 11,
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "new",
+      "pronunciation": "/nuː/",
+      "meaning": "mới",
+      "example": "I am new here."
+    },
+    {
+      "word": "first",
+      "pronunciation": "/fɜrst/",
+      "meaning": "đầu tiên",
+      "example": "This is my first class."
+    },
+    {
+      "word": "English class",
+      "pronunciation": "/ˈɪŋɡlɪʃ klæs/",
+      "meaning": "lớp tiếng Anh",
+      "example": "I study English in class."
+    },
+    {
+      "word": "Nice to meet you",
+      "pronunciation": "/naɪs tə miːt juː/",
+      "meaning": "rất vui được gặp bạn",
+      "example": "Nice to meet you, Ben."
+    },
+    {
+      "word": "from",
+      "pronunciation": "/frʌm/",
+      "meaning": "đến từ",
+      "example": "I am from Canada."
+    },
+    {
+      "word": "like",
+      "pronunciation": "/laɪk/",
+      "meaning": "thích",
+      "example": "I like this class."
+    },
+    {
+      "word": "Goodbye",
+      "pronunciation": "/ˌɡʊdˈbaɪ/",
+      "meaning": "tạm biệt",
+      "example": "Goodbye, Emma."
+    },
+    {
+      "word": "good day",
+      "pronunciation": "/ɡʊd deɪ/",
+      "meaning": "ngày tốt lành",
+      "example": "Have a good day."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "dialogueLineId": 1,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Hi, I'm Emma. I am ",
+        " here."
+      ],
+      "answers": [
+        "new"
+      ],
+      "speaker": "Emma",
+      "transcript": "Hi, I'm Emma. I am new here.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "dialogueLineId": 2,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "",
+        ", Emma. I'm Ben."
+      ],
+      "answers": [
+        "Hello"
+      ],
+      "speaker": "Ben",
+      "transcript": "Hello, Emma. I'm Ben.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "dialogueLineId": 3,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Nice to ",
+        " you, Ben."
+      ],
+      "answers": [
+        "meet"
+      ],
+      "speaker": "Emma",
+      "transcript": "Nice to meet you, Ben.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "dialogueLineId": 4,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Nice to meet you ",
+        ", Emma."
+      ],
+      "answers": [
+        "too"
+      ],
+      "speaker": "Ben",
+      "transcript": "Nice to meet you too, Emma.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "dialogueLineId": 5,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Is this your ",
+        " English class?"
+      ],
+      "answers": [
+        "first"
+      ],
+      "speaker": "Ben",
+      "transcript": "Is this your first English class?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "dialogueLineId": 5,
+      "type": "multipleChoice",
+      "question": "Ben muốn biết điều gì về Emma?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben muốn biết điều gì về Emma?",
+          "en": "What does Ben want to know about Emma?"
+        },
+        "options": [
+          {
+            "vi": "Emma có phải là giáo viên không.",
+            "en": "Whether Emma is a teacher."
+          },
+          {
+            "vi": "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
+            "en": "Whether this is Emma's first English class."
+          },
+          {
+            "vi": "Emma học tiếng Anh ở đâu.",
+            "en": "Where Emma studies English."
+          },
+          {
+            "vi": "Emma muốn gặp ai trong lớp.",
+            "en": "Whom Emma wants to meet in class."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Ben hỏi đây có phải lớp tiếng Anh đầu tiên của Emma không, chứ không hỏi nghề nghiệp của cô ấy.",
+            "en": "Ben asks whether this is Emma's first English class, not about her job."
+          },
+          {
+            "vi": "Đúng: Ben hỏi liệu đây có phải lớp tiếng Anh đầu tiên của Emma hay không.",
+            "en": "Ben asks whether this is Emma's first English class."
+          },
+          {
+            "vi": "Ben hỏi về lớp học đầu tiên, không hỏi Emma học tiếng Anh ở đâu.",
+            "en": "Ben asks about her first English class, not where Emma studies English."
+          },
+          {
+            "vi": "Ben hỏi về trải nghiệm lớp học của Emma, không hỏi cô ấy muốn gặp ai.",
+            "en": "Ben asks about Emma's class experience, not whom she wants to meet."
+          }
+        ]
+      },
+      "mcCategory": "comprehension",
+      "options": [
+        "Emma có phải là giáo viên không.",
+        "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
+        "Emma học tiếng Anh ở đâu.",
+        "Emma muốn gặp ai trong lớp."
+      ],
+      "answer": "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
+      "speaker": "Ben",
+      "transcript": "Is this your first English class?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-03.mp3",
+      "optionFeedback": [
+        "Ben hỏi đây có phải lớp tiếng Anh đầu tiên của Emma không, chứ không hỏi nghề nghiệp của cô ấy.",
+        "Đúng: Ben hỏi liệu đây có phải lớp tiếng Anh đầu tiên của Emma hay không.",
+        "Ben hỏi về lớp học đầu tiên, không hỏi Emma học tiếng Anh ở đâu.",
+        "Ben hỏi về trải nghiệm lớp học của Emma, không hỏi cô ấy muốn gặp ai."
+      ]
+    },
+    {
+      "id": 7,
+      "dialogueLineId": 6,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Yes, it is. I ",
+        " English here."
+      ],
+      "answers": [
+        "study"
+      ],
+      "speaker": "Emma",
+      "transcript": "Yes, it is. I study English here.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-03.mp3"
+    },
+    {
+      "id": 8,
+      "dialogueLineId": 7,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Where are you ",
+        ", Emma?"
+      ],
+      "answers": [
+        "from"
+      ],
+      "speaker": "Ben",
+      "transcript": "Where are you from, Emma?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "dialogueLineId": 7,
+      "type": "multipleChoice",
+      "question": "Câu hỏi này giúp Ben biết điều gì?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Câu hỏi này giúp Ben biết điều gì?",
+          "en": "What does this question help Ben learn?"
+        },
+        "options": [
+          {
+            "vi": "Emma đang học môn gì.",
+            "en": "What subject Emma studies."
+          },
+          {
+            "vi": "Emma có thích lớp học không.",
+            "en": "Whether Emma likes the class."
+          },
+          {
+            "vi": "Emma đến từ đâu.",
+            "en": "Where Emma comes from."
+          },
+          {
+            "vi": "Emma đang đi đâu.",
+            "en": "Where Emma is going."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Where are you from?” hỏi quê quán, không hỏi Emma học môn gì.",
+            "en": "“Where are you from?” asks about Emma's origin, not what subject she studies."
+          },
+          {
+            "vi": "Câu này hỏi Emma đến từ đâu, không hỏi cô ấy có thích lớp học không.",
+            "en": "This asks where Emma is from, not whether she likes the class."
+          },
+          {
+            "vi": "Đúng: “Where are you from?” giúp Ben biết Emma đến từ đâu.",
+            "en": "“Where are you from?” helps Ben learn where Emma comes from."
+          },
+          {
+            "vi": "Ben hỏi quê quán của Emma, không hỏi cô ấy đang đi đâu.",
+            "en": "Ben asks about Emma's origin, not where she is going."
+          }
+        ]
+      },
+      "mcCategory": "grammar",
+      "options": [
+        "Emma đang học môn gì.",
+        "Emma có thích lớp học không.",
+        "Emma đến từ đâu.",
+        "Emma đang đi đâu."
+      ],
+      "answer": "Emma đến từ đâu.",
+      "speaker": "Ben",
+      "transcript": "Where are you from, Emma?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-04.mp3",
+      "mcTarget": "Where are you from",
+      "optionFeedback": [
+        "“Where are you from?” hỏi quê quán, không hỏi Emma học môn gì.",
+        "Câu này hỏi Emma đến từ đâu, không hỏi cô ấy có thích lớp học không.",
+        "Đúng: “Where are you from?” giúp Ben biết Emma đến từ đâu.",
+        "Ben hỏi quê quán của Emma, không hỏi cô ấy đang đi đâu."
+      ]
+    },
+    {
+      "id": 10,
+      "dialogueLineId": 8,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "I'm from Da Nang. ",
+        " are you from?"
+      ],
+      "answers": [
+        "Where"
+      ],
+      "speaker": "Emma",
+      "transcript": "I'm from Da Nang. Where are you from?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-04.mp3"
+    },
+    {
+      "id": 11,
+      "dialogueLineId": 8,
+      "type": "multipleChoice",
+      "question": "Emma đến từ đâu?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Emma đến từ đâu?",
+          "en": "Where is Emma from?"
+        },
+        "options": [
+          {
+            "vi": "Canada.",
+            "en": "Canada."
+          },
+          {
+            "vi": "Một thành phố gần lớp.",
+            "en": "A city near the class."
+          },
+          {
+            "vi": "Emma chưa nói.",
+            "en": "Emma does not say."
+          },
+          {
+            "vi": "Đà Nẵng.",
+            "en": "Da Nang."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Emma nói cô ấy đến từ Đà Nẵng, không phải Canada.",
+            "en": "Emma says she is from Da Nang, not Canada."
+          },
+          {
+            "vi": "Hội thoại nêu rõ nơi Emma đến là Đà Nẵng.",
+            "en": "The dialogue clearly says Emma is from Da Nang."
+          },
+          {
+            "vi": "Emma trả lời rõ “I'm from Da Nang.”",
+            "en": "Emma clearly answers, “I'm from Da Nang.”"
+          },
+          {
+            "vi": "Đúng: Emma nói cô ấy đến từ Đà Nẵng.",
+            "en": "Emma says she is from Da Nang."
+          }
+        ]
+      },
+      "mcCategory": "comprehension",
+      "options": [
+        "Canada.",
+        "Một thành phố gần lớp.",
+        "Emma chưa nói.",
+        "Đà Nẵng."
+      ],
+      "answer": "Đà Nẵng.",
+      "speaker": "Emma",
+      "transcript": "I'm from Da Nang. Where are you from?",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-04.mp3",
+      "optionFeedback": [
+        "Emma nói cô ấy đến từ Đà Nẵng, không phải Canada.",
+        "Hội thoại nêu rõ nơi Emma đến là Đà Nẵng.",
+        "Emma trả lời rõ “I'm from Da Nang.”",
+        "Đúng: Emma nói cô ấy đến từ Đà Nẵng."
+      ]
+    },
+    {
+      "id": 12,
+      "dialogueLineId": 9,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "I am from Canada. I ",
+        " this class."
+      ],
+      "answers": [
+        "like"
+      ],
+      "speaker": "Ben",
+      "transcript": "I am from Canada. I like this class.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-05.mp3"
+    },
+    {
+      "id": 13,
+      "dialogueLineId": 9,
+      "type": "multipleChoice",
+      "question": "Emma có thể đáp lại ý kiến của Ben thế nào cho tự nhiên?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Emma có thể đáp lại ý kiến của Ben thế nào cho tự nhiên?",
+          "en": "How can Emma respond naturally to Ben's opinion?"
+        },
+        "options": [
+          {
+            "vi": "Mình cũng vậy. Lớp học rất hay.",
+            "en": "Me too. The class is nice."
+          },
+          {
+            "vi": "Mình đến từ Đà Nẵng.",
+            "en": "I am from Da Nang."
+          },
+          {
+            "vi": "Bạn tên là gì?",
+            "en": "What is your name?"
+          },
+          {
+            "vi": "Tạm biệt. Chúc bạn một ngày tốt lành.",
+            "en": "Goodbye. Have a good day."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng: Ben nói thích lớp học, nên Emma có thể đồng tình và khen lớp học.",
+            "en": "Ben says he likes the class, so Emma can agree and say something positive about it."
+          },
+          {
+            "vi": "Câu này nói về quê quán, không phản hồi ý kiến của Ben về lớp học.",
+            "en": "This is about where Emma is from, not Ben's opinion of the class."
+          },
+          {
+            "vi": "Họ đã giới thiệu tên; câu này không đáp lại cảm nhận của Ben về lớp học.",
+            "en": "They have already introduced themselves, and this does not respond to Ben's opinion of the class."
+          },
+          {
+            "vi": "Lời tạm biệt kết thúc cuộc trò chuyện thay vì đáp lại nhận xét của Ben.",
+            "en": "A goodbye ends the conversation instead of responding to Ben's comment."
+          }
+        ]
+      },
+      "mcCategory": "usage",
+      "options": [
+        "Mình cũng vậy. Lớp học rất hay.",
+        "Mình đến từ Đà Nẵng.",
+        "Bạn tên là gì?",
+        "Tạm biệt. Chúc bạn một ngày tốt lành."
+      ],
+      "answer": "Mình cũng vậy. Lớp học rất hay.",
+      "speaker": "Ben",
+      "transcript": "I am from Canada. I like this class.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-05.mp3",
+      "mcTarget": "I like this class",
+      "optionFeedback": [
+        "Đúng: Ben nói thích lớp học, nên Emma có thể đồng tình và khen lớp học.",
+        "Câu này nói về quê quán, không phản hồi ý kiến của Ben về lớp học.",
+        "Họ đã giới thiệu tên; câu này không đáp lại cảm nhận của Ben về lớp học.",
+        "Lời tạm biệt kết thúc cuộc trò chuyện thay vì đáp lại nhận xét của Ben."
+      ]
+    },
+    {
+      "id": 14,
+      "dialogueLineId": 10,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Thank you. See you in ",
+        "."
+      ],
+      "answers": [
+        "class"
+      ],
+      "speaker": "Emma",
+      "transcript": "Thank you. See you in class.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-05.mp3"
+    },
+    {
+      "id": 15,
+      "dialogueLineId": 11,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Goodbye, Emma. Have a good ",
+        "."
+      ],
+      "answers": [
+        "day"
+      ],
+      "speaker": "Ben",
+      "transcript": "Goodbye, Emma. Have a good day.",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-06.mp3"
+    },
+    {
+      "id": 16,
+      "type": "dialogueCloze",
+      "localized": {
+        "title": {
+          "vi": "Ôn lại hội thoại",
+          "en": "Review the dialogue"
+        },
+        "instruction": {
+          "vi": "Điền các từ còn thiếu để hoàn thành hội thoại.",
+          "en": "Fill in the missing words to complete the dialogue."
+        }
+      },
+      "lines": [
+        {
+          "dialogueLineId": 1,
+          "speaker": "Emma",
+          "parts": [
+            "Hi, I'm Emma. I am new ",
+            {
+              "id": "1",
+              "blank": "here"
+            },
+            "."
+          ]
+        },
+        {
+          "dialogueLineId": 2,
+          "speaker": "Ben",
+          "parts": [
+            "Hello, Emma. ",
+            {
+              "id": "2",
+              "blank": "I'm"
+            },
+            " Ben."
+          ]
+        },
+        {
+          "dialogueLineId": 3,
+          "speaker": "Emma",
+          "parts": [
+            "",
+            {
+              "id": "3",
+              "blank": "Nice"
+            },
+            " to meet you, Ben."
+          ]
+        },
+        {
+          "dialogueLineId": 4,
+          "speaker": "Ben",
+          "parts": [
+            "Nice to ",
+            {
+              "id": "4",
+              "blank": "meet"
+            },
+            " you too, Emma."
+          ]
+        },
+        {
+          "dialogueLineId": 5,
+          "speaker": "Ben",
+          "parts": [
+            "Is this your ",
+            {
+              "id": "5",
+              "blank": "first"
+            },
+            " English class?"
+          ]
+        },
+        {
+          "dialogueLineId": 6,
+          "speaker": "Emma",
+          "parts": [
+            "Yes, it is. I ",
+            {
+              "id": "6",
+              "blank": "study"
+            },
+            " English here."
+          ]
+        },
+        {
+          "dialogueLineId": 7,
+          "speaker": "Ben",
+          "parts": [
+            "",
+            {
+              "id": "7",
+              "blank": "Where"
+            },
+            " are you from, Emma?"
+          ]
+        },
+        {
+          "dialogueLineId": 8,
+          "speaker": "Emma",
+          "parts": [
+            "I'm ",
+            {
+              "id": "8",
+              "blank": "from"
+            },
+            " Da Nang. Where are you from?"
+          ]
+        },
+        {
+          "dialogueLineId": 9,
+          "speaker": "Ben",
+          "parts": [
+            "I ",
+            {
+              "id": "9",
+              "blank": "am"
+            },
+            " from Canada. I like this class."
+          ]
+        },
+        {
+          "dialogueLineId": 10,
+          "speaker": "Emma",
+          "parts": [
+            "",
+            {
+              "id": "10",
+              "blank": "Thank"
+            },
+            " you. See you in class."
+          ]
+        },
+        {
+          "dialogueLineId": 11,
+          "speaker": "Ben",
+          "parts": [
+            "Goodbye, Emma. Have a ",
+            {
+              "id": "11",
+              "blank": "good"
+            },
+            " day."
+          ]
+        }
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "I'm + tên: Giới thiệu tên",
+      "explanation": "Dùng “I'm” + tên để tự giới thiệu ngắn gọn. “I'm” là dạng rút gọn của “I am”.",
+      "example": "Hi, I'm Emma. I am new here.",
+      "translation": "Chào, mình là Emma. Mình mới đến đây.",
+      "localized": {
+        "title": {
+          "vi": "I'm + tên: Giới thiệu tên",
+          "en": "I'm + name: Introducing yourself"
+        },
+        "explanation": {
+          "vi": "Dùng “I'm” + tên để tự giới thiệu ngắn gọn. “I'm” là dạng rút gọn của “I am”.",
+          "en": "Use \"I'm\" + a name to introduce yourself. \"I'm\" is the short form of \"I am\"."
+        }
+      }
+    },
+    {
+      "title": "Nice to meet you: Chào khi mới gặp",
+      "explanation": "Dùng “Nice to meet you” để nói rằng bạn vui khi làm quen với ai đó.",
+      "example": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "localized": {
+        "title": {
+          "vi": "Nice to meet you: Chào khi mới gặp",
+          "en": "Nice to meet you: Greeting someone new"
+        },
+        "explanation": {
+          "vi": "Dùng “Nice to meet you” để nói rằng bạn vui khi làm quen với ai đó.",
+          "en": "Use \"Nice to meet you\" to say you are happy to meet someone."
+        }
+      }
+    },
+    {
+      "title": "Where are you from?: Hỏi quê quán",
+      "explanation": "Dùng “Where are you from?” để hỏi một người đến từ đâu.",
+      "example": "Where are you from, Emma?",
+      "translation": "Bạn đến từ đâu, Emma?",
+      "localized": {
+        "title": {
+          "vi": "Where are you from?: Hỏi quê quán",
+          "en": "Where are you from?: Asking about someone's hometown"
+        },
+        "explanation": {
+          "vi": "Dùng “Where are you from?” để hỏi một người đến từ đâu.",
+          "en": "Use \"Where are you from?\" to ask where someone comes from."
+        }
+      }
+    }
+  ]
+}

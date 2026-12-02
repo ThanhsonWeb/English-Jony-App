@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions",
+  "dialogueId": "asking-names-and-countries",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Người trò chuyện với Ben, đến từ Đà Nẵng."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Người trò chuyện với Emma, đến từ Canada."
+    }
+  },
+  "entries": {
+    "word-it": {
+      "word": "it",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là, thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui, dễ chịu",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "dấu hiệu động từ nguyên mẫu",
+      "pos": [
+        "part"
+      ],
+      "note": "Ở đây, to đứng trước động từ nguyên mẫu."
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp, nhìn thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng, đúng vậy",
+      "pos": [
+        "int"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "là, đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-both": {
+      "word": "both",
+      "meaning": "cả hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở, tại",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-event": {
+      "word": "event",
+      "meaning": "sự kiện",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ hỏi / làm",
+      "pos": [
+        "aux",
+        "v"
+      ],
+      "note": "Trong câu hỏi, do là trợ động từ; trong “What do you do?”, do còn chỉ công việc."
+    },
+    "word-remember": {
+      "word": "remember",
+      "meaning": "nhớ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "như thế nào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-spell": {
+      "word": "spell",
+      "meaning": "đánh vần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-e-m-m-a": {
+      "word": "e-m-m-a",
+      "meaning": "các chữ cái trong tên Emma",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-b-e-n": {
+      "word": "b-e-n",
+      "meaning": "các chữ cái trong tên Ben",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "đến từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-canada": {
+      "word": "canada",
+      "meaning": "Canada",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "đúng không",
+      "pos": [
+        "part"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-am": {
+      "word": "am",
+      "meaning": "là, đang",
+      "pos": [
+        "v",
+        "aux"
+      ]
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "Đà (trong tên Đà Nẵng)",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "Nẵng (trong tên Đà Nẵng)",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "ở, trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-toronto": {
+      "word": "toronto",
+      "meaning": "Toronto",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-visit": {
+      "word": "visit",
+      "meaning": "đến thăm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-show": {
+      "word": "show",
+      "meaning": "chỉ, cho xem",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một vài",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-places": {
+      "word": "places",
+      "meaning": "những nơi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "int"
+      ]
+    },
+    "word-learn": {
+      "word": "learn",
+      "meaning": "học, tìm hiểu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "kể, nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "thêm, nhiều hơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-1-see-you-again": {
+      "word": "see you again",
+      "meaning": "gặp lại bạn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-3-remember-how-to-spell": {
+      "word": "remember how to spell",
+      "meaning": "nhớ cách đánh vần",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-4-how-do-you-spell": {
+      "word": "how do you spell",
+      "meaning": "bạn đánh vần thế nào",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-6-from-da-nang": {
+      "word": "from da nang",
+      "meaning": "đến từ Đà Nẵng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-8-live-in-toronto": {
+      "word": "live in toronto",
+      "meaning": "sống ở Toronto",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-12-tell-you-more-about-canada": {
+      "word": "tell you more about canada",
+      "meaning": "kể thêm cho bạn về Canada",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "It is nice to see you again, Ben.",
+      "translation": "Rất vui được gặp lại bạn, Ben.",
+      "tokens": [
+        "It",
+        "is",
+        "nice",
+        "to",
+        "see",
+        "you",
+        "again",
+        "Ben"
+      ],
+      "words": [
+        "word-it",
+        "word-is",
+        "word-nice",
+        "word-to",
+        "word-see",
+        "word-you",
+        "word-again",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "see you again",
+          "entry": "phrase-1-see-you-again"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Yes. We are both at the event.",
+      "translation": "Ừ. Cả hai chúng ta đều ở sự kiện này.",
+      "tokens": [
+        "Yes",
+        "We",
+        "are",
+        "both",
+        "at",
+        "the",
+        "event"
+      ],
+      "words": [
+        "word-yes",
+        "word-we",
+        "word-are",
+        "word-both",
+        "word-at",
+        "word-the",
+        "word-event"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Do you remember how to spell my name?",
+      "translation": "Bạn còn nhớ đánh vần tên mình thế nào không?",
+      "tokens": [
+        "Do",
+        "you",
+        "remember",
+        "how",
+        "to",
+        "spell",
+        "my",
+        "name"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-remember",
+        "word-how",
+        "word-to",
+        "word-spell",
+        "word-my",
+        "word-name"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 5,
+          "text": "remember how to spell",
+          "entry": "phrase-3-remember-how-to-spell"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "E-M-M-A. How do you spell Ben?",
+      "translation": "E-M-M-A. Tên Ben đánh vần thế nào?",
+      "tokens": [
+        "E-M-M-A",
+        "How",
+        "do",
+        "you",
+        "spell",
+        "Ben"
+      ],
+      "words": [
+        "word-e-m-m-a",
+        "word-how",
+        "word-do",
+        "word-you",
+        "word-spell",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "How do you spell",
+          "entry": "phrase-4-how-do-you-spell"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "B-E-N. You are from Canada, right?",
+      "translation": "B-E-N. Bạn đến từ Canada, đúng không?",
+      "tokens": [
+        "B-E-N",
+        "You",
+        "are",
+        "from",
+        "Canada",
+        "right"
+      ],
+      "words": [
+        "word-b-e-n",
+        "word-you",
+        "word-are",
+        "word-from",
+        "word-canada",
+        "word-right"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Yes, I am. You are from Da Nang.",
+      "translation": "Đúng vậy. Bạn đến từ Đà Nẵng.",
+      "tokens": [
+        "Yes",
+        "I",
+        "am",
+        "You",
+        "are",
+        "from",
+        "Da",
+        "Nang"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-am",
+        "word-you",
+        "word-are",
+        "word-from",
+        "word-da",
+        "word-nang"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "from Da Nang",
+          "entry": "phrase-6-from-da-nang"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Yes. I live here now. I am from Da Nang.",
+      "translation": "Ừ. Bây giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
+      "tokens": [
+        "Yes",
+        "I",
+        "live",
+        "here",
+        "now",
+        "I",
+        "am",
+        "from",
+        "Da",
+        "Nang"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-live",
+        "word-here",
+        "word-now",
+        "word-i",
+        "word-am",
+        "word-from",
+        "word-da",
+        "word-nang"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "I live in Toronto. Do you like Canada?",
+      "translation": "Mình sống ở Toronto. Bạn có thích Canada không?",
+      "tokens": [
+        "I",
+        "live",
+        "in",
+        "Toronto",
+        "Do",
+        "you",
+        "like",
+        "Canada"
+      ],
+      "words": [
+        "word-i",
+        "word-live",
+        "word-in",
+        "word-toronto",
+        "word-do",
+        "word-you",
+        "word-like",
+        "word-canada"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 3,
+          "text": "live in Toronto",
+          "entry": "phrase-8-live-in-toronto"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Yes, I do. I want to visit one day.",
+      "translation": "Có chứ. Một ngày nào đó mình muốn đến thăm.",
+      "tokens": [
+        "Yes",
+        "I",
+        "do",
+        "I",
+        "want",
+        "to",
+        "visit",
+        "one",
+        "day"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-do",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-visit",
+        "word-one",
+        "word-day"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "I can show you some nice places.",
+      "translation": "Mình có thể chỉ cho bạn vài nơi đẹp.",
+      "tokens": [
+        "I",
+        "can",
+        "show",
+        "you",
+        "some",
+        "nice",
+        "places"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-show",
+        "word-you",
+        "word-some",
+        "word-nice",
+        "word-places"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Thanks. I want to learn about Canada.",
+      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Canada.",
+      "tokens": [
+        "Thanks",
+        "I",
+        "want",
+        "to",
+        "learn",
+        "about",
+        "Canada"
+      ],
+      "words": [
+        "word-thanks",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-learn",
+        "word-about",
+        "word-canada"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Great. I can tell you more about Canada.",
+      "translation": "Hay quá. Mình có thể kể thêm cho bạn về Canada.",
+      "tokens": [
+        "Great",
+        "I",
+        "can",
+        "tell",
+        "you",
+        "more",
+        "about",
+        "Canada"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-can",
+        "word-tell",
+        "word-you",
+        "word-more",
+        "word-about",
+        "word-canada"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 7,
+          "text": "tell you more about Canada",
+          "entry": "phrase-12-tell-you-more-about-canada"
+        }
+      ]
+    }
+  }
+}

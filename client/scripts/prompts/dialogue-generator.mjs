@@ -63,17 +63,20 @@ export function buildDialoguePrompt(lessonConfig) {
 	const selectedLevelRules = levelRules[normalizedLevel];
 	const fillBlankRange =
 		normalizedLevel === "a1"
-			? structureRules.a1FillBlankRange
-			: structureRules.fillBlankRange;
+			? structureRules.a1V3FillBlankRange
+			: normalizedLevel === "a2" ? { min: 1, max: 2 } : structureRules.fillBlankRange;
 	const a1FillBlankRules =
 		normalizedLevel === "a1"
 			? `
 A1 Fill Blank rules:
 
-- Use exactly 1 blank with 1 word by default.
-- On key lines only, use at most 2 blanks; each blank must hide exactly 1 word.
+- Use at most 1 Fill Blank task per dialogue line, regardless of practicePriority.
+- Create one only when it tests a meaningful English word or grammar item; skip the line if every possible blank would be trivial or a proper name.
+- Each Fill Blank task must contain exactly 1 blank with exactly 1 word.
+- Never make a second Fill Blank task for the same dialogue line.
 - Never use a multi-word answer or hide 3 or more consecutive words across adjacent blanks.
-- Prefer meaningful content words.
+- Never hide character names or other proper names, including people, cities, countries, and languages. Keep names visible in both Fill Blank and Dialogue Cloze.
+- Only hide meaningful English vocabulary or grammar words; do not blank names, random articles, or trivial words.
 - Keep enough words around each blank so its meaning is clear.
 - Keep most of the sentence visible; do NOT make learners reconstruct a sentence.
 - Do NOT hide a long phrase just because it is useful.
@@ -82,15 +85,11 @@ GOOD:
 "There are so many drinks on this ____."
 Answer: ["menu"]
 
-GOOD key line with two single-word blanks:
-"There are so many ____ on this ____."
-Answers: ["drinks", "menu"]
-
 BAD:
 "____ the bread for this week."
 Answer: ["We need to buy"]
 `
-			: "";
+			: normalizedLevel === "a2" ? `A2 Fill Blank: use at most 2 blanks, each at most 2 words; use 2 blanks only on key lines. Never hide proper names in Fill Blank or Dialogue Cloze.` : "";
 	const a1MultipleChoiceRules =
 		normalizedLevel === "a1"
 			? `
@@ -120,7 +119,7 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 	const a1MetadataFields =
 		normalizedLevel === "a1"
 			? `\n\t\t"a1ContentRulesVersion": 3,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
-			: "";
+			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": 1,` : "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
 
@@ -192,6 +191,8 @@ LOCALIZATION (REQUIRED FOR EVERY NEW DRAFT)
 - Translate course and dialogue titles/descriptions naturally into English. Do not leave a locale empty.
 - Every task needs localized.title and localized.instruction with vi and en strings. If a task also has a plain title or instruction, its localized vi text must match exactly.
 - Every Multiple Choice task also needs localized.question and localized.options. Keep question and options as Vietnamese strings for answer checking; localized.question.vi and each localized.options[i].vi must match them exactly. English options must keep the same order and meaning. Do not translate the English dialogue sentence or answer key.
+- Every Multiple Choice task must include optionFeedback with one short Vietnamese sentence per option, in the same order. Explain why the correct option fits or why each incorrect option is unsupported by the dialogue.
+- Include localized.optionFeedback as an array of { "vi", "en" } pairs matching the options order. Each localized.optionFeedback[i].vi must exactly match optionFeedback[i], and its English sentence must preserve the same explanation.
 - If a task has an explanation, completionMessage, or resultMessage, localize it too. Localize grammar note titles and explanations; their vi text must match the plain fields exactly.
 - Keep dialogue.text and task transcripts in English. Keep dialogue.translation and vocabulary meanings in Vietnamese for learning.
 - Generic buttons and statuses such as Continue, Check, Correct, and Try again belong to shared UI translation files; do not add them to this JSON.
@@ -277,16 +278,23 @@ Dialogue = what the learner hears and understands.
 EXERCISE RULES
 ==================================================
 
-${normalizedLevel === "a2" ? `- Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
+${normalizedLevel === "a2" ? `- Create 16-20 total tasks including the final dialogueCloze. Include 3-4 grammarNotes with examples matching exact task transcripts before any equals sign.
+- Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
 - Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas.
 - Use only fillBlank, multipleChoice, and the final dialogueCloze.
 - Give each dialogue line a practicePriority of "simple", "important", or "veryImportant"; this does not impose a task count.
 - Choose useful listening targets without requiring a Fill Blank for every dialogue line.
-- Order exercises by learning purpose; tasks may return to earlier dialogue lines.
+- Order tasks by dialogueLineId from beginning to end. For each line, place fillBlank before multipleChoice, followed by the final dialogueCloze.
 - Give every task a unique sequential numeric id, starting from 1.
 - Every linked task must include dialogueLineId referencing an existing dialogue line.
 - Every linked task must preserve its dialogue line's speaker, transcript, scene, and audioUrl exactly.
-- Do not create filler tasks just to increase task count.` : `- Practice the dialogue from beginning to end.
+- Do not create filler tasks just to increase task count.` : normalizedLevel === "a1" ? `- Keep the lesson concise: target ${structureRules.a1V3TaskCountRange.min}–${structureRules.a1V3TaskCountRange.max} total tasks, including the final Dialogue Cloze.
+- Create at most 1 standalone Fill Blank task per dialogue line, regardless of practicePriority; skip lines without a meaningful target rather than adding a trivial blank.
+- Add only 3–4 useful Multiple Choice tasks across the dialogue when they test distinct comprehension, grammar-in-context, or real-life usage.
+- Do not add filler tasks just to reach the target range; prefer the lower end when a question would be trivial or repetitive.
+- Use only fillBlank, multipleChoice, and one final dialogueCloze.
+- Give every task a unique sequential numeric id. Linked tasks need a valid dialogueLineId and must preserve the source line's speaker, transcript, scene, and audioUrl.
+- Keep practice tasks in dialogue order; place fillBlank before multipleChoice for each line, followed by the final full-dialogue cloze.` : `- Practice the dialogue from beginning to end.
 - Classify every dialogue line with practicePriority: "simple", "important", or "veryImportant".
 - Use "simple" for a supporting, reaction, or low-value transition line.
 - Use "important" for a useful reusable sentence or phrase worth practicing twice.
@@ -387,6 +395,8 @@ Final review:
 - Preserve every speaker exactly.
 - The completed cloze must reconstruct every original transcript exactly.
 - Replace useful words or phrases with blanks.
+- Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
+- Keep every proper name visible in its original position.
 - Use unique sequential blank IDs beginning with "1".
 - The final dialogueCloze does NOT require dialogueLineId at task level.
 - Do NOT add task-level speaker, transcript, scene, or audioUrl.

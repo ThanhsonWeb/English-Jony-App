@@ -115,10 +115,19 @@ export default function DialogueLessonPage() {
 								{getLocalizedDialogueValue(lesson, "title", locale)}
 							</h1>
 
-							<span className="rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-400">
-								{t.has(`level.${lesson.level}`) ? t(`level.${lesson.level}`) : lesson.level}
+							<span className="rounded-full bg-primary-soft px-3 py-1 text-xs font-semibold text-brand-text">
+								{["a1", "a2"].includes(lesson.level?.toLowerCase()) ? lesson.level.toUpperCase() : t.has(`level.${lesson.level}`) ? t(`level.${lesson.level}`) : lesson.level}
 							</span>
 						</div>
+						{["greetings-and-introductions", "greetings-and-introductions-a2"].includes(lessonId) && (
+							<nav aria-label="Chọn cấp độ hội thoại" className="mt-4 inline-flex w-fit items-center rounded-full border border-app bg-surface p-1 text-sm">
+								{[["greetings-and-introductions", "Cơ bản (A1)"], ["greetings-and-introductions-a2", "Mở rộng (A2)"]].map(([id, label]) => (
+									<Link key={id} href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`whitespace-nowrap rounded-full px-4 py-2 font-semibold transition ${lessonId === id ? "bg-primary text-white" : "text-secondary hover:bg-hover hover:text-main"}`}>
+										{label}
+									</Link>
+								))}
+							</nav>
+						)}
 
 						<p className="mt-3 max-w-xl leading-relaxed text-slate-400">
 							{getLocalizedDialogueValue(lesson, "description", locale)}

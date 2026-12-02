@@ -98,11 +98,9 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 			};
 		});
 
-	if (String(draft.metadata?.level || "").toLowerCase() === "a2") {
-		return tasks;
-	}
-
-	return tasks.sort((a, b) => {
+	const legacyTasks = String(draft.metadata?.level || "").toLowerCase() === "a2"
+		? tasks
+		: tasks.sort((a, b) => {
 			if (a.type === "dialogueCloze") {
 				return b.type === "dialogueCloze" ? 0 : 1;
 			}
@@ -111,6 +109,15 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 			return dialogueOrder.get(a.audioUrl) - dialogueOrder.get(b.audioUrl);
 		})
 		.map((task, index) => ({ ...task, id: String(index + 1) }));
+	const lineOrder = new Map(draft.dialogue.map((line, index) => [String(line.id), index]));
+	return legacyTasks.sort((a, b) => {
+		if (a.type === "dialogueCloze") return b.type === "dialogueCloze" ? 0 : 1;
+		if (b.type === "dialogueCloze") return -1;
+		const aOrder = lineOrder.get(String(a.dialogueLineId)) ?? dialogueOrder.get(a.audioUrl) ?? Infinity;
+		const bOrder = lineOrder.get(String(b.dialogueLineId)) ?? dialogueOrder.get(b.audioUrl) ?? Infinity;
+		if (aOrder !== bOrder) return aOrder - bOrder;
+		return (a.type === "fillBlank" ? 0 : 1) - (b.type === "fillBlank" ? 0 : 1);
+	}).map((task, index) => ({ ...task, id: String(index + 1) }));
 }
 
 export function buildGeneratedDialogue(draft, characterImages, media = {}) {

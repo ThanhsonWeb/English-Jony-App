@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions",
+  "dialogueId": "meeting-for-the-first-time",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-am": {
+      "word": "am",
+      "meaning": "",
+      "pos": []
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hello": {
+      "word": "hello",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "",
+      "pos": []
+    },
+    "word-english": {
+      "word": "english",
+      "meaning": "",
+      "pos": []
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-study": {
+      "word": "study",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "",
+      "pos": []
+    },
+    "word-canada": {
+      "word": "canada",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-goodbye": {
+      "word": "goodbye",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, I'm Emma. I am new here.",
+      "translation": "Chào bạn, mình là Emma. Mình mới đến đây.",
+      "tokens": [
+        "Hi",
+        "I'm",
+        "Emma",
+        "I",
+        "am",
+        "new",
+        "here"
+      ],
+      "words": [
+        "word-hi",
+        "word-i'm",
+        "word-emma",
+        "word-i",
+        "word-am",
+        "word-new",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Hello, Emma. I'm Ben.",
+      "translation": "Chào Emma. Mình là Ben.",
+      "tokens": [
+        "Hello",
+        "Emma",
+        "I'm",
+        "Ben"
+      ],
+      "words": [
+        "word-hello",
+        "word-emma",
+        "word-i'm",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "Ben"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma.",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "Emma"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-too",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Is this your first English class?",
+      "translation": "Đây có phải là lớp tiếng Anh đầu tiên của bạn không?",
+      "tokens": [
+        "Is",
+        "this",
+        "your",
+        "first",
+        "English",
+        "class"
+      ],
+      "words": [
+        "word-is",
+        "word-this",
+        "word-your",
+        "word-first",
+        "word-english",
+        "word-class"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Yes, it is. I study English here.",
+      "translation": "Đúng vậy. Mình học tiếng Anh ở đây.",
+      "tokens": [
+        "Yes",
+        "it",
+        "is",
+        "I",
+        "study",
+        "English",
+        "here"
+      ],
+      "words": [
+        "word-yes",
+        "word-it",
+        "word-is",
+        "word-i",
+        "word-study",
+        "word-english",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Where are you from, Emma?",
+      "translation": "Bạn đến từ đâu, Emma?",
+      "tokens": [
+        "Where",
+        "are",
+        "you",
+        "from",
+        "Emma"
+      ],
+      "words": [
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-from",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "I'm from Da Nang. Where are you from?",
+      "translation": "Mình đến từ Đà Nẵng. Còn bạn đến từ đâu?",
+      "tokens": [
+        "I'm",
+        "from",
+        "Da",
+        "Nang",
+        "Where",
+        "are",
+        "you",
+        "from"
+      ],
+      "words": [
+        "word-i'm",
+        "word-from",
+        "word-da",
+        "word-nang",
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-from"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "I am from Canada. I like this class.",
+      "translation": "Mình đến từ Canada. Mình thích lớp học này.",
+      "tokens": [
+        "I",
+        "am",
+        "from",
+        "Canada",
+        "I",
+        "like",
+        "this",
+        "class"
+      ],
+      "words": [
+        "word-i",
+        "word-am",
+        "word-from",
+        "word-canada",
+        "word-i",
+        "word-like",
+        "word-this",
+        "word-class"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Thank you. See you in class.",
+      "translation": "Cảm ơn bạn. Hẹn gặp bạn trong lớp nhé.",
+      "tokens": [
+        "Thank",
+        "you",
+        "See",
+        "you",
+        "in",
+        "class"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-see",
+        "word-you",
+        "word-in",
+        "word-class"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Goodbye, Emma. Have a good day.",
+      "translation": "Tạm biệt, Emma. Chúc bạn một ngày tốt lành.",
+      "tokens": [
+        "Goodbye",
+        "Emma",
+        "Have",
+        "a",
+        "good",
+        "day"
+      ],
+      "words": [
+        "word-goodbye",
+        "word-emma",
+        "word-have",
+        "word-a",
+        "word-good",
+        "word-day"
+      ],
+      "phrases": []
+    }
+  }
+}

@@ -1,0 +1,927 @@
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions",
+    "dialogueId": "asking-names-and-countries",
+    "contextualGlossaryVersion": 1,
+    "title": "Hỏi tên và quê quán",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Chào hỏi & Giới thiệu bản thân",
+        "en": "Greetings and Introductions"
+      },
+      "courseDescription": {
+        "vi": "Luyện cách chào hỏi, giới thiệu tên và quê quán, hỏi về công việc và nói lời tạm biệt trong các cuộc gặp thường ngày.",
+        "en": "Practice greeting people, introducing yourself, asking simple questions, and saying goodbye."
+      },
+      "title": {
+        "vi": "Hỏi tên và quê quán",
+        "en": "Asking Names and Countries"
+      },
+      "description": {
+        "vi": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên, nhắc đến quê quán và nói về Canada.",
+        "en": "Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada."
+      }
+    },
+    "level": "a1",
+    "a1ContentRulesVersion": 3,
+    "teachesContractions": [],
+    "situation": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên, nhắc đến quê quán và nói về Canada.",
+    "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp"
+  },
+  "dialogue": [
+    {
+      "speaker": "Emma",
+      "text": "It is nice to see you again, Ben.",
+      "translation": "Rất vui được gặp lại bạn, Ben.",
+      "practicePriority": "important",
+      "id": 1,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-01.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Yes. We are both at the event.",
+      "translation": "Ừ. Cả hai chúng ta đều ở sự kiện này.",
+      "practicePriority": "simple",
+      "id": 2,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-01.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Do you remember how to spell my name?",
+      "translation": "Bạn còn nhớ đánh vần tên mình thế nào không?",
+      "practicePriority": "important",
+      "id": 3,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-02.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "E-M-M-A. How do you spell Ben?",
+      "translation": "E-M-M-A. Tên Ben đánh vần thế nào?",
+      "practicePriority": "veryImportant",
+      "id": 4,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-02.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "B-E-N. You are from Canada, right?",
+      "translation": "B-E-N. Bạn đến từ Canada, đúng không?",
+      "practicePriority": "important",
+      "id": 5,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-03.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Yes, I am. You are from Da Nang.",
+      "translation": "Đúng vậy. Bạn đến từ Đà Nẵng.",
+      "practicePriority": "important",
+      "id": 6,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-03.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Yes. I live here now. I am from Da Nang.",
+      "translation": "Ừ. Bây giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
+      "practicePriority": "important",
+      "id": 7,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-04.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "I live in Toronto. Do you like Canada?",
+      "translation": "Mình sống ở Toronto. Bạn có thích Canada không?",
+      "practicePriority": "important",
+      "id": 8,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Yes, I do. I want to visit one day.",
+      "translation": "Có chứ. Một ngày nào đó mình muốn đến thăm.",
+      "practicePriority": "simple",
+      "id": 9,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-05.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "I can show you some nice places.",
+      "translation": "Mình có thể chỉ cho bạn vài nơi đẹp.",
+      "practicePriority": "simple",
+      "id": 10,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-05.mp3"
+    },
+    {
+      "speaker": "Emma",
+      "text": "Thanks. I want to learn about Canada.",
+      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Canada.",
+      "practicePriority": "simple",
+      "id": 11,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-06.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Great. I can tell you more about Canada.",
+      "translation": "Hay quá. Mình có thể kể thêm cho bạn về Canada.",
+      "practicePriority": "simple",
+      "id": 12,
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "spell",
+      "pronunciation": "/spel/",
+      "meaning": "đánh vần",
+      "example": "How do you spell Ben?"
+    },
+    {
+      "word": "event",
+      "pronunciation": "/ɪˈvent/",
+      "meaning": "sự kiện",
+      "example": "We are both at the event."
+    },
+    {
+      "word": "from",
+      "pronunciation": "/frʌm/",
+      "meaning": "đến từ",
+      "example": "You are from Da Nang."
+    },
+    {
+      "word": "live",
+      "pronunciation": "/lɪv/",
+      "meaning": "sống",
+      "example": "I live here now."
+    },
+    {
+      "word": "visit",
+      "pronunciation": "/ˈvɪzɪt/",
+      "meaning": "đến thăm",
+      "example": "I want to visit one day."
+    },
+    {
+      "word": "show",
+      "pronunciation": "/ʃoʊ/",
+      "meaning": "chỉ, cho xem",
+      "example": "I can show you some nice places."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "dialogueLineId": 1,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "It is nice to see you ",
+        ", Ben."
+      ],
+      "answers": [
+        "again"
+      ],
+      "speaker": "Emma",
+      "transcript": "It is nice to see you again, Ben.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "dialogueLineId": 2,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Yes. We are both at the ",
+        "."
+      ],
+      "answers": [
+        "event"
+      ],
+      "speaker": "Ben",
+      "transcript": "Yes. We are both at the event.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "dialogueLineId": 3,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Do you ",
+        " how to spell my name?"
+      ],
+      "answers": [
+        "remember"
+      ],
+      "speaker": "Emma",
+      "transcript": "Do you remember how to spell my name?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "dialogueLineId": 4,
+      "type": "multipleChoice",
+      "question": "Ben hỏi Emma điều gì?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben hỏi Emma điều gì?",
+          "en": "What does Ben ask Emma?"
+        },
+        "options": [
+          {
+            "vi": "Cách đánh vần tên cô ấy.",
+            "en": "How to spell her name."
+          },
+          {
+            "vi": "Nơi cô ấy làm việc.",
+            "en": "Where she works."
+          },
+          {
+            "vi": "Món ăn cô ấy thích.",
+            "en": "What food she likes."
+          },
+          {
+            "vi": "Thời điểm cô ấy đến lớp.",
+            "en": "When she comes to class."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Ben muốn biết cách đánh vần tên Emma.",
+            "en": "Ben wants to know how to spell Emma's name."
+          },
+          {
+            "vi": "Câu hỏi nói về tên, không phải nơi làm việc.",
+            "en": "The question is about her name, not her workplace."
+          },
+          {
+            "vi": "Họ không nói về món ăn ở đây.",
+            "en": "They do not discuss food here."
+          },
+          {
+            "vi": "Ben hỏi cách đánh vần, không hỏi lịch đến lớp.",
+            "en": "Ben asks about spelling, not her class schedule."
+          }
+        ]
+      },
+      "mcCategory": "usage",
+      "mcTarget": "How do you spell",
+      "options": [
+        "Cách đánh vần tên cô ấy.",
+        "Nơi cô ấy làm việc.",
+        "Món ăn cô ấy thích.",
+        "Thời điểm cô ấy đến lớp."
+      ],
+      "answer": "Cách đánh vần tên cô ấy.",
+      "speaker": "Ben",
+      "transcript": "E-M-M-A. How do you spell Ben?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-02.mp3",
+      "optionFeedback": [
+        "Ben muốn biết cách đánh vần tên Emma.",
+        "Câu hỏi nói về tên, không phải nơi làm việc.",
+        "Họ không nói về món ăn ở đây.",
+        "Ben hỏi cách đánh vần, không hỏi lịch đến lớp."
+      ]
+    },
+    {
+      "id": 5,
+      "dialogueLineId": 5,
+      "type": "multipleChoice",
+      "question": "Emma đang xác nhận điều gì về Ben?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Emma đang xác nhận điều gì về Ben?",
+          "en": "What is Emma checking about Ben?"
+        },
+        "options": [
+          {
+            "vi": "Ben sống ở Đà Nẵng.",
+            "en": "Ben lives in Da Nang."
+          },
+          {
+            "vi": "Ben đến từ Canada.",
+            "en": "Ben is from Canada."
+          },
+          {
+            "vi": "Ben làm giáo viên.",
+            "en": "Ben is a teacher."
+          },
+          {
+            "vi": "Ben đang học tiếng Anh.",
+            "en": "Ben is studying English."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đà Nẵng là quê của Emma, không phải nơi Ben sống.",
+            "en": "Da Nang is Emma's hometown, not where Ben lives."
+          },
+          {
+            "vi": "Emma xác nhận xem Ben có đến từ Canada không.",
+            "en": "Emma checks whether Ben is from Canada."
+          },
+          {
+            "vi": "Họ chưa nói về công việc trong đoạn này.",
+            "en": "They do not discuss jobs in this exchange."
+          },
+          {
+            "vi": "Ben nói về quê quán, không nói mình đang học.",
+            "en": "Ben is talking about where he is from, not studying."
+          }
+        ]
+      },
+      "mcCategory": "comprehension",
+      "mcTarget": "You are from Canada",
+      "options": [
+        "Ben sống ở Đà Nẵng.",
+        "Ben đến từ Canada.",
+        "Ben làm giáo viên.",
+        "Ben đang học tiếng Anh."
+      ],
+      "answer": "Ben đến từ Canada.",
+      "speaker": "Emma",
+      "transcript": "B-E-N. You are from Canada, right?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-03.mp3",
+      "optionFeedback": [
+        "Đà Nẵng là quê của Emma, không phải nơi Ben sống.",
+        "Emma xác nhận xem Ben có đến từ Canada không.",
+        "Họ chưa nói về công việc trong đoạn này.",
+        "Ben nói về quê quán, không nói mình đang học."
+      ]
+    },
+    {
+      "id": 6,
+      "dialogueLineId": 6,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Yes, I am. You are ",
+        " Da Nang."
+      ],
+      "answers": [
+        "from"
+      ],
+      "speaker": "Ben",
+      "transcript": "Yes, I am. You are from Da Nang.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "dialogueLineId": 7,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Yes. I ",
+        " here now. I am from Da Nang."
+      ],
+      "answers": [
+        "live"
+      ],
+      "speaker": "Emma",
+      "transcript": "Yes. I live here now. I am from Da Nang.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "dialogueLineId": 8,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "I live in Toronto. Do you ",
+        " Canada?"
+      ],
+      "answers": [
+        "like"
+      ],
+      "speaker": "Ben",
+      "transcript": "I live in Toronto. Do you like Canada?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "dialogueLineId": 8,
+      "type": "multipleChoice",
+      "question": "Ben nói anh ấy sống ở đâu?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben nói anh ấy sống ở đâu?",
+          "en": "Where does Ben say he lives?"
+        },
+        "options": [
+          {
+            "vi": "Đà Nẵng.",
+            "en": "Da Nang."
+          },
+          {
+            "vi": "Canada, nhưng không nói thành phố.",
+            "en": "Canada, but no city."
+          },
+          {
+            "vi": "Toronto.",
+            "en": "Toronto."
+          },
+          {
+            "vi": "Anh ấy chưa nói.",
+            "en": "He does not say."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đà Nẵng là quê của Emma.",
+            "en": "Da Nang is Emma's hometown."
+          },
+          {
+            "vi": "Ben nêu tên thành phố Toronto.",
+            "en": "Ben gives the city name Toronto."
+          },
+          {
+            "vi": "Ben nói rõ mình sống ở Toronto.",
+            "en": "Ben clearly says he lives in Toronto."
+          },
+          {
+            "vi": "Ben nói “I live in Toronto.”",
+            "en": "Ben says, “I live in Toronto.”"
+          }
+        ]
+      },
+      "mcCategory": "comprehension",
+      "mcTarget": "I live in Toronto",
+      "options": [
+        "Đà Nẵng.",
+        "Canada, nhưng không nói thành phố.",
+        "Toronto.",
+        "Anh ấy chưa nói."
+      ],
+      "answer": "Toronto.",
+      "speaker": "Ben",
+      "transcript": "I live in Toronto. Do you like Canada?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3",
+      "optionFeedback": [
+        "Đà Nẵng là quê của Emma.",
+        "Ben nêu tên thành phố Toronto.",
+        "Ben nói rõ mình sống ở Toronto.",
+        "Ben nói “I live in Toronto.”"
+      ]
+    },
+    {
+      "id": 10,
+      "dialogueLineId": 9,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Yes, I do. I want to ",
+        " one day."
+      ],
+      "answers": [
+        "visit"
+      ],
+      "speaker": "Emma",
+      "transcript": "Yes, I do. I want to visit one day.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "dialogueLineId": 10,
+      "type": "multipleChoice",
+      "question": "Ben có thể làm gì cho Emma?",
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben có thể làm gì cho Emma?",
+          "en": "What can Ben do for Emma?"
+        },
+        "options": [
+          {
+            "vi": "Dạy Emma đánh vần.",
+            "en": "Teach Emma to spell."
+          },
+          {
+            "vi": "Đưa Emma đến Đà Nẵng.",
+            "en": "Take Emma to Da Nang."
+          },
+          {
+            "vi": "Giúp Emma tìm việc.",
+            "en": "Help Emma find a job."
+          },
+          {
+            "vi": "Chỉ cho Emma vài nơi đẹp.",
+            "en": "Show Emma some nice places."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Họ đánh vần tên, nhưng Ben không đề nghị dạy đánh vần.",
+            "en": "They spell their names, but Ben does not offer a spelling lesson."
+          },
+          {
+            "vi": "Ben không nói sẽ đưa Emma đến Đà Nẵng.",
+            "en": "Ben does not say he will take Emma to Da Nang."
+          },
+          {
+            "vi": "Công việc chưa được nhắc đến trong cuộc trò chuyện.",
+            "en": "Jobs are not mentioned in this conversation."
+          },
+          {
+            "vi": "Ben nói anh có thể chỉ Emma vài nơi đẹp.",
+            "en": "Ben says he can show Emma some nice places."
+          }
+        ]
+      },
+      "mcCategory": "grammar",
+      "mcTarget": "I can show you",
+      "options": [
+        "Dạy Emma đánh vần.",
+        "Đưa Emma đến Đà Nẵng.",
+        "Giúp Emma tìm việc.",
+        "Chỉ cho Emma vài nơi đẹp."
+      ],
+      "answer": "Chỉ cho Emma vài nơi đẹp.",
+      "speaker": "Ben",
+      "transcript": "I can show you some nice places.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-05.mp3",
+      "optionFeedback": [
+        "Họ đánh vần tên, nhưng Ben không đề nghị dạy đánh vần.",
+        "Ben không nói sẽ đưa Emma đến Đà Nẵng.",
+        "Công việc chưa được nhắc đến trong cuộc trò chuyện.",
+        "Ben nói anh có thể chỉ Emma vài nơi đẹp."
+      ]
+    },
+    {
+      "id": 12,
+      "dialogueLineId": 11,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Thanks. I want to ",
+        " about Canada."
+      ],
+      "answers": [
+        "learn"
+      ],
+      "speaker": "Emma",
+      "transcript": "Thanks. I want to learn about Canada.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-06.mp3"
+    },
+    {
+      "id": 13,
+      "dialogueLineId": 12,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Great. I can ",
+        " you more about Canada."
+      ],
+      "answers": [
+        "tell"
+      ],
+      "speaker": "Ben",
+      "transcript": "Great. I can tell you more about Canada.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-06.mp3"
+    },
+    {
+      "id": 14,
+      "type": "dialogueCloze",
+      "localized": {
+        "title": {
+          "vi": "Ôn lại hội thoại",
+          "en": "Review the dialogue"
+        },
+        "instruction": {
+          "vi": "Điền các từ còn thiếu để hoàn thành hội thoại.",
+          "en": "Fill in the missing words to complete the dialogue."
+        }
+      },
+      "lines": [
+        {
+          "dialogueLineId": 1,
+          "speaker": "Emma",
+          "parts": [
+            "It is nice to see you ",
+            {
+              "id": "1",
+              "blank": "again"
+            },
+            ", Ben."
+          ]
+        },
+        {
+          "dialogueLineId": 2,
+          "speaker": "Ben",
+          "parts": [
+            "Yes. We are both at the ",
+            {
+              "id": "2",
+              "blank": "event"
+            },
+            "."
+          ]
+        },
+        {
+          "dialogueLineId": 3,
+          "speaker": "Emma",
+          "parts": [
+            "Do you ",
+            {
+              "id": "3",
+              "blank": "remember"
+            },
+            " how to spell my name?"
+          ]
+        },
+        {
+          "dialogueLineId": 4,
+          "speaker": "Ben",
+          "parts": [
+            "E-M-M-A. How do you ",
+            {
+              "id": "4",
+              "blank": "spell"
+            },
+            " Ben?"
+          ]
+        },
+        {
+          "dialogueLineId": 5,
+          "speaker": "Emma",
+          "parts": [
+            "B-E-N. You are from Canada, ",
+            {
+              "id": "5",
+              "blank": "right"
+            },
+            "?"
+          ]
+        },
+        {
+          "dialogueLineId": 6,
+          "speaker": "Ben",
+          "parts": [
+            "Yes, I am. You are ",
+            {
+              "id": "6",
+              "blank": "from"
+            },
+            " Da Nang."
+          ]
+        },
+        {
+          "dialogueLineId": 7,
+          "speaker": "Emma",
+          "parts": [
+            "Yes. I ",
+            {
+              "id": "7",
+              "blank": "live"
+            },
+            " here now. I am from Da Nang."
+          ]
+        },
+        {
+          "dialogueLineId": 8,
+          "speaker": "Ben",
+          "parts": [
+            "I ",
+            {
+              "id": "8",
+              "blank": "live"
+            },
+            " in Toronto. Do you like Canada?"
+          ]
+        },
+        {
+          "dialogueLineId": 9,
+          "speaker": "Emma",
+          "parts": [
+            "Yes, I do. I want to ",
+            {
+              "id": "9",
+              "blank": "visit"
+            },
+            " one day."
+          ]
+        },
+        {
+          "dialogueLineId": 10,
+          "speaker": "Ben",
+          "parts": [
+            "I can ",
+            {
+              "id": "10",
+              "blank": "show"
+            },
+            " you some nice places."
+          ]
+        },
+        {
+          "dialogueLineId": 11,
+          "speaker": "Emma",
+          "parts": [
+            "Thanks. I want to ",
+            {
+              "id": "11",
+              "blank": "learn"
+            },
+            " about Canada."
+          ]
+        },
+        {
+          "dialogueLineId": 12,
+          "speaker": "Ben",
+          "parts": [
+            "Great. I can ",
+            {
+              "id": "12",
+              "blank": "tell"
+            },
+            " you more about Canada."
+          ]
+        }
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Do you remember...?: Hỏi xem ai đó có nhớ không.",
+      "explanation": "Dùng “Do you remember...?” để hỏi người khác có nhớ một điều không.",
+      "example": "Do you remember how to spell my name?",
+      "translation": "Dùng “Do you remember...?” để hỏi người khác có nhớ một điều không.",
+      "localized": {
+        "title": {
+          "vi": "Do you remember...?: Hỏi xem ai đó có nhớ không.",
+          "en": "Do you remember...?: Asking what someone remembers"
+        },
+        "explanation": {
+          "vi": "Dùng “Do you remember...?” để hỏi người khác có nhớ một điều không.",
+          "en": "Use ?Do you remember...?? to ask if someone remembers something."
+        }
+      }
+    },
+    {
+      "title": "I live... / I am from...: Nơi sống và quê quán",
+      "explanation": "Dùng “I live...” để nói nơi đang sống và “I am from...” để nói quê quán.",
+      "example": "Yes. I live here now. I am from Da Nang.",
+      "translation": "Dùng “I live...” để nói nơi đang sống và “I am from...” để nói quê quán.",
+      "localized": {
+        "title": {
+          "vi": "I live... / I am from...: Nơi sống và quê quán",
+          "en": "I live... / I am from...: Home and hometown"
+        },
+        "explanation": {
+          "vi": "Dùng “I live...” để nói nơi đang sống và “I am from...” để nói quê quán.",
+          "en": "Use ?I live...? for your home and ?I am from...? for your hometown."
+        }
+      }
+    },
+    {
+      "title": "Can + động từ: Nói về khả năng",
+      "explanation": "Dùng “can + động từ nguyên mẫu” để nói điều mình có thể làm.",
+      "example": "I can show you some nice places.",
+      "translation": "Dùng “can + động từ nguyên mẫu” để nói điều mình có thể làm.",
+      "localized": {
+        "title": {
+          "vi": "Can + động từ: Nói về khả năng",
+          "en": "Can + verb: Talking about ability"
+        },
+        "explanation": {
+          "vi": "Dùng “can + động từ nguyên mẫu” để nói điều mình có thể làm.",
+          "en": "Use ?can + base verb? to say what someone is able to do."
+        }
+      }
+    }
+  ]
+}

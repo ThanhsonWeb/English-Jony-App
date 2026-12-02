@@ -28,6 +28,7 @@ import { useRouter } from "@/i18n/navigation";
 const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
+	"greetings-and-introductions": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
 	"office-introduction":
 		"/dialogue/office-introduction/thumbnails/office-introduction.webp",
 	"weekend-camping": "/dialogue/weekend-camping/thumbnails/weekend-camping.webp",
@@ -113,7 +114,14 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		levelOptions.map((option) => [option.value, option.label]),
 	);
 	const getLocalizedCourseValue = (course, field) => getLocalizedDialogueValue(course, field, locale);
-	const courses = useMemo(() => Object.values(lessonData), []);
+	const allCourses = useMemo(() => Object.values(lessonData), []);
+	const courses = useMemo(() => {
+		const a1 = allCourses.find((course) => course.id === "greetings-and-introductions");
+		if (!a1 || !allCourses.some((course) => course.id === "greetings-and-introductions-a2")) return allCourses;
+		return allCourses
+			.filter((course) => course.id !== "greetings-and-introductions-a2")
+			.map((course) => course.id === a1.id ? { ...course, catalogueLevelLabel: "A1–A2", catalogueSearchLevels: ["a1", "a2"] } : course);
+	}, [allCourses]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const {
@@ -121,7 +129,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		loading: progressLoading,
 		error: progressError,
 		refresh: refreshProgress,
-	} = useCatalogueProgressResource(userId, courses, !authLoading);
+	} = useCatalogueProgressResource(userId, allCourses, !authLoading);
 	const progressByLesson = useMemo(() => progressSnapshot || {}, [progressSnapshot]);
 	const isProgressLoading = authLoading || Boolean(userId && progressLoading);
 	const hasConfirmedProgress = !isProgressLoading && (!userId || progressSnapshot !== undefined);
@@ -210,7 +218,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 
 	const courseStats = useMemo(() => {
 		return Object.fromEntries(
-			courses.map((course) => {
+			allCourses.map((course) => {
 				const savedProgress = progressByLesson[course.id] || [];
 				const progressByDialogue = new Map(
 					savedProgress.map((item) => [
@@ -257,7 +265,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				];
 			}),
 		);
-	}, [courses, progressByLesson]);
+	}, [allCourses, progressByLesson]);
 
 	const normalizedSearch = search.trim().toLocaleLowerCase(locale);
 	const courseMatchesSearch = (course) => {
@@ -270,6 +278,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 			getLocalizedCourseValue(course, "description"),
 			normalizedLevel,
 			getCefrLevelLabel(normalizedLevel),
+			...(course.catalogueSearchLevels || []),
+			course.catalogueLevelLabel,
 			levelFilter,
 			levelLabels[levelFilter],
 		].some((value) =>
@@ -279,8 +289,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const courseMatchesLevel = (course) => {
 		if (selectedLevel === "all") return true;
 
-		return courseLevelsByFilter[selectedLevel].includes(
-			course.level?.toLowerCase(),
+		return (course.catalogueSearchLevels || [course.level?.toLowerCase()]).some((level) =>
+			courseLevelsByFilter[selectedLevel].includes(level),
 		);
 	};
 	const courseMatchesCategory = (course) =>
@@ -532,7 +542,11 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="inline-flex items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
 									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
 									{(category ? items.slice(0, 3) : items).map((course) => {
-										const stats = courseStats[course.id];
+										const primaryStats = courseStats[course.id];
+										const secondary = course.catalogueLevelLabel ? lessonData["greetings-and-introductions-a2"] : null;
+										const secondaryStats = secondary && courseStats[secondary.id];
+										const stats = secondaryStats ? { ...primaryStats, isCompleted: primaryStats.isCompleted || secondaryStats.isCompleted, isStarted: primaryStats.isStarted || secondaryStats.isStarted } : primaryStats;
+										const targetId = secondaryStats?.isStarted && (!primaryStats.isStarted || secondaryStats.latestUpdatedAt > primaryStats.latestUpdatedAt) ? secondary.id : course.id;
 										const statusLabel = !hasConfirmedProgress
 											? null
 											: stats.isCompleted
@@ -549,7 +563,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 										return (
 											<Link
 												key={course.id}
-												href={`/dialogue/${course.id}`}
+												href={`/dialogue/${targetId}`}
 															className="group flex h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none"
 											>
 												{/* Thumbnail */}
@@ -578,7 +592,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 															{getLocalizedCourseValue(course, "title")}
 														</h3>
 																								<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">
-															{getCefrLevelLabel(course.level)}
+										{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
 														</span>
 													</div>
 																				<p className="mb-3 line-clamp-1 text-sm leading-5 text-slate-400">
@@ -586,7 +600,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 																				</p>
 
 															<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-slate-500">
-																<span>{t("dialogues", { count: course.dialogues.length })}</span>
+																	<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })}</span>
 																				<span className="inline-flex items-center gap-1 font-medium text-emerald-400">{t("exploreAction")} <ArrowRight size={14} className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" /></span>
 															</div>
 

@@ -2,10 +2,15 @@ export const structureRules = Object.freeze({
 	usefulWords: { min: 4, max: 10 },
 
 	a1MaxWordsPerLine: 10,
+	a2MaxWordsPerLine: 15,
+	a2TaskCountRange: { min: 16, max: 20 },
 	a1PreferredMaxWordsPerLine: 8,
 	a1FillBlankRange: { min: 1, max: 2 },
+	a1V3FillBlankRange: { min: 1, max: 1 },
 	a1FillBlankMaxAnswerWords: 2,
 	a1V3FillBlankMaxAnswerWords: 1,
+	a1V3FillBlankTasksPerLine: { min: 0, max: 1 },
+	a1V3TaskCountRange: { min: 14, max: 16 },
 	fillBlankRange: { min: 1, max: 3 },
 	a1McComprehensionShare: { min: 0.5, max: 0.6 },
 	a1AllowedContractions: [
@@ -35,6 +40,8 @@ export const levelRules = Object.freeze({
 		"Avoid dialogue that depends on invisible physical actions when the characters are static.",
 	],
 	a2: [
+		"Aim for 8-12 words per dialogue line; never exceed 15. Basic because, so, when, but, and and clauses are allowed.",
+		"Use A1 grammar plus Past Simple, will, comparatives and superlatives, should, have to, and could. Avoid third conditionals and complex passives.",
 		"Use common everyday vocabulary and slightly more varied sentences.",
 		"Use simple connectors such as because, but, and so when natural.",
 		"Use basic past and future forms when natural.",

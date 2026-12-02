@@ -6,6 +6,10 @@ import {
 	getPublicAssetPath,
 } from "./lib/dialogue-content-paths.mjs";
 
+delete process.env.HTTP_PROXY;
+delete process.env.HTTPS_PROXY;
+delete process.env.ALL_PROXY;
+
 const ELEVENLABS_BASE_URL = "https://api.elevenlabs.io/v1/text-to-speech";
 const OUTPUT_FORMAT = "mp3_44100_128";
 const MODEL_ID = "eleven_multilingual_v2";
@@ -208,7 +212,7 @@ async function fileExists(filePath) {
 
 async function generateAudio(item, apiKey) {
 	const url = `${ELEVENLABS_BASE_URL}/${encodeURIComponent(item.voiceId)}?output_format=${OUTPUT_FORMAT}`;
-	const response = await fetch(url, {
+	const request = {
 		method: "POST",
 		headers: {
 			Accept: "audio/mpeg",
@@ -222,7 +226,17 @@ async function generateAudio(item, apiKey) {
 				speed: 0.75,
 			},
 		}),
-	});
+	};
+	let response;
+	for (let attempt = 1; attempt <= 3; attempt += 1) {
+		try {
+			response = await fetch(url, request);
+			break;
+		} catch (error) {
+			if (attempt === 3) throw error;
+			await new Promise((resolve) => setTimeout(resolve, attempt * 1000));
+		}
+	}
 
 	if (!response.ok) {
 		let detail = {};

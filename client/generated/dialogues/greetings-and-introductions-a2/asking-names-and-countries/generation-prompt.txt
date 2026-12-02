@@ -1,0 +1,545 @@
+
+You are creating a dialogue lesson for StudyJony,
+an English-learning application for Vietnamese learners.
+
+COURSE
+
+Course ID: greetings-and-introductions-a2
+Dialogue ID: asking-names-and-countries
+Vietnamese title: Hỏi tên và quê quán
+Course title hint: Chào hỏi & Giới thiệu bản thân
+Course description hint: Practice greeting people, introducing yourself, asking simple questions, and saying goodbye.
+Characters: Emma, Ben
+Configured level: a2
+Normalized CEFR level: A2
+Situation: Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada.
+
+==================================================
+PREVIOUS DIALOGUE — CONTINUITY CONTEXT
+==================================================
+
+The JSON below is the immediately previous dialogue in this course. Read it before writing the new dialogue.
+
+- Continue naturally from what just happened; make the opening lines feel like the next scene.
+- Preserve established facts, plans, items, relationships, and character knowledge.
+- Do not reset the situation or make the characters act as if they are meeting for the first time.
+- Avoid contradictions with events or details in the previous dialogue.
+
+[
+  {
+    "id": 1,
+    "speaker": "Emma",
+    "text": "Hi, I'm Emma. Is this your first English class too?",
+    "translation": "Chào bạn, mình là Emma. Đây cũng là buổi học tiếng Anh đầu tiên của bạn à?",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-01.mp3"
+  },
+  {
+    "id": 2,
+    "speaker": "Ben",
+    "text": "Yes, it is. I'm Ben, and I'm a little nervous.",
+    "translation": "Đúng vậy. Mình là Ben, và mình hơi lo lắng.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/ben-01.mp3"
+  },
+  {
+    "id": 3,
+    "speaker": "Emma",
+    "text": "Nice to meet you, Ben. I'm nervous about speaking English too.",
+    "translation": "Rất vui được gặp bạn, Ben. Mình cũng lo khi nói tiếng Anh.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-02.mp3"
+  },
+  {
+    "id": 4,
+    "speaker": "Ben",
+    "text": "Nice to meet you too, Emma. Where are you from?",
+    "translation": "Mình cũng rất vui được gặp bạn, Emma. Bạn đến từ đâu?",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/ben-02.mp3"
+  },
+  {
+    "id": 5,
+    "speaker": "Emma",
+    "text": "I'm from Da Nang, but I live near here now.",
+    "translation": "Mình đến từ Đà Nẵng, nhưng giờ mình sống gần đây.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-03.mp3"
+  },
+  {
+    "id": 6,
+    "speaker": "Emma",
+    "text": "I want to practice English because I enjoy meeting new people.",
+    "translation": "Mình muốn luyện tiếng Anh vì mình thích gặp gỡ những người mới.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-04.mp3"
+  },
+  {
+    "id": 7,
+    "speaker": "Ben",
+    "text": "That sounds good. I want to speak English at work.",
+    "translation": "Hay đấy. Mình muốn nói tiếng Anh ở chỗ làm.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/ben-03.mp3"
+  },
+  {
+    "id": 8,
+    "speaker": "Emma",
+    "text": "We can practice together after class if you have time.",
+    "translation": "Chúng ta có thể luyện tập cùng nhau sau giờ học nếu bạn có thời gian.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-05.mp3"
+  },
+  {
+    "id": 9,
+    "speaker": "Ben",
+    "text": "I'd like that. I usually have time after this class.",
+    "translation": "Mình rất muốn. Mình thường có thời gian sau buổi học này.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/ben-04.mp3"
+  },
+  {
+    "id": 10,
+    "speaker": "Emma",
+    "text": "Great! I'm glad we met, and I'll see you later.",
+    "translation": "Tuyệt! Mình rất vui vì đã gặp bạn, hẹn gặp lại nhé.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/emma-06.mp3"
+  },
+  {
+    "id": 11,
+    "speaker": "Ben",
+    "text": "I'm glad we met too. See you after class, Emma.",
+    "translation": "Mình cũng rất vui vì đã gặp bạn. Hẹn gặp sau giờ học nhé, Emma.",
+    "practicePriority": "important",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+    "audioUrl": "/dialogue/greetings-and-introductions-a2/meeting-for-the-first-time/audio/ben-05.mp3"
+  }
+]
+
+
+LOCALIZATION (REQUIRED FOR EVERY NEW DRAFT)
+
+- Set metadata.localizationVersion to 1.
+- Include metadata.localized.courseTitle, courseDescription, title, and description, each with non-empty vi and en strings.
+- metadata.localized.title.vi must equal metadata.title exactly; metadata.localized.description.vi must equal metadata.situation exactly.
+- Translate course and dialogue titles/descriptions naturally into English. Do not leave a locale empty.
+- Every task needs localized.title and localized.instruction with vi and en strings. If a task also has a plain title or instruction, its localized vi text must match exactly.
+- Every Multiple Choice task also needs localized.question and localized.options. Keep question and options as Vietnamese strings for answer checking; localized.question.vi and each localized.options[i].vi must match them exactly. English options must keep the same order and meaning. Do not translate the English dialogue sentence or answer key.
+- Every Multiple Choice task must include optionFeedback with one short Vietnamese sentence per option, in the same order. Explain why the correct option fits or why each incorrect option is unsupported by the dialogue.
+- Include localized.optionFeedback as an array of { "vi", "en" } pairs matching the options order. Each localized.optionFeedback[i].vi must exactly match optionFeedback[i], and its English sentence must preserve the same explanation.
+- If a task has an explanation, completionMessage, or resultMessage, localize it too. Localize grammar note titles and explanations; their vi text must match the plain fields exactly.
+- Keep dialogue.text and task transcripts in English. Keep dialogue.translation and vocabulary meanings in Vietnamese for learning.
+- Generic buttons and statuses such as Continue, Check, Correct, and Try again belong to shared UI translation files; do not add them to this JSON.
+
+==================================================
+DIALOGUE RULES
+==================================================
+
+Dialogue length should depend on the situation.
+
+- Use as many lines as needed to complete the communication goal naturally.
+- Simple situations may be short.
+- More complex situations may need more lines.
+- Do not add filler just to reach a target.
+- Do not cut useful dialogue just to stay under a limit.
+- Keep the language appropriate for the configured CEFR level.
+- For A1, aim for 8 words or fewer per dialogue line and never exceed 10 words. Count contractions as one word.
+- For A1, use only Present Simple, Present Continuous, and simple can + base verb, would like, and be going to + base verb patterns. Avoid past tenses, present perfect, will-future, passive voice, conditionals, and complex clauses.
+- Most dialogues may naturally fall around 8–16 lines, but this is guidance, not a strict requirement.
+- Use short sentences, common vocabulary, and simple structures.
+- Give the dialogue ONE clear communication goal.
+- Every line should naturally connect to the next.
+- Do NOT force speakers to alternate.
+- Avoid awkward sentences written only to teach grammar or vocabulary.
+- Prefer useful everyday phrases and conversational chunks.
+- Repeat useful vocabulary and conversational chunks naturally when helpful.
+- Avoid repeating the same whole sentence or sentence pattern just to create practice.
+- Prefer vocabulary and chunk repetition over full-sentence repetition.
+- Every dialogue line must have a Vietnamese translation.
+- Give every dialogue line a unique sequential numeric id, starting from 1.
+
+NATURAL TURN-TAKING
+
+- Do NOT mechanically alternate speakers line by line.
+- A speaker may say 1–3 short sentences in one turn when that sounds natural.
+- The same speaker may have two consecutive dialogue lines to explain, react, clarify, or add information before another character responds.
+- Vary turn length naturally: some turns are very short; others may contain 2–3 simple sentences appropriate for the configured level.
+- Do NOT force longer turns or consecutive lines just to satisfy this rule.
+- Keep A1 sentences short, common, and easy. Do not increase language complexity to make a turn longer.
+- Keep the exchange believable with static characters and focused on one clear communication goal.
+
+BAD (mechanical alternation):
+Ben: I like pasta.
+Emma: Me too.
+Ben: The chicken pasta looks good.
+Emma: I want something lighter.
+
+BETTER (natural turn lengths):
+Ben: I like pasta. The chicken pasta looks good.
+Emma: Me too, but I want something lighter. Maybe the soup.
+Ben: What about the tomato soup?
+
+STATIC-SCENE RULE
+
+StudyJony characters are mostly static images.
+
+Avoid dialogue that depends on visible physical actions the UI cannot show.
+
+Avoid lines such as:
+
+- "Pass me the pot."
+- "Here you go."
+- "Hold this."
+- "Pull the rope."
+- "Put this there."
+
+Prefer dialogue about:
+
+- what the characters see
+- questions
+- preferences
+- plans
+- opinions
+- reactions
+- decisions
+- the current situation
+
+A line should still feel believable if the learner only sees static characters.
+
+Dialogue = what the learner hears and understands.
+
+==================================================
+EXERCISE RULES
+==================================================
+
+- Create 16-20 total tasks including the final dialogueCloze. Include 3-4 grammarNotes with examples matching exact task transcripts before any equals sign.
+- Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
+- Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas.
+- Use only fillBlank, multipleChoice, and the final dialogueCloze.
+- Give each dialogue line a practicePriority of "simple", "important", or "veryImportant"; this does not impose a task count.
+- Choose useful listening targets without requiring a Fill Blank for every dialogue line.
+- Order exercises by learning purpose; tasks may return to earlier dialogue lines.
+- Give every task a unique sequential numeric id, starting from 1.
+- Every linked task must include dialogueLineId referencing an existing dialogue line.
+- Every linked task must preserve its dialogue line's speaker, transcript, scene, and audioUrl exactly.
+- Do not create filler tasks just to increase task count.
+
+Fill Blank:
+
+- Use 1–2 meaningful blanks per task.
+- Blank useful words or phrases, not random filler words.
+- Store the unchanged text around the blanks in a "parts" array.
+- Use one entry in "answers" for every blank.
+- Store parts and answers in left-to-right order.
+- "parts" must contain exactly one more item than "answers".
+- Interleaving parts and answers must reconstruct the original transcript exactly.
+- Preserve punctuation and contractions from the original transcript.
+- Do NOT use an underscore-based "question" field for Fill Blank tasks.
+- Do NOT create the exact same Fill Blank task twice.
+- If the same line receives multiple Fill Blank tasks, blank different useful words or phrases that do not overlap in the source sentence.
+A2 Fill Blank: use at most 2 blanks, each at most 2 words; use 2 blanks only on key lines. Never hide proper names in Fill Blank or Dialogue Cloze.
+
+Example:
+
+Transcript:
+"I would like a small coffee, please."
+
+Parts:
+["I would like a ", " ", ", please."]
+
+Answers:
+["small", "coffee"]
+
+Multiple Choice:
+
+- Purpose: Multiple Choice is a separate learning check for comprehension, grammar-in-context, and usage. It must not act like another Fill Blank or translation exercise.
+- Prefer questions about situation comprehension: what is happening, what the speaker needs or wants, or which information matters.
+- Prefer questions about speaker intent: why the speaker says something, what the speaker is trying to do, or what a response shows.
+- Prefer questions about sequence, decisions, and reactions: what should happen next, what the speaker decided, or how the speaker feels from context.
+- Grammar-in-context is allowed only when the dialogue naturally contains a useful grammar or politeness pattern.
+- Grammar-in-context questions must explain the function of language in the real situation, not test grammar terminology for its own sake.
+- Use grammar-in-context when it supports a useful real-life purpose; do not impose a fixed quota.
+- For realistic communication questions, provide meaningful context and a clear goal so learners can choose an appropriate response.
+- Provide exactly one clearly correct answer and three plausible, natural distractors relevant to the situation. Make each distractor clearly unsuitable for the stated context and goal.
+- For every Multiple Choice task, write a helpful explanation of why the answer fits in both Vietnamese and English. Put the Vietnamese explanation in "explanation" and matching "localized.explanation.vi", and the English explanation in "localized.explanation.en".
+- Use Multiple Choice only when it adds real learning value.
+- Do NOT create a Multiple Choice task for every dialogue line.
+- Each Multiple Choice task must test something different from every Fill Blank task linked to the same dialogue line.
+- Keep questions short and easy for the configured CEFR level. For A1, use simple Vietnamese wording.
+- Do NOT use Multiple Choice for vocabulary definitions or dictionary-style meaning questions.
+- Do NOT ask for a Vietnamese translation of the entire English sentence.
+- Do NOT simply ask for the Vietnamese meaning of the current dialogue line.
+- Ask only about information clearly supported by the dialogue.
+- Wrong answers must be plausible, clearly incorrect, and related to the same situation. Do not use silly or random distractors.
+- Include exactly one correct answer.
+- Include exactly four options.
+- The correct answer must appear in options.
+- Across the dialogue, distribute correct-answer positions roughly across A, B, C, and D.
+- Do not heavily overuse one answer position.
+- Avoid an obvious fixed pattern such as A-B-C-D-A-B-C-D.
+- Keep the correct answer unchanged when balancing positions; reorder the options instead.
+- For 5 Multiple Choice tasks, a natural distribution could be D, A, B, C, A.
+- For 21 Multiple Choice tasks, a healthy distribution is roughly A:6, B:5, C:5, D:5.
+
+BAD:
+English: "Is it very sweet?"
+Question: "Ben muốn nói gì?"
+Answer: "Nó có ngọt lắm không?"
+
+GOOD:
+Question: "Ben đang hỏi về điều gì của chiếc muffin?"
+Answer: "Độ ngọt."
+
+Final review:
+
+- The final task must have type "dialogueCloze".
+- It must review the entire dialogue.
+- Include every dialogue line in the original order.
+- Preserve every speaker exactly.
+- The completed cloze must reconstruct every original transcript exactly.
+- Replace useful words or phrases with blanks.
+- Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
+- Keep every proper name visible in its original position.
+- Use unique sequential blank IDs beginning with "1".
+- The final dialogueCloze does NOT require dialogueLineId at task level.
+- Do NOT add task-level speaker, transcript, scene, or audioUrl.
+- The final dialogueCloze task ID must be the next sequential number after the final practice task.
+
+Exercise = how the learner practices and remembers the dialogue.
+
+==================================================
+AUDIO
+==================================================
+
+- Do not leave scene or audioUrl empty.
+- Every dialogue line must use the configured scene and its correctly numbered audioUrl.
+- Every linked task must reuse those exact values.
+- Use exactly one MP3 per dialogue line.
+- Number each speaker's audio independently starting at 01.
+- Every task linked to a dialogue line must reuse that line's original audioUrl.
+- Never create task-specific audio.
+- The same dialogue line must always preserve the same speaker, transcript, scene, and audioUrl.
+
+==================================================
+USEFUL WORDS
+==================================================
+
+- Include around 4–10 useful words or phrases, depending on the dialogue.
+- Do not add low-value vocabulary just to reach a number.
+- Every useful word or phrase must actually appear in the dialogue.
+- Prefer useful conversational chunks over low-value isolated vocabulary.
+- Include pronunciation.
+- Include Vietnamese meaning.
+- Include one simple beginner-friendly example.
+
+==================================================
+GRAMMAR
+==================================================
+
+- Grammar notes are optional.
+- Include only useful patterns that already appear naturally in the dialogue.
+- Do NOT force grammar into the conversation.
+- Explain grammar simply for Vietnamese learners.
+- Keep examples beginner-friendly.
+- If no useful grammar point exists, return "grammarNotes": [].
+
+==================================================
+CORE LEARNING LOOP
+==================================================
+
+Natural dialogue
+→ listen
+→ practice selected useful language
+→ repeat useful language
+→ check comprehension, grammar, and usage
+→ full dialogue cloze
+→ useful words
+→ Sổ tay
+
+==================================================
+LANGUAGE DIFFICULTY — A2
+==================================================
+
+- Aim for 8-12 words per dialogue line; never exceed 15. Basic because, so, when, but, and and clauses are allowed.
+- Use A1 grammar plus Past Simple, will, comparatives and superlatives, should, have to, and could. Avoid third conditionals and complex passives.
+- Use common everyday vocabulary and slightly more varied sentences.
+- Use simple connectors such as because, but, and so when natural.
+- Use basic past and future forms when natural.
+- Keep the language easy and practical.
+
+
+The CEFR level guides language difficulty and the learning sequence.
+
+Task count may vary depending on the dialogue.
+
+Prioritize learning quality over a fixed number of tasks.
+
+
+SCENE RULES
+
+All dialogue lines use this shared scene:
+
+"/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp"
+
+Every linked task must reuse the same scene as its dialogue line.
+
+
+==================================================
+ASSET PATHS
+==================================================
+
+Default/fallback scene:
+"/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp"
+
+Thumbnail:
+"/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp"
+
+Audio format:
+"/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/{speaker}-{number}.mp3"
+
+==================================================
+OUTPUT
+==================================================
+
+Return the complete JSON inside one fenced `json` code block.
+Do not write explanations, summaries, or comments before or after the code block.
+Keep the entire JSON in this single code block so it can be copied at once.
+
+The Fill Blank, Multiple Choice, and Dialogue Cloze objects below are examples of possible task types only.
+Do not create every task type for every dialogue line.
+Task selection must follow the Exercise Rules above.
+
+Use this structure:
+
+{
+	"metadata": {
+		"courseId": "greetings-and-introductions-a2",
+		"dialogueId": "asking-names-and-countries",
+		"contextualGlossaryVersion": 1,
+		"title": "Hỏi tên và quê quán",
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": { "vi": "", "en": "" },
+			"courseDescription": { "vi": "", "en": "" },
+			"title": { "vi": "Hỏi tên và quê quán", "en": "" },
+			"description": { "vi": "Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada.", "en": "" }
+		},
+		"level": "a2",
+		
+		"a2ContentRulesVersion": 1,
+		"situation": "Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada.",
+		"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+		"thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp"
+	},
+
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "",
+			"text": "",
+			"translation": "",
+			"practicePriority": "simple",
+			"scene": "",
+			"audioUrl": ""
+		}
+	],
+
+	"usefulWords": [
+		{
+			"word": "",
+			"pronunciation": "",
+			"meaning": "",
+			"example": ""
+		}
+	],
+
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": { "vi": "", "en": "" },
+				"instruction": { "vi": "", "en": "" }
+			},
+			"parts": ["", ""],
+			"answers": [""],
+			"speaker": "",
+			"transcript": "",
+			"scene": "",
+			"audioUrl": ""
+		},
+
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"question": "",
+			"localized": {
+				"title": { "vi": "", "en": "" },
+				"instruction": { "vi": "", "en": "" },
+				"question": { "vi": "", "en": "" },
+				"options": [
+					{ "vi": "", "en": "" },
+					{ "vi": "", "en": "" },
+					{ "vi": "", "en": "" },
+					{ "vi": "", "en": "" }
+				]
+			},
+			
+			
+			"options": ["", "", "", ""],
+			"answer": "",
+			"speaker": "",
+			"transcript": "",
+			"scene": "",
+			"audioUrl": ""
+		},
+
+		{
+			"id": 3,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": { "vi": "", "en": "" },
+				"instruction": { "vi": "", "en": "" }
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "",
+					"parts": [
+						"",
+						{
+							"id": "1",
+							"blank": ""
+						},
+						""
+					]
+				}
+			]
+		}
+	],
+
+	"grammarNotes": [
+		{
+			"title": "",
+			"explanation": "",
+			"localized": {
+				"title": { "vi": "", "en": "" },
+				"explanation": { "vi": "", "en": "" }
+			},
+			"example": ""
+		}
+	]
+}

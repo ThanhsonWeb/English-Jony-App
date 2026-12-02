@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions",
+  "dialogueId": "saying-goodbye",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Học viên lớp tiếng Anh, bạn của Ben."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Học viên lớp tiếng Anh, bạn của Emma."
+    }
+  },
+  "entries": {
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "lớp học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là, thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "kết thúc",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "dấu hiệu động từ nguyên mẫu",
+      "pos": [
+        "part"
+      ],
+      "note": "Ở đây, to đứng trước động từ nguyên mẫu."
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui, dễ chịu",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-study": {
+      "word": "study",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng, đúng vậy",
+      "pos": [
+        "int"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp, nhìn thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "tới, sau",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "là, đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-coming": {
+      "word": "coming",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-monday": {
+      "word": "monday",
+      "meaning": "thứ Hai",
+      "pos": [
+        "name"
+      ]
+    },
+    "word-am": {
+      "word": "am",
+      "meaning": "là, đang",
+      "pos": [
+        "v",
+        "aux"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "định (trong cấu trúc dự định)",
+      "pos": [
+        "aux"
+      ],
+      "note": "Trong cấu trúc be going to + động từ, going to diễn tả dự định."
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-early": {
+      "word": "early",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-save": {
+      "word": "save",
+      "meaning": "giữ, dành",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "mạo từ không xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-seat": {
+      "word": "seat",
+      "meaning": "chỗ ngồi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có, chúc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt, vui vẻ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-weekend": {
+      "word": "weekend",
+      "meaning": "cuối tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng vậy",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-safe": {
+      "word": "safe",
+      "meaning": "an toàn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-trip": {
+      "word": "trip",
+      "meaning": "chuyến đi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-home": {
+      "word": "home",
+      "meaning": "nhà",
+      "pos": [
+        "n",
+        "adv"
+      ]
+    },
+    "word-goodbye": {
+      "word": "goodbye",
+      "meaning": "tạm biệt",
+      "pos": [
+        "int"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "giữ, chăm sóc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-care": {
+      "word": "care",
+      "meaning": "sự chăm sóc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-happy": {
+      "word": "happy",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-1-the-class-is-over": {
+      "word": "the class is over",
+      "meaning": "lớp học kết thúc",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-3-need-to-go-now": {
+      "word": "need to go now",
+      "meaning": "cần đi ngay",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-5-see-you-next-week": {
+      "word": "see you next week",
+      "meaning": "hẹn gặp bạn tuần sau",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-7-going-to-come-early": {
+      "word": "going to come early",
+      "meaning": "định đến sớm",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-10-safe-trip-home": {
+      "word": "safe trip home",
+      "meaning": "về nhà an toàn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-12-take-care": {
+      "word": "take care",
+      "meaning": "bảo trọng",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "The class is over. Thank you, Ben.",
+      "translation": "Lớp học kết thúc rồi. Cảm ơn Ben nhé.",
+      "tokens": [
+        "The",
+        "class",
+        "is",
+        "over",
+        "Thank",
+        "you",
+        "Ben"
+      ],
+      "words": [
+        "word-the",
+        "word-class",
+        "word-is",
+        "word-over",
+        "word-thank",
+        "word-you",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "The class is over",
+          "entry": "phrase-1-the-class-is-over"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Thank you, Emma. I like this class.",
+      "translation": "Cảm ơn Emma. Mình thích lớp học này.",
+      "tokens": [
+        "Thank",
+        "you",
+        "Emma",
+        "I",
+        "like",
+        "this",
+        "class"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-emma",
+        "word-i",
+        "word-like",
+        "word-this",
+        "word-class"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "I need to go now.",
+      "translation": "Bây giờ mình cần đi rồi.",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "go",
+        "now"
+      ],
+      "words": [
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-go",
+        "word-now"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "need to go now",
+          "entry": "phrase-3-need-to-go-now"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "It is nice to study with you.",
+      "translation": "Học cùng bạn thật vui.",
+      "tokens": [
+        "It",
+        "is",
+        "nice",
+        "to",
+        "study",
+        "with",
+        "you"
+      ],
+      "words": [
+        "word-it",
+        "word-is",
+        "word-nice",
+        "word-to",
+        "word-study",
+        "word-with",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, it is. See you next week.",
+      "translation": "Ừ, đúng vậy. Hẹn gặp bạn tuần sau.",
+      "tokens": [
+        "Yes",
+        "it",
+        "is",
+        "See",
+        "you",
+        "next",
+        "week"
+      ],
+      "words": [
+        "word-yes",
+        "word-it",
+        "word-is",
+        "word-see",
+        "word-you",
+        "word-next",
+        "word-week"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 6,
+          "text": "See you next week",
+          "entry": "phrase-5-see-you-next-week"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Are you coming to class on Monday?",
+      "translation": "Thứ Hai bạn có đến lớp không?",
+      "tokens": [
+        "Are",
+        "you",
+        "coming",
+        "to",
+        "class",
+        "on",
+        "Monday"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-coming",
+        "word-to",
+        "word-class",
+        "word-on",
+        "word-monday"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Yes. I am going to come early.",
+      "translation": "Có. Mình định đến sớm.",
+      "tokens": [
+        "Yes",
+        "I",
+        "am",
+        "going",
+        "to",
+        "come",
+        "early"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-am",
+        "word-going",
+        "word-to",
+        "word-come",
+        "word-early"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 6,
+          "text": "going to come early",
+          "entry": "phrase-7-going-to-come-early"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Great. I can save you a seat.",
+      "translation": "Tuyệt. Mình có thể giữ chỗ cho bạn.",
+      "tokens": [
+        "Great",
+        "I",
+        "can",
+        "save",
+        "you",
+        "a",
+        "seat"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-can",
+        "word-save",
+        "word-you",
+        "word-a",
+        "word-seat"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Thank you. Have a good weekend, Ben.",
+      "translation": "Cảm ơn nhé. Chúc Ben cuối tuần vui vẻ.",
+      "tokens": [
+        "Thank",
+        "you",
+        "Have",
+        "a",
+        "good",
+        "weekend",
+        "Ben"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-have",
+        "word-a",
+        "word-good",
+        "word-weekend",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "You too, Emma. Have a safe trip home.",
+      "translation": "Emma cũng vậy nhé. Chúc bạn về nhà an toàn.",
+      "tokens": [
+        "You",
+        "too",
+        "Emma",
+        "Have",
+        "a",
+        "safe",
+        "trip",
+        "home"
+      ],
+      "words": [
+        "word-you",
+        "word-too",
+        "word-emma",
+        "word-have",
+        "word-a",
+        "word-safe",
+        "word-trip",
+        "word-home"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "safe trip home",
+          "entry": "phrase-10-safe-trip-home"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Goodbye, Ben. See you next week.",
+      "translation": "Tạm biệt Ben. Hẹn gặp bạn tuần sau.",
+      "tokens": [
+        "Goodbye",
+        "Ben",
+        "See",
+        "you",
+        "next",
+        "week"
+      ],
+      "words": [
+        "word-goodbye",
+        "word-ben",
+        "word-see",
+        "word-you",
+        "word-next",
+        "word-week"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Goodbye, Emma. Take care.",
+      "translation": "Tạm biệt Emma. Bảo trọng nhé.",
+      "tokens": [
+        "Goodbye",
+        "Emma",
+        "Take",
+        "care"
+      ],
+      "words": [
+        "word-goodbye",
+        "word-emma",
+        "word-take",
+        "word-care"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "Take care",
+          "entry": "phrase-12-take-care"
+        }
+      ]
+    },
+    "13": {
+      "speaker": "Emma",
+      "text": "I am happy to see you again.",
+      "translation": "Mình rất vui được gặp lại bạn.",
+      "tokens": [
+        "I",
+        "am",
+        "happy",
+        "to",
+        "see",
+        "you",
+        "again"
+      ],
+      "words": [
+        "word-i",
+        "word-am",
+        "word-happy",
+        "word-to",
+        "word-see",
+        "word-you",
+        "word-again"
+      ],
+      "phrases": []
+    }
+  }
+}
