@@ -146,9 +146,9 @@
 		color-mix(in srgb, var(--sj-shadow-color) 25%, transparent);
 	text-align: left;
 	color: var(--sj-text);
-	transition: transform 200ms, border-color 200ms, box-shadow 200ms;
+	transition: transform 100ms ease-out, border-color 100ms ease-out, box-shadow 100ms ease-out;
 }
-.stat:hover { transform: translateY(-2px); border-color: #475569; }
+.stat:hover { transform: translateY(-2px); }
 .stat:active { transform: scale(.98); }
 .stat[aria-pressed="true"] { border-color: var(--stat-accent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--stat-accent) 35%, transparent), 0 5px 18px color-mix(in srgb, var(--stat-accent) 10%, transparent); }
 .stat:has([data-tone="learning"]) { --stat-accent: #8b5cf6; }
@@ -156,6 +156,16 @@
 :global(html:is([data-theme="light"], [data-theme="cream"])) .stat:hover { background: #ecfdf5; border-color: #34d399; box-shadow: 0 4px 12px rgb(0 0 0 / 10%); }
 :global(html:is([data-theme="light"], [data-theme="cream"])) .stat:has([data-tone="learning"]):hover { background: #faf5ff; border-color: #c084fc; }
 :global(html:is([data-theme="light"], [data-theme="cream"])) .stat:has([data-tone="dueToday"]):hover { background: #fffbeb; border-color: #fbbf24; }
+@media (min-width: 768px) and (hover: hover) {
+	.stat:hover,
+	.stat[aria-pressed="true"]:hover,
+	:global(html:is([data-theme="light"], [data-theme="cream"])) .stat:hover,
+	:global(html:is([data-theme="light"], [data-theme="cream"])) .stat:has([data-tone="learning"]):hover,
+	:global(html:is([data-theme="light"], [data-theme="cream"])) .stat:has([data-tone="dueToday"]):hover {
+		border-color: var(--stat-accent);
+		box-shadow: 0 0 0 1px color-mix(in srgb, var(--stat-accent) 70%, transparent), 0 5px 14px color-mix(in srgb, var(--stat-accent) 18%, transparent);
+	}
+}
 :global(html:is([data-theme="light"], [data-theme="cream"])) .stat .statLabel { color: #57534e; }
 :global(html:is([data-theme="light"], [data-theme="cream"])) .stat strong { color: #1c1917; }
 .stat > :not(.statWave) { position: relative; z-index: 1; }
@@ -1174,7 +1184,9 @@
 
 @media (prefers-reduced-motion: reduce) {
 	.primary,
-	.secondary {
+	.secondary,
+	.stat {
 		transition: none;
 	}
+	.stat:hover { transform: none; }
 }

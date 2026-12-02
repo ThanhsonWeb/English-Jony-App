@@ -3,11 +3,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useLeaderboardResource } from "@/app/_lib/useStudyResources";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
-import { ChartNoAxesColumnIncreasing, Check, Crown, Flame, Target, X } from "lucide-react";
+import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
 import RankGuestView from "./RankGuestView";
 
@@ -24,76 +25,12 @@ function RankAvatar({ user, large = false }) {
 	);
 }
 
-function MountainDecoration() {
-	return (
-		<svg className={styles.mountains} viewBox="0 0 420 130" fill="none" aria-hidden="true">
-			<circle cx="325" cy="28" r="15" className={styles.moon} />
-			<path d="m60 130 81-80 44 45 64-78 75 90 36-46 60 69Z" fill="currentColor" opacity=".4" />
-			<path d="m106 130 90-71 35 32 49-54 78 93Z" fill="currentColor" opacity=".55" />
-			<path d="m198 80 51-63-15 54 15-16 24 50M258 65l22-28-8 43 12-9 11 18" stroke="currentColor" strokeWidth="1.5" />
-			{[287, 309, 335, 354, 377, 401].map((x, i) => <path key={x} d={`M${x} ${83 + i % 3 * 8}l-12 24h6l-12 18h36l-12-18h6Z`} fill="currentColor" />)}
-			<path d="M166 24h3m-1.5-1.5v3M214 9h3m-1.5-1.5v3M376 21h3m-1.5-1.5v3" stroke="currentColor" />
-		</svg>
-	);
-}
-
-function Laurels() {
-	return (
-		<svg className={styles.laurels} viewBox="0 0 360 180" fill="none" aria-hidden="true">
-			{[false, true].map((right) => <g key={String(right)} transform={right ? "translate(360 0) scale(-1 1)" : undefined}>
-				<path d="M75 161C31 129 24 83 42 33" stroke="currentColor" strokeWidth="1.4" />
-				{[0, 1, 2, 3, 4].map(i => <g key={i} transform={`translate(${33 + i * i * 1.6} ${40 + i * 23}) rotate(${-25 + i * 12})`}>
-					<path d="M0 16C-18 9-19-5-16-15 0-8 2 3 0 16ZM2 20C4 1 14-7 22-9 23 5 14 16 2 20Z" fill="currentColor" />
-				</g>)}
-			</g>)}
-		</svg>
-	);
-}
-
-function RankSummaryCard({ icon: Icon, label, value, children, tone }) {
-	return (
-		<section className={styles.summaryCard} data-tone={tone} aria-label={label}>
-			<div className={styles.summaryMain}>
-				<span className={styles.summaryIcon}><Icon size={32} strokeWidth={1.8} aria-hidden="true" /></span>
-				<div className={styles.summaryText}><h2>{label}</h2><p className={styles.summaryValue}>{value}</p></div>
-			</div>
-			<div className={styles.summaryFooter}>{children}</div>
-		</section>
-	);
-}
-
-function StreakCard({ t, user }) {
-	const weekdays = t.raw("weekdays");
-	return (
-		<section className={`${styles.summaryCard} ${styles.streakCard}`} aria-label={t("streakTitle")}>
-			<div className={styles.summaryMain}>
-				<span className={styles.streakIcon}><Flame size={43} strokeWidth={1.6} aria-hidden="true" /></span>
-				<div className={styles.summaryText}>
-					<h2>{t("streakTitle")}</h2>
-					<p className={styles.summaryValue}>{user ? t("days", { count: user.streakDays }) : "—"}</p>
-					<p className={styles.streakHelp}>{user ? t("studyWeek") : t("unavailable")}</p>
-				</div>
-			</div>
-			<ul className={styles.weekdays} aria-label={t("studyWeek")}>
-				{weekdays.map((day, index) => (
-					<li key={day} aria-label={`${day}: ${t(user ? (user.completedWeekdays[index] ? "completed" : "notCompleted") : "unavailable")}`}>
-						<span className={user?.completedWeekdays[index] ? styles.dayComplete : styles.dayPending}>
-							{user?.completedWeekdays[index] ? <Check size={16} strokeWidth={3} aria-hidden="true" /> : <span aria-hidden="true">—</span>}
-						</span>
-						<span>{day}</span>
-					</li>
-				))}
-			</ul>
-		</section>
-	);
-}
-
 function RankTopCard({ user, t, format, onOpenProfile }) {
 	const metal = user.rank === 1 ? "gold" : user.rank === 2 ? "silver" : "bronze";
+	const [medalError, setMedalError] = useState(false);
 	return (
 		<article className={`${styles.topCard} ${user.rank === 1 ? styles.winner : ""}`} data-medal={metal} aria-label={t("rankedUser", { rank: user.rank, name: user.name })}>
-			<Laurels />
-			<span className={styles.medal} aria-hidden="true"><span>{user.rank}</span></span>
+			<span className={styles.compactMedal} aria-hidden="true">{medalError ? <Medal size={24} /> : <Image src={`/icons/rank/medal-${user.rank}.webp`} width={28} height={28} alt="" unoptimized onError={() => setMedalError(true)} />}</span>
 			{user.isCurrentUser ? <><RankAvatar user={user} large /><h3>{user.name}</h3></> :
 				<button type="button" className={styles.topProfileTrigger}
 					aria-label={t("viewProfile", { name: user.name })}
@@ -104,7 +41,6 @@ function RankTopCard({ user, t, format, onOpenProfile }) {
 				<strong>{format(user.periodXp)} KN</strong>
 				<span className={styles.rowLevel}>Lv. {user.level}</span>
 			</div>
-			<span className={styles.podiumBase} aria-hidden="true" />
 		</article>
 	);
 }
@@ -112,7 +48,7 @@ function RankTopCard({ user, t, format, onOpenProfile }) {
 function LeaderboardRow({ user, t, format, onOpenProfile }) {
 	return (
 		<tr className={`${styles.leaderboardRow} ${user.isCurrentUser ? styles.currentUser : ""}`} aria-current={user.isCurrentUser ? "true" : undefined}>
-			<td className={styles.rankNumber}>{user.rank ?? "—"}</td>
+			<td className={styles.rankNumber}>{user.rank == null ? "—" : `#${user.rank}`}</td>
 			<th scope="row"><div className={styles.rowUser}>
 				{user.isCurrentUser ? <><RankAvatar user={user} /><span className={styles.userName}>{user.name}</span></> :
 					<button type="button" className={styles.profileTrigger}
@@ -120,10 +56,9 @@ function LeaderboardRow({ user, t, format, onOpenProfile }) {
 						onClick={(event) => onOpenProfile(user, event)}>
 						<RankAvatar user={user} /><span className={styles.userName}>{user.name}</span>
 					</button>}
+				<span className={styles.rowLevel}>Lv. {user.level}</span>
 				{user.isCurrentUser && <span className={styles.youBadge}>{t("you")}</span>}
 			</div></th>
-			<td className={styles.rowLevel}>Lv. {user.level}</td>
-			<td className={styles.rowStreak}><span className={styles.streak}><Flame size={19} aria-hidden="true" />{t("days", { count: user.streakDays })}</span></td>
 			<td className={styles.rowKn}>{format(user.periodXp)} KN</td>
 		</tr>
 	);
@@ -131,8 +66,20 @@ function LeaderboardRow({ user, t, format, onOpenProfile }) {
 
 function RankProfilePopup({ selectedUser, onClose, t, format }) {
 	const closeRef = useRef(null);
+	const closeTimerRef = useRef(null);
+	const [closing, setClosing] = useState(false);
 	const [requestId, setRequestId] = useState(0);
 	const [request, setRequest] = useState({ status: "loading", profile: null });
+	const requestClose = useCallback(() => {
+		if (closeTimerRef.current) return;
+		if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+			onClose();
+			return;
+		}
+		setClosing(true);
+		closeTimerRef.current = window.setTimeout(onClose, 200);
+	}, [onClose]);
+	useEffect(() => () => window.clearTimeout(closeTimerRef.current), []);
 
 	useEffect(() => {
 		const controller = new AbortController();
@@ -158,27 +105,31 @@ function RankProfilePopup({ selectedUser, onClose, t, format }) {
 		document.body.style.overflow = "hidden";
 		closeRef.current?.focus();
 		function onKeyDown(event) {
-			if (event.key === "Escape") onClose();
+			if (event.key === "Escape") requestClose();
 		}
 		window.addEventListener("keydown", onKeyDown);
 		return () => {
 			document.body.style.overflow = oldOverflow;
 			window.removeEventListener("keydown", onKeyDown);
 		};
-	}, [onClose]);
+	}, [requestClose]);
 
 	const profile = request.profile;
 	return createPortal(
-		<div className={styles.profileBackdrop} onClick={(event) => {
-			if (event.target === event.currentTarget) onClose();
+		<div className={styles.profileBackdrop} data-closing={closing || undefined} onClick={(event) => {
+			if (event.target === event.currentTarget) requestClose();
 		}}>
 			<section role="dialog" aria-modal="true" aria-labelledby="rank-profile-title" className={styles.profileDialog}>
 				<button ref={closeRef} type="button" className={styles.profileClose}
-					aria-label={t("closeProfile")} onClick={onClose}><X size={20} /></button>
+					aria-label={t("closeProfile")} onClick={requestClose}><X size={20} /></button>
+				<div className={styles.profileBanner} aria-hidden="true" />
 				<p className={styles.profileEyebrow}>{t("profileTitle")}</p>
 				<div className={styles.profileIdentity}>
 					<RankAvatar user={profile || selectedUser} large />
-					<h2 id="rank-profile-title">{profile?.name || selectedUser.name}</h2>
+					<div className={styles.profileName}>
+						<h2 id="rank-profile-title">{profile?.name || selectedUser.name}</h2>
+						<span className={styles.profileLevel}>Lv. {profile?.level ?? selectedUser.level}</span>
+					</div>
 				</div>
 				{request.status === "loading" && <p className={styles.profileStatus} role="status">{t("profileLoading")}</p>}
 				{request.status === "error" && <div className={styles.profileStatus} role="alert">
@@ -186,10 +137,10 @@ function RankProfilePopup({ selectedUser, onClose, t, format }) {
 					<button type="button" onClick={() => { setRequest({ status: "loading", profile: null }); setRequestId((id) => id + 1); }}>{t("retry")}</button>
 				</div>}
 				{profile && <dl className={styles.profileStats}>
-					<div><dt>{t("level")}</dt><dd>Lv. {profile.level}</dd></div>
-					<div><dt>{t("currentRank")} · {t("allTime")}</dt><dd>{profile.rank === null ? t("unranked") : `#${profile.rank}`}</dd></div>
-					<div><dt>{t("totalKn")}</dt><dd>{format(profile.lifetimeXp)} KN</dd></div>
-					<div><dt>{t("streakTitle")}</dt><dd>{t("days", { count: profile.streakDays })}</dd></div>
+					<div className={styles.profileHighlight}><dt><Trophy size={15} aria-hidden="true" />{t("currentRank")} · {t("allTime")}</dt><dd>{profile.rank === null ? t("unranked") : `#${profile.rank}`}</dd></div>
+					<div className={styles.profileHighlight}><dt><Star size={15} aria-hidden="true" />{t("totalKn")}</dt><dd>{format(profile.lifetimeXp)} KN</dd></div>
+					<div><dt><Award size={15} aria-hidden="true" />{t("level")}</dt><dd>Lv. {profile.level}</dd></div>
+					<div><dt><Flame size={15} aria-hidden="true" />{t("streakTitle")}</dt><dd>{t("days", { count: profile.streakDays })}</dd></div>
 				</dl>}
 			</section>
 		</div>, document.body,
@@ -234,12 +185,11 @@ export default function RankDashboard() {
 	const pageHeader = (
 		<header className={styles.pageHeader}>
 			<div className={styles.heading}>
-				<h1><Crown size={38} strokeWidth={1.7} aria-hidden="true" />{t("title")}</h1>
-				<p>{t("subtitle")}</p>
+				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>
 			{signedInUser ? <div className={styles.periodSwitch} role="group" aria-label={t("periodLabel")}>
 				{["month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(15); }}>{t(value === "all" ? "allTimeShort" : "month")}</button>)}
-			</div> : <MountainDecoration />}
+			</div> : null}
 		</header>
 	);
 
@@ -253,21 +203,6 @@ export default function RankDashboard() {
 				) : !signedInUser ? (
 					<RankGuestView t={t} />
 				) : <>
-				<div className={styles.summaryGrid}>
-					<StreakCard t={t} user={currentUser} />
-					<RankSummaryCard icon={Crown} label={t("currentRank")} value={currentUser ? (currentUser.rank === null ? t("unranked") : `#${currentUser.rank}`) : "—"} tone="rank">
-						<p>{activePeriod}</p>
-					</RankSummaryCard>
-					<RankSummaryCard icon={ChartNoAxesColumnIncreasing} label={t("totalKn")} value={currentUser ? `${format(currentUser.lifetimeXp)} KN` : "—"} tone="kn" />
-					<RankSummaryCard icon={Target} label={t("level")} value={currentUser ? `Lv. ${currentUser.level}` : "—"} tone="level">
-						{currentUser ? <>
-							<progress className={styles.levelProgress} value={currentUser.progressPercent} max={100} aria-label={t("levelProgress")} />
-							<div className={styles.levelLabels}>
-								{currentUser.nextLevelTotalXp === null ? <span>{t("maxLevel")}</span> : <span>{format(currentUser.currentLevelXp)} / {format(currentUser.nextLevelXp)} KN</span>}
-							</div>
-						</> : <div className={styles.levelProgress} aria-hidden="true" />}
-					</RankSummaryCard>
-				</div>
 
 				<div aria-live="polite" aria-busy={loading}>
 					{loading && <p className={styles.statusMessage} role="status">{t("loading")}</p>}
@@ -276,6 +211,8 @@ export default function RankDashboard() {
 					{currentUser && <p className="sr-only">{t("results", { period: activePeriod, rank: currentUser.rank ?? t("unranked") })}</p>}
 				</div>
 
+				<div className={styles.raceLayout}>
+				<div className={styles.raceMain}>
 				<section aria-label={t("topThree")} className={styles.podium}>
 					{[leaderboard[1], leaderboard[0], leaderboard[2]].filter(Boolean).map(user => <RankTopCard key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}
 				</section>
@@ -283,7 +220,7 @@ export default function RankDashboard() {
 				<section aria-label={t("leaderboard")} className={styles.leaderboardPanel}>
 					<table className={styles.leaderboard}>
 						<caption className="sr-only">{t("leaderboard")} — {activePeriod}</caption>
-						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{t("level")}</th><th scope="col">{t("streak")}</th><th scope="col">{t(period === "all" ? "totalKn" : "monthKn")}</th></tr></thead>
+						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{t(period === "all" ? "totalKn" : "monthKn")}</th></tr></thead>
 						<tbody>{rows.map(user => <LeaderboardRow key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}</tbody>
 					</table>
 					{data && leaderboard.length < data.totalRanked && limit < 100 && (
@@ -292,6 +229,32 @@ export default function RankDashboard() {
 						</div>
 					)}
 				</section>
+				</div>
+				<aside className={styles.sideColumn}>
+				<section className={styles.sideCard} aria-labelledby="rank-study-title">
+					<h2 id="rank-study-title">{t("studyGoalTitle")}</h2>
+					<p className={styles.streakCount}><Flame size={22} aria-hidden="true" />{currentUser ? t("days", { count: currentUser.streakDays }) : "—"}</p>
+					<ul className={styles.studyDays} aria-label={t("studyWeek")}>
+						{t.raw("weekdays").map((day, index) => {
+							const completed = currentUser?.completedWeekdays?.[index];
+							return <li key={day} aria-label={`${day}: ${t(currentUser ? (completed ? "completed" : "notCompleted") : "unavailable")}`}>
+								<span className={completed ? styles.studyDayComplete : styles.studyDayPending}>{completed ? <Check size={15} strokeWidth={3} aria-hidden="true" /> : <span aria-hidden="true">—</span>}</span>
+								<span>{day}</span>
+							</li>;
+						})}
+					</ul>
+					<p className={styles.dailyXpUnavailable}>{t("dailyXpUnavailable")}</p>
+					<Link href="/dialogue" className={styles.studyAction}>{t("practiceForXp")} <span aria-hidden="true">→</span></Link>
+				</section>
+				<section className={styles.sideCard} aria-labelledby="rank-points-title">
+					<h2 id="rank-points-title">{t("pointsGuideTitle")}</h2>
+					<ul className={styles.pointsGuide}>
+						{[["pointsDialogue", 10], ["pointsQuiz", 5], ["pointsFlashcard", 2]].map(([key, points]) => <li key={key}><span>{t(key)}</span><strong className={styles.pointsBadge}>{t("pointsBadge", { points })}</strong></li>)}
+					</ul>
+					<p className={styles.pointsNote}>{t("pointsLimit")}</p>
+				</section>
+				</aside>
+                </div>
 				</>}
 			</div>
 			{signedInUser && selectedUser && <RankProfilePopup key={selectedUser.id} selectedUser={selectedUser}

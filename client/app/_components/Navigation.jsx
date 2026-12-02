@@ -103,7 +103,7 @@ function Navigation() {
 								<Link
 									href={href}
 									aria-current={isActive ? "page" : undefined}
-									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/10 font-semibold text-primary dark:bg-primary/15" : "font-medium text-secondary hover:bg-hover hover:text-main"}`}
+									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-all duration-200 ease-out active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-secondary hover:bg-slate-100/80 hover:text-main dark:hover:bg-white/5"}`}
 								>
 									<Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" />
 									<span>{t(key)}</span>
@@ -171,7 +171,7 @@ function Navigation() {
 										href={href}
 										onClick={closeDrawer}
 										aria-current={isActive ? "page" : undefined}
-										className={`group flex min-h-12 items-center ${image ? "gap-2.5" : "gap-3"} rounded-xl px-3.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${image ? `border-0 ${isActive ? "bg-primary/10 font-semibold text-primary dark:bg-primary/15" : "font-medium text-secondary hover:bg-hover hover:text-main"}` : `border font-medium ${isActive ? navItemActive : navItemInactive}`}`}
+										className={`group flex min-h-12 items-center ${image ? "gap-2.5" : "gap-3"} rounded-xl px-3.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${image ? `border-0 transition-all duration-200 active:scale-[0.98] motion-reduce:transition-none ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-secondary hover:bg-slate-100/80 hover:text-main dark:hover:bg-white/5"}` : `border font-medium transition-colors ${isActive ? navItemActive : navItemInactive}`}`}
 									>
 										{image ? <Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" /> : <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />}
 										<span>{t(key)}</span>
