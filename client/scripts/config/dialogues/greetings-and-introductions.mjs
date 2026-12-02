@@ -14,7 +14,7 @@ const greetingsAndIntroductions = {
 		{
 			dialogueId: "meeting-for-the-first-time",
 			title: "Gặp nhau lần đầu",
-			scene: "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg.webp",
+			scene: "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp",
 			situation:
@@ -23,7 +23,7 @@ const greetingsAndIntroductions = {
 		{
 			dialogueId: "asking-names-and-countries",
 			title: "Hỏi tên và quê quán",
-			scene: "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+			scene: "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp",
 			situation:
@@ -32,7 +32,7 @@ const greetingsAndIntroductions = {
 		{
 			dialogueId: "talking-about-your-job",
 			title: "Nói về công việc",
-			scene: "/dialogue/greetings-and-introductions/talking-about-your-job/bg.webp",
+			scene: "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/talking-about-your-job.webp",
 			situation:
@@ -41,7 +41,7 @@ const greetingsAndIntroductions = {
 		{
 			dialogueId: "saying-goodbye",
 			title: "Chào tạm biệt",
-			scene: "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+			scene: "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp",
 			situation:

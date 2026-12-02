@@ -40,21 +40,14 @@ export default function DialogueLessonPage() {
 	const progressRefreshFailed = Boolean(userId && progressError && progressSnapshot !== undefined);
 	const progress = { [lessonId]: Object.fromEntries(progressEntries.map(item => [item.dialogueId, item.completedTaskIds || []])) };
 
-	const totalTaskCount =
-		lesson?.dialogues.reduce(
-			(total, dialogue) => total + dialogue.tasks.length,
-			0,
-		) || 0;
-	const totalCompletedTaskCount =
-		lesson?.dialogues.reduce((total, dialogue) => {
+	const totalDialogueCount = lesson?.dialogues.length || 0;
+	const completedDialogueCount =
+		lesson?.dialogues.filter((dialogue) => {
 			const completedIds = new Set(progress[lessonId]?.[dialogue.id] || []);
-			return (
-				total +
-				dialogue.tasks.filter((task) => completedIds.has(task.id)).length
-			);
-		}, 0) || 0;
-	const progressPercent = totalTaskCount
-		? Math.round((totalCompletedTaskCount / totalTaskCount) * 100)
+			return dialogue.tasks.length > 0 && dialogue.tasks.every((task) => completedIds.has(task.id));
+		}).length || 0;
+	const progressPercent = totalDialogueCount
+		? Math.round((completedDialogueCount / totalDialogueCount) * 100)
 		: 0;
 
 	if (!lesson) {
@@ -141,7 +134,7 @@ export default function DialogueLessonPage() {
 
 							{hasConfirmedProgress && <span className="flex items-center gap-2">
 								<CheckCircle2 size={16} />
-								{t("tasksCompleted", { completed: totalCompletedTaskCount, total: totalTaskCount })}
+								{t("dialoguesCompleted", { completed: completedDialogueCount, total: totalDialogueCount })}
 							</span>}
 						</div>
 
