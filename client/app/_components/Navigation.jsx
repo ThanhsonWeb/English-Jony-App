@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
 import AuthButtons from "./AuthButtons";
 import Logo from "./Logo";
@@ -10,30 +11,25 @@ import { useTranslations } from "next-intl";
 import styles from "./Navigation.module.css";
 import {
 	BookOpen,
-	Headphones,
 	House,
-	Languages,
 	Menu,
-	Trophy,
 	X,
 } from "lucide-react";
 
 const desktopLinks = [
-	{ key: "dialogue", href: "/dialogue", icon: Headphones },
-	{ key: "wordlist", href: "/wordlist", icon: BookOpen },
-	{ key: "rank", href: "/rank", icon: Trophy },
+	{ key: "dialogue", href: "/dialogue", image: "/icons/nav/dialogue.webp" },
+	{ key: "wordlist", href: "/wordlist", image: "/icons/nav/notebook.webp" },
+	{ key: "rank", href: "/rank", image: "/icons/nav/leaderboard.webp" },
 ];
 
 const mobileLinks = [
 	{ key: "home", href: "/", icon: House },
-	{ key: "dialogue", href: "/dialogue", icon: Headphones },
+	{ key: "dialogue", href: "/dialogue", image: "/icons/nav/dialogue.webp" },
 	{ key: "stories", href: "/dialogue?category=story", icon: BookOpen },
-	{ key: "vocabulary", href: "/wordlist", icon: Languages },
-	{ key: "rank", href: "/rank", icon: Trophy },
+	{ key: "vocabulary", href: "/wordlist", image: "/icons/nav/notebook.webp" },
+	{ key: "rank", href: "/rank", image: "/icons/nav/leaderboard.webp" },
 ];
 
-const navItemBase =
-	"inline-flex items-center whitespace-nowrap border font-medium transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40";
 const navItemActive =
 	"border-primary/25 bg-primary-soft text-brand-text shadow-sm shadow-primary/10 ring-1 ring-primary/10";
 const navItemInactive =
@@ -100,16 +96,16 @@ function Navigation() {
 		<div className="relative">
 			<nav aria-label={t("desktopLabel")} className="hidden lg:block">
 				<ul className={styles.desktopTray}>
-					{desktopLinks.map(({ key, href, icon: Icon }) => {
+					{desktopLinks.map(({ key, href, image }) => {
 						const isActive = activePathname === href || activePathname.startsWith(`${href}/`);
 						return (
 							<li key={key}>
 								<Link
 									href={href}
 									aria-current={isActive ? "page" : undefined}
-									className={`${navItemBase} ${styles.desktopLink} group h-10 gap-2 rounded-full px-3 text-base xl:px-4 ${isActive ? styles.desktopActive : styles.desktopInactive}`}
+									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-colors duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/10 font-semibold text-primary dark:bg-primary/15" : "font-medium text-secondary hover:bg-hover hover:text-main"}`}
 								>
-									<Icon className="h-[18px] w-[18px] shrink-0 transition-transform duration-200 group-hover:scale-110 motion-reduce:transition-none" aria-hidden="true" />
+									<Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" />
 									<span>{t(key)}</span>
 								</Link>
 							</li>
@@ -163,7 +159,7 @@ function Navigation() {
 						</div>
 
 						<nav aria-label={t("mobileLabel")} className="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto overscroll-contain">
-							{mobileLinks.map(({ key, href, icon: Icon }) => {
+							{mobileLinks.map(({ key, href, icon: Icon, image }) => {
 								const isActive = key === "home"
 									? activePathname === "/"
 									: key === "stories"
@@ -175,9 +171,9 @@ function Navigation() {
 										href={href}
 										onClick={closeDrawer}
 										aria-current={isActive ? "page" : undefined}
-										className={`flex min-h-12 items-center gap-3 rounded-xl border px-3.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${isActive ? navItemActive : navItemInactive}`}
+										className={`group flex min-h-12 items-center ${image ? "gap-2.5" : "gap-3"} rounded-xl px-3.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${image ? `border-0 ${isActive ? "bg-primary/10 font-semibold text-primary dark:bg-primary/15" : "font-medium text-secondary hover:bg-hover hover:text-main"}` : `border font-medium ${isActive ? navItemActive : navItemInactive}`}`}
 									>
-										<Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
+										{image ? <Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" /> : <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />}
 										<span>{t(key)}</span>
 									</Link>
 								);

@@ -14,12 +14,7 @@
 	padding: 4px;
 	border-radius: 12px;
 }
-.desktopLink { transition: color 200ms, background-color 200ms, border-color 200ms, box-shadow 200ms; }
-.desktopActive { border-color: rgb(20 184 166 / 35%); background: rgb(20 184 166 / 15%); color: var(--sj-brand-text); box-shadow: 0 1px 3px rgb(20 184 166 / 10%); }
-.desktopInactive { border-color: transparent; color: var(--sj-text-secondary); }
-.desktopInactive:hover { background: var(--sj-hover); color: var(--sj-text); }
 
 @media (prefers-reduced-motion: reduce) {
 	.drawerPanel { animation: none; }
-	.desktopLink { transition: none; }
 }
