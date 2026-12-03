@@ -5,7 +5,7 @@
 .hero { position: relative; min-height: 510px; display: flex; align-items: center; isolation: isolate; }
 .heroArt { position: absolute; inset: 0 -36px 0 30%; z-index: -1; }
 .heroImage { object-fit: cover; object-position: center 48%; }
-.heroArt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--sj-page), transparent 38%), linear-gradient(0deg, var(--sj-page), transparent 24%); }
+.heroArt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--sj-page), transparent 22%), linear-gradient(0deg, var(--sj-page), transparent 16%); }
 .heroCopy { width: 49%; padding: 48px 0 52px; }
 .eyebrow { display: inline-flex; align-items: center; gap: 7px; width: fit-content; border: 1px solid color-mix(in srgb, var(--sj-primary) 40%, transparent); border-radius: 30px; background: var(--sj-primary-soft); color: var(--sj-brand-text); padding: 6px 10px; font-size: 10px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
 .hero h1 { margin: 16px 0; font-size: clamp(34px, 3.6vw, 52px); font-weight: 800; letter-spacing: -.045em; line-height: 1.12; text-wrap: balance; }
@@ -60,7 +60,7 @@
 .topicGrid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }.topic { min-width: 0; color: var(--sj-text); }.topicImage { position: relative; aspect-ratio: 16/10; overflow: hidden; border-radius: 12px; }
 .topic img { object-fit: cover; transition: transform .2s; }.topic:hover img { transform: scale(1.04); }.topic h3 { margin-top: 8px; font-size: 12px; font-weight: 650; }.topic:hover h3 { color: var(--sj-brand-text); }
 .closing { display: flex; align-items: center; gap: 18px; padding: 28px 0 0; }.closing > svg { color: var(--sj-brand-text); flex-shrink: 0; }.closing h2 { font-size: 17px; font-weight: 700; }.closing p { color: var(--sj-text-secondary); font-size: 13px; margin-top: 3px; }.closing .primary { margin-left: auto; flex-shrink: 0; }
-@media (min-width: 641px) { :global(html:is([data-theme="light"], [data-theme="cream"])) .heroArt::after { background: linear-gradient(90deg, var(--sj-page), transparent 55%), linear-gradient(0deg, var(--sj-page), transparent 30%); } }
+@media (min-width: 641px) { :global(html:is([data-theme="light"], [data-theme="cream"])) .heroArt::after { background: linear-gradient(90deg, var(--sj-page) 0%, var(--sj-page) 4%, transparent 30%), linear-gradient(0deg, var(--sj-page), transparent 20%); } }
 @media (max-width: 1000px) {
 	.container { padding: 0 24px 28px; }.hero { min-height: 450px; }.heroArt { right: -24px; left: 27%; }.heroCopy { width: 51%; }.hero h1 { font-size: clamp(32px, 4.3vw, 44px); }.heroDescription { font-size: 14px; }
 	.feature { padding: 15px 15px 0; }.features { gap: 12px; }.feature h2 { font-size: 16px; }.feature p { font-size: 12px; min-height: 78px; }.featureVisual { gap: 8px; }.wordPreview { padding: 9px; gap: 5px; }.wordPreview > svg { width: 28px; }.reviewPreview { gap: 8px; }.modeStack span { padding: 4px 8px; }.bars { padding: 8px; gap: 3px; }.bars i { width: 8px; }

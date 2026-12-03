@@ -1,0 +1,12 @@
+.overlay {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: linear-gradient(90deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 25%, color-mix(in srgb, var(--sj-hero) 65%, transparent) 40%, transparent 52%);
+}
+
+@media (max-width: 767px) {
+	.overlay {
+		background: linear-gradient(90deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 90%, transparent) 30%, color-mix(in srgb, var(--sj-hero) 55%, transparent) 45%, transparent 60%);
+	}
+}

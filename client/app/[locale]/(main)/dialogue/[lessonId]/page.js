@@ -64,7 +64,7 @@ export default function DialogueLessonPage() {
 					className="inline-flex items-center gap-2 rounded-lg px-2 py-1 text-base font-medium text-secondary transition hover:text-main focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
 				>
 					<ArrowLeft size={20} aria-hidden="true" />
-					{t("back")}
+					{t("back")} 
 				</Link>
 			</div>
 			{isProgressLoading && (

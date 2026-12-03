@@ -25,6 +25,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useCatalogueProgressResource } from "@/app/_lib/useStudyResources";
 import { useRouter } from "@/i18n/navigation";
+import heroStyles from "./dialogue-hero.module.css";
 const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
@@ -340,31 +341,11 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
-				<section className="relative overflow-hidden bg-hero">
-					<svg aria-hidden="true" viewBox="0 0 420 130" fill="none" className="pointer-events-none absolute bottom-0 left-1/2 h-24 w-72 -translate-x-1/2 text-primary opacity-[0.17] sm:h-32 sm:w-96">
-						<circle cx="325" cy="28" r="12" fill="currentColor" opacity=".5" />
-						<path d="M0 130 48 104l20-24 14 5 27-29 15 8 22-19 23 19 20 6 20 25 28-12 25 24 21-8 27 17 35-9 35 23Z" fill="currentColor" opacity=".28" />
-						<path d="m70 130 39-32 17-23 17-6 21-22 13 9 14-14 18 17 14 4 22-32 7-5 7-12 9 9 10 6 19 27 13 6 18 22 17 5 35 41Z" fill="currentColor" opacity=".48" />
-						<path d="m252 26 7-12 9 9 10 6 19 27 13 6 18 22 17 5 35 41H246l22-28-10-16 10-9-11-17 7-10Z" fill="currentColor" opacity=".35" />
-						<path d="m225 63 20-32 7-5 7-12 9 9 10 6 17 24-14-7-5 4-8-9-5 9-7-10-6 15-7-5-8 12Zm-82 6 21-22 13 9 14-14 18 17-10-3-6 5-5-7-8 9-5-4-9 8-6-3Z" fill="currentColor" opacity=".9" />
-						<path d="m259 14-5 35-7 15 5 9-15 27m31-59 10 17-4 10 16 16m-124-37-5 24-14 13m40-30 8 18 12 10" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" opacity=".75" />
-						<path d="M222 93c-12 9 12 11 2 19-6 5-18 9-24 18h24c3-7 16-10 19-17 3-8-17-11-12-20Z" fill="currentColor" opacity=".4" />
-						<g fill="currentColor" opacity=".8">
-							<path d="m45 123 8-18-3 1 6-14 6 14-3-1 8 18h-9v7h-4v-7Zm32 2 7-15-3 1 5-12 5 12-3-1 7 15h-7v5h-4v-5Zm281-3 7-16-3 1 5-12 5 12-3-1 7 16h-7v8h-4v-8Zm27 3 6-13-2 1 4-10 4 10-2-1 6 13h-6v5h-4v-5Z" />
-						</g>
-						<g fill="currentColor" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round">
-							<circle cx="335" cy="71" r="2.4" stroke="none" />
-							<path d="m334 75-1 8 3 3 2-3-1-8Z" strokeWidth="1" />
-							<path d="m334 79-3 3m6-3 2 3m-5 3-2 5m4-5 2 5" fill="none" strokeWidth="1.8" />
-							<path d="M337 76h2v5h-2z" stroke="none" />
-						</g>
-						<g stroke="currentColor" strokeWidth="2" strokeLinecap="round" opacity=".8">
-							<path d="M65 22v12m-6-6h12m-10-4 8 8m0-8-8 8M360 52v10m-5-5h10m-8-3 6 6m0-6-6 6M155 12v8m-4-4h8" />
-						</g>
-						<g fill="currentColor" opacity=".65"><circle cx="105" cy="50" r="2" /><circle cx="190" cy="30" r="1.5" /><circle cx="305" cy="65" r="2" /><circle cx="395" cy="25" r="1.5" /></g>
-					</svg>
-					<div className="relative grid items-center gap-5 px-5 py-6 sm:px-8 sm:py-7 md:grid-cols-[minmax(0,1fr)_minmax(220px,320px)] md:gap-5 md:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(280px,400px)] lg:gap-8 lg:px-8">
-						<div className="min-w-0">
+				<section className="relative overflow-hidden bg-hero md:flex md:min-h-[220px] md:items-center">
+					<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%]" aria-hidden="true" />
+					<div className={heroStyles.overlay} aria-hidden="true" />
+					<div className="relative w-full px-5 py-6 sm:px-8 sm:py-7 lg:px-8">
+						<div className="min-w-0 max-w-lg md:max-w-[44%]">
 							<h1 className="text-3xl font-bold tracking-tight text-main sm:text-4xl">
 								{t.rich("title", {
 									accent: (text) => (
@@ -375,8 +356,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 							<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary sm:text-base">
 								{t("subtitle")}
 							</p>
-						</div>
-						<label className="relative block w-full">
+						<label className="relative mt-4 block w-full">
 							<span className="sr-only">{t("searchLabel")}</span>
 							<Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-secondary" />
 							<input
@@ -389,6 +369,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 							/>
 							<kbd aria-hidden="true" className="pointer-events-none absolute right-8 top-1/2 hidden -translate-y-1/2 rounded border border-app bg-surface-muted px-1.5 py-0.5 text-xs text-secondary sm:flex">/</kbd>
 						</label>
+						</div>
 					</div>
 				</section>
 				{isProgressLoading && (
