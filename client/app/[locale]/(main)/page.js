@@ -4,6 +4,7 @@ import { ArrowRight, BookOpen, Bookmark, CalendarCheck, Check, Coffee, Headphone
 import { Link } from "@/i18n/navigation";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 import { lessonData } from "./dialogue/_data/lessonData";
+import HeroDemo from "./HeroDemo";
 import styles from "./home.module.css";
 
 const features = [
@@ -24,9 +25,6 @@ export default async function Home() {
 		<main className={styles.home}>
 			<div className={styles.container}>
 				<section className={styles.hero} aria-labelledby="home-title">
-					<div className={styles.heroArt}>
-						<Image src="/home/hero.png" alt={t("heroAlt")} fill priority sizes="(max-width: 640px) 100vw, 70vw" className={styles.heroImage} />
-					</div>
 					<div className={styles.heroCopy}>
 						<p className={styles.eyebrow}><Headphones size={14} aria-hidden="true" />{t("eyebrow")}</p>
 						<h1 id="home-title">{t.rich("heroTitle", { accent: (text) => <span>{text}</span> })}</h1>
@@ -36,6 +34,7 @@ export default async function Home() {
 							<Link href="/dialogue" className={styles.secondary}>{t("exploreDialogues")}</Link>
 						</div>
 					</div>
+					<HeroDemo labels={{ video: t("demoVideo"), play: t("demoPlay"), pause: t("demoPause"), mute: t("demoMute"), unmute: t("demoUnmute") }} />
 				</section>
 				<section className={styles.features} aria-label={t("featuresLabel")}>
 					{features.map(({ key, Icon, href }, index) => (
