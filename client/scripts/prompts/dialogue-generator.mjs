@@ -60,11 +60,11 @@ export function buildDialoguePrompt(lessonConfig) {
 	} = lessonConfig;
 
 	const normalizedLevel = normalizeLevel(level);
-	const selectedLevelRules = levelRules[normalizedLevel];
+	const selectedLevelRules = normalizedLevel === "a2" ? ["Aim for 9-14 words per dialogue line; never exceed 16. Basic because, so, when, but, and and clauses are allowed.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
 	const fillBlankRange =
 		normalizedLevel === "a1"
 			? structureRules.a1V3FillBlankRange
-			: normalizedLevel === "a2" ? { min: 1, max: 2 } : structureRules.fillBlankRange;
+			: normalizedLevel === "a2" ? structureRules.a2V2FillBlankRange : structureRules.fillBlankRange;
 	const a1FillBlankRules =
 		normalizedLevel === "a1"
 			? `
@@ -89,7 +89,7 @@ BAD:
 "____ the bread for this week."
 Answer: ["We need to buy"]
 `
-			: normalizedLevel === "a2" ? `A2 Fill Blank: use at most 2 blanks, each at most 2 words; use 2 blanks only on key lines. Never hide proper names in Fill Blank or Dialogue Cloze.` : "";
+			: normalizedLevel === "a2" ? `A2 Fill Blank: use 2-3 blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names. Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.` : "";
 	const a1MultipleChoiceRules =
 		normalizedLevel === "a1"
 			? `
@@ -118,8 +118,8 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 			: "";
 	const a1MetadataFields =
 		normalizedLevel === "a1"
-			? `\n\t\t"a1ContentRulesVersion": 3,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
-			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": 1,` : "";
+			? `\n\t\t"a1ContentRulesVersion": 4,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
+			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": 2,` : "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
 
@@ -278,17 +278,17 @@ Dialogue = what the learner hears and understands.
 EXERCISE RULES
 ==================================================
 
-${normalizedLevel === "a2" ? `- Create 16-20 total tasks including the final dialogueCloze. Include 3-4 grammarNotes with examples matching exact task transcripts before any equals sign.
+${normalizedLevel === "a2" ? `- Create 18-22 total tasks including the final dialogueCloze. Include 3-4 grammarNotes with distinct examples; each example before any equals sign must match transcripts of at least two tasks of different types (fillBlank, multipleChoice or arrangeWords).
 - Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
-- Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas.
-- Use only fillBlank, multipleChoice, and the final dialogueCloze.
+- Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas. Make multiple choice distinguish tense, prepositions, or structures in context.
+- Use fillBlank, multipleChoice, optional arrangeWords, and the final dialogueCloze. For arrangeWords, provide words and answer matching the linked transcript.
 - Give each dialogue line a practicePriority of "simple", "important", or "veryImportant"; this does not impose a task count.
 - Choose useful listening targets without requiring a Fill Blank for every dialogue line.
 - Order tasks by dialogueLineId from beginning to end. For each line, place fillBlank before multipleChoice, followed by the final dialogueCloze.
 - Give every task a unique sequential numeric id, starting from 1.
 - Every linked task must include dialogueLineId referencing an existing dialogue line.
 - Every linked task must preserve its dialogue line's speaker, transcript, scene, and audioUrl exactly.
-- Do not create filler tasks just to increase task count.` : normalizedLevel === "a1" ? `- Keep the lesson concise: target ${structureRules.a1V3TaskCountRange.min}–${structureRules.a1V3TaskCountRange.max} total tasks, including the final Dialogue Cloze.
+- Do not create filler tasks just to increase task count.` : normalizedLevel === "a1" ? `- Keep the lesson concise: use ${structureRules.a1V4TaskCountRange.min}–${structureRules.a1V4TaskCountRange.max} total tasks, including the final Dialogue Cloze. Include 2-3 basic grammarNotes.
 - Create at most 1 standalone Fill Blank task per dialogue line, regardless of practicePriority; skip lines without a meaningful target rather than adding a trivial blank.
 - Add only 3–4 useful Multiple Choice tasks across the dialogue when they test distinct comprehension, grammar-in-context, or real-life usage.
 - Do not add filler tasks just to reach the target range; prefer the lower end when a question would be trivial or repetitive.
@@ -394,6 +394,7 @@ Final review:
 - Include every dialogue line in the original order.
 - Preserve every speaker exactly.
 - The completed cloze must reconstruct every original transcript exactly.
+- ${normalizedLevel === "a1" ? "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
 - Replace useful words or phrases with blanks.
 - Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
 - Keep every proper name visible in its original position.
@@ -438,7 +439,7 @@ GRAMMAR
 - Do NOT force grammar into the conversation.
 - Explain grammar simply for Vietnamese learners.
 - Keep examples beginner-friendly.
-- If no useful grammar point exists, return "grammarNotes": [].
+${normalizedLevel === "a1" ? "- Include 2-3 basic grammar notes." : normalizedLevel === "a2" ? "- Include 3-4 grammar notes, each linked by an exact transcript example to at least two different task types." : '- If no useful grammar point exists, return "grammarNotes": [].'}
 
 ==================================================
 CORE LEARNING LOOP
@@ -543,10 +544,11 @@ Use this structure:
 			"type": "fillBlank",
 			"localized": {
 				"title": { "vi": "", "en": "" },
-				"instruction": { "vi": "", "en": "" }
+				"instruction": { "vi": "", "en": "" }${normalizedLevel === "a2" ? ',\n\t\t\t\t"blankFeedback": { "vi": ["", ""], "en": ["", ""] }' : ""}
 			},
-			"parts": ["", ""],
-			"answers": [""],
+			"parts": ${normalizedLevel === "a2" ? '["", "", ""]' : '["", ""]'},
+			"answers": ${normalizedLevel === "a2" ? '["", ""]' : '[""]'},
+			${normalizedLevel === "a2" ? '"blankFeedback": ["", ""],' : ""}
 			"speaker": "",
 			"transcript": "",
 			"scene": "",
@@ -562,6 +564,7 @@ Use this structure:
 				"title": { "vi": "", "en": "" },
 				"instruction": { "vi": "", "en": "" },
 				"question": { "vi": "", "en": "" },
+				"optionFeedback": [{ "vi": "", "en": "" }, { "vi": "", "en": "" }, { "vi": "", "en": "" }, { "vi": "", "en": "" }],
 				"options": [
 					{ "vi": "", "en": "" },
 					{ "vi": "", "en": "" },
@@ -572,6 +575,7 @@ Use this structure:
 			${a1McCategoryField}
 			${normalizedLevel === "a1" ? '"mcTarget": "",' : ""}
 			"options": ["", "", "", ""],
+			"optionFeedback": ["", "", "", ""],
 			"answer": "",
 			"speaker": "",
 			"transcript": "",
@@ -582,6 +586,7 @@ Use this structure:
 		{
 			"id": 3,
 			"type": "dialogueCloze",
+			${normalizedLevel === "a2" ? '"distractors": [""],' : ""}
 			"localized": {
 				"title": { "vi": "", "en": "" },
 				"instruction": { "vi": "", "en": "" }

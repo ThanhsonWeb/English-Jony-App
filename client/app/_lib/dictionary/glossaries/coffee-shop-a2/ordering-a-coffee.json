@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-a2",
+  "dialogueId": "ordering-a-coffee",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "khách tại quán cà phê"
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "bạn của Ben"
+    }
+  },
+  "entries": {
+    "word-there": {
+      "word": "there",
+      "meaning": "có",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "dạng của động từ be",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "quá",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-drinks": {
+      "word": "drinks",
+      "meaning": "đồ uống",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-cannot": {
+      "word": "cannot",
+      "meaning": "không thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-decide": {
+      "word": "decide",
+      "meaning": "quyết định",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-yet": {
+      "word": "yet",
+      "meaning": "chưa",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-kind": {
+      "word": "kind",
+      "meaning": "loại",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ hỏi",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "thường",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "thích",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-drinking": {
+      "word": "drinking",
+      "meaning": "uống",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "tên riêng"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-anything": {
+      "word": "anything",
+      "meaning": "thứ gì",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-strong": {
+      "word": "strong",
+      "meaning": "đậm",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "thử",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "cà phê latte",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-plenty": {
+      "word": "plenty",
+      "meaning": "nhiều",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-milk": {
+      "word": "milk",
+      "meaning": "sữa",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "ngon",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-sweet": {
+      "word": "sweet",
+      "meaning": "ngọt",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-add": {
+      "word": "add",
+      "meaning": "thêm",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-sugar": {
+      "word": "sugar",
+      "meaning": "đường",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "tên riêng"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "gọi",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "ít",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-lovely": {
+      "word": "lovely",
+      "meaning": "thật tuyệt",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-i'd": {
+      "word": "i'd",
+      "meaning": "mình muốn",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "một",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-iced": {
+      "word": "iced",
+      "meaning": "có đá",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-myself": {
+      "word": "myself",
+      "meaning": "bản thân mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "gọi món",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "của chúng ta",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "tại",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-counter": {
+      "word": "counter",
+      "meaning": "quầy phục vụ",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-let": {
+      "word": "let",
+      "meaning": "hãy để",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng ta",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-like-wish": {
+      "word": "like",
+      "meaning": "muốn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "phrase-2-0": {
+      "word": "kind of",
+      "meaning": "loại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-4-1": {
+      "word": "plenty of",
+      "meaning": "nhiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-7-2": {
+      "word": "a little",
+      "meaning": "một ít",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-8-3": {
+      "word": "iced coffee",
+      "meaning": "cà phê đá",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-9-4": {
+      "word": "ready to",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "There are so many drinks here, and I cannot decide yet.",
+      "translation": "Ở đây có nhiều loại đồ uống quá, mình vẫn chưa quyết định được.",
+      "tokens": [
+        "There",
+        "are",
+        "so",
+        "many",
+        "drinks",
+        "here",
+        "and",
+        "I",
+        "cannot",
+        "decide",
+        "yet"
+      ],
+      "words": [
+        "word-there",
+        "word-are",
+        "word-so",
+        "word-many",
+        "word-drinks",
+        "word-here",
+        "word-and",
+        "word-i",
+        "word-cannot",
+        "word-decide",
+        "word-yet"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "What kind of coffee do you usually enjoy drinking, Ben?",
+      "translation": "Ben thường thích uống loại cà phê nào?",
+      "tokens": [
+        "What",
+        "kind",
+        "of",
+        "coffee",
+        "do",
+        "you",
+        "usually",
+        "enjoy",
+        "drinking",
+        "Ben"
+      ],
+      "words": [
+        "word-what",
+        "word-kind",
+        "word-of",
+        "word-coffee",
+        "word-do",
+        "word-you",
+        "word-usually",
+        "word-enjoy",
+        "word-drinking",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "kind of",
+          "entry": "phrase-2-0"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I like coffee, but I do not want anything too strong.",
+      "translation": "Mình thích cà phê, nhưng không muốn loại nào quá đậm.",
+      "tokens": [
+        "I",
+        "like",
+        "coffee",
+        "but",
+        "I",
+        "do",
+        "not",
+        "want",
+        "anything",
+        "too",
+        "strong"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-coffee",
+        "word-but",
+        "word-i",
+        "word-do",
+        "word-not",
+        "word-want",
+        "word-anything",
+        "word-too",
+        "word-strong"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "You could try a latte because it has plenty of milk.",
+      "translation": "Bạn có thể thử latte vì món đó có nhiều sữa.",
+      "tokens": [
+        "You",
+        "could",
+        "try",
+        "a",
+        "latte",
+        "because",
+        "it",
+        "has",
+        "plenty",
+        "of",
+        "milk"
+      ],
+      "words": [
+        "word-you",
+        "word-could",
+        "word-try",
+        "word-a",
+        "word-latte",
+        "word-because",
+        "word-it",
+        "word-has",
+        "word-plenty",
+        "word-of",
+        "word-milk"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "plenty of",
+          "entry": "phrase-4-1"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "That sounds good, but is a latte usually very sweet?",
+      "translation": "Nghe ngon đấy, nhưng latte thường có ngọt lắm không?",
+      "tokens": [
+        "That",
+        "sounds",
+        "good",
+        "but",
+        "is",
+        "a",
+        "latte",
+        "usually",
+        "very",
+        "sweet"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-good",
+        "word-but",
+        "word-is",
+        "word-a",
+        "word-latte",
+        "word-usually",
+        "word-very",
+        "word-sweet"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "It is not very sweet, but you can add some sugar.",
+      "translation": "Nó không ngọt lắm, nhưng bạn có thể thêm chút đường.",
+      "tokens": [
+        "It",
+        "is",
+        "not",
+        "very",
+        "sweet",
+        "but",
+        "you",
+        "can",
+        "add",
+        "some",
+        "sugar"
+      ],
+      "words": [
+        "word-it",
+        "word-is",
+        "word-not",
+        "word-very",
+        "word-sweet",
+        "word-but",
+        "word-you",
+        "word-can",
+        "word-add",
+        "word-some",
+        "word-sugar"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Thanks, Emma. I'll have a small latte with a little sugar.",
+      "translation": "Cảm ơn Emma. Mình sẽ gọi một ly latte nhỏ với một ít đường.",
+      "tokens": [
+        "Thanks",
+        "Emma",
+        "I'll",
+        "have",
+        "a",
+        "small",
+        "latte",
+        "with",
+        "a",
+        "little",
+        "sugar"
+      ],
+      "words": [
+        "word-thanks",
+        "word-emma",
+        "word-i'll",
+        "word-have",
+        "word-a",
+        "word-small",
+        "word-latte",
+        "word-with",
+        "word-a",
+        "word-little",
+        "word-sugar"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "a little",
+          "entry": "phrase-7-2"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "That sounds lovely. I'd like an iced coffee for myself.",
+      "translation": "Nghe ngon đấy. Mình muốn một ly cà phê đá cho mình.",
+      "tokens": [
+        "That",
+        "sounds",
+        "lovely",
+        "I'd",
+        "like",
+        "an",
+        "iced",
+        "coffee",
+        "for",
+        "myself"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-lovely",
+        "word-i'd",
+        "word-like-wish",
+        "word-an",
+        "word-iced",
+        "word-coffee",
+        "word-for",
+        "word-myself"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "iced coffee",
+          "entry": "phrase-8-3"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Great, we are ready to order our drinks at the counter.",
+      "translation": "Tuyệt, chúng ta đã sẵn sàng gọi đồ uống tại quầy.",
+      "tokens": [
+        "Great",
+        "we",
+        "are",
+        "ready",
+        "to",
+        "order",
+        "our",
+        "drinks",
+        "at",
+        "the",
+        "counter"
+      ],
+      "words": [
+        "word-great",
+        "word-we",
+        "word-are",
+        "word-ready",
+        "word-to",
+        "word-order",
+        "word-our",
+        "word-drinks",
+        "word-at",
+        "word-the",
+        "word-counter"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "ready to",
+          "entry": "phrase-9-4"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Let us go to the counter and order together now.",
+      "translation": "Giờ mình cùng đến quầy gọi món nhé.",
+      "tokens": [
+        "Let",
+        "us",
+        "go",
+        "to",
+        "the",
+        "counter",
+        "and",
+        "order",
+        "together",
+        "now"
+      ],
+      "words": [
+        "word-let",
+        "word-us",
+        "word-go",
+        "word-to",
+        "word-the",
+        "word-counter",
+        "word-and",
+        "word-order",
+        "word-together",
+        "word-now"
+      ],
+      "phrases": []
+    }
+  }
+}

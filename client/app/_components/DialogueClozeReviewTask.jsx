@@ -76,11 +76,11 @@ function DialogueClozeReviewTask({
 	);
 	const [wordBank] = useState(() =>
 		shuffleItems(
-			expectedAnswers.map((word, index) => ({
+			[...expectedAnswers, ...(Array.isArray(task.distractors) ? task.distractors.filter((word) => typeof word === "string" && word.trim()) : [])].map((word, index) => ({
 				id: `word-${index}`,
 				word,
 			})),
-			`${lessonId}/${dialogueId}/${task.id}/${JSON.stringify(expectedAnswers)}`,
+			`${lessonId}/${dialogueId}/${task.id}/${JSON.stringify(task.distractors?.length ? [expectedAnswers, task.distractors] : expectedAnswers)}`,
 		),
 	);
 	const [mode, setMode] = useState("select");

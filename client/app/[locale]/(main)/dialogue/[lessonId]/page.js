@@ -24,6 +24,11 @@ export default function DialogueLessonPage() {
 	const t = useTranslations("DialogueFeature");
 	const { lessonId } = useParams();
 	const lesson = lessonData[lessonId];
+	const levelPairs = [
+		["greetings-and-introductions", "greetings-and-introductions-a2"],
+		["coffee-shop", "coffee-shop-a2"],
+	];
+	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	const [openDialogueId, setOpenDialogueId] = useState(null);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
@@ -112,11 +117,11 @@ export default function DialogueLessonPage() {
 								{["a1", "a2"].includes(lesson.level?.toLowerCase()) ? lesson.level.toUpperCase() : t.has(`level.${lesson.level}`) ? t(`level.${lesson.level}`) : lesson.level}
 							</span>
 						</div>
-						{["greetings-and-introductions", "greetings-and-introductions-a2"].includes(lessonId) && (
+						{levelPair && (
 							<nav aria-label="Chọn cấp độ hội thoại" className="mt-4 inline-flex w-fit items-center rounded-full border border-app bg-surface p-1 text-sm">
-								{[["greetings-and-introductions", "Cơ bản (A1)"], ["greetings-and-introductions-a2", "Mở rộng (A2)"]].map(([id, label]) => (
+								{levelPair.map((id, index) => (
 									<Link key={id} href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`whitespace-nowrap rounded-full px-4 py-2 font-semibold transition ${lessonId === id ? "bg-primary text-white" : "text-secondary hover:bg-hover hover:text-main"}`}>
-										{label}
+										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
 									</Link>
 								))}
 							</nav>

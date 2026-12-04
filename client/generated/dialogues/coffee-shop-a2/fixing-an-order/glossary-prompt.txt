@@ -1,0 +1,193 @@
+StudyJony contextual glossary authoring — dialogue: coffee-shop-a2/fixing-an-order
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=coffee-shop-a2, dialogueId=fixing-an-order, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- coffee-shop-a2 fixing-an-order
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "coffee-shop-a2",
+    "dialogueId": "fixing-an-order",
+    "contextualGlossaryVersion": 1,
+    "title": "Sửa món đã gọi",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Quán cà phê",
+        "en": "Coffee shop"
+      },
+      "courseDescription": {
+        "vi": "Luyện giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Practice conversations in everyday café situations."
+      },
+      "title": {
+        "vi": "Sửa món đã gọi",
+        "en": "Fixing an order"
+      },
+      "description": {
+        "vi": "Ben nhận nhầm một ly cappuccino lớn thay vì latte nhỏ và nhờ Alex kiểm tra, sửa lại đơn.",
+        "en": "Ben receives a large cappuccino instead of his small latte and asks Alex to check and correct the order."
+      }
+    },
+    "level": "a2",
+    "a2ContentRulesVersion": 2,
+    "situation": "Ben nhận nhầm một ly cappuccino lớn thay vì latte nhỏ và nhờ Alex kiểm tra, sửa lại đơn.",
+    "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+    "thumbnail": "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp"
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Excuse me, I think I received the wrong drink today.",
+      "translation": "Xin lỗi, mình nghĩ hôm nay mình đã nhận nhầm đồ uống.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Alex",
+      "text": "I'm sorry about that. What drink did you order earlier?",
+      "translation": "Mình xin lỗi về việc đó. Trước đó bạn đã gọi đồ uống gì?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I ordered a small latte, but this cup looks much larger.",
+      "translation": "Mình đã gọi một ly latte nhỏ, nhưng ly này trông lớn hơn nhiều.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Alex",
+      "text": "I understand. What kind of drink did you receive instead?",
+      "translation": "Mình hiểu rồi. Vậy bạn đã nhận loại đồ uống nào?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "I received a large cappuccino, not the small latte I ordered.",
+      "translation": "Mình nhận một ly cappuccino lớn, không phải latte nhỏ đã gọi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Alex",
+      "text": "You're right. That cappuccino does not match your original order.",
+      "translation": "Bạn nói đúng. Ly cappuccino đó không khớp với món bạn đã gọi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Could you check my order again, please, when you have time?",
+      "translation": "Bạn có thể kiểm tra lại đơn giúp mình khi có thời gian không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Alex",
+      "text": "Of course. You ordered a small latte, and I can fix this.",
+      "translation": "Tất nhiên. Bạn đã gọi latte nhỏ và mình có thể sửa lại.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Yes, that's right. Thank you for checking my order for me.",
+      "translation": "Vâng, đúng rồi. Cảm ơn bạn đã kiểm tra đơn giúp mình.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Alex",
+      "text": "No problem. I'll make the correct latte for you right away.",
+      "translation": "Không sao. Mình sẽ làm ngay ly latte đúng cho bạn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "received",
+      "pronunciation": "/rɪˈsiːvd/",
+      "meaning": "đã nhận",
+      "example": "I received the wrong drink."
+    },
+    {
+      "word": "order",
+      "pronunciation": "/ˈɔːrdər/",
+      "meaning": "đơn hàng; gọi món",
+      "example": "Please check my order."
+    },
+    {
+      "word": "latte",
+      "pronunciation": "/ˈlɑːteɪ/",
+      "meaning": "cà phê latte",
+      "example": "I ordered a latte."
+    },
+    {
+      "word": "cappuccino",
+      "pronunciation": "/ˌkæpəˈtʃiːnoʊ/",
+      "meaning": "cà phê cappuccino",
+      "example": "This is a cappuccino."
+    },
+    {
+      "word": "correct",
+      "pronunciation": "/kəˈrekt/",
+      "meaning": "đúng",
+      "example": "Please make the correct drink."
+    }
+  ]
+}

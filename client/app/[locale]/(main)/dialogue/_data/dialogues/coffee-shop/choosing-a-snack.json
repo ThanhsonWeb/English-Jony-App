@@ -1,691 +1,881 @@
 {
-"metadata": {
-"courseId": "coffee-shop",
-"dialogueId": "choosing-a-snack",
-"title": "Chọn đồ ăn nhẹ",
-"level": "a1",
-"situation": "Ben và Emma đang ngồi ở quán cà phê. Ben muốn gọi thêm một món ăn nhẹ và hỏi Emma xem món nào nghe ngon hoặc phù hợp.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"thumbnail": "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp"
-},
-"dialogue": [
-{
-"id": 1,
-"speaker": "Ben",
-"text": "I'm a little hungry. Should we get a snack?",
-"practicePriority": "important",
-"translation": "Mình hơi đói. Chúng ta gọi món ăn nhẹ nhé?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
-},
-{
-"id": 2,
-"speaker": "Emma",
-"text": "Sure. What do you feel like eating?",
-"practicePriority": "veryImportant",
-"translation": "Được chứ. Bạn muốn ăn gì?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
-},
-{
-"id": 3,
-"speaker": "Ben",
-"text": "Something small. I don't want a big meal.",
-"practicePriority": "important",
-"translation": "Món gì đó nhỏ thôi. Mình không muốn ăn một bữa lớn.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
-},
-{
-"id": 4,
-"speaker": "Emma",
-"text": "They have muffins, cookies, and sandwiches.",
-"practicePriority": "simple",
-"translation": "Ở đây có bánh muffin, bánh quy và bánh sandwich.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
-},
-{
-"id": 5,
-"speaker": "Emma",
-"text": "The chocolate muffin looks good.",
-"practicePriority": "important",
-"translation": "Bánh muffin sô-cô-la trông ngon đấy.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
-},
-{
-"id": 6,
-"speaker": "Ben",
-"text": "Is it very sweet?",
-"practicePriority": "important",
-"translation": "Nó có ngọt lắm không?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
-},
-{
-"id": 7,
-"speaker": "Emma",
-"text": "Not really. It's soft and a little sweet.",
-"practicePriority": "important",
-"translation": "Không hẳn. Nó mềm và hơi ngọt.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
-},
-{
-"id": 8,
-"speaker": "Ben",
-"text": "That sounds good. I'll get the muffin.",
-"practicePriority": "veryImportant",
-"translation": "Nghe ngon đấy. Mình sẽ chọn bánh muffin.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
-},
-{
-"id": 9,
-"speaker": "Emma",
-"text": "Good choice. I might get a cookie.",
-"practicePriority": "simple",
-"translation": "Lựa chọn hay đấy. Có lẽ mình sẽ chọn một chiếc bánh quy.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3"
-},
-{
-"id": 10,
-"speaker": "Ben",
-"text": "Nice. We can share if you want.",
-"practicePriority": "important",
-"translation": "Hay đấy. Chúng ta có thể chia sẻ nếu bạn muốn.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
-}
-],
-"usefulWords": [
-{
-"word": "a little hungry",
-"pronunciation": "/ə ˈlɪtl ˈhʌŋɡri/",
-"meaning": "hơi đói",
-"example": "I'm a little hungry now."
-},
-{
-"word": "feel like eating",
-"pronunciation": "/fiːl laɪk ˈiːtɪŋ/",
-"meaning": "muốn ăn",
-"example": "What do you feel like eating?"
-},
-{
-"word": "something small",
-"pronunciation": "/ˈsʌmθɪŋ smɔːl/",
-"meaning": "món gì đó nhỏ",
-"example": "I want something small."
-},
-{
-"word": "big meal",
-"pronunciation": "/bɪɡ miːl/",
-"meaning": "bữa ăn lớn",
-"example": "I don't want a big meal."
-},
-{
-"word": "looks good",
-"pronunciation": "/lʊks ɡʊd/",
-"meaning": "trông ngon / trông hấp dẫn",
-"example": "That sandwich looks good."
-},
-{
-"word": "very sweet",
-"pronunciation": "/ˈveri swiːt/",
-"meaning": "rất ngọt",
-"example": "Is this cake very sweet?"
-},
-{
-"word": "a little sweet",
-"pronunciation": "/ə ˈlɪtl swiːt/",
-"meaning": "hơi ngọt",
-"example": "The cookie is a little sweet."
-},
-{
-"word": "Good choice",
-"pronunciation": "/ɡʊd tʃɔɪs/",
-"meaning": "Lựa chọn hay",
-"example": "A muffin? Good choice."
-},
-{
-"word": "share",
-"pronunciation": "/ʃer/",
-"meaning": "chia sẻ, chia nhau",
-"example": "We can share this sandwich."
-}
-],
-"tasks": [
-{
-"id": 1,
-"dialogueLineId": 1,
-"type": "fillBlank",
-"parts": [
-"I'm ",
-". Should we get a snack?"
-],
-"answers": [
-"a little hungry"
-],
-"speaker": "Ben",
-"transcript": "I'm a little hungry. Should we get a snack?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
-},
-{
-"id": 2,
-"dialogueLineId": 1,
-"type": "fillBlank",
-"parts": [
-"I'm a little hungry. Should we ",
-"?"
-],
-"answers": [
-"get a snack"
-],
-"speaker": "Ben",
-"transcript": "I'm a little hungry. Should we get a snack?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
-},
-{
-"id": 3,
-"dialogueLineId": 2,
-"type": "fillBlank",
-"parts": [
-"Sure. What do you ",
-"?"
-],
-"answers": [
-"feel like eating"
-],
-"speaker": "Emma",
-"transcript": "Sure. What do you feel like eating?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
-},
-{
-"id": 4,
-"dialogueLineId": 2,
-"type": "fillBlank",
-"parts": [
-"Sure. ",
-" feel like eating?"
-],
-"answers": [
-"What do you"
-],
-"speaker": "Emma",
-"transcript": "Sure. What do you feel like eating?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
-},
-{
-"id": 5,
-"dialogueLineId": 2,
-"type": "multipleChoice",
-"question": "Emma hỏi câu này để làm gì?",
-"options": [
-"Hỏi giá món ăn.",
-"Tìm món Ben muốn ăn.",
-"Mời Ben gọi thêm đồ uống.",
-"Đề nghị thanh toán."
-],
-"answer": "Tìm món Ben muốn ăn.",
-"speaker": "Emma",
-"transcript": "Sure. What do you feel like eating?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
-},
-{
-"id": 6,
-"dialogueLineId": 3,
-"type": "fillBlank",
-"parts": [
-"",
-". I don't want a big meal."
-],
-"answers": [
-"Something small"
-],
-"speaker": "Ben",
-"transcript": "Something small. I don't want a big meal.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
-},
-{
-"id": 7,
-"dialogueLineId": 3,
-"type": "fillBlank",
-"parts": [
-"Something small. I don't want a ",
-"."
-],
-"answers": [
-"big meal"
-],
-"speaker": "Ben",
-"transcript": "Something small. I don't want a big meal.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
-},
-{
-"id": 8,
-"dialogueLineId": 3,
-"type": "multipleChoice",
-"question": "Câu thứ hai giải thích điều gì?",
-"options": [
-"Vì sao Ben thích quán này.",
-"Vì sao Ben muốn gọi cà phê.",
-"Vì sao Ben muốn một món nhỏ.",
-"Vì sao Emma không ăn."
-],
-"answer": "Vì sao Ben muốn một món nhỏ.",
-"speaker": "Ben",
-"transcript": "Something small. I don't want a big meal.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
-},
-{
-"id": 9,
-"dialogueLineId": 4,
-"type": "fillBlank",
-"parts": [
-"They have ",
-", ",
-", and sandwiches."
-],
-"answers": [
-"muffins",
-"cookies"
-],
-"speaker": "Emma",
-"transcript": "They have muffins, cookies, and sandwiches.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
-},
-{
-"id": 10,
-"dialogueLineId": 4,
-"type": "multipleChoice",
-"question": "Emma đang làm gì?",
-"options": [
-"Gọi món thay cho Ben.",
-"Hỏi Ben về hương vị.",
-"Nói rằng quán đã hết đồ ăn.",
-"Liệt kê các món ăn nhẹ."
-],
-"answer": "Liệt kê các món ăn nhẹ.",
-"speaker": "Emma",
-"transcript": "They have muffins, cookies, and sandwiches.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
-},
-{
-"id": 11,
-"dialogueLineId": 5,
-"type": "fillBlank",
-"parts": [
-"The chocolate muffin ",
-"."
-],
-"answers": [
-"looks good"
-],
-"speaker": "Emma",
-"transcript": "The chocolate muffin looks good.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
-},
-{
-"id": 12,
-"dialogueLineId": 5,
-"type": "fillBlank",
-"parts": [
-"The ",
-" looks good."
-],
-"answers": [
-"chocolate muffin"
-],
-"speaker": "Emma",
-"transcript": "The chocolate muffin looks good.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
-},
-{
-"id": 13,
-"dialogueLineId": 6,
-"type": "fillBlank",
-"parts": [
-"Is it ",
-"?"
-],
-"answers": [
-"very sweet"
-],
-"speaker": "Ben",
-"transcript": "Is it very sweet?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
-},
-{
-"id": 14,
-"dialogueLineId": 6,
-"type": "fillBlank",
-"parts": [
-"",
-" very sweet?"
-],
-"answers": [
-"Is it"
-],
-"speaker": "Ben",
-"transcript": "Is it very sweet?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
-},
-{
-"id": 15,
-"dialogueLineId": 6,
-"type": "multipleChoice",
-"question": "Vì sao Ben hỏi câu này trước khi chọn món?",
-"options": [
-"Muốn biết bánh có hợp khẩu vị không.",
-"Muốn biết quán còn bàn không.",
-"Muốn hỏi mật khẩu Wi-Fi.",
-"Muốn thanh toán ngay."
-],
-"answer": "Muốn biết bánh có hợp khẩu vị không.",
-"speaker": "Ben",
-"transcript": "Is it very sweet?",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
-},
-{
-"id": 16,
-"dialogueLineId": 7,
-"type": "fillBlank",
-"parts": [
-"Not really. It's soft and ",
-"."
-],
-"answers": [
-"a little sweet"
-],
-"speaker": "Emma",
-"transcript": "Not really. It's soft and a little sweet.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
-},
-{
-"id": 17,
-"dialogueLineId": 7,
-"type": "fillBlank",
-"parts": [
-"Not really. It's ",
-" and a little sweet."
-],
-"answers": [
-"soft"
-],
-"speaker": "Emma",
-"transcript": "Not really. It's soft and a little sweet.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
-},
-{
-"id": 18,
-"dialogueLineId": 8,
-"type": "fillBlank",
-"parts": [
-"That sounds good. ",
-" the muffin."
-],
-"answers": [
-"I'll get"
-],
-"speaker": "Ben",
-"transcript": "That sounds good. I'll get the muffin.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
-},
-{
-"id": 19,
-"dialogueLineId": 8,
-"type": "fillBlank",
-"parts": [
-"That sounds good. I'll get ",
-"."
-],
-"answers": [
-"the muffin"
-],
-"speaker": "Ben",
-"transcript": "That sounds good. I'll get the muffin.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
-},
-{
-"id": 20,
-"dialogueLineId": 8,
-"type": "multipleChoice",
-"question": "Câu nói của Ben cho thấy điều gì?",
-"options": [
-"Ben từ chối gợi ý của Emma.",
-"Ben đồng ý với gợi ý và chọn món.",
-"Ben muốn thanh toán ngay.",
-"Ben vẫn chưa quyết định."
-],
-"answer": "Ben đồng ý với gợi ý và chọn món.",
-"speaker": "Ben",
-"transcript": "That sounds good. I'll get the muffin.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
-},
-{
-"id": 21,
-"dialogueLineId": 9,
-"type": "fillBlank",
-"parts": [
-"",
-". I might get a cookie."
-],
-"answers": [
-"Good choice"
-],
-"speaker": "Emma",
-"transcript": "Good choice. I might get a cookie.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3"
-},
-{
-"id": 22,
-"dialogueLineId": 10,
-"type": "fillBlank",
-"parts": [
-"Nice. We can ",
-" if you want."
-],
-"answers": [
-"share"
-],
-"speaker": "Ben",
-"transcript": "Nice. We can share if you want.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
-},
-{
-"id": 23,
-"dialogueLineId": 10,
-"type": "fillBlank",
-"parts": [
-"Nice. We can share ",
-"."
-],
-"answers": [
-"if you want"
-],
-"speaker": "Ben",
-"transcript": "Nice. We can share if you want.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
-},
-{
-"id": 24,
-"dialogueLineId": 10,
-"type": "multipleChoice",
-"question": "Ben đang thể hiện điều gì?",
-"options": [
-"Ben vẫn còn rất đói.",
-"Ben muốn gọi thêm đồ uống.",
-"Ben sẵn lòng chia sẻ món ăn.",
-"Ben muốn rời quán ngay."
-],
-"answer": "Ben sẵn lòng chia sẻ món ăn.",
-"speaker": "Ben",
-"transcript": "Nice. We can share if you want.",
-"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-"audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
-},
-{
-"id": 25,
-"type": "dialogueCloze",
-"lines": [
-{
-"dialogueLineId": 1,
-"speaker": "Ben",
-"parts": [
-"I'm ",
-{
-"id": "1",
-"blank": "a little hungry"
-},
-". Should we get a snack?"
-]
-},
-{
-"dialogueLineId": 2,
-"speaker": "Emma",
-"parts": [
-"Sure. What do you ",
-{
-"id": "2",
-"blank": "feel like eating"
-},
-"?"
-]
-},
-{
-"dialogueLineId": 3,
-"speaker": "Ben",
-"parts": [
-"",
-{
-"id": "3",
-"blank": "Something small"
-},
-". I don't want a big meal."
-]
-},
-{
-"dialogueLineId": 4,
-"speaker": "Emma",
-"parts": [
-"They have ",
-{
-"id": "4",
-"blank": "muffins"
-},
-", cookies, and sandwiches."
-]
-},
-{
-"dialogueLineId": 5,
-"speaker": "Emma",
-"parts": [
-"The chocolate muffin ",
-{
-"id": "5",
-"blank": "looks good"
-},
-"."
-]
-},
-{
-"dialogueLineId": 6,
-"speaker": "Ben",
-"parts": [
-"Is it ",
-{
-"id": "6",
-"blank": "very sweet"
-},
-"?"
-]
-},
-{
-"dialogueLineId": 7,
-"speaker": "Emma",
-"parts": [
-"Not really. It's soft and ",
-{
-"id": "7",
-"blank": "a little sweet"
-},
-"."
-]
-},
-{
-"dialogueLineId": 8,
-"speaker": "Ben",
-"parts": [
-"That sounds good. ",
-{
-"id": "8",
-"blank": "I'll get"
-},
-" the muffin."
-]
-},
-{
-"dialogueLineId": 9,
-"speaker": "Emma",
-"parts": [
-"",
-{
-"id": "9",
-"blank": "Good choice"
-},
-". I might get a cookie."
-]
-},
-{
-"dialogueLineId": 10,
-"speaker": "Ben",
-"parts": [
-"Nice. We can ",
-{
-"id": "10",
-"blank": "share"
-},
-" if you want."
-]
-}
-]
-}
-],
-"grammarNotes": [
-{
-"title": "Nói điều mình muốn với “feel like”",
-"explanation": "Dùng “feel like + V-ing” để nói bạn đang muốn làm gì.",
-"example": "Sure. What do you feel like eating?"
-},
-{
-"title": "Chọn món với “I'll get...”",
-"explanation": "Dùng “I'll get + món” khi bạn quyết định mình sẽ chọn hoặc gọi món gì.",
-"example": "That sounds good. I'll get the muffin."
-}
-]
+  "metadata": {
+    "courseId": "coffee-shop",
+    "dialogueId": "choosing-a-snack",
+    "title": "Chọn đồ ăn nhẹ",
+    "level": "a1",
+    "situation": "Ben và Emma đang ngồi ở quán cà phê. Ben muốn gọi thêm một món ăn nhẹ và hỏi Emma xem món nào nghe ngon hoặc phù hợp.",
+    "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+    "thumbnail": "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp",
+    "a1ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "teachesContractions": [
+      "I'll"
+    ],
+    "localized": {
+      "courseTitle": {
+        "vi": "Quán cà phê",
+        "en": "Coffee Shop"
+      },
+      "courseDescription": {
+        "vi": "Luyện hội thoại khi gọi đồ uống và trò chuyện ở quán cà phê.",
+        "en": "Practice ordering drinks and talking at a café."
+      },
+      "title": {
+        "vi": "Chọn đồ ăn nhẹ",
+        "en": "Choosing a Snack"
+      },
+      "description": {
+        "vi": "Ben và Emma đang ngồi ở quán cà phê. Ben muốn gọi thêm một món ăn nhẹ và hỏi Emma xem món nào nghe ngon hoặc phù hợp.",
+        "en": "Ben and Emma choose a snack together at a café."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "I'm a little hungry. Can we get snacks?",
+      "practicePriority": "important",
+      "translation": "Mình hơi đói. Chúng ta gọi món ăn nhẹ nhé?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Sure. What do you feel like eating?",
+      "practicePriority": "veryImportant",
+      "translation": "Được chứ. Bạn muốn ăn gì?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "Something small. I don't want a big meal.",
+      "practicePriority": "important",
+      "translation": "Món gì đó nhỏ thôi. Mình không muốn ăn một bữa lớn.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "They have muffins, cookies, and sandwiches.",
+      "practicePriority": "simple",
+      "translation": "Ở đây có bánh muffin, bánh quy và bánh sandwich.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "The chocolate muffin looks good.",
+      "practicePriority": "important",
+      "translation": "Bánh muffin sô-cô-la trông ngon đấy.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "Is the muffin very sweet, Emma?",
+      "practicePriority": "important",
+      "translation": "Bánh muffin có ngọt lắm không, Emma?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "Not really. It's soft and a little sweet.",
+      "practicePriority": "important",
+      "translation": "Không hẳn. Nó mềm và hơi ngọt.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "That sounds good. I'll get the muffin.",
+      "practicePriority": "veryImportant",
+      "translation": "Nghe ngon đấy. Mình sẽ chọn bánh muffin.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "Good choice. I want a cookie, too.",
+      "practicePriority": "simple",
+      "translation": "Lựa chọn hay đấy. Mình cũng muốn một chiếc bánh quy.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Nice. We can share if you want.",
+      "practicePriority": "important",
+      "translation": "Hay đấy. Chúng ta có thể chia sẻ nếu bạn muốn.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "a little hungry",
+      "pronunciation": "/ə ˈlɪtl ˈhʌŋɡri/",
+      "meaning": "hơi đói",
+      "example": "I'm a little hungry now."
+    },
+    {
+      "word": "feel like eating",
+      "pronunciation": "/fiːl laɪk ˈiːtɪŋ/",
+      "meaning": "muốn ăn",
+      "example": "What do you feel like eating?"
+    },
+    {
+      "word": "something small",
+      "pronunciation": "/ˈsʌmθɪŋ smɔːl/",
+      "meaning": "món gì đó nhỏ",
+      "example": "I want something small."
+    },
+    {
+      "word": "big meal",
+      "pronunciation": "/bɪɡ miːl/",
+      "meaning": "bữa ăn lớn",
+      "example": "I don't want a big meal."
+    },
+    {
+      "word": "looks good",
+      "pronunciation": "/lʊks ɡʊd/",
+      "meaning": "trông ngon / trông hấp dẫn",
+      "example": "That sandwich looks good."
+    },
+    {
+      "word": "very sweet",
+      "pronunciation": "/ˈveri swiːt/",
+      "meaning": "rất ngọt",
+      "example": "Is this cake very sweet?"
+    },
+    {
+      "word": "a little sweet",
+      "pronunciation": "/ə ˈlɪtl swiːt/",
+      "meaning": "hơi ngọt",
+      "example": "The cookie is a little sweet."
+    },
+    {
+      "word": "Good choice",
+      "pronunciation": "/ɡʊd tʃɔɪs/",
+      "meaning": "Lựa chọn hay",
+      "example": "A muffin? Good choice."
+    },
+    {
+      "word": "share",
+      "pronunciation": "/ʃer/",
+      "meaning": "chia sẻ, chia nhau",
+      "example": "We can share this sandwich."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "dialogueLineId": 1,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "I'm a little ",
+        ". Can we get snacks?"
+      ],
+      "answers": [
+        "hungry"
+      ],
+      "speaker": "Ben",
+      "transcript": "I'm a little hungry. Can we get snacks?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "dialogueLineId": 2,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Sure. What do you feel like ",
+        "?"
+      ],
+      "answers": [
+        "eating"
+      ],
+      "speaker": "Emma",
+      "transcript": "Sure. What do you feel like eating?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "dialogueLineId": 2,
+      "type": "multipleChoice",
+      "mcCategory": "comprehension",
+      "question": "Emma muốn biết điều gì?",
+      "options": [
+        "Món Ben muốn ăn",
+        "Giá cà phê",
+        "Địa chỉ quán cà phê",
+        "Giờ quán đóng cửa"
+      ],
+      "answer": "Món Ben muốn ăn",
+      "optionFeedback": [
+        "Đúng. Emma hỏi Ben muốn ăn gì.",
+        "“Giá cà phê” không phù hợp. Emma hỏi Ben muốn ăn gì.",
+        "“Địa chỉ quán cà phê” không phù hợp. Emma hỏi Ben muốn ăn gì.",
+        "“Giờ quán đóng cửa” không phù hợp. Emma hỏi Ben muốn ăn gì."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Emma muốn biết điều gì?",
+          "en": "What does Emma want to know?"
+        },
+        "options": [
+          {
+            "vi": "Món Ben muốn ăn",
+            "en": "What Ben wants to eat"
+          },
+          {
+            "vi": "Giá cà phê",
+            "en": "How much the coffee costs"
+          },
+          {
+            "vi": "Địa chỉ quán cà phê",
+            "en": "Where the café is"
+          },
+          {
+            "vi": "Giờ quán đóng cửa",
+            "en": "When the café closes"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Emma hỏi Ben muốn ăn gì.",
+            "en": "Correct. Emma asks what Ben feels like eating."
+          },
+          {
+            "vi": "“Giá cà phê” không phù hợp. Emma hỏi Ben muốn ăn gì.",
+            "en": "“How much the coffee costs” does not fit. Emma asks what Ben feels like eating."
+          },
+          {
+            "vi": "“Địa chỉ quán cà phê” không phù hợp. Emma hỏi Ben muốn ăn gì.",
+            "en": "“Where the café is” does not fit. Emma asks what Ben feels like eating."
+          },
+          {
+            "vi": "“Giờ quán đóng cửa” không phù hợp. Emma hỏi Ben muốn ăn gì.",
+            "en": "“When the café closes” does not fit. Emma asks what Ben feels like eating."
+          }
+        ]
+      },
+      "speaker": "Emma",
+      "transcript": "Sure. What do you feel like eating?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
+    },
+    {
+      "id": 4,
+      "dialogueLineId": 3,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Something small. I don't want a big ",
+        "."
+      ],
+      "answers": [
+        "meal"
+      ],
+      "speaker": "Ben",
+      "transcript": "Something small. I don't want a big meal.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "dialogueLineId": 4,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "They have muffins, ",
+        ", and sandwiches."
+      ],
+      "answers": [
+        "cookies"
+      ],
+      "speaker": "Emma",
+      "transcript": "They have muffins, cookies, and sandwiches.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
+    },
+    {
+      "id": 6,
+      "dialogueLineId": 4,
+      "type": "multipleChoice",
+      "mcCategory": "comprehension",
+      "question": "Quán có những món ăn nhẹ nào?",
+      "options": [
+        "Súp và cơm",
+        "Bánh muffin, bánh quy và bánh mì kẹp",
+        "Salad và mì",
+        "Táo và cam"
+      ],
+      "answer": "Bánh muffin, bánh quy và bánh mì kẹp",
+      "optionFeedback": [
+        "“Súp và cơm” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+        "Đúng. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+        "“Salad và mì” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+        "“Táo và cam” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Quán có những món ăn nhẹ nào?",
+          "en": "Which snacks does the café have?"
+        },
+        "options": [
+          {
+            "vi": "Súp và cơm",
+            "en": "Soup and rice"
+          },
+          {
+            "vi": "Bánh muffin, bánh quy và bánh mì kẹp",
+            "en": "Muffins, cookies, and sandwiches"
+          },
+          {
+            "vi": "Salad và mì",
+            "en": "Salad and noodles"
+          },
+          {
+            "vi": "Táo và cam",
+            "en": "Apples and oranges"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Súp và cơm” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+            "en": "“Soup and rice” does not fit. Emma names muffins, cookies, and sandwiches."
+          },
+          {
+            "vi": "Đúng. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+            "en": "Correct. Emma names muffins, cookies, and sandwiches."
+          },
+          {
+            "vi": "“Salad và mì” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+            "en": "“Salad and noodles” does not fit. Emma names muffins, cookies, and sandwiches."
+          },
+          {
+            "vi": "“Táo và cam” không phù hợp. Emma kể tên muffin, bánh quy và bánh mì kẹp.",
+            "en": "“Apples and oranges” does not fit. Emma names muffins, cookies, and sandwiches."
+          }
+        ]
+      },
+      "speaker": "Emma",
+      "transcript": "They have muffins, cookies, and sandwiches.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
+    },
+    {
+      "id": 7,
+      "dialogueLineId": 5,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "The chocolate ",
+        " looks good."
+      ],
+      "answers": [
+        "muffin"
+      ],
+      "speaker": "Emma",
+      "transcript": "The chocolate muffin looks good.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
+    },
+    {
+      "id": 8,
+      "dialogueLineId": 6,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Is the muffin very ",
+        ", Emma?"
+      ],
+      "answers": [
+        "sweet"
+      ],
+      "speaker": "Ben",
+      "transcript": "Is the muffin very sweet, Emma?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
+    },
+    {
+      "id": 9,
+      "dialogueLineId": 6,
+      "type": "multipleChoice",
+      "mcCategory": "grammar",
+      "question": "Ben dùng Is để hỏi điều gì?",
+      "options": [
+        "Giá trà",
+        "Giờ mở cửa của quán",
+        "Bánh muffin có ngọt không",
+        "Mật khẩu Wi-Fi"
+      ],
+      "answer": "Bánh muffin có ngọt không",
+      "optionFeedback": [
+        "“Giá trà” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
+        "“Giờ mở cửa của quán” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
+        "Đúng. Ben hỏi bánh muffin có ngọt lắm không.",
+        "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Ben dùng Is để hỏi điều gì?",
+          "en": "What does Ben use Is to ask about?"
+        },
+        "options": [
+          {
+            "vi": "Giá trà",
+            "en": "The price of tea"
+          },
+          {
+            "vi": "Giờ mở cửa của quán",
+            "en": "The café opening hours"
+          },
+          {
+            "vi": "Bánh muffin có ngọt không",
+            "en": "Whether the muffin is sweet"
+          },
+          {
+            "vi": "Mật khẩu Wi-Fi",
+            "en": "The Wi-Fi password"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Giá trà” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
+            "en": "“The price of tea” does not fit. Ben asks whether the muffin is very sweet."
+          },
+          {
+            "vi": "“Giờ mở cửa của quán” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
+            "en": "“The café opening hours” does not fit. Ben asks whether the muffin is very sweet."
+          },
+          {
+            "vi": "Đúng. Ben hỏi bánh muffin có ngọt lắm không.",
+            "en": "Correct. Ben asks whether the muffin is very sweet."
+          },
+          {
+            "vi": "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
+            "en": "“The Wi-Fi password” does not fit. Ben asks whether the muffin is very sweet."
+          }
+        ]
+      },
+      "speaker": "Ben",
+      "transcript": "Is the muffin very sweet, Emma?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3",
+      "mcTarget": "Is"
+    },
+    {
+      "id": 10,
+      "dialogueLineId": 7,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Not really. It's ",
+        " and a little sweet."
+      ],
+      "answers": [
+        "soft"
+      ],
+      "speaker": "Emma",
+      "transcript": "Not really. It's soft and a little sweet.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
+    },
+    {
+      "id": 11,
+      "dialogueLineId": 8,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "That sounds good. ",
+        " get the muffin."
+      ],
+      "answers": [
+        "I'll"
+      ],
+      "speaker": "Ben",
+      "transcript": "That sounds good. I'll get the muffin.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
+    },
+    {
+      "id": 12,
+      "dialogueLineId": 9,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Good choice. I want a ",
+        ", too."
+      ],
+      "answers": [
+        "cookie"
+      ],
+      "speaker": "Emma",
+      "transcript": "Good choice. I want a cookie, too.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3"
+    },
+    {
+      "id": 13,
+      "dialogueLineId": 10,
+      "type": "fillBlank",
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blank"
+        },
+        "instruction": {
+          "vi": "Nghe câu thoại và điền từ còn thiếu.",
+          "en": "Listen to the line and fill in the missing word."
+        }
+      },
+      "parts": [
+        "Nice. We can ",
+        " if you want."
+      ],
+      "answers": [
+        "share"
+      ],
+      "speaker": "Ben",
+      "transcript": "Nice. We can share if you want.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
+    },
+    {
+      "id": 14,
+      "dialogueLineId": 10,
+      "type": "multipleChoice",
+      "mcCategory": "usage",
+      "question": "Cụm can share thể hiện điều gì?",
+      "options": [
+        "Một yêu cầu tính tiền",
+        "Một lời phàn nàn về món ăn nhẹ",
+        "Một câu hỏi về giá",
+        "Một lời đề nghị chia sẻ"
+      ],
+      "answer": "Một lời đề nghị chia sẻ",
+      "optionFeedback": [
+        "“Một yêu cầu tính tiền” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+        "“Một lời phàn nàn về món ăn nhẹ” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+        "“Một câu hỏi về giá” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+        "Đúng. Ben nói hai người có thể chia sẻ món ăn."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Cụm can share thể hiện điều gì?",
+          "en": "What does can share express here?"
+        },
+        "options": [
+          {
+            "vi": "Một yêu cầu tính tiền",
+            "en": "A request for the bill"
+          },
+          {
+            "vi": "Một lời phàn nàn về món ăn nhẹ",
+            "en": "A complaint about the snack"
+          },
+          {
+            "vi": "Một câu hỏi về giá",
+            "en": "A question about the price"
+          },
+          {
+            "vi": "Một lời đề nghị chia sẻ",
+            "en": "An offer to share"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Một yêu cầu tính tiền” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+            "en": "“A request for the bill” does not fit. Ben says they can share the snack."
+          },
+          {
+            "vi": "“Một lời phàn nàn về món ăn nhẹ” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+            "en": "“A complaint about the snack” does not fit. Ben says they can share the snack."
+          },
+          {
+            "vi": "“Một câu hỏi về giá” không phù hợp. Ben nói hai người có thể chia sẻ món ăn.",
+            "en": "“A question about the price” does not fit. Ben says they can share the snack."
+          },
+          {
+            "vi": "Đúng. Ben nói hai người có thể chia sẻ món ăn.",
+            "en": "Correct. Ben says they can share the snack."
+          }
+        ]
+      },
+      "speaker": "Ben",
+      "transcript": "Nice. We can share if you want.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3",
+      "mcTarget": "can share"
+    },
+    {
+      "id": 15,
+      "type": "dialogueCloze",
+      "localized": {
+        "title": {
+          "vi": "Ôn tập hội thoại",
+          "en": "Review the dialogue"
+        },
+        "instruction": {
+          "vi": "Hoàn thành các chỗ trống trong hội thoại.",
+          "en": "Complete the blanks in the dialogue."
+        }
+      },
+      "lines": [
+        {
+          "dialogueLineId": 1,
+          "speaker": "Ben",
+          "parts": [
+            "I'm a little ",
+            {
+              "id": "1",
+              "blank": "hungry"
+            },
+            ". Can we get snacks?"
+          ]
+        },
+        {
+          "dialogueLineId": 2,
+          "speaker": "Emma",
+          "parts": [
+            "Sure. What do you feel like eating?"
+          ]
+        },
+        {
+          "dialogueLineId": 3,
+          "speaker": "Ben",
+          "parts": [
+            "Something small. I don't want a big meal."
+          ]
+        },
+        {
+          "dialogueLineId": 4,
+          "speaker": "Emma",
+          "parts": [
+            "They have muffins, ",
+            {
+              "id": "2",
+              "blank": "cookies"
+            },
+            ", and sandwiches."
+          ]
+        },
+        {
+          "dialogueLineId": 5,
+          "speaker": "Emma",
+          "parts": [
+            "The chocolate muffin looks good."
+          ]
+        },
+        {
+          "dialogueLineId": 6,
+          "speaker": "Ben",
+          "parts": [
+            "Is the muffin very sweet, Emma?"
+          ]
+        },
+        {
+          "dialogueLineId": 7,
+          "speaker": "Emma",
+          "parts": [
+            "Not really. It's ",
+            {
+              "id": "3",
+              "blank": "soft"
+            },
+            " and a little sweet."
+          ]
+        },
+        {
+          "dialogueLineId": 8,
+          "speaker": "Ben",
+          "parts": [
+            "That sounds good. I'll get the muffin."
+          ]
+        },
+        {
+          "dialogueLineId": 9,
+          "speaker": "Emma",
+          "parts": [
+            "Good choice. I want a cookie, too."
+          ]
+        },
+        {
+          "dialogueLineId": 10,
+          "speaker": "Ben",
+          "parts": [
+            "Nice. We can ",
+            {
+              "id": "4",
+              "blank": "share"
+            },
+            " if you want."
+          ]
+        }
+      ]
+    }
+  ],
+  "grammarNotes": [
+    {
+      "title": "Hỏi sở thích với feel like",
+      "explanation": "Dùng feel like + động từ thêm -ing để hỏi ai đó muốn làm gì.",
+      "example": "Sure. What do you feel like eating?",
+      "localized": {
+        "title": {
+          "vi": "Hỏi sở thích với feel like",
+          "en": "Asking with feel like"
+        },
+        "explanation": {
+          "vi": "Dùng feel like + động từ thêm -ing để hỏi ai đó muốn làm gì.",
+          "en": "Use feel like + a verb ending in -ing to ask what someone wants to do."
+        }
+      }
+    },
+    {
+      "title": "Chọn món với I’ll get",
+      "explanation": "Dùng I’ll get để nói món bạn quyết định chọn.",
+      "example": "That sounds good. I'll get the muffin.",
+      "localized": {
+        "title": {
+          "vi": "Chọn món với I’ll get",
+          "en": "Choosing with I’ll get"
+        },
+        "explanation": {
+          "vi": "Dùng I’ll get để nói món bạn quyết định chọn.",
+          "en": "Use I’ll get to say what you decide to order."
+        }
+      }
+    }
+  ]
 }

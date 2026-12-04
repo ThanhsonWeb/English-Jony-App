@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop",
+  "dialogueId": "fixing-an-order",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wrong": {
+      "word": "wrong",
+      "meaning": "",
+      "pos": []
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ordered": {
+      "word": "ordered",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-got": {
+      "word": "got",
+      "meaning": "",
+      "pos": []
+    },
+    "word-large": {
+      "word": "large",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cappuccino": {
+      "word": "cappuccino",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "",
+      "pos": []
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me. I think this is the wrong drink.",
+      "translation": "Xin lỗi. Tôi nghĩ đây là đồ uống không đúng.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "I",
+        "think",
+        "this",
+        "is",
+        "the",
+        "wrong",
+        "drink"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-i",
+        "word-think",
+        "word-this",
+        "word-is",
+        "word-the",
+        "word-wrong",
+        "word-drink"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Alex",
+      "text": "I'm sorry. What did you order?",
+      "translation": "Tôi xin lỗi. Bạn đã gọi món gì?",
+      "tokens": [
+        "I'm",
+        "sorry",
+        "What",
+        "did",
+        "you",
+        "order"
+      ],
+      "words": [
+        "word-i'm",
+        "word-sorry",
+        "word-what",
+        "word-did",
+        "word-you",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I ordered a small latte.",
+      "translation": "Tôi đã gọi một ly latte nhỏ.",
+      "tokens": [
+        "I",
+        "ordered",
+        "a",
+        "small",
+        "latte"
+      ],
+      "words": [
+        "word-i",
+        "word-ordered",
+        "word-a",
+        "word-small",
+        "word-latte"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Alex",
+      "text": "And what drink did you get?",
+      "translation": "Vậy bạn đã nhận được đồ uống gì?",
+      "tokens": [
+        "And",
+        "what",
+        "drink",
+        "did",
+        "you",
+        "get"
+      ],
+      "words": [
+        "word-and",
+        "word-what",
+        "word-drink",
+        "word-did",
+        "word-you",
+        "word-get"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "I got a large cappuccino.",
+      "translation": "Tôi nhận được một ly cappuccino lớn.",
+      "tokens": [
+        "I",
+        "got",
+        "a",
+        "large",
+        "cappuccino"
+      ],
+      "words": [
+        "word-i",
+        "word-got",
+        "word-a",
+        "word-large",
+        "word-cappuccino"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "You're right. That's not your order.",
+      "translation": "Bạn nói đúng. Đó không phải món bạn đã gọi.",
+      "tokens": [
+        "You're",
+        "right",
+        "That's",
+        "not",
+        "your",
+        "order"
+      ],
+      "words": [
+        "word-you're",
+        "word-right",
+        "word-that's",
+        "word-not",
+        "word-your",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Could you check my order, please?",
+      "translation": "Bạn có thể kiểm tra lại món tôi đã gọi được không?",
+      "tokens": [
+        "Could",
+        "you",
+        "check",
+        "my",
+        "order",
+        "please"
+      ],
+      "words": [
+        "word-could",
+        "word-you",
+        "word-check",
+        "word-my",
+        "word-order",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "Of course. You ordered a small latte.",
+      "translation": "Tất nhiên. Bạn đã gọi một ly latte nhỏ.",
+      "tokens": [
+        "Of",
+        "course",
+        "You",
+        "ordered",
+        "a",
+        "small",
+        "latte"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-you",
+        "word-ordered",
+        "word-a",
+        "word-small",
+        "word-latte"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Yes, that's right. Thank you.",
+      "translation": "Vâng, đúng rồi. Cảm ơn bạn.",
+      "tokens": [
+        "Yes",
+        "that's",
+        "right",
+        "Thank",
+        "you"
+      ],
+      "words": [
+        "word-yes",
+        "word-that's",
+        "word-right",
+        "word-thank",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "No problem. I'll make the right drink for you.",
+      "translation": "Không sao. Tôi sẽ làm đúng món cho bạn.",
+      "tokens": [
+        "No",
+        "problem",
+        "I'll",
+        "make",
+        "the",
+        "right",
+        "drink",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-i'll",
+        "word-make",
+        "word-the",
+        "word-right",
+        "word-drink",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": []
+    }
+  }
+}

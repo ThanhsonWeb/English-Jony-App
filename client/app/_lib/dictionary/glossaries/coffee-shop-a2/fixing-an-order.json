@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-a2",
+  "dialogueId": "fixing-an-order",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "khách tại quán cà phê"
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": "nhân viên quán cà phê"
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "xin lỗi",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-received": {
+      "word": "received",
+      "meaning": "đã nhận",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-wrong": {
+      "word": "wrong",
+      "meaning": "sai",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "đã",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "gọi món",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-earlier": {
+      "word": "earlier",
+      "meaning": "trước đó",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-ordered": {
+      "word": "ordered",
+      "meaning": "đã gọi",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "cà phê latte",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-cup": {
+      "word": "cup",
+      "meaning": "ly",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông có vẻ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-larger": {
+      "word": "larger",
+      "meaning": "lớn hơn",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-understand": {
+      "word": "understand",
+      "meaning": "hiểu",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-kind": {
+      "word": "kind",
+      "meaning": "loại",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-receive": {
+      "word": "receive",
+      "meaning": "nhận",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-instead": {
+      "word": "instead",
+      "meaning": "thay vào đó",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-large": {
+      "word": "large",
+      "meaning": "lớn",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-cappuccino": {
+      "word": "cappuccino",
+      "meaning": "cà phê cappuccino",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không phải",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "bạn",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "đúng",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-right-immediately": {
+      "word": "right",
+      "meaning": "ngay",
+      "pos": ["trạng từ"]
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "trợ động từ",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-match": {
+      "word": "match",
+      "meaning": "khớp",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bạn",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-original": {
+      "word": "original",
+      "meaning": "ban đầu",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "kiểm tra",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "vui lòng",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "khi",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-fix": {
+      "word": "fix",
+      "meaning": "sửa lại",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "điều đó",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "vì",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-checking": {
+      "word": "checking",
+      "meaning": "kiểm tra",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "làm",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-correct": {
+      "word": "correct",
+      "meaning": "đúng",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-away": {
+      "word": "away",
+      "meaning": "ngay",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-order-noun": {
+      "word": "order",
+      "meaning": "đơn hàng",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "phrase-1-0": {
+      "word": "excuse me",
+      "meaning": "xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-7-1": {
+      "word": "could you",
+      "meaning": "bạn có thể",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-10-2": {
+      "word": "right away",
+      "meaning": "ngay lập tức",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me, I think I received the wrong drink today.",
+      "translation": "Xin lỗi, mình nghĩ hôm nay mình đã nhận nhầm đồ uống.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "I",
+        "think",
+        "I",
+        "received",
+        "the",
+        "wrong",
+        "drink",
+        "today"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-i",
+        "word-think",
+        "word-i",
+        "word-received",
+        "word-the",
+        "word-wrong",
+        "word-drink",
+        "word-today"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Excuse me",
+          "entry": "phrase-1-0"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Alex",
+      "text": "I'm sorry about that. What drink did you order earlier?",
+      "translation": "Mình xin lỗi về việc đó. Trước đó bạn đã gọi đồ uống gì?",
+      "tokens": [
+        "I'm",
+        "sorry",
+        "about",
+        "that",
+        "What",
+        "drink",
+        "did",
+        "you",
+        "order",
+        "earlier"
+      ],
+      "words": [
+        "word-i'm",
+        "word-sorry",
+        "word-about",
+        "word-that",
+        "word-what",
+        "word-drink",
+        "word-did",
+        "word-you",
+        "word-order",
+        "word-earlier"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I ordered a small latte, but this cup looks much larger.",
+      "translation": "Mình đã gọi một ly latte nhỏ, nhưng ly này trông lớn hơn nhiều.",
+      "tokens": [
+        "I",
+        "ordered",
+        "a",
+        "small",
+        "latte",
+        "but",
+        "this",
+        "cup",
+        "looks",
+        "much",
+        "larger"
+      ],
+      "words": [
+        "word-i",
+        "word-ordered",
+        "word-a",
+        "word-small",
+        "word-latte",
+        "word-but",
+        "word-this",
+        "word-cup",
+        "word-looks",
+        "word-much",
+        "word-larger"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Alex",
+      "text": "I understand. What kind of drink did you receive instead?",
+      "translation": "Mình hiểu rồi. Vậy bạn đã nhận loại đồ uống nào?",
+      "tokens": [
+        "I",
+        "understand",
+        "What",
+        "kind",
+        "of",
+        "drink",
+        "did",
+        "you",
+        "receive",
+        "instead"
+      ],
+      "words": [
+        "word-i",
+        "word-understand",
+        "word-what",
+        "word-kind",
+        "word-of",
+        "word-drink",
+        "word-did",
+        "word-you",
+        "word-receive",
+        "word-instead"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "I received a large cappuccino, not the small latte I ordered.",
+      "translation": "Mình nhận một ly cappuccino lớn, không phải latte nhỏ đã gọi.",
+      "tokens": [
+        "I",
+        "received",
+        "a",
+        "large",
+        "cappuccino",
+        "not",
+        "the",
+        "small",
+        "latte",
+        "I",
+        "ordered"
+      ],
+      "words": [
+        "word-i",
+        "word-received",
+        "word-a",
+        "word-large",
+        "word-cappuccino",
+        "word-not",
+        "word-the",
+        "word-small",
+        "word-latte",
+        "word-i",
+        "word-ordered"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "You're right. That cappuccino does not match your original order.",
+      "translation": "Bạn nói đúng. Ly cappuccino đó không khớp với món bạn đã gọi.",
+      "tokens": [
+        "You're",
+        "right",
+        "That",
+        "cappuccino",
+        "does",
+        "not",
+        "match",
+        "your",
+        "original",
+        "order"
+      ],
+      "words": [
+        "word-you're",
+        "word-right",
+        "word-that",
+        "word-cappuccino",
+        "word-does",
+        "word-not",
+        "word-match",
+        "word-your",
+        "word-original",
+        "word-order-noun"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Could you check my order again, please, when you have time?",
+      "translation": "Bạn có thể kiểm tra lại đơn giúp mình khi có thời gian không?",
+      "tokens": [
+        "Could",
+        "you",
+        "check",
+        "my",
+        "order",
+        "again",
+        "please",
+        "when",
+        "you",
+        "have",
+        "time"
+      ],
+      "words": [
+        "word-could",
+        "word-you",
+        "word-check",
+        "word-my",
+        "word-order-noun",
+        "word-again",
+        "word-please",
+        "word-when",
+        "word-you",
+        "word-have",
+        "word-time"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Could you",
+          "entry": "phrase-7-1"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "Of course. You ordered a small latte, and I can fix this.",
+      "translation": "Tất nhiên. Bạn đã gọi latte nhỏ và mình có thể sửa lại.",
+      "tokens": [
+        "Of",
+        "course",
+        "You",
+        "ordered",
+        "a",
+        "small",
+        "latte",
+        "and",
+        "I",
+        "can",
+        "fix",
+        "this"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-you",
+        "word-ordered",
+        "word-a",
+        "word-small",
+        "word-latte",
+        "word-and",
+        "word-i",
+        "word-can",
+        "word-fix",
+        "word-this"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Yes, that's right. Thank you for checking my order for me.",
+      "translation": "Vâng, đúng rồi. Cảm ơn bạn đã kiểm tra đơn giúp mình.",
+      "tokens": [
+        "Yes",
+        "that's",
+        "right",
+        "Thank",
+        "you",
+        "for",
+        "checking",
+        "my",
+        "order",
+        "for",
+        "me"
+      ],
+      "words": [
+        "word-yes",
+        "word-that's",
+        "word-right",
+        "word-thank",
+        "word-you",
+        "word-for",
+        "word-checking",
+        "word-my",
+        "word-order-noun",
+        "word-for",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "No problem. I'll make the correct latte for you right away.",
+      "translation": "Không sao. Mình sẽ làm ngay ly latte đúng cho bạn.",
+      "tokens": [
+        "No",
+        "problem",
+        "I'll",
+        "make",
+        "the",
+        "correct",
+        "latte",
+        "for",
+        "you",
+        "right",
+        "away"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-i'll",
+        "word-make",
+        "word-the",
+        "word-correct",
+        "word-latte",
+        "word-for",
+        "word-you",
+        "word-right-immediately",
+        "word-away"
+      ],
+      "phrases": [
+        {
+          "start": 9,
+          "end": 10,
+          "text": "right away",
+          "entry": "phrase-10-2"
+        }
+      ]
+    }
+  }
+}

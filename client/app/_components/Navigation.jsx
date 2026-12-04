@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import Image from "next/image";
 import { Link, usePathname } from "@/i18n/navigation";
 import AuthButtons from "./AuthButtons";
 import Logo from "./Logo";
@@ -10,25 +9,50 @@ import { useAuth } from "../_contexts/AuthContext";
 import { useTranslations } from "next-intl";
 import styles from "./Navigation.module.css";
 import {
-	BookOpen,
 	House,
 	Menu,
 	X,
 } from "lucide-react";
 
 const desktopLinks = [
-	{ key: "dialogue", href: "/dialogue", image: "/icons/nav/dialogue.webp" },
-	{ key: "wordlist", href: "/wordlist", image: "/icons/nav/notebook.webp" },
-	{ key: "rank", href: "/rank", image: "/icons/nav/leaderboard.webp" },
+	{ key: "dialogue", href: "/dialogue", icon: "dialogue" },
+	{ key: "wordlist", href: "/wordlist", icon: "notebook" },
+	{ key: "rank", href: "/rank", icon: "rank" },
 ];
 
 const mobileLinks = [
 	{ key: "home", href: "/", icon: House },
-	{ key: "dialogue", href: "/dialogue", image: "/icons/nav/dialogue.webp" },
-	{ key: "stories", href: "/dialogue?category=story", icon: BookOpen },
-	{ key: "vocabulary", href: "/wordlist", image: "/icons/nav/notebook.webp" },
-	{ key: "rank", href: "/rank", image: "/icons/nav/leaderboard.webp" },
+	{ key: "dialogue", href: "/dialogue", icon: "dialogue" },
+	{ key: "vocabulary", href: "/wordlist", icon: "notebook" },
+	{ key: "rank", href: "/rank", icon: "rank" },
 ];
+
+const iconColors = {
+	dialogue: "text-teal-500 dark:text-teal-400",
+	notebook: "text-sky-500 dark:text-sky-400",
+	rank: "text-amber-500 dark:text-amber-400",
+};
+
+function NavigationIcon({ icon, active }) {
+	return (
+		<svg viewBox="0 0 24 24" className={`h-[30px] w-[30px] shrink-0 transition-[filter] ${iconColors[icon]} ${active ? "brightness-110" : "group-hover:brightness-110"}`} fill="currentColor" aria-hidden="true">
+			{icon === "dialogue" && <>
+				<path className="fill-emerald-400/50" d="M10 3h7a4 4 0 0 1 4 4v4.3a4 4 0 0 1-1.5 3.1v2.1a.75.75 0 0 1-1.2.6l-2.3-1.8H10a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z" />
+				<path fillRule="evenodd" d="M6 8h7a4 4 0 0 1 4 4v3a4 4 0 0 1-4 4H8l-2.8 1.9A.75.75 0 0 1 4 20.3v-1.8A4 4 0 0 1 2 15v-3a4 4 0 0 1 4-4Zm.5 4.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm3 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm3 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" clipRule="evenodd" />
+			</>}
+			{icon === "notebook" && <>
+				<path className="fill-indigo-400" d="M15 2h3v5l-1.5-1L15 7z" />
+				<path opacity="0.5" d="M5 3h2v18H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" />
+				<path fillRule="evenodd" d="M8.5 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.5V3Zm3.5 5a.8.8 0 0 0 0 1.6h5a.8.8 0 0 0 0-1.6h-5Zm0 4a.8.8 0 0 0 0 1.6h5a.8.8 0 0 0 0-1.6h-5Z" clipRule="evenodd" />
+			</>}
+			{icon === "rank" && <>
+				<path opacity="0.5" d="M3 5h3v2H5v1a3 3 0 0 0 2.5 3L8 13a5 5 0 0 1-5-5V5Zm15 0h3v3a5 5 0 0 1-5 5l.5-2A3 3 0 0 0 19 8V7h-1V5ZM11 14h2v4h-2z" />
+				<path fillRule="evenodd" d="M6 3h12v5.2C18 12.8 15.6 15 12 15s-6-2.2-6-6.8V3Zm6 2.6-.9 1.9-2.1.3 1.5 1.5-.4 2.1 1.9-1 1.9 1-.4-2.1L15 7.8l-2.1-.3L12 5.6Z" clipRule="evenodd" />
+				<path className="fill-amber-600/70 dark:fill-amber-500/70" d="M8 18h8a1 1 0 0 1 1 1v2H7v-2a1 1 0 0 1 1-1Z" />
+			</>}
+		</svg>
+	);
+}
 
 const navItemActive =
 	"border-primary/25 bg-primary-soft text-brand-text shadow-sm shadow-primary/10 ring-1 ring-primary/10";
@@ -96,16 +120,16 @@ function Navigation() {
 		<div className="relative">
 			<nav aria-label={t("desktopLabel")} className="hidden lg:block">
 				<ul className={styles.desktopTray}>
-					{desktopLinks.map(({ key, href, image }) => {
+					{desktopLinks.map(({ key, href, icon }) => {
 						const isActive = activePathname === href || activePathname.startsWith(`${href}/`);
 						return (
 							<li key={key}>
 								<Link
 									href={href}
 									aria-current={isActive ? "page" : undefined}
-									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-all duration-200 ease-out active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-secondary hover:bg-slate-100/80 hover:text-main dark:hover:bg-white/5"}`}
+									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-all duration-200 ease-out active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white"}`}
 								>
-									<Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" />
+									<NavigationIcon icon={icon} active={isActive} />
 									<span>{t(key)}</span>
 								</Link>
 							</li>
@@ -159,21 +183,19 @@ function Navigation() {
 						</div>
 
 						<nav aria-label={t("mobileLabel")} className="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto overscroll-contain">
-							{mobileLinks.map(({ key, href, icon: Icon, image }) => {
+							{mobileLinks.map(({ key, href, icon }) => {
 								const isActive = key === "home"
 									? activePathname === "/"
-									: key === "stories"
-										? false
-										: activePathname === href || activePathname.startsWith(`${href}/`);
+									: activePathname === href || activePathname.startsWith(`${href}/`);
 								return (
 									<Link
 										key={key}
 										href={href}
 										onClick={closeDrawer}
 										aria-current={isActive ? "page" : undefined}
-										className={`group flex min-h-12 items-center ${image ? "gap-2.5" : "gap-3"} rounded-xl px-3.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${image ? `border-0 transition-all duration-200 active:scale-[0.98] motion-reduce:transition-none ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-secondary hover:bg-slate-100/80 hover:text-main dark:hover:bg-white/5"}` : `border font-medium transition-colors ${isActive ? navItemActive : navItemInactive}`}`}
+										className={`group flex min-h-12 items-center ${key !== "home" ? "gap-2.5" : "gap-3"} rounded-xl px-3.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${key !== "home" ? `border-0 transition-all duration-200 active:scale-[0.98] motion-reduce:transition-none ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white"}` : `border font-medium transition-colors ${isActive ? navItemActive : navItemInactive}`}`}
 									>
-										{image ? <Image src={image} alt="" width={28} height={28} className={`h-7 w-7 shrink-0 object-contain transition-all ${isActive ? "opacity-100" : "opacity-80 group-hover:opacity-100"}`} aria-hidden="true" /> : <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />}
+										{key === "home" ? <House className="h-5 w-5 shrink-0" strokeWidth={1.8} aria-hidden="true" /> : <NavigationIcon icon={icon} active={isActive} />}
 										<span>{t(key)}</span>
 									</Link>
 								);

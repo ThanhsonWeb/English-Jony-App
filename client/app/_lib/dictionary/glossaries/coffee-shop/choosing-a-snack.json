@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop",
+  "dialogueId": "choosing-a-snack",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "khách tại quán cà phê"
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "bạn của Ben"
+    }
+  },
+  "entries": {
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "một chút",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "đói",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "gọi",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-snacks": {
+      "word": "snacks",
+      "meaning": "đồ ăn nhẹ",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "được chứ",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ dùng trong câu hỏi",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-feel": {
+      "word": "feel",
+      "meaning": "cảm thấy",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "muốn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-eating": {
+      "word": "eating",
+      "meaning": "ăn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-something": {
+      "word": "something",
+      "meaning": "món gì đó",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-meal": {
+      "word": "meal",
+      "meaning": "bữa ăn",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "họ",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có bán",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-muffins": {
+      "word": "muffins",
+      "meaning": "bánh muffin",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-cookies": {
+      "word": "cookies",
+      "meaning": "bánh quy",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-sandwiches": {
+      "word": "sandwiches",
+      "meaning": "bánh sandwich",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-chocolate": {
+      "word": "chocolate",
+      "meaning": "sô-cô-la",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-muffin": {
+      "word": "muffin",
+      "meaning": "bánh muffin",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông có vẻ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "ngon",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-sweet": {
+      "word": "sweet",
+      "meaning": "ngọt",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "tên riêng"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "đại từ và động từ"
+      ]
+    },
+    "word-soft": {
+      "word": "soft",
+      "meaning": "mềm",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-choice": {
+      "word": "choice",
+      "meaning": "lựa chọn",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-cookie": {
+      "word": "cookie",
+      "meaning": "bánh quy",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "hay quá",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-share": {
+      "word": "share",
+      "meaning": "chia sẻ",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "nếu",
+      "pos": [
+        "liên từ"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I'm a little hungry. Can we get snacks?",
+      "translation": "Mình hơi đói. Chúng ta gọi món ăn nhẹ nhé?",
+      "tokens": [
+        "I'm",
+        "a",
+        "little",
+        "hungry",
+        "Can",
+        "we",
+        "get",
+        "snacks"
+      ],
+      "words": [
+        "word-i'm",
+        "word-a",
+        "word-little",
+        "word-hungry",
+        "word-can",
+        "word-we",
+        "word-get",
+        "word-snacks"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Sure. What do you feel like eating?",
+      "translation": "Được chứ. Bạn muốn ăn gì?",
+      "tokens": [
+        "Sure",
+        "What",
+        "do",
+        "you",
+        "feel",
+        "like",
+        "eating"
+      ],
+      "words": [
+        "word-sure",
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-feel",
+        "word-like",
+        "word-eating"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Something small. I don't want a big meal.",
+      "translation": "Món gì đó nhỏ thôi. Mình không muốn ăn một bữa lớn.",
+      "tokens": [
+        "Something",
+        "small",
+        "I",
+        "don't",
+        "want",
+        "a",
+        "big",
+        "meal"
+      ],
+      "words": [
+        "word-something",
+        "word-small",
+        "word-i",
+        "word-don't",
+        "word-want",
+        "word-a",
+        "word-big",
+        "word-meal"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "They have muffins, cookies, and sandwiches.",
+      "translation": "Ở đây có bánh muffin, bánh quy và bánh sandwich.",
+      "tokens": [
+        "They",
+        "have",
+        "muffins",
+        "cookies",
+        "and",
+        "sandwiches"
+      ],
+      "words": [
+        "word-they",
+        "word-have",
+        "word-muffins",
+        "word-cookies",
+        "word-and",
+        "word-sandwiches"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "The chocolate muffin looks good.",
+      "translation": "Bánh muffin sô-cô-la trông ngon đấy.",
+      "tokens": [
+        "The",
+        "chocolate",
+        "muffin",
+        "looks",
+        "good"
+      ],
+      "words": [
+        "word-the",
+        "word-chocolate",
+        "word-muffin",
+        "word-looks",
+        "word-good"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Is the muffin very sweet, Emma?",
+      "translation": "Bánh muffin có ngọt lắm không, Emma?",
+      "tokens": [
+        "Is",
+        "the",
+        "muffin",
+        "very",
+        "sweet",
+        "Emma"
+      ],
+      "words": [
+        "word-is",
+        "word-the",
+        "word-muffin",
+        "word-very",
+        "word-sweet",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Not really. It's soft and a little sweet.",
+      "translation": "Không hẳn. Nó mềm và hơi ngọt.",
+      "tokens": [
+        "Not",
+        "really",
+        "It's",
+        "soft",
+        "and",
+        "a",
+        "little",
+        "sweet"
+      ],
+      "words": [
+        "word-not",
+        "word-really",
+        "word-it's",
+        "word-soft",
+        "word-and",
+        "word-a",
+        "word-little",
+        "word-sweet"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "That sounds good. I'll get the muffin.",
+      "translation": "Nghe ngon đấy. Mình sẽ chọn bánh muffin.",
+      "tokens": [
+        "That",
+        "sounds",
+        "good",
+        "I'll",
+        "get",
+        "the",
+        "muffin"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-good",
+        "word-i'll",
+        "word-get",
+        "word-the",
+        "word-muffin"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Good choice. I want a cookie, too.",
+      "translation": "Lựa chọn hay đấy. Mình cũng muốn một chiếc bánh quy.",
+      "tokens": [
+        "Good",
+        "choice",
+        "I",
+        "want",
+        "a",
+        "cookie",
+        "too"
+      ],
+      "words": [
+        "word-good",
+        "word-choice",
+        "word-i",
+        "word-want",
+        "word-a",
+        "word-cookie",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Nice. We can share if you want.",
+      "translation": "Hay đấy. Chúng ta có thể chia sẻ nếu bạn muốn.",
+      "tokens": [
+        "Nice",
+        "We",
+        "can",
+        "share",
+        "if",
+        "you",
+        "want"
+      ],
+      "words": [
+        "word-nice",
+        "word-we",
+        "word-can",
+        "word-share",
+        "word-if",
+        "word-you",
+        "word-want"
+      ],
+      "phrases": []
+    }
+  }
+}

@@ -1,0 +1,190 @@
+StudyJony contextual glossary authoring — dialogue: coffee-shop/fixing-an-order
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=coffee-shop, dialogueId=fixing-an-order, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- coffee-shop fixing-an-order
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "coffee-shop",
+    "dialogueId": "fixing-an-order",
+    "title": "Sửa món đã gọi",
+    "level": "a1",
+    "situation": "Ben nhận ra đồ uống của mình không đúng và lịch sự nhờ Alex, nhân viên của quán, kiểm tra lại.",
+    "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+    "thumbnail": "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp"
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Excuse me. I think this is the wrong drink.",
+      "translation": "Xin lỗi. Tôi nghĩ đây là đồ uống không đúng.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Alex",
+      "text": "I'm sorry. What did you order?",
+      "translation": "Tôi xin lỗi. Bạn đã gọi món gì?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I ordered a small latte.",
+      "translation": "Tôi đã gọi một ly latte nhỏ.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Alex",
+      "text": "And what drink did you get?",
+      "translation": "Vậy bạn đã nhận được đồ uống gì?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "I got a large cappuccino.",
+      "translation": "Tôi nhận được một ly cappuccino lớn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Alex",
+      "text": "You're right. That's not your order.",
+      "translation": "Bạn nói đúng. Đó không phải món bạn đã gọi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Could you check my order, please?",
+      "translation": "Bạn có thể kiểm tra lại món tôi đã gọi được không?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Alex",
+      "text": "Of course. You ordered a small latte.",
+      "translation": "Tất nhiên. Bạn đã gọi một ly latte nhỏ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Yes, that's right. Thank you.",
+      "translation": "Vâng, đúng rồi. Cảm ơn bạn.",
+      "practicePriority": "simple",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Alex",
+      "text": "No problem. I'll make the right drink for you.",
+      "translation": "Không sao. Tôi sẽ làm đúng món cho bạn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "wrong drink",
+      "pronunciation": "/rɔːŋ drɪŋk/",
+      "meaning": "đồ uống không đúng",
+      "example": "I think this is the wrong drink."
+    },
+    {
+      "word": "order",
+      "pronunciation": "/ˈɔːr.dər/",
+      "meaning": "gọi món; món đã gọi",
+      "example": "What did you order?"
+    },
+    {
+      "word": "small latte",
+      "pronunciation": "/smɔːl ˈlɑː.teɪ/",
+      "meaning": "ly latte nhỏ",
+      "example": "I ordered a small latte."
+    },
+    {
+      "word": "cappuccino",
+      "pronunciation": "/ˌkæp.uˈtʃiː.noʊ/",
+      "meaning": "cà phê cappuccino",
+      "example": "I got a large cappuccino."
+    },
+    {
+      "word": "You're right",
+      "pronunciation": "/jʊr raɪt/",
+      "meaning": "Bạn nói đúng",
+      "example": "You're right. That's not your order."
+    },
+    {
+      "word": "check my order",
+      "pronunciation": "/tʃek maɪ ˈɔːr.dər/",
+      "meaning": "kiểm tra lại món tôi đã gọi",
+      "example": "Could you check my order, please?"
+    },
+    {
+      "word": "Of course",
+      "pronunciation": "/əv kɔːrs/",
+      "meaning": "Tất nhiên",
+      "example": "Of course. I can help you."
+    },
+    {
+      "word": "No problem",
+      "pronunciation": "/noʊ ˈprɑː.bləm/",
+      "meaning": "Không sao; không có gì",
+      "example": "No problem. I'll help you."
+    }
+  ]
+}

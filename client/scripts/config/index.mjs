@@ -1,6 +1,7 @@
 import askingForDirections from "./dialogues/asking-for-directions.mjs";
 import atAHotel from "./dialogues/at-a-hotel.mjs";
 import coffeeShop from "./dialogues/coffee-shop.mjs";
+import coffeeShopA2 from "./dialogues/coffee-shop-a2.mjs";
 import greetingsAndIntroductions from "./dialogues/greetings-and-introductions.mjs";
 import greetingsAndIntroductionsA2 from "./dialogues/greetings-and-introductions-a2.mjs";
 import everydayPlans from "./dialogues/everyday-plans.mjs";
@@ -20,6 +21,7 @@ export const dialogueCourseConfigs = [
 	weekendCamping,
 	askingForDirections,
 	coffeeShop,
+	coffeeShopA2,
 	everydayPlans,
 	atAHotel,
 	groceryStore,

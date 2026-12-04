@@ -38,6 +38,7 @@ function FillBlankTask({
 	const t = useTranslations("DialogueFeature");
 	const locale = useLocale();
 	const hint = task.localized?.hint?.[locale] ?? (locale === "vi" ? task.hint : undefined);
+	const blankFeedback = task.localized?.blankFeedback?.[locale] ?? (locale === "vi" ? task.blankFeedback : undefined);
 	const { loading: authLoading } = useAuth();
 	const isMultiBlank = Array.isArray(task.parts) && Array.isArray(task.answers);
 	const expectedAnswers = getExpectedAnswers(task);
@@ -190,11 +191,11 @@ function FillBlankTask({
 													placeholder="..."
 													style={{
 														width: getInputWidth(expectedAnswers[index]),
-														maxWidth: "100%",
+												maxWidth: "calc(100% - 0.5rem)",
 														borderBottomColor: getInputBorderColor(index),
 																		transition: review ? "none" : undefined,
 													}}
-																	className={`mx-1 inline-block max-w-full border-0 border-b-2 bg-transparent px-2 py-0.5 text-center text-white outline-none focus:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+															className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-2 py-0.5 text-center text-white outline-none focus:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
 												/>
 											)}
 										</Fragment>
@@ -251,6 +252,7 @@ function FillBlankTask({
 
 						{result === "wrong" && (
 							<div className="mt-3" role="status"><p className="flex items-center gap-2 text-sm text-red-400"><CircleX size={15} aria-hidden="true" />{t("wrongTryAgain")}</p>
+								{Array.isArray(blankFeedback) && expectedAnswers.map((_, index) => isWrongAnswer(index) && typeof blankFeedback[index] === "string" && blankFeedback[index].trim() ? <p key={index} className="mt-2 border-l-2 border-rose-400 py-1 pl-3 text-sm leading-relaxed text-slate-700 dark:text-slate-200"><strong>{t("blankNumber", { number: index + 1 })}:</strong> {blankFeedback[index]}</p> : null)}
 								{safeHint && <p className="mt-2 rounded-r border-l-2 border-emerald-500 bg-white/5 py-1.5 pl-3 text-sm text-slate-100"><strong className="text-emerald-400">{locale === "vi" ? "Gợi ý:" : "Hint:"}</strong> {safeHint}</p>}
 							</div>
 						)}

@@ -47,6 +47,10 @@ const courseImages = {
 	"naruto-season-1": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 };
+const combinedCourses = {
+	"greetings-and-introductions": "greetings-and-introductions-a2",
+	"coffee-shop": "coffee-shop-a2",
+};
 
 function getCourseImage(courseId) {
 	return courseImages[courseId] || "/hero-img.png";
@@ -117,11 +121,13 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const getLocalizedCourseValue = (course, field) => getLocalizedDialogueValue(course, field, locale);
 	const allCourses = useMemo(() => Object.values(lessonData), []);
 	const courses = useMemo(() => {
-		const a1 = allCourses.find((course) => course.id === "greetings-and-introductions");
-		if (!a1 || !allCourses.some((course) => course.id === "greetings-and-introductions-a2")) return allCourses;
+		const courseIds = new Set(allCourses.map((course) => course.id));
+		const availablePairs = Object.entries(combinedCourses).filter(([a1, a2]) => courseIds.has(a1) && courseIds.has(a2));
+		const secondaryIds = new Set(availablePairs.map(([, a2]) => a2));
+		const pairByPrimary = new Map(availablePairs);
 		return allCourses
-			.filter((course) => course.id !== "greetings-and-introductions-a2")
-			.map((course) => course.id === a1.id ? { ...course, catalogueLevelLabel: "A1–A2", catalogueSearchLevels: ["a1", "a2"] } : course);
+			.filter((course) => !secondaryIds.has(course.id))
+			.map((course) => pairByPrimary.has(course.id) ? { ...course, catalogueLevelLabel: "A1–A2", catalogueSearchLevels: ["a1", "a2"], secondaryCourseId: pairByPrimary.get(course.id) } : course);
 	}, [allCourses]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
@@ -524,7 +530,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
 									{(category ? items.slice(0, 3) : items).map((course) => {
 										const primaryStats = courseStats[course.id];
-										const secondary = course.catalogueLevelLabel ? lessonData["greetings-and-introductions-a2"] : null;
+										const secondary = course.secondaryCourseId ? lessonData[course.secondaryCourseId] : null;
 										const secondaryStats = secondary && courseStats[secondary.id];
 										const stats = secondaryStats ? { ...primaryStats, isCompleted: primaryStats.isCompleted || secondaryStats.isCompleted, isStarted: primaryStats.isStarted || secondaryStats.isStarted } : primaryStats;
 										const targetId = secondaryStats?.isStarted && (!primaryStats.isStarted || secondaryStats.latestUpdatedAt > primaryStats.latestUpdatedAt) ? secondary.id : course.id;

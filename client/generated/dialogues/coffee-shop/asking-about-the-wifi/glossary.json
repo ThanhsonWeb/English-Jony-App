@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop",
+  "dialogueId": "asking-about-the-wifi",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "khách tại quán cà phê"
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "bạn của Ben"
+    }
+  },
+  "entries": {
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "chỉ sự tồn tại",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-wi-fi": {
+      "word": "wi-fi",
+      "meaning": "Wi-Fi",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "đúng",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "miễn phí",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-what's": {
+      "word": "what's",
+      "meaning": "là gì",
+      "pos": [
+        "cụm từ"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "mạo từ"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-house": {
+      "word": "house",
+      "meaning": "House",
+      "pos": [
+        "tên riêng"
+      ]
+    },
+    "word-guest": {
+      "word": "guest",
+      "meaning": "Guest",
+      "pos": [
+        "tên riêng"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-password": {
+      "word": "password",
+      "meaning": "mật khẩu",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "giới từ"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "từ chỉ định"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "động từ khuyết thiếu"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-say": {
+      "word": "say",
+      "meaning": "nói",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "từ hạn định"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "vui lòng",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "được chứ",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "là",
+      "pos": [
+        "dạng rút gọn"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "số từ"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "số từ"
+      ]
+    },
+    "word-three": {
+      "word": "three",
+      "meaning": "ba",
+      "pos": [
+        "số từ"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "như thế nào",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ trong câu hỏi",
+      "pos": [
+        "trợ động từ"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "đại từ"
+      ]
+    },
+    "word-connect": {
+      "word": "connect",
+      "meaning": "kết nối",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-choose": {
+      "word": "choose",
+      "meaning": "chọn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-network": {
+      "word": "network",
+      "meaning": "mạng kết nối",
+      "pos": [
+        "danh từ"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "liên từ"
+      ]
+    },
+    "word-enter": {
+      "word": "enter",
+      "meaning": "nhập",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-am": {
+      "word": "am",
+      "meaning": "là",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-connected": {
+      "word": "connected",
+      "meaning": "đã kết nối",
+      "pos": [
+        "tính từ"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "trạng từ"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "tuyệt",
+      "pos": [
+        "thán từ"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "thưởng thức",
+      "pos": [
+        "động từ"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bạn",
+      "pos": [
+        "từ hạn định"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Is there Wi-Fi here?",
+      "translation": "Ở đây có Wi-Fi không?",
+      "tokens": [
+        "Is",
+        "there",
+        "Wi-Fi",
+        "here"
+      ],
+      "words": [
+        "word-is",
+        "word-there",
+        "word-wi-fi",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Yes, there is free Wi-Fi.",
+      "translation": "Có, ở đây có Wi-Fi miễn phí.",
+      "tokens": [
+        "Yes",
+        "there",
+        "is",
+        "free",
+        "Wi-Fi"
+      ],
+      "words": [
+        "word-yes",
+        "word-there",
+        "word-is",
+        "word-free",
+        "word-wi-fi"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Great. What's the Wi-Fi name?",
+      "translation": "Tuyệt. Tên Wi-Fi là gì?",
+      "tokens": [
+        "Great",
+        "What's",
+        "the",
+        "Wi-Fi",
+        "name"
+      ],
+      "words": [
+        "word-great",
+        "word-what's",
+        "word-the",
+        "word-wi-fi",
+        "word-name"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "The Wi-Fi name is Coffee House Guest.",
+      "translation": "Tên Wi-Fi là Coffee House Guest.",
+      "tokens": [
+        "The",
+        "Wi-Fi",
+        "name",
+        "is",
+        "Coffee",
+        "House",
+        "Guest"
+      ],
+      "words": [
+        "word-the",
+        "word-wi-fi",
+        "word-name",
+        "word-is",
+        "word-coffee",
+        "word-house",
+        "word-guest"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "What is the Wi-Fi password here?",
+      "translation": "Mật khẩu Wi-Fi ở đây là gì?",
+      "tokens": [
+        "What",
+        "is",
+        "the",
+        "Wi-Fi",
+        "password",
+        "here"
+      ],
+      "words": [
+        "word-what",
+        "word-is",
+        "word-the",
+        "word-wi-fi",
+        "word-password",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "The password is coffee123 for this Wi-Fi.",
+      "translation": "Mật khẩu Wi-Fi là coffee123.",
+      "tokens": [
+        "The",
+        "password",
+        "is",
+        "coffee",
+        "for",
+        "this",
+        "Wi-Fi"
+      ],
+      "words": [
+        "word-the",
+        "word-password",
+        "word-is",
+        "word-coffee",
+        "word-for",
+        "word-this",
+        "word-wi-fi"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Can you say that again, please?",
+      "translation": "Bạn có thể nói lại được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "say",
+        "that",
+        "again",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-say",
+        "word-that",
+        "word-again",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Sure. It's coffee one two three.",
+      "translation": "Được chứ. Là coffee một hai ba.",
+      "tokens": [
+        "Sure",
+        "It's",
+        "coffee",
+        "one",
+        "two",
+        "three"
+      ],
+      "words": [
+        "word-sure",
+        "word-it's",
+        "word-coffee",
+        "word-one",
+        "word-two",
+        "word-three"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Thanks. How do I connect?",
+      "translation": "Cảm ơn. Tôi kết nối như thế nào?",
+      "tokens": [
+        "Thanks",
+        "How",
+        "do",
+        "I",
+        "connect"
+      ],
+      "words": [
+        "word-thanks",
+        "word-how",
+        "word-do",
+        "word-i",
+        "word-connect"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Choose the network and enter the password.",
+      "translation": "Chọn mạng và nhập mật khẩu.",
+      "tokens": [
+        "Choose",
+        "the",
+        "network",
+        "and",
+        "enter",
+        "the",
+        "password"
+      ],
+      "words": [
+        "word-choose",
+        "word-the",
+        "word-network",
+        "word-and",
+        "word-enter",
+        "word-the",
+        "word-password"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "I am connected now. Thank you.",
+      "translation": "Mình kết nối được rồi. Cảm ơn bạn.",
+      "tokens": [
+        "I",
+        "am",
+        "connected",
+        "now",
+        "Thank",
+        "you"
+      ],
+      "words": [
+        "word-i",
+        "word-am",
+        "word-connected",
+        "word-now",
+        "word-thank",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Perfect. Please enjoy your coffee here.",
+      "translation": "Tuyệt. Mời bạn thưởng thức cà phê nhé.",
+      "tokens": [
+        "Perfect",
+        "Please",
+        "enjoy",
+        "your",
+        "coffee",
+        "here"
+      ],
+      "words": [
+        "word-perfect",
+        "word-please",
+        "word-enjoy",
+        "word-your",
+        "word-coffee",
+        "word-here"
+      ],
+      "phrases": []
+    }
+  }
+}

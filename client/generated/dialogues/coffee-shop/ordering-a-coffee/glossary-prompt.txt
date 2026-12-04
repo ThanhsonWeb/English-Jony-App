@@ -1,0 +1,190 @@
+StudyJony contextual glossary authoring — dialogue: coffee-shop/ordering-a-coffee
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=coffee-shop, dialogueId=ordering-a-coffee, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- coffee-shop ordering-a-coffee
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "coffee-shop",
+    "dialogueId": "ordering-a-coffee",
+    "title": "Gọi cà phê",
+    "level": "a1",
+    "situation": "Ben và Emma đến một quán cà phê cùng nhau. Ben muốn gọi cà phê nhưng chưa biết chọn loại nào, nên Emma gợi ý cho Ben trước khi nhân viên quán nhận món.",
+    "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+    "thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp"
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "There are so many drinks on this menu.",
+      "practicePriority": "simple",
+      "translation": "Có nhiều đồ uống quá trên thực đơn này.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "What kind of coffee do you like?",
+      "practicePriority": "veryImportant",
+      "translation": "Bạn thích loại cà phê nào?",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I like coffee, but I don't like it very strong.",
+      "practicePriority": "important",
+      "translation": "Mình thích cà phê, nhưng mình không thích cà phê quá đậm.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Then you can try a latte.",
+      "practicePriority": "important",
+      "translation": "Vậy bạn có thể thử latte.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "It has coffee and a lot of milk.",
+      "practicePriority": "simple",
+      "translation": "Nó có cà phê và nhiều sữa.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "That sounds good. Is it sweet?",
+      "practicePriority": "important",
+      "translation": "Nghe ngon đấy. Nó có ngọt không?",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "No, but you can add some sugar.",
+      "practicePriority": "important",
+      "translation": "Không, nhưng bạn có thể thêm một ít đường.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "Okay. I'll get a small latte.",
+      "practicePriority": "veryImportant",
+      "translation": "Được rồi. Mình sẽ gọi một ly latte nhỏ.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "Good choice. I want an iced coffee.",
+      "practicePriority": "simple",
+      "translation": "Lựa chọn hay đấy. Mình muốn một ly cà phê đá.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Great. We're ready to order now.",
+      "practicePriority": "important",
+      "translation": "Tuyệt. Giờ chúng ta sẵn sàng gọi món rồi.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "menu",
+      "pronunciation": "/ˈmenjuː/",
+      "meaning": "thực đơn",
+      "example": "Can I see the menu?"
+    },
+    {
+      "word": "What kind of",
+      "pronunciation": "/wʌt kaɪnd əv/",
+      "meaning": "loại nào",
+      "example": "What kind of tea do you like?"
+    },
+    {
+      "word": "very strong",
+      "pronunciation": "/ˈveri strɔːŋ/",
+      "meaning": "rất đậm",
+      "example": "This coffee is very strong."
+    },
+    {
+      "word": "try a latte",
+      "pronunciation": "/traɪ ə ˈlɑːteɪ/",
+      "meaning": "thử một ly latte",
+      "example": "You can try a latte."
+    },
+    {
+      "word": "a lot of milk",
+      "pronunciation": "/ə lɒt əv mɪlk/",
+      "meaning": "nhiều sữa",
+      "example": "My coffee has a lot of milk."
+    },
+    {
+      "word": "That sounds good",
+      "pronunciation": "/ðæt saʊndz ɡʊd/",
+      "meaning": "Nghe hay/ngon đấy",
+      "example": "A latte? That sounds good."
+    },
+    {
+      "word": "add some sugar",
+      "pronunciation": "/æd sʌm ˈʃʊɡər/",
+      "meaning": "thêm một ít đường",
+      "example": "I want to add some sugar."
+    },
+    {
+      "word": "ready to order",
+      "pronunciation": "/ˈredi tə ˈɔːrdər/",
+      "meaning": "sẵn sàng gọi món",
+      "example": "We are ready to order."
+    }
+  ]
+}
