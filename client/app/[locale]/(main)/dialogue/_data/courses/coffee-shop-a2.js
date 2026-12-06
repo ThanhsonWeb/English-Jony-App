@@ -13,12 +13,15 @@ const coffeeShopA2Course = {
 	level: "a2",
 	localized: {
 		title: orderingACoffee.metadata.localized.courseTitle,
-		description: orderingACoffee.metadata.localized.courseDescription,
+		description: a1Course.localized.description,
 	},
 	dialogues: drafts.map((draft) => {
 		const media = coffeeShopMedia[draft.metadata.dialogueId];
 		if (!media) throw new Error(`Missing Coffee Shop media for ${draft.metadata.dialogueId}`);
-		return buildGeneratedDialogue(draft, media.characters);
+		const characters = ["ordering-a-coffee", "choosing-a-snack", "asking-about-the-wifi"].includes(draft.metadata.dialogueId)
+			? { ...media.characters, Alex: coffeeShopMedia["fixing-an-order"].characters.Alex }
+			: media.characters;
+		return buildGeneratedDialogue(draft, characters);
 	}),
 };
 

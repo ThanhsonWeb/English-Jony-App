@@ -365,7 +365,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 
 				{/* Controls */}
 				<div className="flex items-center justify-between bg-slate-950 px-4 py-3">
-					<div className="flex items-center gap-2">
+					<div className="flex shrink-0 items-center gap-2">
 						<button
 							type="button"
 							onClick={toggleAudio}
@@ -377,20 +377,6 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 							) : (
 								<Play size={18} fill="currentColor" />
 							)}
-						</button>
-
-						<button
-							type="button"
-							onClick={handleTranslate}
-							aria-label={t("translateSentence")}
-							title={t("translateSentence")}
-							className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition ${
-								showTranslation
-									? "bg-violet-500/15 text-violet-400"
-									: "text-slate-400 hover:bg-white/10 hover:text-white"
-							}`}
-						>
-							<Languages size={16} />
 						</button>
 
 						<div ref={speedMenuRef} className="relative">
@@ -430,8 +416,22 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 								</div>
 							)}
 						</div>
+					
+					<button
+						type="button"
+						onClick={handleTranslate}
+						aria-label={t("translateSentence")}
+						aria-pressed={showTranslation}
+						title={t("translateSentence")}
+						className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition ${
+							showTranslation
+								? "bg-violet-500/15 text-violet-400"
+								: "text-slate-400 hover:bg-white/10 hover:text-white"
+						}`}
+					>
+						<Languages size={16} />
+					</button>
 					</div>
-
 					<button
 						type="button"
 						onClick={handleCaptionsClick}

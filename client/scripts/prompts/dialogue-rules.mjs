@@ -5,9 +5,21 @@ export const structureRules = Object.freeze({
 	a2MaxWordsPerLine: 15,
 	a2TaskCountRange: { min: 16, max: 20 },
 	a1V4TaskCountRange: { min: 14, max: 16 },
-	a2V2TaskCountRange: { min: 18, max: 22 },
+	a1V5TaskCountRange: { min: 14, max: 16 },
+	a1V5FillBlankRange: { min: 1, max: 2 },
+	a1V5MaxArticleBlanks: 1,
+	a1V5EasyWords: ["please", "sorry", "thanks", "thank", "yes", "no", "ok", "okay", "hello", "hi", "excuse", "nice", "what", "where", "who", "how", "when", "here", "there", "now", "today", "for", "with", "in", "on", "at", "i", "you", "we", "he", "she", "it", "they", "me", "us", "my", "your", "our", "is", "are", "am", "can", "have", "has", "like", "want", "need", "get", "small", "a", "the"],
+	a1V5PersonalPronouns: ["i", "you", "he", "she", "we", "they"],
+	a1V5MaxEasyPronouns: 2,
+	protectedFoodDrinkWords: ["cappuccino", "espresso", "americano", "macchiato", "latte", "mocha", "croissant", "baguette", "spaghetti", "sushi", "matcha", "focaccia", "bruschetta", "tiramisu", "quesadilla", "tortilla", "gnocchi", "risotto", "ramen", "gelato", "affogato"],
+	a2V2TaskCountRange: { min: 16, max: 24 },
+	a2V2PreferredTaskCountRange: { min: 20, max: 24 },
+	a2V2PreferredDialogueRange: { min: 14, max: 16 },
+	a2V2DialogueRange: { min: 12, max: 16 },
+	a2V2AverageWordsRange: { min: 8, max: 11 },
 	a2V2FillBlankRange: { min: 2, max: 3 },
 	a1V4ClozeBlankRange: { min: 3, max: 4 },
+	a1V5ClozeBlankRange: { min: 5, max: 6 },
 	a2V2ClozeBlankRange: { min: 5, max: 7 },
 	a1PreferredMaxWordsPerLine: 8,
 	a1FillBlankRange: { min: 1, max: 2 },
@@ -31,6 +43,8 @@ export const structureRules = Object.freeze({
 	],
 	a1RestrictedContractions: ["I'll", "we'll", "I'd", "you'd", "I've", "we've"],
 });
+
+export const grammarNoteFormattingRule = "In both Vietnamese and English explanations, wrap the main formula or keyword in backticks and use __double underscores__ for an accompanying secondary term when useful; do not nest the two formats or underline full sentences.";
 
 export const levelRules = Object.freeze({
 	a1: [

@@ -3,6 +3,13 @@ const coffeeShop = {
 	contentType: "dialogue",
 
 	level: "a1",
+	description: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+	localized: {
+		description: {
+			vi: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+			en: "Learn to order drinks and talk in everyday coffee shop situations.",
+		},
+	},
 
 	characters: ["Ben", "Emma", "Alex"],
 

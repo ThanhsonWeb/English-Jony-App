@@ -11,21 +11,21 @@
         "en": "Coffee shop"
       },
       "courseDescription": {
-        "vi": "Luyện giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
-        "en": "Practice conversations in everyday café situations."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Hỏi mật khẩu Wi-Fi",
         "en": "Asking about the Wi-Fi"
       },
       "description": {
-        "vi": "Ben hỏi Emma tên mạng và mật khẩu Wi-Fi của quán, sau đó làm theo hướng dẫn để kết nối.",
-        "en": "Ben asks Emma for the café Wi-Fi network and password, then follows her instructions to connect."
+        "vi": "Ben nhờ Alex giúp kết nối Wi-Fi để họp trực tuyến và tìm bàn gần ổ cắm điện.",
+        "en": "Ben asks Alex for help connecting to Wi-Fi for an online meeting and finding a table near a power outlet."
       }
     },
     "level": "a2",
     "a2ContentRulesVersion": 2,
-    "situation": "Ben hỏi Emma tên mạng và mật khẩu Wi-Fi của quán, sau đó làm theo hướng dẫn để kết nối.",
+    "situation": "Ben nhờ Alex giúp kết nối Wi-Fi để họp trực tuyến và tìm bàn gần ổ cắm điện.",
     "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/asking-about-the-wifi.webp"
   },
@@ -33,858 +33,667 @@
     {
       "id": 1,
       "speaker": "Ben",
-      "text": "Is there free Wi-Fi here? I need to check something online.",
-      "translation": "Ở đây có Wi-Fi miễn phí không? Mình cần kiểm tra một việc trên mạng.",
+      "text": "Hi! I've got an online meeting. Is there Wi-Fi here?",
+      "translation": "Chào bạn! Tôi có một cuộc họp trực tuyến. Ở đây có Wi-Fi không?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-01.mp3"
     },
     {
       "id": 2,
-      "speaker": "Emma",
-      "text": "Yes, there is free Wi-Fi for customers at this café.",
-      "translation": "Có, quán cà phê này có Wi-Fi miễn phí cho khách.",
+      "speaker": "Alex",
+      "text": "Of course. We've got free Wi-Fi for all our customers.",
+      "translation": "Có chứ. Chúng tôi có Wi-Fi miễn phí cho tất cả khách hàng.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-01.mp3"
     },
     {
       "id": 3,
       "speaker": "Ben",
-      "text": "Great. What is the Wi-Fi network called on your phone?",
-      "translation": "Tuyệt. Tên mạng Wi-Fi trên điện thoại bạn là gì?",
+      "text": "Great! Which network should I choose on my laptop?",
+      "translation": "Tuyệt! Tôi nên chọn mạng nào trên máy tính xách tay?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-02.mp3"
     },
     {
       "id": 4,
-      "speaker": "Emma",
-      "text": "The network name is Coffee House Guest. You can select it.",
-      "translation": "Tên mạng là Coffee House Guest. Bạn có thể chọn mạng đó.",
+      "speaker": "Alex",
+      "text": "It's Coffee House Guest. The password is on your receipt.",
+      "translation": "Mạng tên Coffee House Guest. Mật khẩu ở trên hóa đơn nhé.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-02.mp3"
     },
     {
       "id": 5,
       "speaker": "Ben",
-      "text": "I see it now. What password should I enter to connect?",
-      "translation": "Mình thấy rồi. Mình nên nhập mật khẩu nào để kết nối?",
+      "text": "Let me check. Is that the code below the total?",
+      "translation": "Để tôi xem. Có phải mã bên dưới tổng tiền không?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-03.mp3"
     },
     {
       "id": 6,
-      "speaker": "Emma",
-      "text": "It's coffee123. Type coffee, followed by the numbers one two three.",
-      "translation": "Là coffee123. Hãy nhập coffee, tiếp theo là các số một hai ba.",
+      "speaker": "Alex",
+      "text": "That's right. The first letter needs to be uppercase.",
+      "translation": "Đúng rồi. Chữ cái đầu tiên cần viết hoa.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-03.mp3"
     },
     {
       "id": 7,
       "speaker": "Ben",
-      "text": "Could you say the password again? I want to check it.",
-      "translation": "Bạn có thể nói lại mật khẩu không? Mình muốn kiểm tra lại.",
+      "text": "Actually, it doesn't connect. Let me try that again.",
+      "translation": "À, vẫn chưa kết nối được. Để tôi thử lại nhé.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-04.mp3"
     },
     {
       "id": 8,
-      "speaker": "Emma",
-      "text": "Of course. It is coffee, then one, two, and three.",
-      "translation": "Tất nhiên. Là coffee, rồi một, hai và ba.",
+      "speaker": "Alex",
+      "text": "No worries. Did you use a capital letter at the start?",
+      "translation": "Không sao đâu. Bạn có dùng chữ hoa ở đầu không?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-04.mp3"
     },
     {
       "id": 9,
       "speaker": "Ben",
-      "text": "Thanks. Do I choose the network before entering the password?",
-      "translation": "Cảm ơn. Mình chọn mạng trước khi nhập mật khẩu phải không?",
+      "text": "Oh, good catch! I typed that letter in lowercase.",
+      "translation": "Ồ, bạn phát hiện đúng rồi! Tôi đã gõ chữ đó bằng chữ thường.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-05.mp3"
     },
     {
       "id": 10,
-      "speaker": "Emma",
-      "text": "Yes, choose that network and enter the password to connect.",
-      "translation": "Đúng rồi, chọn mạng đó và nhập mật khẩu để kết nối.",
+      "speaker": "Alex",
+      "text": "Try it again, and it should connect this time.",
+      "translation": "Bạn thử lại nhé, lần này chắc sẽ kết nối được.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-05.mp3"
     },
     {
       "id": 11,
       "speaker": "Ben",
-      "text": "I've entered it, and my phone is connected to the Wi-Fi now.",
-      "translation": "Mình đã nhập rồi, giờ điện thoại đã kết nối Wi-Fi.",
+      "text": "It's working now! Is there a power outlet nearby?",
+      "translation": "Kết nối được rồi! Gần đây có ổ cắm điện không?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-06.mp3"
     },
     {
       "id": 12,
-      "speaker": "Emma",
-      "text": "Perfect. Now you can enjoy your coffee and use the internet.",
-      "translation": "Tuyệt. Giờ bạn có thể thưởng thức cà phê và dùng mạng.",
+      "speaker": "Alex",
+      "text": "Yes, there is one beside the table by the window.",
+      "translation": "Có, một ổ ở cạnh bàn bên cửa sổ.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-06.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Ben",
+      "text": "Perfect. I'll sit there because my laptop needs charging.",
+      "translation": "Tuyệt. Tôi sẽ ngồi đó vì máy tính cần sạc.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-07.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Alex",
+      "text": "Sounds good. Let me know if you need anything else.",
+      "translation": "Được nhé. Cứ cho tôi biết nếu bạn cần gì thêm.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-07.mp3"
     }
   ],
   "usefulWords": [
     {
-      "word": "free",
-      "pronunciation": "/friː/",
-      "meaning": "miễn phí",
-      "example": "The café offers free Wi-Fi."
+      "word": "online meeting",
+      "pronunciation": "/ˈɒnlaɪn ˈmiːtɪŋ/",
+      "meaning": "cuộc họp trực tuyến",
+      "example": "Hi! I've got an online meeting. Is there Wi-Fi here?"
     },
     {
       "word": "network",
       "pronunciation": "/ˈnetwɜːrk/",
       "meaning": "mạng kết nối",
-      "example": "Choose the network."
+      "example": "Great! Which network should I choose on my laptop?"
     },
     {
       "word": "password",
       "pronunciation": "/ˈpæswɜːrd/",
       "meaning": "mật khẩu",
-      "example": "Enter the password."
+      "example": "It's Coffee House Guest. The password is on your receipt."
     },
     {
-      "word": "connect",
-      "pronunciation": "/kəˈnekt/",
-      "meaning": "kết nối",
-      "example": "Connect to the Wi-Fi."
+      "word": "receipt",
+      "pronunciation": "/rɪˈsiːt/",
+      "meaning": "hóa đơn",
+      "example": "It's Coffee House Guest. The password is on your receipt."
     },
     {
-      "word": "internet",
-      "pronunciation": "/ˈɪntərnet/",
-      "meaning": "mạng internet",
-      "example": "I use the internet."
+      "word": "uppercase",
+      "pronunciation": "/ˈʌpərkeɪs/",
+      "meaning": "chữ hoa",
+      "example": "That's right. The first letter needs to be uppercase."
+    },
+    {
+      "word": "lowercase",
+      "pronunciation": "/ˈloʊərkeɪs/",
+      "meaning": "chữ thường",
+      "example": "Oh, good catch! I typed that letter in lowercase."
+    },
+    {
+      "word": "power outlet",
+      "pronunciation": "/ˈpaʊər ˈaʊtlet/",
+      "meaning": "ổ cắm điện",
+      "example": "It's working now! Is there a power outlet nearby?"
     }
   ],
   "tasks": [
     {
+      "type": "fillBlank",
       "dialogueLineId": 1,
       "speaker": "Ben",
-      "transcript": "Is there free Wi-Fi here? I need to check something online.",
+      "transcript": "Hi! I've got an online meeting. Is there Wi-Fi here?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-01.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Hi! I've got an ",
+        " ",
+        ". Is there Wi-Fi here?"
+      ],
+      "answers": [
+        "online",
+        "meeting"
+      ],
+      "blankFeedback": [
+        "Điền “online” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “meeting” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Free nghĩa là miễn phí.",
-            "Check nghĩa là kiểm tra."
+            "Điền “online” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “meeting” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Free means there is no charge.",
-            "Check means to look at something."
+            "Use “online” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “meeting” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
-      "parts": [
-        "Is there ",
-        " Wi-Fi here? I need to ",
-        " something online."
-      ],
-      "answers": [
-        "free",
-        "check"
-      ],
-      "blankFeedback": [
-        "Free nghĩa là miễn phí.",
-        "Check nghĩa là kiểm tra."
-      ],
       "id": 1
     },
     {
-      "dialogueLineId": 2,
-      "speaker": "Emma",
-      "transcript": "Yes, there is free Wi-Fi for customers at this café.",
+      "type": "multipleChoice",
+      "dialogueLineId": 1,
+      "speaker": "Ben",
+      "transcript": "Hi! I've got an online meeting. Is there Wi-Fi here?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-01.mp3",
-      "type": "fillBlank",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-01.mp3",
+      "question": "Vì sao Ben cần Wi-Fi?",
+      "options": [
+        "Anh có một cuộc họp trực tuyến",
+        "Anh muốn xem thực đơn",
+        "Anh muốn trả tiền",
+        "Anh muốn đặt bánh"
+      ],
+      "answer": "Anh có một cuộc họp trực tuyến",
+      "optionFeedback": [
+        "Đúng. Ben có cuộc họp trực tuyến.",
+        "“Anh muốn xem thực đơn” không phù hợp. Ben có cuộc họp trực tuyến.",
+        "“Anh muốn trả tiền” không phù hợp. Ben có cuộc họp trực tuyến.",
+        "“Anh muốn đặt bánh” không phù hợp. Ben có cuộc họp trực tuyến."
+      ],
       "localized": {
         "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
         },
-        "blankFeedback": {
-          "vi": [
-            "Free nghĩa là miễn phí.",
-            "Customers là khách hàng."
-          ],
-          "en": [
-            "Free means there is no charge.",
-            "Customers are people using the café."
-          ]
-        }
+        "question": {
+          "vi": "Vì sao Ben cần Wi-Fi?",
+          "en": "Why does Ben need Wi-Fi?"
+        },
+        "options": [
+          {
+            "vi": "Anh có một cuộc họp trực tuyến",
+            "en": "He has an online meeting"
+          },
+          {
+            "vi": "Anh muốn xem thực đơn",
+            "en": "He wants to see the menu"
+          },
+          {
+            "vi": "Anh muốn trả tiền",
+            "en": "He wants to pay"
+          },
+          {
+            "vi": "Anh muốn đặt bánh",
+            "en": "He wants to order a pastry"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Ben có cuộc họp trực tuyến.",
+            "en": "Correct. Ben has an online meeting."
+          },
+          {
+            "vi": "“Anh muốn xem thực đơn” không phù hợp. Ben có cuộc họp trực tuyến.",
+            "en": "“He wants to see the menu” does not fit. Ben has an online meeting."
+          },
+          {
+            "vi": "“Anh muốn trả tiền” không phù hợp. Ben có cuộc họp trực tuyến.",
+            "en": "“He wants to pay” does not fit. Ben has an online meeting."
+          },
+          {
+            "vi": "“Anh muốn đặt bánh” không phù hợp. Ben có cuộc họp trực tuyến.",
+            "en": "“He wants to order a pastry” does not fit. Ben has an online meeting."
+          }
+        ]
       },
+      "id": 2
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 2,
+      "speaker": "Alex",
+      "transcript": "Of course. We've got free Wi-Fi for all our customers.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-01.mp3",
       "parts": [
-        "Yes, there is ",
-        " Wi-Fi for ",
-        " at this café."
+        "Of course. We've got ",
+        " Wi-Fi for all our ",
+        "."
       ],
       "answers": [
         "free",
         "customers"
       ],
       "blankFeedback": [
-        "Free nghĩa là miễn phí.",
-        "Customers là khách hàng."
+        "Điền “free” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “customers” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
-      "id": 2
-    },
-    {
-      "dialogueLineId": 2,
-      "speaker": "Emma",
-      "transcript": "Yes, there is free Wi-Fi for customers at this café.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-01.mp3",
-      "type": "multipleChoice",
-      "question": "Wi-Fi của quán dành cho ai?",
       "localized": {
         "title": {
-          "vi": "Kiểm tra mức độ hiểu",
-          "en": "Check your understanding"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Chọn câu trả lời phù hợp.",
-          "en": "Choose the best answer."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
-        "question": {
-          "vi": "Wi-Fi của quán dành cho ai?",
-          "en": "Who can use the café Wi-Fi?"
-        },
-        "options": [
-          {
-            "vi": "Khách hàng của quán.",
-            "en": "Café customers."
-          },
-          {
-            "vi": "Chỉ nhân viên.",
-            "en": "Only staff."
-          },
-          {
-            "vi": "Chỉ người mua bánh.",
-            "en": "Only people buying cake."
-          },
-          {
-            "vi": "Không ai được dùng.",
-            "en": "Nobody."
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "Đúng: Emma nói Wi-Fi miễn phí cho khách hàng.",
-            "en": "Correct: Emma says customers can use the free Wi-Fi."
-          },
-          {
-            "vi": "Emma nói dành cho khách, không chỉ nhân viên.",
-            "en": "Emma says it is for customers, not only staff."
-          },
-          {
-            "vi": "Emma không giới hạn cho người mua bánh.",
-            "en": "Emma does not limit access to people buying cake."
-          },
-          {
-            "vi": "Emma xác nhận khách có thể sử dụng.",
-            "en": "Emma confirms that customers can use it."
-          }
-        ]
+        "blankFeedback": {
+          "vi": [
+            "Điền “free” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “customers” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “free” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “customers” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
       },
-      "options": [
-        "Khách hàng của quán.",
-        "Chỉ nhân viên.",
-        "Chỉ người mua bánh.",
-        "Không ai được dùng."
-      ],
-      "answer": "Khách hàng của quán.",
-      "optionFeedback": [
-        "Đúng: Emma nói Wi-Fi miễn phí cho khách hàng.",
-        "Emma nói dành cho khách, không chỉ nhân viên.",
-        "Emma không giới hạn cho người mua bánh.",
-        "Emma xác nhận khách có thể sử dụng."
-      ],
       "id": 3
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 3,
       "speaker": "Ben",
-      "transcript": "Great. What is the Wi-Fi network called on your phone?",
+      "transcript": "Great! Which network should I choose on my laptop?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-02.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Great! Which ",
+        " should I ",
+        " on my laptop?"
+      ],
+      "answers": [
+        "network",
+        "choose"
+      ],
+      "blankFeedback": [
+        "Điền “network” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “choose” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Network ở đây là mạng Wi-Fi.",
-            "Called dùng để hỏi tên."
+            "Điền “network” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “choose” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Network refers to the Wi-Fi connection.",
-            "Called asks for its name."
+            "Use “network” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “choose” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
-      "parts": [
-        "Great. What is the Wi-Fi ",
-        " ",
-        " on your phone?"
-      ],
-      "answers": [
-        "network",
-        "called"
-      ],
-      "blankFeedback": [
-        "Network ở đây là mạng Wi-Fi.",
-        "Called dùng để hỏi tên."
-      ],
       "id": 4
     },
     {
+      "type": "multipleChoice",
       "dialogueLineId": 3,
       "speaker": "Ben",
-      "transcript": "Great. What is the Wi-Fi network called on your phone?",
+      "transcript": "Great! Which network should I choose on my laptop?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-02.mp3",
-      "type": "arrangeWords",
+      "question": "Ben muốn biết điều gì về máy tính?",
+      "options": [
+        "Giá sửa máy",
+        "Nên chọn mạng nào",
+        "Cách tắt máy",
+        "Cách sạc máy"
+      ],
+      "answer": "Nên chọn mạng nào",
+      "optionFeedback": [
+        "“Giá sửa máy” không phù hợp. Ben hỏi nên chọn mạng nào.",
+        "Đúng. Ben hỏi nên chọn mạng nào.",
+        "“Cách tắt máy” không phù hợp. Ben hỏi nên chọn mạng nào.",
+        "“Cách sạc máy” không phù hợp. Ben hỏi nên chọn mạng nào."
+      ],
       "localized": {
         "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben muốn biết điều gì về máy tính?",
+          "en": "What does Ben want to know about his laptop?"
+        },
+        "options": [
+          {
+            "vi": "Giá sửa máy",
+            "en": "The repair price"
+          },
+          {
+            "vi": "Nên chọn mạng nào",
+            "en": "Which network to select"
+          },
+          {
+            "vi": "Cách tắt máy",
+            "en": "How to shut it down"
+          },
+          {
+            "vi": "Cách sạc máy",
+            "en": "How to charge it"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Giá sửa máy” không phù hợp. Ben hỏi nên chọn mạng nào.",
+            "en": "“The repair price” does not fit. Ben asks which network to select."
+          },
+          {
+            "vi": "Đúng. Ben hỏi nên chọn mạng nào.",
+            "en": "Correct. Ben asks which network to select."
+          },
+          {
+            "vi": "“Cách tắt máy” không phù hợp. Ben hỏi nên chọn mạng nào.",
+            "en": "“How to shut it down” does not fit. Ben asks which network to select."
+          },
+          {
+            "vi": "“Cách sạc máy” không phù hợp. Ben hỏi nên chọn mạng nào.",
+            "en": "“How to charge it” does not fit. Ben asks which network to select."
+          }
+        ]
       },
-      "words": [
-        "Great.",
-        "What",
-        "is",
-        "the",
-        "Wi-Fi",
-        "network",
-        "called",
-        "on",
-        "your",
-        "phone?"
-      ],
-      "answer": "Great. What is the Wi-Fi network called on your phone?",
       "id": 5
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 4,
-      "speaker": "Emma",
-      "transcript": "The network name is Coffee House Guest. You can select it.",
+      "speaker": "Alex",
+      "transcript": "It's Coffee House Guest. The password is on your receipt.",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-02.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Network là mạng kết nối.",
-            "Select nghĩa là chọn."
-          ],
-          "en": [
-            "Network means the connection.",
-            "Select means to choose."
-          ]
-        }
-      },
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-02.mp3",
       "parts": [
-        "The ",
-        " name is Coffee House Guest. You can ",
-        " it."
-      ],
-      "answers": [
-        "network",
-        "select"
-      ],
-      "blankFeedback": [
-        "Network là mạng kết nối.",
-        "Select nghĩa là chọn."
-      ],
-      "id": 6
-    },
-    {
-      "dialogueLineId": 5,
-      "speaker": "Ben",
-      "transcript": "I see it now. What password should I enter to connect?",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-03.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Password là mật khẩu.",
-            "Enter nghĩa là nhập."
-          ],
-          "en": [
-            "Password is the secret text for access.",
-            "Enter means to type in."
-          ]
-        }
-      },
-      "parts": [
-        "I see it now. What ",
-        " should I ",
-        " to connect?"
+        "It's Coffee House Guest. The ",
+        " is on your ",
+        "."
       ],
       "answers": [
         "password",
-        "enter"
+        "receipt"
       ],
       "blankFeedback": [
-        "Password là mật khẩu.",
-        "Enter nghĩa là nhập."
+        "Điền “password” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “receipt” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “password” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “receipt” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “password” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “receipt” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 6
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 4,
+      "speaker": "Alex",
+      "transcript": "It's Coffee House Guest. The password is on your receipt.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-02.mp3",
+      "question": "Mật khẩu được ghi ở đâu?",
+      "options": [
+        "Trên cốc cà phê",
+        "Trên bàn",
+        "Trên hóa đơn",
+        "Trên cửa sổ"
+      ],
+      "answer": "Trên hóa đơn",
+      "optionFeedback": [
+        "“Trên cốc cà phê” không phù hợp. Alex nói mật khẩu ở trên hóa đơn.",
+        "“Trên bàn” không phù hợp. Alex nói mật khẩu ở trên hóa đơn.",
+        "Đúng. Alex nói mật khẩu ở trên hóa đơn.",
+        "“Trên cửa sổ” không phù hợp. Alex nói mật khẩu ở trên hóa đơn."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Mật khẩu được ghi ở đâu?",
+          "en": "Where is the password?"
+        },
+        "options": [
+          {
+            "vi": "Trên cốc cà phê",
+            "en": "On the coffee cup"
+          },
+          {
+            "vi": "Trên bàn",
+            "en": "On the table"
+          },
+          {
+            "vi": "Trên hóa đơn",
+            "en": "On the receipt"
+          },
+          {
+            "vi": "Trên cửa sổ",
+            "en": "On the window"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Trên cốc cà phê” không phù hợp. Alex nói mật khẩu ở trên hóa đơn.",
+            "en": "“On the coffee cup” does not fit. Alex says the password is on the receipt."
+          },
+          {
+            "vi": "“Trên bàn” không phù hợp. Alex nói mật khẩu ở trên hóa đơn.",
+            "en": "“On the table” does not fit. Alex says the password is on the receipt."
+          },
+          {
+            "vi": "Đúng. Alex nói mật khẩu ở trên hóa đơn.",
+            "en": "Correct. Alex says the password is on the receipt."
+          },
+          {
+            "vi": "“Trên cửa sổ” không phù hợp. Alex nói mật khẩu ở trên hóa đơn.",
+            "en": "“On the window” does not fit. Alex says the password is on the receipt."
+          }
+        ]
+      },
       "id": 7
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 5,
       "speaker": "Ben",
-      "transcript": "I see it now. What password should I enter to connect?",
+      "transcript": "Let me check. Is that the code below the total?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-03.mp3",
-      "type": "multipleChoice",
-      "question": "Ben cần nhập gì để kết nối?",
+      "parts": [
+        "Let me check. Is that the ",
+        " below the ",
+        "?"
+      ],
+      "answers": [
+        "code",
+        "total"
+      ],
+      "blankFeedback": [
+        "Điền “code” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “total” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
-          "vi": "Kiểm tra mức độ hiểu",
-          "en": "Check your understanding"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Chọn câu trả lời phù hợp.",
-          "en": "Choose the best answer."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
-        "question": {
-          "vi": "Ben cần nhập gì để kết nối?",
-          "en": "What does Ben need to enter?"
-        },
-        "options": [
-          {
-            "vi": "Giá cà phê.",
-            "en": "The coffee price."
-          },
-          {
-            "vi": "Mật khẩu Wi-Fi.",
-            "en": "The Wi-Fi password."
-          },
-          {
-            "vi": "Tên nhân viên.",
-            "en": "The employee’s name."
-          },
-          {
-            "vi": "Số bàn.",
-            "en": "The table number."
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "Giá không phải thông tin Ben hỏi để kết nối.",
-            "en": "Ben does not ask for the price to connect."
-          },
-          {
-            "vi": "Đúng: Ben hỏi mật khẩu cần nhập để kết nối.",
-            "en": "Correct: Ben asks which password to enter."
-          },
-          {
-            "vi": "Ben hỏi mật khẩu chứ không hỏi tên nhân viên.",
-            "en": "Ben asks for a password, not an employee’s name."
-          },
-          {
-            "vi": "Ben không hỏi số bàn.",
-            "en": "Ben does not ask for a table number."
-          }
-        ]
+        "blankFeedback": {
+          "vi": [
+            "Điền “code” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “total” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “code” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “total” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
       },
-      "options": [
-        "Giá cà phê.",
-        "Mật khẩu Wi-Fi.",
-        "Tên nhân viên.",
-        "Số bàn."
-      ],
-      "answer": "Mật khẩu Wi-Fi.",
-      "optionFeedback": [
-        "Giá không phải thông tin Ben hỏi để kết nối.",
-        "Đúng: Ben hỏi mật khẩu cần nhập để kết nối.",
-        "Ben hỏi mật khẩu chứ không hỏi tên nhân viên.",
-        "Ben không hỏi số bàn."
-      ],
       "id": 8
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 6,
-      "speaker": "Emma",
-      "transcript": "It's coffee123. Type coffee, followed by the numbers one two three.",
+      "speaker": "Alex",
+      "transcript": "That's right. The first letter needs to be uppercase.",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-03.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Type nghĩa là gõ hoặc nhập.",
-            "Numbers là các con số."
-          ],
-          "en": [
-            "Type means to enter text.",
-            "Numbers are the digits that follow."
-          ]
-        }
-      },
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-03.mp3",
       "parts": [
-        "It's coffee123. ",
-        " coffee, followed by the ",
-        " one two three."
-      ],
-      "answers": [
-        "Type",
-        "numbers"
-      ],
-      "blankFeedback": [
-        "Type nghĩa là gõ hoặc nhập.",
-        "Numbers là các con số."
-      ],
-      "id": 9
-    },
-    {
-      "dialogueLineId": 6,
-      "speaker": "Emma",
-      "transcript": "It's coffee123. Type coffee, followed by the numbers one two three.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-03.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "It's",
-        "coffee123.",
-        "Type",
-        "coffee,",
-        "followed",
-        "by",
-        "the",
-        "numbers",
-        "one",
-        "two",
-        "three."
-      ],
-      "answer": "It's coffee123. Type coffee, followed by the numbers one two three.",
-      "id": 10
-    },
-    {
-      "dialogueLineId": 7,
-      "speaker": "Ben",
-      "transcript": "Could you say the password again? I want to check it.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-04.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Say là nói.",
-            "Check là kiểm tra lại."
-          ],
-          "en": [
-            "Say means to speak the password.",
-            "Check means to verify it."
-          ]
-        }
-      },
-      "parts": [
-        "Could you ",
-        " the password again? I want to ",
-        " it."
-      ],
-      "answers": [
-        "say",
-        "check"
-      ],
-      "blankFeedback": [
-        "Say là nói.",
-        "Check là kiểm tra lại."
-      ],
-      "id": 11
-    },
-    {
-      "dialogueLineId": 8,
-      "speaker": "Emma",
-      "transcript": "Of course. It is coffee, then one, two, and three.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-04.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Of course là lời đáp đồng ý.",
-            "Then chỉ thứ tự tiếp theo."
-          ],
-          "en": [
-            "Of course is an agreeable response.",
-            "Then indicates what comes next."
-          ]
-        }
-      },
-      "parts": [
-        "Of ",
-        ". It is coffee, ",
-        " one, two, and three."
-      ],
-      "answers": [
-        "course",
-        "then"
-      ],
-      "blankFeedback": [
-        "Of course là lời đáp đồng ý.",
-        "Then chỉ thứ tự tiếp theo."
-      ],
-      "id": 12
-    },
-    {
-      "dialogueLineId": 9,
-      "speaker": "Ben",
-      "transcript": "Thanks. Do I choose the network before entering the password?",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-05.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Choose nghĩa là chọn.",
-            "Entering ở đây nghĩa là nhập."
-          ],
-          "en": [
-            "Choose means to select.",
-            "Entering means typing the password."
-          ]
-        }
-      },
-      "parts": [
-        "Thanks. Do I ",
-        " the network before ",
-        " the password?"
-      ],
-      "answers": [
-        "choose",
-        "entering"
-      ],
-      "blankFeedback": [
-        "Choose nghĩa là chọn.",
-        "Entering ở đây nghĩa là nhập."
-      ],
-      "id": 13
-    },
-    {
-      "dialogueLineId": 9,
-      "speaker": "Ben",
-      "transcript": "Thanks. Do I choose the network before entering the password?",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-05.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "Thanks.",
-        "Do",
-        "I",
-        "choose",
-        "the",
-        "network",
-        "before",
-        "entering",
-        "the",
-        "password?"
-      ],
-      "answer": "Thanks. Do I choose the network before entering the password?",
-      "id": 14
-    },
-    {
-      "dialogueLineId": 10,
-      "speaker": "Emma",
-      "transcript": "Yes, choose that network and enter the password to connect.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-05.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Choose là chọn mạng.",
-            "Connect là kết nối."
-          ],
-          "en": [
-            "Choose means to select the network.",
-            "Connect means to join it."
-          ]
-        }
-      },
-      "parts": [
-        "Yes, ",
-        " that network and enter the password to ",
+        "That's right. The ",
+        " letter needs to be ",
         "."
       ],
       "answers": [
-        "choose",
-        "connect"
+        "first",
+        "uppercase"
       ],
       "blankFeedback": [
-        "Choose là chọn mạng.",
-        "Connect là kết nối."
+        "Điền “first” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “uppercase” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
-      "id": 15
-    },
-    {
-      "dialogueLineId": 11,
-      "speaker": "Ben",
-      "transcript": "I've entered it, and my phone is connected to the Wi-Fi now.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-06.mp3",
-      "type": "fillBlank",
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Entered cho biết đã nhập xong.",
-            "Connected cho biết đã kết nối."
+            "Điền “first” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “uppercase” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Entered indicates the password was typed.",
-            "Connected indicates the phone joined the network."
+            "Use “first” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “uppercase” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
-      "parts": [
-        "I've ",
-        " it, and my phone is ",
-        " to the Wi-Fi now."
-      ],
-      "answers": [
-        "entered",
-        "connected"
-      ],
-      "blankFeedback": [
-        "Entered cho biết đã nhập xong.",
-        "Connected cho biết đã kết nối."
-      ],
-      "id": 16
+      "id": 9
     },
     {
-      "dialogueLineId": 11,
-      "speaker": "Ben",
-      "transcript": "I've entered it, and my phone is connected to the Wi-Fi now.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-06.mp3",
       "type": "multipleChoice",
-      "question": "Sau khi nhập mật khẩu, điện thoại Ben thế nào?",
+      "dialogueLineId": 6,
+      "speaker": "Alex",
+      "transcript": "That's right. The first letter needs to be uppercase.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-03.mp3",
+      "question": "Chữ cái đầu của mật khẩu cần viết thế nào?",
+      "options": [
+        "Viết nghiêng",
+        "Viết đậm",
+        "Viết thường",
+        "Viết hoa"
+      ],
+      "answer": "Viết hoa",
+      "optionFeedback": [
+        "“Viết nghiêng” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+        "“Viết đậm” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+        "“Viết thường” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+        "Đúng. Alex nói chữ cái đầu cần viết hoa."
+      ],
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -895,113 +704,606 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Sau khi nhập mật khẩu, điện thoại Ben thế nào?",
-          "en": "What happens after Ben enters the password?"
+          "vi": "Chữ cái đầu của mật khẩu cần viết thế nào?",
+          "en": "How should the first letter of the password be written?"
         },
         "options": [
           {
-            "vi": "Hết pin.",
-            "en": "It runs out of power."
+            "vi": "Viết nghiêng",
+            "en": "In italics"
           },
           {
-            "vi": "Mất tên mạng.",
-            "en": "It loses the network name."
+            "vi": "Viết đậm",
+            "en": "In bold"
           },
           {
-            "vi": "Đã kết nối Wi-Fi.",
-            "en": "It connects to Wi-Fi."
+            "vi": "Viết thường",
+            "en": "In lowercase"
           },
           {
-            "vi": "Cần sửa chữa.",
-            "en": "It needs repair."
+            "vi": "Viết hoa",
+            "en": "In uppercase"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Ben không nói điện thoại hết pin.",
-            "en": "Ben does not say his phone lost power."
+            "vi": "“Viết nghiêng” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+            "en": "“In italics” does not fit. Alex says the first letter needs to be uppercase."
           },
           {
-            "vi": "Ben không nói tên mạng bị mất.",
-            "en": "Ben does not say the network name disappeared."
+            "vi": "“Viết đậm” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+            "en": "“In bold” does not fit. Alex says the first letter needs to be uppercase."
           },
           {
-            "vi": "Đúng: Ben xác nhận điện thoại đã kết nối.",
-            "en": "Correct: Ben confirms his phone is connected."
+            "vi": "“Viết thường” không phù hợp. Alex nói chữ cái đầu cần viết hoa.",
+            "en": "“In lowercase” does not fit. Alex says the first letter needs to be uppercase."
           },
           {
-            "vi": "Ben không nói điện thoại cần sửa.",
-            "en": "Ben does not say the phone needs repair."
+            "vi": "Đúng. Alex nói chữ cái đầu cần viết hoa.",
+            "en": "Correct. Alex says the first letter needs to be uppercase."
           }
         ]
       },
-      "options": [
-        "Hết pin.",
-        "Mất tên mạng.",
-        "Đã kết nối Wi-Fi.",
-        "Cần sửa chữa."
-      ],
-      "answer": "Đã kết nối Wi-Fi.",
-      "optionFeedback": [
-        "Ben không nói điện thoại hết pin.",
-        "Ben không nói tên mạng bị mất.",
-        "Đúng: Ben xác nhận điện thoại đã kết nối.",
-        "Ben không nói điện thoại cần sửa."
-      ],
-      "id": 17
+      "id": 10
     },
     {
-      "dialogueLineId": 12,
-      "speaker": "Emma",
-      "transcript": "Perfect. Now you can enjoy your coffee and use the internet.",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/emma-06.mp3",
       "type": "fillBlank",
+      "dialogueLineId": 7,
+      "speaker": "Ben",
+      "transcript": "Actually, it doesn't connect. Let me try that again.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-04.mp3",
+      "parts": [
+        "Actually, it doesn't ",
+        ". Let me try that ",
+        "."
+      ],
+      "answers": [
+        "connect",
+        "again"
+      ],
+      "blankFeedback": [
+        "Điền “connect” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “again” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Enjoy nghĩa là thưởng thức.",
-            "Internet là mạng internet."
+            "Điền “connect” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “again” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Enjoy means to take pleasure in the coffee.",
-            "Internet refers to the online network."
+            "Use “connect” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “again” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
+      "id": 11
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 7,
+      "speaker": "Ben",
+      "transcript": "Actually, it doesn't connect. Let me try that again.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-04.mp3",
+      "question": "Ben gặp trục trặc gì khi thử kết nối?",
+      "options": [
+        "Mạng chưa kết nối được",
+        "Máy tính hết pin",
+        "Anh làm mất hóa đơn",
+        "Quán đã đóng cửa"
+      ],
+      "answer": "Mạng chưa kết nối được",
+      "optionFeedback": [
+        "Đúng. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+        "“Máy tính hết pin” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+        "“Anh làm mất hóa đơn” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+        "“Quán đã đóng cửa” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben gặp trục trặc gì khi thử kết nối?",
+          "en": "What problem does Ben have when trying to connect?"
+        },
+        "options": [
+          {
+            "vi": "Mạng chưa kết nối được",
+            "en": "The network does not connect"
+          },
+          {
+            "vi": "Máy tính hết pin",
+            "en": "His laptop battery is empty"
+          },
+          {
+            "vi": "Anh làm mất hóa đơn",
+            "en": "He lost the receipt"
+          },
+          {
+            "vi": "Quán đã đóng cửa",
+            "en": "The café is closed"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+            "en": "Correct. Ben says it does not connect and he will try again."
+          },
+          {
+            "vi": "“Máy tính hết pin” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+            "en": "“His laptop battery is empty” does not fit. Ben says it does not connect and he will try again."
+          },
+          {
+            "vi": "“Anh làm mất hóa đơn” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+            "en": "“He lost the receipt” does not fit. Ben says it does not connect and he will try again."
+          },
+          {
+            "vi": "“Quán đã đóng cửa” không phù hợp. Ben nói thiết bị chưa kết nối được và anh sẽ thử lại.",
+            "en": "“The café is closed” does not fit. Ben says it does not connect and he will try again."
+          }
+        ]
+      },
+      "id": 12
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "No worries. Did you use a capital letter at the start?",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-04.mp3",
       "parts": [
-        "Perfect. Now you can ",
-        " your coffee and use the ",
+        "No worries. Did you use a ",
+        " letter at the ",
+        "?"
+      ],
+      "answers": [
+        "capital",
+        "start"
+      ],
+      "blankFeedback": [
+        "Điền “capital” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “start” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “capital” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “start” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “capital” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “start” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 13
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "No worries. Did you use a capital letter at the start?",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-04.mp3",
+      "question": "Alex hỏi Ben kiểm tra điều gì?",
+      "options": [
+        "Chữ hoa ở đầu",
+        "Giá đồ uống",
+        "Số bàn",
+        "Thời gian họp"
+      ],
+      "answer": "Chữ hoa ở đầu",
+      "optionFeedback": [
+        "Đúng. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+        "“Giá đồ uống” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+        "“Số bàn” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+        "“Thời gian họp” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Alex hỏi Ben kiểm tra điều gì?",
+          "en": "What does Alex ask Ben to check?"
+        },
+        "options": [
+          {
+            "vi": "Chữ hoa ở đầu",
+            "en": "A capital letter at the start"
+          },
+          {
+            "vi": "Giá đồ uống",
+            "en": "The drink price"
+          },
+          {
+            "vi": "Số bàn",
+            "en": "The table number"
+          },
+          {
+            "vi": "Thời gian họp",
+            "en": "The meeting time"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+            "en": "Correct. Alex asks whether Ben used a capital letter at the start."
+          },
+          {
+            "vi": "“Giá đồ uống” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+            "en": "“The drink price” does not fit. Alex asks whether Ben used a capital letter at the start."
+          },
+          {
+            "vi": "“Số bàn” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+            "en": "“The table number” does not fit. Alex asks whether Ben used a capital letter at the start."
+          },
+          {
+            "vi": "“Thời gian họp” không phù hợp. Alex hỏi liệu Ben có dùng chữ hoa ở đầu không.",
+            "en": "“The meeting time” does not fit. Alex asks whether Ben used a capital letter at the start."
+          }
+        ]
+      },
+      "id": 14
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 9,
+      "speaker": "Ben",
+      "transcript": "Oh, good catch! I typed that letter in lowercase.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-05.mp3",
+      "parts": [
+        "Oh, good catch! I ",
+        " that letter in ",
         "."
       ],
       "answers": [
-        "enjoy",
-        "internet"
+        "typed",
+        "lowercase"
       ],
       "blankFeedback": [
-        "Enjoy nghĩa là thưởng thức.",
-        "Internet là mạng internet."
+        "Điền “typed” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “lowercase” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “typed” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “lowercase” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “typed” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “lowercase” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 15
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 10,
+      "speaker": "Alex",
+      "transcript": "Try it again, and it should connect this time.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-05.mp3",
+      "parts": [
+        "Try it again, and it ",
+        " ",
+        " this time."
+      ],
+      "answers": [
+        "should",
+        "connect"
+      ],
+      "blankFeedback": [
+        "Điền “should” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “connect” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “should” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “connect” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “should” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “connect” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 16
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 11,
+      "speaker": "Ben",
+      "transcript": "It's working now! Is there a power outlet nearby?",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-06.mp3",
+      "parts": [
+        "It's working now! Is there a ",
+        " outlet ",
+        "?"
+      ],
+      "answers": [
+        "power",
+        "nearby"
+      ],
+      "blankFeedback": [
+        "Điền “power” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “nearby” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “power” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “nearby” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “power” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “nearby” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 17
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 11,
+      "speaker": "Ben",
+      "transcript": "It's working now! Is there a power outlet nearby?",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-06.mp3",
+      "question": "Sau khi kết nối được, Ben hỏi thêm gì?",
+      "options": [
+        "Một cốc nước",
+        "Một ổ cắm điện gần đó",
+        "Một chiếc bánh",
+        "Giờ đóng cửa"
+      ],
+      "answer": "Một ổ cắm điện gần đó",
+      "optionFeedback": [
+        "“Một cốc nước” không phù hợp. Ben hỏi có ổ cắm điện gần đó không.",
+        "Đúng. Ben hỏi có ổ cắm điện gần đó không.",
+        "“Một chiếc bánh” không phù hợp. Ben hỏi có ổ cắm điện gần đó không.",
+        "“Giờ đóng cửa” không phù hợp. Ben hỏi có ổ cắm điện gần đó không."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Sau khi kết nối được, Ben hỏi thêm gì?",
+          "en": "What else does Ben ask after connecting?"
+        },
+        "options": [
+          {
+            "vi": "Một cốc nước",
+            "en": "A glass of water"
+          },
+          {
+            "vi": "Một ổ cắm điện gần đó",
+            "en": "A nearby power outlet"
+          },
+          {
+            "vi": "Một chiếc bánh",
+            "en": "A pastry"
+          },
+          {
+            "vi": "Giờ đóng cửa",
+            "en": "The closing time"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Một cốc nước” không phù hợp. Ben hỏi có ổ cắm điện gần đó không.",
+            "en": "“A glass of water” does not fit. Ben asks whether there is a nearby power outlet."
+          },
+          {
+            "vi": "Đúng. Ben hỏi có ổ cắm điện gần đó không.",
+            "en": "Correct. Ben asks whether there is a nearby power outlet."
+          },
+          {
+            "vi": "“Một chiếc bánh” không phù hợp. Ben hỏi có ổ cắm điện gần đó không.",
+            "en": "“A pastry” does not fit. Ben asks whether there is a nearby power outlet."
+          },
+          {
+            "vi": "“Giờ đóng cửa” không phù hợp. Ben hỏi có ổ cắm điện gần đó không.",
+            "en": "“The closing time” does not fit. Ben asks whether there is a nearby power outlet."
+          }
+        ]
+      },
       "id": 18
     },
     {
-      "type": "dialogueCloze",
+      "type": "fillBlank",
+      "dialogueLineId": 12,
+      "speaker": "Alex",
+      "transcript": "Yes, there is one beside the table by the window.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/alex-06.mp3",
+      "parts": [
+        "Yes, there is one ",
+        " the table by the ",
+        "."
+      ],
+      "answers": [
+        "beside",
+        "window"
+      ],
+      "blankFeedback": [
+        "Điền “beside” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “window” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
-          "vi": "Ôn lại hội thoại",
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “beside” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “window” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “beside” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “window” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 19
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 13,
+      "speaker": "Ben",
+      "transcript": "Perfect. I'll sit there because my laptop needs charging.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/asking-about-the-wifi/audio/ben-07.mp3",
+      "question": "Vì sao Ben muốn ngồi ở đó?",
+      "options": [
+        "Anh muốn ngắm đường",
+        "Anh muốn gọi thêm đồ uống",
+        "Máy tính cần sạc",
+        "Anh đang đợi bạn"
+      ],
+      "answer": "Máy tính cần sạc",
+      "optionFeedback": [
+        "“Anh muốn ngắm đường” không phù hợp. Ben nói máy tính của anh cần sạc.",
+        "“Anh muốn gọi thêm đồ uống” không phù hợp. Ben nói máy tính của anh cần sạc.",
+        "Đúng. Ben nói máy tính của anh cần sạc.",
+        "“Anh đang đợi bạn” không phù hợp. Ben nói máy tính của anh cần sạc."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Vì sao Ben muốn ngồi ở đó?",
+          "en": "Why does Ben want to sit there?"
+        },
+        "options": [
+          {
+            "vi": "Anh muốn ngắm đường",
+            "en": "He wants a street view"
+          },
+          {
+            "vi": "Anh muốn gọi thêm đồ uống",
+            "en": "He wants another drink"
+          },
+          {
+            "vi": "Máy tính cần sạc",
+            "en": "His laptop needs charging"
+          },
+          {
+            "vi": "Anh đang đợi bạn",
+            "en": "He is waiting for a friend"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Anh muốn ngắm đường” không phù hợp. Ben nói máy tính của anh cần sạc.",
+            "en": "“He wants a street view” does not fit. Ben says his laptop needs charging."
+          },
+          {
+            "vi": "“Anh muốn gọi thêm đồ uống” không phù hợp. Ben nói máy tính của anh cần sạc.",
+            "en": "“He wants another drink” does not fit. Ben says his laptop needs charging."
+          },
+          {
+            "vi": "Đúng. Ben nói máy tính của anh cần sạc.",
+            "en": "Correct. Ben says his laptop needs charging."
+          },
+          {
+            "vi": "“Anh đang đợi bạn” không phù hợp. Ben nói máy tính của anh cần sạc.",
+            "en": "“He is waiting for a friend” does not fit. Ben says his laptop needs charging."
+          }
+        ]
+      },
+      "id": 20
+    },
+    {
+      "type": "dialogueCloze",
+      "distractors": [
+        "coffee",
+        "sugar"
+      ],
+      "localized": {
+        "title": {
+          "vi": "Ôn tập hội thoại",
           "en": "Review the dialogue"
         },
         "instruction": {
-          "vi": "Điền từ còn thiếu để hoàn thành hội thoại.",
-          "en": "Fill in the missing words to complete the dialogue."
+          "vi": "Hoàn thành hội thoại; có từ không cần dùng.",
+          "en": "Complete the dialogue; some words are not needed."
         }
       },
       "lines": [
@@ -1009,161 +1311,195 @@
           "dialogueLineId": 1,
           "speaker": "Ben",
           "parts": [
-            "Is there ",
+            "Hi! I've got an ",
             {
               "id": "1",
-              "blank": "free"
+              "blank": "online"
             },
-            " Wi-Fi here? I need to check something online."
+            " meeting. Is there Wi-Fi here?"
           ]
         },
         {
           "dialogueLineId": 2,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "Yes, there is ",
-            {
-              "id": "2",
-              "blank": "free"
-            },
-            " Wi-Fi for customers at this café."
+            "Of course. We've got free Wi-Fi for all our customers."
           ]
         },
         {
           "dialogueLineId": 3,
           "speaker": "Ben",
           "parts": [
-            "Great. What is the Wi-Fi ",
+            "Great! Which ",
             {
-              "id": "3",
+              "id": "2",
               "blank": "network"
             },
-            " called on your phone?"
+            " should I choose on my laptop?"
           ]
         },
         {
           "dialogueLineId": 4,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "The ",
+            "It's Coffee House Guest. The ",
             {
-              "id": "4",
-              "blank": "network"
+              "id": "3",
+              "blank": "password"
             },
-            " name is Coffee House Guest. You can select it."
+            " is on your receipt."
           ]
         },
         {
           "dialogueLineId": 5,
           "speaker": "Ben",
           "parts": [
-            "I see it now. What ",
-            {
-              "id": "5",
-              "blank": "password"
-            },
-            " should I enter to connect?"
+            "Let me check. Is that the code below the total?"
           ]
         },
         {
           "dialogueLineId": 6,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "It's coffee123. Type coffee, followed by the numbers one two three."
+            "That's right. The ",
+            {
+              "id": "4",
+              "blank": "first"
+            },
+            " letter needs to be uppercase."
           ]
         },
         {
           "dialogueLineId": 7,
           "speaker": "Ben",
           "parts": [
-            "Could you say the password again? I want to check it."
+            "Actually, it doesn't connect. Let me try that again."
           ]
         },
         {
           "dialogueLineId": 8,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "Of course. It is coffee, then one, two, and three."
+            "No worries. Did you use a ",
+            {
+              "id": "5",
+              "blank": "capital"
+            },
+            " letter at the start?"
           ]
         },
         {
           "dialogueLineId": 9,
           "speaker": "Ben",
           "parts": [
-            "Thanks. Do I choose the network before entering the password?"
+            "Oh, good catch! I typed that letter in lowercase."
           ]
         },
         {
           "dialogueLineId": 10,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "Yes, choose that network and enter the password to connect."
+            "Try it again, and it should connect this time."
           ]
         },
         {
           "dialogueLineId": 11,
           "speaker": "Ben",
           "parts": [
-            "I've entered it, and my phone is connected to the Wi-Fi now."
+            "It's working now! Is there a ",
+            {
+              "id": "6",
+              "blank": "power"
+            },
+            " outlet nearby?"
           ]
         },
         {
           "dialogueLineId": 12,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "Perfect. Now you can enjoy your coffee and use the internet."
+            "Yes, there is one beside the table by the window."
+          ]
+        },
+        {
+          "dialogueLineId": 13,
+          "speaker": "Ben",
+          "parts": [
+            "Perfect. I'll sit there because my laptop needs charging."
+          ]
+        },
+        {
+          "dialogueLineId": 14,
+          "speaker": "Alex",
+          "parts": [
+            "Sounds good. Let me know if you need anything else."
           ]
         }
       ],
-      "distractors": [
-        "website"
-      ],
-      "id": 19
+      "id": 21
     }
   ],
   "grammarNotes": [
     {
-      "title": "What is ... called?: Hỏi tên",
-      "explanation": "Dùng câu hỏi này để hỏi tên của một thứ.",
-      "example": "Great. What is the Wi-Fi network called on your phone?",
+      "category": "grammar",
+      "title": "should",
+      "explanation": "Dùng `should` để hỏi về lựa chọn phù hợp trong một tình huống. Động từ chính sau should giữ nguyên dạng, như __choose__ trong câu hỏi này.",
+      "example": "Great! Which network should I choose on my laptop?",
+      "extraExample": "Which bus should I take to the museum?",
       "localized": {
         "title": {
-          "vi": "What is ... called?: Hỏi tên",
-          "en": "What is ... called?: Asking for a name"
+          "vi": "should",
+          "en": "should"
         },
         "explanation": {
-          "vi": "Dùng câu hỏi này để hỏi tên của một thứ.",
-          "en": "Use this question to ask the name of something."
+          "vi": "Dùng `should` để hỏi về lựa chọn phù hợp trong một tình huống. Động từ chính sau should giữ nguyên dạng, như __choose__ trong câu hỏi này.",
+          "en": "Use `should` to ask about a suitable choice in a situation. The main verb after should stays in its base form, as with __choose__ here."
+        },
+        "extraExample": {
+          "vi": "Tôi nên đi xe buýt nào đến bảo tàng?",
+          "en": "Which bus should I take to the museum?"
         }
       }
     },
     {
-      "title": "Câu mệnh lệnh: Chỉ dẫn",
-      "explanation": "Dùng động từ nguyên mẫu để đưa ra chỉ dẫn.",
-      "example": "It's coffee123. Type coffee, followed by the numbers one two three.",
+      "category": "contraction",
+      "title": "doesn't",
+      "explanation": "`Doesn’t` là dạng rút gọn của does not trong câu phủ định hiện tại đơn. Động từ theo sau giữ dạng nguyên mẫu, nên dùng connect thay vì __connects__.",
+      "example": "Actually, it doesn't connect. Let me try that again.",
+      "extraExample": "The printer doesn't work without paper.",
       "localized": {
         "title": {
-          "vi": "Câu mệnh lệnh: Chỉ dẫn",
-          "en": "Imperatives: Instructions"
+          "vi": "doesn't",
+          "en": "doesn't"
         },
         "explanation": {
-          "vi": "Dùng động từ nguyên mẫu để đưa ra chỉ dẫn.",
-          "en": "Use the base form of a verb to give an instruction."
+          "vi": "`Doesn’t` là dạng rút gọn của does not trong câu phủ định hiện tại đơn. Động từ theo sau giữ dạng nguyên mẫu, nên dùng connect thay vì __connects__.",
+          "en": "`Doesn’t` is the contraction of does not in the present simple. The following verb stays in its base form, so use connect rather than __connects__."
+        },
+        "extraExample": {
+          "vi": "Máy in không hoạt động nếu không có giấy.",
+          "en": "The printer doesn't work without paper."
         }
       }
     },
     {
-      "title": "Before + V-ing: Thứ tự",
-      "explanation": "Dùng before với V-ing để nói việc xảy ra trước hành động khác.",
-      "example": "Thanks. Do I choose the network before entering the password?",
+      "category": "vocab-tip",
+      "title": "power outlet",
+      "explanation": "`Power outlet` là ổ cắm điện dùng để kết nối thiết bị với nguồn điện. Không nhầm với __charger__ là bộ sạc mà bạn cắm vào ổ điện.",
+      "example": "It's working now! Is there a power outlet nearby?",
+      "extraExample": "Is there a power outlet near the desk?",
       "localized": {
         "title": {
-          "vi": "Before + V-ing: Thứ tự",
-          "en": "Before + -ing: Order"
+          "vi": "power outlet",
+          "en": "power outlet"
         },
         "explanation": {
-          "vi": "Dùng before với V-ing để nói việc xảy ra trước hành động khác.",
-          "en": "Use before with an -ing form to describe what happens first."
+          "vi": "`Power outlet` là ổ cắm điện dùng để kết nối thiết bị với nguồn điện. Không nhầm với __charger__ là bộ sạc mà bạn cắm vào ổ điện.",
+          "en": "A `power outlet` is a socket used to connect a device to electricity. It is different from a __charger__, which you plug into the outlet."
+        },
+        "extraExample": {
+          "vi": "Có ổ cắm điện nào gần bàn làm việc không?",
+          "en": "Is there a power outlet near the desk?"
         }
       }
     }

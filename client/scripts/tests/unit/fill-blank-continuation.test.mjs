@@ -15,8 +15,8 @@ test("FillBlank opts into manual continuation while preserving grading and submi
 test("correct feedback and Continue are visible, localized, and guarded", () => {
 	assert.match(source, /<div role="status" aria-live="polite">[\s\S]*?result === "correct"[\s\S]*?t\("correct"\)/);
 	assert.match(source, /result === "correct" \? \([\s\S]*?onClick=\{\(\) => autoAdvance\.continue\(\)\}[\s\S]*?disabled=\{!autoAdvance\.canContinue\}[\s\S]*?t\("continue"\)/);
-	assert.match(source, /\{\(result \|\| review\) && <GrammarNote grammar=\{task\.grammar\} \/>\}/);
-	assert.match(source, /result === "wrong"[\s\S]*?t\("wrongTryAgain"\)/);
+	assert.match(source, /\(result === "correct" \|\| review\) && <GrammarNote grammar=\{task\.grammar\} compact \/>/);
+	assert.match(source, /result === "wrong"[\s\S]*?t\("fillBlankListenAgain"\)/);
 	for (const locale of messages) {
 		assert.ok(locale.correct);
 		assert.ok(locale.continue);

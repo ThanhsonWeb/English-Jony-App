@@ -7,7 +7,7 @@
     "situation": "Ben và Emma đến một quán cà phê cùng nhau. Ben muốn gọi cà phê nhưng chưa biết chọn loại nào, nên Emma gợi ý cho Ben trước khi nhân viên quán nhận món.",
     "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp",
-    "a1ContentRulesVersion": 4,
+    "a1ContentRulesVersion": 5,
     "localizationVersion": 1,
     "teachesContractions": [
       "I'll"
@@ -18,8 +18,8 @@
         "en": "Coffee Shop"
       },
       "courseDescription": {
-        "vi": "Luyện hội thoại khi gọi đồ uống và trò chuyện ở quán cà phê.",
-        "en": "Practice ordering drinks and talking at a café."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Gọi cà phê",
@@ -187,19 +187,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“There” đi với “are” để giới thiệu rằng có nhiều đồ uống trên thực đơn.",
+            "“drinks” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“There” goes with “are” to introduce the drinks available on the menu.",
+            "“drinks”: drinks are beverages. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "There are so many ",
+        "",
+        " are so many ",
         " on this menu."
       ],
       "answers": [
+        "There",
         "drinks"
       ],
       "speaker": "Ben",
       "transcript": "There are so many drinks on this menu.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-01.mp3",
+      "blankFeedback": [
+        "“There” đi với “are” để giới thiệu rằng có nhiều đồ uống trên thực đơn.",
+        "“drinks” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 2,
@@ -213,19 +229,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“What” dùng để hỏi loại đồ uống.",
+            "“coffee” nghĩa là cà phê, món đang được hỏi đến."
+          ],
+          "en": [
+            "“What” asks about the kind of drink.",
+            "“coffee” is the drink being discussed."
+          ]
         }
       },
       "parts": [
-        "What ",
-        " of coffee do you like?"
+        "",
+        " kind of ",
+        " do you like?"
       ],
       "answers": [
-        "kind"
+        "What",
+        "coffee"
       ],
       "speaker": "Emma",
       "transcript": "What kind of coffee do you like?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-01.mp3",
+      "blankFeedback": [
+        "“What” dùng để hỏi loại đồ uống.",
+        "“coffee” nghĩa là cà phê, món đang được hỏi đến."
+      ]
     },
     {
       "id": 3,
@@ -313,19 +345,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“I” nghĩa là tôi hoặc mình trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“strong” nghĩa là đậm trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“I”: I refers to the speaker. Listen for its position in the sentence.",
+            "“strong”: strong describes an intense coffee flavour. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "I like coffee, but not very ",
+        "",
+        " like coffee, but not very ",
         " coffee."
       ],
       "answers": [
+        "I",
         "strong"
       ],
       "speaker": "Ben",
       "transcript": "I like coffee, but not very strong coffee.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-02.mp3",
+      "blankFeedback": [
+        "“I” nghĩa là tôi hoặc mình trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“strong” nghĩa là đậm trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 5,
@@ -339,19 +387,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“you” chỉ người đang được gợi ý.",
+            "“try” nghĩa là thử một món."
+          ],
+          "en": [
+            "“you” refers to the person receiving the suggestion.",
+            "“try” means to sample a drink."
+          ]
         }
       },
       "parts": [
-        "Then you can ",
+        "Then ",
+        " can ",
         " a latte."
       ],
       "answers": [
+        "you",
         "try"
       ],
       "speaker": "Emma",
       "transcript": "Then you can try a latte.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-02.mp3",
+      "blankFeedback": [
+        "“you” chỉ người đang được gợi ý.",
+        "“try” nghĩa là thử một món."
+      ]
     },
     {
       "id": 6,
@@ -440,19 +504,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“has” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“milk” nghĩa là sữa trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“has”: has expresses what something contains. Listen for its position in the sentence.",
+            "“milk”: milk is the ingredient. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "It has coffee and a lot of ",
+        "It ",
+        " coffee and a lot of ",
         "."
       ],
       "answers": [
+        "has",
         "milk"
       ],
       "speaker": "Emma",
       "transcript": "It has coffee and a lot of milk.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-03.mp3",
+      "blankFeedback": [
+        "“has” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“milk” nghĩa là sữa trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 8,
@@ -466,19 +546,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+            "“sweet” nghĩa là ngọt trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Is” is a form of the verb be, used in this question or description.",
+            "“sweet”: sweet describes a sugary taste. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "That sounds good. Is it ",
+        "That sounds good. ",
+        " it ",
         "?"
       ],
       "answers": [
+        "Is",
         "sweet"
       ],
       "speaker": "Ben",
       "transcript": "That sounds good. Is it sweet?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-03.mp3",
+      "blankFeedback": [
+        "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+        "“sweet” nghĩa là ngọt trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 9,
@@ -492,19 +588,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“can” nghĩa là có thể trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“sugar” nghĩa là đường trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“can”: can expresses ability or a request. Listen for its position in the sentence.",
+            "“sugar”: sugar makes drinks sweeter. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "No, but you can add some ",
+        "No, but you ",
+        " add some ",
         "."
       ],
       "answers": [
+        "can",
         "sugar"
       ],
       "speaker": "Emma",
       "transcript": "No, but you can add some sugar.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-04.mp3",
+      "blankFeedback": [
+        "“can” nghĩa là có thể trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“sugar” nghĩa là đường trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 10,
@@ -592,19 +704,30 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“small” chỉ cỡ nhỏ của đồ uống."
+          ],
+          "en": [
+            "“small” describes the size of the drink."
+          ]
         }
       },
       "parts": [
-        "Okay. ",
-        " get a small latte."
+        "Okay. I'll get a ",
+        " latte."
       ],
       "answers": [
-        "I'll"
+        "small"
       ],
       "speaker": "Ben",
       "transcript": "Okay. I'll get a small latte.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-04.mp3",
+      "blankFeedback": [
+        "“small” chỉ cỡ nhỏ của đồ uống."
+      ]
     },
     {
       "id": 12,
@@ -693,19 +816,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“want” diễn tả món người nói muốn gọi.",
+            "“iced” cho biết món cà phê được dùng lạnh với đá."
+          ],
+          "en": [
+            "“want” expresses what the speaker would like.",
+            "“iced” means the coffee is served cold with ice."
+          ]
         }
       },
       "parts": [
-        "Good choice. I want an ",
+        "Good choice. I ",
+        " an ",
         " coffee."
       ],
       "answers": [
+        "want",
         "iced"
       ],
       "speaker": "Emma",
       "transcript": "Good choice. I want an iced coffee.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-05.mp3",
+      "blankFeedback": [
+        "“want” diễn tả món người nói muốn gọi.",
+        "“iced” cho biết món cà phê được dùng lạnh với đá."
+      ]
     },
     {
       "id": 14,
@@ -719,6 +858,14 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“ready” nghĩa là sẵn sàng trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“ready”: ready means prepared. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
@@ -731,7 +878,10 @@
       "speaker": "Ben",
       "transcript": "Great. We're ready to order now.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-05.mp3",
+      "blankFeedback": [
+        "“ready” nghĩa là sẵn sàng trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 15,
@@ -751,7 +901,12 @@
           "dialogueLineId": 1,
           "speaker": "Ben",
           "parts": [
-            "There are so many drinks on this menu."
+            "There are so many ",
+            {
+              "id": "1",
+              "blank": "drinks"
+            },
+            " on this menu."
           ]
         },
         {
@@ -760,7 +915,7 @@
           "parts": [
             "What ",
             {
-              "id": "1",
+              "id": "2",
               "blank": "kind"
             },
             " of coffee do you like?"
@@ -779,7 +934,7 @@
           "parts": [
             "Then you can ",
             {
-              "id": "2",
+              "id": "3",
               "blank": "try"
             },
             " a latte."
@@ -805,7 +960,7 @@
           "parts": [
             "No, but you can add some ",
             {
-              "id": "3",
+              "id": "4",
               "blank": "sugar"
             },
             "."
@@ -824,7 +979,7 @@
           "parts": [
             "Good choice. I want an ",
             {
-              "id": "4",
+              "id": "5",
               "blank": "iced"
             },
             " coffee."
@@ -834,7 +989,12 @@
           "dialogueLineId": 10,
           "speaker": "Ben",
           "parts": [
-            "Great. We're ready to order now."
+            "Great. We're ",
+            {
+              "id": "6",
+              "blank": "ready"
+            },
+            " to order now."
           ]
         }
       ]
@@ -843,7 +1003,7 @@
   "grammarNotes": [
     {
       "title": "Hỏi loại với What kind of",
-      "explanation": "Dùng What kind of + danh từ để hỏi loại mà ai đó thích.",
+      "explanation": "Dùng `What kind of + danh từ` để hỏi về loại mà người nghe thích. Thêm __do you like__ sau danh từ khi muốn hỏi sở thích chung của người đó.",
       "example": "What kind of coffee do you like?",
       "localized": {
         "title": {
@@ -851,14 +1011,20 @@
           "en": "Asking with What kind of"
         },
         "explanation": {
-          "vi": "Dùng What kind of + danh từ để hỏi loại mà ai đó thích.",
-          "en": "Use What kind of + a noun to ask about someone’s preference."
+          "vi": "Dùng `What kind of + danh từ` để hỏi về loại mà người nghe thích. Thêm __do you like__ sau danh từ khi muốn hỏi sở thích chung của người đó.",
+          "en": "Use `What kind of + noun` to ask which type someone likes. Add __do you like__ after the noun to ask about a general preference."
+        },
+        "extraExample": {
+          "vi": "Bạn thích thể loại nhạc nào?",
+          "en": "What kind of music do you like?"
         }
-      }
+      },
+      "category": "grammar",
+      "extraExample": "What kind of music do you like?"
     },
     {
       "title": "Chọn món với I’ll get",
-      "explanation": "Dùng I’ll get để nói món bạn quyết định chọn.",
+      "explanation": "`I'll` là dạng rút gọn của __I will__, thường gặp trong lời nói. Dùng `I'll get + món` khi bạn quyết định chọn món ngay lúc đang nói.",
       "example": "Okay. I'll get a small latte.",
       "localized": {
         "title": {
@@ -866,10 +1032,16 @@
           "en": "Choosing with I’ll get"
         },
         "explanation": {
-          "vi": "Dùng I’ll get để nói món bạn quyết định chọn.",
-          "en": "Use I’ll get to say what you decide to order."
+          "vi": "`I'll` là dạng rút gọn của __I will__, thường gặp trong lời nói. Dùng `I'll get + món` khi bạn quyết định chọn món ngay lúc đang nói.",
+          "en": "`I'll` is the contraction of __I will__ and is common in speech. Use `I'll get + item` when deciding what to order at the moment of speaking."
+        },
+        "extraExample": {
+          "vi": "Cho tôi một chiếc bánh mì kẹp thịt gà nhé.",
+          "en": "I'll get a chicken sandwich, please."
         }
-      }
+      },
+      "category": "contraction",
+      "extraExample": "I'll get a chicken sandwich, please."
     }
   ]
 }

@@ -34,3 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+# Paired A1–A2 dialogue courses
+
+When registering a paired course, keep the course description identical in Vietnamese and English across both levels. Define the shared description in the A1 configuration and reuse it from the A2 course; synchronize `metadata.localized.courseDescription` in the lesson JSON and generated drafts. Lesson-specific descriptions may differ. Verify both locales when switching levels.
+

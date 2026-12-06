@@ -11,241 +11,302 @@
         "en": "Coffee shop"
       },
       "courseDescription": {
-        "vi": "Luyện giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
-        "en": "Practice conversations in everyday café situations."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Sửa món đã gọi",
         "en": "Fixing an order"
       },
       "description": {
-        "vi": "Ben nhận nhầm một ly cappuccino lớn thay vì latte nhỏ và nhờ Alex kiểm tra, sửa lại đơn.",
-        "en": "Ben receives a large cappuccino instead of his small latte and asks Alex to check and correct the order."
+        "vi": "Ben nhận nhầm đồ uống và nhờ Alex kiểm tra lại đơn hàng; Alex pha lại và tặng bánh quy để xin lỗi.",
+        "en": "Ben receives the wrong drink and asks Alex to check the order; Alex remakes it and offers a cookie as an apology."
       }
     },
     "level": "a2",
     "a2ContentRulesVersion": 2,
-    "situation": "Ben nhận nhầm một ly cappuccino lớn thay vì latte nhỏ và nhờ Alex kiểm tra, sửa lại đơn.",
+    "situation": "Ben nhận nhầm đồ uống và nhờ Alex kiểm tra lại đơn hàng; Alex pha lại và tặng bánh quy để xin lỗi.",
     "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp"
   },
   "dialogue": [
     {
-      "id": 1,
       "speaker": "Ben",
-      "text": "Excuse me, I think I received the wrong drink today.",
-      "translation": "Xin lỗi, mình nghĩ hôm nay mình đã nhận nhầm đồ uống.",
+      "text": "Excuse me, I think this drink might be someone else's.",
+      "translation": "Xin lỗi, tôi nghĩ đồ uống này có thể là của người khác.",
+      "id": 1,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-01.mp3"
     },
     {
-      "id": 2,
       "speaker": "Alex",
-      "text": "I'm sorry about that. What drink did you order earlier?",
-      "translation": "Mình xin lỗi về việc đó. Trước đó bạn đã gọi đồ uống gì?",
+      "text": "Oh, I'm sorry. What did you order?",
+      "translation": "Ồ, tôi xin lỗi. Bạn đã gọi món gì vậy?",
+      "id": 2,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-01.mp3"
     },
     {
-      "id": 3,
       "speaker": "Ben",
-      "text": "I ordered a small latte, but this cup looks much larger.",
-      "translation": "Mình đã gọi một ly latte nhỏ, nhưng ly này trông lớn hơn nhiều.",
+      "text": "I ordered an iced latte with oat milk and less sugar.",
+      "translation": "Tôi gọi một ly latte đá dùng sữa yến mạch và ít đường.",
+      "id": 3,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-02.mp3"
     },
     {
-      "id": 4,
       "speaker": "Alex",
-      "text": "I understand. What kind of drink did you receive instead?",
-      "translation": "Mình hiểu rồi. Vậy bạn đã nhận loại đồ uống nào?",
+      "text": "I see. Is that drink hot instead?",
+      "translation": "Tôi hiểu rồi. Ly bạn nhận lại là đồ uống nóng phải không?",
+      "id": 4,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-02.mp3"
     },
     {
-      "id": 5,
       "speaker": "Ben",
-      "text": "I received a large cappuccino, not the small latte I ordered.",
-      "translation": "Mình nhận một ly cappuccino lớn, không phải latte nhỏ đã gọi.",
+      "text": "Yes, and I think it's made with regular milk.",
+      "translation": "Đúng vậy, và tôi nghĩ ly này được pha bằng sữa thường.",
+      "id": 5,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3"
     },
     {
-      "id": 6,
       "speaker": "Alex",
-      "text": "You're right. That cappuccino does not match your original order.",
-      "translation": "Bạn nói đúng. Ly cappuccino đó không khớp với món bạn đã gọi.",
+      "text": "Let me double-check the receipt before I make another one.",
+      "translation": "Để tôi kiểm tra lại hóa đơn trước khi pha ly khác nhé.",
+      "id": 6,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-03.mp3"
     },
     {
-      "id": 7,
       "speaker": "Ben",
-      "text": "Could you check my order again, please, when you have time?",
-      "translation": "Bạn có thể kiểm tra lại đơn giúp mình khi có thời gian không?",
+      "text": "Sure. I've got the receipt right here.",
+      "translation": "Được chứ. Tôi có hóa đơn ngay đây.",
+      "id": 7,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-04.mp3"
     },
     {
-      "id": 8,
       "speaker": "Alex",
-      "text": "Of course. You ordered a small latte, and I can fix this.",
-      "translation": "Tất nhiên. Bạn đã gọi latte nhỏ và mình có thể sửa lại.",
+      "text": "Oh, my bad. I didn't see the oat milk note.",
+      "translation": "Ồ, lỗi của tôi rồi. Tôi đã không thấy ghi chú sữa yến mạch.",
+      "id": 8,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3"
     },
     {
-      "id": 9,
       "speaker": "Ben",
-      "text": "Yes, that's right. Thank you for checking my order for me.",
-      "translation": "Vâng, đúng rồi. Cảm ơn bạn đã kiểm tra đơn giúp mình.",
+      "text": "No worries. Could you make it iced with less sugar?",
+      "translation": "Không sao đâu. Bạn có thể pha lạnh và ít đường giúp tôi không?",
+      "id": 9,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-05.mp3"
     },
     {
-      "id": 10,
       "speaker": "Alex",
-      "text": "No problem. I'll make the correct latte for you right away.",
-      "translation": "Không sao. Mình sẽ làm ngay ly latte đúng cho bạn.",
+      "text": "Absolutely. I'll make a fresh one for you right away.",
+      "translation": "Chắc chắn rồi. Tôi sẽ pha ngay một ly mới cho bạn.",
+      "id": 10,
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "Thanks. Do I need to pay anything extra?",
+      "translation": "Cảm ơn bạn. Tôi có cần trả thêm tiền không?",
+      "id": 11,
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-06.mp3"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Not at all. And please take this cookie as an apology.",
+      "translation": "Không cần đâu. Bạn nhận chiếc bánh quy này thay lời xin lỗi nhé.",
+      "id": 12,
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-06.mp3"
+    },
+    {
+      "speaker": "Ben",
+      "text": "That's very kind. I'll wait by the counter, then.",
+      "translation": "Bạn chu đáo quá. Vậy tôi sẽ đợi ở cạnh quầy nhé.",
+      "id": 13,
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-07.mp3"
+    },
+    {
+      "speaker": "Alex",
+      "text": "Thanks for waiting. I'll bring it over when it's ready.",
+      "translation": "Cảm ơn bạn đã đợi. Tôi sẽ mang ra khi đồ uống xong.",
+      "id": 14,
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-07.mp3"
     }
   ],
   "usefulWords": [
     {
-      "word": "received",
-      "pronunciation": "/rɪˈsiːvd/",
-      "meaning": "đã nhận",
-      "example": "I received the wrong drink."
+      "word": "oat milk",
+      "pronunciation": "/oʊt mɪlk/",
+      "meaning": "sữa yến mạch",
+      "example": "I ordered an iced latte with oat milk and less sugar."
     },
     {
-      "word": "order",
-      "pronunciation": "/ˈɔːrdər/",
-      "meaning": "đơn hàng; gọi món",
-      "example": "Please check my order."
+      "word": "less sugar",
+      "pronunciation": "/les ˈʃʊɡər/",
+      "meaning": "ít đường",
+      "example": "I ordered an iced latte with oat milk and less sugar."
     },
     {
-      "word": "latte",
-      "pronunciation": "/ˈlɑːteɪ/",
-      "meaning": "cà phê latte",
-      "example": "I ordered a latte."
+      "word": "regular milk",
+      "pronunciation": "/ˈreɡjələr mɪlk/",
+      "meaning": "sữa thường",
+      "example": "Yes, and I think it's made with regular milk."
     },
     {
-      "word": "cappuccino",
-      "pronunciation": "/ˌkæpəˈtʃiːnoʊ/",
-      "meaning": "cà phê cappuccino",
-      "example": "This is a cappuccino."
+      "word": "receipt",
+      "pronunciation": "/rɪˈsiːt/",
+      "meaning": "hóa đơn",
+      "example": "Let me double-check the receipt before I make another one."
     },
     {
-      "word": "correct",
-      "pronunciation": "/kəˈrekt/",
-      "meaning": "đúng",
-      "example": "Please make the correct drink."
+      "word": "double-check",
+      "pronunciation": "/ˌdʌbəl ˈtʃek/",
+      "meaning": "kiểm tra lại",
+      "example": "Let me double-check the receipt before I make another one."
+    },
+    {
+      "word": "right away",
+      "pronunciation": "/raɪt əˈweɪ/",
+      "meaning": "ngay lập tức",
+      "example": "Absolutely. I'll make a fresh one for you right away."
+    },
+    {
+      "word": "apology",
+      "pronunciation": "/əˈpɒlədʒi/",
+      "meaning": "lời xin lỗi",
+      "example": "Not at all. And please take this cookie as an apology."
     }
   ],
   "tasks": [
     {
+      "type": "fillBlank",
       "dialogueLineId": 1,
       "speaker": "Ben",
-      "transcript": "Excuse me, I think I received the wrong drink today.",
+      "transcript": "Excuse me, I think this drink might be someone else's.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-01.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Excuse me, I ",
+        " this ",
+        " might be someone else's."
+      ],
+      "answers": [
+        "think",
+        "drink"
+      ],
+      "blankFeedback": [
+        "Điền “think” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “drink” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Received nói về việc đã nhận.",
-            "Wrong chỉ món không đúng."
+            "Điền “think” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “drink” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Received refers to what Ben got.",
-            "Wrong describes a drink that does not match."
+            "Use “think” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “drink” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "Excuse me, I think I ",
-        " the ",
-        " drink today."
-      ],
-      "answers": [
-        "received",
-        "wrong"
-      ],
-      "blankFeedback": [
-        "Received nói về việc đã nhận.",
-        "Wrong chỉ món không đúng."
-      ],
       "id": 1
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 2,
       "speaker": "Alex",
-      "transcript": "I'm sorry about that. What drink did you order earlier?",
+      "transcript": "Oh, I'm sorry. What did you order?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-01.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Oh, I'm ",
+        ". What did you ",
+        "?"
+      ],
+      "answers": [
+        "sorry",
+        "order"
+      ],
+      "blankFeedback": [
+        "Điền “sorry” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “order” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Did tạo câu hỏi quá khứ.",
-            "Order ở dạng nguyên mẫu sau did."
+            "Điền “sorry” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “order” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Did forms the past-tense question.",
-            "Order remains in its base form after did."
+            "Use “sorry” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “order” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "I'm sorry about that. What drink ",
-        " you ",
-        " earlier?"
-      ],
-      "answers": [
-        "did",
-        "order"
-      ],
-      "blankFeedback": [
-        "Did tạo câu hỏi quá khứ.",
-        "Order ở dạng nguyên mẫu sau did."
-      ],
       "id": 2
     },
     {
+      "type": "multipleChoice",
       "dialogueLineId": 2,
       "speaker": "Alex",
-      "transcript": "I'm sorry about that. What drink did you order earlier?",
+      "transcript": "Oh, I'm sorry. What did you order?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-01.mp3",
-      "type": "multipleChoice",
       "question": "Alex hỏi Ben thông tin gì?",
+      "options": [
+        "Ben đã gọi món gì",
+        "Giờ quán đóng cửa",
+        "Tên mạng Wi-Fi",
+        "Ben ngồi ở bàn nào"
+      ],
+      "answer": "Ben đã gọi món gì",
+      "optionFeedback": [
+        "Đúng. Alex hỏi Ben đã gọi món gì.",
+        "“Giờ quán đóng cửa” không phù hợp. Alex hỏi Ben đã gọi món gì.",
+        "“Tên mạng Wi-Fi” không phù hợp. Alex hỏi Ben đã gọi món gì.",
+        "“Ben ngồi ở bàn nào” không phù hợp. Alex hỏi Ben đã gọi món gì."
+      ],
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -261,255 +322,106 @@
         },
         "options": [
           {
-            "vi": "Đồ uống đã gọi.",
-            "en": "Which drink he ordered."
+            "vi": "Ben đã gọi món gì",
+            "en": "What Ben ordered"
           },
           {
-            "vi": "Mật khẩu Wi-Fi.",
-            "en": "The Wi-Fi password."
+            "vi": "Giờ quán đóng cửa",
+            "en": "When the café closes"
           },
           {
-            "vi": "Tên người bạn.",
-            "en": "His friend’s name."
+            "vi": "Tên mạng Wi-Fi",
+            "en": "The Wi-Fi network name"
           },
           {
-            "vi": "Giờ đóng cửa.",
-            "en": "The closing time."
+            "vi": "Ben ngồi ở bàn nào",
+            "en": "Which table Ben is at"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Đúng: Alex hỏi Ben đã gọi đồ uống nào trước đó.",
-            "en": "Correct: Alex asks which drink Ben ordered earlier."
+            "vi": "Đúng. Alex hỏi Ben đã gọi món gì.",
+            "en": "Correct. Alex asks what Ben ordered."
           },
           {
-            "vi": "Alex không hỏi mật khẩu Wi-Fi.",
-            "en": "Alex does not ask for the Wi-Fi password."
+            "vi": "“Giờ quán đóng cửa” không phù hợp. Alex hỏi Ben đã gọi món gì.",
+            "en": "“When the café closes” does not fit. Alex asks what Ben ordered."
           },
           {
-            "vi": "Alex hỏi về đơn hàng, không hỏi tên bạn của Ben.",
-            "en": "Alex asks about the order, not Ben’s friend."
+            "vi": "“Tên mạng Wi-Fi” không phù hợp. Alex hỏi Ben đã gọi món gì.",
+            "en": "“The Wi-Fi network name” does not fit. Alex asks what Ben ordered."
           },
           {
-            "vi": "Alex không hỏi giờ đóng cửa.",
-            "en": "Alex does not ask about closing time."
+            "vi": "“Ben ngồi ở bàn nào” không phù hợp. Alex hỏi Ben đã gọi món gì.",
+            "en": "“Which table Ben is at” does not fit. Alex asks what Ben ordered."
           }
         ]
       },
-      "options": [
-        "Đồ uống đã gọi.",
-        "Mật khẩu Wi-Fi.",
-        "Tên người bạn.",
-        "Giờ đóng cửa."
-      ],
-      "answer": "Đồ uống đã gọi.",
-      "optionFeedback": [
-        "Đúng: Alex hỏi Ben đã gọi đồ uống nào trước đó.",
-        "Alex không hỏi mật khẩu Wi-Fi.",
-        "Alex hỏi về đơn hàng, không hỏi tên bạn của Ben.",
-        "Alex không hỏi giờ đóng cửa."
-      ],
       "id": 3
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 3,
       "speaker": "Ben",
-      "transcript": "I ordered a small latte, but this cup looks much larger.",
+      "transcript": "I ordered an iced latte with oat milk and less sugar.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-02.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "I ordered an ",
+        " latte with oat ",
+        " and less sugar."
+      ],
+      "answers": [
+        "iced",
+        "milk"
+      ],
+      "blankFeedback": [
+        "Điền “iced” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “milk” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Ordered diễn tả việc đã gọi món.",
-            "Larger so sánh kích thước lớn hơn."
+            "Điền “iced” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “milk” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Ordered describes the earlier order.",
-            "Larger compares the cup size."
+            "Use “iced” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “milk” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "I ",
-        " a small latte, but this cup looks much ",
-        "."
-      ],
-      "answers": [
-        "ordered",
-        "larger"
-      ],
-      "blankFeedback": [
-        "Ordered diễn tả việc đã gọi món.",
-        "Larger so sánh kích thước lớn hơn."
-      ],
       "id": 4
     },
     {
+      "type": "multipleChoice",
       "dialogueLineId": 3,
       "speaker": "Ben",
-      "transcript": "I ordered a small latte, but this cup looks much larger.",
+      "transcript": "I ordered an iced latte with oat milk and less sugar.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-02.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "I",
-        "ordered",
-        "a",
-        "small",
-        "latte,",
-        "but",
-        "this",
-        "cup",
-        "looks",
-        "much",
-        "larger."
+      "question": "Ben đã gọi loại latte nào?",
+      "options": [
+        "Latte nóng với sữa thường",
+        "Latte đá với sữa yến mạch và ít đường",
+        "Latte nóng nhiều đường",
+        "Latte đá không có sữa"
       ],
-      "answer": "I ordered a small latte, but this cup looks much larger.",
-      "id": 5
-    },
-    {
-      "dialogueLineId": 4,
-      "speaker": "Alex",
-      "transcript": "I understand. What kind of drink did you receive instead?",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-02.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Kind of hỏi về loại đồ uống.",
-            "Instead chỉ món nhận thay cho món đã gọi."
-          ],
-          "en": [
-            "Kind of asks about the type.",
-            "Instead refers to the replacement received."
-          ]
-        }
-      },
-      "parts": [
-        "I understand. What ",
-        " of drink did you receive ",
-        "?"
+      "answer": "Latte đá với sữa yến mạch và ít đường",
+      "optionFeedback": [
+        "“Latte nóng với sữa thường” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường.",
+        "Đúng. Ben gọi latte đá với sữa yến mạch và ít đường.",
+        "“Latte nóng nhiều đường” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường.",
+        "“Latte đá không có sữa” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường."
       ],
-      "answers": [
-        "kind",
-        "instead"
-      ],
-      "blankFeedback": [
-        "Kind of hỏi về loại đồ uống.",
-        "Instead chỉ món nhận thay cho món đã gọi."
-      ],
-      "id": 6
-    },
-    {
-      "dialogueLineId": 4,
-      "speaker": "Alex",
-      "transcript": "I understand. What kind of drink did you receive instead?",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-02.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "I",
-        "understand.",
-        "What",
-        "kind",
-        "of",
-        "drink",
-        "did",
-        "you",
-        "receive",
-        "instead?"
-      ],
-      "answer": "I understand. What kind of drink did you receive instead?",
-      "id": 7
-    },
-    {
-      "dialogueLineId": 5,
-      "speaker": "Ben",
-      "transcript": "I received a large cappuccino, not the small latte I ordered.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Large mô tả cỡ lớn.",
-            "Ordered nhắc đến món đã gọi trước đó."
-          ],
-          "en": [
-            "Large describes the size.",
-            "Ordered refers to the earlier request."
-          ]
-        }
-      },
-      "parts": [
-        "I received a ",
-        " cappuccino, not the small latte I ",
-        "."
-      ],
-      "answers": [
-        "large",
-        "ordered"
-      ],
-      "blankFeedback": [
-        "Large mô tả cỡ lớn.",
-        "Ordered nhắc đến món đã gọi trước đó."
-      ],
-      "id": 8
-    },
-    {
-      "dialogueLineId": 5,
-      "speaker": "Ben",
-      "transcript": "I received a large cappuccino, not the small latte I ordered.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3",
-      "type": "multipleChoice",
-      "question": "Ben đã nhận nhầm món gì?",
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -520,228 +432,582 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben đã nhận nhầm món gì?",
-          "en": "What did Ben receive by mistake?"
+          "vi": "Ben đã gọi loại latte nào?",
+          "en": "Which latte did Ben order?"
         },
         "options": [
           {
-            "vi": "Latte nhỏ.",
-            "en": "A small latte."
+            "vi": "Latte nóng với sữa thường",
+            "en": "A hot latte with regular milk"
           },
           {
-            "vi": "Cappuccino lớn.",
-            "en": "A large cappuccino."
+            "vi": "Latte đá với sữa yến mạch và ít đường",
+            "en": "An iced latte with oat milk and less sugar"
           },
           {
-            "vi": "Trà nóng.",
-            "en": "Hot tea."
+            "vi": "Latte nóng nhiều đường",
+            "en": "A hot latte with extra sugar"
           },
           {
-            "vi": "Bánh muffin.",
-            "en": "A muffin."
+            "vi": "Latte đá không có sữa",
+            "en": "An iced latte without milk"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Latte nhỏ là món Ben đã gọi, không phải món nhận nhầm.",
-            "en": "The small latte is what Ben ordered, not what he received."
+            "vi": "“Latte nóng với sữa thường” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường.",
+            "en": "“A hot latte with regular milk” does not fit. Ben ordered an iced latte with oat milk and less sugar."
           },
           {
-            "vi": "Đúng: Ben nói mình nhận cappuccino cỡ lớn.",
-            "en": "Correct: Ben says he received a large cappuccino."
+            "vi": "Đúng. Ben gọi latte đá với sữa yến mạch và ít đường.",
+            "en": "Correct. Ben ordered an iced latte with oat milk and less sugar."
           },
           {
-            "vi": "Ben không nói mình nhận trà.",
-            "en": "Ben does not say he received tea."
+            "vi": "“Latte nóng nhiều đường” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường.",
+            "en": "“A hot latte with extra sugar” does not fit. Ben ordered an iced latte with oat milk and less sugar."
           },
           {
-            "vi": "Ben nói về đồ uống, không phải bánh.",
-            "en": "Ben describes a drink, not a muffin."
+            "vi": "“Latte đá không có sữa” không phù hợp. Ben gọi latte đá với sữa yến mạch và ít đường.",
+            "en": "“An iced latte without milk” does not fit. Ben ordered an iced latte with oat milk and less sugar."
           }
         ]
       },
+      "id": 5
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 4,
+      "speaker": "Alex",
+      "transcript": "I see. Is that drink hot instead?",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-02.mp3",
+      "parts": [
+        "I see. Is that ",
+        " ",
+        " instead?"
+      ],
+      "answers": [
+        "drink",
+        "hot"
+      ],
+      "blankFeedback": [
+        "Điền “drink” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “hot” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “drink” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “hot” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “drink” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “hot” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
+        }
+      },
+      "id": 6
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Yes, and I think it's made with regular milk.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3",
+      "parts": [
+        "Yes, and I ",
+        " it's made with ",
+        " milk."
+      ],
+      "answers": [
+        "think",
+        "regular"
+      ],
+      "blankFeedback": [
+        "Điền “think” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “regular” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “think” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “regular” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “think” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “regular” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
+        }
+      },
+      "id": 7
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Yes, and I think it's made with regular milk.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-03.mp3",
+      "question": "Ben nghĩ ly nhận được dùng loại sữa nào?",
       "options": [
-        "Latte nhỏ.",
-        "Cappuccino lớn.",
-        "Trà nóng.",
-        "Bánh muffin."
+        "Sữa yến mạch",
+        "Sữa hạnh nhân",
+        "Sữa thường",
+        "Không có sữa"
       ],
-      "answer": "Cappuccino lớn.",
+      "answer": "Sữa thường",
       "optionFeedback": [
-        "Latte nhỏ là món Ben đã gọi, không phải món nhận nhầm.",
-        "Đúng: Ben nói mình nhận cappuccino cỡ lớn.",
-        "Ben không nói mình nhận trà.",
-        "Ben nói về đồ uống, không phải bánh."
+        "“Sữa yến mạch” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường.",
+        "“Sữa hạnh nhân” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường.",
+        "Đúng. Ben nghĩ ly nhận được pha bằng sữa thường.",
+        "“Không có sữa” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường."
       ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben nghĩ ly nhận được dùng loại sữa nào?",
+          "en": "Which milk does Ben think is in the drink he received?"
+        },
+        "options": [
+          {
+            "vi": "Sữa yến mạch",
+            "en": "Oat milk"
+          },
+          {
+            "vi": "Sữa hạnh nhân",
+            "en": "Almond milk"
+          },
+          {
+            "vi": "Sữa thường",
+            "en": "Regular milk"
+          },
+          {
+            "vi": "Không có sữa",
+            "en": "No milk"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Sữa yến mạch” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường.",
+            "en": "“Oat milk” does not fit. Ben thinks the drink was made with regular milk."
+          },
+          {
+            "vi": "“Sữa hạnh nhân” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường.",
+            "en": "“Almond milk” does not fit. Ben thinks the drink was made with regular milk."
+          },
+          {
+            "vi": "Đúng. Ben nghĩ ly nhận được pha bằng sữa thường.",
+            "en": "Correct. Ben thinks the drink was made with regular milk."
+          },
+          {
+            "vi": "“Không có sữa” không phù hợp. Ben nghĩ ly nhận được pha bằng sữa thường.",
+            "en": "“No milk” does not fit. Ben thinks the drink was made with regular milk."
+          }
+        ]
+      },
+      "id": 8
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 6,
+      "speaker": "Alex",
+      "transcript": "Let me double-check the receipt before I make another one.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-03.mp3",
+      "parts": [
+        "Let me double-",
+        " the ",
+        " before I make another one."
+      ],
+      "answers": [
+        "check",
+        "receipt"
+      ],
+      "blankFeedback": [
+        "Điền “check” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “receipt” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “check” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “receipt” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “check” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “receipt” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
+        }
+      },
       "id": 9
     },
     {
-      "dialogueLineId": 6,
-      "speaker": "Alex",
-      "transcript": "You're right. That cappuccino does not match your original order.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-03.mp3",
       "type": "fillBlank",
+      "dialogueLineId": 7,
+      "speaker": "Ben",
+      "transcript": "Sure. I've got the receipt right here.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-04.mp3",
+      "parts": [
+        "Sure. I've ",
+        " the ",
+        " right here."
+      ],
+      "answers": [
+        "got",
+        "receipt"
+      ],
+      "blankFeedback": [
+        "Điền “got” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “receipt” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Match nghĩa là khớp.",
-            "Original chỉ đơn hàng ban đầu."
+            "Điền “got” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “receipt” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Match means to correspond.",
-            "Original refers to the first order."
+            "Use “got” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “receipt” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "You're right. That cappuccino does not ",
-        " your ",
-        " order."
-      ],
-      "answers": [
-        "match",
-        "original"
-      ],
-      "blankFeedback": [
-        "Match nghĩa là khớp.",
-        "Original chỉ đơn hàng ban đầu."
-      ],
       "id": 10
     },
     {
-      "dialogueLineId": 7,
-      "speaker": "Ben",
-      "transcript": "Could you check my order again, please, when you have time?",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-04.mp3",
       "type": "fillBlank",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Oh, my bad. I didn't see the oat milk note.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3",
+      "parts": [
+        "Oh, my bad. I didn't ",
+        " the oat ",
+        " note."
+      ],
+      "answers": [
+        "see",
+        "milk"
+      ],
+      "blankFeedback": [
+        "Điền “see” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “milk” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Check nghĩa là kiểm tra.",
-            "Again nghĩa là một lần nữa."
+            "Điền “see” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “milk” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Check means to look at the order.",
-            "Again means one more time."
+            "Use “see” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “milk” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "Could you ",
-        " my order ",
-        ", please, when you have time?"
-      ],
-      "answers": [
-        "check",
-        "again"
-      ],
-      "blankFeedback": [
-        "Check nghĩa là kiểm tra.",
-        "Again nghĩa là một lần nữa."
-      ],
       "id": 11
     },
     {
-      "dialogueLineId": 7,
-      "speaker": "Ben",
-      "transcript": "Could you check my order again, please, when you have time?",
+      "type": "multipleChoice",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Oh, my bad. I didn't see the oat milk note.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-04.mp3",
-      "type": "arrangeWords",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3",
+      "question": "Alex đã bỏ sót thông tin nào?",
+      "options": [
+        "Cỡ cốc",
+        "Số bàn",
+        "Lượng đường",
+        "Ghi chú về sữa yến mạch"
+      ],
+      "answer": "Ghi chú về sữa yến mạch",
+      "optionFeedback": [
+        "“Cỡ cốc” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+        "“Số bàn” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+        "“Lượng đường” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+        "Đúng. Alex nói mình đã không thấy ghi chú sữa yến mạch."
+      ],
       "localized": {
         "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Alex đã bỏ sót thông tin nào?",
+          "en": "Which detail did Alex miss?"
+        },
+        "options": [
+          {
+            "vi": "Cỡ cốc",
+            "en": "The cup size"
+          },
+          {
+            "vi": "Số bàn",
+            "en": "The table number"
+          },
+          {
+            "vi": "Lượng đường",
+            "en": "The amount of sugar"
+          },
+          {
+            "vi": "Ghi chú về sữa yến mạch",
+            "en": "The oat milk note"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Cỡ cốc” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+            "en": "“The cup size” does not fit. Alex says he missed the oat milk note."
+          },
+          {
+            "vi": "“Số bàn” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+            "en": "“The table number” does not fit. Alex says he missed the oat milk note."
+          },
+          {
+            "vi": "“Lượng đường” không phù hợp. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+            "en": "“The amount of sugar” does not fit. Alex says he missed the oat milk note."
+          },
+          {
+            "vi": "Đúng. Alex nói mình đã không thấy ghi chú sữa yến mạch.",
+            "en": "Correct. Alex says he missed the oat milk note."
+          }
+        ]
       },
-      "words": [
-        "Could",
-        "you",
-        "check",
-        "my",
-        "order",
-        "again,",
-        "please,",
-        "when",
-        "you",
-        "have",
-        "time?"
-      ],
-      "answer": "Could you check my order again, please, when you have time?",
       "id": 12
     },
     {
-      "dialogueLineId": 8,
-      "speaker": "Alex",
-      "transcript": "Of course. You ordered a small latte, and I can fix this.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3",
       "type": "fillBlank",
+      "dialogueLineId": 9,
+      "speaker": "Ben",
+      "transcript": "No worries. Could you make it iced with less sugar?",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-05.mp3",
+      "parts": [
+        "No worries. Could you make it ",
+        " with less ",
+        "?"
+      ],
+      "answers": [
+        "iced",
+        "sugar"
+      ],
+      "blankFeedback": [
+        "Điền “iced” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “sugar” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Ordered nhắc lại món đã gọi.",
-            "Fix nghĩa là khắc phục lỗi."
+            "Điền “iced” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “sugar” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
           ],
           "en": [
-            "Ordered repeats the previous order.",
-            "Fix means to correct the mistake."
+            "Use “iced” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “sugar” in this blank. Listen carefully for the exact word and form used by the speaker."
           ]
         }
       },
-      "parts": [
-        "Of course. You ",
-        " a small latte, and I can ",
-        " this."
-      ],
-      "answers": [
-        "ordered",
-        "fix"
-      ],
-      "blankFeedback": [
-        "Ordered nhắc lại món đã gọi.",
-        "Fix nghĩa là khắc phục lỗi."
-      ],
       "id": 13
     },
     {
-      "dialogueLineId": 8,
-      "speaker": "Alex",
-      "transcript": "Of course. You ordered a small latte, and I can fix this.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-04.mp3",
       "type": "multipleChoice",
+      "dialogueLineId": 9,
+      "speaker": "Ben",
+      "transcript": "No worries. Could you make it iced with less sugar?",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-05.mp3",
+      "question": "Ben nhờ Alex điều chỉnh đồ uống thế nào?",
+      "options": [
+        "Pha lạnh và ít đường",
+        "Pha nóng với nhiều sữa",
+        "Thêm đá và đường",
+        "Đổi sang trà"
+      ],
+      "answer": "Pha lạnh và ít đường",
+      "optionFeedback": [
+        "Đúng. Ben nhờ pha lạnh và ít đường.",
+        "“Pha nóng với nhiều sữa” không phù hợp. Ben nhờ pha lạnh và ít đường.",
+        "“Thêm đá và đường” không phù hợp. Ben nhờ pha lạnh và ít đường.",
+        "“Đổi sang trà” không phù hợp. Ben nhờ pha lạnh và ít đường."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben nhờ Alex điều chỉnh đồ uống thế nào?",
+          "en": "How does Ben ask Alex to adjust the drink?"
+        },
+        "options": [
+          {
+            "vi": "Pha lạnh và ít đường",
+            "en": "Make it iced with less sugar"
+          },
+          {
+            "vi": "Pha nóng với nhiều sữa",
+            "en": "Make it hot with extra milk"
+          },
+          {
+            "vi": "Thêm đá và đường",
+            "en": "Add ice and sugar"
+          },
+          {
+            "vi": "Đổi sang trà",
+            "en": "Change it to tea"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Ben nhờ pha lạnh và ít đường.",
+            "en": "Correct. Ben asks for it iced with less sugar."
+          },
+          {
+            "vi": "“Pha nóng với nhiều sữa” không phù hợp. Ben nhờ pha lạnh và ít đường.",
+            "en": "“Make it hot with extra milk” does not fit. Ben asks for it iced with less sugar."
+          },
+          {
+            "vi": "“Thêm đá và đường” không phù hợp. Ben nhờ pha lạnh và ít đường.",
+            "en": "“Add ice and sugar” does not fit. Ben asks for it iced with less sugar."
+          },
+          {
+            "vi": "“Đổi sang trà” không phù hợp. Ben nhờ pha lạnh và ít đường.",
+            "en": "“Change it to tea” does not fit. Ben asks for it iced with less sugar."
+          }
+        ]
+      },
+      "id": 14
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 10,
+      "speaker": "Alex",
+      "transcript": "Absolutely. I'll make a fresh one for you right away.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3",
+      "parts": [
+        "Absolutely. I'll ",
+        " a ",
+        " one for you right away."
+      ],
+      "answers": [
+        "make",
+        "fresh"
+      ],
+      "blankFeedback": [
+        "Điền “make” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “fresh” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “make” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “fresh” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “make” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “fresh” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
+        }
+      },
+      "id": 15
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 10,
+      "speaker": "Alex",
+      "transcript": "Absolutely. I'll make a fresh one for you right away.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3",
       "question": "Alex sẽ làm gì sau khi kiểm tra?",
+      "options": [
+        "Yêu cầu trả thêm tiền",
+        "Pha ngay một ly mới",
+        "Hủy đơn hàng",
+        "Đổi chỗ ngồi"
+      ],
+      "answer": "Pha ngay một ly mới",
+      "optionFeedback": [
+        "“Yêu cầu trả thêm tiền” không phù hợp. Alex nói sẽ pha ngay một ly mới.",
+        "Đúng. Alex nói sẽ pha ngay một ly mới.",
+        "“Hủy đơn hàng” không phù hợp. Alex nói sẽ pha ngay một ly mới.",
+        "“Đổi chỗ ngồi” không phù hợp. Alex nói sẽ pha ngay một ly mới."
+      ],
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -757,183 +1023,287 @@
         },
         "options": [
           {
-            "vi": "Đóng quán.",
-            "en": "Close the café."
+            "vi": "Yêu cầu trả thêm tiền",
+            "en": "Ask for extra payment"
           },
           {
-            "vi": "Đổi mật khẩu Wi-Fi.",
-            "en": "Change the Wi-Fi password."
+            "vi": "Pha ngay một ly mới",
+            "en": "Make a fresh drink right away"
           },
           {
-            "vi": "Sửa lại món cho Ben.",
-            "en": "Correct Ben’s drink."
+            "vi": "Hủy đơn hàng",
+            "en": "Cancel the order"
           },
           {
-            "vi": "Yêu cầu Ben đổi bàn.",
-            "en": "Ask Ben to change tables."
+            "vi": "Đổi chỗ ngồi",
+            "en": "Change the seating"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Alex đồng ý sửa đơn, không nói sẽ đóng quán.",
-            "en": "Alex agrees to fix the order, not close the café."
+            "vi": "“Yêu cầu trả thêm tiền” không phù hợp. Alex nói sẽ pha ngay một ly mới.",
+            "en": "“Ask for extra payment” does not fit. Alex says he will make a fresh drink right away."
           },
           {
-            "vi": "Alex đang xử lý đồ uống, không đổi mật khẩu.",
-            "en": "Alex is fixing a drink, not changing a password."
+            "vi": "Đúng. Alex nói sẽ pha ngay một ly mới.",
+            "en": "Correct. Alex says he will make a fresh drink right away."
           },
           {
-            "vi": "Đúng: Alex xác nhận latte nhỏ và nói có thể sửa lỗi.",
-            "en": "Correct: Alex confirms the small latte and offers to fix the mistake."
+            "vi": "“Hủy đơn hàng” không phù hợp. Alex nói sẽ pha ngay một ly mới.",
+            "en": "“Cancel the order” does not fit. Alex says he will make a fresh drink right away."
           },
           {
-            "vi": "Alex không đề nghị Ben đổi bàn.",
-            "en": "Alex does not ask Ben to change tables."
+            "vi": "“Đổi chỗ ngồi” không phù hợp. Alex nói sẽ pha ngay một ly mới.",
+            "en": "“Change the seating” does not fit. Alex says he will make a fresh drink right away."
           }
         ]
       },
-      "options": [
-        "Đóng quán.",
-        "Đổi mật khẩu Wi-Fi.",
-        "Sửa lại món cho Ben.",
-        "Yêu cầu Ben đổi bàn."
-      ],
-      "answer": "Sửa lại món cho Ben.",
-      "optionFeedback": [
-        "Alex đồng ý sửa đơn, không nói sẽ đóng quán.",
-        "Alex đang xử lý đồ uống, không đổi mật khẩu.",
-        "Đúng: Alex xác nhận latte nhỏ và nói có thể sửa lỗi.",
-        "Alex không đề nghị Ben đổi bàn."
-      ],
-      "id": 14
-    },
-    {
-      "dialogueLineId": 9,
-      "speaker": "Ben",
-      "transcript": "Yes, that's right. Thank you for checking my order for me.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-05.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Checking chỉ việc kiểm tra.",
-            "Order là món hoặc đơn đã gọi."
-          ],
-          "en": [
-            "Checking refers to verifying.",
-            "Order refers to the requested drink."
-          ]
-        }
-      },
-      "parts": [
-        "Yes, that's right. Thank you for ",
-        " my ",
-        " for me."
-      ],
-      "answers": [
-        "checking",
-        "order"
-      ],
-      "blankFeedback": [
-        "Checking chỉ việc kiểm tra.",
-        "Order là món hoặc đơn đã gọi."
-      ],
-      "id": 15
-    },
-    {
-      "dialogueLineId": 10,
-      "speaker": "Alex",
-      "transcript": "No problem. I'll make the correct latte for you right away.",
-      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Correct mô tả món đúng.",
-            "Right away nghĩa là ngay lập tức."
-          ],
-          "en": [
-            "Correct describes the requested drink.",
-            "Right away means immediately."
-          ]
-        }
-      },
-      "parts": [
-        "No problem. I'll make the ",
-        " latte for you right ",
-        "."
-      ],
-      "answers": [
-        "correct",
-        "away"
-      ],
-      "blankFeedback": [
-        "Correct mô tả món đúng.",
-        "Right away nghĩa là ngay lập tức."
-      ],
       "id": 16
     },
     {
-      "dialogueLineId": 10,
-      "speaker": "Alex",
-      "transcript": "No problem. I'll make the correct latte for you right away.",
+      "type": "fillBlank",
+      "dialogueLineId": 11,
+      "speaker": "Ben",
+      "transcript": "Thanks. Do I need to pay anything extra?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-05.mp3",
-      "type": "arrangeWords",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-06.mp3",
+      "parts": [
+        "Thanks. Do I need to ",
+        " anything ",
+        "?"
+      ],
+      "answers": [
+        "pay",
+        "extra"
+      ],
+      "blankFeedback": [
+        "Điền “pay” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “extra” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
       "localized": {
         "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “pay” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “extra” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “pay” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “extra” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
         }
       },
-      "words": [
-        "No",
-        "problem.",
-        "I'll",
-        "make",
-        "the",
-        "correct",
-        "latte",
-        "for",
-        "you",
-        "right",
-        "away."
-      ],
-      "answer": "No problem. I'll make the correct latte for you right away.",
       "id": 17
     },
     {
-      "type": "dialogueCloze",
+      "type": "multipleChoice",
+      "dialogueLineId": 11,
+      "speaker": "Ben",
+      "transcript": "Thanks. Do I need to pay anything extra?",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/ben-06.mp3",
+      "question": "Ben hỏi thêm điều gì?",
+      "options": [
+        "Có cần trả thêm tiền không",
+        "Bánh quy có ngọt không",
+        "Quán đóng cửa lúc nào",
+        "Có bàn cạnh cửa sổ không"
+      ],
+      "answer": "Có cần trả thêm tiền không",
+      "optionFeedback": [
+        "Đúng. Ben hỏi có cần trả thêm tiền không.",
+        "“Bánh quy có ngọt không” không phù hợp. Ben hỏi có cần trả thêm tiền không.",
+        "“Quán đóng cửa lúc nào” không phù hợp. Ben hỏi có cần trả thêm tiền không.",
+        "“Có bàn cạnh cửa sổ không” không phù hợp. Ben hỏi có cần trả thêm tiền không."
+      ],
       "localized": {
         "title": {
-          "vi": "Ôn lại hội thoại",
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben hỏi thêm điều gì?",
+          "en": "What else does Ben ask?"
+        },
+        "options": [
+          {
+            "vi": "Có cần trả thêm tiền không",
+            "en": "Whether he needs to pay extra"
+          },
+          {
+            "vi": "Bánh quy có ngọt không",
+            "en": "Whether the cookie is sweet"
+          },
+          {
+            "vi": "Quán đóng cửa lúc nào",
+            "en": "When the café closes"
+          },
+          {
+            "vi": "Có bàn cạnh cửa sổ không",
+            "en": "Whether a window table is free"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Ben hỏi có cần trả thêm tiền không.",
+            "en": "Correct. Ben asks whether he needs to pay anything extra."
+          },
+          {
+            "vi": "“Bánh quy có ngọt không” không phù hợp. Ben hỏi có cần trả thêm tiền không.",
+            "en": "“Whether the cookie is sweet” does not fit. Ben asks whether he needs to pay anything extra."
+          },
+          {
+            "vi": "“Quán đóng cửa lúc nào” không phù hợp. Ben hỏi có cần trả thêm tiền không.",
+            "en": "“When the café closes” does not fit. Ben asks whether he needs to pay anything extra."
+          },
+          {
+            "vi": "“Có bàn cạnh cửa sổ không” không phù hợp. Ben hỏi có cần trả thêm tiền không.",
+            "en": "“Whether a window table is free” does not fit. Ben asks whether he needs to pay anything extra."
+          }
+        ]
+      },
+      "id": 18
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 12,
+      "speaker": "Alex",
+      "transcript": "Not at all. And please take this cookie as an apology.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-06.mp3",
+      "parts": [
+        "Not at all. And please ",
+        " this ",
+        " as an apology."
+      ],
+      "answers": [
+        "take",
+        "cookie"
+      ],
+      "blankFeedback": [
+        "Điền “take” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+        "Điền “cookie” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “take” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng.",
+            "Điền “cookie” vào chỗ trống. Nghe kỹ câu để nhận ra đúng từ và dạng từ người nói sử dụng."
+          ],
+          "en": [
+            "Use “take” in this blank. Listen carefully for the exact word and form used by the speaker.",
+            "Use “cookie” in this blank. Listen carefully for the exact word and form used by the speaker."
+          ]
+        }
+      },
+      "id": 19
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 12,
+      "speaker": "Alex",
+      "transcript": "Not at all. And please take this cookie as an apology.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/fixing-an-order/audio/alex-06.mp3",
+      "question": "Alex tặng gì để xin lỗi?",
+      "options": [
+        "Một ly trà",
+        "Một phiếu giảm giá",
+        "Một chiếc bánh ngọt",
+        "Một chiếc bánh quy"
+      ],
+      "answer": "Một chiếc bánh quy",
+      "optionFeedback": [
+        "“Một ly trà” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+        "“Một phiếu giảm giá” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+        "“Một chiếc bánh ngọt” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+        "Đúng. Alex mời Ben một chiếc bánh quy để xin lỗi."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Alex tặng gì để xin lỗi?",
+          "en": "What does Alex offer as an apology?"
+        },
+        "options": [
+          {
+            "vi": "Một ly trà",
+            "en": "A cup of tea"
+          },
+          {
+            "vi": "Một phiếu giảm giá",
+            "en": "A discount voucher"
+          },
+          {
+            "vi": "Một chiếc bánh ngọt",
+            "en": "A cake"
+          },
+          {
+            "vi": "Một chiếc bánh quy",
+            "en": "A cookie"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Một ly trà” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+            "en": "“A cup of tea” does not fit. Alex offers Ben a cookie as an apology."
+          },
+          {
+            "vi": "“Một phiếu giảm giá” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+            "en": "“A discount voucher” does not fit. Alex offers Ben a cookie as an apology."
+          },
+          {
+            "vi": "“Một chiếc bánh ngọt” không phù hợp. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+            "en": "“A cake” does not fit. Alex offers Ben a cookie as an apology."
+          },
+          {
+            "vi": "Đúng. Alex mời Ben một chiếc bánh quy để xin lỗi.",
+            "en": "Correct. Alex offers Ben a cookie as an apology."
+          }
+        ]
+      },
+      "id": 20
+    },
+    {
+      "type": "dialogueCloze",
+      "distractors": [
+        "tea",
+        "large"
+      ],
+      "localized": {
+        "title": {
+          "vi": "Ôn tập hội thoại",
           "en": "Review the dialogue"
         },
         "instruction": {
-          "vi": "Điền từ còn thiếu để hoàn thành hội thoại.",
-          "en": "Fill in the missing words to complete the dialogue."
+          "vi": "Hoàn thành hội thoại; có từ không cần dùng.",
+          "en": "Complete the dialogue; some words are not needed."
         }
       },
       "lines": [
@@ -941,147 +1311,195 @@
           "dialogueLineId": 1,
           "speaker": "Ben",
           "parts": [
-            "Excuse me, I think I ",
+            "Excuse me, I ",
             {
               "id": "1",
-              "blank": "received"
+              "blank": "think"
             },
-            " the wrong drink today."
+            " this drink might be someone else's."
           ]
         },
         {
           "dialogueLineId": 2,
           "speaker": "Alex",
           "parts": [
-            "I'm sorry about that. What drink ",
+            "Oh, I'm ",
             {
               "id": "2",
-              "blank": "did"
+              "blank": "sorry"
             },
-            " you order earlier?"
+            ". What did you order?"
           ]
         },
         {
           "dialogueLineId": 3,
           "speaker": "Ben",
           "parts": [
-            "I ",
+            "I ordered an ",
             {
               "id": "3",
-              "blank": "ordered"
+              "blank": "iced"
             },
-            " a small latte, but this cup looks much larger."
+            " latte with oat milk and less sugar."
           ]
         },
         {
           "dialogueLineId": 4,
           "speaker": "Alex",
           "parts": [
-            "I understand. What ",
-            {
-              "id": "4",
-              "blank": "kind"
-            },
-            " of drink did you receive instead?"
+            "I see. Is that drink hot instead?"
           ]
         },
         {
           "dialogueLineId": 5,
           "speaker": "Ben",
           "parts": [
-            "I received a ",
-            {
-              "id": "5",
-              "blank": "large"
-            },
-            " cappuccino, not the small latte I ordered."
+            "Yes, and I think it's made with regular milk."
           ]
         },
         {
           "dialogueLineId": 6,
           "speaker": "Alex",
           "parts": [
-            "You're right. That cappuccino does not match your original order."
+            "Let me double-",
+            {
+              "id": "4",
+              "blank": "check"
+            },
+            " the receipt before I make another one."
           ]
         },
         {
           "dialogueLineId": 7,
           "speaker": "Ben",
           "parts": [
-            "Could you check my order again, please, when you have time?"
+            "Sure. I've got the receipt right here."
           ]
         },
         {
           "dialogueLineId": 8,
           "speaker": "Alex",
           "parts": [
-            "Of course. You ordered a small latte, and I can fix this."
+            "Oh, my bad. I didn't see the oat milk note."
           ]
         },
         {
           "dialogueLineId": 9,
           "speaker": "Ben",
           "parts": [
-            "Yes, that's right. Thank you for checking my order for me."
+            "No worries. Could you make it ",
+            {
+              "id": "5",
+              "blank": "iced"
+            },
+            " with less sugar?"
           ]
         },
         {
           "dialogueLineId": 10,
           "speaker": "Alex",
           "parts": [
-            "No problem. I'll make the correct latte for you right away."
+            "Absolutely. I'll make a fresh one for you right away."
+          ]
+        },
+        {
+          "dialogueLineId": 11,
+          "speaker": "Ben",
+          "parts": [
+            "Thanks. Do I need to pay anything extra?"
+          ]
+        },
+        {
+          "dialogueLineId": 12,
+          "speaker": "Alex",
+          "parts": [
+            "Not at all. And please ",
+            {
+              "id": "6",
+              "blank": "take"
+            },
+            " this cookie as an apology."
+          ]
+        },
+        {
+          "dialogueLineId": 13,
+          "speaker": "Ben",
+          "parts": [
+            "That's very kind. I'll wait by the counter, then."
+          ]
+        },
+        {
+          "dialogueLineId": 14,
+          "speaker": "Alex",
+          "parts": [
+            "Thanks for waiting. I'll bring it over when it's ready."
           ]
         }
       ],
-      "distractors": [
-        "receipt"
-      ],
-      "id": 18
+      "id": 21
     }
   ],
   "grammarNotes": [
     {
-      "title": "Did: Câu hỏi quá khứ",
-      "explanation": "Dùng did với động từ nguyên mẫu để hỏi về việc đã xảy ra.",
-      "example": "I'm sorry about that. What drink did you order earlier?",
+      "category": "grammar",
+      "title": "Past simple",
+      "explanation": "Dùng `ordered` để nói về một hành động gọi món đã hoàn tất. Đây là dạng quá khứ của động từ __order__ và phù hợp khi giải thích đơn hàng trước đó.",
+      "example": "I ordered an iced latte with oat milk and less sugar.",
+      "extraExample": "We ordered two bowls of soup for lunch.",
       "localized": {
         "title": {
-          "vi": "Did: Câu hỏi quá khứ",
-          "en": "Did: Past questions"
+          "vi": "Past simple",
+          "en": "Past simple"
         },
         "explanation": {
-          "vi": "Dùng did với động từ nguyên mẫu để hỏi về việc đã xảy ra.",
-          "en": "Use did with the base verb to ask about a past action."
+          "vi": "Dùng `ordered` để nói về một hành động gọi món đã hoàn tất. Đây là dạng quá khứ của động từ __order__ và phù hợp khi giải thích đơn hàng trước đó.",
+          "en": "Use `ordered` to describe a completed act of placing an order. It is the past form of __order__ and fits when explaining an earlier order."
+        },
+        "extraExample": {
+          "vi": "Chúng tôi đã gọi hai bát súp cho bữa trưa.",
+          "en": "We ordered two bowls of soup for lunch."
         }
       }
     },
     {
-      "title": "So sánh hơn",
-      "explanation": "Dùng larger để so sánh kích thước lớn hơn.",
-      "example": "I ordered a small latte, but this cup looks much larger.",
+      "category": "contraction",
+      "title": "didn't",
+      "explanation": "`Didn’t` là dạng rút gọn của did not trong câu phủ định ở quá khứ. Sau didn’t, dùng động từ nguyên mẫu như see, không dùng __saw__.",
+      "example": "Oh, my bad. I didn't see the oat milk note.",
+      "extraExample": "I didn't see your message this morning.",
       "localized": {
         "title": {
-          "vi": "So sánh hơn",
-          "en": "Comparatives"
+          "vi": "didn't",
+          "en": "didn't"
         },
         "explanation": {
-          "vi": "Dùng larger để so sánh kích thước lớn hơn.",
-          "en": "Use larger to compare size."
+          "vi": "`Didn’t` là dạng rút gọn của did not trong câu phủ định ở quá khứ. Sau didn’t, dùng động từ nguyên mẫu như see, không dùng __saw__.",
+          "en": "`Didn’t` is the contraction of did not in a past negative sentence. After didn’t, use the base verb such as see, not __saw__."
+        },
+        "extraExample": {
+          "vi": "Sáng nay tôi đã không thấy tin nhắn của bạn.",
+          "en": "I didn't see your message this morning."
         }
       }
     },
     {
-      "title": "Could you...?: Yêu cầu lịch sự",
-      "explanation": "Dùng could you để đưa ra yêu cầu lịch sự.",
-      "example": "Could you check my order again, please, when you have time?",
+      "category": "vocab-tip",
+      "title": "iced",
+      "explanation": "`Iced` mô tả đồ uống được phục vụ lạnh với đá. Đừng nhầm với __hot__ là đồ uống nóng, vì hai yêu cầu này dẫn đến cách phục vụ khác nhau.",
+      "example": "No worries. Could you make it iced with less sugar?",
+      "extraExample": "Could I have an iced tea, please?",
       "localized": {
         "title": {
-          "vi": "Could you...?: Yêu cầu lịch sự",
-          "en": "Could you...?: Polite requests"
+          "vi": "iced",
+          "en": "iced"
         },
         "explanation": {
-          "vi": "Dùng could you để đưa ra yêu cầu lịch sự.",
-          "en": "Use could you to make a polite request."
+          "vi": "`Iced` mô tả đồ uống được phục vụ lạnh với đá. Đừng nhầm với __hot__ là đồ uống nóng, vì hai yêu cầu này dẫn đến cách phục vụ khác nhau.",
+          "en": "`Iced` describes a drink served cold with ice. Do not confuse it with __hot__, since those requests lead to different ways of serving the drink."
+        },
+        "extraExample": {
+          "vi": "Cho tôi một ly trà đá được không?",
+          "en": "Could I have an iced tea, please?"
         }
       }
     }

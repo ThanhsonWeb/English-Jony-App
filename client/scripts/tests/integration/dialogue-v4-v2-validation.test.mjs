@@ -49,13 +49,13 @@ test("A2 v2 checks multi-blank feedback, full cloze, distractors and grammar lin
 	cloze.lines = cloze.lines.slice(0, 2);
 	cloze.distractors = [];
 	const errors = validateDialogue(data).errors.join("\n");
-	assert.match(errors, /18-22 tasks/);
+	assert.match(errors, /12-16 dialogue lines/);
 	assert.match(errors, /2-3 blanks/);
 	assert.match(errors, /localized vi\/en feedback/);
 	assert.match(errors, /must include all/);
 	assert.match(errors, /5-7 cloze blanks/);
 	assert.match(errors, /1-2 single-word distractors/);
-	assert.match(errors, /at least two different task types/);
+	assert.match(errors, /at least two practice tasks/);
 });
 
 test("A1 v4 accepts a complete dialogue with only three blanks", () => {
@@ -73,6 +73,7 @@ test("A1 v4 accepts a complete dialogue with only three blanks", () => {
 			return count <= 3 ? { ...part, id: String(count) } : part.blank;
 		});
 	}
+	upgradeNotes(data);
 	assert.deepEqual(validateDialogue(data, { requireLocalization: true }).errors, []);
 });
 
@@ -105,5 +106,64 @@ test("A2 v2 accepts linked task types, feedback and a five-blank full review", (
 			return count <= 5 ? { ...part, id: String(count) } : part.blank;
 		});
 	}
+	upgradeNotes(data);
 	assert.deepEqual(validateDialogue(data, { requireLocalization: true }).errors, []);
+});
+
+function upgradeNotes(data) {
+ for (const note of data.grammarNotes) {
+  note.explanation = "Dùng "+String.fromCharCode(96)+"can"+String.fromCharCode(96)+" để nói về khả năng thực hiện một việc. Sau từ này, dùng động từ ở dạng nguyên mẫu.";
+  note.localized.explanation = {vi: note.explanation, en: "Use "+String.fromCharCode(96)+"can"+String.fromCharCode(96)+" to describe the ability to do something. Follow it with the base form of a verb."};
+  note.extraExample = "I can cook dinner for my family.";
+  note.localized.extraExample = {en:note.extraExample,vi:"Tôi có thể nấu bữa tối cho gia đình."};
+ }
+ if (data.metadata.a2ContentRulesVersion !== 2) return;
+ while (data.dialogue.length < 12) {
+  const line = structuredClone(data.dialogue.at(-1));
+  line.id=data.dialogue.length+1;
+  const number=data.dialogue.filter(x=>x.speaker===line.speaker).length+1;
+  line.audioUrl=line.audioUrl.replace(/-[0-9]+.mp3$/, '-'+String(number).padStart(2,'0')+'.mp3');
+  line.text="We can practice together again after our English class.";
+  data.dialogue.push(line);
+  data.tasks.at(-1).lines.push({dialogueLineId:line.id,speaker:line.speaker,parts:[line.text]});
+ }
+ while(data.tasks.filter(t=>t.type==='multipleChoice').length<7){
+  const choice=structuredClone(data.tasks.find(t=>t.type==='multipleChoice'));
+  choice.question="Which response fits situation "+data.tasks.length+"?";
+  choice.localized.question={vi:choice.question,en:choice.question};
+  data.tasks.splice(-1,0,choice);
+ }
+ data.tasks.forEach((t,i)=>t.id=i+1);
+}
+
+test("new note quality rejects transcript reuse, missing translations and shallow explanations", () => {
+	const data = fixture("greetings-and-introductions");
+	data.metadata.a1ContentRulesVersion = 4;
+	upgradeNotes(data);
+	const note = data.grammarNotes[0];
+	note.extraExample = data.dialogue[0].text;
+	note.localized.extraExample.en = note.extraExample;
+	delete note.localized.extraExample.vi;
+	note.explanation = "Too short.";
+	note.category = "unknown";
+	const errors = validateDialogue(data).errors.join("\n");
+	assert.match(errors, /new English example/);
+	assert.match(errors, /extraExample.vi/);
+	assert.match(errors, /two sentences/);
+	assert.match(errors, /invalid category/);
+});
+
+test("A2 v2 rejects arrangeWords, too few practices, long lines and unsuitable average", () => {
+	const data = fixture("greetings-and-introductions-a2");
+	data.metadata.a2ContentRulesVersion = 2;
+	data.tasks = [{ id: 1, type: "arrangeWords" }];
+	data.dialogue[0].text = Array(17).fill("word").join(" ");
+	for (const line of data.dialogue.slice(1)) line.text = "Hello.";
+	const errors = validateDialogue(data).errors.join("\n");
+	assert.match(errors, /unsupported type "arrangeWords"/);
+	assert.match(errors, /at least 5 fillBlank/);
+	assert.match(errors, /at least 7 multipleChoice/);
+	assert.match(errors, /at most 15 words/);
+	assert.match(errors, /average of 8-11/);
+	assert.match(errors, /16-24 tasks/);
 });

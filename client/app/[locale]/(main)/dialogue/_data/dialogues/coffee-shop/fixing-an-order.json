@@ -7,7 +7,7 @@
     "situation": "Ben nhận ra đồ uống của mình không đúng và lịch sự nhờ Alex, nhân viên của quán, kiểm tra lại.",
     "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp",
-    "a1ContentRulesVersion": 4,
+    "a1ContentRulesVersion": 5,
     "localizationVersion": 1,
     "contextualGlossaryVersion": 1,
     "teachesContractions": [],
@@ -17,8 +17,8 @@
         "en": "Coffee Shop"
       },
       "courseDescription": {
-        "vi": "Luyện hội thoại khi gọi đồ uống và trò chuyện ở quán cà phê.",
-        "en": "Practice ordering drinks and talking at a café."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Sửa món đã gọi",
@@ -185,19 +185,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+            "“drink” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Is” is a form of the verb be, used in this question or description.",
+            "“drink”: a drink is a beverage. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "Excuse me. This is the ",
-        " drink."
+        "Excuse me. This ",
+        " the wrong ",
+        "."
       ],
       "answers": [
-        "wrong"
+        "is",
+        "drink"
       ],
       "speaker": "Ben",
       "transcript": "Excuse me. This is the wrong drink.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-01.mp3",
+      "blankFeedback": [
+        "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+        "“drink” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 2,
@@ -286,19 +302,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“sorry” dùng để xin lỗi một cách lịch sự.",
+            "“want” dùng để hỏi khách muốn món gì."
+          ],
+          "en": [
+            "“sorry” is a polite way to apologize.",
+            "“want” asks what the customer would like."
+          ]
         }
       },
       "parts": [
-        "I am sorry. What do you ",
+        "I am ",
+        ". What do you ",
         "?"
       ],
       "answers": [
+        "sorry",
         "want"
       ],
       "speaker": "Alex",
       "transcript": "I am sorry. What do you want?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-01.mp3",
+      "blankFeedback": [
+        "“sorry” dùng để xin lỗi một cách lịch sự.",
+        "“want” dùng để hỏi khách muốn món gì."
+      ]
     },
     {
       "id": 4,
@@ -312,19 +344,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“want” diễn tả món khách muốn gọi.",
+            "“please” làm lời yêu cầu lịch sự hơn."
+          ],
+          "en": [
+            "“want” expresses the item the customer would like.",
+            "“please” makes the request more polite."
+          ]
         }
       },
       "parts": [
-        "I want a small ",
-        ", please."
+        "I ",
+        " a small latte, ",
+        "."
       ],
       "answers": [
-        "latte"
+        "want",
+        "please"
       ],
       "speaker": "Ben",
       "transcript": "I want a small latte, please.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-02.mp3",
+      "blankFeedback": [
+        "“want” diễn tả món khách muốn gọi.",
+        "“please” làm lời yêu cầu lịch sự hơn."
+      ]
     },
     {
       "id": 5,
@@ -412,19 +460,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“drink” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“have” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“drink”: a drink is a beverage. Listen for its position in the sentence.",
+            "“have”: have describes availability or possession. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
         "What ",
-        " do you have now?"
+        " do you ",
+        " now?"
       ],
       "answers": [
-        "drink"
+        "drink",
+        "have"
       ],
       "speaker": "Alex",
       "transcript": "What drink do you have now?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-02.mp3",
+      "blankFeedback": [
+        "“drink” nghĩa là đồ uống trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“have” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 7,
@@ -438,19 +502,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“have” cho biết món người nói đang có.",
+            "“here” chỉ món đồ đang ở đây."
+          ],
+          "en": [
+            "“have” says what the speaker has.",
+            "“here” indicates that the drink is present."
+          ]
         }
       },
       "parts": [
-        "I have a ",
-        " cappuccino here."
+        "I ",
+        " a large cappuccino ",
+        "."
       ],
       "answers": [
-        "large"
+        "have",
+        "here"
       ],
       "speaker": "Ben",
       "transcript": "I have a large cappuccino here.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-03.mp3",
+      "blankFeedback": [
+        "“have” cho biết món người nói đang có.",
+        "“here” chỉ món đồ đang ở đây."
+      ]
     },
     {
       "id": 8,
@@ -538,6 +618,14 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“order” nghĩa là đơn hoặc món đã gọi trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“order”: order refers to the requested item. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
@@ -550,7 +638,10 @@
       "speaker": "Alex",
       "transcript": "You're right. That's not your order.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-03.mp3",
+      "blankFeedback": [
+        "“order” nghĩa là đơn hoặc món đã gọi trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 10,
@@ -564,19 +655,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Can” nghĩa là có thể trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“order” nghĩa là đơn hoặc món đã gọi trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Can”: can expresses ability or a request. Listen for its position in the sentence.",
+            "“order”: order refers to the requested item. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "Can you ",
-        " my order, please?"
+        "",
+        " you check my ",
+        ", please?"
       ],
       "answers": [
-        "check"
+        "Can",
+        "order"
       ],
       "speaker": "Ben",
       "transcript": "Can you check my order, please?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-04.mp3",
+      "blankFeedback": [
+        "“Can” nghĩa là có thể trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“order” nghĩa là đơn hoặc món đã gọi trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 11,
@@ -665,19 +772,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“want” nhắc lại món khách muốn gọi.",
+            "“small” cho biết khách muốn cỡ nhỏ."
+          ],
+          "en": [
+            "“want” repeats what the customer would like.",
+            "“small” describes the size the customer requested."
+          ]
         }
       },
       "parts": [
-        "Of course. You want a ",
+        "Of course. You ",
+        " a ",
         " latte."
       ],
       "answers": [
+        "want",
         "small"
       ],
       "speaker": "Alex",
       "transcript": "Of course. You want a small latte.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-04.mp3",
+      "blankFeedback": [
+        "“want” nhắc lại món khách muốn gọi.",
+        "“small” cho biết khách muốn cỡ nhỏ."
+      ]
     },
     {
       "id": 13,
@@ -691,19 +814,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Yes” nghĩa là vâng hoặc đúng trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“you” nghĩa là bạn trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Yes”: yes gives an affirmative response. Listen for its position in the sentence.",
+            "“you”: you refers to the listener. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "Yes, that's ",
-        ". Thank you."
+        "",
+        ", that's right. Thank ",
+        "."
       ],
       "answers": [
-        "right"
+        "Yes",
+        "you"
       ],
       "speaker": "Ben",
       "transcript": "Yes, that's right. Thank you.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-05.mp3",
+      "blankFeedback": [
+        "“Yes” nghĩa là vâng hoặc đúng trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“you” nghĩa là bạn trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 14,
@@ -717,19 +856,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“No problem” là cách đáp lại thân thiện khi có sự cố.",
+            "“make” nghĩa là pha hoặc làm món đồ uống."
+          ],
+          "en": [
+            "“No problem” is a friendly response to a problem.",
+            "“make” means to prepare the drink."
+          ]
         }
       },
       "parts": [
-        "No problem. I can ",
+        "",
+        " problem. I can ",
         " your latte."
       ],
       "answers": [
+        "No",
         "make"
       ],
       "speaker": "Alex",
       "transcript": "No problem. I can make your latte.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-05.mp3",
+      "blankFeedback": [
+        "“No problem” là cách đáp lại thân thiện khi có sự cố.",
+        "“make” nghĩa là pha hoặc làm món đồ uống."
+      ]
     },
     {
       "id": 15,
@@ -761,19 +916,24 @@
           "dialogueLineId": 2,
           "speaker": "Alex",
           "parts": [
-            "I am sorry. What do you want?"
+            "I am ",
+            {
+              "id": "2",
+              "blank": "sorry"
+            },
+            ". What do you want?"
           ]
         },
         {
           "dialogueLineId": 3,
           "speaker": "Ben",
           "parts": [
-            "I want a small ",
+            "I want a ",
             {
-              "id": "2",
-              "blank": "latte"
+              "id": "3",
+              "blank": "small"
             },
-            ", please."
+            " latte, please."
           ]
         },
         {
@@ -789,7 +949,7 @@
           "parts": [
             "I have a ",
             {
-              "id": "3",
+              "id": "4",
               "blank": "large"
             },
             " cappuccino here."
@@ -808,7 +968,7 @@
           "parts": [
             "Can you ",
             {
-              "id": "4",
+              "id": "5",
               "blank": "check"
             },
             " my order, please?"
@@ -818,7 +978,12 @@
           "dialogueLineId": 8,
           "speaker": "Alex",
           "parts": [
-            "Of course. You want a small latte."
+            "Of ",
+            {
+              "id": "6",
+              "blank": "course"
+            },
+            ". You want a small latte."
           ]
         },
         {
@@ -841,7 +1006,7 @@
   "grammarNotes": [
     {
       "title": "Yêu cầu lịch sự với Can you",
-      "explanation": "Dùng Can you + động từ nguyên mẫu để nhờ ai đó làm việc gì.",
+      "explanation": "Dùng `Can you + động từ nguyên mẫu` để nhờ người khác làm một việc. Thêm __please__ ở cuối câu giúp lời nhờ lịch sự hơn mà không làm thay đổi dạng của động từ.",
       "example": "Can you check my order, please?",
       "localized": {
         "title": {
@@ -849,14 +1014,20 @@
           "en": "Polite requests with Can you"
         },
         "explanation": {
-          "vi": "Dùng Can you + động từ nguyên mẫu để nhờ ai đó làm việc gì.",
-          "en": "Use Can you + the base verb to ask someone to do something."
+          "vi": "Dùng `Can you + động từ nguyên mẫu` để nhờ người khác làm một việc. Thêm __please__ ở cuối câu giúp lời nhờ lịch sự hơn mà không làm thay đổi dạng của động từ.",
+          "en": "Use `Can you + base verb` to ask someone to do something. Adding __please__ at the end makes the request more polite without changing the form of the verb."
+        },
+        "extraExample": {
+          "vi": "Bạn đóng cửa giúp tôi được không?",
+          "en": "Can you close the door, please?"
         }
-      }
+      },
+      "category": "grammar",
+      "extraExample": "Can you close the door, please?"
     },
     {
       "title": "Nói mong muốn với want",
-      "explanation": "Dùng want + danh từ để nói món mình muốn.",
+      "explanation": "Dùng `want + danh từ` để nói món hoặc thứ bạn muốn. Khi gọi món, thêm __please__ ở cuối câu để thể hiện thái độ lịch sự với người phục vụ.",
       "example": "I want a small latte, please.",
       "localized": {
         "title": {
@@ -864,10 +1035,16 @@
           "en": "Expressing a choice with want"
         },
         "explanation": {
-          "vi": "Dùng want + danh từ để nói món mình muốn.",
-          "en": "Use want + a noun to say what you would like."
+          "vi": "Dùng `want + danh từ` để nói món hoặc thứ bạn muốn. Khi gọi món, thêm __please__ ở cuối câu để thể hiện thái độ lịch sự với người phục vụ.",
+          "en": "Use `want + noun` to say which item or thing you would like. When ordering, add __please__ at the end to make your request more polite to the person serving you."
+        },
+        "extraExample": {
+          "vi": "Cho tôi một cốc nước nhé.",
+          "en": "I want a glass of water, please."
         }
-      }
+      },
+      "category": "grammar",
+      "extraExample": "I want a glass of water, please."
     }
   ],
   "_sourceCitation": ""

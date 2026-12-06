@@ -7,7 +7,7 @@
     "situation": "Ben và Emma đang ngồi ở quán cà phê. Ben muốn gọi thêm một món ăn nhẹ và hỏi Emma xem món nào nghe ngon hoặc phù hợp.",
     "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp",
-    "a1ContentRulesVersion": 4,
+    "a1ContentRulesVersion": 5,
     "localizationVersion": 1,
     "teachesContractions": [
       "I'll"
@@ -18,8 +18,8 @@
         "en": "Coffee Shop"
       },
       "courseDescription": {
-        "vi": "Luyện hội thoại khi gọi đồ uống và trò chuyện ở quán cà phê.",
-        "en": "Practice ordering drinks and talking at a café."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Chọn đồ ăn nhẹ",
@@ -193,19 +193,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Can we...?” dùng để gợi ý hai người cùng làm một việc.",
+            "“snacks” nghĩa là món ăn nhẹ trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Can we...?” is used to suggest doing something together.",
+            "“snacks”: snacks are small amounts of food. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "I'm a little ",
-        ". Can we get snacks?"
+        "I'm a little hungry. ",
+        " we get ",
+        "?"
       ],
       "answers": [
-        "hungry"
+        "Can",
+        "snacks"
       ],
       "speaker": "Ben",
       "transcript": "I'm a little hungry. Can we get snacks?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-01.mp3",
+      "blankFeedback": [
+        "“Can we...?” dùng để gợi ý hai người cùng làm một việc.",
+        "“snacks” nghĩa là món ăn nhẹ trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 2,
@@ -219,19 +235,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“What” dùng để hỏi người kia muốn ăn gì.",
+            "Sau “feel like”, dùng “eating” để nói về việc ăn."
+          ],
+          "en": [
+            "“What” asks about the food the other person wants.",
+            "After “feel like”, use “eating” to describe the activity."
+          ]
         }
       },
       "parts": [
-        "Sure. What do you feel like ",
+        "Sure. ",
+        " do you feel like ",
         "?"
       ],
       "answers": [
+        "What",
         "eating"
       ],
       "speaker": "Emma",
       "transcript": "Sure. What do you feel like eating?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3",
+      "blankFeedback": [
+        "“What” dùng để hỏi người kia muốn ăn gì.",
+        "Sau “feel like”, dùng “eating” để nói về việc ăn."
+      ]
     },
     {
       "id": 3,
@@ -319,19 +351,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“I” nghĩa là tôi hoặc mình trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“meal” nghĩa là bữa ăn trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“I”: I refers to the speaker. Listen for its position in the sentence.",
+            "“meal”: a meal is an occasion when people eat. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "Something small. I don't want a big ",
+        "Something small. ",
+        " don't want a big ",
         "."
       ],
       "answers": [
+        "I",
         "meal"
       ],
       "speaker": "Ben",
       "transcript": "Something small. I don't want a big meal.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-02.mp3",
+      "blankFeedback": [
+        "“I” nghĩa là tôi hoặc mình trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“meal” nghĩa là bữa ăn trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 5,
@@ -345,19 +393,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“have” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“sandwiches” nghĩa là bánh mì kẹp trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“have”: have describes availability or possession. Listen for its position in the sentence.",
+            "“sandwiches”: sandwiches are a type of food. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "They have muffins, ",
-        ", and sandwiches."
+        "They ",
+        " muffins, cookies, and ",
+        "."
       ],
       "answers": [
-        "cookies"
+        "have",
+        "sandwiches"
       ],
       "speaker": "Emma",
       "transcript": "They have muffins, cookies, and sandwiches.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3",
+      "blankFeedback": [
+        "“have” nghĩa là có trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“sandwiches” nghĩa là bánh mì kẹp trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 6,
@@ -445,19 +509,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“The” nghĩa là mạo từ xác định trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+            "“looks” nghĩa là trông có vẻ trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“The”: the points to a specific item. Listen for its position in the sentence.",
+            "“looks”: looks describes appearance. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "The chocolate ",
-        " looks good."
+        "",
+        " chocolate muffin ",
+        " good."
       ],
       "answers": [
-        "muffin"
+        "The",
+        "looks"
       ],
       "speaker": "Emma",
       "transcript": "The chocolate muffin looks good.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-03.mp3",
+      "blankFeedback": [
+        "“The” nghĩa là mạo từ xác định trong câu này. Hãy chú ý vị trí của từ khi nghe.",
+        "“looks” nghĩa là trông có vẻ trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 8,
@@ -471,19 +551,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+            "“sweet” nghĩa là ngọt trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“Is” is a form of the verb be, used in this question or description.",
+            "“sweet”: sweet describes a sugary taste. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "Is the muffin very ",
+        "",
+        " the muffin very ",
         ", Emma?"
       ],
       "answers": [
+        "Is",
         "sweet"
       ],
       "speaker": "Ben",
       "transcript": "Is the muffin very sweet, Emma?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3",
+      "blankFeedback": [
+        "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
+        "“sweet” nghĩa là ngọt trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 9,
@@ -572,6 +668,14 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“soft” nghĩa là mềm trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“soft”: soft describes texture. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
@@ -584,7 +688,10 @@
       "speaker": "Emma",
       "transcript": "Not really. It's soft and a little sweet.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-04.mp3",
+      "blankFeedback": [
+        "“soft” nghĩa là mềm trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 11,
@@ -598,19 +705,30 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“muffin” nghĩa là bánh muffin trong câu này. Hãy chú ý vị trí của từ khi nghe."
+          ],
+          "en": [
+            "“muffin”: a muffin is a small baked cake. Listen for its position in the sentence."
+          ]
         }
       },
       "parts": [
-        "That sounds good. ",
-        " get the muffin."
+        "That sounds good. I'll get the ",
+        "."
       ],
       "answers": [
-        "I'll"
+        "muffin"
       ],
       "speaker": "Ben",
       "transcript": "That sounds good. I'll get the muffin.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-04.mp3",
+      "blankFeedback": [
+        "“muffin” nghĩa là bánh muffin trong câu này. Hãy chú ý vị trí của từ khi nghe."
+      ]
     },
     {
       "id": 12,
@@ -624,19 +742,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“want” diễn tả món người nói muốn.",
+            "“cookie” nghĩa là bánh quy."
+          ],
+          "en": [
+            "“want” expresses what the speaker would like.",
+            "A “cookie” is a small sweet baked treat."
+          ]
         }
       },
       "parts": [
-        "Good choice. I want a ",
+        "Good choice. I ",
+        " a ",
         ", too."
       ],
       "answers": [
+        "want",
         "cookie"
       ],
       "speaker": "Emma",
       "transcript": "Good choice. I want a cookie, too.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-05.mp3",
+      "blankFeedback": [
+        "“want” diễn tả món người nói muốn.",
+        "“cookie” nghĩa là bánh quy."
+      ]
     },
     {
       "id": 13,
@@ -650,19 +784,35 @@
         "instruction": {
           "vi": "Nghe câu thoại và điền từ còn thiếu.",
           "en": "Listen to the line and fill in the missing word."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Nice” là cách đáp lại ngắn gọn, thân thiện.",
+            "“share” nghĩa là chia sẻ đồ ăn với nhau."
+          ],
+          "en": [
+            "“Nice” is a short, friendly response.",
+            "“share” means to enjoy or divide the food together."
+          ]
         }
       },
       "parts": [
-        "Nice. We can ",
+        "",
+        ". We can ",
         " if you want."
       ],
       "answers": [
+        "Nice",
         "share"
       ],
       "speaker": "Ben",
       "transcript": "Nice. We can share if you want.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3",
+      "blankFeedback": [
+        "“Nice” là cách đáp lại ngắn gọn, thân thiện.",
+        "“share” nghĩa là chia sẻ đồ ăn với nhau."
+      ]
     },
     {
       "id": 14,
@@ -776,7 +926,12 @@
           "dialogueLineId": 3,
           "speaker": "Ben",
           "parts": [
-            "Something small. I don't want a big meal."
+            "Something small. I don't want a big ",
+            {
+              "id": "2",
+              "blank": "meal"
+            },
+            "."
           ]
         },
         {
@@ -785,7 +940,7 @@
           "parts": [
             "They have muffins, ",
             {
-              "id": "2",
+              "id": "3",
               "blank": "cookies"
             },
             ", and sandwiches."
@@ -802,7 +957,12 @@
           "dialogueLineId": 6,
           "speaker": "Ben",
           "parts": [
-            "Is the muffin very sweet, Emma?"
+            "Is the muffin very ",
+            {
+              "id": "4",
+              "blank": "sweet"
+            },
+            ", Emma?"
           ]
         },
         {
@@ -811,7 +971,7 @@
           "parts": [
             "Not really. It's ",
             {
-              "id": "3",
+              "id": "5",
               "blank": "soft"
             },
             " and a little sweet."
@@ -837,7 +997,7 @@
           "parts": [
             "Nice. We can ",
             {
-              "id": "4",
+              "id": "6",
               "blank": "share"
             },
             " if you want."
@@ -849,7 +1009,7 @@
   "grammarNotes": [
     {
       "title": "Hỏi sở thích với feel like",
-      "explanation": "Dùng feel like + động từ thêm -ing để hỏi ai đó muốn làm gì.",
+      "explanation": "Dùng `feel like + động từ thêm -ing` để nói điều bạn muốn làm lúc này. Trong câu hỏi What do you feel like __eating__, eating chỉ hoạt động ăn mà người nghe đang muốn thực hiện.",
       "example": "Sure. What do you feel like eating?",
       "localized": {
         "title": {
@@ -857,14 +1017,20 @@
           "en": "Asking with feel like"
         },
         "explanation": {
-          "vi": "Dùng feel like + động từ thêm -ing để hỏi ai đó muốn làm gì.",
-          "en": "Use feel like + a verb ending in -ing to ask what someone wants to do."
+          "vi": "Dùng `feel like + động từ thêm -ing` để nói điều bạn muốn làm lúc này. Trong câu hỏi What do you feel like __eating__, eating chỉ hoạt động ăn mà người nghe đang muốn thực hiện.",
+          "en": "Use `feel like + verb ending in -ing` to describe what someone wants to do now. In What do you feel like __eating__, eating names the activity the listener wants to do."
+        },
+        "extraExample": {
+          "vi": "Hôm nay mình muốn ăn một ít súp.",
+          "en": "I feel like having some soup today."
         }
-      }
+      },
+      "category": "grammar",
+      "extraExample": "I feel like having some soup today."
     },
     {
       "title": "Chọn món với I’ll get",
-      "explanation": "Dùng I’ll get để nói món bạn quyết định chọn.",
+      "explanation": "`I'll` là dạng rút gọn của __I will__ trong giao tiếp hằng ngày. Cụm `I'll get` cho biết người nói vừa quyết định chọn một món, thường dùng khi gọi đồ ăn hoặc đồ uống.",
       "example": "That sounds good. I'll get the muffin.",
       "localized": {
         "title": {
@@ -872,10 +1038,16 @@
           "en": "Choosing with I’ll get"
         },
         "explanation": {
-          "vi": "Dùng I’ll get để nói món bạn quyết định chọn.",
-          "en": "Use I’ll get to say what you decide to order."
+          "vi": "`I'll` là dạng rút gọn của __I will__ trong giao tiếp hằng ngày. Cụm `I'll get` cho biết người nói vừa quyết định chọn một món, thường dùng khi gọi đồ ăn hoặc đồ uống.",
+          "en": "`I'll` is the contraction of __I will__ in everyday conversation. The phrase `I'll get` announces a decision about an item, often when ordering food or a drink."
+        },
+        "extraExample": {
+          "vi": "Mình chọn một ly nước cam dùng cùng bữa sáng.",
+          "en": "I'll get an orange juice with my breakfast."
         }
-      }
+      },
+      "category": "contraction",
+      "extraExample": "I'll get an orange juice with my breakfast."
     }
   ]
 }

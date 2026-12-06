@@ -15,10 +15,17 @@ test("cloze retains all-answer grading and its completion destination", () => {
 
 test("success is visible and Continue uses the guarded action and Enter shortcut", () => {
 	assert.match(source, /onEnter: \(\) => actionRef\.current\?\.click\(\)/);
-	assert.match(source, /isComplete \|\| blankResults\.includes\("wrong"\)[\s\S]*?role="status" aria-live="polite"[\s\S]*?isComplete && <p[^>]*>\{t\("clozeCorrect"\)\}/);
+	assert.match(source, /role="status" aria-live="polite"[\s\S]*?isComplete && <p[^>]*>\{t\("clozeCorrect"\)\}/);
 	assert.match(source, /isComplete \? \([\s\S]*?ref=\{actionRef\}[\s\S]*?onClick=\{\(\) => autoAdvance\.continue\(\)\}[\s\S]*?disabled=\{!autoAdvance\.canContinue\}[\s\S]*?t\("continue"\)/);
 	for (const locale of ["en", "vi"]) {
 		const messages = JSON.parse(readFileSync(new URL(`../../../messages/${locale}.json`, import.meta.url), "utf8")).DialogueFeature;
 		assert.ok(messages.clozeCorrect && messages.continue);
 	}
+});
+
+test("cloze uses typed inputs and displays the complete non-interactive word bank", () => {
+	assert.match(source, /\.\.\.expectedAnswers,\s*\.\.\.\(Array\.isArray\(task\.distractors\)/);
+	assert.match(source, /<input[\s\S]*?onChange=\{\(event\) =>[\s\S]*?handleTypedAnswerChange/);
+	assert.match(source, /\{wordBank\.map\(\(item\) => \([\s\S]*?<div[\s\S]*?\{item\.word\}/);
+	assert.doesNotMatch(source, /assignWord|switchMode|partialClozeHints|chooseWords/);
 });

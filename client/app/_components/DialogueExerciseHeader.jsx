@@ -34,7 +34,7 @@ export default function DialogueExerciseHeader({
 	return (
 		<>
 			<header className={`w-full px-4 pb-3 sm:px-8 ${compact ? "pt-1" : "pt-6"}`}>
-				<div className="mx-auto max-w-6xl">
+				<div className="mx-auto max-w-7xl">
 				<div className="flex min-w-0 items-center gap-3">
 				<button
 					type="button"
@@ -138,7 +138,7 @@ export function DialogueTaskNavigation({
 					<ChevronLeft size={20} />
 				</DialogueProgressLink>
 			) : (
-				<span className={compact ? "h-8 w-8" : "h-10 w-10"} aria-hidden="true" />
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronLeft size={20} /></span>
 			)}
 
 			<span className={`${compact ? "text-xs sm:text-sm" : "text-base"} whitespace-nowrap text-center font-semibold text-main`}>
@@ -156,7 +156,7 @@ export function DialogueTaskNavigation({
 					<ChevronRight size={20} />
 				</DialogueProgressLink>
 			) : (
-				<span className={compact ? "h-8 w-8" : "h-10 w-10"} aria-hidden="true" />
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronRight size={20} /></span>
 			)}
 		</nav>
 	);

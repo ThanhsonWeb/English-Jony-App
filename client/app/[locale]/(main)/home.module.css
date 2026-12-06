@@ -21,6 +21,17 @@
 .hero h1 span { color: var(--sj-brand-text); }
 .heroDescription { max-width: 440px; color: var(--sj-text-secondary); line-height: 1.75; font-size: 16px; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+@media (max-width: 1023px) {
+	.heroCopy { text-align: center; }
+	.hero h1 { max-width: 640px; margin-inline: auto; }
+	.heroDescription { margin-inline: auto; }
+	.ctas { justify-content: center; }
+}
+@media (max-width: 640px) {
+	.heroCopy { text-align: left; }
+	.hero h1, .heroDescription { margin-inline: 0; }
+	.ctas { justify-content: flex-start; }
+}
 .primary, .secondary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 12px 20px; border-radius: 10px; font-size: 13px; font-weight: 700; transition: background .2s, border-color .2s; }
 .primary { background: var(--sj-primary); color: #fff; border: 1px solid var(--sj-primary); }
 .primary:hover { background: var(--sj-primary-hover); }

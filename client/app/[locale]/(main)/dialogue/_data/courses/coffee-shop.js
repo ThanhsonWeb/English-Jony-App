@@ -65,8 +65,8 @@ const coffeeShopCourse = {
 	heroImage: orderingACoffee.metadata.scene,
 	image: orderingACoffee.metadata.scene,
 	title: "Quán cà phê",
-	description:
-		"Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+	description: coffeeShopConfig.description,
+	localized: coffeeShopConfig.localized,
 	level: "a1",
 	duration: "10 phút",
 	dialogues: [

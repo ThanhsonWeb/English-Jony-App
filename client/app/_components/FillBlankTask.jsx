@@ -6,6 +6,7 @@ import TaskAudioScene from "./TaskAudioScene";
 import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
 import { fillBlankAnswersMatch } from "../_utils/fillBlankAnswer";
+import { isUsefulBlankFeedback } from "../_utils/fillBlankFeedback.mjs";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "../_contexts/AuthContext";
 import { DialogueProgressLink } from "./DialogueProgressSave";
@@ -37,16 +38,21 @@ function FillBlankTask({
 }) {
 	const t = useTranslations("DialogueFeature");
 	const locale = useLocale();
-	const hint = task.localized?.hint?.[locale] ?? (locale === "vi" ? task.hint : undefined);
+	const lineTranslation = dialogueLine?.localized?.translation?.vi ?? dialogueLine?.localized?.vi ?? dialogueLine?.translation ?? task.translation;
 	const blankFeedback = task.localized?.blankFeedback?.[locale] ?? (locale === "vi" ? task.blankFeedback : undefined);
 	const { loading: authLoading } = useAuth();
 	const isMultiBlank = Array.isArray(task.parts) && Array.isArray(task.answers);
 	const expectedAnswers = getExpectedAnswers(task);
-	const safeHint = typeof hint === "string" && !expectedAnswers.some(answer => typeof answer === "string" && answer.trim() && hint.toLocaleLowerCase().includes(answer.trim().toLocaleLowerCase())) ? hint : null;
 	const [answerValues, setAnswerValues] = useState(() =>
 		expectedAnswers.map(() => ""),
 	);
 	const [result, setResult] = useState(null);
+	const [blankResults, setBlankResults] = useState(() => expectedAnswers.map(() => null));
+	const firstWrongBlankIndex = blankResults.findIndex((value) => value === "wrong");
+	const firstWrongFeedback = Array.isArray(blankFeedback) ? blankFeedback[firstWrongBlankIndex] : undefined;
+	const revealsLaterAnswer = typeof firstWrongFeedback === "string" && expectedAnswers.some((answer, index) =>
+		index > firstWrongBlankIndex && blankResults[index] === "wrong" && typeof answer === "string" && answer.trim() && firstWrongFeedback.toLocaleLowerCase().includes(answer.trim().toLocaleLowerCase()),
+	);
 	const [started, setStarted] = useState(false);
 	const review = confirmedCompleted && !started && result === null;
 	const autoAdvance = useDialogueAutoAdvance({
@@ -77,7 +83,7 @@ function FillBlankTask({
 	});
 
 	function updateAnswer(index, value) {
-		if (autoAdvance.isSubmitted() || review) return;
+		if (autoAdvance.isSubmitted() || review || blankResults[index] === "correct") return;
 		setStarted(true);
 		setAnswerValues((current) =>
 			current.map((answer, answerIndex) =>
@@ -85,6 +91,7 @@ function FillBlankTask({
 			),
 		);
 		setResult(null);
+		setBlankResults((current) => current.map((value, answerIndex) => answerIndex === index ? null : value));
 	}
 
 	function selectChoice(choice) {
@@ -102,23 +109,29 @@ function FillBlankTask({
 		);
 
 		setResult(isCorrect ? "correct" : "wrong");
+		setBlankResults(expectedAnswers.map((expectedAnswer, index) =>
+			fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer) ? "correct" : "wrong",
+		));
+		if (!isCorrect) {
+			const firstWrongIndex = expectedAnswers.findIndex((expectedAnswer, index) =>
+				!fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer),
+			);
+			inputRefs.current[firstWrongIndex]?.focus({ preventScroll: true });
+			const input = inputRefs.current[firstWrongIndex];
+			input?.setSelectionRange(input.value.length, input.value.length);
+		}
 		if (isCorrect) autoAdvance.complete({ answers: answerValues });
 	}
 
 	function getInputBorderColor(index) {
 		if (review) return "rgba(148, 163, 184, 0.55)";
-		if (!result) return "var(--sj-primary)";
-
-		return fillBlankAnswersMatch(
-			answerValues[index] || "",
-			expectedAnswers[index],
-		)
-			? "#22c55e"
-			: "#ef4444";
+		if (blankResults[index] === "correct") return "#22c55e";
+		if (blankResults[index] === "wrong") return "#ef4444";
+		return "var(--sj-primary)";
 	}
 
 	function isWrongAnswer(index) {
-		return result === "wrong" && !fillBlankAnswersMatch(answerValues[index] || "", expectedAnswers[index]);
+		return blankResults[index] === "wrong";
 	}
 
 	function handleInputKeyDown(event, index) {
@@ -143,7 +156,7 @@ function FillBlankTask({
 
 	return (
 		<div className="px-4 py-3 text-white sm:px-8">
-			<div className="mx-auto max-w-6xl">
+			<div className="mx-auto max-w-7xl">
 				<h1 className="sr-only">{task.title}</h1>
 
 				<div className="grid gap-4 sm:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
@@ -187,7 +200,7 @@ function FillBlankTask({
 													aria-invalid={isWrongAnswer(index)}
 																	tabIndex={review ? -1 : undefined}
 																	onMouseDown={review ? (event) => event.preventDefault() : undefined}
-															readOnly={review || result === "correct"}
+													readOnly={review || blankResults[index] === "correct"}
 													placeholder="..."
 													style={{
 														width: getInputWidth(expectedAnswers[index]),
@@ -214,7 +227,7 @@ function FillBlankTask({
 											aria-invalid={isWrongAnswer(0)}
 											tabIndex={review ? -1 : undefined}
 											onMouseDown={review ? (event) => event.preventDefault() : undefined}
-											readOnly={review || result === "correct"}
+											readOnly={review || blankResults[0] === "correct"}
 											placeholder="..."
 											style={{
 												width: getInputWidth(expectedAnswers[0]),
@@ -251,14 +264,14 @@ function FillBlankTask({
 						</div>
 
 						{result === "wrong" && (
-							<div className="mt-3" role="status"><p className="flex items-center gap-2 text-sm text-red-400"><CircleX size={15} aria-hidden="true" />{t("wrongTryAgain")}</p>
-								{Array.isArray(blankFeedback) && expectedAnswers.map((_, index) => isWrongAnswer(index) && typeof blankFeedback[index] === "string" && blankFeedback[index].trim() ? <p key={index} className="mt-2 border-l-2 border-rose-400 py-1 pl-3 text-sm leading-relaxed text-slate-700 dark:text-slate-200"><strong>{t("blankNumber", { number: index + 1 })}:</strong> {blankFeedback[index]}</p> : null)}
-								{safeHint && <p className="mt-2 rounded-r border-l-2 border-emerald-500 bg-white/5 py-1.5 pl-3 text-sm text-slate-100"><strong className="text-emerald-400">{locale === "vi" ? "Gợi ý:" : "Hint:"}</strong> {safeHint}</p>}
+							<div className="mt-3" role="status"><p className="flex items-center gap-2 text-base text-red-400"><CircleX size={15} aria-hidden="true" />{t("fillBlankListenAgain")}</p>
+								{firstWrongBlankIndex >= 0 && <p data-answer-sentence className="mt-2 text-base leading-relaxed text-slate-700 dark:text-slate-200">{(isMultiBlank ? task.parts : [task.sentenceBefore ? `${task.sentenceBefore} ` : "", task.sentenceAfter ? ` ${task.sentenceAfter}` : ""]).map((part, index) => <Fragment key={index}>{part}{index < expectedAnswers.length && <span className={index === firstWrongBlankIndex ? "font-bold text-emerald-600 underline decoration-emerald-500/60 underline-offset-4 dark:text-emerald-400" : isWrongAnswer(index) ? "text-rose-500/80 dark:text-rose-300/80" : undefined}>{index === firstWrongBlankIndex || blankResults[index] === "correct" ? expectedAnswers[index] : answerValues[index]?.trim() || "____"}</span>}</Fragment>)}</p>}
+								{firstWrongBlankIndex >= 0 && !revealsLaterAnswer && isUsefulBlankFeedback(firstWrongFeedback) && <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">{firstWrongFeedback}</p>}
 							</div>
 						)}
 
 						<div role="status" aria-live="polite">
-							{result === "correct" && <p className="mt-5 rounded-xl border border-green-500/30 bg-green-500/10 p-4 font-semibold text-green-400">{t("correct")}</p>}
+							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-base leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
 							{(result === "correct" || review) && <GrammarNote grammar={task.grammar} compact />}
@@ -284,7 +297,6 @@ function FillBlankTask({
 									ref={actionRef}
 									type="button"
 									onClick={checkAnswer}
-									disabled={answerValues.some((answer) => !answer.trim())}
 									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40"
 								>
 									{t("check")}

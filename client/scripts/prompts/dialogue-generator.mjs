@@ -1,4 +1,5 @@
 import {
+	grammarNoteFormattingRule,
 	levelRules,
 	normalizeLevel,
 	structureRules,
@@ -57,17 +58,27 @@ export function buildDialoguePrompt(lessonConfig) {
 		scenes,
 		previousDialogue,
 		teachesContractions = [],
+		a1ContentRulesVersion = 4,
 	} = lessonConfig;
 
 	const normalizedLevel = normalizeLevel(level);
-	const selectedLevelRules = normalizedLevel === "a2" ? ["Aim for 9-14 words per dialogue line; never exceed 16. Basic because, so, when, but, and and clauses are allowed.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
+	const isA1V5 = normalizedLevel === "a1" && Number(a1ContentRulesVersion) >= 5;
+	const selectedLevelRules = normalizedLevel === "a2" ? ["Write 12-16 lines, aiming for 14-16 when the situation supports it. Mix natural 5-8 word replies with 9-14 word clauses using because, so, when, but or if. Average 8-11 words per line; hard maximum 15. Never pad lines with filler. Use natural spoken contractions such as I'll, I'm, don't, didn't, we've, that's and can't when context allows; avoid repeating names and use them at most once or twice per dialogue. Include context-appropriate everyday reactions, such as Actually or Sounds good, and develop a small meaningful turn in the situation rather than a mechanical question-and-answer exchange.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
 	const fillBlankRange =
 		normalizedLevel === "a1"
-			? structureRules.a1V3FillBlankRange
+			? isA1V5 ? structureRules.a1V5FillBlankRange : structureRules.a1V3FillBlankRange
 			: normalizedLevel === "a2" ? structureRules.a2V2FillBlankRange : structureRules.fillBlankRange;
 	const a1FillBlankRules =
 		normalizedLevel === "a1"
-			? `
+			? isA1V5 ? `
+A1 v5 Fill Blank rules:
+- Use 1-2 single-word blanks. Do not hide proper names or words containing an apostrophe, including contractions. Never blank distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")} (including plural forms).
+- If using two blanks, include one easy function or familiar word (${structureRules.a1V5EasyWords.join(", ")}) and one meaningful learning target. Keep at least one complete visible word between them.
+- In two-blank Fill Blank tasks, use I, you, he, she, we or they as a blank at most twice across the whole lesson. Prefer suitable polite words, question words, or familiar location words when available, without forcing unnatural targets.
+- Across all Fill Blank tasks, hide a or the no more than once in total.
+- Use at most one Fill Blank task per dialogueLineId. Keep tasks in dialogue order without revisiting earlier lines.
+- Every blank needs explanatory blankFeedback and localized.blankFeedback arrays for both vi and en; the vi array must equal blankFeedback.
+` : `
 A1 Fill Blank rules:
 
 - Use at most 1 Fill Blank task per dialogue line, regardless of practicePriority.
@@ -89,7 +100,7 @@ BAD:
 "____ the bread for this week."
 Answer: ["We need to buy"]
 `
-			: normalizedLevel === "a2" ? `A2 Fill Blank: use 2-3 blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names. Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.` : "";
+			: normalizedLevel === "a2" ? `A2 Fill Blank: use 2-3 blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names or distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")} (including plural forms). Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.` : "";
 	const a1MultipleChoiceRules =
 		normalizedLevel === "a1"
 			? `
@@ -118,7 +129,7 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 			: "";
 	const a1MetadataFields =
 		normalizedLevel === "a1"
-			? `\n\t\t"a1ContentRulesVersion": 4,\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
+			? `\n\t\t"a1ContentRulesVersion": ${isA1V5 ? 5 : 4},\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
 			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": 2,` : "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
@@ -278,17 +289,19 @@ Dialogue = what the learner hears and understands.
 EXERCISE RULES
 ==================================================
 
-${normalizedLevel === "a2" ? `- Create 18-22 total tasks including the final dialogueCloze. Include 3-4 grammarNotes with distinct examples; each example before any equals sign must match transcripts of at least two tasks of different types (fillBlank, multipleChoice or arrangeWords).
+${normalizedLevel === "a2" ? `- Create 16-24 total tasks, aiming for 20-24 when the dialogue supports meaningful practice, including at least 5 fillBlank, at least 7 multipleChoice and one final dialogueCloze. Pair complementary fillBlank and multipleChoice tasks on rich lines. No fixed ratios or repetitive filler. Include at least 2 grammarNotes; each example must match the transcripts of at least two practice tasks.
 - Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
 - Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas. Make multiple choice distinguish tense, prepositions, or structures in context.
-- Use fillBlank, multipleChoice, optional arrangeWords, and the final dialogueCloze. For arrangeWords, provide words and answer matching the linked transcript.
+- Use only fillBlank, multipleChoice and the final dialogueCloze; arrangeWords = 0. A rich dialogue line may have consecutive fillBlank and multipleChoice tasks. Short reactions may have no tasks.
 - Give each dialogue line a practicePriority of "simple", "important", or "veryImportant"; this does not impose a task count.
 - Choose useful listening targets without requiring a Fill Blank for every dialogue line.
 - Order tasks by dialogueLineId from beginning to end. For each line, place fillBlank before multipleChoice, followed by the final dialogueCloze.
 - Give every task a unique sequential numeric id, starting from 1.
 - Every linked task must include dialogueLineId referencing an existing dialogue line.
 - Every linked task must preserve its dialogue line's speaker, transcript, scene, and audioUrl exactly.
-- Do not create filler tasks just to increase task count.` : normalizedLevel === "a1" ? `- Keep the lesson concise: use ${structureRules.a1V4TaskCountRange.min}–${structureRules.a1V4TaskCountRange.max} total tasks, including the final Dialogue Cloze. Include 2-3 basic grammarNotes.
+- Do not create filler tasks just to increase task count.` : isA1V5 ? `- Create 14-16 total tasks including the final full-dialogue cloze. Include 2-3 grammarNotes, with bilingual detailed explanations and extraExample.
+- Use Fill Blank, Multiple Choice, and exactly one final Dialogue Cloze. Use no more than one Fill Blank per line and follow dialogue order. Most Fill Blank tasks should have two meaningful non-adjacent blanks.
+- Give every task a unique sequential numeric id; linked tasks must preserve their line's speaker, transcript, scene and audioUrl.` : normalizedLevel === "a1" ? `- Keep the lesson concise: use ${structureRules.a1V4TaskCountRange.min}–${structureRules.a1V4TaskCountRange.max} total tasks, including the final Dialogue Cloze. Include 2-3 basic grammarNotes.
 - Create at most 1 standalone Fill Blank task per dialogue line, regardless of practicePriority; skip lines without a meaningful target rather than adding a trivial blank.
 - Add only 3–4 useful Multiple Choice tasks across the dialogue when they test distinct comprehension, grammar-in-context, or real-life usage.
 - Do not add filler tasks just to reach the target range; prefer the lower end when a question would be trivial or repetitive.
@@ -394,7 +407,7 @@ Final review:
 - Include every dialogue line in the original order.
 - Preserve every speaker exactly.
 - The completed cloze must reconstruct every original transcript exactly.
-- ${normalizedLevel === "a1" ? "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
+- ${normalizedLevel === "a1" ? isA1V5 ? "Include 5-6 blanks spread throughout the dialogue and no distractors; lines without blanks must remain present." : "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
 - Replace useful words or phrases with blanks.
 - Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
 - Keep every proper name visible in its original position.
@@ -438,8 +451,9 @@ GRAMMAR
 - Include only useful patterns that already appear naturally in the dialogue.
 - Do NOT force grammar into the conversation.
 - Explain grammar simply for Vietnamese learners.
-- Keep examples beginner-friendly.
-${normalizedLevel === "a1" ? "- Include 2-3 basic grammar notes." : normalizedLevel === "a2" ? "- Include 3-4 grammar notes, each linked by an exact transcript example to at least two different task types." : '- If no useful grammar point exists, return "grammarNotes": [].'}
+- Keep examples beginner-friendly. For A1 v4 and A2 v2, keep example as the exact dialogue transcript for matching. Add extraExample and localized.extraExample {vi,en} with a new English example outside the dialogue and its Vietnamese translation; extraExample must equal localized.extraExample.en. Each explanation and its vi/en translations must contain at least two sentences, at least 60 characters and a keyword wrapped in backticks. Optional category: grammar, contraction or vocab-tip.
+- ${grammarNoteFormattingRule}
+${normalizedLevel === "a1" ? "- Include 2-3 basic grammar notes." : normalizedLevel === "a2" ? "- Include at least 2 grammar notes, each linked by an exact transcript example to at least two practice tasks." : '- If no useful grammar point exists, return "grammarNotes": [].'}
 
 ==================================================
 CORE LEARNING LOOP
@@ -544,11 +558,11 @@ Use this structure:
 			"type": "fillBlank",
 			"localized": {
 				"title": { "vi": "", "en": "" },
-				"instruction": { "vi": "", "en": "" }${normalizedLevel === "a2" ? ',\n\t\t\t\t"blankFeedback": { "vi": ["", ""], "en": ["", ""] }' : ""}
+				"instruction": { "vi": "", "en": "" }${normalizedLevel === "a2" || isA1V5 ? ',\n\t\t\t\t"blankFeedback": { "vi": ["", ""], "en": ["", ""] }' : ""}
 			},
 			"parts": ${normalizedLevel === "a2" ? '["", "", ""]' : '["", ""]'},
 			"answers": ${normalizedLevel === "a2" ? '["", ""]' : '[""]'},
-			${normalizedLevel === "a2" ? '"blankFeedback": ["", ""],' : ""}
+			${normalizedLevel === "a2" || isA1V5 ? '"blankFeedback": ["", ""],' : ""}
 			"speaker": "",
 			"transcript": "",
 			"scene": "",

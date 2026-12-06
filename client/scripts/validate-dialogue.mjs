@@ -402,14 +402,27 @@ export function validateDialogue(data, options = {}) {
 	const strictA1V3Rules =
 		isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 3;
 	const strictA1V4Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 4;
+	const strictA1V5Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 5;
 	const fillBlankRange =
 		normalizedLevel === "a1" || normalizedLevel === "beginner"
-			? strictA1V3Rules
+			? strictA1V5Rules ? structureRules.a1V5FillBlankRange : strictA1V3Rules
 				? structureRules.a1V3FillBlankRange
 				: structureRules.a1FillBlankRange
 			: strictA2V2Rules ? structureRules.a2V2FillBlankRange : strictA2Rules ? { min: 1, max: 2 } : structureRules.fillBlankRange;
 
 	const errors = [];
+	// A literal question mark inside a Vietnamese word indicates lost characters.
+	function checkVietnameseEncoding(value, field = '$', inVietnamese = false) {
+		if (typeof value === 'string') {
+			if (inVietnamese && /\p{L}\?\p{L}/u.test(value)) errors.push(`${field}: Vietnamese text contains a question mark between letters; check UTF-8 encoding.`);
+			return;
+		}
+		if (!value || typeof value !== 'object') return;
+		for (const [key, child] of Object.entries(value)) {
+			checkVietnameseEncoding(child, Array.isArray(value) ? `${field}[${key}]` : `${field}.${key}`, inVietnamese || key === 'vi');
+		}
+	}
+	checkVietnameseEncoding(data);
 	const warnings = [];
 	const mcReport = {
 		total: 0,
@@ -449,7 +462,12 @@ export function validateDialogue(data, options = {}) {
 		protectedProperNames.push("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "January", "February", "March", "April", "June", "July", "August", "September", "October", "November", "December");
 	}
 
-	const dialogueById = new Map();
+	if (strictA2V2Rules && dialogueLines?.length) {
+ const average = dialogueLines.reduce((total, line) => total + countDialogueWords(line.text), 0) / dialogueLines.length;
+ if (dialogueLines.length < 12 || dialogueLines.length > 16) errors.push("A2 v2 requires 12-16 dialogue lines.");
+ if (average < 8 || average > 11) errors.push("A2 v2 requires an average of 8-11 words per line.");
+}
+const dialogueById = new Map();
 
 	if (!dialogueLines) {
 		errors.push("dialogue must be an array.");
@@ -465,9 +483,9 @@ export function validateDialogue(data, options = {}) {
 			const label = `Dialogue line ${index + 1}`;
 			if (strictA2Rules && typeof line.text === "string") {
 				const words = countDialogueWords(line.text);
-				const maxWords = strictA2V2Rules ? 16 : structureRules.a2MaxWordsPerLine;
+				const maxWords = structureRules.a2MaxWordsPerLine;
 				if (words > maxWords) errors.push(`${label}: A2 permits at most ${maxWords} words; found ${words}.`);
-				if (strictA2V2Rules && (words < 9 || words > 14)) warnings.push(`${label}: A2 v2 target is 9-14 words; found ${words}.`);
+
 				if (/\bif\s+[^.!?]*\bhad\s+\w+[^.!?]*\b(?:would|could|might)(?:\s+have|'ve)\b|\b(?:would|could|might)\s+have\s+\w+[^.!?]*\bif\s+[^.!?]*\bhad\b|\b(?:has|have|had)\s+been\s+being\s+\w+/iu.test(line.text)) errors.push(`${label}: A2 v1 does not permit third conditionals or complex passives.`);
 			}
 			if (strictA1V3Rules && typeof line.text === "string") {
@@ -622,13 +640,14 @@ export function validateDialogue(data, options = {}) {
 		errors.push("tasks must not be empty.");
 	} else {
 		const tasks = data.tasks;
-		if (strictA1V4Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v4 requires 14-16 tasks; found ${tasks.length}.`);
+		if (strictA1V5Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v5 requires 14-16 tasks; found ${tasks.length}.`);
+		else if (strictA1V4Rules && !strictA1V5Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v4 requires 14-16 tasks; found ${tasks.length}.`);
 		if (strictA1V4Rules && (!Array.isArray(data.grammarNotes) || data.grammarNotes.length < 2 || data.grammarNotes.length > 3)) errors.push("A1 v4 requires 2-3 grammarNotes.");
 		if (strictA2Rules) {
 			const range = strictA2V2Rules ? structureRules.a2V2TaskCountRange : structureRules.a2TaskCountRange;
 			if (tasks.length < range.min || tasks.length > range.max) errors.push(`A2 requires ${range.min}-${range.max} tasks; found ${tasks.length}.`);
 			const notes = Array.isArray(data.grammarNotes) ? data.grammarNotes : [];
-			if (notes.length < 3 || notes.length > 4) errors.push(`A2 v1 requires 3-4 grammarNotes; found ${notes.length}.`);
+			if (strictA2V2Rules ? notes.length < 2 : notes.length < 3 || notes.length > 4) errors.push(strictA2V2Rules ? "A2 v2 requires at least 2 grammarNotes." : `A2 v1 requires 3-4 grammarNotes; found ${notes.length}.`);
 			if (strictA2V2Rules) {
 				const examples = notes.map(note => String(note.example || "").split(/[=—]/)[0].trim().toLowerCase()).filter(Boolean);
 				if (new Set(examples).size !== examples.length) errors.push("A2 v2 grammarNotes must use distinct examples so each note can be displayed.");
@@ -637,13 +656,28 @@ export function validateDialogue(data, options = {}) {
 				const example = String(note.example || "").split(/[=—]/)[0].trim().toLowerCase();
 				if (!example || !tasks.some(task => String(task.transcript || "").trim().toLowerCase() === example)) errors.push(`A2 v1 grammar note example must match a task transcript: ${note.example || "(missing)"}.`);
 				if (strictA2V2Rules) {
-					const types = new Set(tasks.filter(task => String(task.transcript || "").trim().toLowerCase() === example && ["fillBlank", "multipleChoice", "arrangeWords"].includes(task.type)).map(task => task.type));
-					if (types.size < 2) errors.push(`A2 v2 grammar note example must match at least two different task types: ${note.example || "(missing)"}.`);
+					const linked = tasks.filter(task => String(task.transcript || "").trim().toLowerCase() === example && ["fillBlank", "multipleChoice"].includes(task.type));
+ if (linked.length < 2) errors.push(`A2 v2 grammar note example must match at least two practice tasks: ${note.example || "(missing)"}.`);
 				}
 			}
 		}
 
-		const finalTask = tasks.at(-1);
+		if (strictA2V2Rules) {
+ if (tasks.filter(task => task.type === "fillBlank").length < 5) errors.push("A2 v2 requires at least 5 fillBlank tasks.");
+ if (tasks.filter(task => task.type === "multipleChoice").length < 7) errors.push("A2 v2 requires at least 7 multipleChoice tasks.");
+}
+if (strictA1V4Rules || strictA2V2Rules) {
+ for (const [index, note] of (data.grammarNotes || []).entries()) {
+  const label = "Grammar note " + (index + 1);
+  if (note.category && !["grammar", "contraction", "vocab-tip"].includes(note.category)) errors.push(label + ": invalid category.");
+  for (const explanation of [note.explanation, note.localized?.explanation?.vi, note.localized?.explanation?.en]) {
+   if (typeof explanation !== "string" || explanation.trim().length < 60 || (explanation.match(/[^.!?]+[.!?]+/g) || []).length < 2 || !/`[^`]+`/.test(explanation)) errors.push(label + ": explanation requires 60 characters, two sentences and a backtick keyword in vi/en.");
+  }
+  validateLocalizedPair(note.localized?.extraExample, label + " extraExample", errors);
+  if (!isPresent(note.extraExample) || note.extraExample !== note.localized?.extraExample?.en || dialogueLines?.some(line => normalizeText(line.text) === normalizeText(note.extraExample))) errors.push(label + ": extraExample must be a new English example matching localized.extraExample.en.");
+ }
+}
+const finalTask = tasks.at(-1);
 
 		if (finalTask?.type !== "dialogueCloze") {
 			errors.push("The final task must be dialogueCloze.");
@@ -665,6 +699,9 @@ export function validateDialogue(data, options = {}) {
 		const fillBlankCount = practiceTasks.filter(
 			(task) => task.type === "fillBlank",
 		).length;
+		if (strictA1V5Rules && fillBlankCount > 0 && practiceTasks.filter(task => task.type === "fillBlank" && Array.isArray(task.answers) && task.answers.length === 2).length <= fillBlankCount / 2) {
+			errors.push("A1 v5 requires most Fill Blank tasks to have two blanks.");
+		}
 
 		const multipleChoiceTasks = practiceTasks.filter(
 			(task) => task.type === "multipleChoice",
@@ -678,6 +715,9 @@ export function validateDialogue(data, options = {}) {
 		}
 
 		const fillBlankTasksPerLine = new Map();
+		const v5FillIndices = new Map();
+		let v5Articles = 0;
+		let v5EasyPronouns = 0;
 		const fillBlankTargetsPerLine = new Map();
 		const seenTaskIds = new Set();
 		const seenTasks = new Set();
@@ -717,7 +757,7 @@ export function validateDialogue(data, options = {}) {
 			// Type
 			// ----------------------------------------------------------
 
-			if (!supportedTaskTypes.has(task.type) && !(strictA2V2Rules && task.type === "arrangeWords")) {
+			if (!supportedTaskTypes.has(task.type)) {
 				errors.push(`${taskLabel}: unsupported type "${task.type}".`);
 				return;
 			}
@@ -744,7 +784,7 @@ export function validateDialogue(data, options = {}) {
 				);
 				if (strictA1V4Rules || strictA2V2Rules) {
 					const blanks = (Array.isArray(task.lines) ? task.lines : []).flatMap(line => Array.isArray(line?.parts) ? line.parts.filter(part => part && typeof part === "object") : []);
-					const range = strictA1V4Rules ? structureRules.a1V4ClozeBlankRange : structureRules.a2V2ClozeBlankRange;
+					const range = strictA1V5Rules ? structureRules.a1V5ClozeBlankRange : strictA1V4Rules ? structureRules.a1V4ClozeBlankRange : structureRules.a2V2ClozeBlankRange;
 					if (blanks.length < range.min || blanks.length > range.max) errors.push(`${taskLabel}: requires ${range.min}-${range.max} cloze blanks; found ${blanks.length}.`);
 					if (strictA1V4Rules && Object.hasOwn(task, "distractors")) errors.push(`${taskLabel}: A1 v4 must not include distractors.`);
 					if (strictA2V2Rules) {
@@ -835,7 +875,7 @@ export function validateDialogue(data, options = {}) {
 						`${taskLabel}: Fill Blank must contain ${fillBlankRange.min}-${fillBlankRange.max} blanks for level ${normalizedLevel || "unknown"}.`,
 					);
 				}
-				if (strictA1V3Rules) {
+				if (strictA1V3Rules && !strictA1V5Rules) {
 					const maxBlanks = structureRules.a1V3FillBlankRange.max;
 					if (blankCount > maxBlanks) {
 						errors.push(
@@ -866,6 +906,31 @@ export function validateDialogue(data, options = {}) {
 					const hasValidAnswers = task.answers.every(
 						(answer) => typeof answer === "string" && answer.length > 0,
 					);
+					if ((strictA1V5Rules || strictA2V2Rules) && hasValidAnswers) {
+						for (const answer of task.answers) {
+							const word = answer.trim().toLowerCase();
+							if (structureRules.protectedFoodDrinkWords.some(name => word === name || word === `${name}s` || word === `${name}es`)) {
+								errors.push(`${taskLabel}: Fill Blank must not hide protected food or drink name "${answer}".`);
+							}
+						}
+					}
+					if (strictA1V5Rules && hasValidAnswers && hasValidParts) {
+						const previous = v5FillIndices.get(lineKey) || [];
+						if (previous.length) errors.push(`${taskLabel}: A1 v5 allows only one Fill Blank per dialogueLineId (first task ${previous[0].id}).`);
+						previous.push({ id: task.id ?? index + 1 }); v5FillIndices.set(lineKey, previous);
+						if (task.answers.some(answer => /['’]/u.test(answer))) errors.push(`${taskLabel}: Fill Blank must not hide contractions or apostrophes.`);
+						if (task.answers.some(answer => !/^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u.test(answer))) errors.push(`${taskLabel}: each Fill Blank answer must be one word without punctuation.`);
+						v5Articles += task.answers.filter(answer => /^(?:a|the)$/iu.test(answer)).length;
+						if (v5Articles > structureRules.a1V5MaxArticleBlanks) errors.push(`${taskLabel}: a/the may be blanked at most once per lesson.`);
+						if (task.answers.length === 2) {
+							v5EasyPronouns += task.answers.filter(answer => structureRules.a1V5PersonalPronouns.includes(answer.toLowerCase())).length;
+							if (v5EasyPronouns > structureRules.a1V5MaxEasyPronouns) errors.push(`${taskLabel}: A1 v5 allows at most 2 personal pronoun blanks in two-blank Fill Blank tasks per lesson.`);
+							if (!/[\p{L}\p{N}]/u.test(task.parts[1] || "")) errors.push(`${taskLabel}: two blanks must have at least one visible word between them.`);
+							if (!task.answers.some(answer => structureRules.a1V5EasyWords.includes(answer.toLowerCase()))) errors.push(`${taskLabel}: two blanks require at least one easy function or familiar word.`);
+						}
+						const validFeedback = values => Array.isArray(values) && values.length === task.answers.length && values.every(value => typeof value === "string" && value.trim());
+						if (!validFeedback(task.blankFeedback) || !validFeedback(task.localized?.blankFeedback?.vi) || !validFeedback(task.localized?.blankFeedback?.en) || task.blankFeedback?.some((value, i) => value !== task.localized?.blankFeedback?.vi?.[i])) errors.push(`${taskLabel}: A1 v5 requires matching blankFeedback and localized vi/en feedback for each blank.`);
+					}
 
 					if ((strictA1V3Rules || strictA2Rules) && hasValidAnswers) {
 						task.answers.forEach((answer) => {
@@ -1181,7 +1246,7 @@ export function validateDialogue(data, options = {}) {
 		// Fill Blank task counts follow the versioned practice-priority ranges.
 		// ------------------------------------------------------------
 
-		if (!isA2) dialogueLines?.forEach((line, index) => {
+		if (!isA2 && !strictA1V5Rules) dialogueLines?.forEach((line, index) => {
 			const count = fillBlankTasksPerLine.get(String(line.id)) || 0;
 			const priority = line.practicePriority || "simple";
 			const priorityRanges = strictA1V3Rules
@@ -1283,7 +1348,7 @@ async function runCli() {
 		return;
 	}
 
-	printFailure(result.errors);
+	printFailure(Number(data?.metadata?.a1ContentRulesVersion) >= 5 ? result.errors.map(error => `${filePath}: ${error}`) : result.errors);
 	printWarnings(result.warnings);
 	printMcReport(result.report);
 	process.exitCode = 1;

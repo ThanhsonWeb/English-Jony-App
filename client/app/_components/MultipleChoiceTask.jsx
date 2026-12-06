@@ -54,7 +54,7 @@ function MultipleChoiceTask({
 
 	return (
 		<div className="px-4 py-3 text-main sm:px-8">
-			<div className="mx-auto max-w-6xl">
+			<div className="mx-auto max-w-7xl">
 
 				<h1 className="sr-only">{task.title}</h1>
 

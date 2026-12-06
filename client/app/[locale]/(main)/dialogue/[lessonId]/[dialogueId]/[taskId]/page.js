@@ -87,9 +87,11 @@ export default function DialogueTaskPage() {
 	const completionHref = dialogue.usefulWords?.length
 		? `/dialogue/${lessonId}/${dialogueId}/useful-words${isFinalTask ? "?completed=1" : ""}`
 		: `/dialogue/${lessonId}`;
-	const matchingDialogueLine = dialogue.dialogue?.find(
-		(line) => line.audioUrl === task.audioUrl,
-	);
+	const matchingDialogueLine = (task.dialogueLineId != null
+		? dialogue.dialogue?.find((line) => String(line.id) === String(task.dialogueLineId))
+		: undefined) ?? (task.audioUrl
+		? dialogue.dialogue?.find((line) => line.audioUrl === task.audioUrl)
+		: undefined);
 	const taskWithTranslation = {
 		...task,
 		title: task.localized?.title?.[locale] ??

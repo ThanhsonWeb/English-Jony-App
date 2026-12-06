@@ -11,21 +11,21 @@
         "en": "Coffee shop"
       },
       "courseDescription": {
-        "vi": "Luyện giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
-        "en": "Practice conversations in everyday café situations."
+        "vi": "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+        "en": "Learn to order drinks and talk in everyday coffee shop situations."
       },
       "title": {
         "vi": "Chọn đồ ăn nhẹ",
         "en": "Choosing a snack"
       },
       "description": {
-        "vi": "Ben muốn ăn nhẹ tại quán cà phê. Emma gợi ý bánh muffin, rồi cả hai chọn món và nói về việc chia sẻ.",
-        "en": "Ben wants a snack at the café. Emma suggests a muffin, and they choose what to eat and discuss sharing."
+        "vi": "Ben hỏi Alex về bánh sừng bò và bánh chuối, chọn bánh hâm nóng cùng mứt dâu để ăn tại quán.",
+        "en": "Ben asks Alex about a croissant and banana bread, then chooses a warmed pastry with strawberry jam to eat at the café."
       }
     },
     "level": "a2",
     "a2ContentRulesVersion": 2,
-    "situation": "Ben muốn ăn nhẹ tại quán cà phê. Emma gợi ý bánh muffin, rồi cả hai chọn món và nói về việc chia sẻ.",
+    "situation": "Ben hỏi Alex về bánh sừng bò và bánh chuối, chọn bánh hâm nóng cùng mứt dâu để ăn tại quán.",
     "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp"
   },
@@ -33,682 +33,782 @@
     {
       "id": 1,
       "speaker": "Ben",
-      "text": "I'm a little hungry. Shall we order a snack to share?",
-      "translation": "Mình hơi đói. Chúng ta gọi món ăn nhẹ để chia sẻ nhé?",
+      "text": "Hi! I'm choosing between the croissant and banana bread.",
+      "translation": "Chào bạn! Tôi đang phân vân giữa bánh sừng bò và bánh chuối.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-01.mp3"
     },
     {
       "id": 2,
-      "speaker": "Emma",
-      "text": "Sure. What would you like to eat with your coffee?",
-      "translation": "Được chứ. Bạn muốn ăn gì cùng cà phê?",
+      "speaker": "Alex",
+      "text": "The almond croissants are fresh from the oven this morning.",
+      "translation": "Bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-01.mp3"
     },
     {
       "id": 3,
       "speaker": "Ben",
-      "text": "I would like something small because I am not very hungry.",
-      "translation": "Mình muốn món gì đó nhỏ vì mình không đói lắm.",
+      "text": "Oh, nice. Which one is less sweet?",
+      "translation": "Ồ, hay quá. Món nào ít ngọt hơn vậy?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-02.mp3"
     },
     {
       "id": 4,
-      "speaker": "Emma",
-      "text": "They have muffins, cookies and sandwiches at the counter today.",
-      "translation": "Hôm nay ở quầy có muffin, bánh quy và sandwich.",
+      "speaker": "Alex",
+      "text": "The croissant is less sweet, but it's still buttery and rich.",
+      "translation": "Bánh sừng bò ít ngọt hơn, nhưng vẫn béo ngậy mùi bơ.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-02.mp3"
     },
     {
       "id": 5,
-      "speaker": "Emma",
-      "text": "The chocolate muffin looks good, and it is not too large.",
-      "translation": "Bánh muffin sô-cô-la trông ngon và không quá lớn.",
-      "practicePriority": "important",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-03.mp3"
-    },
-    {
-      "id": 6,
       "speaker": "Ben",
-      "text": "Does the chocolate muffin taste very sweet or fairly mild?",
-      "translation": "Bánh muffin sô-cô-la có ngọt lắm hay khá dịu?",
+      "text": "Actually, does the banana bread have walnuts in it?",
+      "translation": "Mà bánh chuối có óc chó bên trong không nhỉ?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-03.mp3"
     },
     {
-      "id": 7,
-      "speaker": "Emma",
-      "text": "It is soft and only a little sweet, not too sugary.",
-      "translation": "Bánh mềm và chỉ hơi ngọt, không quá nhiều đường.",
+      "id": 6,
+      "speaker": "Alex",
+      "text": "Yes, it does. We've added walnuts for a little crunch.",
+      "translation": "Có nhé. Chúng tôi thêm óc chó để bánh hơi giòn.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-03.mp3"
     },
     {
-      "id": 8,
+      "id": 7,
       "speaker": "Ben",
-      "text": "That sounds perfect. I'll choose the chocolate muffin, thank you.",
-      "translation": "Nghe hợp đấy. Mình sẽ chọn bánh muffin sô-cô-la, cảm ơn nhé.",
+      "text": "That sounds lovely, but I'll go with the croissant today.",
+      "translation": "Nghe ngon đấy, nhưng hôm nay tôi chọn bánh sừng bò.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-04.mp3"
     },
     {
-      "id": 9,
-      "speaker": "Emma",
-      "text": "Good choice. I might get a cookie with my iced coffee.",
-      "translation": "Chọn hay đấy. Có lẽ mình sẽ lấy một chiếc bánh quy với cà phê đá.",
+      "id": 8,
+      "speaker": "Alex",
+      "text": "Good choice! Would you like me to warm it up?",
+      "translation": "Lựa chọn hay đấy! Bạn có muốn tôi hâm nóng bánh không?",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-04.mp3"
     },
     {
-      "id": 10,
+      "id": 9,
       "speaker": "Ben",
-      "text": "We can share our snacks if you would like to.",
-      "translation": "Chúng ta có thể chia sẻ đồ ăn nhẹ nếu bạn muốn.",
+      "text": "Yes, please. I'd love it warm with my coffee.",
+      "translation": "Có, làm ơn nhé. Tôi thích ăn nóng cùng cà phê.",
       "practicePriority": "important",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Alex",
+      "text": "We also have strawberry jam if you would like some.",
+      "translation": "Chúng tôi còn có mứt dâu nếu bạn muốn dùng thêm.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Oh, good call. I'll take a little jam on the side.",
+      "translation": "Ồ, ý hay đấy. Cho tôi thêm ít mứt để riêng nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Alex",
+      "text": "Sure. Are you eating here or taking it to go?",
+      "translation": "Được chứ. Bạn ăn tại đây hay mang đi?",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Ben",
+      "text": "I'll eat here because I've already found a table.",
+      "translation": "Tôi ăn tại đây vì đã tìm được bàn rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-07.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Alex",
+      "text": "Sounds good. I'll bring it over when it's ready.",
+      "translation": "Được nhé. Tôi sẽ mang ra khi bánh sẵn sàng.",
+      "practicePriority": "important",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-07.mp3"
     }
   ],
   "usefulWords": [
     {
-      "word": "hungry",
-      "pronunciation": "/ˈhʌŋɡri/",
-      "meaning": "đói",
-      "example": "I am hungry."
+      "word": "croissant",
+      "pronunciation": "/krəˈsɑːnt/",
+      "meaning": "bánh sừng bò",
+      "example": "Hi! I'm choosing between the croissant and banana bread."
     },
     {
-      "word": "snack",
-      "pronunciation": "/snæk/",
-      "meaning": "món ăn nhẹ",
-      "example": "Would you like a snack?"
+      "word": "banana bread",
+      "pronunciation": "/bəˈnænə bred/",
+      "meaning": "bánh chuối",
+      "example": "Hi! I'm choosing between the croissant and banana bread."
     },
     {
-      "word": "muffin",
-      "pronunciation": "/ˈmʌfɪn/",
-      "meaning": "bánh muffin",
-      "example": "I chose a muffin."
+      "word": "walnuts",
+      "pronunciation": "/ˈwɔːlnʌts/",
+      "meaning": "óc chó",
+      "example": "Actually, does the banana bread have walnuts in it?"
     },
     {
-      "word": "sweet",
-      "pronunciation": "/swiːt/",
-      "meaning": "ngọt",
-      "example": "The muffin is sweet."
+      "word": "less sweet",
+      "pronunciation": "/les swiːt/",
+      "meaning": "ít ngọt hơn",
+      "example": "Oh, nice. Which one is less sweet?"
     },
     {
-      "word": "cookie",
-      "pronunciation": "/ˈkʊki/",
-      "meaning": "bánh quy",
-      "example": "She wants a cookie."
+      "word": "warm it up",
+      "pronunciation": "/wɔːrm ɪt ʌp/",
+      "meaning": "hâm nóng",
+      "example": "Good choice! Would you like me to warm it up?"
+    },
+    {
+      "word": "on the side",
+      "pronunciation": "/ɒn ðə saɪd/",
+      "meaning": "để riêng",
+      "example": "Oh, good call. I'll take a little jam on the side."
+    },
+    {
+      "word": "to go",
+      "pronunciation": "/tə ɡoʊ/",
+      "meaning": "mang đi",
+      "example": "Sure. Are you eating here or taking it to go?"
     }
   ],
   "tasks": [
     {
+      "type": "fillBlank",
       "dialogueLineId": 1,
       "speaker": "Ben",
-      "transcript": "I'm a little hungry. Shall we order a snack to share?",
+      "transcript": "Hi! I'm choosing between the croissant and banana bread.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-01.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Hi! I'm ",
+        " ",
+        " the croissant and banana bread."
+      ],
+      "answers": [
+        "choosing",
+        "between"
+      ],
+      "blankFeedback": [
+        "Điền “choosing” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “between” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Hungry diễn tả cảm giác đói.",
-            "Share nói về việc chia sẻ món ăn."
+            "Điền “choosing” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “between” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Hungry describes how Ben feels.",
-            "Share means eating something together."
+            "Use “choosing” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “between” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
-      "parts": [
-        "I'm a little ",
-        ". Shall we order a snack to ",
-        "?"
-      ],
-      "answers": [
-        "hungry",
-        "share"
-      ],
-      "blankFeedback": [
-        "Hungry diễn tả cảm giác đói.",
-        "Share nói về việc chia sẻ món ăn."
-      ],
       "id": 1
     },
     {
-      "dialogueLineId": 2,
-      "speaker": "Emma",
-      "transcript": "Sure. What would you like to eat with your coffee?",
+      "type": "multipleChoice",
+      "dialogueLineId": 1,
+      "speaker": "Ben",
+      "transcript": "Hi! I'm choosing between the croissant and banana bread.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-01.mp3",
-      "type": "fillBlank",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-01.mp3",
+      "question": "Ben đang phân vân giữa những món nào?",
+      "options": [
+        "Bánh sừng bò và bánh chuối",
+        "Bánh quy và muffin",
+        "Bánh mì kẹp và súp",
+        "Bánh táo và bánh phô mai"
+      ],
+      "answer": "Bánh sừng bò và bánh chuối",
+      "optionFeedback": [
+        "Đúng. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+        "“Bánh quy và muffin” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+        "“Bánh mì kẹp và súp” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+        "“Bánh táo và bánh phô mai” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối."
+      ],
       "localized": {
         "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
         },
-        "blankFeedback": {
-          "vi": [
-            "Would đi cùng like để hỏi mong muốn lịch sự.",
-            "Eat chỉ hành động ăn."
-          ],
-          "en": [
-            "Would combines with like for a polite question.",
-            "Eat describes having food."
-          ]
-        }
+        "question": {
+          "vi": "Ben đang phân vân giữa những món nào?",
+          "en": "Which items is Ben choosing between?"
+        },
+        "options": [
+          {
+            "vi": "Bánh sừng bò và bánh chuối",
+            "en": "A croissant and banana bread"
+          },
+          {
+            "vi": "Bánh quy và muffin",
+            "en": "A cookie and muffin"
+          },
+          {
+            "vi": "Bánh mì kẹp và súp",
+            "en": "A sandwich and soup"
+          },
+          {
+            "vi": "Bánh táo và bánh phô mai",
+            "en": "Apple pie and cheesecake"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+            "en": "Correct. Ben is choosing between a croissant and banana bread."
+          },
+          {
+            "vi": "“Bánh quy và muffin” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+            "en": "“A cookie and muffin” does not fit. Ben is choosing between a croissant and banana bread."
+          },
+          {
+            "vi": "“Bánh mì kẹp và súp” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+            "en": "“A sandwich and soup” does not fit. Ben is choosing between a croissant and banana bread."
+          },
+          {
+            "vi": "“Bánh táo và bánh phô mai” không phù hợp. Ben đang phân vân giữa bánh sừng bò và bánh chuối.",
+            "en": "“Apple pie and cheesecake” does not fit. Ben is choosing between a croissant and banana bread."
+          }
+        ]
       },
-      "parts": [
-        "Sure. What ",
-        " you like to ",
-        " with your coffee?"
-      ],
-      "answers": [
-        "would",
-        "eat"
-      ],
-      "blankFeedback": [
-        "Would đi cùng like để hỏi mong muốn lịch sự.",
-        "Eat chỉ hành động ăn."
-      ],
       "id": 2
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 2,
-      "speaker": "Emma",
-      "transcript": "Sure. What would you like to eat with your coffee?",
+      "speaker": "Alex",
+      "transcript": "The almond croissants are fresh from the oven this morning.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-01.mp3",
-      "type": "multipleChoice",
-      "question": "Emma hỏi Ben điều gì?",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-01.mp3",
+      "parts": [
+        "The almond croissants are ",
+        " from the ",
+        " this morning."
+      ],
+      "answers": [
+        "fresh",
+        "oven"
+      ],
+      "blankFeedback": [
+        "Điền “fresh” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “oven” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
-          "vi": "Kiểm tra mức độ hiểu",
-          "en": "Check your understanding"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Chọn câu trả lời phù hợp.",
-          "en": "Choose the best answer."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
-        "question": {
-          "vi": "Emma hỏi Ben điều gì?",
-          "en": "What does Emma ask Ben?"
-        },
-        "options": [
-          {
-            "vi": "Bạn muốn ăn gì cùng cà phê?",
-            "en": "What he would like to eat with his coffee."
-          },
-          {
-            "vi": "Bạn đã trả tiền chưa?",
-            "en": "Whether he has paid."
-          },
-          {
-            "vi": "Quán mở cửa lúc mấy giờ?",
-            "en": "When the café opens."
-          },
-          {
-            "vi": "Mật khẩu Wi-Fi là gì?",
-            "en": "What the Wi-Fi password is."
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "Đúng: Emma hỏi món Ben muốn ăn cùng cà phê.",
-            "en": "Correct: Emma asks what Ben would like with his coffee."
-          },
-          {
-            "vi": "Emma chưa hỏi về việc thanh toán.",
-            "en": "Emma does not ask about payment."
-          },
-          {
-            "vi": "Câu hỏi nói về đồ ăn, không phải giờ mở cửa.",
-            "en": "The question is about food, not opening hours."
-          },
-          {
-            "vi": "Emma không hỏi về Wi-Fi trong câu này.",
-            "en": "Emma does not ask about Wi-Fi in this line."
-          }
-        ]
+        "blankFeedback": {
+          "vi": [
+            "Điền “fresh” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “oven” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “fresh” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “oven” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
       },
-      "options": [
-        "Bạn muốn ăn gì cùng cà phê?",
-        "Bạn đã trả tiền chưa?",
-        "Quán mở cửa lúc mấy giờ?",
-        "Mật khẩu Wi-Fi là gì?"
-      ],
-      "answer": "Bạn muốn ăn gì cùng cà phê?",
-      "optionFeedback": [
-        "Đúng: Emma hỏi món Ben muốn ăn cùng cà phê.",
-        "Emma chưa hỏi về việc thanh toán.",
-        "Câu hỏi nói về đồ ăn, không phải giờ mở cửa.",
-        "Emma không hỏi về Wi-Fi trong câu này."
-      ],
       "id": 3
     },
     {
-      "dialogueLineId": 3,
-      "speaker": "Ben",
-      "transcript": "I would like something small because I am not very hungry.",
+      "type": "multipleChoice",
+      "dialogueLineId": 2,
+      "speaker": "Alex",
+      "transcript": "The almond croissants are fresh from the oven this morning.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-02.mp3",
-      "type": "fillBlank",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-01.mp3",
+      "question": "Món nào vừa được nướng sáng nay?",
+      "options": [
+        "Bánh chuối",
+        "Bánh sừng bò hạnh nhân",
+        "Bánh quy",
+        "Bánh táo"
+      ],
+      "answer": "Bánh sừng bò hạnh nhân",
+      "optionFeedback": [
+        "“Bánh chuối” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+        "Đúng. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+        "“Bánh quy” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+        "“Bánh táo” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay."
+      ],
       "localized": {
         "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
         },
-        "blankFeedback": {
-          "vi": [
-            "Something chỉ một món chưa xác định.",
-            "Because mở đầu lý do."
-          ],
-          "en": [
-            "Something refers to an unspecified item.",
-            "Because introduces the reason."
-          ]
-        }
+        "question": {
+          "vi": "Món nào vừa được nướng sáng nay?",
+          "en": "Which item is fresh from the oven this morning?"
+        },
+        "options": [
+          {
+            "vi": "Bánh chuối",
+            "en": "Banana bread"
+          },
+          {
+            "vi": "Bánh sừng bò hạnh nhân",
+            "en": "Almond croissants"
+          },
+          {
+            "vi": "Bánh quy",
+            "en": "Cookies"
+          },
+          {
+            "vi": "Bánh táo",
+            "en": "Apple pie"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Bánh chuối” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+            "en": "“Banana bread” does not fit. Alex says the almond croissants are fresh from the oven this morning."
+          },
+          {
+            "vi": "Đúng. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+            "en": "Correct. Alex says the almond croissants are fresh from the oven this morning."
+          },
+          {
+            "vi": "“Bánh quy” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+            "en": "“Cookies” does not fit. Alex says the almond croissants are fresh from the oven this morning."
+          },
+          {
+            "vi": "“Bánh táo” không phù hợp. Alex nói bánh sừng bò hạnh nhân vừa được nướng sáng nay.",
+            "en": "“Apple pie” does not fit. Alex says the almond croissants are fresh from the oven this morning."
+          }
+        ]
       },
-      "parts": [
-        "I would like ",
-        " small ",
-        " I am not very hungry."
-      ],
-      "answers": [
-        "something",
-        "because"
-      ],
-      "blankFeedback": [
-        "Something chỉ một món chưa xác định.",
-        "Because mở đầu lý do."
-      ],
       "id": 4
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 3,
       "speaker": "Ben",
-      "transcript": "I would like something small because I am not very hungry.",
+      "transcript": "Oh, nice. Which one is less sweet?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-02.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "I",
-        "would",
-        "like",
-        "something",
-        "small",
-        "because",
-        "I",
-        "am",
-        "not",
-        "very",
-        "hungry."
-      ],
-      "answer": "I would like something small because I am not very hungry.",
-      "id": 5
-    },
-    {
-      "dialogueLineId": 4,
-      "speaker": "Emma",
-      "transcript": "They have muffins, cookies and sandwiches at the counter today.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-02.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Have ở đây nói quán có những món này.",
-            "Counter là quầy phục vụ."
-          ],
-          "en": [
-            "Have indicates the café offers these items.",
-            "Counter is the serving area."
-          ]
-        }
-      },
       "parts": [
-        "They ",
-        " muffins, cookies and sandwiches at the ",
-        " today."
+        "Oh, nice. Which one is ",
+        " ",
+        "?"
       ],
       "answers": [
-        "have",
-        "counter"
-      ],
-      "blankFeedback": [
-        "Have ở đây nói quán có những món này.",
-        "Counter là quầy phục vụ."
-      ],
-      "id": 6
-    },
-    {
-      "dialogueLineId": 4,
-      "speaker": "Emma",
-      "transcript": "They have muffins, cookies and sandwiches at the counter today.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-02.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "They",
-        "have",
-        "muffins,",
-        "cookies",
-        "and",
-        "sandwiches",
-        "at",
-        "the",
-        "counter",
-        "today."
-      ],
-      "answer": "They have muffins, cookies and sandwiches at the counter today.",
-      "id": 7
-    },
-    {
-      "dialogueLineId": 5,
-      "speaker": "Emma",
-      "transcript": "The chocolate muffin looks good, and it is not too large.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-03.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Looks diễn tả cảm nhận qua vẻ ngoài.",
-            "Large nghĩa là lớn."
-          ],
-          "en": [
-            "Looks describes an impression from appearance.",
-            "Large means big."
-          ]
-        }
-      },
-      "parts": [
-        "The chocolate muffin ",
-        " good, and it is not too ",
-        "."
-      ],
-      "answers": [
-        "looks",
-        "large"
-      ],
-      "blankFeedback": [
-        "Looks diễn tả cảm nhận qua vẻ ngoài.",
-        "Large nghĩa là lớn."
-      ],
-      "id": 8
-    },
-    {
-      "dialogueLineId": 6,
-      "speaker": "Ben",
-      "transcript": "Does the chocolate muffin taste very sweet or fairly mild?",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-03.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Taste dùng để hỏi về vị.",
-            "Sweet diễn tả vị ngọt."
-          ],
-          "en": [
-            "Taste asks about the flavor.",
-            "Sweet describes a sugary taste."
-          ]
-        }
-      },
-      "parts": [
-        "Does the chocolate muffin ",
-        " very ",
-        " or fairly mild?"
-      ],
-      "answers": [
-        "taste",
+        "less",
         "sweet"
       ],
       "blankFeedback": [
-        "Taste dùng để hỏi về vị.",
-        "Sweet diễn tả vị ngọt."
+        "Điền “less” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “sweet” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “less” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “sweet” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “less” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “sweet” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 5
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 3,
+      "speaker": "Ben",
+      "transcript": "Oh, nice. Which one is less sweet?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-02.mp3",
+      "question": "Ben hỏi về đặc điểm nào của bánh?",
+      "options": [
+        "Giá",
+        "Kích thước",
+        "Độ ngọt",
+        "Nhiệt độ"
+      ],
+      "answer": "Độ ngọt",
+      "optionFeedback": [
+        "“Giá” không phù hợp. Ben hỏi món nào ít ngọt hơn.",
+        "“Kích thước” không phù hợp. Ben hỏi món nào ít ngọt hơn.",
+        "Đúng. Ben hỏi món nào ít ngọt hơn.",
+        "“Nhiệt độ” không phù hợp. Ben hỏi món nào ít ngọt hơn."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben hỏi về đặc điểm nào của bánh?",
+          "en": "What does Ben ask about the pastries?"
+        },
+        "options": [
+          {
+            "vi": "Giá",
+            "en": "Their price"
+          },
+          {
+            "vi": "Kích thước",
+            "en": "Their size"
+          },
+          {
+            "vi": "Độ ngọt",
+            "en": "Their sweetness"
+          },
+          {
+            "vi": "Nhiệt độ",
+            "en": "Their temperature"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Giá” không phù hợp. Ben hỏi món nào ít ngọt hơn.",
+            "en": "“Their price” does not fit. Ben asks which one is less sweet."
+          },
+          {
+            "vi": "“Kích thước” không phù hợp. Ben hỏi món nào ít ngọt hơn.",
+            "en": "“Their size” does not fit. Ben asks which one is less sweet."
+          },
+          {
+            "vi": "Đúng. Ben hỏi món nào ít ngọt hơn.",
+            "en": "Correct. Ben asks which one is less sweet."
+          },
+          {
+            "vi": "“Nhiệt độ” không phù hợp. Ben hỏi món nào ít ngọt hơn.",
+            "en": "“Their temperature” does not fit. Ben asks which one is less sweet."
+          }
+        ]
+      },
+      "id": 6
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 4,
+      "speaker": "Alex",
+      "transcript": "The croissant is less sweet, but it's still buttery and rich.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-02.mp3",
+      "parts": [
+        "The croissant is ",
+        " sweet, but it's still ",
+        " and rich."
+      ],
+      "answers": [
+        "less",
+        "buttery"
+      ],
+      "blankFeedback": [
+        "Điền “less” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “buttery” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “less” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “buttery” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “less” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “buttery” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 7
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Actually, does the banana bread have walnuts in it?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-03.mp3",
+      "parts": [
+        "Actually, does the ",
+        " bread have ",
+        " in it?"
+      ],
+      "answers": [
+        "banana",
+        "walnuts"
+      ],
+      "blankFeedback": [
+        "Điền “banana” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “walnuts” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “banana” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “walnuts” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “banana” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “walnuts” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 8
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Actually, does the banana bread have walnuts in it?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-03.mp3",
+      "question": "Ben hỏi bánh chuối có thành phần nào?",
+      "options": [
+        "Hạnh nhân",
+        "Dâu tây",
+        "Bơ đậu phộng",
+        "Óc chó"
+      ],
+      "answer": "Óc chó",
+      "optionFeedback": [
+        "“Hạnh nhân” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+        "“Dâu tây” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+        "“Bơ đậu phộng” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+        "Đúng. Ben hỏi bánh chuối có óc chó không."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben hỏi bánh chuối có thành phần nào?",
+          "en": "Which ingredient does Ben ask about in the banana bread?"
+        },
+        "options": [
+          {
+            "vi": "Hạnh nhân",
+            "en": "Almonds"
+          },
+          {
+            "vi": "Dâu tây",
+            "en": "Strawberries"
+          },
+          {
+            "vi": "Bơ đậu phộng",
+            "en": "Peanut butter"
+          },
+          {
+            "vi": "Óc chó",
+            "en": "Walnuts"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Hạnh nhân” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+            "en": "“Almonds” does not fit. Ben asks whether the banana bread contains walnuts."
+          },
+          {
+            "vi": "“Dâu tây” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+            "en": "“Strawberries” does not fit. Ben asks whether the banana bread contains walnuts."
+          },
+          {
+            "vi": "“Bơ đậu phộng” không phù hợp. Ben hỏi bánh chuối có óc chó không.",
+            "en": "“Peanut butter” does not fit. Ben asks whether the banana bread contains walnuts."
+          },
+          {
+            "vi": "Đúng. Ben hỏi bánh chuối có óc chó không.",
+            "en": "Correct. Ben asks whether the banana bread contains walnuts."
+          }
+        ]
+      },
       "id": 9
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 6,
-      "speaker": "Ben",
-      "transcript": "Does the chocolate muffin taste very sweet or fairly mild?",
+      "speaker": "Alex",
+      "transcript": "Yes, it does. We've added walnuts for a little crunch.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-03.mp3",
-      "type": "multipleChoice",
-      "question": "Ben muốn biết gì về bánh muffin?",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-03.mp3",
+      "parts": [
+        "Yes, it does. We've ",
+        " walnuts for a little ",
+        "."
+      ],
+      "answers": [
+        "added",
+        "crunch"
+      ],
+      "blankFeedback": [
+        "Điền “added” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “crunch” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
-          "vi": "Kiểm tra mức độ hiểu",
-          "en": "Check your understanding"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Chọn câu trả lời phù hợp.",
-          "en": "Choose the best answer."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
-        "question": {
-          "vi": "Ben muốn biết gì về bánh muffin?",
-          "en": "What does Ben ask about the muffin?"
-        },
-        "options": [
-          {
-            "vi": "Giá bánh.",
-            "en": "Its price."
-          },
-          {
-            "vi": "Độ ngọt của bánh.",
-            "en": "How sweet it tastes."
-          },
-          {
-            "vi": "Bánh có nóng không.",
-            "en": "Whether it is hot."
-          },
-          {
-            "vi": "Bánh làm từ hạt gì.",
-            "en": "What nuts it contains."
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "Ben không hỏi giá bánh.",
-            "en": "Ben does not ask its price."
-          },
-          {
-            "vi": "Đúng: Ben hỏi bánh ngọt nhiều hay có vị dịu.",
-            "en": "Correct: Ben asks whether it tastes very sweet or mild."
-          },
-          {
-            "vi": "Ben hỏi về vị ngọt, không hỏi nhiệt độ.",
-            "en": "Ben asks about sweetness, not temperature."
-          },
-          {
-            "vi": "Ben không nhắc đến các loại hạt.",
-            "en": "Ben does not mention nuts."
-          }
-        ]
+        "blankFeedback": {
+          "vi": [
+            "Điền “added” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “crunch” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “added” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “crunch” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
       },
-      "options": [
-        "Giá bánh.",
-        "Độ ngọt của bánh.",
-        "Bánh có nóng không.",
-        "Bánh làm từ hạt gì."
-      ],
-      "answer": "Độ ngọt của bánh.",
-      "optionFeedback": [
-        "Ben không hỏi giá bánh.",
-        "Đúng: Ben hỏi bánh ngọt nhiều hay có vị dịu.",
-        "Ben hỏi về vị ngọt, không hỏi nhiệt độ.",
-        "Ben không nhắc đến các loại hạt."
-      ],
       "id": 10
     },
     {
-      "dialogueLineId": 7,
-      "speaker": "Emma",
-      "transcript": "It is soft and only a little sweet, not too sugary.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-04.mp3",
       "type": "fillBlank",
+      "dialogueLineId": 7,
+      "speaker": "Ben",
+      "transcript": "That sounds lovely, but I'll go with the croissant today.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-04.mp3",
+      "parts": [
+        "That sounds lovely, but I'll ",
+        " with the croissant ",
+        "."
+      ],
+      "answers": [
+        "go",
+        "today"
+      ],
+      "blankFeedback": [
+        "“go with” diễn tả việc quyết định chọn một món.",
+        "“today” cho biết lựa chọn này là cho hôm nay."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Soft mô tả kết cấu mềm.",
-            "A little diễn tả mức độ nhẹ."
+            "“go with” diễn tả việc quyết định chọn một món.",
+            "“today” cho biết lựa chọn này là cho hôm nay."
           ],
           "en": [
-            "Soft describes the texture.",
-            "A little expresses a small degree."
+            "“go with” means to decide on an option.",
+            "“today” specifies when the choice applies."
           ]
         }
       },
-      "parts": [
-        "It is ",
-        " and only a ",
-        " sweet, not too sugary."
-      ],
-      "answers": [
-        "soft",
-        "little"
-      ],
-      "blankFeedback": [
-        "Soft mô tả kết cấu mềm.",
-        "A little diễn tả mức độ nhẹ."
-      ],
       "id": 11
     },
     {
-      "dialogueLineId": 8,
-      "speaker": "Ben",
-      "transcript": "That sounds perfect. I'll choose the chocolate muffin, thank you.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-04.mp3",
-      "type": "fillBlank",
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Sounds diễn tả phản ứng với lời gợi ý.",
-            "Choose nghĩa là chọn."
-          ],
-          "en": [
-            "Sounds expresses a reaction to the suggestion.",
-            "Choose means to select."
-          ]
-        }
-      },
-      "parts": [
-        "That ",
-        " perfect. I'll ",
-        " the chocolate muffin, thank you."
-      ],
-      "answers": [
-        "sounds",
-        "choose"
-      ],
-      "blankFeedback": [
-        "Sounds diễn tả phản ứng với lời gợi ý.",
-        "Choose nghĩa là chọn."
-      ],
-      "id": 12
-    },
-    {
-      "dialogueLineId": 8,
-      "speaker": "Ben",
-      "transcript": "That sounds perfect. I'll choose the chocolate muffin, thank you.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-04.mp3",
       "type": "multipleChoice",
-      "question": "Cuối cùng Ben chọn món nào?",
+      "dialogueLineId": 7,
+      "speaker": "Ben",
+      "transcript": "That sounds lovely, but I'll go with the croissant today.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-04.mp3",
+      "question": "Cuối cùng Ben quyết định chọn món nào?",
+      "options": [
+        "Bánh sừng bò",
+        "Bánh chuối",
+        "Bánh quy",
+        "Súp"
+      ],
+      "answer": "Bánh sừng bò",
+      "optionFeedback": [
+        "Đúng. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+        "“Bánh chuối” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+        "“Bánh quy” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+        "“Súp” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò."
+      ],
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -719,220 +819,491 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Cuối cùng Ben chọn món nào?",
-          "en": "What does Ben choose?"
+          "vi": "Cuối cùng Ben quyết định chọn món nào?",
+          "en": "Which item does Ben finally choose?"
         },
         "options": [
           {
-            "vi": "Một chiếc sandwich.",
-            "en": "A sandwich."
+            "vi": "Bánh sừng bò",
+            "en": "The croissant"
           },
           {
-            "vi": "Một chiếc bánh quy.",
-            "en": "A cookie."
+            "vi": "Bánh chuối",
+            "en": "The banana bread"
           },
           {
-            "vi": "Bánh muffin sô-cô-la.",
-            "en": "A chocolate muffin."
+            "vi": "Bánh quy",
+            "en": "A cookie"
           },
           {
-            "vi": "Một bữa ăn lớn.",
-            "en": "A large meal."
+            "vi": "Súp",
+            "en": "Soup"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Ben chọn muffin, không chọn sandwich.",
-            "en": "Ben chooses a muffin, not a sandwich."
+            "vi": "Đúng. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+            "en": "Correct. Ben uses “I’ll go with” to choose the croissant."
           },
           {
-            "vi": "Emma cân nhắc bánh quy; Ben chọn muffin.",
-            "en": "Emma considers a cookie; Ben chooses a muffin."
+            "vi": "“Bánh chuối” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+            "en": "“The banana bread” does not fit. Ben uses “I’ll go with” to choose the croissant."
           },
           {
-            "vi": "Đúng: Ben nói sẽ chọn muffin sô-cô-la.",
-            "en": "Correct: Ben says he will choose the chocolate muffin."
+            "vi": "“Bánh quy” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+            "en": "“A cookie” does not fit. Ben uses “I’ll go with” to choose the croissant."
           },
           {
-            "vi": "Ben muốn món nhỏ và chọn muffin.",
-            "en": "Ben wants something small and chooses a muffin."
+            "vi": "“Súp” không phù hợp. Ben dùng “I’ll go with” để chọn bánh sừng bò.",
+            "en": "“Soup” does not fit. Ben uses “I’ll go with” to choose the croissant."
           }
         ]
       },
-      "options": [
-        "Một chiếc sandwich.",
-        "Một chiếc bánh quy.",
-        "Bánh muffin sô-cô-la.",
-        "Một bữa ăn lớn."
+      "id": 12
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Good choice! Would you like me to warm it up?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-04.mp3",
+      "parts": [
+        "Good choice! Would you ",
+        " me to ",
+        " it up?"
       ],
-      "answer": "Bánh muffin sô-cô-la.",
-      "optionFeedback": [
-        "Ben chọn muffin, không chọn sandwich.",
-        "Emma cân nhắc bánh quy; Ben chọn muffin.",
-        "Đúng: Ben nói sẽ chọn muffin sô-cô-la.",
-        "Ben muốn món nhỏ và chọn muffin."
+      "answers": [
+        "like",
+        "warm"
       ],
+      "blankFeedback": [
+        "Điền “like” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “warm” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “like” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “warm” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “like” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “warm” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
       "id": 13
     },
     {
-      "dialogueLineId": 9,
-      "speaker": "Emma",
-      "transcript": "Good choice. I might get a cookie with my iced coffee.",
+      "type": "multipleChoice",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Good choice! Would you like me to warm it up?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-05.mp3",
-      "type": "fillBlank",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-04.mp3",
+      "question": "Alex đề nghị làm gì với bánh sừng bò?",
+      "options": [
+        "Hâm nóng bánh",
+        "Gói bánh mang đi",
+        "Cắt bánh làm đôi",
+        "Thêm sô-cô-la"
+      ],
+      "answer": "Hâm nóng bánh",
+      "optionFeedback": [
+        "Đúng. Alex đề nghị hâm nóng bánh.",
+        "“Gói bánh mang đi” không phù hợp. Alex đề nghị hâm nóng bánh.",
+        "“Cắt bánh làm đôi” không phù hợp. Alex đề nghị hâm nóng bánh.",
+        "“Thêm sô-cô-la” không phù hợp. Alex đề nghị hâm nóng bánh."
+      ],
       "localized": {
         "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
         },
-        "blankFeedback": {
-          "vi": [
-            "Might diễn tả dự định chưa chắc chắn.",
-            "Cookie là bánh quy."
-          ],
-          "en": [
-            "Might expresses an uncertain plan.",
-            "Cookie is a small sweet biscuit."
-          ]
-        }
+        "question": {
+          "vi": "Alex đề nghị làm gì với bánh sừng bò?",
+          "en": "What does Alex offer to do with the croissant?"
+        },
+        "options": [
+          {
+            "vi": "Hâm nóng bánh",
+            "en": "Warm it up"
+          },
+          {
+            "vi": "Gói bánh mang đi",
+            "en": "Pack it to go"
+          },
+          {
+            "vi": "Cắt bánh làm đôi",
+            "en": "Cut it in half"
+          },
+          {
+            "vi": "Thêm sô-cô-la",
+            "en": "Add chocolate"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Alex đề nghị hâm nóng bánh.",
+            "en": "Correct. Alex offers to warm the croissant."
+          },
+          {
+            "vi": "“Gói bánh mang đi” không phù hợp. Alex đề nghị hâm nóng bánh.",
+            "en": "“Pack it to go” does not fit. Alex offers to warm the croissant."
+          },
+          {
+            "vi": "“Cắt bánh làm đôi” không phù hợp. Alex đề nghị hâm nóng bánh.",
+            "en": "“Cut it in half” does not fit. Alex offers to warm the croissant."
+          },
+          {
+            "vi": "“Thêm sô-cô-la” không phù hợp. Alex đề nghị hâm nóng bánh.",
+            "en": "“Add chocolate” does not fit. Alex offers to warm the croissant."
+          }
+        ]
       },
-      "parts": [
-        "Good choice. I ",
-        " get a ",
-        " with my iced coffee."
-      ],
-      "answers": [
-        "might",
-        "cookie"
-      ],
-      "blankFeedback": [
-        "Might diễn tả dự định chưa chắc chắn.",
-        "Cookie là bánh quy."
-      ],
       "id": 14
     },
     {
+      "type": "fillBlank",
       "dialogueLineId": 9,
-      "speaker": "Emma",
-      "transcript": "Good choice. I might get a cookie with my iced coffee.",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/emma-05.mp3",
-      "type": "arrangeWords",
-      "localized": {
-        "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
-        },
-        "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
-        }
-      },
-      "words": [
-        "Good",
-        "choice.",
-        "I",
-        "might",
-        "get",
-        "a",
-        "cookie",
-        "with",
-        "my",
-        "iced",
-        "coffee."
-      ],
-      "answer": "Good choice. I might get a cookie with my iced coffee.",
-      "id": 15
-    },
-    {
-      "dialogueLineId": 10,
       "speaker": "Ben",
-      "transcript": "We can share our snacks if you would like to.",
+      "transcript": "Yes, please. I'd love it warm with my coffee.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-05.mp3",
-      "type": "fillBlank",
+      "parts": [
+        "Yes, please. I'd ",
+        " it warm with my ",
+        "."
+      ],
+      "answers": [
+        "love",
+        "coffee"
+      ],
+      "blankFeedback": [
+        "Điền “love” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “coffee” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
           "vi": "Điền từ còn thiếu",
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe và điền các từ còn thiếu.",
-          "en": "Listen and fill in the missing words."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Share là chia sẻ.",
-            "Snacks là các món ăn nhẹ."
+            "Điền “love” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “coffee” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
           ],
           "en": [
-            "Share means to enjoy together.",
-            "Snacks are small amounts of food."
+            "Use “love” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “coffee” in this blank. Listen again to identify the exact word the speaker uses."
           ]
         }
       },
+      "id": 15
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 10,
+      "speaker": "Alex",
+      "transcript": "We also have strawberry jam if you would like some.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-05.mp3",
       "parts": [
-        "We can ",
-        " our ",
-        " if you would like to."
+        "We also have ",
+        " ",
+        " if you would like some."
       ],
       "answers": [
-        "share",
-        "snacks"
+        "strawberry",
+        "jam"
       ],
       "blankFeedback": [
-        "Share là chia sẻ.",
-        "Snacks là các món ăn nhẹ."
+        "Điền “strawberry” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “jam” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
       ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “strawberry” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “jam” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “strawberry” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “jam” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
       "id": 16
     },
     {
-      "dialogueLineId": 10,
+      "type": "fillBlank",
+      "dialogueLineId": 11,
       "speaker": "Ben",
-      "transcript": "We can share our snacks if you would like to.",
+      "transcript": "Oh, good call. I'll take a little jam on the side.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-05.mp3",
-      "type": "arrangeWords",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-06.mp3",
+      "parts": [
+        "Oh, good call. I'll ",
+        " a little jam on the ",
+        "."
+      ],
+      "answers": [
+        "take",
+        "side"
+      ],
+      "blankFeedback": [
+        "Điền “take” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “side” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
       "localized": {
         "title": {
-          "vi": "Sắp xếp câu",
-          "en": "Arrange the sentence"
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Sắp xếp các từ để hoàn thành câu.",
-          "en": "Arrange the words to complete the sentence."
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “take” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “side” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “take” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “side” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
         }
       },
-      "words": [
-        "We",
-        "can",
-        "share",
-        "our",
-        "snacks",
-        "if",
-        "you",
-        "would",
-        "like",
-        "to."
-      ],
-      "answer": "We can share our snacks if you would like to.",
       "id": 17
     },
     {
-      "type": "dialogueCloze",
+      "type": "multipleChoice",
+      "dialogueLineId": 11,
+      "speaker": "Ben",
+      "transcript": "Oh, good call. I'll take a little jam on the side.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-06.mp3",
+      "question": "Ben chọn thêm món gì?",
+      "options": [
+        "Bơ",
+        "Mứt dâu để riêng",
+        "Một chiếc bánh quy",
+        "Sữa yến mạch"
+      ],
+      "answer": "Mứt dâu để riêng",
+      "optionFeedback": [
+        "“Bơ” không phù hợp. Ben chọn một ít mứt để riêng.",
+        "Đúng. Ben chọn một ít mứt để riêng.",
+        "“Một chiếc bánh quy” không phù hợp. Ben chọn một ít mứt để riêng.",
+        "“Sữa yến mạch” không phù hợp. Ben chọn một ít mứt để riêng."
+      ],
       "localized": {
         "title": {
-          "vi": "Ôn lại hội thoại",
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben chọn thêm món gì?",
+          "en": "What does Ben choose as an extra?"
+        },
+        "options": [
+          {
+            "vi": "Bơ",
+            "en": "Butter"
+          },
+          {
+            "vi": "Mứt dâu để riêng",
+            "en": "Strawberry jam on the side"
+          },
+          {
+            "vi": "Một chiếc bánh quy",
+            "en": "A cookie"
+          },
+          {
+            "vi": "Sữa yến mạch",
+            "en": "Oat milk"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Bơ” không phù hợp. Ben chọn một ít mứt để riêng.",
+            "en": "“Butter” does not fit. Ben chooses a little jam on the side."
+          },
+          {
+            "vi": "Đúng. Ben chọn một ít mứt để riêng.",
+            "en": "Correct. Ben chooses a little jam on the side."
+          },
+          {
+            "vi": "“Một chiếc bánh quy” không phù hợp. Ben chọn một ít mứt để riêng.",
+            "en": "“A cookie” does not fit. Ben chooses a little jam on the side."
+          },
+          {
+            "vi": "“Sữa yến mạch” không phù hợp. Ben chọn một ít mứt để riêng.",
+            "en": "“Oat milk” does not fit. Ben chooses a little jam on the side."
+          }
+        ]
+      },
+      "id": 18
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 12,
+      "speaker": "Alex",
+      "transcript": "Sure. Are you eating here or taking it to go?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/alex-06.mp3",
+      "parts": [
+        "Sure. Are you ",
+        " here or ",
+        " it to go?"
+      ],
+      "answers": [
+        "eating",
+        "taking"
+      ],
+      "blankFeedback": [
+        "Điền “eating” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+        "Điền “taking” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền hai từ còn thiếu.",
+          "en": "Listen and fill in the two missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "Điền “eating” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng.",
+            "Điền “taking” vào ô này. Nghe lại câu để xác định đúng từ người nói dùng."
+          ],
+          "en": [
+            "Use “eating” in this blank. Listen again to identify the exact word the speaker uses.",
+            "Use “taking” in this blank. Listen again to identify the exact word the speaker uses."
+          ]
+        }
+      },
+      "id": 19
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 13,
+      "speaker": "Ben",
+      "transcript": "I'll eat here because I've already found a table.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/choosing-a-snack/audio/ben-07.mp3",
+      "question": "Ben định dùng bánh ở đâu?",
+      "options": [
+        "Trên đường về",
+        "Ở nhà",
+        "Tại quán",
+        "Trong xe"
+      ],
+      "answer": "Tại quán",
+      "optionFeedback": [
+        "“Trên đường về” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn.",
+        "“Ở nhà” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn.",
+        "Đúng. Ben nói anh ăn tại quán vì đã có bàn.",
+        "“Trong xe” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Ben định dùng bánh ở đâu?",
+          "en": "Where does Ben plan to eat?"
+        },
+        "options": [
+          {
+            "vi": "Trên đường về",
+            "en": "On the way home"
+          },
+          {
+            "vi": "Ở nhà",
+            "en": "At home"
+          },
+          {
+            "vi": "Tại quán",
+            "en": "At the café"
+          },
+          {
+            "vi": "Trong xe",
+            "en": "In the car"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Trên đường về” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn.",
+            "en": "“On the way home” does not fit. Ben says he will eat at the café because he has found a table."
+          },
+          {
+            "vi": "“Ở nhà” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn.",
+            "en": "“At home” does not fit. Ben says he will eat at the café because he has found a table."
+          },
+          {
+            "vi": "Đúng. Ben nói anh ăn tại quán vì đã có bàn.",
+            "en": "Correct. Ben says he will eat at the café because he has found a table."
+          },
+          {
+            "vi": "“Trong xe” không phù hợp. Ben nói anh ăn tại quán vì đã có bàn.",
+            "en": "“In the car” does not fit. Ben says he will eat at the café because he has found a table."
+          }
+        ]
+      },
+      "id": 20
+    },
+    {
+      "type": "dialogueCloze",
+      "distractors": [
+        "salad",
+        "tea"
+      ],
+      "localized": {
+        "title": {
+          "vi": "Ôn tập hội thoại",
           "en": "Review the dialogue"
         },
         "instruction": {
-          "vi": "Điền từ còn thiếu để hoàn thành hội thoại.",
-          "en": "Fill in the missing words to complete the dialogue."
+          "vi": "Hoàn thành hội thoại; có từ không cần dùng.",
+          "en": "Complete the dialogue; some words are not needed."
         }
       },
       "lines": [
@@ -940,147 +1311,195 @@
           "dialogueLineId": 1,
           "speaker": "Ben",
           "parts": [
-            "I'm a little ",
+            "Hi! I'm ",
             {
               "id": "1",
-              "blank": "hungry"
+              "blank": "choosing"
             },
-            ". Shall we order a snack to share?"
+            " between the croissant and banana bread."
           ]
         },
         {
           "dialogueLineId": 2,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "Sure. What ",
+            "The almond croissants are ",
             {
               "id": "2",
-              "blank": "would"
+              "blank": "fresh"
             },
-            " you like to eat with your coffee?"
+            " from the oven this morning."
           ]
         },
         {
           "dialogueLineId": 3,
           "speaker": "Ben",
           "parts": [
-            "I would like ",
+            "Oh, nice. Which one is ",
             {
               "id": "3",
-              "blank": "something"
+              "blank": "less"
             },
-            " small because I am not very hungry."
+            " sweet?"
           ]
         },
         {
           "dialogueLineId": 4,
-          "speaker": "Emma",
+          "speaker": "Alex",
           "parts": [
-            "They ",
-            {
-              "id": "4",
-              "blank": "have"
-            },
-            " muffins, cookies and sandwiches at the counter today."
+            "The croissant is less sweet, but it's still buttery and rich."
           ]
         },
         {
           "dialogueLineId": 5,
-          "speaker": "Emma",
+          "speaker": "Ben",
           "parts": [
-            "The chocolate muffin ",
+            "Actually, does the ",
             {
-              "id": "5",
-              "blank": "looks"
+              "id": "4",
+              "blank": "banana"
             },
-            " good, and it is not too large."
+            " bread have walnuts in it?"
           ]
         },
         {
           "dialogueLineId": 6,
-          "speaker": "Ben",
+          "speaker": "Alex",
           "parts": [
-            "Does the chocolate muffin taste very sweet or fairly mild?"
+            "Yes, it does. We've added walnuts for a little crunch."
           ]
         },
         {
           "dialogueLineId": 7,
-          "speaker": "Emma",
+          "speaker": "Ben",
           "parts": [
-            "It is soft and only a little sweet, not too sugary."
+            "That sounds lovely, but I'll go with the croissant today."
           ]
         },
         {
           "dialogueLineId": 8,
-          "speaker": "Ben",
+          "speaker": "Alex",
           "parts": [
-            "That sounds perfect. I'll choose the chocolate muffin, thank you."
+            "Good choice! Would you ",
+            {
+              "id": "5",
+              "blank": "like"
+            },
+            " me to warm it up?"
           ]
         },
         {
           "dialogueLineId": 9,
-          "speaker": "Emma",
+          "speaker": "Ben",
           "parts": [
-            "Good choice. I might get a cookie with my iced coffee."
+            "Yes, please. I'd love it warm with my coffee."
           ]
         },
         {
           "dialogueLineId": 10,
+          "speaker": "Alex",
+          "parts": [
+            "We also have strawberry jam if you would like some."
+          ]
+        },
+        {
+          "dialogueLineId": 11,
           "speaker": "Ben",
           "parts": [
-            "We can share our snacks if you would like to."
+            "Oh, good call. I'll ",
+            {
+              "id": "6",
+              "blank": "take"
+            },
+            " a little jam on the side."
+          ]
+        },
+        {
+          "dialogueLineId": 12,
+          "speaker": "Alex",
+          "parts": [
+            "Sure. Are you eating here or taking it to go?"
+          ]
+        },
+        {
+          "dialogueLineId": 13,
+          "speaker": "Ben",
+          "parts": [
+            "I'll eat here because I've already found a table."
+          ]
+        },
+        {
+          "dialogueLineId": 14,
+          "speaker": "Alex",
+          "parts": [
+            "Sounds good. I'll bring it over when it's ready."
           ]
         }
       ],
-      "distractors": [
-        "bread"
-      ],
-      "id": 18
+      "id": 21
     }
   ],
   "grammarNotes": [
     {
-      "title": "Would like: Hỏi mong muốn",
-      "explanation": "Dùng would like để hỏi mong muốn lịch sự.",
-      "example": "Sure. What would you like to eat with your coffee?",
+      "category": "grammar",
+      "title": "less sweet",
+      "explanation": "Dùng `less + tính từ` để so sánh mức độ thấp hơn giữa hai thứ. Trong câu hỏi này, __less sweet__ hỏi món bánh nào có vị ít ngọt hơn.",
+      "example": "Oh, nice. Which one is less sweet?",
+      "extraExample": "This tea is less sweet than that one.",
       "localized": {
         "title": {
-          "vi": "Would like: Hỏi mong muốn",
-          "en": "Would like: Polite preferences"
+          "vi": "less sweet",
+          "en": "less sweet"
         },
         "explanation": {
-          "vi": "Dùng would like để hỏi mong muốn lịch sự.",
-          "en": "Use would like to ask politely about a preference."
+          "vi": "Dùng `less + tính từ` để so sánh mức độ thấp hơn giữa hai thứ. Trong câu hỏi này, __less sweet__ hỏi món bánh nào có vị ít ngọt hơn.",
+          "en": "Use `less + adjective` to compare a lower degree between two things. Here, __less sweet__ asks which pastry has a less sugary taste."
+        },
+        "extraExample": {
+          "vi": "Trà này ít ngọt hơn ly kia.",
+          "en": "This tea is less sweet than that one."
         }
       }
     },
     {
-      "title": "Because: Nêu lý do",
-      "explanation": "Dùng because để giới thiệu lý do.",
-      "example": "I would like something small because I am not very hungry.",
+      "category": "contraction",
+      "title": "I'll go with",
+      "explanation": "`I’ll` là dạng rút gọn của __I will__ trong giao tiếp. Dùng `I’ll go with` khi bạn quyết định chọn một trong những lựa chọn đang có.",
+      "example": "That sounds lovely, but I'll go with the croissant today.",
+      "extraExample": "I'll go with the soup for lunch.",
       "localized": {
         "title": {
-          "vi": "Because: Nêu lý do",
-          "en": "Because: Giving a reason"
+          "vi": "I'll go with",
+          "en": "I'll go with"
         },
         "explanation": {
-          "vi": "Dùng because để giới thiệu lý do.",
-          "en": "Use because to introduce a reason."
+          "vi": "`I’ll` là dạng rút gọn của __I will__ trong giao tiếp. Dùng `I’ll go with` khi bạn quyết định chọn một trong những lựa chọn đang có.",
+          "en": "`I’ll` is the contraction of __I will__ in conversation. Use `I’ll go with` when deciding between the available choices."
+        },
+        "extraExample": {
+          "vi": "Mình sẽ chọn súp cho bữa trưa.",
+          "en": "I'll go with the soup for lunch."
         }
       }
     },
     {
-      "title": "Might: Khả năng",
-      "explanation": "Dùng might để nói điều có thể xảy ra nhưng chưa chắc chắn.",
-      "example": "Good choice. I might get a cookie with my iced coffee.",
+      "category": "vocab-tip",
+      "title": "on the side",
+      "explanation": "`On the side` nghĩa là món ăn kèm được để riêng thay vì trộn vào món chính. Cách nói này hữu ích khi gọi __sốt hoặc mứt__ tại quán.",
+      "example": "Oh, good call. I'll take a little jam on the side.",
+      "extraExample": "Could I have the sauce on the side?",
       "localized": {
         "title": {
-          "vi": "Might: Khả năng",
-          "en": "Might: Possibility"
+          "vi": "on the side",
+          "en": "on the side"
         },
         "explanation": {
-          "vi": "Dùng might để nói điều có thể xảy ra nhưng chưa chắc chắn.",
-          "en": "Use might for an uncertain possibility."
+          "vi": "`On the side` nghĩa là món ăn kèm được để riêng thay vì trộn vào món chính. Cách nói này hữu ích khi gọi __sốt hoặc mứt__ tại quán.",
+          "en": "`On the side` means an accompaniment is served separately from the main item. This phrase is useful when ordering __sauce or jam__ at a café."
+        },
+        "extraExample": {
+          "vi": "Tôi có thể xin để nước sốt riêng không?",
+          "en": "Could I have the sauce on the side?"
         }
       }
     }
