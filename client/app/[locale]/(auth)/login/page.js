@@ -13,6 +13,7 @@ import {
 	getSafeAuthReturnPath,
 	saveGoogleOAuthReturnPath,
 } from "@/app/_lib/authReturnPath.mjs";
+import { localizedValidityProps } from "@/app/_lib/fieldValidity.mjs";
 
 function LoginPage() {
 	const t = useTranslations("Auth");
@@ -46,6 +47,7 @@ function LoginPage() {
 	const [error, setError] = useState("");
 
 	const router = useRouter();
+	const validityProps = localizedValidityProps(t, locale);
 
 	// load Google Sign-In system
 	useEffect(() => {
@@ -205,6 +207,7 @@ function LoginPage() {
 							value={email}
 							onChange={(e) => setEmail(e.target.value)}
 							placeholder={t("emailPlaceholder")}
+							{...validityProps}
 							className="w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3.5 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10"
 							required
 						/>
@@ -225,6 +228,7 @@ function LoginPage() {
 								value={password}
 								onChange={(e) => setPassword(e.target.value)}
 								placeholder="••••••••"
+								{...validityProps}
 								className="w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3.5 pr-12 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10"
 								required
 							/>

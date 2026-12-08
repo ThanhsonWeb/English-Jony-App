@@ -103,6 +103,16 @@ for (const locale of ["vi", "en"]) {
 			json: async () => ({ status: "fail", code: "signupUnavailable", message: "private details" }) }));
 		assert.deepEqual(await submitCredential("signup", {}, t, attempt), { error: t("signupUnavailable") });
 	});
+	test(`${locale}: server email errors match regardless of letter case`, () => {
+		assert.equal(getAuthErrorMessage({ message: "Please provide a valid email." }, t, "signupFailed"), t("validEmail"));
+	});
+	for (const kind of ["login", "signup"]) test(`${locale}: ${kind} rate limit shows a wait message`, async context => {
+		const attempt = setup().controller.begin();
+		context.mock.method(globalThis, "fetch", async () => ({ ok: false, status: 429,
+			json: async () => { throw new Error("plain-text body"); } }));
+		assert.deepEqual(await submitCredential(kind, {}, t, attempt), { error: t("tooManyAttempts") });
+		assert.ok(t("tooManyAttempts"));
+	});
 	for (const kind of ["login", "signup"]) test(`${locale}: ${kind} uses the isolated route, signal and response identity`, async context => {
 		const attempt = setup().controller.begin();
 		context.mock.method(globalThis, "fetch", async (url, options) => {
