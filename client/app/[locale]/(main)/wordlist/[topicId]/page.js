@@ -22,7 +22,7 @@ import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 import Loading from "@/app/_components/loading";
 import { useTranslations } from "next-intl";
-import { getWordStatus, isReviewDue as reviewDue } from "@/app/_lib/vocabulary.mjs";
+import { getWordStatus, isReviewDue as reviewDue, matchesWordStatus } from "@/app/_lib/vocabulary.mjs";
 import { mutateVocabulary } from "@/app/_lib/vocabularyMutation.mjs";
 import { useVocabularyResource } from "@/app/_lib/useStudyResources";
 import { useCachedResource } from "@/app/_lib/useCachedResource";
@@ -92,9 +92,7 @@ export default function WordPage() {
 				.toLowerCase()
 				.includes(search.toLowerCase());
 
-			const matchesStatus =
-				status === "all" ||
-				getWordStatus(word, now) === status;
+			const matchesStatus = matchesWordStatus(word, status, now);
 
 			return matchesSearch && matchesStatus;
 		})
@@ -120,7 +118,8 @@ export default function WordPage() {
 	const currentWords = filteredWords.slice(indexOfFirstWord, indexOfLastWord);
 	const newWordCount = words.filter((word) => getWordStatus(word, now) === "new").length;
 	const reviewWordCount = words.filter(isReviewDue).length;
-	const learningWordCount = words.length - newWordCount - reviewWordCount;
+	// New words are also due, so "learning" is every word not due yet.
+	const learningWordCount = words.length - reviewWordCount;
 
 	function handleViewModeChange(mode) {
 		setViewMode(mode);

@@ -397,7 +397,7 @@ for (const mode of ["flashcard", "quiz", "writing"]) test(`${mode}: API-created 
 	let saved = (await createWord({ reviewCount: 99, nextReview: "1990-01-01" })).body.data.newVocab;
 	const now = new Date(Date.now() + 1000);
 	assert.equal(getWordStatus(saved, now), "new");
-	assert.equal(selectReviewWords([saved], { dueOnly: true, now }).length, 0);
+	assert.equal(selectReviewWords([saved], { dueOnly: true, now }).length, 1); // new words are always due
 	const correct = mode === "flashcard" ? { mode, rating: "hard" } : { mode, answer: mode === "quiz" ? "nước" : "water" };
 	const incorrect = mode === "flashcard" ? { mode, rating: "again" } : { mode, answer: "wrong" };
 	const first = await reviewVocabulary(owner._id, saved._id, correct, { now });

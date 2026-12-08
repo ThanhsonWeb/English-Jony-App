@@ -57,9 +57,10 @@ test("forgotten words keep review history, become Due exactly at retry time, and
 	const vocabulary = [...words, forgotten];
 	const counts = Object.fromEntries(["new", "learning", "review", "mastered"].map(status => [status, vocabulary.filter(word => getWordStatus(word, now) === status).length]));
 	assert.deepEqual(counts, { new: 1, learning: 1, review: 2, mastered: 1 });
-	assert.deepEqual(selectReviewWords(vocabulary, { global: true, dueOnly: true, now }).map(word => word._id), ["due", "forgotten"]);
+	// New words are due too, after words that were already reviewed.
+	assert.deepEqual(selectReviewWords(vocabulary, { global: true, dueOnly: true, now }).map(word => word._id), ["due", "forgotten", "new"]);
 	assert.deepEqual(selectReviewWords(vocabulary, { global: true, now }).map(word => word._id), ["due", "forgotten", "learning", "new"]);
-	assert.deepEqual(selectReviewWords(vocabulary, { dueOnly: true, now }).map(word => word._id), ["due", "forgotten"]);
+	assert.deepEqual(selectReviewWords(vocabulary, { dueOnly: true, now }).map(word => word._id), ["due", "forgotten", "new"]);
 });
 
 test("legacy Again retry schedules remain reviewable without a database migration", () => {
@@ -73,7 +74,7 @@ test("legacy Again retry schedules remain reviewable without a database migratio
 	assert.equal(selectReviewWords([legacy], { global: true, dueOnly: true, now }).length, 1);
 });
 
-test("genuinely new words stay New, even long after their default schedule; malformed history is not Due", () => {
+test("never-reviewed words stay New and are always Due; malformed history of reviewed words is not Due", () => {
 	const fresh = {
 		english: "fresh", vietnamese: "moi", reviewCount: 0, learningLevel: 0, status: false,
 		createdAt: "2026-09-19T10:00:00Z", nextReview: "2026-09-19T10:00:00.005Z",
@@ -82,8 +83,8 @@ test("genuinely new words stay New, even long after their default schedule; malf
 		{ ...fresh, createdAt: "invalid" }, { ...fresh, lastReviewedAt: "invalid", nextReview: now.toISOString() },
 		{ ...fresh, lastReviewedAt: null, nextReview: now.toISOString() }]) {
 		assert.equal(getWordStatus(candidate, now), "new");
-		assert.equal(isReviewDue(candidate, now), false);
-		assert.equal(selectReviewWords([candidate], { global: true, dueOnly: true, now }).length, 0);
+		assert.equal(isReviewDue(candidate, now), true);
+		assert.equal(selectReviewWords([candidate], { global: true, dueOnly: true, now }).length, 1);
 	}
 	assert.equal(isReviewDue({ ...fresh, lastReviewedAt: "2026-09-19", nextReview: "invalid" }, now), false);
 });
@@ -95,11 +96,11 @@ test("global queue spans topics, prioritizes due then learning and leaves input 
 	assert.equal(words[0]._id, "new");
 	assert.deepEqual(
 		selectReviewWords(words, { now }).map((word) => word._id),
-		["new", "due"],
+		["due", "new"],
 	);
 });
 
-test("due sessions use only due learned words; review-all keeps the full 85-word queue", () => {
+test("due sessions use due learned words then new words; review-all keeps the full 85-word queue", () => {
 	const due = Array.from({ length: 37 }, (_, index) => ({
 		_id: `due-${index}`,
 		english: `due ${index}`,
@@ -112,7 +113,7 @@ test("due sessions use only due learned words; review-all keeps the full 85-word
 		english: `later ${index}`,
 		vietnamese: `sau ${index}`,
 		reviewCount: 1,
-		nextReview: "2026-09-20T13:00:00Z",
+		nextReview: "2026-09-21T13:00:00Z", // tomorrow in Vietnam
 	}));
 	const newWord = {
 		_id: "new-word", english: "new word", vietnamese: "tu moi",
@@ -122,11 +123,36 @@ test("due sessions use only due learned words; review-all keeps the full 85-word
 	for (const mode of ["flashcard", "quiz", "write"]) {
 		const dueSession = selectReviewWords(vocabulary, { global: true, dueOnly: true, now });
 		const allSession = selectReviewWords(vocabulary, { global: true, now });
-		assert.equal(dueSession.length, 37, `${mode} due progress is 1 / 37`);
-		assert.ok(dueSession.every((word) => word._id.startsWith("due-")));
+		assert.equal(dueSession.length, 38, `${mode} due progress is 1 / 38`);
+		assert.ok(dueSession.slice(0, 37).every((word) => word._id.startsWith("due-")));
+		assert.equal(dueSession[37]._id, "new-word");
 		assert.equal(allSession.length, 85, `${mode} review-all progress is 1 / 85`);
 		assert.equal(allSession[0]._id, "due-0");
 	}
-	assert.equal(selectReviewWords(vocabulary, { dueOnly: true, now }).length, 37);
+	assert.equal(selectReviewWords(vocabulary, { dueOnly: true, now }).length, 38);
 	assert.equal(selectReviewWords(vocabulary, { now }).length, 38);
+});
+
+test("reviewed words are due for the whole Vietnam day they are scheduled for", () => {
+	// now = 19:00 on 20 Sep in Vietnam (UTC+7).
+	const word = { english: "day", vietnamese: "ngay", reviewCount: 1, learningLevel: 2, lastReviewedAt: "2026-09-17T12:00:00Z" };
+	assert.equal(isReviewDue({ ...word, nextReview: "2026-09-20T16:59:59Z" }, now), true, "23:59 today");
+	assert.equal(isReviewDue({ ...word, nextReview: "2026-09-20T13:00:00Z" }, now), true, "later this evening");
+	assert.equal(isReviewDue({ ...word, nextReview: "2026-09-20T17:00:00Z" }, now), false, "00:00 tomorrow");
+	assert.equal(isReviewDue({ ...word, nextReview: "2026-09-20T17:00:00Z" }, new Date("2026-09-20T17:00:00Z")), true, "from midnight");
+	assert.equal(getWordStatus({ ...word, nextReview: "2026-09-20T13:00:00Z" }, now), "review");
+});
+
+test("a just-forgotten word still waits its exact hour, even on the same day", () => {
+	const forgotten = { english: "hour", vietnamese: "gio", reviewCount: 0, learningLevel: 0,
+		lastReviewedAt: "2026-09-20T11:30:00Z", nextReview: "2026-09-20T12:30:00Z" };
+	assert.equal(isReviewDue(forgotten, now), false);
+	assert.equal(isReviewDue(forgotten, new Date("2026-09-20T12:30:00Z")), true);
+});
+
+test("the Due filter matches every due word, New stays exclusive", async () => {
+	const { matchesWordStatus } = await import("../../../app/_lib/vocabulary.mjs");
+	assert.deepEqual(words.filter(word => matchesWordStatus(word, "review", now)).map(word => word._id), ["new", "due"]);
+	assert.deepEqual(words.filter(word => matchesWordStatus(word, "new", now)).map(word => word._id), ["new"]);
+	assert.equal(words.filter(word => matchesWordStatus(word, "all", now)).length, words.length);
 });

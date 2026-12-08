@@ -9,6 +9,7 @@ import {
 	ArrowRight,
 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
+import { isReviewDue } from "@/app/_lib/vocabulary.mjs";
 
 function Topic({ topic, onDelete, onFix, words }) {
 	const t = useTranslations("Wordlist");
@@ -36,10 +37,7 @@ function Topic({ topic, onDelete, onFix, words }) {
 	};
 
 	// words due for review inside this topic
-	const wordsToReview =
-		words?.filter(
-			(word) => word.nextReview && new Date(word.nextReview) <= new Date(),
-		) || [];
+	const wordsToReview = words?.filter((word) => isReviewDue(word)) || [];
 
 	const handleEditSubmit = async (e) => {
 		e.preventDefault();
