@@ -25,6 +25,7 @@ import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import {
 	getWordStatus,
+	matchesWordStatus,
 	selectReviewWords,
 	speakWord,
 } from "@/app/_lib/vocabulary.mjs";
@@ -175,7 +176,7 @@ export default function WordlistPage() {
 			status,
 			status === "all"
 				? words.length
-				: words.filter((word) => getWordStatus(word, now) === status).length,
+				: words.filter((word) => matchesWordStatus(word, status, now)).length,
 		]),
 	);
 	const totalWords = counts.all;
@@ -205,7 +206,7 @@ export default function WordlistPage() {
 	const query = search.trim().toLocaleLowerCase();
 	const filtered = words.filter(
 		(word) =>
-		(activeFilter === "all" || getWordStatus(word, now) === activeFilter) && (selectedSource === "all" || sourceKey(word) === selectedSource) &&
+		matchesWordStatus(word, activeFilter, now) && (selectedSource === "all" || sourceKey(word) === selectedSource) &&
 			[word.english, word.vietnamese, word.example, word.pronunciation].some(
 				(value) => value?.toLocaleLowerCase().includes(query),
 			),

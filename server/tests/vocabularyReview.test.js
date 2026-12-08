@@ -10,7 +10,7 @@ const Vocab = require("../models/vocabModel");
 const XPEvent = require("../models/xpEventModel");
 const StudyActivity = require("../models/studyActivityModel");
 const VocabularyReviewEvent = require("../models/vocabularyReviewEventModel");
-const { reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview } = require("../services/vocabularyReview");
+const { reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview, isVocabularyDue } = require("../services/vocabularyReview");
 const awardXp = require("../services/awardXp");
 const NOW = new Date("2026-09-19T10:00:00Z");
 let db, server, url, user, word, token;
@@ -62,12 +62,12 @@ const flashcard = { mode: "flashcard", rating: "hard" };
 test("all review modes use the same schedule for correct and incorrect outcomes", () => {
 	const cases = [
 		[{ mode: "flashcard", rating: "again" }, false, 0, 0, "2026-09-19T11:00:00.000Z"],
-		[{ mode: "flashcard", rating: "hard" }, true, 1, 3, "2026-09-26T10:00:00.000Z"],
-		[{ mode: "flashcard", rating: "medium" }, true, 2, 3, "2026-10-03T10:00:00.000Z"],
-		[{ mode: "flashcard", rating: "easy" }, true, 3, 3, "2026-10-19T10:00:00.000Z"],
-		[{ mode: "quiz", answer: "xin chao" }, true, 2, 3, "2026-10-03T10:00:00.000Z"],
+		[{ mode: "flashcard", rating: "hard" }, true, 1, 3, "2026-09-25T17:00:00.000Z"],
+		[{ mode: "flashcard", rating: "medium" }, true, 2, 3, "2026-10-02T17:00:00.000Z"],
+		[{ mode: "flashcard", rating: "easy" }, true, 3, 3, "2026-10-18T17:00:00.000Z"],
+		[{ mode: "quiz", answer: "xin chao" }, true, 2, 3, "2026-10-02T17:00:00.000Z"],
 		[{ mode: "quiz", answer: "wrong" }, false, 0, 0, "2026-09-19T11:00:00.000Z"],
-		[{ mode: "writing", answer: "hello" }, true, 2, 3, "2026-10-03T10:00:00.000Z"],
+		[{ mode: "writing", answer: "hello" }, true, 2, 3, "2026-10-02T17:00:00.000Z"],
 		[{ mode: "writing", answer: "wrong" }, false, 0, 0, "2026-09-19T11:00:00.000Z"],
 	];
 	for (const [input, correct, level, count, nextReview] of cases) {
@@ -88,7 +88,7 @@ test("correct writing/quiz award five, flashcard ratings award two; scheduling s
 	assert.deepEqual(result.xp, { awarded: 5, total: 5, reason: "awarded" });
 	assert.equal(result.updatedVocab.learningLevel, 2);
 	assert.equal(result.updatedVocab.reviewCount, 1);
-	assert.equal(result.updatedVocab.nextReview.toISOString(), "2026-09-22T10:00:00.000Z");
+	assert.equal(result.updatedVocab.nextReview.toISOString(), "2026-09-21T17:00:00.000Z"); // 00:00 on 22 Sep in Vietnam
 	assert.equal((await review(quiz, await makeWord("quiz"))).xp.awarded, 5);
 	for (const rating of ["hard", "medium", "easy"]) {
 		assert.equal((await review({ mode: "flashcard", rating }, await makeWord(rating))).xp.awarded, 2);
@@ -127,8 +127,8 @@ for (const [mode, correct, incorrect] of [
 		await Vocab.updateOne({ _id: word.id }, { createdAt, nextReview: createdAt });
 		let saved = await Vocab.findById(word.id).lean();
 		assert.equal(getWordStatus(saved, NOW), "new");
-		assert.equal(isReviewDue(saved, NOW), false);
-		assert.equal(selectReviewWords([saved], { global: true, dueOnly: true, now: NOW }).length, 0);
+		assert.equal(isReviewDue(saved, NOW), true); // never-reviewed words are always due
+		assert.equal(selectReviewWords([saved], { global: true, dueOnly: true, now: NOW }).length, 1);
 		assert.equal(selectReviewWords([saved], { global: true, now: NOW }).length, 1);
 		await review(correct);
 		saved = await Vocab.findById(word.id).lean();
@@ -161,8 +161,8 @@ for (const [mode, correct, incorrect] of [
 		assert.deepEqual(recovered.updatedVocab.lastReviewedAt, retryAt);
 		assert.equal(getWordStatus(recovered.updatedVocab, retryAt), "learning");
 		assert.equal(isReviewDue(recovered.updatedVocab, retryAt), false);
-		const days = mode === "flashcard" ? 1 : 3;
-		assert.equal(recovered.updatedVocab.nextReview.getTime(), retryAt.getTime() + days * 86400000);
+		// retryAt is 18:30 on 19 Sep in Vietnam; hard = 1 day, medium = 3 days, both at Vietnam midnight.
+		assert.equal(recovered.updatedVocab.nextReview.toISOString(), mode === "flashcard" ? "2026-09-19T17:00:00.000Z" : "2026-09-21T17:00:00.000Z");
 	});
 }
 
@@ -176,7 +176,7 @@ test("a first-ever incorrect answer records review history and becomes Due after
 	assert.equal(isReviewDue(saved, new Date(NOW.getTime() + 3600000)), true);
 });
 
-test("new words explicitly record no review history, even when their initial schedule is customized", async () => {
+test("new words explicitly record no review history and are due even when their initial schedule is customized", async () => {
 	const { getWordStatus, isReviewDue } = await import("../../client/app/_lib/vocabulary.mjs");
 	const fresh = await Vocab.create({
 		user: user.id, english: "fresh", vietnamese: "moi",
@@ -185,7 +185,8 @@ test("new words explicitly record no review history, even when their initial sch
 	const saved = await Vocab.findById(fresh.id).lean();
 	assert.equal(saved.lastReviewedAt, null);
 	assert.equal(getWordStatus(saved, NOW), "new");
-	assert.equal(isReviewDue(saved, NOW), false);
+	assert.equal(isReviewDue(saved, NOW), true);
+	assert.equal(isVocabularyDue(saved, NOW), true);
 });
 
 test("legacy database records retain retry detection without mistaking untouched words for Due", async () => {
@@ -204,7 +205,7 @@ test("legacy database records retain retry detection without mistaking untouched
 		const saved = (await response.json()).data.vocab;
 		assert.equal(saved.lastReviewedAt, undefined);
 		assert.equal(getWordStatus(saved, NOW), expected);
-		assert.equal(isReviewDue(saved, NOW), expected === "review");
+		assert.equal(isReviewDue(saved, NOW), true); // forgotten and never-reviewed legacy words are both due
 	}
 });
 test("practice reviews preserve progress and still qualify for study and daily-limited XP", async () => {
@@ -373,4 +374,38 @@ test("HTTP requires ownership and valid review input; generic GET/PATCH never ea
 	const response = await request(`/${word.id}/review`, "POST", { ...writing, amount: 999, earnedAt: "2020-01-01" });
 	assert.equal(response.status, 200);
 	assert.equal((await response.json()).data.xp.awarded, 5);
+});
+
+test("a correct answer before the due day keeps the schedule and streak; a wrong one still resets", async () => {
+	const first = await review(writing);
+	const scheduled = first.updatedVocab.nextReview.toISOString(); // 00:00 on 22 Sep in Vietnam
+	const early = new Date("2026-09-20T03:00:00Z");
+	const kept = await review({ mode: "flashcard", rating: "easy" }, word, early);
+	assert.equal(kept.correct, true);
+	assert.equal(kept.updatedVocab.nextReview.toISOString(), scheduled);
+	assert.equal(kept.updatedVocab.reviewCount, 1);
+	assert.equal(kept.updatedVocab.learningLevel, 2);
+	assert.deepEqual(kept.updatedVocab.lastReviewedAt, early);
+	const wrong = await review({ mode: "quiz", answer: "wrong" }, word, early);
+	assert.equal(wrong.updatedVocab.reviewCount, 0);
+	assert.equal(wrong.updatedVocab.learningLevel, 0);
+	assert.equal(wrong.updatedVocab.nextReview.toISOString(), "2026-09-20T04:00:00.000Z");
+});
+
+test("a correct answer on the due day advances the schedule, even before the scheduled hour", async () => {
+	await review(writing); // due 00:00 on 22 Sep in Vietnam
+	const sameDay = new Date("2026-09-21T17:30:00Z"); // 00:30 on 22 Sep in Vietnam
+	const result = await review(writing, word, sameDay);
+	assert.equal(result.updatedVocab.reviewCount, 2);
+	assert.equal(result.updatedVocab.nextReview.toISOString(), "2026-09-28T17:00:00.000Z"); // +7 days
+});
+
+test("due rules: new always, forgotten at the exact hour, others from Vietnam midnight", () => {
+	assert.equal(isVocabularyDue({ reviewCount: 0, lastReviewedAt: null, nextReview: new Date("2099-01-01") }, NOW), true);
+	const forgotten = { reviewCount: 0, learningLevel: 0, lastReviewedAt: NOW, nextReview: new Date(NOW.getTime() + 3600000) };
+	assert.equal(isVocabularyDue(forgotten, new Date(NOW.getTime() + 3599999)), false);
+	assert.equal(isVocabularyDue(forgotten, new Date(NOW.getTime() + 3600000)), true);
+	const learning = { reviewCount: 1, learningLevel: 2, lastReviewedAt: NOW, nextReview: new Date("2026-09-20T22:00:00Z") }; // 05:00 on 21 Sep
+	assert.equal(isVocabularyDue(learning, new Date("2026-09-20T16:59:59Z")), false); // 23:59 on 20 Sep
+	assert.equal(isVocabularyDue(learning, new Date("2026-09-20T17:00:00Z")), true); // 00:00 on 21 Sep
 });
