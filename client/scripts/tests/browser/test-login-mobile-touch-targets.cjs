@@ -49,6 +49,8 @@ async function run(browser, locale, theme, width) {
 		await page.goto(`${baseURL}${prefix}/login`, { waitUntil: "domcontentloaded", timeout: 90000 });
 		await page.waitForFunction(value => document.documentElement.dataset.theme === value, theme);
 		await page.getByRole("heading", { name: messages.login, exact: true }).waitFor();
+		// The page is visible before React runs; interact only once it responds.
+		await page.waitForFunction(() => document.documentElement.dataset.hydrated === "true");
 
 		const close = page.getByRole("link", { name: messages.close, exact: true });
 		const email = page.getByRole("textbox", { name: messages.email, exact: true });

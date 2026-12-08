@@ -137,6 +137,7 @@ function LoginPage() {
 		<div className="relative min-h-[calc(100vh-80px)] flex items-center justify-center bg-slate-950 px-4 overflow-hidden">
 			<AuthOverlay>
 				<form
+					method="post" // A submit before hydration must not put the password in the URL.
 					onSubmit={handleSubmit}
 					className="relative z-10 flex w-full max-w-md flex-col rounded-3xl border border-slate-800/80 bg-slate-900/80 p-6 text-slate-100 shadow-2xl backdrop-blur-xl sm:p-8"
 				>

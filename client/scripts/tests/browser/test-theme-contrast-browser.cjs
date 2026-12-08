@@ -6,6 +6,9 @@ const AxeBuilder = require("@axe-core/playwright").default;
 
 const baseURL = process.env.STUDYJONY_TEST_URL || "http://localhost:3000";
 const themes = ["light", "dark"];
+// The page is visible before React runs; interact only once it responds.
+const waitUntilInteractive = page =>
+	page.waitForFunction(() => document.documentElement.dataset.hydrated === "true");
 const pages = [
 	{ name: "Homepage", path: "/en" },
 	{ name: "Dialogue overview", path: "/en/dialogue" },
@@ -112,6 +115,7 @@ async function checkSubtitleWordStates(browser, theme, failures) {
 		);
 		await page.goto(`${baseURL.replace(/\/$/, "")}/en/dialogue/naruto-season-1/the-lonely-boy`, { waitUntil: "domcontentloaded" });
 		await page.getByRole("heading", { level: 1 }).waitFor();
+		await waitUntilInteractive(page);
 		await assertThemeApplied(page, theme);
 		await page.getByRole("button", { name: "Transcript" }).click();
 		await page.getByRole("button").filter({ has: page.locator("p.mt-1") }).first().click();
@@ -188,6 +192,7 @@ async function run() {
 					);
 					await page.goto(`${baseURL.replace(/\/$/, "")}${pageCase.path}`, { waitUntil: "domcontentloaded" });
 					await page.getByRole("heading", { level: 1 }).waitFor();
+					await waitUntilInteractive(page);
 					if (pageCase.prepare) await pageCase.prepare(page);
 
 					const computedTheme = await assertThemeApplied(page, theme);
