@@ -59,15 +59,17 @@ export function buildDialoguePrompt(lessonConfig) {
 		previousDialogue,
 		teachesContractions = [],
 		a1ContentRulesVersion = 4,
+		a2ContentRulesVersion = 3,
 	} = lessonConfig;
 
 	const normalizedLevel = normalizeLevel(level);
 	const isA1V5 = normalizedLevel === "a1" && Number(a1ContentRulesVersion) >= 5;
+	const isA2V3 = normalizedLevel === "a2" && Number(a2ContentRulesVersion) === 3;
 	const selectedLevelRules = normalizedLevel === "a2" ? ["Write 12-16 lines, aiming for 14-16 when the situation supports it. Mix natural 5-8 word replies with 9-14 word clauses using because, so, when, but or if. Average 8-11 words per line; hard maximum 15. Never pad lines with filler. Use natural spoken contractions such as I'll, I'm, don't, didn't, we've, that's and can't when context allows; avoid repeating names and use them at most once or twice per dialogue. Include context-appropriate everyday reactions, such as Actually or Sounds good, and develop a small meaningful turn in the situation rather than a mechanical question-and-answer exchange.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
 	const fillBlankRange =
 		normalizedLevel === "a1"
 			? isA1V5 ? structureRules.a1V5FillBlankRange : structureRules.a1V3FillBlankRange
-			: normalizedLevel === "a2" ? structureRules.a2V2FillBlankRange : structureRules.fillBlankRange;
+			: normalizedLevel === "a2" ? isA2V3 ? structureRules.a2V3FillBlankRange : structureRules.a2V2FillBlankRange : structureRules.fillBlankRange;
 	const a1FillBlankRules =
 		normalizedLevel === "a1"
 			? isA1V5 ? `
@@ -100,10 +102,12 @@ BAD:
 "____ the bread for this week."
 Answer: ["We need to buy"]
 `
-			: normalizedLevel === "a2" ? `A2 Fill Blank: use 2-3 blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names or distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")} (including plural forms). Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.` : "";
+			: normalizedLevel === "a2" ? `A2 Fill Blank: use ${isA2V3 ? "3-4" : "2-3"} blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names or distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")}${isA2V3 ? ", pizza" : ""} (including plural forms). Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.${isA2V3 ? " Do not blank apostrophe-containing words. Allow at most one adjacent pair and never three adjacent blanks. At most one answer may be a, an, the, I, you, is, or to. Prefer main verbs, -ed endings, auxiliaries, modals, meaningful adjectives/adverbs and prepositions. Aim for 3 blanks in 8-10-word lines and 4 in longer lines; progress from 3 early to 4 later where natural. Set instruction and localized.instruction.vi to Nghe và điền các từ còn thiếu." : ""}` : "";
 	const a1MultipleChoiceRules =
 		normalizedLevel === "a1"
-			? `
+			? isA1V5 ? `
+A1 v5 Multiple Choice: exactly 5 questions: 2 detail comprehension, 1 communication intent, 1 contextual grammar and 1 natural English response. Assign quizType as comprehension, intent, grammar or response. Mark the grammar question showGrammarBeforeQuestion: true and link it to a matching grammarNotes example. Assign mcCategory comprehension, grammar, or usage; use mcTarget for grammar and usage.
+` : `
 A1 Multiple Choice balance:
 
 - Add an "mcCategory" to every Multiple Choice task: "comprehension", "grammar", or "usage".
@@ -130,7 +134,7 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 	const a1MetadataFields =
 		normalizedLevel === "a1"
 			? `\n\t\t"a1ContentRulesVersion": ${isA1V5 ? 5 : 4},\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
-			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": 2,` : "";
+			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": ${Number(a2ContentRulesVersion)},` : "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
 
@@ -201,7 +205,8 @@ LOCALIZATION (REQUIRED FOR EVERY NEW DRAFT)
 - metadata.localized.title.vi must equal metadata.title exactly; metadata.localized.description.vi must equal metadata.situation exactly.
 - Translate course and dialogue titles/descriptions naturally into English. Do not leave a locale empty.
 - Every task needs localized.title and localized.instruction with vi and en strings. If a task also has a plain title or instruction, its localized vi text must match exactly.
-- Every Multiple Choice task also needs localized.question and localized.options. Keep question and options as Vietnamese strings for answer checking; localized.question.vi and each localized.options[i].vi must match them exactly. English options must keep the same order and meaning. Do not translate the English dialogue sentence or answer key.
+- Every Multiple Choice task also needs localized.question and localized.options. Keep question in Vietnamese matching localized.question.vi. For A2 v2, set optionSourceLocale to "en" and use English options as the answer key, identical to localized.options[i].en. For comprehension and intent, translate each corresponding option into Vietnamese in localized.options[i].vi; for response and grammar, keep English in both locales. Preserve option order and meaning. For older exercises without optionSourceLocale, options must match localized.options.vi.
+- For response questions, make every distractor a natural complete English sentence in the same situation and setting, but inappropriate for the particular conversational purpose. Never use unrelated topics as distractors.
 - Every Multiple Choice task must include optionFeedback with one short Vietnamese sentence per option, in the same order. Explain why the correct option fits or why each incorrect option is unsupported by the dialogue.
 - Include localized.optionFeedback as an array of { "vi", "en" } pairs matching the options order. Each localized.optionFeedback[i].vi must exactly match optionFeedback[i], and its English sentence must preserve the same explanation.
 - If a task has an explanation, completionMessage, or resultMessage, localize it too. Localize grammar note titles and explanations; their vi text must match the plain fields exactly.
@@ -289,9 +294,9 @@ Dialogue = what the learner hears and understands.
 EXERCISE RULES
 ==================================================
 
-${normalizedLevel === "a2" ? `- Create 16-24 total tasks, aiming for 20-24 when the dialogue supports meaningful practice, including at least 5 fillBlank, at least 7 multipleChoice and one final dialogueCloze. Pair complementary fillBlank and multipleChoice tasks on rich lines. No fixed ratios or repetitive filler. Include at least 2 grammarNotes; each example must match the transcripts of at least two practice tasks.
+${normalizedLevel === "a2" ? `- Create 21-24 total tasks including at least 5 fillBlank, 9-10 multipleChoice and one final dialogueCloze. Include 3 paraphrased comprehension, 2-3 communication intent, 2 contextual grammar and 2 natural English response questions. Assign quizType as comprehension, intent, grammar or response. Mark both grammar questions showGrammarBeforeQuestion: true and link each to a matching grammarNotes example. Include at least 2 grammarNotes; each example must match the transcripts of at least two practice tasks.
 - Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
-- Give every exercise a distinct learning purpose; avoid unnecessary repetition and fixed exercise-type quotas. Make multiple choice distinguish tense, prepositions, or structures in context.
+- Give every exercise a distinct learning purpose and avoid unnecessary repetition. Make multiple choice distinguish tense, prepositions, or structures in context.
 - Use only fillBlank, multipleChoice and the final dialogueCloze; arrangeWords = 0. A rich dialogue line may have consecutive fillBlank and multipleChoice tasks. Short reactions may have no tasks.
 - Give each dialogue line a practicePriority of "simple", "important", or "veryImportant"; this does not impose a task count.
 - Choose useful listening targets without requiring a Fill Blank for every dialogue line.
@@ -299,7 +304,7 @@ ${normalizedLevel === "a2" ? `- Create 16-24 total tasks, aiming for 20-24 when 
 - Give every task a unique sequential numeric id, starting from 1.
 - Every linked task must include dialogueLineId referencing an existing dialogue line.
 - Every linked task must preserve its dialogue line's speaker, transcript, scene, and audioUrl exactly.
-- Do not create filler tasks just to increase task count.` : isA1V5 ? `- Create 14-16 total tasks including the final full-dialogue cloze. Include 2-3 grammarNotes, with bilingual detailed explanations and extraExample.
+- Do not create filler tasks just to increase task count.` : isA1V5 ? `- Create exactly 16 total tasks: 10 fillBlank, 5 multipleChoice and one final full-dialogue cloze. Include 2-3 grammarNotes, with bilingual detailed explanations and extraExample.
 - Use Fill Blank, Multiple Choice, and exactly one final Dialogue Cloze. Use no more than one Fill Blank per line and follow dialogue order. Most Fill Blank tasks should have two meaningful non-adjacent blanks.
 - Give every task a unique sequential numeric id; linked tasks must preserve their line's speaker, transcript, scene and audioUrl.` : normalizedLevel === "a1" ? `- Keep the lesson concise: use ${structureRules.a1V4TaskCountRange.min}–${structureRules.a1V4TaskCountRange.max} total tasks, including the final Dialogue Cloze. Include 2-3 basic grammarNotes.
 - Create at most 1 standalone Fill Blank task per dialogue line, regardless of practicePriority; skip lines without a meaningful target rather than adding a trivial blank.
@@ -368,11 +373,12 @@ Multiple Choice:
 - Prefer questions about sequence, decisions, and reactions: what should happen next, what the speaker decided, or how the speaker feels from context.
 - Grammar-in-context is allowed only when the dialogue naturally contains a useful grammar or politeness pattern.
 - Grammar-in-context questions must explain the function of language in the real situation, not test grammar terminology for its own sake.
-${normalizedLevel === "a1" ? a1MultipleChoiceRules : normalizedLevel === "a2" ? `- Use grammar-in-context when it supports a useful real-life purpose; do not impose a fixed quota.
+${normalizedLevel === "a1" ? a1MultipleChoiceRules : normalizedLevel === "a2" ? `- Use grammar-in-context when it supports a useful real-life purpose.
 - For realistic communication questions, provide meaningful context and a clear goal so learners can choose an appropriate response.
 - Provide exactly one clearly correct answer and three plausible, natural distractors relevant to the situation. Make each distractor clearly unsuitable for the stated context and goal.
 - For every Multiple Choice task, write a helpful explanation of why the answer fits in both Vietnamese and English. Put the Vietnamese explanation in "explanation" and matching "localized.explanation.vi", and the English explanation in "localized.explanation.en".` : "- Usually use 0-2 grammar-in-context questions per dialogue. Never force one when there is no useful natural pattern."}
 - Use Multiple Choice only when it adds real learning value.
+- In Vietnamese questions, wrap quoted English words and phrases in backticks; also wrap short English vocabulary options in backticks. Give every option specific bilingual vi/en feedback.
 - Do NOT create a Multiple Choice task for every dialogue line.
 - Each Multiple Choice task must test something different from every Fill Blank task linked to the same dialogue line.
 - Keep questions short and easy for the configured CEFR level. For A1, use simple Vietnamese wording.
@@ -407,7 +413,7 @@ Final review:
 - Include every dialogue line in the original order.
 - Preserve every speaker exactly.
 - The completed cloze must reconstruct every original transcript exactly.
-- ${normalizedLevel === "a1" ? isA1V5 ? "Include 5-6 blanks spread throughout the dialogue and no distractors; lines without blanks must remain present." : "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
+- ${normalizedLevel === "a1" ? isA1V5 ? "Include 5-6 blanks spread throughout the dialogue and no distractors; lines without blanks must remain present." : "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? isA2V3 ? "Include at least one meaningful blank in every dialogue line and 1-2 distinct single-word distractors in task.distractors." : "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
 - Replace useful words or phrases with blanks.
 - Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
 - Keep every proper name visible in its original position.
@@ -555,14 +561,14 @@ Use this structure:
 		{
 			"id": 1,
 			"dialogueLineId": 1,
-			"type": "fillBlank",
+			"type": "fillBlank",${isA2V3 ? '\n\t\t\t"instruction": "Nghe và điền các từ còn thiếu.",' : ''}
 			"localized": {
 				"title": { "vi": "", "en": "" },
-				"instruction": { "vi": "", "en": "" }${normalizedLevel === "a2" || isA1V5 ? ',\n\t\t\t\t"blankFeedback": { "vi": ["", ""], "en": ["", ""] }' : ""}
+				"instruction": { "vi": "${isA2V3 ? 'Nghe và điền các từ còn thiếu.' : ''}", "en": "" }${normalizedLevel === "a2" || isA1V5 ? `,\n\t\t\t\t"blankFeedback": { "vi": ${isA2V3 ? '["", "", ""]' : '["", ""]'}, "en": ${isA2V3 ? '["", "", ""]' : '["", ""]'} }` : ""}
 			},
-			"parts": ${normalizedLevel === "a2" ? '["", "", ""]' : '["", ""]'},
-			"answers": ${normalizedLevel === "a2" ? '["", ""]' : '[""]'},
-			${normalizedLevel === "a2" || isA1V5 ? '"blankFeedback": ["", ""],' : ""}
+			"parts": ${isA2V3 ? '["", "", "", ""]' : normalizedLevel === "a2" ? '["", "", ""]' : '["", ""]'},
+			"answers": ${isA2V3 ? '["", "", ""]' : normalizedLevel === "a2" ? '["", ""]' : '[""]'},
+			${normalizedLevel === "a2" || isA1V5 ? `"blankFeedback": ${isA2V3 ? '["", "", ""]' : '["", ""]'},` : ""}
 			"speaker": "",
 			"transcript": "",
 			"scene": "",
@@ -587,6 +593,7 @@ Use this structure:
 				]
 			},
 			${a1McCategoryField}
+			${isA1V5 || normalizedLevel === "a2" ? '"quizType": "comprehension",\n\t\t\t"showGrammarBeforeQuestion": false,' : ""}
 			${normalizedLevel === "a1" ? '"mcTarget": "",' : ""}
 			"options": ["", "", "", ""],
 			"optionFeedback": ["", "", "", ""],

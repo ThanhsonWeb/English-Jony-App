@@ -3967,7 +3967,8 @@
 		"type": "fillBlank",
 		"answers": [
 			"online",
-			"meeting"
+			"meeting",
+			"here"
 		]
 	},
 	{
@@ -3976,9 +3977,11 @@
 			"asking-about-the-wifi",
 			"10"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"first",
+			"needs",
+			"uppercase"
 		]
 	},
 	{
@@ -3986,88 +3989,6 @@
 			"coffee-shop-a2",
 			"asking-about-the-wifi",
 			"11"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"connect",
-			"again"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"12"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"13"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"capital",
-			"start"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"typed",
-			"lowercase"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"16"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"should",
-			"connect"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"17"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"power",
-			"nearby"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"asking-about-the-wifi",
-			"18"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4078,12 +3999,101 @@
 		"ids": [
 			"coffee-shop-a2",
 			"asking-about-the-wifi",
-			"19"
+			"12"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"beside",
-			"window"
+			"connect",
+			"try",
+			"again"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"worries",
+			"capital",
+			"start"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"15"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"16"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"good",
+			"typed",
+			"letter",
+			"lowercase"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"17"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Try",
+			"again",
+			"should",
+			"connect"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"18"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"working",
+			"now",
+			"power",
+			"nearby"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"19"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
 		]
 	},
 	{
@@ -4103,9 +4113,12 @@
 			"asking-about-the-wifi",
 			"20"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"one",
+			"beside",
+			"table",
+			"window"
 		]
 	},
 	{
@@ -4114,14 +4127,33 @@
 			"asking-about-the-wifi",
 			"21"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"asking-about-the-wifi",
+			"22"
+		],
 		"type": "dialogueCloze",
 		"answers": [
 			"online",
+			"free",
 			"network",
 			"password",
+			"code",
 			"first",
+			"connect",
 			"capital",
-			"power"
+			"typed",
+			"again",
+			"power",
+			"beside",
+			"charging",
+			"need"
 		]
 	},
 	{
@@ -4132,6 +4164,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"got",
 			"free",
 			"customers"
 		]
@@ -4145,6 +4178,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"network",
+			"should",
 			"choose"
 		]
 	},
@@ -4156,7 +4190,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			0
 		]
 	},
 	{
@@ -4168,6 +4202,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"password",
+			"your",
 			"receipt"
 		]
 	},
@@ -4179,7 +4214,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -4190,6 +4225,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"check",
 			"code",
 			"total"
 		]
@@ -4200,10 +4236,9 @@
 			"asking-about-the-wifi",
 			"9"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"first",
-			"uppercase"
+			1
 		]
 	},
 	{
@@ -4215,7 +4250,8 @@
 		"type": "fillBlank",
 		"answers": [
 			"choosing",
-			"between"
+			"between",
+			"bread"
 		]
 	},
 	{
@@ -4227,7 +4263,8 @@
 		"type": "fillBlank",
 		"answers": [
 			"added",
-			"crunch"
+			"walnuts",
+			"little"
 		]
 	},
 	{
@@ -4238,6 +4275,8 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"sounds",
+			"lovely",
 			"go",
 			"today"
 		]
@@ -4250,7 +4289,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -4261,8 +4300,10 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"Would",
 			"like",
-			"warm"
+			"warm",
+			"up"
 		]
 	},
 	{
@@ -4273,7 +4314,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -4284,7 +4325,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"please",
 			"love",
+			"warm",
 			"coffee"
 		]
 	},
@@ -4296,8 +4339,10 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"also",
 			"strawberry",
-			"jam"
+			"jam",
+			"like"
 		]
 	},
 	{
@@ -4308,7 +4353,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"good",
 			"take",
+			"little",
 			"side"
 		]
 	},
@@ -4320,7 +4367,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
@@ -4331,7 +4378,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"Sure",
 			"eating",
+			"here",
 			"taking"
 		]
 	},
@@ -4341,9 +4390,11 @@
 			"choosing-a-snack",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"almond",
+			"fresh",
+			"morning"
 		]
 	},
 	{
@@ -4363,14 +4414,33 @@
 			"choosing-a-snack",
 			"21"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"choosing-a-snack",
+			"22"
+		],
 		"type": "dialogueCloze",
 		"answers": [
 			"choosing",
 			"fresh",
 			"less",
+			"buttery",
 			"banana",
+			"crunch",
+			"lovely",
 			"like",
-			"take"
+			"warm",
+			"jam",
+			"take",
+			"eating",
+			"table",
+			"ready"
 		]
 	},
 	{
@@ -4379,10 +4449,9 @@
 			"choosing-a-snack",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"fresh",
-			"oven"
+			0
 		]
 	},
 	{
@@ -4390,6 +4459,43 @@
 			"coffee-shop-a2",
 			"choosing-a-snack",
 			"4"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Which",
+			"less",
+			"sweet"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"choosing-a-snack",
+			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"choosing-a-snack",
+			"6"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"less",
+			"buttery",
+			"rich"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"choosing-a-snack",
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4400,46 +4506,12 @@
 		"ids": [
 			"coffee-shop-a2",
 			"choosing-a-snack",
-			"5"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"less",
-			"sweet"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"choosing-a-snack",
-			"6"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"choosing-a-snack",
-			"7"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"less",
-			"buttery"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"choosing-a-snack",
 			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"banana",
+			"does",
+			"have",
 			"walnuts"
 		]
 	},
@@ -4451,7 +4523,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -4462,6 +4534,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"Excuse",
 			"think",
 			"drink"
 		]
@@ -4472,10 +4545,9 @@
 			"fixing-an-order",
 			"10"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"got",
-			"receipt"
+			1
 		]
 	},
 	{
@@ -4486,6 +4558,20 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"got",
+			"receipt",
+			"here"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"12"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"bad",
 			"see",
 			"milk"
 		]
@@ -4494,7 +4580,32 @@
 		"ids": [
 			"coffee-shop-a2",
 			"fixing-an-order",
-			"12"
+			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"worries",
+			"make",
+			"iced",
+			"sugar"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4505,46 +4616,14 @@
 		"ids": [
 			"coffee-shop-a2",
 			"fixing-an-order",
-			"13"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"iced",
-			"sugar"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"make",
-			"fresh"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"Absolutely",
+			"make",
+			"fresh",
+			"away"
 		]
 	},
 	{
@@ -4553,10 +4632,9 @@
 			"fixing-an-order",
 			"17"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"pay",
-			"extra"
+			3
 		]
 	},
 	{
@@ -4565,9 +4643,12 @@
 			"fixing-an-order",
 			"18"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"Thanks",
+			"need",
+			"pay",
+			"extra"
 		]
 	},
 	{
@@ -4578,8 +4659,10 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"please",
 			"take",
-			"cookie"
+			"cookie",
+			"apology"
 		]
 	},
 	{
@@ -4587,45 +4670,6 @@
 			"coffee-shop-a2",
 			"fixing-an-order",
 			"2"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"sorry",
-			"order"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
-			"20"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
-			"21"
-		],
-		"type": "dialogueCloze",
-		"answers": [
-			"think",
-			"sorry",
-			"iced",
-			"check",
-			"iced",
-			"take"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"fixing-an-order",
-			"3"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4636,19 +4680,18 @@
 		"ids": [
 			"coffee-shop-a2",
 			"fixing-an-order",
-			"4"
+			"20"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"iced",
-			"milk"
+			2
 		]
 	},
 	{
 		"ids": [
 			"coffee-shop-a2",
 			"fixing-an-order",
-			"5"
+			"21"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4659,10 +4702,72 @@
 		"ids": [
 			"coffee-shop-a2",
 			"fixing-an-order",
+			"22"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"think",
+			"sorry",
+			"iced",
+			"instead",
+			"regular",
+			"check",
+			"here",
+			"note",
+			"iced",
+			"fresh",
+			"extra",
+			"take",
+			"wait",
+			"ready"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"3"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"sorry",
+			"did",
+			"order"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"4"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"ordered",
+			"iced",
+			"sugar"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
+			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"fixing-an-order",
 			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
+			"see",
 			"drink",
 			"hot"
 		]
@@ -4676,6 +4781,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"think",
+			"made",
 			"regular"
 		]
 	},
@@ -4687,7 +4793,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			1
 		]
 	},
 	{
@@ -4698,8 +4804,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"check",
-			"receipt"
+			"double-check",
+			"receipt",
+			"before"
 		]
 	},
 	{
@@ -4711,7 +4818,8 @@
 		"type": "fillBlank",
 		"answers": [
 			"recommend",
-			"seasonal"
+			"seasonal",
+			"menu"
 		]
 	},
 	{
@@ -4719,100 +4827,6 @@
 			"coffee-shop-a2",
 			"ordering-a-coffee",
 			"10"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"get",
-			"medium"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"11"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"12"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"regular",
-			"little"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"13"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"little",
-			"cold"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"nice",
-			"table"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"16"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"How",
-			"is"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"17"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"five",
-			"card"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2",
-			"ordering-a-coffee",
-			"18"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4823,11 +4837,118 @@
 		"ids": [
 			"coffee-shop-a2",
 			"ordering-a-coffee",
-			"19"
+			"11"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"works",
+			"really",
+			"drink"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"12"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Can",
+			"get",
+			"medium"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Would",
+			"like",
+			"ice",
+			"little"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"14"
 		],
 		"type": "multipleChoice",
 		"answers": [
 			3
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"15"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"little",
+			"I",
+			"want",
+			"cold"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"16"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"17"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"got",
+			"nice",
+			"by",
+			"window"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"18"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Sounds",
+			"me",
+			"much",
+			"is"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"19"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"five",
+			"Would",
+			"pay",
+			"card"
 		]
 	},
 	{
@@ -4847,14 +4968,44 @@
 			"ordering-a-coffee",
 			"20"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"21"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2",
+			"ordering-a-coffee",
+			"22"
+		],
 		"type": "dialogueCloze",
 		"answers": [
 			"recommend",
+			"popular",
 			"sounds",
+			"syrup",
 			"less",
+			"works",
 			"get",
+			"regular",
 			"little",
-			"five"
+			"window",
+			"much",
+			"five",
+			"pay",
+			"ready"
 		]
 	},
 	{
@@ -4866,7 +5017,8 @@
 		"type": "fillBlank",
 		"answers": [
 			"iced",
-			"popular"
+			"popular",
+			"year"
 		]
 	},
 	{
@@ -4878,6 +5030,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"sounds",
+			"very",
 			"sweet"
 		]
 	},
@@ -4889,7 +5042,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -4901,6 +5054,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"lightly",
+			"can",
 			"less"
 		]
 	},
@@ -4910,10 +5064,9 @@
 			"ordering-a-coffee",
 			"7"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"less",
-			"oat"
+			1
 		]
 	},
 	{
@@ -4922,9 +5075,11 @@
 			"ordering-a-coffee",
 			"8"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"like",
+			"syrup",
+			"please"
 		]
 	},
 	{
@@ -4933,10 +5088,9 @@
 			"ordering-a-coffee",
 			"9"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"works",
-			"well"
+			1
 		]
 	},
 	{
@@ -4957,9 +5111,9 @@
 			"asking-about-the-wifi",
 			"10"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"connect"
+			0
 		]
 	},
 	{
@@ -4990,6 +5144,17 @@
 			"asking-about-the-wifi",
 			"13"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"asking-about-the-wifi",
+			"14"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"I",
@@ -5000,7 +5165,7 @@
 		"ids": [
 			"coffee-shop",
 			"asking-about-the-wifi",
-			"14"
+			"15"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -5012,7 +5177,7 @@
 		"ids": [
 			"coffee-shop",
 			"asking-about-the-wifi",
-			"15"
+			"16"
 		],
 		"type": "dialogueCloze",
 		"answers": [
@@ -5065,17 +5230,6 @@
 			"asking-about-the-wifi",
 			"5"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop",
-			"asking-about-the-wifi",
-			"6"
-		],
 		"type": "fillBlank",
 		"answers": [
 			"What",
@@ -5086,7 +5240,7 @@
 		"ids": [
 			"coffee-shop",
 			"asking-about-the-wifi",
-			"7"
+			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -5098,7 +5252,7 @@
 		"ids": [
 			"coffee-shop",
 			"asking-about-the-wifi",
-			"8"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -5109,11 +5263,22 @@
 		"ids": [
 			"coffee-shop",
 			"asking-about-the-wifi",
-			"9"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"three"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"asking-about-the-wifi",
+			"9"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"connect"
 		]
 	},
 	{
@@ -5191,6 +5356,17 @@
 			"choosing-a-snack",
 			"15"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"choosing-a-snack",
+			"16"
+		],
 		"type": "dialogueCloze",
 		"answers": [
 			"hungry",
@@ -5230,6 +5406,17 @@
 			"choosing-a-snack",
 			"4"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"choosing-a-snack",
+			"5"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"I",
@@ -5240,7 +5427,7 @@
 		"ids": [
 			"coffee-shop",
 			"choosing-a-snack",
-			"5"
+			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -5252,7 +5439,7 @@
 		"ids": [
 			"coffee-shop",
 			"choosing-a-snack",
-			"6"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -5263,7 +5450,7 @@
 		"ids": [
 			"coffee-shop",
 			"choosing-a-snack",
-			"7"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -5275,23 +5462,12 @@
 		"ids": [
 			"coffee-shop",
 			"choosing-a-snack",
-			"8"
+			"9"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"Is",
 			"sweet"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop",
-			"choosing-a-snack",
-			"9"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
@@ -5326,7 +5502,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -5370,6 +5546,17 @@
 			"coffee-shop",
 			"fixing-an-order",
 			"15"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"fixing-an-order",
+			"16"
 		],
 		"type": "dialogueCloze",
 		"answers": [
@@ -5536,6 +5723,17 @@
 			"ordering-a-coffee",
 			"14"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop",
+			"ordering-a-coffee",
+			"15"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"ready"
@@ -5545,7 +5743,7 @@
 		"ids": [
 			"coffee-shop",
 			"ordering-a-coffee",
-			"15"
+			"16"
 		],
 		"type": "dialogueCloze",
 		"answers": [

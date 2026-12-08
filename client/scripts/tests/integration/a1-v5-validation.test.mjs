@@ -11,7 +11,7 @@ function fixture() { const d=JSON.parse(fs.readFileSync(file,'utf8'));d.metadata
 function feedback(t) {t.blankFeedback=t.answers.map(()=> 'Gợi ý.');t.localized.blankFeedback={vi:[...t.blankFeedback],en:t.answers.map(()=> 'Hint.')};}
 test('v5 prompt is opt-in and describes spacing and feedback',()=>{
 	const p=buildDialoguePrompt({...config,...config.dialogues[0],a1ContentRulesVersion:5});
-	assert.match(p,/"a1ContentRulesVersion": 5/);assert.match(p,/14-16 total tasks/);assert.match(p,/at most one Fill Blank/);assert.match(p,/localized.blankFeedback/);
+	assert.match(p,/"a1ContentRulesVersion": 5/);assert.match(p,/exactly 16 total tasks/);assert.match(p,/at most one Fill Blank/);assert.match(p,/localized.blankFeedback/);
 	assert.match(buildDialoguePrompt({...config,...config.dialogues[0]}),/"a1ContentRulesVersion": 4/);
 });
 test('v5 rejects adjacent blanks, apostrophes, missing feedback and repeated articles',()=>{
@@ -26,9 +26,38 @@ test('v5 rejects repeated Fill Blank even with different targets and spacing',()
 	const copy=structuredClone(t);copy.parts=['There are so many drinks on this ','.'];copy.answers=['menu'];feedback(copy);d.tasks.splice(-1,0,copy);d.tasks.forEach((x,i)=>x.id=i+1);
 	const e=validateDialogue(d).errors.join('\n');assert.match(e,/only one Fill Blank per dialogueLineId/);assert.match(e,/forward order/);
 });
-test('v5 accepts the sequential 15-task fixture',()=>{
+test('v5 accepts the sequential 16-task fixture',()=>{
 	const d=fixture();
 	assert.deepEqual(validateDialogue(d,{requireLocalization:true}).errors,[]);
+});
+test('MC reporting prefers quizType and falls back to legacy categories',()=>{
+	const d=fixture();
+	const report=validateDialogue(d).report;
+	assert.deepEqual(report.quizTypeDistribution,{comprehension:2,intent:1,grammar:1,response:1});
+	const legacy=fixture();
+	for(const task of legacy.tasks) delete task.quizType;
+	const oldReport=validateDialogue(legacy).report;
+	assert.equal(Object.values(oldReport.legacyCategoryDistribution).reduce((a,b)=>a+b,0),5);
+	assert.equal(Object.values(oldReport.quizTypeDistribution).reduce((a,b)=>a+b,0),0);
+});
+test('v5 enforces quiz distribution, grammar linkage and quoted English formatting',()=>{
+	const d=fixture(), choices=d.tasks.filter(t=>t.type==='multipleChoice');
+	const grammar=choices.find(t=>t.quizType==='grammar');grammar.showGrammarBeforeQuestion=false;
+	choices.find(t=>t.quizType==='comprehension').quizType='response';
+	choices[2].localized.question.vi='Cụm “hello” nghĩa là gì?';
+	let errors=validateDialogue(d).errors.join('\n');
+	assert.match(errors,/grammar quiz requires showGrammarBeforeQuestion/);
+	assert.match(errors,/requires 2 comprehension quiz questions/);
+	assert.match(errors,/quoted English in Vietnamese questions must use backticks/);
+	choices[2].localized.question.vi='Cụm `hello` nghĩa là gì?';
+	assert.doesNotMatch(validateDialogue(d).errors.join('\n'),/quoted English in Vietnamese questions must use backticks/);
+	grammar.options=['he','she','we','they'];
+	assert.match(validateDialogue(d).errors.join('\n'),/short English vocabulary options must be wrapped in backticks/);
+});
+test('v5 rejects a 15-task lesson and the wrong exercise counts',()=>{
+	const d=fixture();d.tasks.splice(d.tasks.findIndex(t=>t.type==='multipleChoice'),1);
+	const errors=validateDialogue(d).errors.join('\n');
+	assert.match(errors,/exactly 16 tasks/);assert.match(errors,/10 fillBlank and 5 multipleChoice/);
 });
 test('v5 requires five or six cloze blanks while v4 keeps its earlier range',()=>{
 	const d=fixture(),cloze=d.tasks.find(t=>t.type==='dialogueCloze');
@@ -60,7 +89,7 @@ test('each grammar note appears only on its first task in display order',async()
 	const first={example:'I like coffee.'},second={example:'I like tea.'};
 	const dialogue=[{id:1,text:'I like coffee.',speaker:'A',audioUrl:'/1'},{id:2,text:'I like tea.',speaker:'B',audioUrl:'/2'}];
 	const tasks=[
-		{type:'multipleChoice',dialogueLineId:1,transcript:'I like coffee.',audioUrl:'/1'},
+		{type:'multipleChoice',dialogueLineId:1,transcript:'I like coffee.',audioUrl:'/1',showGrammarBeforeQuestion:true},
 		{type:'fillBlank',dialogueLineId:1,transcript:'I like coffee.',audioUrl:'/1',parts:['I like ','.'],answers:['coffee']},
 		{type:'multipleChoice',dialogueLineId:2,transcript:'I like tea.',audioUrl:'/2'},
 		{type:'dialogueCloze',lines:[]},
@@ -68,6 +97,7 @@ test('each grammar note appears only on its first task in display order',async()
 	const draft={metadata:{level:'a2'},dialogue,tasks,grammarNotes:[first,second]};
 	const built=buildGeneratedDialogueTasks(draft,{});
 	assert.deepEqual(built.map(t=>t.grammar),[first,undefined,second,undefined]);
+	assert.equal(built[1].instructionGrammar,first);
 	assert.deepEqual(built.map(t=>t.id),['1','2','3','4']);
 	assert.equal(draft.grammarNotes.length,2);
 	assert.equal(buildGeneratedDialogueTasks(draft,{})[0].grammar,first);
@@ -116,4 +146,14 @@ test('Vietnamese encoding check reports the field without flagging normal questi
 	assert.match(validateDialogue(d).errors.join('\n'),/grammarNotes\[0\]\.localized\.explanation\.vi: Vietnamese text contains a question mark/);
 	d.grammarNotes[0].localized.explanation.vi='Bạn muốn uống gì? Đây là câu hỏi.';
 	assert.doesNotMatch(validateDialogue(d).errors.join('\n'),/Vietnamese text contains a question mark/);
+});
+test('English option keys may have Vietnamese labels without changing answer identity',()=>{
+	const d=fixture();
+	const task=d.tasks.find(t=>t.type==='multipleChoice');
+	task.optionSourceLocale='en';
+	task.options=task.localized.options.map(option=>option.en);
+	task.answer=task.options[0];
+	assert.doesNotMatch(validateDialogue(d,{requireLocalization:true}).errors.join('\n'),/localized options\[.*\]\.(vi|en) must match/);
+	task.localized.options[0].en='Different';
+	assert.match(validateDialogue(d,{requireLocalization:true}).errors.join('\n'),/localized options\[0\]\.en must match/);
 });

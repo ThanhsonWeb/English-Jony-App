@@ -18,11 +18,12 @@ export function ReviewShell({
 	practiceMode,
 	current,
 	total,
+	completed = current,
 	onBack,
 	children,
 }) {
 	const t = useTranslations("WordlistReview.common");
-	const progress = total > 0 ? (current / total) * 100 : 0;
+	const progress = total > 0 ? (completed / total) * 100 : 0;
 
 	return (
 		<main className="min-h-[calc(100vh-80px)] bg-page px-4 py-6 text-main sm:px-6 sm:py-9">

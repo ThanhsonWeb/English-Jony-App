@@ -337,10 +337,88 @@
       "speaker": "Emma",
       "transcript": "Sure. What do you feel like eating?",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 4,
+      "dialogueLineId": 2,
+      "type": "multipleChoice",
+      "mcCategory": "grammar",
+      "question": "Sau `feel like`, dạng nào diễn tả hoạt động?",
+      "options": [
+        "Động từ thêm `-ing`",
+        "Động từ nguyên mẫu",
+        "Động từ quá khứ",
+        "Động từ thêm `-s`"
+      ],
+      "answer": "Động từ thêm `-ing`",
+      "optionFeedback": [
+        "Dùng động từ thêm `-ing` sau `feel like`.",
+        "`eat` là dạng nguyên mẫu, không phù hợp sau cụm này.",
+        "`ate` là dạng quá khứ.",
+        "`eats` là dạng hiện tại ngôi thứ ba."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Sau `feel like`, dạng nào diễn tả hoạt động?",
+          "en": "Which form describes an activity after `feel like`?"
+        },
+        "options": [
+          {
+            "vi": "Động từ thêm `-ing`",
+            "en": "A verb ending in `-ing`"
+          },
+          {
+            "vi": "Động từ nguyên mẫu",
+            "en": "A base verb"
+          },
+          {
+            "vi": "Động từ quá khứ",
+            "en": "A past-tense verb"
+          },
+          {
+            "vi": "Động từ thêm `-s`",
+            "en": "A verb ending in `-s`"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Dùng động từ thêm `-ing` sau `feel like`.",
+            "en": "Use the `-ing` form after `feel like`."
+          },
+          {
+            "vi": "`eat` là dạng nguyên mẫu, không phù hợp sau cụm này.",
+            "en": "`eat` is the base form, not the form used here."
+          },
+          {
+            "vi": "`ate` là dạng quá khứ.",
+            "en": "`ate` is a past form."
+          },
+          {
+            "vi": "`eats` là dạng hiện tại ngôi thứ ba.",
+            "en": "`eats` is a third-person present form."
+          }
+        ]
+      },
+      "speaker": "Emma",
+      "transcript": "Sure. What do you feel like eating?",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-01.mp3",
+      "quizType": "grammar",
+      "mcTarget": "feel like",
+      "showGrammarBeforeQuestion": true
+    },
+    {
+      "id": 5,
       "dialogueLineId": 3,
       "type": "fillBlank",
       "localized": {
@@ -382,7 +460,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "dialogueLineId": 4,
       "type": "fillBlank",
       "localized": {
@@ -424,7 +502,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "dialogueLineId": 4,
       "type": "multipleChoice",
       "mcCategory": "comprehension",
@@ -495,10 +573,11 @@
       "speaker": "Emma",
       "transcript": "They have muffins, cookies, and sandwiches.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/emma-02.mp3",
+      "quizType": "comprehension"
     },
     {
-      "id": 7,
+      "id": 8,
       "dialogueLineId": 5,
       "type": "fillBlank",
       "localized": {
@@ -540,7 +619,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "dialogueLineId": 6,
       "type": "fillBlank",
       "localized": {
@@ -580,81 +659,6 @@
         "“Is” là dạng của động từ be, dùng trong câu hỏi hoặc câu mô tả này.",
         "“sweet” nghĩa là ngọt trong câu này. Hãy chú ý vị trí của từ khi nghe."
       ]
-    },
-    {
-      "id": 9,
-      "dialogueLineId": 6,
-      "type": "multipleChoice",
-      "mcCategory": "grammar",
-      "question": "Ben dùng Is để hỏi điều gì?",
-      "options": [
-        "Giá trà",
-        "Giờ mở cửa của quán",
-        "Bánh muffin có ngọt không",
-        "Mật khẩu Wi-Fi"
-      ],
-      "answer": "Bánh muffin có ngọt không",
-      "optionFeedback": [
-        "“Giá trà” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
-        "“Giờ mở cửa của quán” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
-        "Đúng. Ben hỏi bánh muffin có ngọt lắm không.",
-        "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không."
-      ],
-      "localized": {
-        "title": {
-          "vi": "Chọn đáp án đúng",
-          "en": "Choose the correct answer"
-        },
-        "instruction": {
-          "vi": "Chọn một đáp án đúng.",
-          "en": "Choose one correct answer."
-        },
-        "question": {
-          "vi": "Ben dùng Is để hỏi điều gì?",
-          "en": "What does Ben use Is to ask about?"
-        },
-        "options": [
-          {
-            "vi": "Giá trà",
-            "en": "The price of tea"
-          },
-          {
-            "vi": "Giờ mở cửa của quán",
-            "en": "The café opening hours"
-          },
-          {
-            "vi": "Bánh muffin có ngọt không",
-            "en": "Whether the muffin is sweet"
-          },
-          {
-            "vi": "Mật khẩu Wi-Fi",
-            "en": "The Wi-Fi password"
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "“Giá trà” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
-            "en": "“The price of tea” does not fit. Ben asks whether the muffin is very sweet."
-          },
-          {
-            "vi": "“Giờ mở cửa của quán” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
-            "en": "“The café opening hours” does not fit. Ben asks whether the muffin is very sweet."
-          },
-          {
-            "vi": "Đúng. Ben hỏi bánh muffin có ngọt lắm không.",
-            "en": "Correct. Ben asks whether the muffin is very sweet."
-          },
-          {
-            "vi": "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi bánh muffin có ngọt lắm không.",
-            "en": "“The Wi-Fi password” does not fit. Ben asks whether the muffin is very sweet."
-          }
-        ]
-      },
-      "speaker": "Ben",
-      "transcript": "Is the muffin very sweet, Emma?",
-      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-03.mp3",
-      "mcTarget": "Is"
     },
     {
       "id": 10,
@@ -819,7 +823,7 @@
       "dialogueLineId": 10,
       "type": "multipleChoice",
       "mcCategory": "usage",
-      "question": "Cụm can share thể hiện điều gì?",
+      "question": "Cụm `can share` thể hiện điều gì?",
       "options": [
         "Một yêu cầu tính tiền",
         "Một lời phàn nàn về món ăn nhẹ",
@@ -843,7 +847,7 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Cụm can share thể hiện điều gì?",
+          "vi": "Cụm `can share` thể hiện điều gì?",
           "en": "What does can share express here?"
         },
         "options": [
@@ -887,10 +891,87 @@
       "transcript": "Nice. We can share if you want.",
       "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3",
-      "mcTarget": "can share"
+      "mcTarget": "can share",
+      "quizType": "intent"
     },
     {
       "id": 15,
+      "dialogueLineId": 10,
+      "type": "multipleChoice",
+      "mcCategory": "usage",
+      "question": "Ben đề nghị chia đồ ăn. Emma có thể đáp lại thế nào?",
+      "options": [
+        "Yes, thank you.",
+        "The train is late.",
+        "My room is upstairs.",
+        "The meeting is tomorrow."
+      ],
+      "answer": "Yes, thank you.",
+      "optionFeedback": [
+        "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+        "Câu này nói về việc khác, không đáp lại tình huống.",
+        "Câu này nhắc đến chủ đề không liên quan.",
+        "Câu này không phù hợp với lời nói trước đó."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Ben đề nghị chia đồ ăn. Emma có thể đáp lại thế nào?",
+          "en": "Ben offers to share. How can Emma respond naturally?"
+        },
+        "options": [
+          {
+            "vi": "Yes, thank you.",
+            "en": "Yes, thank you."
+          },
+          {
+            "vi": "The train is late.",
+            "en": "The train is late."
+          },
+          {
+            "vi": "My room is upstairs.",
+            "en": "My room is upstairs."
+          },
+          {
+            "vi": "The meeting is tomorrow.",
+            "en": "The meeting is tomorrow."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+            "en": "Correct. This responds naturally to the previous line."
+          },
+          {
+            "vi": "Câu này nói về việc khác, không đáp lại tình huống.",
+            "en": "This talks about something else instead of responding."
+          },
+          {
+            "vi": "Câu này nhắc đến chủ đề không liên quan.",
+            "en": "This introduces an unrelated topic."
+          },
+          {
+            "vi": "Câu này không phù hợp với lời nói trước đó.",
+            "en": "This does not fit the previous line."
+          }
+        ]
+      },
+      "speaker": "Ben",
+      "transcript": "Nice. We can share if you want.",
+      "scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/choosing-a-snack/audio/ben-05.mp3",
+      "quizType": "response",
+      "mcTarget": "Nice."
+    },
+    {
+      "id": 16,
       "type": "dialogueCloze",
       "localized": {
         "title": {

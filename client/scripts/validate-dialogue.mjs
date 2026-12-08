@@ -67,8 +67,9 @@ function validateLocalization(data, errors) {
 			for (const [optionIndex, option] of (Array.isArray(task.options) ? task.options : []).entries()) {
 				const localizedOption = task.localized?.options?.[optionIndex];
 				validateLocalizedPair(localizedOption, `${label} options[${optionIndex}]`, errors);
-				if (localizedOption?.vi !== option) {
-					errors.push(`${label}: localized options[${optionIndex}].vi must match options[${optionIndex}].`);
+				const sourceLocale = task.optionSourceLocale === "en" ? "en" : "vi";
+				if (localizedOption?.[sourceLocale] !== option) {
+					errors.push(`${label}: localized options[${optionIndex}].${sourceLocale} must match options[${optionIndex}].`);
 				}
 			}
 		}
@@ -397,6 +398,7 @@ export function validateDialogue(data, options = {}) {
 	const isA2 = normalizedLevel === "a2";
 	const strictA2Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 1;
 	const strictA2V2Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 2;
+	const strictA2V3Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) === 3;
 	const strictA1Rules =
 		isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 2;
 	const strictA1V3Rules =
@@ -408,7 +410,7 @@ export function validateDialogue(data, options = {}) {
 			? strictA1V5Rules ? structureRules.a1V5FillBlankRange : strictA1V3Rules
 				? structureRules.a1V3FillBlankRange
 				: structureRules.a1FillBlankRange
-			: strictA2V2Rules ? structureRules.a2V2FillBlankRange : strictA2Rules ? { min: 1, max: 2 } : structureRules.fillBlankRange;
+			: strictA2V3Rules ? structureRules.a2V3FillBlankRange : strictA2V2Rules ? structureRules.a2V2FillBlankRange : strictA2Rules ? { min: 1, max: 2 } : structureRules.fillBlankRange;
 
 	const errors = [];
 	// A literal question mark inside a Vietnamese word indicates lost characters.
@@ -430,6 +432,8 @@ export function validateDialogue(data, options = {}) {
 		answerPositionDistribution: { A: 0, B: 0, C: 0, D: 0 },
 		grammarInContext: 0,
 		categoryDistribution: { comprehension: 0, grammar: 0, usage: 0 },
+		quizTypeDistribution: { comprehension: 0, intent: 0, grammar: 0, response: 0 },
+		legacyCategoryDistribution: { comprehension: 0, grammar: 0, usage: 0 },
 	};
 	const restrictedA1ContractionPattern =
 		/\b(?:i['’](?:ll|d|ve)|we['’](?:ll|ve)|you['’]d)\b/giu;
@@ -640,7 +644,7 @@ const dialogueById = new Map();
 		errors.push("tasks must not be empty.");
 	} else {
 		const tasks = data.tasks;
-		if (strictA1V5Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v5 requires 14-16 tasks; found ${tasks.length}.`);
+		if (strictA1V5Rules && tasks.length !== 16) errors.push(`A1 v5 requires exactly 16 tasks; found ${tasks.length}.`);
 		else if (strictA1V4Rules && !strictA1V5Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v4 requires 14-16 tasks; found ${tasks.length}.`);
 		if (strictA1V4Rules && (!Array.isArray(data.grammarNotes) || data.grammarNotes.length < 2 || data.grammarNotes.length > 3)) errors.push("A1 v4 requires 2-3 grammarNotes.");
 		if (strictA2Rules) {
@@ -664,7 +668,6 @@ const dialogueById = new Map();
 
 		if (strictA2V2Rules) {
  if (tasks.filter(task => task.type === "fillBlank").length < 5) errors.push("A2 v2 requires at least 5 fillBlank tasks.");
- if (tasks.filter(task => task.type === "multipleChoice").length < 7) errors.push("A2 v2 requires at least 7 multipleChoice tasks.");
 }
 if (strictA1V4Rules || strictA2V2Rules) {
  for (const [index, note] of (data.grammarNotes || []).entries()) {
@@ -707,6 +710,26 @@ const finalTask = tasks.at(-1);
 			(task) => task.type === "multipleChoice",
 		);
 		const multipleChoiceCount = multipleChoiceTasks.length;
+		if (strictA1V5Rules && (fillBlankCount !== 10 || multipleChoiceCount !== 5)) errors.push(`A1 v5 requires 10 fillBlank and 5 multipleChoice tasks; found ${fillBlankCount} and ${multipleChoiceCount}.`);
+		if (strictA2V2Rules && (multipleChoiceCount < 9 || multipleChoiceCount > 10)) errors.push(`A2 v2 requires 9-10 multipleChoice tasks; found ${multipleChoiceCount}.`);
+		if (strictA1V5Rules || strictA2V2Rules) {
+			const counts = Object.fromEntries(structureRules.quizTypes.map(type => [type, 0]));
+			for (const task of multipleChoiceTasks) {
+				if (!Object.hasOwn(counts, task.quizType)) errors.push(`Task ${task.id}: quizType must be comprehension, intent, grammar, or response.`);
+				else counts[task.quizType]++;
+				if (task.quizType === "grammar" && task.showGrammarBeforeQuestion !== true) errors.push(`Task ${task.id}: grammar quiz requires showGrammarBeforeQuestion: true.`);
+				if (task.showGrammarBeforeQuestion === true && task.quizType !== "grammar") errors.push(`Task ${task.id}: showGrammarBeforeQuestion is reserved for grammar quizzes.`);
+			}
+			const expected = strictA1V5Rules ? { comprehension: [2,2], intent: [1,1], grammar: [1,1], response: [1,1] } : { comprehension: [3,3], intent: [2,3], grammar: [2,2], response: [2,2] };
+			for (const [type, [min,max]] of Object.entries(expected)) if (counts[type] < min || counts[type] > max) errors.push(`${strictA1V5Rules ? "A1 v5" : "A2 v2"} requires ${min === max ? min : `${min}-${max}`} ${type} quiz questions; found ${counts[type]}.`);
+			const required = strictA1V5Rules ? 1 : 2;
+			const grammarTasks = multipleChoiceTasks.filter(task => task.showGrammarBeforeQuestion === true);
+			if (grammarTasks.length < required) errors.push(`${strictA1V5Rules ? "A1 v5" : "A2 v2"} requires at least ${required} multipleChoice task(s) with showGrammarBeforeQuestion: true.`);
+			for (const task of grammarTasks) {
+				const matchingNote = (Array.isArray(data.grammarNotes) ? data.grammarNotes : []).some(note => normalizeText(String(note.example || '').split(/[=—]/)[0]) === normalizeText(task.transcript || ''));
+				if (!matchingNote) errors.push(`Task ${task.id}: showGrammarBeforeQuestion requires a grammar note matching the transcript.`);
+			}
+		}
 
 		if (!isA2 && practiceTasks.length > 0 && fillBlankCount <= multipleChoiceCount) {
 			errors.push(
@@ -780,12 +803,12 @@ const finalTask = tasks.at(-1);
 					strictA1V3Rules || strictA2Rules,
 					protectedProperNames,
 					strictA2V2Rules,
-					strictA1V4Rules || strictA2V2Rules,
+					strictA1V4Rules || (strictA2V2Rules && !strictA2V3Rules),
 				);
 				if (strictA1V4Rules || strictA2V2Rules) {
 					const blanks = (Array.isArray(task.lines) ? task.lines : []).flatMap(line => Array.isArray(line?.parts) ? line.parts.filter(part => part && typeof part === "object") : []);
 					const range = strictA1V5Rules ? structureRules.a1V5ClozeBlankRange : strictA1V4Rules ? structureRules.a1V4ClozeBlankRange : structureRules.a2V2ClozeBlankRange;
-					if (blanks.length < range.min || blanks.length > range.max) errors.push(`${taskLabel}: requires ${range.min}-${range.max} cloze blanks; found ${blanks.length}.`);
+					if (!strictA2V3Rules && (blanks.length < range.min || blanks.length > range.max)) errors.push(`${taskLabel}: requires ${range.min}-${range.max} cloze blanks; found ${blanks.length}.`);
 					if (strictA1V4Rules && Object.hasOwn(task, "distractors")) errors.push(`${taskLabel}: A1 v4 must not include distractors.`);
 					if (strictA2V2Rules) {
 						const distractors = task.distractors;
@@ -860,6 +883,7 @@ const finalTask = tasks.at(-1);
 			// ----------------------------------------------------------
 
 			if (task.type === "fillBlank") {
+				if (strictA2V3Rules && (task.instruction !== "Nghe và điền các từ còn thiếu." || task.localized?.instruction?.vi !== "Nghe và điền các từ còn thiếu.")) errors.push(`${taskLabel}: A2 v3 instruction and localized.instruction.vi must be "Nghe và điền các từ còn thiếu."`);
 				const lineKey = String(task.dialogueLineId);
 				fillBlankTasksPerLine.set(
 					lineKey,
@@ -906,6 +930,15 @@ const finalTask = tasks.at(-1);
 					const hasValidAnswers = task.answers.every(
 						(answer) => typeof answer === "string" && answer.length > 0,
 					);
+					if (strictA2V3Rules && hasValidAnswers && hasValidParts) {
+						if (task.answers.some(answer => /['’]/u.test(answer))) errors.push(`${taskLabel}: A2 v3 must not blank apostrophes or contractions.`);
+						if (task.answers.some(answer => !/^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u.test(answer))) errors.push(`${taskLabel}: A2 v3 answers must each be one word without punctuation.`);
+						if (task.answers.filter(answer => structureRules.a2V3ShortFunctionWords.includes(answer.toLowerCase())).length > 1) errors.push(`${taskLabel}: A2 v3 allows at most one short function word.`);
+						if (task.answers.some(answer => structureRules.a2V3AdditionalProtectedFoods.some(food => [food, `${food}s`, `${food}es`].includes(answer.toLowerCase())))) errors.push(`${taskLabel}: A2 v3 must not blank protected food or drink names.`);
+						let adjacentPairs = 0;
+						for (let i = 1; i < task.answers.length; i++) if (!/[\p{L}\p{N}]/u.test(task.parts[i] || "")) adjacentPairs++;
+						if (adjacentPairs > 1) errors.push(`${taskLabel}: A2 v3 allows at most one adjacent pair of blanks and never three consecutive blanks.`);
+					}
 					if ((strictA1V5Rules || strictA2V2Rules) && hasValidAnswers) {
 						for (const answer of task.answers) {
 							const word = answer.trim().toLowerCase();
@@ -1038,6 +1071,12 @@ const finalTask = tasks.at(-1);
 			// ----------------------------------------------------------
 
 			if (task.type === "multipleChoice") {
+				if (strictA1V5Rules || strictA2V2Rules) {
+					const question = String(task.localized?.question?.vi ?? task.question ?? '').replace(/`[^`]*`/g, '');
+					if (/[“"]\s*[A-Za-z][A-Za-z'’ -]*\s*[”"]/.test(question)) errors.push(`${taskLabel}: quoted English in Vietnamese questions must use backticks.`);
+					const options = Array.isArray(task.options) ? task.options : [];
+					if (task.quizType === 'grammar' && options.length === 4 && options.every(option => typeof option === 'string' && /^`?[A-Za-z]+(?:['’-][A-Za-z]+)?`?$/.test(option)) && options.some(option => !/^`[^`]+`$/.test(option))) errors.push(`${taskLabel}: short English vocabulary options must be wrapped in backticks.`);
+				}
 				if (strictA2Rules || strictA1V4Rules) {
 					const options = Array.isArray(task.options) ? task.options : [];
 					const feedback = task.optionFeedback;
@@ -1045,6 +1084,8 @@ const finalTask = tasks.at(-1);
 					if (!Array.isArray(feedback) || feedback.length !== options.length || feedback.some(item => typeof item !== "string" || !item.trim()) || !Array.isArray(localized) || localized.length !== options.length || localized.some((item, i) => !item || typeof item.vi !== "string" || !item.vi.trim() || typeof item.en !== "string" || !item.en.trim() || item.vi !== feedback?.[i])) errors.push(`${taskLabel}: requires optionFeedback and matching vi/en localized feedback for every option.`);
 				}
 				mcReport.total += 1;
+				if (Object.hasOwn(mcReport.quizTypeDistribution, task.quizType)) mcReport.quizTypeDistribution[task.quizType] += 1;
+				else if (allowedMcCategories.has(task.mcCategory)) mcReport.legacyCategoryDistribution[task.mcCategory] += 1;
 				if (allowedMcCategories.has(task.mcCategory)) {
 					mcReport.categoryDistribution[task.mcCategory] += 1;
 				}
@@ -1156,7 +1197,7 @@ const finalTask = tasks.at(-1);
 			);
 		}
 
-		if (strictA1Rules && multipleChoiceCount >= 4) {
+		if (strictA1Rules && !strictA1V5Rules && multipleChoiceCount >= 4) {
 			const comprehensionShare =
 				mcReport.categoryDistribution.comprehension / multipleChoiceCount;
 			if (
@@ -1291,9 +1332,10 @@ function printMcReport(report) {
 
 	console.log("\nMultiple Choice report:");
 	console.log(`- Total MC count: ${report.total}`);
-	console.log(`- Comprehension: ${report.categoryDistribution.comprehension}`);
-	console.log(`- Grammar: ${report.categoryDistribution.grammar}`);
-	console.log(`- Usage: ${report.categoryDistribution.usage}`);
+	const modern = report.quizTypeDistribution;
+	const legacy = report.legacyCategoryDistribution;
+	console.log(`- Quiz types: comprehension=${modern.comprehension}, intent=${modern.intent}, grammar=${modern.grammar}, response=${modern.response}`);
+	if (Object.values(legacy).some(Boolean)) console.log(`- Legacy categories: comprehension=${legacy.comprehension}, grammar=${legacy.grammar}, usage=${legacy.usage}`);
 	console.log(`- Translation-only MC count: ${report.translationOnly}`);
 	console.log(
 		`- Correct-answer positions: A=${positions.A}, B=${positions.B}, C=${positions.C}, D=${positions.D}`,

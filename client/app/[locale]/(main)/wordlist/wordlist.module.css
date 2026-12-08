@@ -18,15 +18,15 @@
 	margin: -28px -32px 24px;
 	padding: 20px 32px 14px;
 	background:
-		linear-gradient(90deg, rgb(4 13 25 / 88%) 0%, rgb(4 13 25 / 56%) 48%, rgb(4 13 25 / 12%) 100%),
-		linear-gradient(0deg, rgb(4 13 25 / 84%) 0%, transparent 54%),
-		url("/hero-bg-wordlist.png") center 60% / cover no-repeat;
+		linear-gradient(90deg, rgb(4 13 25 / 88%) 0%, rgb(4 13 25 / 45%) 40%, rgb(4 13 25 / 4%) 100%),
+		linear-gradient(0deg, rgb(4 13 25 / 84%) 0%, transparent 12%),
+		url("/hero-bg-wordlist.png") center 73% / cover no-repeat;
 }
 :global(html:is([data-theme="light"], [data-theme="cream"])) .heroHeader {
 	background:
-		linear-gradient(to top, var(--sj-page) 0%, transparent 34%),
-		linear-gradient(90deg, rgb(4 13 25 / 88%) 0%, rgb(4 13 25 / 56%) 48%, rgb(4 13 25 / 12%) 100%),
-		url("/hero-bg-wordlist.png") center 60% / cover no-repeat;
+		linear-gradient(to top, var(--sj-page) 0%, transparent 12%),
+		linear-gradient(90deg, rgb(4 13 25 / 88%) 0%, rgb(4 13 25 / 45%) 40%, transparent 70%),
+		url("/hero-bg-wordlist-2.png") center 73% / cover no-repeat;
 	background-repeat: no-repeat;
 }
 .heroCopy {
@@ -975,7 +975,12 @@
 		padding: 24px 22px 0;
 		background:
 			linear-gradient(90deg, color-mix(in srgb, var(--sj-page) 92%, transparent), color-mix(in srgb, var(--sj-page) 64%, transparent) 46%, transparent 72%),
-			url("/wordlist-mobile-hero.png") center center / cover no-repeat;
+			url("/hero-bg-wordlist.png") right center / cover no-repeat;
+	}
+	:global(html:is([data-theme="light"], [data-theme="cream"])) .heroHeader {
+		background-image:
+			linear-gradient(90deg, color-mix(in srgb, var(--sj-page) 92%, transparent), color-mix(in srgb, var(--sj-page) 64%, transparent) 46%, transparent 72%),
+			url("/hero-bg-wordlist-2.png");
 	}
 	.heroCopy h1 { max-width: 230px; color: var(--sj-text); font-size: 29px; line-height: 1.08; text-shadow: none; }
 	.heroCopy p { max-width: 245px; margin-top: 7px; color: var(--sj-text-secondary); font-size: 12px; line-height: 1.4; text-shadow: none; }

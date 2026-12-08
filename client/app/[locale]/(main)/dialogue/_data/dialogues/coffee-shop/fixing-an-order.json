@@ -220,7 +220,7 @@
       "dialogueLineId": 1,
       "type": "multipleChoice",
       "mcCategory": "usage",
-      "question": "Ben dùng Excuse me để làm gì?",
+      "question": "Ben dùng `Excuse me` để làm gì?",
       "options": [
         "Lịch sự thu hút sự chú ý",
         "Chào tạm biệt",
@@ -244,7 +244,7 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Ben dùng Excuse me để làm gì?",
+          "vi": "Ben dùng `Excuse me` để làm gì?",
           "en": "Why does Ben say Excuse me?"
         },
         "options": [
@@ -288,7 +288,8 @@
       "transcript": "Excuse me. This is the wrong drink.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-01.mp3",
-      "mcTarget": "Excuse me"
+      "mcTarget": "Excuse me",
+      "quizType": "intent"
     },
     {
       "id": 3,
@@ -446,7 +447,8 @@
       "speaker": "Ben",
       "transcript": "I want a small latte, please.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-02.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-02.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 6,
@@ -604,7 +606,8 @@
       "speaker": "Ben",
       "transcript": "I have a large cappuccino here.",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-03.mp3"
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-03.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 9,
@@ -689,20 +692,20 @@
       "id": 11,
       "dialogueLineId": 7,
       "type": "multipleChoice",
-      "mcCategory": "usage",
-      "question": "Ben dùng Can you để làm gì?",
+      "mcCategory": "grammar",
+      "question": "Sau `Can you`, động từ có dạng nào?",
       "options": [
-        "Đề nghị thanh toán",
-        "Hỏi giá",
-        "Mời Alex uống cà phê",
-        "Lịch sự nhờ kiểm tra món"
+        "`check`",
+        "`checks`",
+        "`checked`",
+        "`checking`"
       ],
-      "answer": "Lịch sự nhờ kiểm tra món",
+      "answer": "`check`",
       "optionFeedback": [
-        "“Đề nghị thanh toán” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-        "“Hỏi giá” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-        "“Mời Alex uống cà phê” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-        "Đúng. Ben nhờ Alex kiểm tra lại món."
+        "Sau `can`, dùng động từ nguyên mẫu `check`.",
+        "`checks` có đuôi ngôi thứ ba, không dùng sau `can`.",
+        "`checked` là dạng quá khứ.",
+        "`checking` là dạng thêm `-ing`."
       ],
       "localized": {
         "title": {
@@ -714,43 +717,43 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Ben dùng Can you để làm gì?",
-          "en": "What does Ben use Can you to do?"
+          "vi": "Sau `Can you`, động từ có dạng nào?",
+          "en": "Which verb form follows `Can you`?"
         },
         "options": [
           {
-            "vi": "Đề nghị thanh toán",
-            "en": "Offer to pay"
+            "vi": "`check`",
+            "en": "`check`"
           },
           {
-            "vi": "Hỏi giá",
-            "en": "Ask the price"
+            "vi": "`checks`",
+            "en": "`checks`"
           },
           {
-            "vi": "Mời Alex uống cà phê",
-            "en": "Invite Alex for coffee"
+            "vi": "`checked`",
+            "en": "`checked`"
           },
           {
-            "vi": "Lịch sự nhờ kiểm tra món",
-            "en": "Politely ask Alex to check the order"
+            "vi": "`checking`",
+            "en": "`checking`"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Đề nghị thanh toán” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-            "en": "“Offer to pay” does not fit. Ben asks Alex to check the order."
+            "vi": "Sau `can`, dùng động từ nguyên mẫu `check`.",
+            "en": "After `can`, use the base verb `check`."
           },
           {
-            "vi": "“Hỏi giá” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-            "en": "“Ask the price” does not fit. Ben asks Alex to check the order."
+            "vi": "`checks` có đuôi ngôi thứ ba, không dùng sau `can`.",
+            "en": "`checks` is a third-person form, not used after `can`."
           },
           {
-            "vi": "“Mời Alex uống cà phê” không phù hợp. Ben nhờ Alex kiểm tra lại món.",
-            "en": "“Invite Alex for coffee” does not fit. Ben asks Alex to check the order."
+            "vi": "`checked` là dạng quá khứ.",
+            "en": "`checked` is a past form."
           },
           {
-            "vi": "Đúng. Ben nhờ Alex kiểm tra lại món.",
-            "en": "Correct. Ben asks Alex to check the order."
+            "vi": "`checking` là dạng thêm `-ing`.",
+            "en": "`checking` is the `-ing` form."
           }
         ]
       },
@@ -758,7 +761,9 @@
       "transcript": "Can you check my order, please?",
       "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/ben-04.mp3",
-      "mcTarget": "Can you"
+      "mcTarget": "Can you",
+      "quizType": "grammar",
+      "showGrammarBeforeQuestion": true
     },
     {
       "id": 12,
@@ -888,6 +893,82 @@
     },
     {
       "id": 15,
+      "dialogueLineId": 10,
+      "type": "multipleChoice",
+      "mcCategory": "usage",
+      "question": "Alex đề nghị pha lại đồ uống. Ben có thể đáp lại thế nào?",
+      "options": [
+        "Thank you very much.",
+        "The bus is over there.",
+        "I need a hotel room.",
+        "My class starts on Monday."
+      ],
+      "answer": "Thank you very much.",
+      "optionFeedback": [
+        "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+        "Câu này nói về việc khác, không đáp lại tình huống.",
+        "Câu này nhắc đến chủ đề không liên quan.",
+        "Câu này không phù hợp với lời nói trước đó."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Alex đề nghị pha lại đồ uống. Ben có thể đáp lại thế nào?",
+          "en": "Alex offers to make the drink again. How can Ben respond?"
+        },
+        "options": [
+          {
+            "vi": "Thank you very much.",
+            "en": "Thank you very much."
+          },
+          {
+            "vi": "The bus is over there.",
+            "en": "The bus is over there."
+          },
+          {
+            "vi": "I need a hotel room.",
+            "en": "I need a hotel room."
+          },
+          {
+            "vi": "My class starts on Monday.",
+            "en": "My class starts on Monday."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+            "en": "Correct. This responds naturally to the previous line."
+          },
+          {
+            "vi": "Câu này nói về việc khác, không đáp lại tình huống.",
+            "en": "This talks about something else instead of responding."
+          },
+          {
+            "vi": "Câu này nhắc đến chủ đề không liên quan.",
+            "en": "This introduces an unrelated topic."
+          },
+          {
+            "vi": "Câu này không phù hợp với lời nói trước đó.",
+            "en": "This does not fit the previous line."
+          }
+        ]
+      },
+      "speaker": "Alex",
+      "transcript": "No problem. I can make your latte.",
+      "scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/fixing-an-order/audio/alex-05.mp3",
+      "mcTarget": "No",
+      "quizType": "response"
+    },
+    {
+      "id": 16,
       "type": "dialogueCloze",
       "localized": {
         "title": {

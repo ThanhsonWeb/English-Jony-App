@@ -254,7 +254,7 @@ function Page() {
 					</button>
 				</div>
 				{/* ================= ANSWER SECTION ================= */}
-				{!showAnswer ? <div className="mt-4 flex justify-center"><button type="button" className="rounded-xl bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-500" onClick={() => dispatchQuestionState({ type: "reveal", value: true })}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
+				{!showAnswer ? <div className="mt-4 flex justify-center"><button type="button" className={`${styles.flipAction} rounded-xl bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-500`} onClick={() => dispatchQuestionState({ type: "reveal", value: true })}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
 					<div className="mb-2 flex items-center justify-between">
 						<p className="text-sm font-medium text-secondary">
 							{t("flashcard.recallQuestion")}
@@ -270,7 +270,7 @@ function Page() {
 						<button
 							onClick={() => handleAnswer(0)}
 							className="
-							relative flex min-w-0 flex-col items-center justify-center
+							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
 							rounded-xl border border-red-500/20
 							bg-red-500/5
 							px-2 py-3
@@ -292,7 +292,7 @@ function Page() {
 						<button
 							onClick={() => handleAnswer(1)}
 							className="
-							relative flex min-w-0 flex-col items-center justify-center
+							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
 							rounded-xl border border-orange-500/20
 							bg-orange-500/5
 							px-2 py-3
@@ -312,7 +312,7 @@ function Page() {
 						<button
 							onClick={() => handleAnswer(2)}
 							className="
-							relative flex min-w-0 flex-col items-center justify-center
+							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
 							rounded-xl border border-primary/20
 							bg-primary-soft
 							px-2 py-3
@@ -334,7 +334,7 @@ function Page() {
 						<button
 							onClick={() => handleAnswer(3)}
 							className="
-							relative flex min-w-0 flex-col items-center justify-center
+							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
 							rounded-xl border border-emerald-500/20
 							bg-emerald-500/5
 							px-2 py-3

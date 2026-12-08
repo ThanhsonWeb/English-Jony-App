@@ -331,7 +331,8 @@
       "speaker": "Emma",
       "transcript": "What kind of coffee do you like?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-01.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 4,
@@ -422,7 +423,7 @@
       "dialogueLineId": 4,
       "type": "multipleChoice",
       "mcCategory": "usage",
-      "question": "Trong câu này, can try dùng để làm gì?",
+      "question": "Trong câu này, `can try` dùng để làm gì?",
       "options": [
         "Đưa ra một gợi ý",
         "Hỏi giá",
@@ -446,7 +447,7 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Trong câu này, can try dùng để làm gì?",
+          "vi": "Trong câu này, `can try` dùng để làm gì?",
           "en": "What does can try do here?"
         },
         "options": [
@@ -490,7 +491,8 @@
       "transcript": "Then you can try a latte.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-02.mp3",
-      "mcTarget": "can"
+      "mcTarget": "can",
+      "quizType": "intent"
     },
     {
       "id": 7,
@@ -690,7 +692,8 @@
       "speaker": "Emma",
       "transcript": "No, but you can add some sugar.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-04.mp3"
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-04.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 11,
@@ -733,20 +736,20 @@
       "id": 12,
       "dialogueLineId": 8,
       "type": "multipleChoice",
-      "mcCategory": "usage",
-      "question": "Cụm I’ll get thể hiện điều gì?",
+      "mcCategory": "grammar",
+      "question": "Trong câu này, `I’ll` là dạng rút gọn của cụm nào?",
       "options": [
-        "Một câu hỏi về thực đơn",
-        "Một lời phàn nàn về cà phê",
-        "Một quyết định chọn món",
-        "Một lời miêu tả quán cà phê"
+        "`I have`",
+        "`I am`",
+        "`I will`",
+        "`I can`"
       ],
-      "answer": "Một quyết định chọn món",
+      "answer": "`I will`",
       "optionFeedback": [
-        "“Một câu hỏi về thực đơn” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-        "“Một lời phàn nàn về cà phê” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-        "Đúng. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-        "“Một lời miêu tả quán cà phê” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ."
+        "`I have` rút gọn thành `I’ve`.",
+        "`I am` diễn tả trạng thái hiện tại.",
+        "`I’ll` là dạng rút gọn của `I will`.",
+        "`I can` diễn tả khả năng."
       ],
       "localized": {
         "title": {
@@ -758,43 +761,43 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Cụm I’ll get thể hiện điều gì?",
-          "en": "What does I’ll get express here?"
+          "vi": "Trong câu này, `I’ll` là dạng rút gọn của cụm nào?",
+          "en": "In this sentence, what is `I’ll` short for?"
         },
         "options": [
           {
-            "vi": "Một câu hỏi về thực đơn",
-            "en": "A question about the menu"
+            "vi": "`I have`",
+            "en": "`I have`"
           },
           {
-            "vi": "Một lời phàn nàn về cà phê",
-            "en": "A complaint about coffee"
+            "vi": "`I am`",
+            "en": "`I am`"
           },
           {
-            "vi": "Một quyết định chọn món",
-            "en": "A decision about an order"
+            "vi": "`I will`",
+            "en": "`I will`"
           },
           {
-            "vi": "Một lời miêu tả quán cà phê",
-            "en": "A description of the café"
+            "vi": "`I can`",
+            "en": "`I can`"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Một câu hỏi về thực đơn” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-            "en": "“A question about the menu” does not fit. Ben uses I’ll get to choose a small latte."
+            "vi": "`I have` rút gọn thành `I’ve`.",
+            "en": "`I have` contracts to `I’ve`."
           },
           {
-            "vi": "“Một lời phàn nàn về cà phê” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-            "en": "“A complaint about coffee” does not fit. Ben uses I’ll get to choose a small latte."
+            "vi": "`I am` diễn tả trạng thái hiện tại.",
+            "en": "`I am` describes a present state."
           },
           {
-            "vi": "Đúng. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-            "en": "Correct. Ben uses I’ll get to choose a small latte."
+            "vi": "`I’ll` là dạng rút gọn của `I will`.",
+            "en": "`I’ll` is short for `I will`."
           },
           {
-            "vi": "“Một lời miêu tả quán cà phê” không phù hợp. Ben dùng I’ll get để chọn một ly latte nhỏ.",
-            "en": "“A description of the café” does not fit. Ben uses I’ll get to choose a small latte."
+            "vi": "`I can` diễn tả khả năng.",
+            "en": "`I can` expresses ability."
           }
         ]
       },
@@ -802,7 +805,9 @@
       "transcript": "Okay. I'll get a small latte.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/ben-04.mp3",
-      "mcTarget": "I'll get"
+      "quizType": "grammar",
+      "mcTarget": "I'll",
+      "showGrammarBeforeQuestion": true
     },
     {
       "id": 13,
@@ -848,6 +853,82 @@
     },
     {
       "id": 14,
+      "dialogueLineId": 9,
+      "type": "multipleChoice",
+      "mcCategory": "usage",
+      "question": "Emma muốn cà phê đá. Ben có thể đáp lại thế nào?",
+      "options": [
+        "That sounds good.",
+        "Where is the bathroom?",
+        "I cannot find my bag.",
+        "The shop is closed."
+      ],
+      "answer": "That sounds good.",
+      "optionFeedback": [
+        "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+        "Câu này nói về việc khác, không đáp lại tình huống.",
+        "Câu này nhắc đến chủ đề không liên quan.",
+        "Câu này không phù hợp với lời nói trước đó."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Emma muốn cà phê đá. Ben có thể đáp lại thế nào?",
+          "en": "Emma wants iced coffee. How can Ben respond naturally?"
+        },
+        "options": [
+          {
+            "vi": "That sounds good.",
+            "en": "That sounds good."
+          },
+          {
+            "vi": "Where is the bathroom?",
+            "en": "Where is the bathroom?"
+          },
+          {
+            "vi": "I cannot find my bag.",
+            "en": "I cannot find my bag."
+          },
+          {
+            "vi": "The shop is closed.",
+            "en": "The shop is closed."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+            "en": "Correct. This responds naturally to the previous line."
+          },
+          {
+            "vi": "Câu này nói về việc khác, không đáp lại tình huống.",
+            "en": "This talks about something else instead of responding."
+          },
+          {
+            "vi": "Câu này nhắc đến chủ đề không liên quan.",
+            "en": "This introduces an unrelated topic."
+          },
+          {
+            "vi": "Câu này không phù hợp với lời nói trước đó.",
+            "en": "This does not fit the previous line."
+          }
+        ]
+      },
+      "speaker": "Emma",
+      "transcript": "Good choice. I want an iced coffee.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/ordering-a-coffee/audio/emma-05.mp3",
+      "quizType": "response",
+      "mcTarget": "Good"
+    },
+    {
+      "id": 15,
       "dialogueLineId": 10,
       "type": "fillBlank",
       "localized": {
@@ -884,7 +965,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 16,
       "type": "dialogueCloze",
       "localized": {
         "title": {

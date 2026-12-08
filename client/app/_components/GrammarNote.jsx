@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 
-function renderKeywords(text) {
+export function renderKeywords(text) {
 	return String(text || "").split(/(`[^`]+`|__[^_\n]+__|<u>[^<\n]+<\/u>)/g).map((part, index) =>
 		part.startsWith("`") && part.endsWith("`")
 			? <code key={index} className="rounded-md border border-slate-300 bg-slate-100 px-1.5 py-0.5 font-mono text-xs text-slate-900 sm:text-sm dark:border-white/20 dark:bg-white/10 dark:text-slate-100">{part.slice(1, -1)}</code>

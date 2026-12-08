@@ -65,3 +65,7 @@
 		transition-duration: 1ms;
 	}
 }
+:global(html) button.flipAction {
+	color: #fff !important;
+	cursor: pointer;
+}

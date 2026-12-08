@@ -78,6 +78,7 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 					: undefined,
 				transcript: dialogueLine?.text,
 				grammar: findGrammarNoteForTask(draft, task),
+				instructionGrammar: task.showGrammarBeforeQuestion ? findGrammarNoteForTask(draft, task) : undefined,
 			};
 
 			if (task.type !== "fillBlank") return sharedFields;

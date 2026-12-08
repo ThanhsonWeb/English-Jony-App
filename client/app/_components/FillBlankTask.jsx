@@ -18,9 +18,9 @@ function getExpectedAnswers(task) {
 
 function getInputWidth(expectedAnswer) {
 	const answerLength = String(expectedAnswer ?? "").trim().length;
-	const characterWidth = Math.max(answerLength + 2, 8);
+	const characterWidth = Math.max(answerLength + 2, 4);
 
-	return `clamp(80px, ${characterWidth}ch, 280px)`;
+	return `clamp(48px, ${characterWidth}ch, 280px)`;
 }
 
 function FillBlankTask({
@@ -208,7 +208,7 @@ function FillBlankTask({
 														borderBottomColor: getInputBorderColor(index),
 																		transition: review ? "none" : undefined,
 													}}
-															className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-2 py-0.5 text-center text-white outline-none focus:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+														className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-1 py-0.5 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
 												/>
 											)}
 										</Fragment>
@@ -235,7 +235,7 @@ function FillBlankTask({
 												borderBottomColor: getInputBorderColor(0),
 															transition: review ? "none" : undefined,
 											}}
-										className={`mx-2 max-w-full border-0 border-b-2 bg-transparent px-2 py-0.5 text-center text-white outline-none focus:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+										className={`mx-1 max-w-full border-0 border-b-2 bg-transparent px-1 py-0.5 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
 										/>{" "}
 										{task.sentenceAfter || ""}
 									</>

@@ -2,7 +2,7 @@ import { CheckCircle2, Circle, XCircle } from "lucide-react";
 import { useRef, useState } from "react";
 import DialogueShortcutHint from "./DialogueShortcutHint";
 import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
-import GrammarNote from "./GrammarNote";
+import GrammarNote, { renderKeywords } from "./GrammarNote";
 import TaskAudioScene from "./TaskAudioScene";
 import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
@@ -71,8 +71,13 @@ function MultipleChoiceTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
+						{task.showGrammarBeforeQuestion && task.instructionGrammar && (
+							<p className="mt-2 text-sm leading-relaxed text-secondary">
+								{renderKeywords(task.instructionGrammar.localized?.explanation?.[locale] ?? (locale === "vi" ? task.instructionGrammar.explanation : ""))}
+							</p>
+						)}
 						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-main">
-							{task.question}
+							{renderKeywords(task.question)}
 						</h2>
 						{locale === "en" && !task.localizedOptions && <p className="mt-2 text-sm text-secondary">{t("vietnameseChoices")}</p>}
 
@@ -135,7 +140,7 @@ function MultipleChoiceTask({
 											/>
 										)}
 										<div className="min-w-0 flex-1">
-											<p className="leading-relaxed">{task.localizedOptions?.[optionIndex] || option}</p>
+											<p className="leading-relaxed">{renderKeywords(task.localizedOptions?.[optionIndex] || option)}</p>
 											{feedbackState && (
 												<div
 													role="status"

@@ -305,7 +305,8 @@
       "speaker": "Ben",
       "transcript": "Is there Wi-Fi here?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/ben-01.mp3"
+      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/ben-01.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 3,
@@ -393,81 +394,6 @@
     },
     {
       "id": 5,
-      "dialogueLineId": 3,
-      "type": "multipleChoice",
-      "mcCategory": "grammar",
-      "question": "Cụm What’s the được dùng để hỏi gì?",
-      "options": [
-        "Tên mạng Wi-Fi",
-        "Giờ mở cửa",
-        "Giá đồ uống",
-        "Số bàn"
-      ],
-      "answer": "Tên mạng Wi-Fi",
-      "optionFeedback": [
-        "Đúng. Ben hỏi tên mạng Wi-Fi.",
-        "“Giờ mở cửa” không phù hợp. Ben hỏi tên mạng Wi-Fi.",
-        "“Giá đồ uống” không phù hợp. Ben hỏi tên mạng Wi-Fi.",
-        "“Số bàn” không phù hợp. Ben hỏi tên mạng Wi-Fi."
-      ],
-      "localized": {
-        "title": {
-          "vi": "Chọn đáp án đúng",
-          "en": "Choose the correct answer"
-        },
-        "instruction": {
-          "vi": "Chọn một đáp án đúng.",
-          "en": "Choose one correct answer."
-        },
-        "question": {
-          "vi": "Cụm What’s the được dùng để hỏi gì?",
-          "en": "What information does What’s the ask for here?"
-        },
-        "options": [
-          {
-            "vi": "Tên mạng Wi-Fi",
-            "en": "The Wi-Fi network name"
-          },
-          {
-            "vi": "Giờ mở cửa",
-            "en": "The opening time"
-          },
-          {
-            "vi": "Giá đồ uống",
-            "en": "The drink price"
-          },
-          {
-            "vi": "Số bàn",
-            "en": "The table number"
-          }
-        ],
-        "optionFeedback": [
-          {
-            "vi": "Đúng. Ben hỏi tên mạng Wi-Fi.",
-            "en": "Correct. Ben asks for the Wi-Fi network name."
-          },
-          {
-            "vi": "“Giờ mở cửa” không phù hợp. Ben hỏi tên mạng Wi-Fi.",
-            "en": "“The opening time” does not fit. Ben asks for the Wi-Fi network name."
-          },
-          {
-            "vi": "“Giá đồ uống” không phù hợp. Ben hỏi tên mạng Wi-Fi.",
-            "en": "“The drink price” does not fit. Ben asks for the Wi-Fi network name."
-          },
-          {
-            "vi": "“Số bàn” không phù hợp. Ben hỏi tên mạng Wi-Fi.",
-            "en": "“The table number” does not fit. Ben asks for the Wi-Fi network name."
-          }
-        ]
-      },
-      "speaker": "Ben",
-      "transcript": "Great. What's the Wi-Fi name?",
-      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/ben-02.mp3",
-      "mcTarget": "What's"
-    },
-    {
-      "id": 6,
       "dialogueLineId": 5,
       "type": "fillBlank",
       "localized": {
@@ -509,7 +435,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 6,
       "dialogueLineId": 7,
       "type": "fillBlank",
       "localized": {
@@ -551,11 +477,11 @@
       ]
     },
     {
-      "id": 8,
+      "id": 7,
       "dialogueLineId": 7,
       "type": "multipleChoice",
       "mcCategory": "usage",
-      "question": "Cụm Can you dùng để làm gì trong câu này?",
+      "question": "Cụm `Can you` dùng để làm gì trong câu này?",
       "options": [
         "Từ chối giúp đỡ",
         "Nhờ nói lại một cách lịch sự",
@@ -579,7 +505,7 @@
           "en": "Choose one correct answer."
         },
         "question": {
-          "vi": "Cụm Can you dùng để làm gì trong câu này?",
+          "vi": "Cụm `Can you` dùng để làm gì trong câu này?",
           "en": "What does Can you do in this sentence?"
         },
         "options": [
@@ -623,10 +549,11 @@
       "transcript": "Can you say that again, please?",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
       "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/ben-04.mp3",
-      "mcTarget": "Can you"
+      "mcTarget": "Can you",
+      "quizType": "intent"
     },
     {
-      "id": 9,
+      "id": 8,
       "dialogueLineId": 8,
       "type": "fillBlank",
       "localized": {
@@ -663,7 +590,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 9,
       "dialogueLineId": 9,
       "type": "fillBlank",
       "localized": {
@@ -698,6 +625,83 @@
       "blankFeedback": [
         "“connect” nghĩa là kết nối trong câu này. Hãy chú ý vị trí của từ khi nghe."
       ]
+    },
+    {
+      "id": 10,
+      "dialogueLineId": 9,
+      "type": "multipleChoice",
+      "mcCategory": "grammar",
+      "question": "`How do I` giúp Ben hỏi điều gì?",
+      "options": [
+        "Cách kết nối",
+        "Tên của Emma",
+        "Giá cà phê",
+        "Giờ đóng cửa"
+      ],
+      "answer": "Cách kết nối",
+      "optionFeedback": [
+        "`How do I` hỏi cách làm một việc; ở đây là cách kết nối.",
+        "Câu hỏi không yêu cầu tên của Emma.",
+        "Ben không hỏi giá đồ uống.",
+        "Ben không hỏi giờ quán đóng cửa."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "`How do I` giúp Ben hỏi điều gì?",
+          "en": "What does `How do I` help Ben ask?"
+        },
+        "options": [
+          {
+            "vi": "Cách kết nối",
+            "en": "Cách kết nối"
+          },
+          {
+            "vi": "Tên của Emma",
+            "en": "Tên của Emma"
+          },
+          {
+            "vi": "Giá cà phê",
+            "en": "Giá cà phê"
+          },
+          {
+            "vi": "Giờ đóng cửa",
+            "en": "Giờ đóng cửa"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "`How do I` hỏi cách làm một việc; ở đây là cách kết nối.",
+            "en": "`How do I` asks how to do something: connect here."
+          },
+          {
+            "vi": "Câu hỏi không yêu cầu tên của Emma.",
+            "en": "He is not asking Emma’s name."
+          },
+          {
+            "vi": "Ben không hỏi giá đồ uống.",
+            "en": "He is not asking for a drink price."
+          },
+          {
+            "vi": "Ben không hỏi giờ quán đóng cửa.",
+            "en": "He is not asking when the café closes."
+          }
+        ]
+      },
+      "speaker": "Ben",
+      "transcript": "Thanks. How do I connect?",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/ben-05.mp3",
+      "quizType": "grammar",
+      "mcTarget": "How do I",
+      "showGrammarBeforeQuestion": true
     },
     {
       "id": 11,
@@ -808,10 +812,87 @@
       "speaker": "Emma",
       "transcript": "Choose the network and enter the password.",
       "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/emma-05.mp3"
+      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/emma-05.mp3",
+      "quizType": "comprehension"
     },
     {
       "id": 13,
+      "dialogueLineId": 10,
+      "type": "multipleChoice",
+      "mcCategory": "usage",
+      "question": "Emma hướng dẫn chọn mạng và nhập mật khẩu. Ben có thể đáp lại thế nào?",
+      "options": [
+        "Thanks. I will try that.",
+        "I need a train ticket.",
+        "The soup is too hot.",
+        "My hotel room is ready."
+      ],
+      "answer": "Thanks. I will try that.",
+      "optionFeedback": [
+        "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+        "Câu này nói về việc khác, không đáp lại tình huống.",
+        "Câu này nhắc đến chủ đề không liên quan.",
+        "Câu này không phù hợp với lời nói trước đó."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Chọn đáp án đúng",
+          "en": "Choose the correct answer"
+        },
+        "instruction": {
+          "vi": "Chọn một đáp án đúng.",
+          "en": "Choose one correct answer."
+        },
+        "question": {
+          "vi": "Emma hướng dẫn chọn mạng và nhập mật khẩu. Ben có thể đáp lại thế nào?",
+          "en": "Emma explains how to connect. How can Ben respond naturally?"
+        },
+        "options": [
+          {
+            "vi": "Thanks. I will try that.",
+            "en": "Thanks. I will try that."
+          },
+          {
+            "vi": "I need a train ticket.",
+            "en": "I need a train ticket."
+          },
+          {
+            "vi": "The soup is too hot.",
+            "en": "The soup is too hot."
+          },
+          {
+            "vi": "My hotel room is ready.",
+            "en": "My hotel room is ready."
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "Đúng. Câu đáp lại phù hợp với điều vừa nói.",
+            "en": "Correct. This responds naturally to the previous line."
+          },
+          {
+            "vi": "Câu này nói về việc khác, không đáp lại tình huống.",
+            "en": "This talks about something else instead of responding."
+          },
+          {
+            "vi": "Câu này nhắc đến chủ đề không liên quan.",
+            "en": "This introduces an unrelated topic."
+          },
+          {
+            "vi": "Câu này không phù hợp với lời nói trước đó.",
+            "en": "This does not fit the previous line."
+          }
+        ]
+      },
+      "speaker": "Emma",
+      "transcript": "Choose the network and enter the password.",
+      "scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop/asking-about-the-wifi/audio/emma-05.mp3",
+      "quizType": "response",
+      "mcTarget": "Choose"
+    },
+    {
+      "id": 14,
       "dialogueLineId": 11,
       "type": "fillBlank",
       "localized": {
@@ -853,7 +934,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 15,
       "dialogueLineId": 12,
       "type": "fillBlank",
       "localized": {
@@ -895,7 +976,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 16,
       "type": "dialogueCloze",
       "localized": {
         "title": {

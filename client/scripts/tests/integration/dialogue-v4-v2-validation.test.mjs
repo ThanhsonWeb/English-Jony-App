@@ -18,7 +18,7 @@ test("legacy A1 v3 and A2 v1 fixtures remain valid", () => {
 
 test("new prompts advertise their gated rules and matching JSON shape", () => {
 	for (const [config, version, words] of [[a1Config, '"a1ContentRulesVersion": 4', "3-4 blanks"], [a2Config, '"a2ContentRulesVersion": 2', "5-7 blanks"]]) {
-		const prompt = buildDialoguePrompt({ ...config, ...config.dialogues[0] });
+		const prompt = buildDialoguePrompt({ ...config, ...config.dialogues[0], ...(config.level === "a2" ? { a2ContentRulesVersion: 2 } : {}) });
 		assert.ok(prompt.includes(version));
 		assert.ok(prompt.includes(words));
 		if (config.level === "a2") {
@@ -127,11 +127,21 @@ function upgradeNotes(data) {
   data.dialogue.push(line);
   data.tasks.at(-1).lines.push({dialogueLineId:line.id,speaker:line.speaker,parts:[line.text]});
  }
- while(data.tasks.filter(t=>t.type==='multipleChoice').length<7){
+ while(data.tasks.filter(t=>t.type==='multipleChoice').length<9){
   const choice=structuredClone(data.tasks.find(t=>t.type==='multipleChoice'));
   choice.question="Which response fits situation "+data.tasks.length+"?";
   choice.localized.question={vi:choice.question,en:choice.question};
   data.tasks.splice(-1,0,choice);
+ }
+ const choices=data.tasks.filter(t=>t.type==='multipleChoice');
+ choices.forEach((task,i)=>{task.quizType=['comprehension','comprehension','comprehension','intent','intent','response','response','grammar','grammar'][i];});
+ choices.forEach((task,i)=>{
+  const from=task.options.indexOf(task.answer),to=i%4;
+  for(const list of [task.options,task.optionFeedback,task.localized.options,task.localized.optionFeedback]) if(Array.isArray(list)) [list[from],list[to]]=[list[to],list[from]];
+ });
+ for(let i=0;i<2;i++) {
+  const line=data.dialogue.find(item=>item.text===data.grammarNotes[i].example);
+  Object.assign(choices[choices.length-1-i], {dialogueLineId:line.id,transcript:line.text,speaker:line.speaker,scene:line.scene,audioUrl:line.audioUrl,showGrammarBeforeQuestion:true});
  }
  data.tasks.forEach((t,i)=>t.id=i+1);
 }
@@ -162,8 +172,9 @@ test("A2 v2 rejects arrangeWords, too few practices, long lines and unsuitable a
 	const errors = validateDialogue(data).errors.join("\n");
 	assert.match(errors, /unsupported type "arrangeWords"/);
 	assert.match(errors, /at least 5 fillBlank/);
-	assert.match(errors, /at least 7 multipleChoice/);
 	assert.match(errors, /at most 15 words/);
 	assert.match(errors, /average of 8-11/);
-	assert.match(errors, /16-24 tasks/);
+	assert.match(errors, /21-24 tasks/);
+	assert.match(errors, /9-10 multipleChoice/);
+	assert.match(errors, /showGrammarBeforeQuestion/);
 });

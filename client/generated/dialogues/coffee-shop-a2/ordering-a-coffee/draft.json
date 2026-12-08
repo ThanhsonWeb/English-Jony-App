@@ -24,7 +24,7 @@
       }
     },
     "level": "a2",
-    "a2ContentRulesVersion": 2,
+    "a2ContentRulesVersion": 3,
     "situation": "Ben hỏi Alex về đồ uống theo mùa, điều chỉnh độ ngọt và sữa, rồi chọn cỡ và thanh toán bằng thẻ.",
     "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
     "thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp"
@@ -212,15 +212,18 @@
       "parts": [
         "Hi! What do you ",
         " from the ",
-        " menu?"
+        " ",
+        "?"
       ],
       "answers": [
         "recommend",
-        "seasonal"
+        "seasonal",
+        "menu"
       ],
       "blankFeedback": [
-        "Điền “recommend” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “seasonal” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“recommend” dùng để diễn đạt gợi ý trong câu này.",
+        "“seasonal” dùng để diễn đạt theo mùa trong câu này.",
+        "“menu” dùng để diễn đạt thực đơn trong câu này."
       ],
       "localized": {
         "title": {
@@ -228,21 +231,24 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “recommend” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “seasonal” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“recommend” dùng để diễn đạt gợi ý trong câu này.",
+            "“seasonal” dùng để diễn đạt theo mùa trong câu này.",
+            "“menu” dùng để diễn đạt thực đơn trong câu này."
           ],
           "en": [
-            "Use “recommend” in this blank. Listen again for the correct word and its form.",
-            "Use “seasonal” in this blank. Listen again for the correct word and its form."
+            "“recommend” is used to express suggesting a choice here.",
+            "“seasonal” is used to express related to the season here.",
+            "“menu” is used to express the list of food and drinks here."
           ]
         }
       },
-      "id": 1
+      "id": 1,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
@@ -251,19 +257,19 @@
       "transcript": "Hi! What do you recommend from the seasonal menu?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-01.mp3",
-      "question": "Ben muốn hỏi về điều gì?",
+      "question": "Ben muốn nhân viên giúp gì?",
       "options": [
-        "Món nên thử theo mùa",
-        "Giờ quán đóng cửa",
-        "Mật khẩu Wi-Fi",
-        "Vị trí nhà vệ sinh"
+        "A recommendation for this time of year",
+        "A table reservation",
+        "The opening hours",
+        "A receipt for a past purchase"
       ],
-      "answer": "Món nên thử theo mùa",
+      "answer": "A recommendation for this time of year",
       "optionFeedback": [
-        "Đúng. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-        "“Giờ quán đóng cửa” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-        "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-        "“Vị trí nhà vệ sinh” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa."
+        "Đúng. Ben hỏi nhân viên gợi ý món theo mùa.",
+        "“Đặt bàn trước” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa.",
+        "“Giờ mở cửa” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa.",
+        "“Hóa đơn mua lần trước” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa."
       ],
       "localized": {
         "title": {
@@ -275,47 +281,50 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben muốn hỏi về điều gì?",
-          "en": "What is Ben asking about?"
+          "vi": "Ben muốn nhân viên giúp gì?",
+          "en": "What does Ben want help with?"
         },
         "options": [
           {
-            "vi": "Món nên thử theo mùa",
-            "en": "A seasonal recommendation"
+            "vi": "Gợi ý món phù hợp với mùa",
+            "en": "A recommendation for this time of year"
           },
           {
-            "vi": "Giờ quán đóng cửa",
-            "en": "The closing time"
+            "vi": "Đặt bàn trước",
+            "en": "A table reservation"
           },
           {
-            "vi": "Mật khẩu Wi-Fi",
-            "en": "The Wi-Fi password"
+            "vi": "Giờ mở cửa",
+            "en": "The opening hours"
           },
           {
-            "vi": "Vị trí nhà vệ sinh",
-            "en": "The restroom location"
+            "vi": "Hóa đơn mua lần trước",
+            "en": "A receipt for a past purchase"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Đúng. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-            "en": "Correct. Ben asks for a recommendation from the seasonal menu."
+            "vi": "Đúng. Ben hỏi nhân viên gợi ý món theo mùa.",
+            "en": "Correct. This fits the situation."
           },
           {
-            "vi": "“Giờ quán đóng cửa” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-            "en": "“The closing time” does not fit. Ben asks for a recommendation from the seasonal menu."
+            "vi": "“Đặt bàn trước” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa.",
+            "en": "Not quite: A table reservation does not fit the situation."
           },
           {
-            "vi": "“Mật khẩu Wi-Fi” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-            "en": "“The Wi-Fi password” does not fit. Ben asks for a recommendation from the seasonal menu."
+            "vi": "“Giờ mở cửa” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa.",
+            "en": "Not quite: The opening hours does not fit the situation."
           },
           {
-            "vi": "“Vị trí nhà vệ sinh” không phù hợp. Ben hỏi món nào được gợi ý trong thực đơn theo mùa.",
-            "en": "“The restroom location” does not fit. Ben asks for a recommendation from the seasonal menu."
+            "vi": "“Hóa đơn mua lần trước” không phù hợp. Ben hỏi nhân viên gợi ý món theo mùa.",
+            "en": "Not quite: A receipt for a past purchase does not fit the situation."
           }
         ]
       },
-      "id": 2
+      "id": 2,
+      "quizType": "comprehension",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
     },
     {
       "type": "fillBlank",
@@ -327,15 +336,18 @@
       "parts": [
         "Our ",
         " maple latte is ",
-        " this time of year."
+        " this time of ",
+        "."
       ],
       "answers": [
         "iced",
-        "popular"
+        "popular",
+        "year"
       ],
       "blankFeedback": [
-        "Điền “iced” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “popular” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“iced” dùng để diễn đạt có đá trong câu này.",
+        "“popular” dùng để diễn đạt được ưa chuộng trong câu này.",
+        "“year” dùng để diễn đạt năm trong câu này."
       ],
       "localized": {
         "title": {
@@ -343,21 +355,24 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “iced” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “popular” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“iced” dùng để diễn đạt có đá trong câu này.",
+            "“popular” dùng để diễn đạt được ưa chuộng trong câu này.",
+            "“year” dùng để diễn đạt năm trong câu này."
           ],
           "en": [
-            "Use “iced” in this blank. Listen again for the correct word and its form.",
-            "Use “popular” in this blank. Listen again for the correct word and its form."
+            "“iced” is used to express served with ice here.",
+            "“popular” is used to express liked by many people here.",
+            "“year” is used to express the calendar year here."
           ]
         }
       },
-      "id": 3
+      "id": 3,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "fillBlank",
@@ -368,16 +383,19 @@
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-02.mp3",
       "parts": [
         "That ",
-        " good. Is it very ",
+        " good. Is it ",
+        " ",
         "?"
       ],
       "answers": [
         "sounds",
+        "very",
         "sweet"
       ],
       "blankFeedback": [
-        "Điền “sounds” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “sweet” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“sounds” dùng để diễn đạt nghe có vẻ trong câu này.",
+        "“very” dùng để diễn đạt rất trong câu này.",
+        "“sweet” dùng để diễn đạt ngọt trong câu này."
       ],
       "localized": {
         "title": {
@@ -385,21 +403,24 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “sounds” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “sweet” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“sounds” dùng để diễn đạt nghe có vẻ trong câu này.",
+            "“very” dùng để diễn đạt rất trong câu này.",
+            "“sweet” dùng để diễn đạt ngọt trong câu này."
           ],
           "en": [
-            "Use “sounds” in this blank. Listen again for the correct word and its form.",
-            "Use “sweet” in this blank. Listen again for the correct word and its form."
+            "“sounds” is used to express giving an impression here.",
+            "“very” is used to express a high degree here.",
+            "“sweet” is used to express having a sugary taste here."
           ]
         }
       },
-      "id": 4
+      "id": 4,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
@@ -408,19 +429,19 @@
       "transcript": "That sounds good. Is it very sweet?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-02.mp3",
-      "question": "Ben muốn biết gì về latte?",
+      "question": "Cấu trúc `Is it + tính từ` dùng để hỏi điều gì?",
       "options": [
-        "Giá",
-        "Kích thước",
-        "Độ ngọt",
-        "Nhiệt độ"
+        "A characteristic of something",
+        "A completed action",
+        "A person’s name",
+        "A future appointment"
       ],
-      "answer": "Độ ngọt",
+      "answer": "A characteristic of something",
       "optionFeedback": [
-        "“Giá” không phù hợp. Ben hỏi đồ uống có ngọt lắm không.",
-        "“Kích thước” không phù hợp. Ben hỏi đồ uống có ngọt lắm không.",
-        "Đúng. Ben hỏi đồ uống có ngọt lắm không.",
-        "“Nhiệt độ” không phù hợp. Ben hỏi đồ uống có ngọt lắm không."
+        "Đúng. Lựa chọn này phù hợp với tình huống.",
+        "Không phù hợp: A completed action không trả lời đúng tình huống.",
+        "Không phù hợp: A person’s name không trả lời đúng tình huống.",
+        "Không phù hợp: A future appointment không trả lời đúng tình huống."
       ],
       "localized": {
         "title": {
@@ -432,47 +453,50 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben muốn biết gì về latte?",
-          "en": "What does Ben want to know about the latte?"
+          "vi": "Cấu trúc `Is it + tính từ` dùng để hỏi điều gì?",
+          "en": "What does `Is it + adjective` ask about?"
         },
         "options": [
           {
-            "vi": "Giá",
-            "en": "Its price"
+            "vi": "Đặc điểm của một sự vật",
+            "en": "A characteristic of something"
           },
           {
-            "vi": "Kích thước",
-            "en": "Its size"
+            "vi": "Một hành động đã hoàn thành",
+            "en": "A completed action"
           },
           {
-            "vi": "Độ ngọt",
-            "en": "Its sweetness"
+            "vi": "Tên của một người",
+            "en": "A person’s name"
           },
           {
-            "vi": "Nhiệt độ",
-            "en": "Its temperature"
+            "vi": "Một cuộc hẹn trong tương lai",
+            "en": "A future appointment"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Giá” không phù hợp. Ben hỏi đồ uống có ngọt lắm không.",
-            "en": "“Its price” does not fit. Ben asks whether the drink is very sweet."
+            "vi": "Đúng. Lựa chọn này phù hợp với tình huống.",
+            "en": "Correct. This fits the situation."
           },
           {
-            "vi": "“Kích thước” không phù hợp. Ben hỏi đồ uống có ngọt lắm không.",
-            "en": "“Its size” does not fit. Ben asks whether the drink is very sweet."
+            "vi": "Không phù hợp: A completed action không trả lời đúng tình huống.",
+            "en": "Not quite: A completed action does not fit the situation."
           },
           {
-            "vi": "Đúng. Ben hỏi đồ uống có ngọt lắm không.",
-            "en": "Correct. Ben asks whether the drink is very sweet."
+            "vi": "Không phù hợp: A person’s name không trả lời đúng tình huống.",
+            "en": "Not quite: A person’s name does not fit the situation."
           },
           {
-            "vi": "“Nhiệt độ” không phù hợp. Ben hỏi đồ uống có ngọt lắm không.",
-            "en": "“Its temperature” does not fit. Ben asks whether the drink is very sweet."
+            "vi": "Không phù hợp: A future appointment không trả lời đúng tình huống.",
+            "en": "Not quite: A future appointment does not fit the situation."
           }
         ]
       },
-      "id": 5
+      "id": 5,
+      "quizType": "grammar",
+      "showGrammarBeforeQuestion": true,
+      "optionSourceLocale": "en"
     },
     {
       "type": "fillBlank",
@@ -483,16 +507,19 @@
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-02.mp3",
       "parts": [
         "It's ",
-        " sweet, but we can use ",
+        " sweet, but we ",
+        " use ",
         " maple syrup."
       ],
       "answers": [
         "lightly",
+        "can",
         "less"
       ],
       "blankFeedback": [
-        "Điền “lightly” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “less” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“lightly” dùng để diễn đạt nhẹ trong câu này.",
+        "“can” dùng để diễn đạt có thể trong câu này.",
+        "“less” dùng để diễn đạt ít hơn trong câu này."
       ],
       "localized": {
         "title": {
@@ -500,84 +527,45 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “lightly” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “less” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“lightly” dùng để diễn đạt nhẹ trong câu này.",
+            "“can” dùng để diễn đạt có thể trong câu này.",
+            "“less” dùng để diễn đạt ít hơn trong câu này."
           ],
           "en": [
-            "Use “lightly” in this blank. Listen again for the correct word and its form.",
-            "Use “less” in this blank. Listen again for the correct word and its form."
+            "“lightly” is used to express to a small degree here.",
+            "“can” is used to express possibility here.",
+            "“less” is used to express a smaller amount here."
           ]
         }
       },
-      "id": 6
-    },
-    {
-      "type": "fillBlank",
-      "dialogueLineId": 5,
-      "speaker": "Ben",
-      "transcript": "Actually, I'd like less syrup and oat milk, please.",
-      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-03.mp3",
-      "parts": [
-        "Actually, I'd like ",
-        " syrup and ",
-        " milk, please."
-      ],
-      "answers": [
-        "less",
-        "oat"
-      ],
-      "blankFeedback": [
-        "Điền “less” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “oat” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
-      ],
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Điền “less” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “oat” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
-          ],
-          "en": [
-            "Use “less” in this blank. Listen again for the correct word and its form.",
-            "Use “oat” in this blank. Listen again for the correct word and its form."
-          ]
-        }
-      },
-      "id": 7
+      "id": 6,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
-      "dialogueLineId": 5,
-      "speaker": "Ben",
-      "transcript": "Actually, I'd like less syrup and oat milk, please.",
+      "dialogueLineId": 4,
+      "speaker": "Alex",
+      "transcript": "It's lightly sweet, but we can use less maple syrup.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-03.mp3",
-      "question": "Ben muốn đổi sang loại sữa nào?",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-02.mp3",
+      "question": "Nhân viên nói có thể điều chỉnh đồ uống thế nào?",
       "options": [
-        "Sữa bò",
-        "Sữa hạnh nhân",
-        "Sữa dừa",
-        "Sữa yến mạch"
+        "Make the cup larger",
+        "Use a smaller amount of sweetener",
+        "Remove all the milk",
+        "Add another espresso shot"
       ],
-      "answer": "Sữa yến mạch",
+      "answer": "Use a smaller amount of sweetener",
       "optionFeedback": [
-        "“Sữa bò” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-        "“Sữa hạnh nhân” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-        "“Sữa dừa” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-        "Đúng. Ben yêu cầu dùng sữa yến mạch."
+        "“Tăng kích cỡ ly” không phù hợp. Nhân viên đề nghị giảm lượng si-rô.",
+        "Đúng. Nhân viên đề nghị giảm lượng si-rô.",
+        "“Bỏ toàn bộ sữa” không phù hợp. Nhân viên đề nghị giảm lượng si-rô.",
+        "“Thêm một lượt espresso” không phù hợp. Nhân viên đề nghị giảm lượng si-rô."
       ],
       "localized": {
         "title": {
@@ -589,47 +577,249 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben muốn đổi sang loại sữa nào?",
-          "en": "Which milk does Ben request?"
+          "vi": "Nhân viên nói có thể điều chỉnh đồ uống thế nào?",
+          "en": "What adjustment does the server offer?"
         },
         "options": [
           {
-            "vi": "Sữa bò",
-            "en": "Cow milk"
+            "vi": "Tăng kích cỡ ly",
+            "en": "Make the cup larger"
           },
           {
-            "vi": "Sữa hạnh nhân",
-            "en": "Almond milk"
+            "vi": "Giảm lượng chất tạo ngọt",
+            "en": "Use a smaller amount of sweetener"
           },
           {
-            "vi": "Sữa dừa",
-            "en": "Coconut milk"
+            "vi": "Bỏ toàn bộ sữa",
+            "en": "Remove all the milk"
           },
           {
-            "vi": "Sữa yến mạch",
-            "en": "Oat milk"
+            "vi": "Thêm một lượt espresso",
+            "en": "Add another espresso shot"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Sữa bò” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-            "en": "“Cow milk” does not fit. Ben requests oat milk."
+            "vi": "“Tăng kích cỡ ly” không phù hợp. Nhân viên đề nghị giảm lượng si-rô.",
+            "en": "Not quite: Make the cup larger does not fit the situation."
           },
           {
-            "vi": "“Sữa hạnh nhân” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-            "en": "“Almond milk” does not fit. Ben requests oat milk."
+            "vi": "Đúng. Nhân viên đề nghị giảm lượng si-rô.",
+            "en": "Correct. This fits the situation."
           },
           {
-            "vi": "“Sữa dừa” không phù hợp. Ben yêu cầu dùng sữa yến mạch.",
-            "en": "“Coconut milk” does not fit. Ben requests oat milk."
+            "vi": "“Bỏ toàn bộ sữa” không phù hợp. Nhân viên đề nghị giảm lượng si-rô.",
+            "en": "Not quite: Remove all the milk does not fit the situation."
           },
           {
-            "vi": "Đúng. Ben yêu cầu dùng sữa yến mạch.",
-            "en": "Correct. Ben requests oat milk."
+            "vi": "“Thêm một lượt espresso” không phù hợp. Nhân viên đề nghị giảm lượng si-rô.",
+            "en": "Not quite: Add another espresso shot does not fit the situation."
           }
         ]
       },
-      "id": 8
+      "id": 7,
+      "quizType": "comprehension",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Actually, I'd like less syrup and oat milk, please.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-03.mp3",
+      "parts": [
+        "Actually, I'd ",
+        " less ",
+        " and oat milk, ",
+        "."
+      ],
+      "answers": [
+        "like",
+        "syrup",
+        "please"
+      ],
+      "blankFeedback": [
+        "“like” dùng để diễn đạt muốn hoặc thích trong câu này.",
+        "“syrup” dùng để diễn đạt si-rô trong câu này.",
+        "“please” dùng để diễn đạt làm ơn; nhé trong câu này."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“like” dùng để diễn đạt muốn hoặc thích trong câu này.",
+            "“syrup” dùng để diễn đạt si-rô trong câu này.",
+            "“please” dùng để diễn đạt làm ơn; nhé trong câu này."
+          ],
+          "en": [
+            "“like” is used to express a polite preference here.",
+            "“syrup” is used to express a sweet liquid here.",
+            "“please” is used to express a polite request here."
+          ]
+        }
+      },
+      "id": 8,
+      "instruction": "Nghe và điền các từ còn thiếu."
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Actually, I'd like less syrup and oat milk, please.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-03.mp3",
+      "question": "Cụm `I’d like` giúp Ben thể hiện điều gì?",
+      "options": [
+        "An angry complaint",
+        "A polite request",
+        "A promise to pay",
+        "An apology for being late"
+      ],
+      "answer": "A polite request",
+      "optionFeedback": [
+        "“Lời phàn nàn giận dữ” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+        "Đúng. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+        "“Lời hứa thanh toán” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+        "“Lời xin lỗi vì đến muộn” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Cụm `I’d like` giúp Ben thể hiện điều gì?",
+          "en": "What does `I’d like` express here?"
+        },
+        "options": [
+          {
+            "vi": "Lời phàn nàn giận dữ",
+            "en": "An angry complaint"
+          },
+          {
+            "vi": "Lời yêu cầu lịch sự",
+            "en": "A polite request"
+          },
+          {
+            "vi": "Lời hứa thanh toán",
+            "en": "A promise to pay"
+          },
+          {
+            "vi": "Lời xin lỗi vì đến muộn",
+            "en": "An apology for being late"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "“Lời phàn nàn giận dữ” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+            "en": "Not quite: An angry complaint does not fit the situation."
+          },
+          {
+            "vi": "Đúng. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+            "en": "Correct. This fits the situation."
+          },
+          {
+            "vi": "“Lời hứa thanh toán” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+            "en": "Not quite: A promise to pay does not fit the situation."
+          },
+          {
+            "vi": "“Lời xin lỗi vì đến muộn” không phù hợp. Ben dùng cụm này để yêu cầu một cách lịch sự.",
+            "en": "Not quite: An apology for being late does not fit the situation."
+          }
+        ]
+      },
+      "id": 9,
+      "quizType": "intent",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
+    },
+    {
+      "type": "multipleChoice",
+      "dialogueLineId": 5,
+      "speaker": "Ben",
+      "transcript": "Actually, I'd like less syrup and oat milk, please.",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-03.mp3",
+      "question": "Trong `I’d like`, `I’d` là dạng rút gọn của cụm nào?",
+      "options": [
+        "`I have`",
+        "`I am`",
+        "`I would`",
+        "`I can`"
+      ],
+      "answer": "`I would`",
+      "optionFeedback": [
+        "`I have` rút gọn thành `I’ve`.",
+        "`I am` rút gọn thành `I’m`.",
+        "Đúng. `I’d` là dạng rút gọn của `I would`.",
+        "`I can` không rút gọn thành `I’d`."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Kiểm tra mức độ hiểu",
+          "en": "Check your understanding"
+        },
+        "instruction": {
+          "vi": "Chọn câu trả lời phù hợp.",
+          "en": "Choose the best answer."
+        },
+        "question": {
+          "vi": "Trong `I’d like`, `I’d` là dạng rút gọn của cụm nào?",
+          "en": "What is `I’d` short for in `I’d like`?"
+        },
+        "options": [
+          {
+            "vi": "`I have`",
+            "en": "`I have`"
+          },
+          {
+            "vi": "`I am`",
+            "en": "`I am`"
+          },
+          {
+            "vi": "`I would`",
+            "en": "`I would`"
+          },
+          {
+            "vi": "`I can`",
+            "en": "`I can`"
+          }
+        ],
+        "optionFeedback": [
+          {
+            "vi": "`I have` rút gọn thành `I’ve`.",
+            "en": "`I have` contracts to `I’ve`."
+          },
+          {
+            "vi": "`I am` rút gọn thành `I’m`.",
+            "en": "`I am` contracts to `I’m`."
+          },
+          {
+            "vi": "Đúng. `I’d` là dạng rút gọn của `I would`.",
+            "en": "Correct. `I’d` is short for `I would`."
+          },
+          {
+            "vi": "`I can` không rút gọn thành `I’d`.",
+            "en": "`I can` does not contract to `I’d`."
+          }
+        ]
+      },
+      "id": 10,
+      "quizType": "grammar",
+      "showGrammarBeforeQuestion": true
     },
     {
       "type": "fillBlank",
@@ -640,16 +830,19 @@
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-03.mp3",
       "parts": [
         "Of course. Oat milk ",
-        " really ",
-        " in this drink."
+        " ",
+        " well in this ",
+        "."
       ],
       "answers": [
         "works",
-        "well"
+        "really",
+        "drink"
       ],
       "blankFeedback": [
-        "Điền “works” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “well” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“works” dùng để diễn đạt phù hợp trong câu này.",
+        "“really” dùng để diễn đạt thật sự trong câu này.",
+        "“drink” dùng để diễn đạt đồ uống trong câu này."
       ],
       "localized": {
         "title": {
@@ -657,21 +850,24 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “works” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “well” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“works” dùng để diễn đạt phù hợp trong câu này.",
+            "“really” dùng để diễn đạt thật sự trong câu này.",
+            "“drink” dùng để diễn đạt đồ uống trong câu này."
           ],
           "en": [
-            "Use “works” in this blank. Listen again for the correct word and its form.",
-            "Use “well” in this blank. Listen again for the correct word and its form."
+            "“works” is used to express suits the drink here.",
+            "“really” is used to express emphasis here.",
+            "“drink” is used to express the beverage here."
           ]
         }
       },
-      "id": 9
+      "id": 11,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "fillBlank",
@@ -681,17 +877,20 @@
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-04.mp3",
       "parts": [
-        "Great! Can I ",
+        "Great! ",
+        " I ",
         " that in a ",
         " size?"
       ],
       "answers": [
+        "Can",
         "get",
         "medium"
       ],
       "blankFeedback": [
-        "Điền “get” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “medium” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“Can” dùng để diễn đạt có thể trong câu này.",
+        "“get” dùng để diễn đạt gọi hoặc lấy trong câu này.",
+        "“medium” dùng để diễn đạt cỡ vừa trong câu này."
       ],
       "localized": {
         "title": {
@@ -699,42 +898,98 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “get” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “medium” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“Can” dùng để diễn đạt có thể trong câu này.",
+            "“get” dùng để diễn đạt gọi hoặc lấy trong câu này.",
+            "“medium” dùng để diễn đạt cỡ vừa trong câu này."
           ],
           "en": [
-            "Use “get” in this blank. Listen again for the correct word and its form.",
-            "Use “medium” in this blank. Listen again for the correct word and its form."
+            "“Can” is used to express possibility here.",
+            "“get” is used to express ordering or receiving here.",
+            "“medium” is used to express the middle size here."
           ]
         }
       },
-      "id": 10
+      "id": 12,
+      "instruction": "Nghe và điền các từ còn thiếu."
+    },
+    {
+      "type": "fillBlank",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Sure. Would you like regular ice or just a little?",
+      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-04.mp3",
+      "parts": [
+        "Sure. ",
+        " you ",
+        " regular ",
+        " or just a ",
+        "?"
+      ],
+      "answers": [
+        "Would",
+        "like",
+        "ice",
+        "little"
+      ],
+      "blankFeedback": [
+        "“Would” dùng để diễn đạt lời hỏi lịch sự trong câu này.",
+        "“like” dùng để diễn đạt muốn hoặc thích trong câu này.",
+        "“ice” dùng để diễn đạt đá trong câu này.",
+        "“little” dùng để diễn đạt một ít trong câu này."
+      ],
+      "localized": {
+        "title": {
+          "vi": "Điền từ còn thiếu",
+          "en": "Fill in the blanks"
+        },
+        "instruction": {
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
+        },
+        "blankFeedback": {
+          "vi": [
+            "“Would” dùng để diễn đạt lời hỏi lịch sự trong câu này.",
+            "“like” dùng để diễn đạt muốn hoặc thích trong câu này.",
+            "“ice” dùng để diễn đạt đá trong câu này.",
+            "“little” dùng để diễn đạt một ít trong câu này."
+          ],
+          "en": [
+            "“Would” is used to express a polite question here.",
+            "“like” is used to express a polite preference here.",
+            "“ice” is used to express frozen water here.",
+            "“little” is used to express a small amount here."
+          ]
+        }
+      },
+      "id": 13,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
-      "dialogueLineId": 7,
-      "speaker": "Ben",
-      "transcript": "Great! Can I get that in a medium size?",
+      "dialogueLineId": 8,
+      "speaker": "Alex",
+      "transcript": "Sure. Would you like regular ice or just a little?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-04.mp3",
-      "question": "Ben chọn cỡ nào?",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-04.mp3",
+      "question": "Nhân viên hỏi về lượng đá để làm gì?",
       "options": [
-        "Cỡ vừa",
-        "Cỡ nhỏ",
-        "Cỡ lớn",
-        "Cỡ gia đình"
+        "To refuse the order",
+        "To ask Ben to leave",
+        "To change the payment method",
+        "To check Ben’s preference"
       ],
-      "answer": "Cỡ vừa",
+      "answer": "To check Ben’s preference",
       "optionFeedback": [
-        "Đúng. Ben xin đồ uống cỡ vừa.",
-        "“Cỡ nhỏ” không phù hợp. Ben xin đồ uống cỡ vừa.",
-        "“Cỡ lớn” không phù hợp. Ben xin đồ uống cỡ vừa.",
-        "“Cỡ gia đình” không phù hợp. Ben xin đồ uống cỡ vừa."
+        "“Từ chối đơn hàng” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+        "“Mời Ben rời quán” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+        "“Đổi phương thức thanh toán” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+        "Đúng. Nhân viên hỏi Ben thích lượng đá như thế nào."
       ],
       "localized": {
         "title": {
@@ -746,89 +1001,50 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben chọn cỡ nào?",
-          "en": "Which size does Ben choose?"
+          "vi": "Nhân viên hỏi về lượng đá để làm gì?",
+          "en": "Why does the server ask about the ice?"
         },
         "options": [
           {
-            "vi": "Cỡ vừa",
-            "en": "Medium"
+            "vi": "Từ chối đơn hàng",
+            "en": "To refuse the order"
           },
           {
-            "vi": "Cỡ nhỏ",
-            "en": "Small"
+            "vi": "Mời Ben rời quán",
+            "en": "To ask Ben to leave"
           },
           {
-            "vi": "Cỡ lớn",
-            "en": "Large"
+            "vi": "Đổi phương thức thanh toán",
+            "en": "To change the payment method"
           },
           {
-            "vi": "Cỡ gia đình",
-            "en": "Family size"
+            "vi": "Kiểm tra sở thích của Ben",
+            "en": "To check Ben’s preference"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Đúng. Ben xin đồ uống cỡ vừa.",
-            "en": "Correct. Ben asks for a medium drink."
+            "vi": "“Từ chối đơn hàng” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+            "en": "Not quite: To refuse the order does not fit the situation."
           },
           {
-            "vi": "“Cỡ nhỏ” không phù hợp. Ben xin đồ uống cỡ vừa.",
-            "en": "“Small” does not fit. Ben asks for a medium drink."
+            "vi": "“Mời Ben rời quán” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+            "en": "Not quite: To ask Ben to leave does not fit the situation."
           },
           {
-            "vi": "“Cỡ lớn” không phù hợp. Ben xin đồ uống cỡ vừa.",
-            "en": "“Large” does not fit. Ben asks for a medium drink."
+            "vi": "“Đổi phương thức thanh toán” không phù hợp. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+            "en": "Not quite: To change the payment method does not fit the situation."
           },
           {
-            "vi": "“Cỡ gia đình” không phù hợp. Ben xin đồ uống cỡ vừa.",
-            "en": "“Family size” does not fit. Ben asks for a medium drink."
+            "vi": "Đúng. Nhân viên hỏi Ben thích lượng đá như thế nào.",
+            "en": "Correct. This fits the situation."
           }
         ]
       },
-      "id": 11
-    },
-    {
-      "type": "fillBlank",
-      "dialogueLineId": 8,
-      "speaker": "Alex",
-      "transcript": "Sure. Would you like regular ice or just a little?",
-      "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-04.mp3",
-      "parts": [
-        "Sure. Would you like ",
-        " ice or just a ",
-        "?"
-      ],
-      "answers": [
-        "regular",
-        "little"
-      ],
-      "blankFeedback": [
-        "Điền “regular” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “little” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
-      ],
-      "localized": {
-        "title": {
-          "vi": "Điền từ còn thiếu",
-          "en": "Fill in the blanks"
-        },
-        "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
-        },
-        "blankFeedback": {
-          "vi": [
-            "Điền “regular” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “little” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
-          ],
-          "en": [
-            "Use “regular” in this blank. Listen again for the correct word and its form.",
-            "Use “little” in this blank. Listen again for the correct word and its form."
-          ]
-        }
-      },
-      "id": 12
+      "id": 14,
+      "quizType": "intent",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
     },
     {
       "type": "fillBlank",
@@ -839,16 +1055,22 @@
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-05.mp3",
       "parts": [
         "Just a ",
-        ", please. I don't want it too ",
+        ", please. ",
+        " don't ",
+        " it too ",
         "."
       ],
       "answers": [
         "little",
+        "I",
+        "want",
         "cold"
       ],
       "blankFeedback": [
-        "Điền “little” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “cold” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“little” dùng để diễn đạt một ít trong câu này.",
+        "“I” dùng để diễn đạt người nói trong câu này.",
+        "“want” dùng để diễn đạt muốn trong câu này.",
+        "“cold” dùng để diễn đạt lạnh trong câu này."
       ],
       "localized": {
         "title": {
@@ -856,21 +1078,26 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “little” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “cold” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“little” dùng để diễn đạt một ít trong câu này.",
+            "“I” dùng để diễn đạt người nói trong câu này.",
+            "“want” dùng để diễn đạt muốn trong câu này.",
+            "“cold” dùng để diễn đạt lạnh trong câu này."
           ],
           "en": [
-            "Use “little” in this blank. Listen again for the correct word and its form.",
-            "Use “cold” in this blank. Listen again for the correct word and its form."
+            "“little” is used to express a small amount here.",
+            "“I” is used to express the speaker here.",
+            "“want” is used to express a preference here.",
+            "“cold” is used to express a low temperature here."
           ]
         }
       },
-      "id": 13
+      "id": 15,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
@@ -879,19 +1106,19 @@
       "transcript": "Just a little, please. I don't want it too cold.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-05.mp3",
-      "question": "Vì sao Ben muốn ít đá?",
+      "question": "Vì sao Ben chỉ muốn một ít đá?",
       "options": [
-        "Anh thích nhiều sữa hơn",
-        "Anh không muốn đồ uống quá lạnh",
-        "Anh không thích vị cà phê",
-        "Anh muốn cốc lớn hơn"
+        "He is sharing the drink",
+        "He wants a bigger cup",
+        "He prefers a warmer drink",
+        "He wants more syrup"
       ],
-      "answer": "Anh không muốn đồ uống quá lạnh",
+      "answer": "He prefers a warmer drink",
       "optionFeedback": [
-        "“Anh thích nhiều sữa hơn” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh.",
-        "Đúng. Ben nói anh không muốn đồ uống quá lạnh.",
-        "“Anh không thích vị cà phê” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh.",
-        "“Anh muốn cốc lớn hơn” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh."
+        "“Ben chia đồ uống với người khác” không phù hợp. Ben nói không muốn đồ uống quá lạnh.",
+        "“Ben muốn ly lớn hơn” không phù hợp. Ben nói không muốn đồ uống quá lạnh.",
+        "Đúng. Ben nói không muốn đồ uống quá lạnh.",
+        "“Ben muốn thêm si-rô” không phù hợp. Ben nói không muốn đồ uống quá lạnh."
       ],
       "localized": {
         "title": {
@@ -903,47 +1130,50 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Vì sao Ben muốn ít đá?",
-          "en": "Why does Ben want less ice?"
+          "vi": "Vì sao Ben chỉ muốn một ít đá?",
+          "en": "Why does Ben want only a little ice?"
         },
         "options": [
           {
-            "vi": "Anh thích nhiều sữa hơn",
-            "en": "He wants more milk"
+            "vi": "Ben chia đồ uống với người khác",
+            "en": "He is sharing the drink"
           },
           {
-            "vi": "Anh không muốn đồ uống quá lạnh",
-            "en": "He does not want the drink too cold"
+            "vi": "Ben muốn ly lớn hơn",
+            "en": "He wants a bigger cup"
           },
           {
-            "vi": "Anh không thích vị cà phê",
-            "en": "He dislikes coffee"
+            "vi": "Ben không muốn đồ uống quá lạnh",
+            "en": "He prefers a warmer drink"
           },
           {
-            "vi": "Anh muốn cốc lớn hơn",
-            "en": "He wants a larger cup"
+            "vi": "Ben muốn thêm si-rô",
+            "en": "He wants more syrup"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Anh thích nhiều sữa hơn” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh.",
-            "en": "“He wants more milk” does not fit. Ben says he does not want the drink too cold."
+            "vi": "“Ben chia đồ uống với người khác” không phù hợp. Ben nói không muốn đồ uống quá lạnh.",
+            "en": "Not quite: He is sharing the drink does not fit the situation."
           },
           {
-            "vi": "Đúng. Ben nói anh không muốn đồ uống quá lạnh.",
-            "en": "Correct. Ben says he does not want the drink too cold."
+            "vi": "“Ben muốn ly lớn hơn” không phù hợp. Ben nói không muốn đồ uống quá lạnh.",
+            "en": "Not quite: He wants a bigger cup does not fit the situation."
           },
           {
-            "vi": "“Anh không thích vị cà phê” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh.",
-            "en": "“He dislikes coffee” does not fit. Ben says he does not want the drink too cold."
+            "vi": "Đúng. Ben nói không muốn đồ uống quá lạnh.",
+            "en": "Correct. This fits the situation."
           },
           {
-            "vi": "“Anh muốn cốc lớn hơn” không phù hợp. Ben nói anh không muốn đồ uống quá lạnh.",
-            "en": "“He wants a larger cup” does not fit. Ben says he does not want the drink too cold."
+            "vi": "“Ben muốn thêm si-rô” không phù hợp. Ben nói không muốn đồ uống quá lạnh.",
+            "en": "Not quite: He wants more syrup does not fit the situation."
           }
         ]
       },
-      "id": 14
+      "id": 16,
+      "quizType": "comprehension",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
     },
     {
       "type": "fillBlank",
@@ -953,17 +1183,23 @@
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-05.mp3",
       "parts": [
-        "Good call. We've got a ",
-        " ",
-        " by the window."
+        "Good call. We've ",
+        " a ",
+        " table ",
+        " the ",
+        "."
       ],
       "answers": [
+        "got",
         "nice",
-        "table"
+        "by",
+        "window"
       ],
       "blankFeedback": [
-        "Điền “nice” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “table” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“got” dùng để diễn đạt có trong câu này.",
+        "“nice” dùng để diễn đạt đẹp trong câu này.",
+        "“by” dùng để diễn đạt cạnh trong câu này.",
+        "“window” dùng để diễn đạt cửa sổ trong câu này."
       ],
       "localized": {
         "title": {
@@ -971,21 +1207,26 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “nice” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “table” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“got” dùng để diễn đạt có trong câu này.",
+            "“nice” dùng để diễn đạt đẹp trong câu này.",
+            "“by” dùng để diễn đạt cạnh trong câu này.",
+            "“window” dùng để diễn đạt cửa sổ trong câu này."
           ],
           "en": [
-            "Use “nice” in this blank. Listen again for the correct word and its form.",
-            "Use “table” in this blank. Listen again for the correct word and its form."
+            "“got” is used to express having something here.",
+            "“nice” is used to express pleasant here.",
+            "“by” is used to express next to here.",
+            "“window” is used to express the glass opening here."
           ]
         }
       },
-      "id": 15
+      "id": 17,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "fillBlank",
@@ -995,17 +1236,23 @@
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-06.mp3",
       "parts": [
-        "Sounds good to me. ",
-        " much ",
+        "",
+        " good to ",
+        ". How ",
+        " ",
         " the latte?"
       ],
       "answers": [
-        "How",
+        "Sounds",
+        "me",
+        "much",
         "is"
       ],
       "blankFeedback": [
-        "“How much” dùng để hỏi giá.",
-        "“is” nối câu hỏi với món đồ được hỏi giá."
+        "“Sounds” dùng để diễn đạt nghe có vẻ trong câu này.",
+        "“me” dùng để diễn đạt người nói trong câu này.",
+        "“much” dùng để diễn đạt bao nhiêu trong câu này.",
+        "“is” dùng để diễn đạt ý hỏi giá trong cấu trúc này trong câu này."
       ],
       "localized": {
         "title": {
@@ -1013,21 +1260,26 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "“How much” dùng để hỏi giá.",
-            "“is” nối câu hỏi với món đồ được hỏi giá."
+            "“Sounds” dùng để diễn đạt nghe có vẻ trong câu này.",
+            "“me” dùng để diễn đạt người nói trong câu này.",
+            "“much” dùng để diễn đạt bao nhiêu trong câu này.",
+            "“is” dùng để diễn đạt ý hỏi giá trong cấu trúc này trong câu này."
           ],
           "en": [
-            "“How much” asks about the price.",
-            "“is” links the price question to the item."
+            "“Sounds” is used to express giving an impression here.",
+            "“me” is used to express the speaker here.",
+            "“much” is used to express an amount here.",
+            "“is” is used to express a question about the price here."
           ]
         }
       },
-      "id": 16
+      "id": 18,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "fillBlank",
@@ -1038,16 +1290,22 @@
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-06.mp3",
       "parts": [
         "It's ",
-        " dollars. Would you like to pay by ",
+        " dollars. ",
+        " you like to ",
+        " by ",
         "?"
       ],
       "answers": [
         "five",
+        "Would",
+        "pay",
         "card"
       ],
       "blankFeedback": [
-        "Điền “five” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-        "Điền “card” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+        "“five” dùng để diễn đạt năm trong câu này.",
+        "“Would” dùng để diễn đạt lời hỏi lịch sự trong câu này.",
+        "“pay” dùng để diễn đạt thanh toán trong câu này.",
+        "“card” dùng để diễn đạt thẻ trong câu này."
       ],
       "localized": {
         "title": {
@@ -1055,21 +1313,26 @@
           "en": "Fill in the blanks"
         },
         "instruction": {
-          "vi": "Nghe câu thoại và điền hai từ còn thiếu.",
-          "en": "Listen and fill in the two missing words."
+          "vi": "Nghe và điền các từ còn thiếu.",
+          "en": "Listen and fill in the missing words."
         },
         "blankFeedback": {
           "vi": [
-            "Điền “five” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ.",
-            "Điền “card” vào vị trí còn thiếu. Nghe lại câu để chọn đúng từ và dạng từ."
+            "“five” dùng để diễn đạt năm trong câu này.",
+            "“Would” dùng để diễn đạt lời hỏi lịch sự trong câu này.",
+            "“pay” dùng để diễn đạt thanh toán trong câu này.",
+            "“card” dùng để diễn đạt thẻ trong câu này."
           ],
           "en": [
-            "Use “five” in this blank. Listen again for the correct word and its form.",
-            "Use “card” in this blank. Listen again for the correct word and its form."
+            "“five” is used to express the number 5 here.",
+            "“Would” is used to express a polite question here.",
+            "“pay” is used to express give money for the order here.",
+            "“card” is used to express a payment card here."
           ]
         }
       },
-      "id": 17
+      "id": 19,
+      "instruction": "Nghe và điền các từ còn thiếu."
     },
     {
       "type": "multipleChoice",
@@ -1078,19 +1341,19 @@
       "transcript": "It's five dollars. Would you like to pay by card?",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
       "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-06.mp3",
-      "question": "Alex nói ly latte giá bao nhiêu?",
+      "question": "Nhân viên hỏi Ben có muốn trả bằng thẻ không. Câu đáp nào phù hợp?",
       "options": [
-        "Ba đô la",
-        "Bốn đô la",
-        "Năm đô la",
-        "Sáu đô la"
+        "Could I have another coffee?",
+        "How much is the latte?",
+        "Could I get some extra ice?",
+        "Yes, I will pay by card."
       ],
-      "answer": "Năm đô la",
+      "answer": "Yes, I will pay by card.",
       "optionFeedback": [
-        "“Ba đô la” không phù hợp. Alex báo giá năm đô la.",
-        "“Bốn đô la” không phù hợp. Alex báo giá năm đô la.",
-        "Đúng. Alex báo giá năm đô la.",
-        "“Sáu đô la” không phù hợp. Alex báo giá năm đô la."
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+        "Đúng. Câu này đáp lại trực tiếp: nhân viên đang hỏi cách thanh toán."
       ],
       "localized": {
         "title": {
@@ -1102,68 +1365,71 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Alex nói ly latte giá bao nhiêu?",
-          "en": "How much does Alex say the latte costs?"
+          "vi": "Nhân viên hỏi Ben có muốn trả bằng thẻ không. Câu đáp nào phù hợp?",
+          "en": "The server asks whether Ben wants to pay by card. Which reply fits?"
         },
         "options": [
           {
-            "vi": "Ba đô la",
-            "en": "Three dollars"
+            "vi": "Could I have another coffee?",
+            "en": "Could I have another coffee?"
           },
           {
-            "vi": "Bốn đô la",
-            "en": "Four dollars"
+            "vi": "How much is the latte?",
+            "en": "How much is the latte?"
           },
           {
-            "vi": "Năm đô la",
-            "en": "Five dollars"
+            "vi": "Could I get some extra ice?",
+            "en": "Could I get some extra ice?"
           },
           {
-            "vi": "Sáu đô la",
-            "en": "Six dollars"
+            "vi": "Yes, I will pay by card.",
+            "en": "Yes, I will pay by card."
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Ba đô la” không phù hợp. Alex báo giá năm đô la.",
-            "en": "“Three dollars” does not fit. Alex says the price is five dollars."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+            "en": "This asks for another item or detail, while the server is asking about payment."
           },
           {
-            "vi": "“Bốn đô la” không phù hợp. Alex báo giá năm đô la.",
-            "en": "“Four dollars” does not fit. Alex says the price is five dollars."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+            "en": "This asks for another item or detail, while the server is asking about payment."
           },
           {
-            "vi": "Đúng. Alex báo giá năm đô la.",
-            "en": "Correct. Alex says the price is five dollars."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên đang hỏi cách thanh toán.",
+            "en": "This asks for another item or detail, while the server is asking about payment."
           },
           {
-            "vi": "“Sáu đô la” không phù hợp. Alex báo giá năm đô la.",
-            "en": "“Six dollars” does not fit. Alex says the price is five dollars."
+            "vi": "Đúng. Câu này đáp lại trực tiếp: nhân viên đang hỏi cách thanh toán.",
+            "en": "Correct. This responds directly: the server is asking about payment."
           }
         ]
       },
-      "id": 18
+      "id": 20,
+      "quizType": "response",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
     },
     {
       "type": "multipleChoice",
-      "dialogueLineId": 13,
-      "speaker": "Ben",
-      "transcript": "Yes, I'll pay by card. Thanks for your help!",
+      "dialogueLineId": 14,
+      "speaker": "Alex",
+      "transcript": "You're welcome! I'll bring it over when it's ready.",
       "scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/ben-07.mp3",
-      "question": "Ben chọn cách thanh toán nào?",
+      "audioUrl": "/dialogue/coffee-shop-a2/ordering-a-coffee/audio/alex-07.mp3",
+      "question": "Nhân viên sẽ mang đồ uống tới khi xong. Ben có thể đáp thế nào?",
       "options": [
-        "Tiền mặt",
-        "Phiếu quà tặng",
-        "Điểm thưởng",
-        "Thẻ"
+        "Could I see the menu again?",
+        "Thank you. I will wait here.",
+        "May I have a glass of water?",
+        "How much is the cake?"
       ],
-      "answer": "Thẻ",
+      "answer": "Thank you. I will wait here.",
       "optionFeedback": [
-        "“Tiền mặt” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-        "“Phiếu quà tặng” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-        "“Điểm thưởng” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-        "Đúng. Ben xác nhận anh trả bằng thẻ."
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới.",
+        "Đúng. Câu này đáp lại trực tiếp: nhân viên vừa nói sẽ mang món tới.",
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới.",
+        "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới."
       ],
       "localized": {
         "title": {
@@ -1175,47 +1441,50 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben chọn cách thanh toán nào?",
-          "en": "How does Ben choose to pay?"
+          "vi": "Nhân viên sẽ mang đồ uống tới khi xong. Ben có thể đáp thế nào?",
+          "en": "The server will bring the drink when it is ready. How can Ben reply?"
         },
         "options": [
           {
-            "vi": "Tiền mặt",
-            "en": "Cash"
+            "vi": "Could I see the menu again?",
+            "en": "Could I see the menu again?"
           },
           {
-            "vi": "Phiếu quà tặng",
-            "en": "A gift voucher"
+            "vi": "Thank you. I will wait here.",
+            "en": "Thank you. I will wait here."
           },
           {
-            "vi": "Điểm thưởng",
-            "en": "Reward points"
+            "vi": "May I have a glass of water?",
+            "en": "May I have a glass of water?"
           },
           {
-            "vi": "Thẻ",
-            "en": "Card"
+            "vi": "How much is the cake?",
+            "en": "How much is the cake?"
           }
         ],
         "optionFeedback": [
           {
-            "vi": "“Tiền mặt” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-            "en": "“Cash” does not fit. Ben confirms that he will pay by card."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới.",
+            "en": "This asks for another item or detail, while the server has just offered to bring the order."
           },
           {
-            "vi": "“Phiếu quà tặng” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-            "en": "“A gift voucher” does not fit. Ben confirms that he will pay by card."
+            "vi": "Đúng. Câu này đáp lại trực tiếp: nhân viên vừa nói sẽ mang món tới.",
+            "en": "Correct. This responds directly: the server has just offered to bring the order."
           },
           {
-            "vi": "“Điểm thưởng” không phù hợp. Ben xác nhận anh trả bằng thẻ.",
-            "en": "“Reward points” does not fit. Ben confirms that he will pay by card."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới.",
+            "en": "This asks for another item or detail, while the server has just offered to bring the order."
           },
           {
-            "vi": "Đúng. Ben xác nhận anh trả bằng thẻ.",
-            "en": "Correct. Ben confirms that he will pay by card."
+            "vi": "Câu này hỏi thêm món hoặc thông tin khác, trong khi nhân viên vừa nói sẽ mang món tới.",
+            "en": "This asks for another item or detail, while the server has just offered to bring the order."
           }
         ]
       },
-      "id": 19
+      "id": 21,
+      "quizType": "response",
+      "showGrammarBeforeQuestion": false,
+      "optionSourceLocale": "en"
     },
     {
       "type": "dialogueCloze",
@@ -1250,7 +1519,12 @@
           "dialogueLineId": 2,
           "speaker": "Alex",
           "parts": [
-            "Our iced maple latte is popular this time of year."
+            "Our iced maple latte is ",
+            {
+              "id": "2",
+              "blank": "popular"
+            },
+            " this time of year."
           ]
         },
         {
@@ -1259,7 +1533,7 @@
           "parts": [
             "That ",
             {
-              "id": "2",
+              "id": "3",
               "blank": "sounds"
             },
             " good. Is it very sweet?"
@@ -1269,7 +1543,12 @@
           "dialogueLineId": 4,
           "speaker": "Alex",
           "parts": [
-            "It's lightly sweet, but we can use less maple syrup."
+            "It's lightly sweet, but we can use less maple ",
+            {
+              "id": "4",
+              "blank": "syrup"
+            },
+            "."
           ]
         },
         {
@@ -1278,7 +1557,7 @@
           "parts": [
             "Actually, I'd like ",
             {
-              "id": "3",
+              "id": "5",
               "blank": "less"
             },
             " syrup and oat milk, please."
@@ -1288,7 +1567,12 @@
           "dialogueLineId": 6,
           "speaker": "Alex",
           "parts": [
-            "Of course. Oat milk works really well in this drink."
+            "Of course. Oat milk ",
+            {
+              "id": "6",
+              "blank": "works"
+            },
+            " really well in this drink."
           ]
         },
         {
@@ -1297,7 +1581,7 @@
           "parts": [
             "Great! Can I ",
             {
-              "id": "4",
+              "id": "7",
               "blank": "get"
             },
             " that in a medium size?"
@@ -1307,7 +1591,12 @@
           "dialogueLineId": 8,
           "speaker": "Alex",
           "parts": [
-            "Sure. Would you like regular ice or just a little?"
+            "Sure. Would you like ",
+            {
+              "id": "8",
+              "blank": "regular"
+            },
+            " ice or just a little?"
           ]
         },
         {
@@ -1316,7 +1605,7 @@
           "parts": [
             "Just a ",
             {
-              "id": "5",
+              "id": "9",
               "blank": "little"
             },
             ", please. I don't want it too cold."
@@ -1326,14 +1615,24 @@
           "dialogueLineId": 10,
           "speaker": "Alex",
           "parts": [
-            "Good call. We've got a nice table by the window."
+            "Good call. We've got a nice table by the ",
+            {
+              "id": "10",
+              "blank": "window"
+            },
+            "."
           ]
         },
         {
           "dialogueLineId": 11,
           "speaker": "Ben",
           "parts": [
-            "Sounds good to me. How much is the latte?"
+            "Sounds good to me. How ",
+            {
+              "id": "11",
+              "blank": "much"
+            },
+            " is the latte?"
           ]
         },
         {
@@ -1342,7 +1641,7 @@
           "parts": [
             "It's ",
             {
-              "id": "6",
+              "id": "12",
               "blank": "five"
             },
             " dollars. Would you like to pay by card?"
@@ -1352,18 +1651,28 @@
           "dialogueLineId": 13,
           "speaker": "Ben",
           "parts": [
-            "Yes, I'll pay by card. Thanks for your help!"
+            "Yes, I'll ",
+            {
+              "id": "13",
+              "blank": "pay"
+            },
+            " by card. Thanks for your help!"
           ]
         },
         {
           "dialogueLineId": 14,
           "speaker": "Alex",
           "parts": [
-            "You're welcome! I'll bring it over when it's ready."
+            "You're welcome! I'll bring it over when it's ",
+            {
+              "id": "14",
+              "blank": "ready"
+            },
+            "."
           ]
         }
       ],
-      "id": 20
+      "id": 22
     }
   ],
   "grammarNotes": [

@@ -146,6 +146,7 @@ try {
 		characters,
 		level,
 		a1ContentRulesVersion: selectedDialogue.a1ContentRulesVersion ?? course.a1ContentRulesVersion,
+		a2ContentRulesVersion: selectedDialogue.a2ContentRulesVersion ?? course.a2ContentRulesVersion,
 		situation,
 		thumbnail,
 
