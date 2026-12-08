@@ -20,7 +20,7 @@ const cors = require("cors");
 const cookieParser = require("cookie-parser");
 const csrfProtection = require("./middleware/csrfProtection");
 const { isMobileLoginRequest, isMobileSignupRequest } = require("./utils/mobileLoginRequest");
-const { trustNginxProxy } = require("./utils/trustedProxy");
+const { trustNginxProxy, useWebClientIp } = require("./utils/trustedProxy");
 // test CI/CD deployment
 
 const app = express();
@@ -38,6 +38,7 @@ const apiLimiter = rateLimit({
 	message: "Too many requests, try again later.",
 });
 // Global Middleware
+app.use(useWebClientIp); // Must run before every rate limiter.
 app.use(helmet());
 // Check all API mutations before CORS, body parsing or route side effects.
 app.use("/api/v1", csrfProtection);

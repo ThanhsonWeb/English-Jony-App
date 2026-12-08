@@ -18,13 +18,13 @@ export function selectedSessionCookies(cookieHeader = "") {
 	return null;
 }
 
-export async function resolveAccountLanguage(cookieHeader, apiBase, fetchImpl = fetch) {
+export async function resolveAccountLanguage(cookieHeader, apiBase, fetchImpl = fetch, extraHeaders = {}) {
 	const selected = selectedSessionCookies(cookieHeader);
 	if (!selected) return { authenticated: false };
 	try {
 		if (!apiBase) return { authenticated: null };
 		const response = await fetchImpl(`${apiBase.replace(/\/+$/, "")}/api/v1/users/me`, {
-			headers: { Cookie: selected, "Cache-Control": "no-store" },
+			headers: { ...extraHeaders, Cookie: selected, "Cache-Control": "no-store" },
 			cache: "no-store", redirect: "error", signal: AbortSignal.timeout(3000),
 		});
 		if (response.status === 401) return { authenticated: false };

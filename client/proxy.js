@@ -2,6 +2,7 @@ import createMiddleware from "next-intl/middleware";
 import { NextResponse } from "next/server";
 import { routing } from "./i18n/routing";
 import { resolveAccountLanguage } from "./i18n/accountLanguage.mjs";
+import { apiRequestHeaders, clientIdentityHeaders } from "./app/_lib/proxyClientHeaders.mjs";
 import { GUEST_LANGUAGE_COOKIE, guestLanguagePath, languagePath } from "./app/_lib/languagePreference.mjs";
 
 const guestRouting = createMiddleware({
@@ -11,6 +12,12 @@ const guestRouting = createMiddleware({
 const accountRouting = createMiddleware({ ...routing, localeDetection: false });
 
 export default async function proxy(request) {
+	// API calls only get the visitor's IP attached; next.config.js still rewrites them.
+	if (request.nextUrl.pathname.startsWith("/api/v1/")) {
+		return NextResponse.next({
+			request: { headers: apiRequestHeaders(request.headers, process.env.PROXY_SHARED_SECRET) },
+		});
+	}
 	let response;
 	if (request.method === "GET" && request.headers.get("rsc") === "1" && request.headers.get("sec-fetch-mode") !== "navigate") {
 		// This header selects public translation rendering, never authentication.
@@ -18,7 +25,8 @@ export default async function proxy(request) {
 		// The client context reconciles the locale with its confirmed session.
 		response = accountRouting(request);
 	} else {
-		const account = await resolveAccountLanguage(request.headers.get("cookie") || "", process.env.NEXT_PUBLIC_API_URL);
+		const account = await resolveAccountLanguage(request.headers.get("cookie") || "", process.env.NEXT_PUBLIC_API_URL,
+			fetch, clientIdentityHeaders(request.headers, process.env.PROXY_SHARED_SECRET));
 		if (account.authenticated) {
 			const pathname = languagePath(request.nextUrl.pathname, account.language);
 			if (pathname !== request.nextUrl.pathname) {
@@ -44,5 +52,5 @@ export default async function proxy(request) {
 }
 
 export const config = {
-	matcher: "/((?!api|_next|_vercel|.*\\..*).*)",
+	matcher: ["/((?!api|_next|_vercel|.*\\..*).*)", "/api/v1/:path*"],
 };

@@ -1,4 +1,5 @@
 const { isIP } = require("node:net");
+const { createHash, timingSafeEqual } = require("node:crypto");
 const { ipKeyGenerator } = require("express-rate-limit");
 const AppError = require("./appError");
 
@@ -25,4 +26,22 @@ function mobileClientIpKey(req) {
 	return ipKeyGenerator(address);
 }
 
-module.exports = { trustNginxProxy, mobileClientIpKey };
+const digest = value => createHash("sha256").update(value).digest();
+
+// Nginx only sees Vercel's IP for web traffic. Our Next.js proxy sends the real
+// visitor IP with a shared secret; without the correct secret it is ignored,
+// because anyone can call this API directly and invent headers.
+function useWebClientIp(req, res, next) {
+	const secret = process.env.PROXY_SHARED_SECRET;
+	const sent = req.headers["x-sj-proxy-secret"];
+	const address = req.headers["x-sj-client-ip"];
+	// Nothing after this point needs the secret, so no later log can contain it.
+	delete req.headers["x-sj-proxy-secret"];
+	if (secret && sent && timingSafeEqual(digest(sent), digest(secret))
+		&& isIP(address) && !address.includes("%")) {
+		Object.defineProperty(req, "ip", { value: address, configurable: true });
+	}
+	next();
+}
+
+module.exports = { trustNginxProxy, mobileClientIpKey, useWebClientIp };
