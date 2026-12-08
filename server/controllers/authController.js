@@ -27,7 +27,7 @@ const ACCOUNT_WRITE_TRANSACTION_OPTIONS = {
 
 // Public dummy bcrypt hash (cost 12); not a credential. Unknown/Google-only
 // accounts still perform a password comparison to reduce timing differences.
-const MOBILE_DUMMY_PASSWORD_HASH = "$2b$12$uHvOOyABqgSBKh7OsUZhL.PuqutnXOcHg/c6y2AfLKwXLr63fft0i";
+const DUMMY_PASSWORD_HASH = "$2b$12$uHvOOyABqgSBKh7OsUZhL.PuqutnXOcHg/c6y2AfLKwXLr63fft0i";
 
 const GOOGLE_OAUTH_STATE_COOKIE = "google_oauth_state";
 const GOOGLE_OAUTH_LOCALE_COOKIE = "google_oauth_locale";
@@ -168,13 +168,16 @@ exports.login = catchAsync(async (req, res, next) => {
 	const { email, password } = req.body;
 
 	// check email && password
-	if (!email || !password)
+	if (!email || !password || typeof email !== "string" || typeof password !== "string")
 		return next(new AppError("Vui lòng nhập đầy đủ email và mật khẩu!", 400));
 
 	// Find user and include password field
 	const user = await User.findOne({ email }).select(`${AUTH_USER_FIELDS} +password`);
+	// Always run bcrypt, even for unknown or Google-only accounts, so response
+	// time does not reveal whether an email is registered.
+	const correct = await (user || User.prototype).correctPassword(password, user?.password || DUMMY_PASSWORD_HASH);
 
-	if (!user || !(await user.correctPassword(password, user.password)) || !(await isStillActiveAccount(user))) {
+	if (!user?.password || !correct || !(await isStillActiveAccount(user))) {
 		return next(new AppError("Email hoặc mật khẩu không chính xác!", 401));
 	}
 
@@ -183,7 +186,7 @@ exports.login = catchAsync(async (req, res, next) => {
 exports.mobileLogin = catchAsync(async (req, res, next) => {
 	const { email, password } = req.mobileCredentials;
 	const user = await User.findOne({ email }).select(`${AUTH_USER_FIELDS} +password`);
-	const correct = await User.prototype.correctPassword(password, user?.password || MOBILE_DUMMY_PASSWORD_HASH);
+	const correct = await User.prototype.correctPassword(password, user?.password || DUMMY_PASSWORD_HASH);
 	if (!user?.password || !correct || !(await isStillActiveAccount(user))) {
 		return next(new AppError("Incorrect email or password.", 401));
 	}

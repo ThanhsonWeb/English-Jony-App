@@ -15,6 +15,8 @@ export function getAuthErrorMessage(data, t, fallback) {
 		["Password must be at most 72 UTF-8 bytes", "passwordTooLong"],
 		["Passwords are not the same", "passwordMismatch"],
 	];
-	const keys = new Set(rules.filter(([text]) => message.includes(text)).map(([, key]) => key));
+	// Case-insensitive: the server also sends "Please provide a valid email."
+	const lower = message.toLowerCase();
+	const keys = new Set(rules.filter(([text]) => lower.includes(text.toLowerCase())).map(([, key]) => key));
 	return keys.size ? [...keys].map(key => t(key)).join(" ") : t(fallback);
 }
