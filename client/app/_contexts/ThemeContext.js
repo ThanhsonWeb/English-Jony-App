@@ -11,7 +11,7 @@ import {
 	useSyncExternalStore,
 } from "react";
 
-import { applyTheme, getThemePreference, THEME_STORAGE_KEY, THEME_VALUES } from "@/app/_lib/theme.mjs";
+import { applyTheme, getThemePreference, LAST_THEME_STORAGE_KEY, THEME_STORAGE_KEY, THEME_VALUES } from "@/app/_lib/theme.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 
 let temporaryTheme = null;
@@ -55,6 +55,11 @@ export function ThemeProvider({ children }) {
 	const latestSelection = useRef(0);
 	const [saveError, setSaveError] = useState(null);
 
+	// The page is shown before React runs; mark when buttons actually respond.
+	useEffect(() => {
+		document.documentElement.dataset.hydrated = "true";
+	}, []);
+
 	useLayoutEffect(() => {
 		if (activeAccount.current.id !== userId) {
 			activeAccount.current = {
@@ -62,7 +67,12 @@ export function ThemeProvider({ children }) {
 				generation: activeAccount.current.generation + 1,
 			};
 		}
-		if (!loading) applyTheme(theme);
+		// While the session is loading, keep what themeScript painted.
+		if (loading) return;
+		applyTheme(theme);
+		try {
+			window.localStorage.setItem(LAST_THEME_STORAGE_KEY, theme);
+		} catch {}
 	}, [loading, theme, userId]);
 
 	useEffect(() => {
@@ -145,7 +155,7 @@ export function ThemeProvider({ children }) {
 
 	return (
 		<ThemeContext.Provider value={value}>
-			<div className={loading ? "contents invisible" : "contents"}>{children}</div>
+			<div className="contents">{children}</div>
 		</ThemeContext.Provider>
 	);
 }

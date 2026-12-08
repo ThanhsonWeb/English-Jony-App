@@ -177,7 +177,8 @@ function SignUpForm() {
 					</div>
 
 					{/* Form */}
-					<form onSubmit={handleSubmit} className="flex flex-col gap-4">
+					{/* post: a submit before hydration must not put the password in the URL. */}
+					<form method="post" onSubmit={handleSubmit} className="flex flex-col gap-4">
 						{(error || !googleClientId) && (
 							<div role="alert" className="rounded-xl border border-red-500/20 bg-red-500/10 px-4 py-3 text-sm text-red-400">
 								{error ||

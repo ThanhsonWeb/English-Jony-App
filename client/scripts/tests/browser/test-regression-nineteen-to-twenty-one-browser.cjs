@@ -145,7 +145,7 @@ async function oauthCase(browser, width, locale, theme) {
 	await p.route("**/api/v1/users/me", async route => { await gate; await route.fulfill({ json: { status: "success", data: { user: c.data.account } } }); });
 	try {
 		await p.goto(baseURL + c.prefix + "/oauth/google/callback", { waitUntil: "domcontentloaded", timeout: 60000 });
-		// The existing ThemeProvider hides children while restoring the session.
+		// The callback page shows its progress text while restoring the session.
 		await p.getByText(c.messages.Auth.finishingGoogleLogin, { exact: true }).waitFor({ state: "attached" });
 		await c.check(); release();
 		await p.waitForURL(url => url.pathname === c.prefix + "/wordlist");
