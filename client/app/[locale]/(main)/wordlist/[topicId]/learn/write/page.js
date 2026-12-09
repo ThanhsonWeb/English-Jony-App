@@ -4,8 +4,10 @@ import { useEffect, useLayoutEffect, useReducer, useRef, useState } from "react"
 import { useParams, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
-import { loadVocabulary, selectReviewWords, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
-import { selectFilteredReviewWords } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
+import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { makePracticeBatch, normalizeWritingAnswer } from "@/app/_lib/notebookPractice.mjs";
+import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
@@ -28,10 +30,6 @@ import {
 	ReviewStatus,
 } from "@/app/_components/review/ReviewLayout";
 
-function normalizeAnswer(value) {
-	return value.trim().toLowerCase();
-}
-
 export default function WriteReviewPage() {
 	const t = useTranslations("WordlistReview");
 	const tError = useTranslations("ErrorPages");
@@ -39,13 +37,14 @@ export default function WriteReviewPage() {
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const searchParams = useSearchParams();
-	const dueOnly = searchParams.get("reviewMode") === "due";
+	const dueOnly = searchParams.get("reviewMode") === "due" || searchParams.get("status") === "review";
 	const filterQuery = searchParams.toString();
 	const reviewKey = `${userId}:${topicId}:${filterQuery}`;
 	const router = useRouter();
 	const inputRef = useRef(null);
 	const sessionRef = useRef(null);
 	const originalWordsRef = useRef([]);
+	const [remainingWords, setRemainingWords] = useState([]);
 	const [words, setWords] = useState([]);
 	const [missedWords, setMissedWords] = useState([]);
 	const [questionState, dispatchQuestionState] = useReducer(reviewQuestionReducer, null, createReviewQuestionState);
@@ -66,20 +65,29 @@ export default function WriteReviewPage() {
 	const currentIndex = sessionState?.currentIndex ?? 0;
 	const waitingForContinue = sessionState?.waitingForContinue ?? false;
 	const currentWord = words[currentIndex];
+	const correctFeedback = useCorrectFeedback(state => {
+		dispatchQuestionState({ type: "session-changed", sessionState: state });
+		if (state.finished) setSessionFinished(true);
+	});
 
 	useLayoutEffect(() => {
 		if (authLoading) return;
 		if (!userId) return;
 		let cancelled = false;
 		const cached = resourceCache.read(userId, vocabularyKey(topicId), true).data;
+		function installWords(vocabulary) {
+			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
+			const batch = makePracticeBatch(candidates, dueOnly);
+			setRemainingWords(batch.remaining);
+			originalWordsRef.current = batch.selected;
+			sessionRef.current = createMistakeReviewSession(batch.selected.length);
+			dispatchQuestionState({ type: "session-changed", sessionState: sessionRef.current.getSnapshot() });
+			setWords(batch.selected);
+		}
 		if (Array.isArray(cached)) {
 			queueMicrotask(() => {
 				if (cancelled) return;
-				const reviewWords = selectFilteredReviewWords(cached, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(cached, { global: !topicId, dueOnly });
-				originalWordsRef.current = reviewWords;
-				sessionRef.current = createMistakeReviewSession(reviewWords.length);
-				dispatchQuestionState({ type: "session-changed", sessionState: sessionRef.current.getSnapshot() });
-				setWords(reviewWords);
+				installWords(cached);
 				setLoadedUserId(reviewKey);
 				setLoading(false);
 			});
@@ -88,13 +96,8 @@ export default function WriteReviewPage() {
 		async function fetchWords() {
 			try {
 				const vocabulary = await loadVocabulary(userId, topicId);
-				const reviewWords = selectFilteredReviewWords(vocabulary, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(vocabulary, { global: !topicId, dueOnly });
-
 				if (!cancelled && !Array.isArray(cached)) {
-					originalWordsRef.current = reviewWords;
-					sessionRef.current = createMistakeReviewSession(reviewWords.length);
-					dispatchQuestionState({ type: "session-changed", sessionState: sessionRef.current.getSnapshot() });
-					setWords(reviewWords);
+					installWords(vocabulary);
 				}
 			} catch (fetchError) {
 				if (!cancelled && !Array.isArray(cached)) {
@@ -127,15 +130,29 @@ export default function WriteReviewPage() {
 		}
 	}, [currentIndex, loading, sessionFinished, waitingForContinue]);
 
+	useEffect(() => {
+		if (!waitingForContinue) return;
+		function onKeyDown(event) {
+			if (event.key !== "Enter" || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+			event.preventDefault();
+			const next = sessionRef.current?.continueAfterWrong();
+			if (!next?.accepted) return;
+			dispatchQuestionState({ type: "session-changed", sessionState: next.state });
+			if (next.state.finished) setSessionFinished(true);
+		}
+		window.addEventListener("keydown", onKeyDown);
+		return () => window.removeEventListener("keydown", onKeyDown);
+	}, [waitingForContinue]);
+
 	function checkAnswer() {
-		if (!currentWord || !answer.trim() || sessionRef.current?.getSnapshot().waitingForContinue) return;
+		if (!currentWord || !answer.trim() || correctFeedback.pending || sessionRef.current?.getSnapshot().waitingForContinue) return;
 		setShowHint(false);
 		const submittedAnswer = answer;
 		const isCorrect =
-			normalizeAnswer(submittedAnswer) === normalizeAnswer(currentWord.english);
+			normalizeWritingAnswer(submittedAnswer) === normalizeWritingAnswer(currentWord.english);
 		const step = submitQuizletReviewAnswer({
 			reviewSave, session: sessionRef.current, index: currentIndex,
-			wordId: currentWord._id, mode: "writing", answer: submittedAnswer,
+			wordId: currentWord._id, mode: "writing", answer: isCorrect ? currentWord.english : submittedAnswer,
 			correctAnswer: currentWord.english,
 			practice: practiceMode, correct: isCorrect,
 		});
@@ -154,8 +171,7 @@ export default function WriteReviewPage() {
 			return;
 		}
 		dispatchQuestionState({ type: "feedback", value: { ...step.feedback, example: currentWord.example } });
-		dispatchQuestionState({ type: "session-changed", sessionState: step.state });
-		if (step.state.finished) setSessionFinished(true);
+		correctFeedback.start(step.state);
 	}
 
 	function continueAfterWrong() {
@@ -167,11 +183,12 @@ export default function WriteReviewPage() {
 
 	function handleSubmit(event) {
 		event.preventDefault();
-		if (waitingForContinue) continueAfterWrong();
+		if (correctFeedback.pending) correctFeedback.advance();
+		else if (waitingForContinue) continueAfterWrong();
 		else checkAnswer();
 	}
 
-	function restartReview(retryWords = originalWordsRef.current) {
+	function restartReview(retryWords = originalWordsRef.current, practice = true) {
 		setShowHint(false);
 		resetAnswers();
 		setWords(retryWords);
@@ -179,7 +196,7 @@ export default function WriteReviewPage() {
 		sessionRef.current = createMistakeReviewSession(retryWords.length);
 		dispatchQuestionState({ type: "reset" });
 		dispatchQuestionState({ type: "session-changed", sessionState: sessionRef.current.getSnapshot() });
-		setPracticeMode(true);
+		setPracticeMode(practice);
 		setResults({ correct: 0, wrong: 0 });
 		setSessionFinished(false);
 	}
@@ -209,6 +226,12 @@ export default function WriteReviewPage() {
 
 		return <>
 			<ReviewCompletion
+				onContinue={remainingWords.some(word => isReviewDue(word)) ? () => {
+					const batch = makePracticeBatch(remainingWords, dueOnly);
+					setRemainingWords(batch.remaining);
+					originalWordsRef.current = batch.selected;
+					restartReview(batch.selected, false);
+				} : undefined}
 				message={t("writing.completion", { count: total })}
 				note={t("common.reviewMistakesNote")}
 				retryLabel={t("common.retryMistakes", { count: missedWords.length })}
@@ -248,7 +271,7 @@ export default function WriteReviewPage() {
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 
-			<form onSubmit={handleSubmit}>
+			<form onSubmit={handleSubmit} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
 				<div className="relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 sm:p-10">
 						<div className="relative">
 							<p className="text-sm font-semibold text-brand-text">
@@ -268,7 +291,7 @@ export default function WriteReviewPage() {
 								type="text"
 								value={answer}
 								onChange={(event) => dispatchQuestionState({ type: "answer", value: event.target.value })}
-								disabled={waitingForContinue}
+								disabled={waitingForContinue || correctFeedback.pending}
 								autoComplete="off"
 								spellCheck="false"
 								placeholder={t("writing.placeholder")}
