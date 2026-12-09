@@ -306,6 +306,11 @@ export default function WriteReviewPage() {
 
 	const scheduleLabel = reviewScheduleLabel({ feedback: lastFeedback, practiceMode, schedule, word: currentWord, pending, failed, t, locale });
 
+	const originalTotal = sessionState?.originalTotal ?? words.length;
+	const progressText = sessionState?.phase === "mistakes"
+		? t("common.retryProgress", { count: sessionState.remaining })
+		: t("common.progress", { current: Math.min((sessionState?.firstPassDone ?? 0) + 1, originalTotal), total: originalTotal });
+
 	return (
 		<>
 		<ReviewShell
@@ -316,6 +321,7 @@ export default function WriteReviewPage() {
 			description={sessionState?.phase === "mistakes" ? t("common.mistakesDescription") : t("writing.description")}
 			icon={<PenLine size={21} />}
 			practiceMode={practiceMode}
+			progressText={progressText}
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? words.length}
 			remaining={sessionState?.remaining}

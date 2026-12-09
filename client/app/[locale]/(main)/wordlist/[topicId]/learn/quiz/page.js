@@ -356,6 +356,11 @@ export default function QuizReviewPage() {
 		);
 	}
 
+	const originalTotal = sessionState?.originalTotal ?? questions.length;
+	const progressText = sessionState?.phase === "mistakes"
+		? t("common.retryProgress", { count: sessionState.remaining })
+		: t("common.progress", { current: Math.min((sessionState?.firstPassDone ?? 0) + 1, originalTotal), total: originalTotal });
+
 	return (
 		<>
 		<ReviewShell
@@ -367,6 +372,7 @@ export default function QuizReviewPage() {
 			description={sessionState?.phase === "mistakes" ? t("common.mistakesDescription") : t("quiz.description")}
 			icon={<Brain size={21} />}
 			practiceMode={practiceMode}
+			progressText={progressText}
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? questions.length}
 			remaining={sessionState?.remaining}

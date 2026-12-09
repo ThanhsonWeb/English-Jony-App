@@ -7,6 +7,7 @@ import {
 	BookOpen,
 	GraduationCap,
 	CalendarDays,
+	CheckCircle2,
 	Plus,
 	Search,
 	Volume2,
@@ -38,6 +39,8 @@ import { resolveWordlistFilter } from "@/app/_lib/wordlistFilter.mjs";
 import { sourceKey, selectFilteredReviewWords } from "@/app/_lib/wordlistSourceFilter.mjs";
 
 const statuses = ["all", "new", "learning", "review", "mastered"];
+// Words to study first come first: due, then new, then learning, then mastered.
+const statusPriority = { review: 0, new: 1, learning: 2, mastered: 3 };
 const WORDS_PER_PAGE = 10;
 const reviewModes = [
 	{ value: "flashcard", Icon: BookOpen },
@@ -136,6 +139,10 @@ export default function WordlistPage() {
 	}
 	const [editor, setEditor] = useState(null);
 	const [deleting, setDeleting] = useState(null);
+	const [masteredPending, setMasteredPending] = useState({});
+	const [masteredError, setMasteredError] = useState(false);
+	const masteredErrorTimer = useRef(null);
+	useEffect(() => () => clearTimeout(masteredErrorTimer.current), []);
 	const [audioError, setAudioError] = useState(false);
 	const [playingExample, setPlayingExample] = useState(null);
 	const exampleUtteranceRef = useRef(null);
@@ -210,7 +217,7 @@ export default function WordlistPage() {
 			[word.english, word.vietnamese, word.example, word.pronunciation].some(
 				(value) => value?.toLocaleLowerCase().includes(query),
 			),
-	);
+	).sort((a, b) => statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]);
 	const pages = Math.max(1, Math.ceil(filtered.length / WORDS_PER_PAGE));
 	const currentPage = Math.min(page, pages);
 	const firstVisiblePage = Math.max(1, Math.min(currentPage - 2, pages - 4));
@@ -223,6 +230,23 @@ export default function WordlistPage() {
 		const word = editor.word;
 		await mutateVocabulary({ userId, id: word?._id, method: word ? "PATCH" : "POST", body,
 			topicId: word?.topic?._id || word?.topic });
+	}
+	// The switch flips at once; it goes back and shows a notice if the save fails.
+	async function toggleMastered(word) {
+		if (masteredPending[word._id] !== undefined) return;
+		const next = !(word.status === true);
+		setMasteredPending(previous => ({ ...previous, [word._id]: next }));
+		setMasteredError(false);
+		try {
+			await mutateVocabulary({ userId, id: word._id, method: "PATCH", body: { status: next },
+				topicId: word.topic?._id || word.topic });
+		} catch {
+			setMasteredError(true);
+			clearTimeout(masteredErrorTimer.current);
+			masteredErrorTimer.current = setTimeout(() => setMasteredError(false), 5000);
+		} finally {
+			setMasteredPending(previous => { const { [word._id]: _done, ...rest } = previous; return rest; });
+		}
 	}
 	async function deleteWord(id) {
 		const oldWord = words.find(word => word._id === id);
@@ -240,6 +264,7 @@ export default function WordlistPage() {
 						{[
 							["total", counts.all, BookOpen, "all"],
 							["learning", counts.learning, GraduationCap, "learning"],
+							["mastered", counts.mastered, CheckCircle2, "mastered"],
 							["dueToday", counts.review, CalendarDays, "review"],
 						].map(([label, count, Icon, filter]) => (
 							<button type="button" key={label} className={styles.stat} aria-pressed={activeFilter === filter} onClick={() => setFilter(filter)}>
@@ -359,6 +384,7 @@ export default function WordlistPage() {
 						</div>
 						)}
 						{audioError && <p role="alert">{t("audioError")}</p>}
+						{masteredError && <p role="alert" className={styles.inlineError}>{t("masteredError")}</p>}
 						{loading ? (
 							<div className={styles.empty} role="status">
 								{t("loading")}
@@ -438,6 +464,7 @@ export default function WordlistPage() {
 											{visible.map((word) => {
 												const status = getWordStatus(word, now);
 												const Icon = statusIcons[status];
+												const isMastered = (masteredPending[word._id] ?? (word.status === true)) === true;
 												return (
 													<tr key={word._id}>
 														<th scope="row">
@@ -492,6 +519,17 @@ export default function WordlistPage() {
 															</span>
 														</td>
 														<td className={styles.actions}>
+															<button
+																type="button"
+																className={styles.masteredButton}
+																aria-pressed={isMastered}
+																aria-label={t(isMastered ? "masteredToggleOn" : "masteredToggleOff", { word: word.english })}
+																title={t(isMastered ? "masteredTipOn" : "masteredTipOff")}
+																disabled={masteredPending[word._id] !== undefined}
+																onClick={() => void toggleMastered(word)}
+															>
+																<CheckCircle2 size={17} />
+															</button>
 															<button
 																onClick={() => setEditor({ word })}
 																aria-label={`${t("edit")} ${word.english}`}
