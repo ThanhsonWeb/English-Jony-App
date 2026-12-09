@@ -10,14 +10,13 @@ import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
 import { isFreePractice, makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
-import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
 import { getFlashcardFaceContent } from "@/app/_lib/flashcardFace.mjs";
 import { createReviewQuestionState, reviewQuestionReducer } from "@/app/_lib/reviewQuestionState.mjs";
 import { playQuizSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 import { CheckCircle2, Layers3, Volume2 } from "lucide-react";
 import Loading from "@/app/_components/loading";
-import { ReviewPendingCompletion, ReviewSaveNotice, useBackgroundReviewSave } from "@/app/_components/review/BackgroundReviewSave";
+import { ReviewSaveNotice, useBackgroundReviewSave } from "@/app/_components/review/BackgroundReviewSave";
 import {
 	ReviewCompletion,
 	ReviewShell,
@@ -169,9 +168,6 @@ function Page() {
 		onAction={!topicId && userId && error ? retryVocabularyLoad : undefined}
 		onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 	/>;
-	if (sessionFinished && !isReviewCompletionReady(sessionFinished, pending)) {
-		return <ReviewPendingCompletion pending={pending} failed={failed} showSavingNotice={false} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
-	}
 	if (sessionFinished) {
 		const total = results.forgot + results.hard + results.medium + results.easy;
 
@@ -217,7 +213,7 @@ function Page() {
 				}}
 				onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 			/>
-			<ReviewSaveNotice pending={0} failed={failed} />
+			<ReviewSaveNotice pending={pending} failed={failed} />
 		</>;
 	}
 

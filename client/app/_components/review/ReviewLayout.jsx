@@ -115,6 +115,13 @@ export function ReviewShell({
 	);
 }
 
+const statTone = {
+	emerald: "text-emerald-400",
+	red: "text-red-400",
+	orange: "text-orange-400",
+	blue: "text-blue-400",
+};
+
 export function ReviewCompletion({
 	title,
 	message,
@@ -129,12 +136,14 @@ export function ReviewCompletion({
 }) {
 	const t = useTranslations("WordlistReview.common");
 	const completionTitle = title || t("completionTitle");
-	const primaryAction = onContinue || onRetry || onBack;
-	const primaryLabel = onContinue ? t("continueReview") : onRetry ? retryLabel : t("back");
+	// Mistakes come first: fixing them now helps memory more than moving on.
+	const primaryAction = onRetry || onContinue || onBack;
+	const primaryLabel = onRetry ? retryLabel : onContinue ? t("continueReview") : t("back");
 
 	return (
 		<main className="flex min-h-[calc(100dvh-80px)] items-center justify-center bg-page px-4 py-4 text-main">
-			<section className="relative w-full max-w-2xl overflow-hidden rounded-[28px] border border-app bg-surface p-4 sm:p-6">
+			<section className="relative w-full max-w-2xl overflow-hidden rounded-[28px] border border-primary/40 bg-surface p-4 shadow-[0_0_56px_-14px] shadow-primary/50 ring-1 ring-primary/15 sm:p-6">
+				<div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-44 w-80 -translate-x-1/2 rounded-full bg-primary/25 blur-3xl" />
 				<div className="relative text-center">
 						<Image src="/dialogue-completion-boy-cat.png" alt="" width={200} height={160} className="mx-auto h-[clamp(4rem,14dvh,7rem)] w-auto object-contain" />
 					<h1 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
@@ -143,11 +152,11 @@ export function ReviewCompletion({
 					{message && <p className="mt-1 text-secondary">{message}</p>}
 					{recallRate != null && <p className="mt-2 inline-flex rounded-full border border-teal-500/25 bg-teal-500/10 px-3 py-1 text-sm font-semibold text-teal-300">{t("recallRate", { rate: recallRate })}</p>}
 
-					<div className="mt-5 flex flex-wrap justify-center gap-x-8 gap-y-3 border-y border-app py-4 sm:gap-x-12">
+					<div className="mt-5 flex flex-wrap justify-center gap-2.5 sm:gap-3">
 						{stats.map((stat) => (
-							<div key={stat.label} className="min-w-16">
+							<div key={stat.label} className="min-w-24 flex-1 rounded-2xl border border-app bg-surface-muted px-4 py-3 sm:flex-none sm:min-w-28">
 								<p className="text-xs font-medium text-secondary">{stat.label}</p>
-								<p className="mt-1 text-2xl font-bold text-main sm:text-3xl">{stat.value}</p>
+								<p className={`mt-1 text-2xl font-bold sm:text-3xl ${statTone[stat.tone] || "text-main"}`}>{stat.value}</p>
 							</div>
 						))}
 					</div>
@@ -159,8 +168,8 @@ export function ReviewCompletion({
 					)}
 
 					<button type="button" onClick={primaryAction} className="mx-auto mt-5 block min-h-11 w-full max-w-sm rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{primaryLabel}</button>
+					{onContinue && onRetry && <button type="button" onClick={onContinue} className="mx-auto mt-2 block min-h-11 w-full max-w-sm rounded-xl border border-primary/40 bg-transparent px-4 py-3 font-semibold text-brand-text transition hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("continueReview")}</button>}
 					<div className="mt-2 flex flex-wrap items-center justify-center gap-x-5">
-						{onContinue && onRetry && <button type="button" onClick={onRetry} className="min-h-11 text-sm font-medium text-brand-text hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{retryLabel}</button>}
 						{(onContinue || onRetry) && <button type="button" onClick={onBack} className="min-h-11 text-sm font-medium text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{t("back")}</button>}
 						<button type="button" onClick={onRestart} className="flex min-h-11 items-center gap-1.5 text-sm text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text"><RotateCcw size={14} aria-hidden="true" />{t(recallRate != null ? "restartAll" : "restartAllQuestions")}</button>
 					</div>
@@ -175,7 +184,8 @@ export function ReviewStatus({ icon, title, message, onBack, actionLabel, onActi
 
 	return (
 		<main className="flex min-h-[calc(100vh-80px)] items-center justify-center bg-page px-4 py-10 text-main">
-			<section className="relative w-full max-w-lg overflow-hidden rounded-[28px] border border-app bg-surface p-8 text-center">
+			<section className="relative w-full max-w-lg overflow-hidden rounded-[28px] border border-primary/40 bg-surface p-8 text-center shadow-[0_0_56px_-14px] shadow-primary/50 ring-1 ring-primary/15">
+				<div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-40 w-72 -translate-x-1/2 rounded-full bg-primary/25 blur-3xl" />
 				<div className="relative">
 					<div className="flex justify-center">{icon}</div>
 					<h1 className="mt-5 text-2xl font-bold tracking-tight">{title}</h1>
@@ -188,7 +198,7 @@ export function ReviewStatus({ icon, title, message, onBack, actionLabel, onActi
 					<button
 						type="button"
 						onClick={onBack}
-						className="mt-7 w-full rounded-xl bg-primary px-5 py-3.5 font-semibold text-white transition hover:bg-primary-hover active:scale-[0.98]"
+						className={`w-full rounded-xl px-5 py-3.5 font-semibold transition active:scale-[0.98] ${onAction ? "mt-3 border border-primary/40 text-brand-text hover:bg-primary-soft" : "mt-7 bg-primary text-white hover:bg-primary-hover"}`}
 					>
 						{t("back")}
 					</button>

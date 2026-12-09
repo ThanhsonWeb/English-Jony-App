@@ -1,12 +1,19 @@
 "use client";
 
-import { ReviewStatus } from "./ReviewLayout";
+import { useEffect } from "react";
 import { useTranslations } from "next-intl";
 
 export { useBackgroundReviewSave } from "@/app/_lib/useBackgroundReviewSave.mjs";
 
 export function ReviewSaveNotice({ pending, failed }) {
 	const t = useTranslations("WordlistReview.common");
+	// Leaving the page now would cancel in-flight saves.
+	useEffect(() => {
+		if (!(pending > 0)) return;
+		function onBeforeUnload(event) { event.preventDefault(); event.returnValue = ""; }
+		window.addEventListener("beforeunload", onBeforeUnload);
+		return () => window.removeEventListener("beforeunload", onBeforeUnload);
+	}, [pending]);
 	const message = failed > 0
 		? t("saveFailed", { count: failed })
 		: pending > 0
@@ -19,17 +26,4 @@ export function ReviewSaveNotice({ pending, failed }) {
 			{message}
 		</div>
 	);
-}
-
-export function ReviewPendingCompletion({ pending, failed, onBack, showSavingNotice = true }) {
-	const t = useTranslations("WordlistReview.common");
-
-	return <>
-		<ReviewStatus
-			title={t("savingTitle")}
-			message={t("savingMessage", { count: pending })}
-			onBack={onBack}
-		/>
-		<ReviewSaveNotice pending={showSavingNotice ? pending : 0} failed={failed} />
-	</>;
 }
