@@ -5,6 +5,7 @@ const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
 const { isKnownDialogue } = require("../utils/dialogueCatalogue");
+const { isVocabularyDue, masteredSchedule } = require("../services/vocabularyReview");
 
 const ACCOUNT_WRITE_TRANSACTION_OPTIONS = {
 	readPreference: "primary",
@@ -67,8 +68,18 @@ exports.updateVocab = catchAsync(async (req, res, next) => {
 	]) {
 		if (Object.hasOwn(req.body, field)) updates[field] = req.body[field];
 	}
+	if (Object.hasOwn(updates, "status") && typeof updates.status !== "boolean") {
+		return next(new AppError("status must be true or false", 400));
+	}
 	const updatedVocab = await mongoose.connection.transaction(async session => {
 		await fenceActiveAccountWrite(req.user.id, session);
+		if (updates.status === true) {
+			// Marking a due or never-reviewed word as mastered must also move its schedule,
+			// otherwise it would still show as due.
+			const now = new Date();
+			const current = await Vocab.findOne({ _id: req.params.id, user: req.user.id }).session(session).lean();
+			if (current && isVocabularyDue(current, now)) Object.assign(updates, masteredSchedule(current, now));
+		}
 		if (Object.hasOwn(updates, "topic") && !(await isOwnedTopic(updates.topic, req.user.id, session))) {
 			throw new AppError("Topic must belong to the authenticated user", 400);
 		}

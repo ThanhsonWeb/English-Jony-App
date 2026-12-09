@@ -1,20 +1,22 @@
 export function createMistakeReviewSession(totalWords) {
 	const queue = Array.from({ length: totalWords }, (_, index) => index);
-	const retries = new Map();
+	const firstPass = new Set();
 	let completed = 0;
 	let waitingForContinue = false;
 
 	function snapshot() {
 		const currentIndex = queue[0] ?? 0;
 		return {
-			phase: retries.has(currentIndex) ? "mistakes" : "main",
+			phase: "main",
 			currentIndex,
 			waitingForContinue,
 			finished: queue.length === 0,
 			current: completed + 1,
 			total: completed + queue.length,
 			remaining: queue.length,
-			mistakesRemaining: queue.filter(index => retries.has(index)).length,
+			mistakesRemaining: 0,
+			originalTotal: totalWords,
+			firstPassDone: firstPass.size,
 		};
 	}
 
@@ -23,6 +25,7 @@ export function createMistakeReviewSession(totalWords) {
 		answer(correct) {
 			if (!queue.length || waitingForContinue) return { accepted: false, state: snapshot() };
 			if (correct) {
+				firstPass.add(queue[0]);
 				queue.shift();
 				completed += 1;
 			} else {
@@ -33,11 +36,7 @@ export function createMistakeReviewSession(totalWords) {
 		continueAfterWrong() {
 			if (!waitingForContinue) return { accepted: false, state: snapshot() };
 			const index = queue.shift();
-			const count = retries.get(index) || 0;
-			if (count < 2) {
-				retries.set(index, count + 1);
-				queue.push(index);
-			}
+			firstPass.add(index);
 			completed += 1;
 			waitingForContinue = false;
 			return { accepted: true, state: snapshot() };

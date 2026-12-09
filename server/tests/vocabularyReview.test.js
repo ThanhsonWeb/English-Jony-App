@@ -409,3 +409,69 @@ test("due rules: new always, forgotten at the exact hour, others from Vietnam mi
 	assert.equal(isVocabularyDue(learning, new Date("2026-09-20T16:59:59Z")), false); // 23:59 on 20 Sep
 	assert.equal(isVocabularyDue(learning, new Date("2026-09-20T17:00:00Z")), true); // 00:00 on 21 Sep
 });
+
+test("three remembered reviews in a row mark a word mastered; a wrong answer demotes it", async () => {
+	let at = NOW;
+	for (let streak = 1; streak <= 3; streak += 1) {
+		const result = await review(writing, word, at);
+		assert.equal(result.updatedVocab.reviewCount, streak);
+		assert.equal(result.updatedVocab.status, streak === 3, `streak ${streak}`);
+		at = result.updatedVocab.nextReview;
+	}
+	assert.equal((await Vocab.findById(word.id)).status, true);
+	const wrong = await review({ mode: "quiz", answer: "wrong" }, word, at);
+	assert.equal(wrong.updatedVocab.status, false);
+	assert.equal(wrong.updatedVocab.reviewCount, 0);
+});
+
+test("only medium or easy answers can promote; hard keeps the current flag", () => {
+	for (const [rating, expected] of [["hard", false], ["medium", true], ["easy", true], ["again", false]]) {
+		const target = { reviewCount: 2, status: false };
+		scheduleVocabularyReview(target, rating, NOW);
+		assert.equal(target.status, expected, rating);
+	}
+	const alreadyMastered = { reviewCount: 5, status: true };
+	scheduleVocabularyReview(alreadyMastered, "hard", NOW);
+	assert.equal(alreadyMastered.status, true);
+	const tooEarly = { reviewCount: 1, status: false };
+	scheduleVocabularyReview(tooEarly, "easy", NOW);
+	assert.equal(tooEarly.reviewCount, 2);
+	assert.equal(tooEarly.status, false);
+});
+
+test("an early correct answer keeps the schedule and still honours an existing streak", async () => {
+	const nextReview = new Date("2026-10-30T17:00:00Z");
+	await Vocab.updateOne({ _id: word.id }, { reviewCount: 3, learningLevel: 2, status: false, lastReviewedAt: NOW, nextReview });
+	const hard = await review({ mode: "flashcard", rating: "hard" }, word, new Date("2026-09-20T03:00:00Z"));
+	assert.equal(hard.updatedVocab.status, false);
+	const early = await review(writing, word, new Date("2026-09-20T04:00:00Z"));
+	assert.equal(early.updatedVocab.status, true);
+	assert.equal(early.updatedVocab.reviewCount, 3);
+	assert.equal(early.updatedVocab.nextReview.toISOString(), nextReview.toISOString());
+	const wrong = await review({ mode: "quiz", answer: "wrong" }, word, new Date("2026-09-20T05:00:00Z"));
+	assert.equal(wrong.updatedVocab.status, false);
+});
+
+test("manual mastered toggle moves a new word's schedule and can be switched back", async () => {
+	async function patch(body, id = word.id) {
+		return fetch(`${url}/${id}`, { method: "PATCH", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify(body) });
+	}
+	const { getWordStatus } = await import("../../client/app/_lib/vocabulary.mjs");
+	const on = await patch({ status: true });
+	assert.equal(on.status, 200);
+	const mastered = (await on.json()).data.updatedVocab;
+	assert.equal(mastered.status, true);
+	assert.equal(mastered.reviewCount, 3);
+	assert.ok(new Date(mastered.nextReview).getTime() > Date.now() + 29 * 24 * 3600000);
+	assert.equal(getWordStatus(mastered), "mastered");
+	const off = await patch({ status: false });
+	const learning = (await off.json()).data.updatedVocab;
+	assert.equal(learning.status, false);
+	assert.equal(learning.nextReview, mastered.nextReview);
+	assert.equal(getWordStatus(learning), "learning");
+	assert.equal((await patch({ status: "yes" })).status, 400);
+	assert.equal((await Vocab.findById(word.id)).status, false);
+	// Marking an already scheduled (not due) word leaves its schedule alone.
+	const again = (await (await patch({ status: true })).json()).data.updatedVocab;
+	assert.equal(again.nextReview, mastered.nextReview);
+});

@@ -22,6 +22,7 @@ export function ReviewShell({
 	remaining,
 	headerAction,
 	progressLabelKey = "progress",
+	progressText,
 	started = false,
 	savePending = 0,
 	saveFailed = 0,
@@ -95,7 +96,7 @@ export function ReviewShell({
 							/>
 						</div>
 						<p className="shrink-0 text-sm font-semibold tabular-nums text-secondary sm:text-base" aria-label={t("remaining", { count: remaining ?? Math.max(0, total - current + 1) })}>
-							{t(progressLabelKey, { current: Math.min(current, total), total })}
+							{progressText ?? t(progressLabelKey, { current: Math.min(current, total), total })}
 						</p>
 					</div>
 				</header>

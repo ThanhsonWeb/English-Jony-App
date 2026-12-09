@@ -18,6 +18,8 @@ const reviewIntervals = {
 	2: [3, 7, 14, 30],
 	3: [7, 14, 30, 60],
 };
+// A word is mastered after this many remembered reviews in a row (medium or easy).
+const MASTERY_STREAK = 3;
 
 function getReviewOutcome(word, { mode, answer, rating }) {
 	if (mode === "flashcard") {
@@ -59,12 +61,28 @@ function scheduleVocabularyReview(word, rating, now) {
 	const days = reviewIntervals[level][Math.min(Math.max(count, 0), 3)];
 	// Start of the scheduled day in Vietnam, so the word is due all that day.
 	word.nextReview = new Date(`${vietnamDay(new Date(now.getTime() + days * DAY))}T00:00:00+07:00`);
+	// "Hard" is neither a promotion nor a demotion; only a solid memory counts.
+	if (level >= 2 && word.reviewCount >= MASTERY_STREAK) word.status = true;
+}
+
+// Fields to store when a learner marks a due or never-reviewed word as mastered:
+// treat it as a solid memory and wait the longest regular interval.
+function masteredSchedule(word, now) {
+	const days = reviewIntervals[2][3];
+	return {
+		reviewCount: Math.max(word.reviewCount || 0, MASTERY_STREAK),
+		learningLevel: Math.max(word.learningLevel || 0, 2),
+		lastReviewedAt: new Date(now.getTime()),
+		nextReview: new Date(`${vietnamDay(new Date(now.getTime() + days * DAY))}T00:00:00+07:00`),
+	};
 }
 
 // Correct answers before the due day keep the schedule and the success streak.
 function applyVocabularyReview(word, outcome, now) {
 	if (outcome.correct && !isVocabularyDue(word, now)) {
 		word.lastReviewedAt = new Date(now.getTime());
+		// A streak earned before this rule existed is still honoured.
+		if (ratingLevels[outcome.rating] >= 2 && (word.reviewCount || 0) >= MASTERY_STREAK) word.status = true;
 		return;
 	}
 	scheduleVocabularyReview(word, outcome.rating, now);
@@ -142,4 +160,4 @@ async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}
 	}
 }
 
-module.exports = { reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview, isVocabularyDue, applyVocabularyReview };
+module.exports = { MASTERY_STREAK, masteredSchedule, reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview, isVocabularyDue, applyVocabularyReview };
