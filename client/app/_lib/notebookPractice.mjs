@@ -7,7 +7,7 @@ export function normalizeWritingAnswer(value) {
 export function selectPracticeSession(words, { dueOnly = false, now = new Date(), random = Math.random } = {}) {
 	const valid = words.filter(word => word.english?.trim() && word.vietnamese?.trim());
 	const candidates = dueOnly
-		? [...valid.filter(word => isReviewDue(word, now)).sort((a, b) => new Date(a.nextReview) - new Date(b.nextReview)),
+		? [...valid.filter(word => getWordStatus(word, now) !== "new" && isReviewDue(word, now)).sort((a, b) => new Date(a.nextReview) - new Date(b.nextReview)),
 			...valid.filter(word => getWordStatus(word, now) === "new").slice(0, 5)]
 		: valid;
 	const selected = candidates.slice(0, 15);

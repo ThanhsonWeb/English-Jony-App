@@ -28,18 +28,46 @@ function getReviewOutcome(word, { mode, answer, rating }) {
 	return { correct, rating: correct ? "medium" : "again" };
 }
 
+const HOUR = 60 * 60 * 1000;
+const DAY = 24 * HOUR;
+
+// Due rules shared with the web client (client/app/_lib/vocabulary.mjs):
+// never-reviewed words are always due; a word whose success streak is zero
+// (just forgotten) is due at its exact retry time; others are due from
+// Vietnam midnight of their scheduled day.
+function isVocabularyDue(word, now) {
+	const count = word.reviewCount || 0;
+	if (count === 0 && word.lastReviewedAt == null) return true;
+	const next = word.nextReview ? new Date(word.nextReview) : null;
+	if (!next || !Number.isFinite(next.getTime())) return true;
+	if (count === 0) return next.getTime() <= now.getTime();
+	return vietnamDay(next) <= vietnamDay(now);
+}
+
 function scheduleVocabularyReview(word, rating, now) {
 	const level = ratingLevels[rating];
 	const count = word.reviewCount || 0;
-	const days = level === 0
-		? 1 / 24
-		: reviewIntervals[level][Math.min(Math.max(count, 0), 3)];
 
 	word.learningLevel = level;
 	word.reviewCount = level === 0 ? 0 : count + 1;
 	word.lastReviewedAt = new Date(now.getTime());
-	if (level === 0) word.status = false;
-	word.nextReview = new Date(now.getTime() + days * 24 * 60 * 60 * 1000);
+	if (level === 0) {
+		word.status = false;
+		word.nextReview = new Date(now.getTime() + HOUR);
+		return;
+	}
+	const days = reviewIntervals[level][Math.min(Math.max(count, 0), 3)];
+	// Start of the scheduled day in Vietnam, so the word is due all that day.
+	word.nextReview = new Date(`${vietnamDay(new Date(now.getTime() + days * DAY))}T00:00:00+07:00`);
+}
+
+// Correct answers before the due day keep the schedule and the success streak.
+function applyVocabularyReview(word, outcome, now) {
+	if (outcome.correct && !isVocabularyDue(word, now)) {
+		word.lastReviewedAt = new Date(now.getTime());
+		return;
+	}
+	scheduleVocabularyReview(word, outcome.rating, now);
 }
 
 async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}) {
@@ -74,7 +102,7 @@ async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}
 				const outcome = getReviewOutcome(word, { mode, answer, rating });
 				const { correct } = outcome;
 				if (!practice) {
-					scheduleVocabularyReview(word, outcome.rating, now);
+					applyVocabularyReview(word, outcome, now);
 					await word.save({ session });
 				}
 				// The shared daily write serializes reviews of different words too.
@@ -114,4 +142,4 @@ async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}
 	}
 }
 
-module.exports = { reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview };
+module.exports = { reviewVocabulary, stableWordKey, getReviewOutcome, scheduleVocabularyReview, isVocabularyDue, applyVocabularyReview };

@@ -11,6 +11,7 @@ import { submitCredential } from "@/app/_lib/credentialSubmission.mjs";
 import GoogleSignInButton from "@/app/_components/GoogleSignInButton";
 import AuthOverlay from "@/app/_components/AuthOverlay";
 import { getSafeAuthReturnPath, saveGoogleOAuthReturnPath } from "@/app/_lib/authReturnPath.mjs";
+import { localizedValidityProps } from "@/app/_lib/fieldValidity.mjs";
 
 function SignUpForm() {
 	const t = useTranslations("Auth");
@@ -37,10 +38,21 @@ function SignUpForm() {
 	const [isSubmitting, setIsSubmitting] = useState(false);
 	const submittingRef = useRef(false);
 	const router = useRouter();
+	const validityProps = localizedValidityProps(t, locale);
+	const [confirmTouched, setConfirmTouched] = useState(false);
+	const confirmRef = useRef(null);
+	const passwordsDiffer = passwordConfirm !== "" && passwordConfirm !== password;
+	// Wait until the confirmation is complete (or the field is left) before warning.
+	const showMismatch = passwordsDiffer && (confirmTouched || passwordConfirm.length >= password.length);
 
 	const handleSubmit = async (e) => {
 		e.preventDefault();
 		if (submittingRef.current) return;
+		if (password !== passwordConfirm) {
+			setConfirmTouched(true);
+			confirmRef.current?.focus();
+			return;
+		}
 		submittingRef.current = true;
 		const attempt = beginCredentialAttempt();
 		attemptRef.current = attempt;
@@ -177,7 +189,8 @@ function SignUpForm() {
 					</div>
 
 					{/* Form */}
-					<form onSubmit={handleSubmit} className="flex flex-col gap-4">
+					{/* post: a submit before hydration must not put the password in the URL. */}
+					<form method="post" onSubmit={handleSubmit} className="flex flex-col gap-4">
 						{(error || !googleClientId) && (
 							<div role="alert" className="rounded-xl border border-red-500/20 bg-red-500/10 px-4 py-3 text-sm text-red-400">
 								{error ||
@@ -198,6 +211,7 @@ function SignUpForm() {
 								value={email}
 								onChange={(e) => setEmail(e.target.value)}
 								placeholder={t("emailPlaceholder")}
+								{...validityProps}
 								className="w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3.5 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10"
 								required
 							/>
@@ -217,6 +231,9 @@ function SignUpForm() {
 									value={password}
 									onChange={(e) => setPassword(e.target.value)}
 									placeholder="••••••••"
+									minLength={8}
+									aria-describedby="signup-password-hint"
+									{...validityProps}
 									className="w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3.5 pr-12 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10"
 									required
 								/>
@@ -229,6 +246,9 @@ function SignUpForm() {
 									{showPassword ? <EyeOff size={20} aria-hidden="true" /> : <Eye size={20} aria-hidden="true" />}
 								</button>
 							</div>
+							<p id="signup-password-hint" className="text-xs text-slate-400">
+								{t("passwordHint")}
+							</p>
 						</div>
 
 						<div className="flex flex-col gap-1.5">
@@ -242,10 +262,15 @@ function SignUpForm() {
 									name="passwordConfirm"
 									autoComplete="new-password"
 									type={showPasswordConfirm ? "text" : "password"}
+									ref={confirmRef}
 									value={passwordConfirm}
 									onChange={(e) => setPasswordConfirm(e.target.value)}
+									onBlur={() => setConfirmTouched(true)}
 									placeholder="••••••••"
-									className="w-full rounded-xl border border-slate-700/80 bg-slate-950/60 px-4 py-3.5 pr-12 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10"
+									aria-invalid={showMismatch}
+									aria-describedby={showMismatch ? "signup-password-confirm-error" : undefined}
+									{...validityProps}
+									className={`w-full rounded-xl border ${showMismatch ? "border-red-500/70" : "border-slate-700/80"} bg-slate-950/60 px-4 py-3.5 pr-12 text-slate-100 placeholder:text-slate-600 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/10`}
 									required
 								/>
 								<button
@@ -257,6 +282,11 @@ function SignUpForm() {
 									{showPasswordConfirm ? <EyeOff size={20} aria-hidden="true" /> : <Eye size={20} aria-hidden="true" />}
 								</button>
 							</div>
+							{showMismatch && (
+								<p id="signup-password-confirm-error" role="alert" className="text-xs text-red-400">
+									{t("passwordMismatch")}
+								</p>
+							)}
 						</div>
 
 						<button

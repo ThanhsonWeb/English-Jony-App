@@ -41,6 +41,21 @@ test("missing, invalid and inaccessible storage default to soft light before pai
 	}
 });
 
+test("the last shown theme wins over the guest choice; an invalid one is ignored", () => {
+	const paint = values => {
+		const root = { dataset: {}, style: {} };
+		vm.runInNewContext(themeScript, {
+			document: { documentElement: root },
+			window: { matchMedia: () => ({ matches: false }) },
+			localStorage: { getItem: key => values[key] ?? null },
+		});
+		return root.dataset.theme;
+	};
+	assert.equal(paint({ "studyjony-last-theme": "black", "studyjony-theme": "cream" }), "black");
+	assert.equal(paint({ "studyjony-last-theme": "invalid", "studyjony-theme": "cream" }), "cream");
+	assert.equal(paint({ "studyjony-theme": "dark" }), "dark");
+});
+
 test("account theme follows the signed-in user and guests keep their local preference", () => {
 	const guestTheme = "cream";
 	const userA = { _id: "a", theme: "dark" };

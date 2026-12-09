@@ -64,7 +64,7 @@ function FillBlankTask({
 	const audioSceneRef = useRef(null);
 	const inputRefs = useRef([]);
 	useEffect(() => {
-		// The theme provider keeps inputs invisible during session restoration.
+		// Focus once the session is known, so the learner's own state is on screen.
 		if (authLoading || task.completed || task.locked || review || reviewLoading || started) return;
 
 		const focusFrame = requestAnimationFrame(() =>

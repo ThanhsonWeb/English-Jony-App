@@ -78,9 +78,10 @@ export function LanguagePreferenceProvider({ children, initialGuestLanguage }) {
 
 	return (
 		<LanguagePreferenceContext.Provider value={{ saveLanguage, saving: saving || loading, saveFailed, selectedLanguage }}>
-			{/* Keep the old page visible only for this session's own language switch.
-			    Initial session restore and account changes still hide mismatched content. */}
-			<div className={!loading && (locale === preferred || switching) ? "contents" : "contents invisible"}>{children}</div>
+			{/* Never blank the page while the session is loading (proxy.js usually chose
+			    the right language already). Once it is known, hide mismatched content,
+			    except during this session's own language switch. */}
+			<div className={loading || locale === preferred || switching ? "contents" : "contents invisible"}>{children}</div>
 		</LanguagePreferenceContext.Provider>
 	);
 }

@@ -14,6 +14,7 @@ export async function submitCredential(kind, credentials, t, attempt) {
 		const userId = user?._id || user?.id;
 		if (response.ok && data?.status === "success" && data?.data?.credentialAttempt === attempt.id &&
 			user && !Array.isArray(user) && typeof userId === "string" && userId.trim()) return { user };
+		if (response.status === 429) return { error: t("tooManyAttempts") };
 		return { error: response.status >= 500 ? t(fallback) : getAuthErrorMessage({
 			code: data?.code,
 			message: typeof data?.message === "string" ? data.message : "", error: data?.error,

@@ -1,4 +1,5 @@
 import { resourceCache } from "./resourceCache.mjs";
+import { vietnamStudyDay } from "./studyHeatmap.mjs";
 
 export const vocabularyKey = topicId => topicId ? `vocab:topic:${topicId}` : "vocab:all";
 
@@ -46,12 +47,22 @@ function hasBeenReviewed(word) {
 	);
 }
 
+// Same rules as the server (server/services/vocabularyReview.js):
+// never-reviewed words are always due; just-forgotten words (no success
+// streak) are due at their exact retry time; others from Vietnam midnight.
 export function isReviewDue(word, now = new Date()) {
-	return (
-		hasBeenReviewed(word) &&
-		Boolean(word.nextReview) &&
-		new Date(word.nextReview) <= now
-	);
+	if (!hasBeenReviewed(word)) return true;
+	const next = word.nextReview ? new Date(word.nextReview) : null;
+	if (!next || !Number.isFinite(next.getTime())) return false;
+	if ((word.reviewCount || 0) === 0) return next <= now;
+	return vietnamStudyDay(next) <= vietnamStudyDay(now);
+}
+
+// "review" lists every due word, including new ones; other statuses are exclusive.
+export function matchesWordStatus(word, status, now = new Date()) {
+	if (!status || status === "all") return true;
+	if (status === "review") return isReviewDue(word, now);
+	return getWordStatus(word, now) === status;
 }
 
 export function getWordStatus(word, now = new Date()) {
@@ -68,18 +79,14 @@ export function selectReviewWords(
 	const valid = words.filter(
 		(word) => word.english?.trim() && word.vietnamese?.trim(),
 	);
-	if (dueOnly) return valid.filter((word) => isReviewDue(word, now));
-	if (!global)
-		return valid.filter(
-			(word) => word.nextReview && new Date(word.nextReview) <= now,
-		);
 	const priority = { review: 0, learning: 1, new: 2 };
+	const byPriority = (a, b) =>
+		priority[getWordStatus(a, now)] - priority[getWordStatus(b, now)];
+	// Due words already reviewed come before new ones.
+	if (dueOnly || !global) return valid.filter((word) => isReviewDue(word, now)).sort(byPriority);
 	return valid
 		.filter((word) => getWordStatus(word, now) !== "mastered")
-		.sort(
-			(a, b) =>
-				priority[getWordStatus(a, now)] - priority[getWordStatus(b, now)],
-		);
+		.sort(byPriority);
 }
 
 export async function fetchVocabulary(topicId, signal) {
