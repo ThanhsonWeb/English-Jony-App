@@ -63,9 +63,56 @@ for (const mode of ["quiz", "writing"]) {
 		assert.equal(session.answer(false).state.waitingForContinue, true);
 		assert.equal(session.continueAfterWrong().state.currentIndex, 0);
 		assert.equal(session.getSnapshot().finished, false);
-		assert.equal(session.getSnapshot().total, 1);
+		assert.equal(session.getSnapshot().remaining, 1);
 		assert.equal(saves.submitRetryAnswer(0, "word-0", correct, true).firstAttempt, false);
 		assert.equal(session.answer(true).state.finished, true);
 		assert.deepEqual(calls.map(({ wordId }) => wordId), ["word-0", "word-1"]);
 	});
 }
+
+for (const mode of ["quiz", "writing"]) {
+	test(`${mode}: wrong answers join the queue tail at most twice and save only the first result`, () => {
+		const calls = [];
+		const saves = createReviewSaveController((id, input) => calls.push({ id, input }));
+		const session = createMistakeReviewSession(3);
+		function answer(correct) {
+			const { currentIndex } = session.getSnapshot();
+			const saved = saves.submitRetryAnswer(currentIndex, `word-${currentIndex}`, { mode, answer: correct ? "yes" : "no" }, correct);
+			assert.equal(saved.accepted, true);
+			return session.answer(correct).state;
+		}
+		assert.equal(session.getSnapshot().remaining, 3);
+		assert.equal(answer(false).waitingForContinue, true);
+		assert.equal(session.getSnapshot().remaining, 3);
+		assert.equal(session.continueAfterWrong().state.currentIndex, 1);
+		assert.equal(session.getSnapshot().remaining, 3);
+		assert.equal(answer(false).waitingForContinue, true);
+		assert.equal(session.continueAfterWrong().state.currentIndex, 2);
+		assert.equal(session.getSnapshot().remaining, 3);
+		assert.equal(answer(true).currentIndex, 0);
+		assert.equal(session.getSnapshot().remaining, 2);
+		answer(false);
+		assert.equal(session.continueAfterWrong().state.currentIndex, 1);
+		assert.equal(session.getSnapshot().remaining, 2);
+		assert.equal(answer(true).currentIndex, 0);
+		assert.equal(session.getSnapshot().remaining, 1);
+		assert.equal(answer(false).waitingForContinue, true);
+		const end = session.continueAfterWrong().state;
+		assert.equal(end.finished, true);
+		assert.equal(end.remaining, 0);
+		assert.equal(session.continueAfterWrong().accepted, false);
+		assert.deepEqual(calls.map(call => call.id), ["word-0", "word-1", "word-2"]);
+		assert.equal(calls[0].input.answer, "no");
+	});
+}
+
+test("a single repeatedly wrong word finishes after its third appearance", () => {
+	const session = createMistakeReviewSession(1);
+	for (let attempt = 0; attempt < 3; attempt += 1) {
+		assert.equal(session.answer(false).state.remaining, 1);
+		const state = session.continueAfterWrong().state;
+		assert.equal(state.remaining, attempt < 2 ? 1 : 0);
+		assert.equal(state.finished, attempt === 2);
+	}
+	assert.equal(session.answer(true).accepted, false);
+});

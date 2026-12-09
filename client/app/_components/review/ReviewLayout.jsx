@@ -4,13 +4,6 @@ import { ArrowLeft, RotateCcw } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 
-const STAT_TONES = {
-	red: "border-red-500/20 bg-red-500/10 text-red-300",
-	orange: "border-amber-500/20 bg-amber-500/10 text-amber-300",
-	blue: "border-primary/20 bg-primary-soft text-brand-text",
-	emerald: "border-emerald-500/20 bg-emerald-500/10 text-emerald-300",
-};
-
 export function ReviewShell({
 	title,
 	description,
@@ -18,6 +11,7 @@ export function ReviewShell({
 	practiceMode,
 	current,
 	total,
+	remaining,
 	completed = current,
 	onBack,
 	children,
@@ -60,7 +54,7 @@ export function ReviewShell({
 								</span>
 							)}
 							<p className="text-sm font-semibold text-secondary sm:text-base">
-								{t("remaining", { count: Math.max(0, total - current + 1) })}
+								{t("remaining", { count: remaining ?? Math.max(0, total - current + 1) })}
 							</p>
 						</div>
 					</div>
@@ -95,6 +89,8 @@ export function ReviewCompletion({
 }) {
 	const t = useTranslations("WordlistReview.common");
 	const completionTitle = title || t("completionTitle");
+	const primaryAction = onContinue || onRetry || onBack;
+	const primaryLabel = onContinue ? t("continueReview") : onRetry ? retryLabel : t("back");
 
 	return (
 		<main className="flex min-h-[calc(100dvh-80px)] items-center justify-center bg-page px-4 py-4 text-main">
@@ -107,32 +103,27 @@ export function ReviewCompletion({
 					{message && <p className="mt-1 text-secondary">{message}</p>}
 					{recallRate != null && <p className="mt-2 inline-flex rounded-full border border-teal-500/25 bg-teal-500/10 px-3 py-1 text-sm font-semibold text-teal-300">{t("recallRate", { rate: recallRate })}</p>}
 
-					<div
-						className={`mt-4 grid grid-cols-2 gap-3 ${stats.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-4"}`}
-					>
-						{stats.map((stat, index) => (
-							<div
-								key={stat.label}
-								className={`rounded-2xl border p-2 ${STAT_TONES[stat.tone]} ${stats.length === 3 && index === 2 ? "col-span-2 sm:col-span-1" : ""}`}
-							>
-								<p className="text-xs font-semibold opacity-80">{stat.label}</p>
-								<p className="mt-1 text-2xl font-bold sm:text-3xl">{stat.value}</p>
+					<div className="mt-5 flex flex-wrap justify-center gap-x-8 gap-y-3 border-y border-app py-4 sm:gap-x-12">
+						{stats.map((stat) => (
+							<div key={stat.label} className="min-w-16">
+								<p className="text-xs font-medium text-secondary">{stat.label}</p>
+								<p className="mt-1 text-2xl font-bold text-main sm:text-3xl">{stat.value}</p>
 							</div>
 						))}
 					</div>
 
 					{note && (
-						<p className="mt-3 rounded-xl border border-slate-700/60 bg-slate-800/50 px-4 py-2.5 text-xs leading-relaxed text-slate-300">
+						<p className="mt-3 text-xs leading-relaxed text-secondary">
 							{note}
 						</p>
 					)}
 
-						{onContinue && <button type="button" onClick={onContinue} className="mt-3 w-full rounded-xl bg-primary px-3 py-3 font-semibold text-white hover:bg-primary-hover">{t("continueReview")}</button>}
-						<div className={`mt-3 grid gap-3 ${onRetry ? "grid-cols-2" : "grid-cols-1"}`}>
-							{onRetry && <button type="button" onClick={onRetry} className="rounded-xl bg-teal-600 px-3 py-3 font-semibold text-white transition hover:bg-teal-500">{retryLabel}</button>}
-							<button type="button" onClick={onBack} className={onRetry ? "rounded-xl border border-slate-700 bg-slate-800/80 px-3 py-3 font-semibold text-slate-200 transition hover:bg-slate-700" : "rounded-xl bg-teal-600 px-3 py-3 font-semibold text-white transition hover:bg-teal-500"}>{t("back")}</button>
-						</div>
-						<button type="button" onClick={onRestart} className="mx-auto mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-400 transition hover:text-teal-400"><RotateCcw size={14} />{t(recallRate != null ? "restartAll" : "restartAllQuestions")}</button>
+					<button type="button" onClick={primaryAction} className="mx-auto mt-5 block min-h-11 w-full max-w-sm rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{primaryLabel}</button>
+					<div className="mt-2 flex flex-wrap items-center justify-center gap-x-5">
+						{onContinue && onRetry && <button type="button" onClick={onRetry} className="min-h-11 text-sm font-medium text-brand-text hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{retryLabel}</button>}
+						{(onContinue || onRetry) && <button type="button" onClick={onBack} className="min-h-11 text-sm font-medium text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{t("back")}</button>}
+						<button type="button" onClick={onRestart} className="flex min-h-11 items-center gap-1.5 text-sm text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text"><RotateCcw size={14} aria-hidden="true" />{t(recallRate != null ? "restartAll" : "restartAllQuestions")}</button>
+					</div>
 				</div>
 			</section>
 		</main>
