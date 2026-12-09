@@ -1,6 +1,7 @@
-export function createReviewSaveController(sendReview) {
+export function createReviewSaveController(sendReview, onSaved = () => {}) {
 	let snapshot = { pending: 0, failed: 0 };
 	const listeners = new Set();
+	const savedListeners = new Set();
 	const submitted = new Set();
 	const retryAttempts = new Map();
 
@@ -14,6 +15,7 @@ export function createReviewSaveController(sendReview) {
 		update({ pending: snapshot.pending + 1 });
 		try {
 			void Promise.resolve(sendReview(wordId, eventInput))
+				.then(word => { for (const listener of [onSaved, ...savedListeners]) { try { listener(wordId, word, eventInput); } catch { /* UI callbacks cannot change save status. */ } } })
 				.catch(() => update({ failed: snapshot.failed + 1 }))
 				.finally(() => update({ pending: snapshot.pending - 1 }));
 		} catch {
@@ -23,6 +25,10 @@ export function createReviewSaveController(sendReview) {
 
 	return {
 		getSnapshot: () => snapshot,
+		subscribeSaved(listener) {
+			savedListeners.add(listener);
+			return () => savedListeners.delete(listener);
+		},
 		subscribe(listener) {
 			listeners.add(listener);
 			return () => listeners.delete(listener);

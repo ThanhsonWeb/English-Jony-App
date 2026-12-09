@@ -21,7 +21,7 @@ export function ReviewSaveNotice({ pending, failed }) {
 	);
 }
 
-export function ReviewPendingCompletion({ pending, failed, onBack }) {
+export function ReviewPendingCompletion({ pending, failed, onBack, showSavingNotice = true }) {
 	const t = useTranslations("WordlistReview.common");
 
 	return <>
@@ -30,6 +30,6 @@ export function ReviewPendingCompletion({ pending, failed, onBack }) {
 			message={t("savingMessage", { count: pending })}
 			onBack={onBack}
 		/>
-		<ReviewSaveNotice pending={pending} failed={failed} />
+		<ReviewSaveNotice pending={showSavingNotice ? pending : 0} failed={failed} />
 	</>;
 }

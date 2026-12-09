@@ -1,6 +1,7 @@
 "use client";
 
-import { ArrowLeft, ChevronLeft, ChevronRight, TentTree } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, TentTree, X } from "lucide-react";
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
@@ -67,24 +68,27 @@ export default function DialogueExerciseHeader({
 						aria-modal="true"
 						aria-labelledby="exit-dialogue-title"
 						aria-describedby="exit-dialogue-description"
-						className="w-full max-w-sm rounded-2xl border border-app bg-surface p-5 text-main shadow-2xl sm:p-6"
+						className="max-h-[95dvh] w-full max-w-xl overflow-y-auto text-main"
 					>
-						<h2 id="exit-dialogue-title" className="text-xl font-bold">
+						<Image src="/practice-leave-boy-cat-2.png" alt="" width={1507} height={1044} className="relative z-10 mx-auto -mb-8 h-[clamp(7rem,23dvh,12rem)] w-auto object-contain sm:-mb-10" />
+						<div className="relative rounded-3xl border border-app bg-surface px-6 pb-7 pt-12 shadow-xl sm:px-10 sm:pb-9 sm:pt-14">
+						<button type="button" onClick={() => setIsExitOpen(false)} aria-label={t("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
+						<h2 id="exit-dialogue-title" className="sr-only">
 							{t("leaveLesson")}
 						</h2>
 						<p
 							id="exit-dialogue-description"
-							className="mt-3 whitespace-pre-line text-sm leading-6 text-secondary"
+							className="whitespace-pre-line text-center text-base leading-relaxed text-main"
 						>
 							{t(progress && !progress.canLeave ? "progressStorageUnavailable" : progress?.pendingCount ? "leaveUnsavedProgress" : "leaveConfirmation")}
 						</p>
 
-						<div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+						<div className="mx-auto mt-6 flex w-full max-w-xs flex-col gap-3">
 							<button
 								ref={continueButtonRef}
 								type="button"
 								onClick={() => setIsExitOpen(false)}
-								className="min-h-11 rounded-xl border border-app px-4 py-2.5 text-sm font-semibold text-secondary transition hover:bg-surface-muted hover:text-main"
+								className="min-h-12 rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
 							>
 								{t("keepLearning")}
 							</button>
@@ -92,10 +96,11 @@ export default function DialogueExerciseHeader({
 								type="button"
 								onClick={() => router.push(`/dialogue/${lessonId}`)}
 								disabled={progress && !progress.canLeave}
-								className="min-h-11 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-primary-hover disabled:opacity-50"
+								className="min-h-12 rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text disabled:opacity-50"
 							>
 								{t("exit")}
 							</button>
+						</div>
 						</div>
 					</section>
 				</div>

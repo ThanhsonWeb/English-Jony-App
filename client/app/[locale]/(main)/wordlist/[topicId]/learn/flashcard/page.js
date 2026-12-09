@@ -49,6 +49,7 @@ function Page() {
 	const currentIndex = questionState.sessionState.currentIndex;
 	const showAnswer = questionState.revealed;
 	const [sessionFinished, setSessionFinished] = useState(false);
+	const [hasFlipped, setHasFlipped] = useState(false);
 	const [uncertainWords, setUncertainWords] = useState([]);
 	const [results, setResults] = useState({
 		forgot: 0,
@@ -121,11 +122,13 @@ function Page() {
 	useEffect(() => {
 		if (!currentWord || sessionFinished || loading || authLoading || !userId || error || loadedUserId !== reviewKey) return;
 		function onKeyDown(event) {
+			if (document.querySelector("dialog[open]")) return;
 			if (event.repeat || event.altKey || event.metaKey || event.shiftKey || event.target.closest("input, textarea, select, [contenteditable='true']")) return;
 			if ((event.key.toLowerCase() === "r" && !event.ctrlKey) || event.key === "Control") {
 				speakWord(currentWord.english);
 			} else if (!event.ctrlKey && event.code === "Space" && !showAnswer && !event.target.closest("button, a")) {
 				event.preventDefault();
+				setHasFlipped(true);
 				dispatchQuestionState({ type: "reveal", value: true });
 			} else if (!event.ctrlKey && showAnswer && /^[1-4]$/.test(event.key)) {
 				event.preventDefault();
@@ -145,7 +148,7 @@ function Page() {
 		onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 	/>;
 	if (sessionFinished && !isReviewCompletionReady(sessionFinished, pending)) {
-		return <ReviewPendingCompletion pending={pending} failed={failed} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
+		return <ReviewPendingCompletion pending={pending} failed={failed} showSavingNotice={false} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
 	}
 	if (sessionFinished) {
 		const total = results.forgot + results.hard + results.medium + results.easy;
@@ -156,7 +159,7 @@ function Page() {
 					const batch = makePracticeBatch(remainingWords, dueOnly);
 					setRemainingWords(batch.remaining);
 					originalWords.current = batch.selected;
-					resetAnswers(); setWords(batch.selected); setUncertainWords([]); setPracticeMode(false);
+					resetAnswers(); setHasFlipped(false); setWords(batch.selected); setUncertainWords([]); setPracticeMode(false);
 					dispatchQuestionState({ type: "question-changed", index: 0 }); setSessionFinished(false);
 					setResults({ forgot: 0, hard: 0, medium: 0, easy: 0 });
 				} : undefined}
@@ -165,6 +168,7 @@ function Page() {
 				retryLabel={t("flashcard.retryUncertain", { count: uncertainWords.length })}
 				onRetry={uncertainWords.length > 0 ? () => {
 					resetAnswers();
+					setHasFlipped(false);
 					setWords(uncertainWords);
 					setUncertainWords([]);
 					setPracticeMode(true);
@@ -181,6 +185,7 @@ function Page() {
 				note={t("flashcard.note")}
 				onRestart={() => {
 					resetAnswers();
+					setHasFlipped(false);
 					setWords(originalWords.current);
 					setUncertainWords([]);
 					setPracticeMode(true);
@@ -190,7 +195,7 @@ function Page() {
 				}}
 				onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 			/>
-			<ReviewSaveNotice pending={pending} failed={failed} />
+			<ReviewSaveNotice pending={0} failed={failed} />
 		</>;
 	}
 
@@ -207,13 +212,16 @@ function Page() {
 	return (
 		<>
 		<ReviewShell
+			started={!sessionFinished && (hasFlipped || currentIndex > 0)}
+			savePending={pending}
+			saveFailed={failed}
 			title={t("flashcard.title")}
 			description={t("flashcard.description")}
 			icon={<Layers3 size={21} />}
 			practiceMode={practiceMode}
 			current={currentIndex + 1}
 			total={words.length}
-			onBack={() => router.back()}
+			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 
 				{/* ================= FLASHCARD ================= */}
@@ -224,7 +232,7 @@ function Page() {
 						type="button"
 						aria-pressed={showAnswer}
 						aria-label={t(showAnswer ? "flashcard.flipBack" : "flashcard.reveal")}
-						onClick={() => dispatchQuestionState({ type: "reveal", value: !showAnswer })}
+						onClick={() => { setHasFlipped(true); dispatchQuestionState({ type: "reveal", value: !showAnswer }); }}
 		className={`${styles.card} ${showAnswer ? styles.flipped : ""} relative w-full select-none rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface text-center shadow-md shadow-primary/10 transition-colors hover:border-primary/50 hover:shadow-lg hover:shadow-primary/15`}
 					>
 			<span className={`${styles.flipper} ${showAnswer ? styles.flipperFlipped : ""}`} data-visible-face={showAnswer ? "back" : "front"}>
@@ -267,7 +275,7 @@ function Page() {
 					</button>
 				</div>
 				{/* ================= ANSWER SECTION ================= */}
-				{!showAnswer ? <div className="mt-4 flex justify-center"><button type="button" className={`${styles.flipAction} rounded-xl bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-500`} onClick={() => dispatchQuestionState({ type: "reveal", value: true })}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
+				{!showAnswer ? <div className="mt-4 flex justify-center"><button type="button" className={`${styles.flipAction} rounded-xl bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-500`} onClick={() => { setHasFlipped(true); dispatchQuestionState({ type: "reveal", value: true }); }}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
 					<div className="mb-2 flex items-center justify-between">
 						<p className="text-sm font-medium text-secondary">
 							{t("flashcard.recallQuestion")}
@@ -365,7 +373,7 @@ function Page() {
 					</div>
 				</div>}
 		</ReviewShell>
-		<ReviewSaveNotice pending={pending} failed={failed} />
+		<ReviewSaveNotice pending={0} failed={failed} />
 		</>
 	);
 }

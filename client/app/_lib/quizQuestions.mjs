@@ -29,10 +29,12 @@ export function getUniqueTranslations(words) {
 export function buildQuestions(reviewWords, vocabularyPool) {
 	const translations = getUniqueTranslations(vocabularyPool);
 	if (translations.length < 4) return [];
+	const audioWords = shuffle(eligibleQuizWords(reviewWords).filter(word => typeof word.audioUrl === "string" && /^(\/[^/]|https:\/\/)/.test(word.audioUrl)));
+	const listening = new Set(audioWords.slice(0, Math.round(audioWords.length * 0.35)).map(word => word._id));
 	return eligibleQuizWords(reviewWords).map(word => {
 		const correctAnswer = word.vietnamese.trim();
 		const distractors = shuffle(translations.filter(translation =>
 			normalizeText(translation) !== normalizeText(correctAnswer))).slice(0, 3);
-		return { word, correctAnswer, choices: shuffle([correctAnswer, ...distractors]) };
+		return { word, correctAnswer, choices: shuffle([correctAnswer, ...distractors]), listening: listening.has(word._id) };
 	});
 }
