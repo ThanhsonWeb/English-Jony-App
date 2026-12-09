@@ -10,7 +10,6 @@ import { isFreePractice, makePracticeBatch } from "@/app/_lib/notebookPractice.m
 import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
-import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
 import { createMistakeReviewSession } from "@/app/_lib/mistakeReviewSession.mjs";
 import { createReviewQuestionState, reviewQuestionReducer } from "@/app/_lib/reviewQuestionState.mjs";
 import { submitQuizletReviewAnswer } from "@/app/_lib/quizletReviewAction.mjs";
@@ -29,7 +28,7 @@ import {
 } from "lucide-react";
 
 import Loading from "@/app/_components/loading";
-import { ReviewPendingCompletion, ReviewSaveNotice } from "@/app/_components/review/BackgroundReviewSave";
+import { ReviewSaveNotice } from "@/app/_components/review/BackgroundReviewSave";
 import {
 	ReviewCompletion,
 	SfxToggleButton,
@@ -316,9 +315,6 @@ export default function QuizReviewPage() {
 		);
 	}
 
-	if (sessionFinished && !isReviewCompletionReady(sessionFinished, pending)) {
-		return <ReviewPendingCompletion pending={pending} failed={failed} showSavingNotice={false} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
-	}
 
 	if (sessionFinished) {
 		const total = results.correct + results.wrong;
@@ -345,7 +341,7 @@ export default function QuizReviewPage() {
 				onRestart={() => restartQuiz()}
 				onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 			/>
-			<ReviewSaveNotice pending={0} failed={failed} />
+			<ReviewSaveNotice pending={pending} failed={failed} />
 		</>;
 	}
 
