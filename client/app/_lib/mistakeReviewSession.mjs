@@ -1,74 +1,45 @@
 export function createMistakeReviewSession(totalWords) {
-	let phase = "main";
-	let currentIndex = 0;
-	let missed = [];
-	let currentRound = [];
-	let nextRound = [];
-	let roundTotal = 0;
-	let roundCompleted = 0;
+	const queue = Array.from({ length: totalWords }, (_, index) => index);
+	const retries = new Map();
+	let completed = 0;
 	let waitingForContinue = false;
-	let finished = totalWords === 0;
 
 	function snapshot() {
+		const currentIndex = queue[0] ?? 0;
 		return {
-			phase,
+			phase: retries.has(currentIndex) ? "mistakes" : "main",
 			currentIndex,
 			waitingForContinue,
-			finished,
-			current: phase === "main" ? currentIndex + 1 : roundCompleted + 1,
-			total: phase === "main" ? totalWords : roundTotal,
-			mistakesRemaining: missed.length + currentRound.length + nextRound.length,
+			finished: queue.length === 0,
+			current: completed + 1,
+			total: completed + queue.length,
+			remaining: queue.length,
+			mistakesRemaining: queue.filter(index => retries.has(index)).length,
 		};
-	}
-
-	function advance() {
-		if (phase === "main") {
-			if (currentIndex + 1 < totalWords) {
-				currentIndex += 1;
-			} else if (missed.length > 0) {
-				phase = "mistakes";
-				currentRound = missed;
-				missed = [];
-				roundTotal = currentRound.length;
-				currentIndex = currentRound[0];
-			} else {
-				finished = true;
-			}
-			return;
-		}
-
-		currentRound.shift();
-		roundCompleted += 1;
-		if (currentRound.length > 0) {
-			currentIndex = currentRound[0];
-		} else if (nextRound.length > 0) {
-			currentRound = nextRound;
-			nextRound = [];
-			roundTotal = currentRound.length;
-			roundCompleted = 0;
-			currentIndex = currentRound[0];
-		} else {
-			finished = true;
-		}
 	}
 
 	return {
 		getSnapshot: snapshot,
 		answer(correct) {
-			if (finished || waitingForContinue) return { accepted: false, state: snapshot() };
+			if (!queue.length || waitingForContinue) return { accepted: false, state: snapshot() };
 			if (correct) {
-				advance();
+				queue.shift();
+				completed += 1;
 			} else {
-				if (phase === "main") missed.push(currentIndex);
-				else nextRound.push(currentIndex);
 				waitingForContinue = true;
 			}
 			return { accepted: true, state: snapshot() };
 		},
 		continueAfterWrong() {
 			if (!waitingForContinue) return { accepted: false, state: snapshot() };
+			const index = queue.shift();
+			const count = retries.get(index) || 0;
+			if (count < 2) {
+				retries.set(index, count + 1);
+				queue.push(index);
+			}
+			completed += 1;
 			waitingForContinue = false;
-			advance();
 			return { accepted: true, state: snapshot() };
 		},
 	};

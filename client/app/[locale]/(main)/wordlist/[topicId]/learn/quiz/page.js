@@ -329,7 +329,8 @@ export default function QuizReviewPage() {
 			practiceMode={practiceMode}
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? questions.length}
-			completed={Math.max(0, (sessionState?.current ?? 1) - 1 + (waitingForContinue ? 1 : 0))}
+			remaining={sessionState?.remaining}
+			completed={Math.max(0, (sessionState?.current ?? 1) - 1)}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 

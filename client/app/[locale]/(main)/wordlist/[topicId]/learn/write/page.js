@@ -268,6 +268,8 @@ export default function WriteReviewPage() {
 			practiceMode={practiceMode}
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? words.length}
+			remaining={sessionState?.remaining}
+			completed={Math.max(0, (sessionState?.current ?? 1) - 1)}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 
