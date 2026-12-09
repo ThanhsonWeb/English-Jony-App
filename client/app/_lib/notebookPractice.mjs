@@ -1,0 +1,26 @@
+import { getWordStatus, isReviewDue } from "./vocabulary.mjs";
+
+export function normalizeWritingAnswer(value) {
+	return value.toLowerCase().trim().replace(/\s+/g, " ").replace(/[’‘]/g, "'").replace(/[.!?,]+$/g, "").trim();
+}
+
+export function selectPracticeSession(words, { dueOnly = false, now = new Date(), random = Math.random } = {}) {
+	const valid = words.filter(word => word.english?.trim() && word.vietnamese?.trim());
+	const candidates = dueOnly
+		? [...valid.filter(word => getWordStatus(word, now) !== "new" && isReviewDue(word, now)).sort((a, b) => new Date(a.nextReview) - new Date(b.nextReview)),
+			...valid.filter(word => getWordStatus(word, now) === "new").slice(0, 5)]
+		: valid;
+	const selected = candidates.slice(0, 15);
+	for (let i = selected.length - 1; i > 0; i -= 1) {
+		const j = Math.floor(random() * (i + 1));
+		[selected[i], selected[j]] = [selected[j], selected[i]];
+	}
+	return selected;
+}
+
+export function makePracticeBatch(words, dueOnly) {
+	const valid = words.filter(word => word.english?.trim() && word.vietnamese?.trim());
+	const selected = selectPracticeSession(valid, { dueOnly });
+	const ids = new Set(selected.map(word => word._id));
+	return { selected, remaining: valid.filter(word => !ids.has(word._id)) };
+}

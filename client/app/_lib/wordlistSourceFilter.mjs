@@ -1,4 +1,4 @@
-import { matchesWordStatus } from "./vocabulary.mjs";
+import { matchesWordStatus, selectReviewWords } from "./vocabulary.mjs";
 import { lessonData } from "../[locale]/(main)/dialogue/_data/lessonData.js";
 import { getCourseCategory } from "./dialogue/catalogueCategories.mjs";
 
@@ -24,4 +24,12 @@ export function selectFilteredReviewWords(words, options, filters) {
 	const hasFilter = (filters.status && filters.status !== "all") || filters.sourceType === "custom" || filters.category || (filters.lessonId && filters.dialogueId);
 	if (!hasFilter) return null;
 	return filterReviewWords(words, filters).filter((word) => word.english?.trim() && word.vietnamese?.trim());
+}
+
+export function practiceCandidates(words, { topicId, dueOnly, filters }) {
+	const effectiveFilters = dueOnly && filters.status === "review" ? { ...filters, status: "all" } : filters;
+	const filtered = selectFilteredReviewWords(words, {}, effectiveFilters);
+	if (filtered) return filtered;
+	if (dueOnly) return words;
+	return selectReviewWords(words, { global: !topicId });
 }

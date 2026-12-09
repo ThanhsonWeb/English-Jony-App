@@ -60,7 +60,7 @@ export function ReviewShell({
 								</span>
 							)}
 							<p className="text-sm font-semibold text-secondary sm:text-base">
-								{current} / {total}
+								{t("remaining", { count: Math.max(0, total - current + 1) })}
 							</p>
 						</div>
 					</div>
@@ -91,6 +91,7 @@ export function ReviewCompletion({
 	recallRate,
 	retryLabel,
 	onRetry,
+	onContinue,
 }) {
 	const t = useTranslations("WordlistReview.common");
 	const completionTitle = title || t("completionTitle");
@@ -126,6 +127,7 @@ export function ReviewCompletion({
 						</p>
 					)}
 
+						{onContinue && <button type="button" onClick={onContinue} className="mt-3 w-full rounded-xl bg-primary px-3 py-3 font-semibold text-white hover:bg-primary-hover">{t("continueReview")}</button>}
 						<div className={`mt-3 grid gap-3 ${onRetry ? "grid-cols-2" : "grid-cols-1"}`}>
 							{onRetry && <button type="button" onClick={onRetry} className="rounded-xl bg-teal-600 px-3 py-3 font-semibold text-white transition hover:bg-teal-500">{retryLabel}</button>}
 							<button type="button" onClick={onBack} className={onRetry ? "rounded-xl border border-slate-700 bg-slate-800/80 px-3 py-3 font-semibold text-slate-200 transition hover:bg-slate-700" : "rounded-xl bg-teal-600 px-3 py-3 font-semibold text-white transition hover:bg-teal-500"}>{t("back")}</button>

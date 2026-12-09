@@ -4,8 +4,10 @@ import { useEffect, useLayoutEffect, useReducer, useRef, useState } from "react"
 import { useParams, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
-import { loadVocabulary, selectReviewWords, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
-import { selectFilteredReviewWords } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
+import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
+import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
@@ -38,11 +40,12 @@ export default function QuizReviewPage() {
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const searchParams = useSearchParams();
-	const dueOnly = searchParams.get("reviewMode") === "due";
+	const dueOnly = searchParams.get("reviewMode") === "due" || searchParams.get("status") === "review";
 	const filterQuery = searchParams.toString();
 	const reviewKey = `${userId}:${topicId}:${filterQuery}`;
 	const router = useRouter();
 	const reviewWordsRef = useRef([]);
+	const [remainingWords, setRemainingWords] = useState([]);
 	const vocabularyPoolRef = useRef([]);
 	const formRef = useRef(null);
 	const sessionRef = useRef(null);
@@ -66,6 +69,10 @@ export default function QuizReviewPage() {
 	const currentIndex = sessionState?.currentIndex ?? 0;
 	const waitingForContinue = sessionState?.waitingForContinue ?? false;
 	const currentQuestion = questions[currentIndex];
+	const correctFeedback = useCorrectFeedback(state => {
+		dispatchQuestionState({ type: "session-changed", sessionState: state });
+		if (state.finished) setSessionFinished(true);
+	});
 
 	useLayoutEffect(() => {
 		if (authLoading) return;
@@ -74,10 +81,13 @@ export default function QuizReviewPage() {
 		const cached = resourceCache.read(userId, vocabularyKey(topicId), true).data;
 		const cachedAll = topicId ? resourceCache.read(userId, vocabularyKey(), true).data : cached;
 		const cachedReviewWords = Array.isArray(cached)
-			? (selectFilteredReviewWords(cached, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(cached.filter(word => word.english?.trim() && word.vietnamese?.trim()), { global: !topicId, dueOnly })) : [];
+			? practiceCandidates(cached, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) }) : [];
 		const needsAll = topicId && cachedReviewWords.length > 0 && getUniqueTranslations(cached).length < 4;
 		const usableCached = Array.isArray(cached) && (!needsAll || Array.isArray(cachedAll));
 		function installQuestions(reviewWords, vocabularyPool) {
+			const batch = makePracticeBatch(reviewWords, dueOnly);
+			setRemainingWords(batch.remaining);
+			reviewWords = batch.selected;
 			reviewWordsRef.current = reviewWords;
 			vocabularyPoolRef.current = vocabularyPool;
 			const nextQuestions = buildQuestions(reviewWords, vocabularyPool);
@@ -105,7 +115,7 @@ export default function QuizReviewPage() {
 			try {
 				const vocabulary = await loadVocabulary(userId, topicId);
 				const topicWords = eligibleQuizWords(vocabulary);
-				const reviewWords = selectFilteredReviewWords(topicWords, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(topicWords, { global: !topicId, dueOnly });
+				const reviewWords = practiceCandidates(topicWords, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
 				let vocabularyPool = topicWords;
 
 				if (topicId && reviewWords.length > 0 && getUniqueTranslations(topicWords).length < 4) {
@@ -144,7 +154,7 @@ export default function QuizReviewPage() {
 	}
 
 	function checkAnswer() {
-		if (!currentQuestion || !selectedChoice || sessionRef.current?.getSnapshot().waitingForContinue) return;
+		if (!currentQuestion || !selectedChoice || correctFeedback.pending || sessionRef.current?.getSnapshot().waitingForContinue) return;
 
 		const answer = selectedChoice;
 		const isCorrect =
@@ -166,9 +176,8 @@ export default function QuizReviewPage() {
 			}));
 		}
 		dispatchQuestionState({ type: "feedback", value: { ...step.feedback, example: currentQuestion.word.example } });
-		dispatchQuestionState({ type: "session-changed", sessionState: step.state });
-		if (!isCorrect) return;
-		if (step.state.finished) setSessionFinished(true);
+		if (isCorrect) correctFeedback.start(step.state);
+		else dispatchQuestionState({ type: "session-changed", sessionState: step.state });
 	}
 
 	function continueAfterWrong() {
@@ -180,11 +189,12 @@ export default function QuizReviewPage() {
 
 	function handleSubmit(event) {
 		event.preventDefault();
-		if (waitingForContinue) continueAfterWrong();
+		if (correctFeedback.pending) correctFeedback.advance();
+		else if (waitingForContinue) continueAfterWrong();
 		else checkAnswer();
 	}
 
-	function restartQuiz(retryWords = reviewWordsRef.current) {
+	function restartQuiz(retryWords = reviewWordsRef.current, practice = true) {
 		const nextQuestions = buildQuestions(
 			retryWords,
 			vocabularyPoolRef.current,
@@ -198,7 +208,7 @@ export default function QuizReviewPage() {
 		setResults({ correct: 0, wrong: 0 });
 		setMissedWords([]);
 		setSessionFinished(false);
-		setPracticeMode(true);
+		setPracticeMode(practice);
 	}
 
 	useEffect(() => {
@@ -276,6 +286,12 @@ export default function QuizReviewPage() {
 
 		return <>
 			<ReviewCompletion
+				onContinue={remainingWords.some(word => isReviewDue(word)) ? () => {
+					const batch = makePracticeBatch(remainingWords, dueOnly);
+					setRemainingWords(batch.remaining);
+					reviewWordsRef.current = batch.selected;
+					restartQuiz(batch.selected, false);
+				} : undefined}
 				title={t("quiz.completionTitle")}
 				message={t("quiz.completion", { count: total })}
 				note={t("common.reviewMistakesNote")}
@@ -317,7 +333,7 @@ export default function QuizReviewPage() {
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 
-			<form ref={formRef} onSubmit={handleSubmit}>
+			<form ref={formRef} onSubmit={handleSubmit} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
 				<div className="quiz-review-card relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-5 sm:p-8">
 						<div className="relative">
 							<button type="button" onClick={() => speakWord(currentQuestion.word.english)} aria-label={t("flashcard.playAudio", { word: currentQuestion.word.english })} className="absolute right-0 top-0 rounded-full bg-slate-800/80 p-2 text-teal-400 transition hover:bg-teal-500/20"><Volume2 size={20} aria-hidden="true" /></button>
@@ -341,7 +357,7 @@ export default function QuizReviewPage() {
 										index={index}
 										selectedChoice={selectedChoice}
 										correctAnswer={currentQuestion.correctAnswer}
-									reveal={questionState.revealed}
+										reveal={questionState.revealed || correctFeedback.pending}
 									onSelect={(choice) => dispatchQuestionState({ type: "selected-answer", value: choice })}
 									/>
 								))}

@@ -5,8 +5,9 @@ import { useParams, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import styles from "./flashcard.module.css";
-import { loadVocabulary, selectReviewWords, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
-import { selectFilteredReviewWords } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
+import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
+import { makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
@@ -28,7 +29,7 @@ function Page() {
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const searchParams = useSearchParams();
-	const dueOnly = searchParams.get("reviewMode") === "due";
+	const dueOnly = searchParams.get("reviewMode") === "due" || searchParams.get("status") === "review";
 	const filterQuery = searchParams.toString();
 	const reviewKey = `${userId}:${topicId}:${filterQuery}`;
 	const router = useRouter();
@@ -39,6 +40,7 @@ function Page() {
 	const [loadRetryCount, setLoadRetryCount] = useState(0);
 	const [words, setWords] = useState([]);
 	const originalWords = useRef([]);
+	const [remainingWords, setRemainingWords] = useState([]);
 	const [questionState, dispatchQuestionState] = useReducer(
 		reviewQuestionReducer,
 		{ currentIndex: 0 },
@@ -64,13 +66,18 @@ function Page() {
 		if (authLoading) return;
 		if (!userId) return;
 		const controller = new AbortController();
+		function installBatch(vocabulary) {
+			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
+			const batch = makePracticeBatch(candidates, dueOnly);
+			setRemainingWords(batch.remaining);
+			originalWords.current = batch.selected;
+			setWords(batch.selected);
+		}
 		const cached = resourceCache.read(userId, vocabularyKey(topicId), true).data;
 		if (Array.isArray(cached)) {
 			queueMicrotask(() => {
 				if (controller.signal.aborted) return;
-				const reviewWords = selectFilteredReviewWords(cached, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(cached, { global: !topicId, dueOnly });
-				originalWords.current = reviewWords;
-				setWords(reviewWords);
+				installBatch(cached);
 				setLoadedUserId(reviewKey);
 				setLoading(false);
 			});
@@ -79,9 +86,7 @@ function Page() {
 			try {
 				const vocabulary = await loadVocabulary(userId, topicId);
 				if (!controller.signal.aborted && !Array.isArray(cached)) {
-					const reviewWords = selectFilteredReviewWords(vocabulary, {}, Object.fromEntries(new URLSearchParams(filterQuery))) ?? selectReviewWords(vocabulary, { global: !topicId, dueOnly });
-					originalWords.current = reviewWords;
-					setWords(reviewWords);
+					installBatch(vocabulary);
 				}
 			} catch {
 				if (!controller.signal.aborted && !Array.isArray(cached)) setError("loadError");
@@ -147,6 +152,14 @@ function Page() {
 
 		return <>
 			<ReviewCompletion
+				onContinue={remainingWords.some(word => isReviewDue(word)) ? () => {
+					const batch = makePracticeBatch(remainingWords, dueOnly);
+					setRemainingWords(batch.remaining);
+					originalWords.current = batch.selected;
+					resetAnswers(); setWords(batch.selected); setUncertainWords([]); setPracticeMode(false);
+					dispatchQuestionState({ type: "question-changed", index: 0 }); setSessionFinished(false);
+					setResults({ forgot: 0, hard: 0, medium: 0, easy: 0 });
+				} : undefined}
 				message={t("flashcard.completion", { count: total })}
 				recallRate={total ? Math.round((results.medium + results.easy) / total * 100) : 0}
 				retryLabel={t("flashcard.retryUncertain", { count: uncertainWords.length })}
