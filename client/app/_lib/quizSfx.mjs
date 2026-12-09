@@ -1,3 +1,5 @@
+export const QUIZ_SFX_MUTED_KEY = "studyjony-quiz-sfx-muted";
+
 export async function playQuizSfx(correct) {
 	let context;
 	try {

@@ -1,9 +1,16 @@
 "use client";
 
-import { ArrowLeft, RotateCcw, X } from "lucide-react";
+import { ArrowLeft, BellOff, BellRing, RotateCcw, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+
+// Sound-effects toggle shown in the header of Quiz and Writing.
+export function SfxToggleButton({ muted, onToggle }) {
+	const t = useTranslations("WordlistReview.quiz");
+	const label = t(muted ? "unmuteSfx" : "muteSfx");
+	return <button type="button" onClick={onToggle} aria-label={label} title={label} aria-pressed={!muted} className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-app bg-surface transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text ${muted ? "text-secondary" : "text-brand-text"}`}>{muted ? <BellOff size={20} /> : <BellRing size={20} />}</button>;
+}
 
 export function ReviewShell({
 	title,
@@ -14,6 +21,7 @@ export function ReviewShell({
 	total,
 	remaining,
 	headerAction,
+	progressLabelKey = "progress",
 	started = false,
 	savePending = 0,
 	saveFailed = 0,
@@ -61,32 +69,34 @@ export function ReviewShell({
 								<h1 className="truncate text-xl font-bold tracking-tight sm:text-2xl">
 									{title}
 								</h1>
-								<p className="mt-0.5 hidden truncate text-sm text-slate-400 sm:block">
+								<p className="mt-0.5 hidden truncate text-sm text-secondary sm:block">
 									{description}
 								</p>
 							</div>
 						</div>
 
-						<div className="flex shrink-0 flex-col items-end gap-1.5">
-							{headerAction}
+						<div className="flex shrink-0 items-center gap-2">
 							{practiceMode && (
 								<span className="rounded-full border border-primary/25 bg-primary-soft px-2.5 py-1 text-[11px] font-semibold text-brand-text sm:text-xs">
 									{t("practice")}
 								</span>
 							)}
-							<p className="text-sm font-semibold text-secondary sm:text-base">
-								{t("remaining", { count: remaining ?? Math.max(0, total - current + 1) })}
-							</p>
+							{headerAction}
 						</div>
 					</div>
 
 					<p className="mt-3 text-sm text-secondary sm:hidden">{description}</p>
 
-					<div className="mt-4 h-2 overflow-hidden rounded-full bg-surface-muted">
-						<div
-							className="h-full rounded-full bg-primary transition-all duration-500"
-							style={{ width: `${progress}%` }}
-						/>
+					<div className="mt-4 flex items-center gap-3">
+						<div className="h-3.5 flex-1 overflow-hidden rounded-full bg-surface-muted">
+							<div
+								className="h-full rounded-full bg-primary transition-all duration-500"
+								style={{ width: `${progress}%` }}
+							/>
+						</div>
+						<p className="shrink-0 text-sm font-semibold tabular-nums text-secondary sm:text-base" aria-label={t("remaining", { count: remaining ?? Math.max(0, total - current + 1) })}>
+							{t(progressLabelKey, { current: Math.min(current, total), total })}
+						</p>
 					</div>
 				</header>
 
