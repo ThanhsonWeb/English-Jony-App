@@ -129,3 +129,13 @@ test("practice restart accepts each word again without duplicating the first pas
 	await settle();
 	assert.equal(calls.length, 2);
 });
+
+test("server-confirmed review data is exposed without turning callback errors into save failures", async () => {
+	const saved = [];
+	const controller = createReviewSaveController(async id => ({ _id: id, nextReview: "2026-12-10T00:00:00Z" }),
+		(id, word) => { saved.push({ id, word }); throw new Error("UI error"); });
+	controller.submitRetryAnswer(0, "word-1", { mode: "quiz", answer: "answer" }, true);
+	await settle();
+	assert.equal(saved[0].word.nextReview, "2026-12-10T00:00:00Z");
+	assert.deepEqual(controller.getSnapshot(), { pending: 0, failed: 0 });
+});

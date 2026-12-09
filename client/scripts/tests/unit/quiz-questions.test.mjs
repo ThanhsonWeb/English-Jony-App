@@ -47,6 +47,16 @@ test("fewer than four eligible meanings produces no malformed questions", () => 
 	assert.deepEqual(buildQuestions([words[0]], words.map(word => ({ ...word, vietnamese: "meaning-0" }))), []);
 });
 
+test("listening questions only use words with an audio file", () => {
+	const words = wordsFor(8).slice(0, 10).map(word => ({ ...word, audioUrl: `/audio/${word._id}.mp3` }));
+	const questions = buildQuestions(words, words);
+	assert.equal(questions.filter(question => question.listening).length, 4);
+	const withoutAudio = words.map(({ audioUrl, ...word }) => word);
+	assert.ok(buildQuestions(withoutAudio, withoutAudio).every(question => !question.listening));
+	const unsafe = words.map(word => ({ ...word, audioUrl: "javascript:alert(1)" }));
+	assert.ok(buildQuestions(unsafe, unsafe).every(question => !question.listening));
+});
+
 test("blank and case/whitespace duplicate translations never become extra answer choices", () => {
 	const words = wordsFor(1).slice(0, 4);
 	const pool = [...words, { ...words[0], vietnamese: "  MEANING-0 " },

@@ -133,6 +133,7 @@ export default function WriteReviewPage() {
 	useEffect(() => {
 		if (!waitingForContinue) return;
 		function onKeyDown(event) {
+			if (document.querySelector("dialog[open]")) return;
 			if (event.key !== "Enter" || event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
 			event.preventDefault();
 			const next = sessionRef.current?.continueAfterWrong();
@@ -217,7 +218,7 @@ export default function WriteReviewPage() {
 	}
 
 	if (sessionFinished && !isReviewCompletionReady(sessionFinished, pending)) {
-		return <ReviewPendingCompletion pending={pending} failed={failed} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
+		return <ReviewPendingCompletion pending={pending} failed={failed} showSavingNotice={false} onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")} />;
 	}
 
 	if (sessionFinished) {
@@ -244,7 +245,7 @@ export default function WriteReviewPage() {
 				onRestart={() => restartReview()}
 				onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 			/>
-			<ReviewSaveNotice pending={pending} failed={failed} />
+			<ReviewSaveNotice pending={0} failed={failed} />
 		</>;
 	}
 
@@ -262,6 +263,9 @@ export default function WriteReviewPage() {
 	return (
 		<>
 		<ReviewShell
+			started={!sessionFinished && (results.correct + results.wrong > 0)}
+			savePending={pending}
+			saveFailed={failed}
 			title={sessionState?.phase === "mistakes" ? t("common.mistakesTitle") : t("writing.title")}
 			description={sessionState?.phase === "mistakes" ? t("common.mistakesDescription") : t("writing.description")}
 			icon={<PenLine size={21} />}
@@ -321,7 +325,7 @@ export default function WriteReviewPage() {
 				</div>
 			</form>
 		</ReviewShell>
-		<ReviewSaveNotice pending={pending} failed={failed} />
+		<ReviewSaveNotice pending={0} failed={failed} />
 		</>
 	);
 }

@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowLeft, RotateCcw } from "lucide-react";
+import { ArrowLeft, RotateCcw, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { useEffect, useRef, useState } from "react";
 
 export function ReviewShell({
 	title,
@@ -12,12 +13,31 @@ export function ReviewShell({
 	current,
 	total,
 	remaining,
+	headerAction,
+	started = false,
+	savePending = 0,
+	saveFailed = 0,
 	completed = current,
 	onBack,
 	children,
 }) {
 	const t = useTranslations("WordlistReview.common");
 	const progress = total > 0 ? (completed / total) * 100 : 0;
+	const [confirming, setConfirming] = useState(false);
+	const dialogRef = useRef(null);
+	useEffect(() => {
+		if (!started) return;
+		function onBeforeUnload(event) { event.preventDefault(); event.returnValue = ""; }
+		window.addEventListener("beforeunload", onBeforeUnload);
+		return () => window.removeEventListener("beforeunload", onBeforeUnload);
+	}, [started]);
+	useEffect(() => {
+		if (!confirming) return;
+		const dialog = dialogRef.current;
+		dialog?.showModal();
+		window.dispatchEvent(new CustomEvent("studyjony-review-confirm", { detail: true }));
+		return () => { if (dialog?.open) dialog.close(); window.dispatchEvent(new CustomEvent("studyjony-review-confirm", { detail: false })); };
+	}, [confirming]);
 
 	return (
 		<main className="min-h-[calc(100vh-80px)] bg-page px-4 py-6 text-main sm:px-6 sm:py-9">
@@ -26,7 +46,7 @@ export function ReviewShell({
 					<div className="flex items-center gap-3 sm:gap-4">
 						<button
 							type="button"
-							onClick={onBack}
+							onClick={() => started ? setConfirming(true) : onBack()}
 							aria-label={t("back")}
 							className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text"
 						>
@@ -48,6 +68,7 @@ export function ReviewShell({
 						</div>
 
 						<div className="flex shrink-0 flex-col items-end gap-1.5">
+							{headerAction}
 							{practiceMode && (
 								<span className="rounded-full border border-primary/25 bg-primary-soft px-2.5 py-1 text-[11px] font-semibold text-brand-text sm:text-xs">
 									{t("practice")}
@@ -70,6 +91,15 @@ export function ReviewShell({
 				</header>
 
 				{children}
+				<dialog ref={dialogRef} aria-labelledby="review-leave-title" aria-describedby="review-leave-description" onCancel={event => { event.preventDefault(); setConfirming(false); }} className="m-auto max-h-[95dvh] w-[min(92vw,36rem)] overflow-y-auto border-0 bg-transparent p-0 text-main backdrop:bg-black/55 backdrop:backdrop-blur-xs">
+					<Image src="/practice-leave-boy-cat.png" alt="" width={1402} height={1122} className="relative z-10 mx-auto -mb-8 h-[clamp(7rem,23dvh,12rem)] w-auto object-contain sm:-mb-10" />
+					<div className="relative rounded-3xl border border-app bg-surface px-6 pb-7 pt-12 shadow-xl sm:px-10 sm:pb-9 sm:pt-14">
+					<button type="button" onClick={() => setConfirming(false)} aria-label={t("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
+					<h2 id="review-leave-title" className="sr-only">{t("leaveTitle")}</h2>
+					<p id="review-leave-description" className="text-center text-base leading-relaxed text-main">{t(saveFailed ? "leaveFailed" : savePending ? "leavePending" : "leaveDescription", { count: remaining ?? Math.max(0, total - current + 1) })}</p>
+					<div className="mx-auto mt-6 flex w-full max-w-xs flex-col gap-3"><button type="button" autoFocus onClick={() => setConfirming(false)} className="min-h-12 rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("keepLearning")}</button><button type="button" onClick={onBack} className="min-h-12 rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("leaveAction")}</button></div>
+					</div>
+				</dialog>
 			</div>
 		</main>
 	);
