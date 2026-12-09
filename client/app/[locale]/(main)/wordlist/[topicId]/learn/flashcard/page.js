@@ -5,14 +5,16 @@ import { useParams, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import styles from "./flashcard.module.css";
-import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
+import { loadVocabulary, isReviewDue, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
 import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
-import { makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
+import { isFreePractice, makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { isReviewCompletionReady } from "@/app/_lib/reviewSaveController.mjs";
 import { getFlashcardFaceContent } from "@/app/_lib/flashcardFace.mjs";
 import { createReviewQuestionState, reviewQuestionReducer } from "@/app/_lib/reviewQuestionState.mjs";
+import { playQuizSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
+import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 import { CheckCircle2, Layers3, Volume2 } from "lucide-react";
 import Loading from "@/app/_components/loading";
 import { ReviewPendingCompletion, ReviewSaveNotice, useBackgroundReviewSave } from "@/app/_components/review/BackgroundReviewSave";
@@ -20,6 +22,7 @@ import {
 	ReviewCompletion,
 	ReviewShell,
 	ReviewStatus,
+	SfxToggleButton,
 } from "@/app/_components/review/ReviewLayout";
 
 function Page() {
@@ -62,6 +65,24 @@ function Page() {
 	const frontContent = currentWord ? getFlashcardFaceContent(currentWord, "front") : null;
 	const backContent = currentWord ? getFlashcardFaceContent(currentWord, "back") : null;
 	const { submitAnswer, resetAnswers, pending, failed } = useBackgroundReviewSave();
+	const { play: playPronunciation, stop: stopPronunciation } = useWordPronunciation();
+	const [muted, setMuted] = useState(false);
+	useEffect(() => {
+		try { const saved = localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1"; queueMicrotask(() => setMuted(saved)); } catch { /* Storage is optional. */ }
+	}, []);
+	useEffect(() => stopPronunciation, [currentIndex, stopPronunciation]);
+
+	function toggleSfx() {
+		const next = !muted;
+		setMuted(next);
+		try { localStorage.setItem(QUIZ_SFX_MUTED_KEY, next ? "1" : "0"); } catch { /* Storage is optional. */ }
+	}
+
+	function revealCard() {
+		setHasFlipped(true);
+		dispatchQuestionState({ type: "reveal", value: true });
+		playPronunciation(currentWord);
+	}
 	// get all word of that topic
 	useLayoutEffect(() => {
 		if (authLoading) return;
@@ -70,6 +91,7 @@ function Page() {
 		function installBatch(vocabulary) {
 			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
 			const batch = makePracticeBatch(candidates, dueOnly);
+			setPracticeMode(isFreePractice(batch.selected, dueOnly));
 			setRemainingWords(batch.remaining);
 			originalWords.current = batch.selected;
 			setWords(batch.selected);
@@ -112,6 +134,7 @@ function Page() {
 		if (!currentWord || !showAnswer) return;
 		const word = words[currentIndex];
 		if (!submitAnswer(currentIndex, word._id, { mode: "flashcard", rating: ["again", "hard", "medium", "easy"][level], practice: practiceMode })) return;
+		if (!muted) void playQuizSfx(level >= 2);
 		if (level < 2) setUncertainWords(previous => [...previous, word]);
 		const outcome = ["forgot", "hard", "medium", "easy"][level];
 		setResults(previous => ({ ...previous, [outcome]: previous[outcome] + 1 }));
@@ -125,11 +148,10 @@ function Page() {
 			if (document.querySelector("dialog[open]")) return;
 			if (event.repeat || event.altKey || event.metaKey || event.shiftKey || event.target.closest("input, textarea, select, [contenteditable='true']")) return;
 			if ((event.key.toLowerCase() === "r" && !event.ctrlKey) || event.key === "Control") {
-				speakWord(currentWord.english);
+				playPronunciation(currentWord);
 			} else if (!event.ctrlKey && event.code === "Space" && !showAnswer && !event.target.closest("button, a")) {
 				event.preventDefault();
-				setHasFlipped(true);
-				dispatchQuestionState({ type: "reveal", value: true });
+				revealCard();
 			} else if (!event.ctrlKey && showAnswer && /^[1-4]$/.test(event.key)) {
 				event.preventDefault();
 				handleAnswer(Number(event.key) - 1);
@@ -219,6 +241,8 @@ function Page() {
 			description={t("flashcard.description")}
 			icon={<Layers3 size={21} />}
 			practiceMode={practiceMode}
+			progressLabelKey="progressCard"
+			headerAction={<SfxToggleButton muted={muted} onToggle={toggleSfx} />}
 			current={currentIndex + 1}
 			total={words.length}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
@@ -226,13 +250,13 @@ function Page() {
 
 				{/* ================= FLASHCARD ================= */}
 				<div className={`${styles.scene} relative`}>
-					<span className="pointer-events-none absolute left-5 top-5 z-10 rounded-full bg-slate-800/80 px-3 py-1 text-xs font-semibold text-teal-400">{t(showAnswer ? "flashcard.backLabel" : "flashcard.frontLabel")}</span>
-					<button type="button" className="absolute right-5 top-5 z-10 rounded-full bg-slate-800/80 p-2.5 text-teal-400 transition hover:bg-teal-500/20" aria-label={t("flashcard.playAudio", { word: currentWord.english })} onClick={(event) => { event.stopPropagation(); speakWord(currentWord.english); }}><Volume2 size={20} aria-hidden="true" /></button>
+					<span className="pointer-events-none absolute left-5 top-5 z-10 rounded-full bg-primary-soft px-3 py-1 text-xs font-semibold text-brand-text">{t(showAnswer ? "flashcard.backLabel" : "flashcard.frontLabel")}</span>
+					<button type="button" className="absolute right-5 top-5 z-10 rounded-full bg-primary-soft p-3 text-brand-text transition hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-brand-text" aria-label={t("flashcard.playAudio", { word: currentWord.english })} onClick={(event) => { event.stopPropagation(); playPronunciation(currentWord); }}><Volume2 size={20} aria-hidden="true" /></button>
 					<button
 						type="button"
 						aria-pressed={showAnswer}
 						aria-label={t(showAnswer ? "flashcard.flipBack" : "flashcard.reveal")}
-						onClick={() => { setHasFlipped(true); dispatchQuestionState({ type: "reveal", value: !showAnswer }); }}
+						onClick={() => { if (showAnswer) dispatchQuestionState({ type: "reveal", value: false }); else revealCard(); }}
 		className={`${styles.card} ${showAnswer ? styles.flipped : ""} relative w-full select-none rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface text-center shadow-md shadow-primary/10 transition-colors hover:border-primary/50 hover:shadow-lg hover:shadow-primary/15`}
 					>
 			<span className={`${styles.flipper} ${showAnswer ? styles.flipperFlipped : ""}`} data-visible-face={showAnswer ? "back" : "front"}>
@@ -248,10 +272,6 @@ function Page() {
 										{frontContent.pronunciation}
 									</span>
 								)}
-								<span className="mt-8 flex items-center gap-3 text-sm text-secondary">
-									<span aria-hidden="true" className="text-brand-text">↻</span>
-									{t("flashcard.reveal")}
-								</span>
 							</span>
 			</span>
 
@@ -275,7 +295,7 @@ function Page() {
 					</button>
 				</div>
 				{/* ================= ANSWER SECTION ================= */}
-				{!showAnswer ? <div className="mt-4 flex justify-center"><button type="button" className={`${styles.flipAction} rounded-xl bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-500`} onClick={() => { setHasFlipped(true); dispatchQuestionState({ type: "reveal", value: true }); }}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
+				{!showAnswer ? <div className="mt-4"><button type="button" className={`${styles.flipAction} w-full rounded-xl bg-teal-600 px-6 py-4 text-lg font-semibold text-white transition hover:bg-teal-500 active:scale-[0.99]`} onClick={revealCard}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
 					<div className="mb-2 flex items-center justify-between">
 						<p className="text-sm font-medium text-secondary">
 							{t("flashcard.recallQuestion")}
@@ -303,7 +323,7 @@ function Page() {
 							active:scale-[0.97]
 						"
 						>
-							<span aria-hidden="true" className="absolute right-2 top-1 text-xs opacity-60">1</span><span className="text-sm font-medium sm:text-base">
+							<kbd aria-hidden="true" className="absolute right-2 top-1.5 hidden h-5 min-w-5 items-center justify-center rounded border border-current/40 px-1 font-sans text-xs font-semibold opacity-80 sm:flex">1</kbd><span className="text-sm font-medium sm:text-base">
 								😵 {t("flashcard.forgot")}
 							</span>
 
@@ -325,7 +345,7 @@ function Page() {
 							active:scale-[0.97]
 						"
 						>
-							<span aria-hidden="true" className="absolute right-2 top-1 text-xs opacity-60">2</span><span className="text-sm font-medium sm:text-base">😓 {t("flashcard.hard")}</span>
+							<kbd aria-hidden="true" className="absolute right-2 top-1.5 hidden h-5 min-w-5 items-center justify-center rounded border border-current/40 px-1 font-sans text-xs font-semibold opacity-80 sm:flex">2</kbd><span className="text-sm font-medium sm:text-base">😓 {t("flashcard.hard")}</span>
 
 						</button>
 
@@ -345,7 +365,7 @@ function Page() {
 							active:scale-[0.97]
 						"
 						>
-							<span aria-hidden="true" className="absolute right-2 top-1 text-xs opacity-60">3</span><span className="text-sm font-medium sm:text-base">
+							<kbd aria-hidden="true" className="absolute right-2 top-1.5 hidden h-5 min-w-5 items-center justify-center rounded border border-current/40 px-1 font-sans text-xs font-semibold opacity-80 sm:flex">3</kbd><span className="text-sm font-medium sm:text-base">
 								🙂 {t("flashcard.remembered")}
 							</span>
 
@@ -367,7 +387,7 @@ function Page() {
 							active:scale-[0.97]
 						"
 						>
-							<span aria-hidden="true" className="absolute right-2 top-1 text-xs opacity-60">4</span><span className="text-sm font-medium sm:text-base">✅ {t("flashcard.easy")}</span>
+							<kbd aria-hidden="true" className="absolute right-2 top-1.5 hidden h-5 min-w-5 items-center justify-center rounded border border-current/40 px-1 font-sans text-xs font-semibold opacity-80 sm:flex">4</kbd><span className="text-sm font-medium sm:text-base">✅ {t("flashcard.easy")}</span>
 
 						</button>
 					</div>

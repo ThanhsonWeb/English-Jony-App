@@ -24,3 +24,8 @@ export function makePracticeBatch(words, dueOnly) {
 	const ids = new Set(selected.map(word => word._id));
 	return { selected, remaining: valid.filter(word => !ids.has(word._id)) };
 }
+
+// Nothing in the batch is due, so the session is extra practice and must not change review schedules.
+export function isFreePractice(words, dueOnly, now = new Date()) {
+	return !dueOnly && words.length > 0 && !words.some(word => isReviewDue(word, now));
+}

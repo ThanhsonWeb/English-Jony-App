@@ -6,7 +6,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
 import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
-import { makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
+import { isFreePractice, makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
 import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -16,13 +16,14 @@ import { createReviewQuestionState, reviewQuestionReducer } from "@/app/_lib/rev
 import { submitQuizletReviewAnswer } from "@/app/_lib/quizletReviewAction.mjs";
 import { useBackgroundReviewSave } from "@/app/_lib/useBackgroundReviewSave.mjs";
 import { buildQuestions, eligibleQuizWords, getUniqueTranslations, normalizeText } from "@/app/_lib/quizQuestions.mjs";
-import { playQuizSfx } from "@/app/_lib/quizSfx.mjs";
+import { playQuizSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
+import { reviewScheduleLabel } from "@/app/_lib/reviewScheduleLabel.mjs";
+import { ReviewFeedbackBanner } from "@/app/_components/review/ReviewFeedbackBanner";
 import {
 	Brain,
 	Check,
 	CheckCircle2,
 	Volume2,
-	VolumeX,
 	X,
 	XCircle,
 } from "lucide-react";
@@ -31,6 +32,7 @@ import Loading from "@/app/_components/loading";
 import { ReviewPendingCompletion, ReviewSaveNotice } from "@/app/_components/review/BackgroundReviewSave";
 import {
 	ReviewCompletion,
+	SfxToggleButton,
 	ReviewShell,
 	ReviewStatus,
 } from "@/app/_components/review/ReviewLayout";
@@ -85,7 +87,7 @@ export default function QuizReviewPage() {
 	});
 
 	useEffect(() => {
-		try { const saved = localStorage.getItem("studyjony-quiz-sfx-muted") === "1"; queueMicrotask(() => setMuted(saved)); } catch { /* Storage is optional. */ }
+		try { const saved = localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1"; queueMicrotask(() => setMuted(saved)); } catch { /* Storage is optional. */ }
 	}, []);
 
 	useEffect(() => {
@@ -108,7 +110,7 @@ export default function QuizReviewPage() {
 	function toggleSfx() {
 		const next = !muted;
 		setMuted(next);
-		try { localStorage.setItem("studyjony-quiz-sfx-muted", next ? "1" : "0"); } catch { /* Storage is optional. */ }
+		try { localStorage.setItem(QUIZ_SFX_MUTED_KEY, next ? "1" : "0"); } catch { /* Storage is optional. */ }
 	}
 
 	useLayoutEffect(() => {
@@ -133,7 +135,7 @@ export default function QuizReviewPage() {
 			setSessionFinished(false);
 			setResults({ correct: 0, wrong: 0 });
 			setMissedWords([]);
-			setPracticeMode(false);
+			setPracticeMode(isFreePractice(reviewWords, dueOnly));
 			resetAnswers();
 			sessionRef.current = createMistakeReviewSession(nextQuestions.length);
 			dispatchQuestionState({ type: "session-changed", sessionState: sessionRef.current.getSnapshot() });
@@ -364,7 +366,7 @@ export default function QuizReviewPage() {
 			started={!sessionFinished && (results.correct + results.wrong > 0)}
 			savePending={pending}
 			saveFailed={failed}
-			headerAction={<button type="button" onClick={toggleSfx} aria-label={t(muted ? "quiz.unmuteSfx" : "quiz.muteSfx")} aria-pressed={!muted} className="rounded-full p-2 text-secondary hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text">{muted ? <VolumeX size={19} /> : <Volume2 size={19} />}</button>}
+			headerAction={<SfxToggleButton muted={muted} onToggle={toggleSfx} />}
 			title={sessionState?.phase === "mistakes" ? t("common.mistakesTitle") : t("quiz.title")}
 			description={sessionState?.phase === "mistakes" ? t("common.mistakesDescription") : t("quiz.description")}
 			icon={<Brain size={21} />}
@@ -424,29 +426,26 @@ export default function QuizReviewPage() {
 						</div>
 				</div>
 			</form>
-			{lastFeedback && <div aria-live="polite" className={`fixed inset-x-0 bottom-0 z-50 max-h-[50dvh] overflow-y-auto text-[#ffffff] shadow-2xl motion-safe:animate-[quizFeedbackIn_0.2s_ease-out] ${lastFeedback.type === "correct" ? "bg-emerald-700" : "bg-[#c04e57]"}`}>
-				<span className="sr-only">{lastFeedback.type === "correct" ? t("common.correct") : t("common.incorrect", { answer: currentQuestion.correctAnswer })}</span>
-				<div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-5 gap-y-3 px-4 py-6 sm:flex-nowrap sm:gap-6 sm:py-8">
-					<div className="flex min-w-0 flex-1 items-center gap-3 sm:gap-4">
-						<button type="button" onClick={playWord} aria-label={t("flashcard.playAudio", { word: currentQuestion.word.english })} className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${lastFeedback.type === "correct" ? "text-emerald-700" : "text-rose-600"}`}><Volume2 size={22} /></button>
-						<div className="grid min-w-0 flex-1 gap-x-5 gap-y-1 break-words sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
-							<div className="min-w-0">
-								<p className="text-lg"><span className="font-medium text-white/90">{t("quiz.feedbackWord")}: </span><strong className="text-2xl font-bold">{currentQuestion.word.english}</strong></p>
-								{currentQuestion.word.pronunciation && <p className="mt-1 text-base italic text-white/90">{currentQuestion.word.pronunciation}</p>}
-							</div>
-							<div className="min-w-0">
-								<p className="text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentQuestion.correctAnswer}</p>
-								{currentQuestion.word.example && <p className="mt-1 text-base italic text-white/95"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentQuestion.word.example}</p>}
-							</div>
-						</div>
+			{lastFeedback && <ReviewFeedbackBanner
+				correct={lastFeedback.type === "correct"}
+				srText={lastFeedback.type === "correct" ? t("common.correct") : t("common.incorrect", { answer: currentQuestion.correctAnswer })}
+				onReplay={playWord}
+				audioLabel={t("flashcard.playAudio", { word: currentQuestion.word.english })}
+				scheduleLabel={reviewScheduleLabel({ feedback: lastFeedback, practiceMode, schedule, word: currentQuestion.word, pending, failed, t, locale })}
+				continueLabel={`${t("common.continue")}${lastFeedback.type === "correct" ? ` (${correctFeedback.secondsLeft}s)` : ""}`}
+				onContinue={lastFeedback.type === "correct" ? correctFeedback.advance : continueAfterWrong}
+			>
+				<div className="grid min-w-0 flex-1 gap-x-5 gap-y-1 break-words sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+					<div className="min-w-0">
+						<p className="text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-2xl font-bold">{currentQuestion.word.english}</strong></p>
+						{currentQuestion.word.pronunciation && <p className="mt-1 text-base italic text-[#ffffff]">{currentQuestion.word.pronunciation}</p>}
 					</div>
-					<div className="flex max-w-full shrink-0 flex-col items-center gap-1.5">
-						<p className="min-h-5 text-center text-sm text-white/85">{!lastFeedback.firstAttempt || practiceMode ? t("quiz.scheduleUnchanged") : schedule?.wordId === currentQuestion.word._id ? (new Date(schedule.nextReview).getTime() === new Date(currentQuestion.word.nextReview).getTime() ? t("quiz.scheduleUnchanged") : lastFeedback.type === "wrong" && new Date(schedule.nextReview).getTime() - new Date(schedule.lastReviewedAt).getTime() === 3600000 ? t("quiz.scheduleHour") : t("quiz.scheduleAt", { date: new Date(schedule.nextReview).toLocaleString(locale) })) : !pending && failed ? t("quiz.scheduleUnavailable") : ""}</p>
-						<button type="button" onClick={lastFeedback.type === "correct" ? correctFeedback.advance : continueAfterWrong} className={`min-h-12 shrink-0 rounded-full border-4 border-white/40 bg-white px-6 py-2 font-bold shadow-sm transition hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${lastFeedback.type === "correct" ? "text-emerald-700" : "text-rose-700"}`}>{t("common.continue")}{lastFeedback.type === "correct" && ` (${correctFeedback.secondsLeft}s)`}</button>
+					<div className="min-w-0">
+						<p className="text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentQuestion.correctAnswer}</p>
+						{currentQuestion.word.example && <p className="mt-1 text-base italic text-[#ffffff]"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentQuestion.word.example}</p>}
 					</div>
 				</div>
-			</div>}
-			<style jsx>{`@keyframes quizFeedbackIn { from { transform: translateY(100%); } to { transform: translateY(0); } }`}</style>
+			</ReviewFeedbackBanner>}
 		</ReviewShell>
 		<ReviewSaveNotice pending={0} failed={failed} />
 		</>

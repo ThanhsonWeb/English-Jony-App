@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
 import { useParams, useSearchParams } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
-import { loadVocabulary, isReviewDue, speakWord, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
+import { loadVocabulary, isReviewDue, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
 import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
-import { makePracticeBatch, normalizeWritingAnswer } from "@/app/_lib/notebookPractice.mjs";
+import { isFreePractice, makePracticeBatch, normalizeWritingAnswer } from "@/app/_lib/notebookPractice.mjs";
 import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -15,6 +15,10 @@ import { createMistakeReviewSession } from "@/app/_lib/mistakeReviewSession.mjs"
 import { createReviewQuestionState, reviewQuestionReducer } from "@/app/_lib/reviewQuestionState.mjs";
 import { submitQuizletReviewAnswer } from "@/app/_lib/quizletReviewAction.mjs";
 import { useBackgroundReviewSave } from "@/app/_lib/useBackgroundReviewSave.mjs";
+import { playQuizSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
+import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
+import { reviewScheduleLabel } from "@/app/_lib/reviewScheduleLabel.mjs";
+import { ReviewFeedbackBanner } from "@/app/_components/review/ReviewFeedbackBanner";
 import {
 	CheckCircle2,
 	PenLine,
@@ -26,6 +30,7 @@ import Loading from "@/app/_components/loading";
 import { ReviewPendingCompletion, ReviewSaveNotice } from "@/app/_components/review/BackgroundReviewSave";
 import {
 	ReviewCompletion,
+	SfxToggleButton,
 	ReviewShell,
 	ReviewStatus,
 } from "@/app/_components/review/ReviewLayout";
@@ -33,6 +38,7 @@ import {
 export default function WriteReviewPage() {
 	const t = useTranslations("WordlistReview");
 	const tError = useTranslations("ErrorPages");
+	const locale = useLocale();
 	const { topicId } = useParams();
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
@@ -56,19 +62,55 @@ export default function WriteReviewPage() {
 	const [loadedUserId, setLoadedUserId] = useState(null);
 	const [error, setError] = useState("");
 	const [loadRetryCount, setLoadRetryCount] = useState(0);
-	const reviewSave = useBackgroundReviewSave();
+	const [schedule, setSchedule] = useState(null);
+	const [muted, setMuted] = useState(false);
+	const onReviewSaved = useCallback((wordId, word, input) => {
+		if (word?.nextReview && Number.isFinite(new Date(word.nextReview).getTime())) setSchedule({ wordId, nextReview: word.nextReview, lastReviewedAt: word.lastReviewedAt, practice: input.practice });
+	}, []);
+	const reviewSave = useBackgroundReviewSave(onReviewSaved);
 	const { resetAnswers, pending, failed } = reviewSave;
 	const [sessionFinished, setSessionFinished] = useState(false);
 	const [practiceMode, setPracticeMode] = useState(false);
 	const [showHint, setShowHint] = useState(false);
 
 	const currentIndex = sessionState?.currentIndex ?? 0;
+	const questionNumber = sessionState?.current;
+	const questionPhase = sessionState?.phase;
 	const waitingForContinue = sessionState?.waitingForContinue ?? false;
 	const currentWord = words[currentIndex];
 	const correctFeedback = useCorrectFeedback(state => {
 		dispatchQuestionState({ type: "session-changed", sessionState: state });
 		if (state.finished) setSessionFinished(true);
 	});
+
+	useEffect(() => {
+		try { const saved = localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1"; queueMicrotask(() => setMuted(saved)); } catch { /* Storage is optional. */ }
+	}, []);
+
+	function toggleSfx() {
+		const next = !muted;
+		setMuted(next);
+		try { localStorage.setItem(QUIZ_SFX_MUTED_KEY, next ? "1" : "0"); } catch { /* Storage is optional. */ }
+	}
+
+	const { play: playPronunciation, stop: stopPronunciation } = useWordPronunciation();
+
+	// Stop the previous word's audio when the question changes or the page closes.
+	useEffect(() => stopPronunciation, [currentIndex, questionNumber, questionPhase, stopPronunciation]);
+
+	const showingResult = waitingForContinue || correctFeedback.pending;
+	useEffect(() => {
+		if (!showingResult) return;
+		function onKeyDown(event) {
+			if (document.querySelector("dialog[open]")) return;
+			if (event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.key?.toLowerCase() !== "r") return;
+			if (event.target instanceof HTMLElement && (event.target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(event.target.tagName))) return;
+			event.preventDefault();
+			playPronunciation(currentWord);
+		}
+		window.addEventListener("keydown", onKeyDown);
+		return () => window.removeEventListener("keydown", onKeyDown);
+	}, [showingResult, currentWord, playPronunciation]);
 
 	useLayoutEffect(() => {
 		if (authLoading) return;
@@ -78,6 +120,7 @@ export default function WriteReviewPage() {
 		function installWords(vocabulary) {
 			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
 			const batch = makePracticeBatch(candidates, dueOnly);
+			setPracticeMode(isFreePractice(batch.selected, dueOnly));
 			setRemainingWords(batch.remaining);
 			originalWordsRef.current = batch.selected;
 			sessionRef.current = createMistakeReviewSession(batch.selected.length);
@@ -158,6 +201,10 @@ export default function WriteReviewPage() {
 			practice: practiceMode, correct: isCorrect,
 		});
 		if (!step.accepted) return;
+		setSchedule(null);
+		if (!muted) void playQuizSfx(isCorrect);
+		// Let the short effect sound finish before reading the word aloud.
+		playPronunciation(currentWord, muted ? 0 : 300);
 		if (step.firstAttempt) {
 			if (!isCorrect) setMissedWords(previous => [...previous, currentWord]);
 			setResults((previous) => ({
@@ -167,11 +214,11 @@ export default function WriteReviewPage() {
 			}));
 		}
 		if (!isCorrect) {
-			dispatchQuestionState({ type: "feedback", value: { ...step.feedback, example: currentWord.example, pronunciation: currentWord.pronunciation } });
+			dispatchQuestionState({ type: "feedback", value: { ...step.feedback, firstAttempt: step.firstAttempt, example: currentWord.example, pronunciation: currentWord.pronunciation } });
 			dispatchQuestionState({ type: "session-changed", sessionState: step.state });
 			return;
 		}
-		dispatchQuestionState({ type: "feedback", value: { ...step.feedback, example: currentWord.example } });
+		dispatchQuestionState({ type: "feedback", value: { ...step.feedback, firstAttempt: step.firstAttempt, example: currentWord.example } });
 		correctFeedback.start(step.state);
 	}
 
@@ -191,6 +238,7 @@ export default function WriteReviewPage() {
 
 	function restartReview(retryWords = originalWordsRef.current, practice = true) {
 		setShowHint(false);
+		setSchedule(null);
 		resetAnswers();
 		setWords(retryWords);
 		setMissedWords([]);
@@ -260,6 +308,8 @@ export default function WriteReviewPage() {
 		);
 	}
 
+	const scheduleLabel = reviewScheduleLabel({ feedback: lastFeedback, practiceMode, schedule, word: currentWord, pending, failed, t, locale });
+
 	return (
 		<>
 		<ReviewShell
@@ -275,9 +325,10 @@ export default function WriteReviewPage() {
 			remaining={sessionState?.remaining}
 			completed={Math.max(0, (sessionState?.current ?? 1) - 1)}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
+			headerAction={<SfxToggleButton muted={muted} onToggle={toggleSfx} />}
 		>
 
-			<form onSubmit={handleSubmit} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
+			<form onSubmit={handleSubmit} className={lastFeedback ? "pb-52 sm:pb-44" : ""} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
 				<div className="relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 sm:p-10">
 						<div className="relative">
 							<p className="text-sm font-semibold text-brand-text">
@@ -289,7 +340,10 @@ export default function WriteReviewPage() {
 
 							<div className="mt-9 flex items-center justify-between gap-3">
 								<label htmlFor="write-answer" className="text-sm font-medium text-slate-400">{t("writing.answerLabel")}</label>
-								{!waitingForContinue && <button type="button" onClick={() => setShowHint(true)} className="text-xs text-slate-400 hover:text-amber-400">💡 {t("writing.hint")}</button>}
+								{!showingResult && <div className="flex shrink-0 items-center gap-3">
+									<button type="button" onClick={() => playPronunciation(currentWord)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text"><Volume2 size={16} aria-hidden="true" />{t("writing.listenHint")}</button>
+									<button type="button" onClick={() => setShowHint(true)} className="rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-amber-400 focus-visible:outline-2 focus-visible:outline-brand-text">💡 {t("writing.hint")}</button>
+								</div>}
 							</div>
 							<input
 								ref={inputRef}
@@ -300,30 +354,47 @@ export default function WriteReviewPage() {
 								disabled={waitingForContinue || correctFeedback.pending}
 								autoComplete="off"
 								spellCheck="false"
+								autoCapitalize="none"
+								autoCorrect="off"
 								placeholder={t("writing.placeholder")}
-								className={`mt-2 w-full rounded-2xl border bg-input px-5 py-4 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${waitingForContinue ? "border-red-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
+								className={`mt-2 w-full rounded-2xl border bg-input px-5 py-4 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${lastFeedback?.type === "wrong" ? "border-red-500/60" : lastFeedback?.type === "correct" ? "border-emerald-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
 							/>
+							{lastFeedback?.type === "wrong" && <p className="mt-3 text-lg font-semibold text-emerald-300" aria-hidden="true">✓ {t("quiz.correctAnswer", { answer: currentWord.english })}</p>}
 							{showHint && !waitingForContinue && <p className="mt-2 text-sm tracking-wider text-amber-300" aria-live="polite">{currentWord.english.replace(/[\p{L}\p{N}]+/gu, (part) => Array.from(part).map((character, index) => index === 0 ? character : "_").join(" "))}</p>}
-							{lastFeedback && (
-								<div aria-live="polite" className={`mt-4 flex items-start justify-between gap-3 rounded-xl px-3 py-2 text-sm ${lastFeedback.type === "correct" ? "bg-emerald-500/10 text-emerald-300" : "bg-red-500/10 text-red-300"}`}>
-									<div>{lastFeedback.type === "correct" ? t("common.correct") : t("common.incorrect", { answer: lastFeedback.answer })}
-									{lastFeedback.type === "wrong" && lastFeedback.pronunciation && <span className="mt-1 block font-mono text-slate-300">{lastFeedback.pronunciation}</span>}
-									{lastFeedback.example && <span className="mt-1 block text-slate-300">“{lastFeedback.example}”</span>}</div>
-									<button type="button" onClick={() => speakWord(currentWord.english)} aria-label={t("flashcard.playAudio", { word: currentWord.english })} className="shrink-0 rounded-full p-2 text-teal-400 hover:bg-teal-500/20"><Volume2 size={18} aria-hidden="true" /></button>
-								</div>
-							)}
-
+							
+							{!lastFeedback && <>
 							<button
 								type="submit"
-								disabled={!waitingForContinue && !answer.trim()}
+								disabled={!answer.trim()}
 								className="mt-6 w-full rounded-xl bg-primary px-6 py-4 text-lg font-semibold text-white transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40"
 							>
-								{waitingForContinue ? t("common.continue") : t("common.check")}
+								{t("common.check")}
 							</button>
 							<p className="mt-2 text-center text-xs text-slate-400">{t("writing.keyboardHint")}</p>
+							</>}
 						</div>
 				</div>
 			</form>
+			{lastFeedback && <ReviewFeedbackBanner
+				correct={lastFeedback.type === "correct"}
+				srText={lastFeedback.type === "correct" ? t("common.correct") : t("common.incorrect", { answer: currentWord.english })}
+				onReplay={() => playPronunciation(currentWord)}
+				audioLabel={t("flashcard.playAudio", { word: currentWord.english })}
+				continueLabel={`${t("common.continue")}${lastFeedback.type === "correct" ? ` (${correctFeedback.secondsLeft}s)` : ""}`}
+				scheduleLabel={scheduleLabel}
+				onContinue={lastFeedback.type === "correct" ? correctFeedback.advance : continueAfterWrong}
+			>
+				<div className="grid min-w-0 flex-1 gap-x-5 gap-y-1 break-words sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
+					<div className="min-w-0">
+						<p className="text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-2xl font-bold">{currentWord.english}</strong></p>
+						{currentWord.pronunciation && <p className="mt-1 text-base italic text-[#ffffff]">{currentWord.pronunciation}</p>}
+					</div>
+					<div className="min-w-0">
+						<p className="text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentWord.vietnamese}</p>
+						{currentWord.example && <p className="mt-1 text-base italic text-[#ffffff]"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentWord.example}</p>}
+					</div>
+				</div>
+			</ReviewFeedbackBanner>}
 		</ReviewShell>
 		<ReviewSaveNotice pending={0} failed={failed} />
 		</>

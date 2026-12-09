@@ -33,3 +33,16 @@ test("overdue words are chosen oldest first before shuffling and kept out of the
 	assert.equal(batch.remaining.length, 5);
 	assert.equal(batch.remaining.some(word => batch.selected.includes(word)), false);
 });
+
+test("a batch with no due words is free practice that must not save schedules", async () => {
+	const { isFreePractice } = await import("../../../app/_lib/notebookPractice.mjs");
+	const now = new Date("2026-12-09T05:00:00.000Z");
+	const future = { english: "a", vietnamese: "b", reviewCount: 2, lastReviewedAt: "2026-12-08T05:00:00.000Z", nextReview: "2026-12-20T00:00:00.000Z" };
+	const due = { english: "c", vietnamese: "d", reviewCount: 2, lastReviewedAt: "2026-12-01T05:00:00.000Z", nextReview: "2026-12-05T00:00:00.000Z" };
+	const fresh = { english: "e", vietnamese: "f" };
+	assert.equal(isFreePractice([future], false, now), true);
+	assert.equal(isFreePractice([future, due], false, now), false);
+	assert.equal(isFreePractice([future, fresh], false, now), false);
+	assert.equal(isFreePractice([future], true, now), false);
+	assert.equal(isFreePractice([], false, now), false);
+});
