@@ -21,7 +21,7 @@ import {
 	Mail,
 	CalendarDays,
 	Pencil,
-	Camera,
+	Camera, ChevronRight,
 	LoaderCircle,
 	Languages,
 	Moon,
@@ -48,6 +48,7 @@ function Page() {
 	const [cropRequest, setCropRequest] = useState(null);
 	const [failedAvatarUrls, setFailedAvatarUrls] = useState([]);
 	const [isDeletionDialogOpen, setIsDeletionDialogOpen] = useState(false);
+	const [showDeletionInfo, setShowDeletionInfo] = useState(false);
 	const [deletionPassword, setDeletionPassword] = useState("");
 	const [deletionConfirmation, setDeletionConfirmation] = useState("");
 	const [deletionError, setDeletionError] = useState("");
@@ -215,9 +216,9 @@ function Page() {
 	}
 
 	return (
-		<div className="mx-auto w-full max-w-3xl px-4 py-10 text-slate-100">
+		<div className="mx-auto w-full max-w-3xl px-4 py-10 text-slate-100 max-sm:py-5">
 			{/* Profile top */}
-			<div className="mb-10 flex flex-col items-center gap-6 sm:flex-row">
+			<div className="mb-10 flex flex-col items-center gap-6 max-sm:mb-0 max-sm:flex-row max-sm:gap-4 sm:flex-row">
 				<div className="relative">
 					{avatarUrl ? (
 						<img
@@ -225,10 +226,10 @@ function Page() {
 							alt={user.name}
 							referrerPolicy="no-referrer"
 							onError={() => setFailedAvatarUrls((urls) => [...urls, avatarUrl])}
-							className="h-36 w-36 rounded-full border-4 border-gray-300 object-cover"
+							className="h-36 w-36 rounded-full border-4 border-gray-300 object-cover max-sm:h-20 max-sm:w-20 max-sm:border-2"
 						/>
 					) : (
-						<div className="flex h-36 w-36 items-center justify-center rounded-full border-4 border-blue-200 bg-slate-800 text-4xl font-bold">
+						<div className="flex h-36 w-36 items-center justify-center rounded-full border-4 border-blue-200 bg-slate-800 text-4xl font-bold max-sm:h-20 max-sm:w-20 max-sm:border-2 max-sm:text-2xl">
 							{user?.name?.charAt(0).toUpperCase()}
 						</div>
 					)}
@@ -246,15 +247,15 @@ function Page() {
 						title={t("uploadAvatar")}
 						disabled={!user || isUploadingAvatar}
 						onClick={() => avatarInputRef.current?.click()}
-						className="absolute bottom-1 right-1 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg transition hover:bg-primary-hover disabled:cursor-wait disabled:opacity-60"
+						className="absolute bottom-1 right-1 flex h-10 w-10 max-sm:-bottom-1 max-sm:-right-1 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-full bg-primary text-white shadow-lg transition hover:bg-primary-hover disabled:cursor-wait disabled:opacity-60"
 					>
-						{isUploadingAvatar ? <LoaderCircle size={20} className="animate-spin" /> : <Camera size={20} />}
+						{isUploadingAvatar ? <LoaderCircle size={20} className="animate-spin max-sm:size-4" /> : <Camera size={20} className="max-sm:size-4" />}
 					</button>
 				</div>
 
-				<div className="mt-5 flex flex-col items-center text-center sm:mt-0 sm:items-start sm:text-left max-md:min-w-0 max-md:max-w-full">
+				<div className="mt-5 flex flex-col items-center text-center sm:mt-0 sm:items-start sm:text-left max-md:min-w-0 max-md:max-w-full max-sm:mt-0 max-sm:items-start max-sm:text-left">
 					<div className="flex items-center gap-3">
-						<h1 className="text-3xl font-bold max-md:min-w-0 max-md:[overflow-wrap:anywhere]">{user?.name}</h1>
+						<h1 className="text-3xl font-bold max-sm:text-xl max-md:min-w-0 max-md:[overflow-wrap:anywhere]">{user?.name}</h1>
 						<button
 							aria-label={t("updateName")}
 							onClick={() => {
@@ -306,13 +307,13 @@ function Page() {
 						</MobileDialogOverlay>
 					)}
 
-					<div className="mt-4 flex items-center gap-2 text-slate-300">
-						<Mail size={18} className="max-md:shrink-0" />
+					<div className="mt-4 flex items-center gap-2 text-slate-300 max-sm:mt-1 max-sm:text-sm">
+						<Mail size={18} className="max-sm:hidden max-md:shrink-0" />
 						<span className="max-md:min-w-0 max-md:[overflow-wrap:anywhere]">{user?.email}</span>
 					</div>
 
-					<div className="mt-2 flex items-center gap-2 text-slate-300">
-						<CalendarDays size={18} />
+					<div className="mt-2 flex items-center gap-2 text-slate-300 max-sm:mt-0.5 max-sm:text-sm">
+						<CalendarDays size={18} className="max-sm:hidden" />
 						<span>
 								{t("joined")}:{" "}
 								{user?.createdAt
@@ -333,17 +334,18 @@ function Page() {
 
 			{/* Settings */}
 			<div className="mt-4 space-y-4">
-				<div className="rounded-2xl border border-slate-800 bg-slate-900/60"><h2 className="px-5 pt-5 font-semibold">{t("quickSettings")}</h2><div className="divide-y divide-slate-800/80">
-				<div className="flex items-center justify-between gap-2 p-5 sm:gap-0">
+				<div className="rounded-2xl border border-slate-800 bg-slate-900/60"><h2 className="px-5 pt-5 font-semibold max-sm:px-4 max-sm:pt-3">{t("quickSettings")}</h2><div className="divide-y divide-slate-800/80">
+				<div className="flex items-center justify-between gap-2 p-5 max-sm:px-4 max-sm:py-3 sm:gap-0">
 					<div className="flex min-w-0 items-center gap-2 sm:gap-4">
 						<Languages className="text-primary" />
-						<span className="font-medium">{t("language")}</span>
+						<span className="font-medium max-sm:hidden">{t("language")}</span>
+						<span className="font-medium sm:hidden">{t("languageShort")}</span>
 					</div>
 
 					<div className="relative z-30 shrink-0"><LanguageSwitcher variant="settings" /></div>
 				</div>
 
-				<div className="flex flex-wrap items-center justify-between gap-3 p-5 sm:flex-nowrap sm:gap-0">
+				<div className="flex flex-wrap items-center justify-between gap-3 p-5 max-sm:px-4 max-sm:py-3 sm:flex-nowrap sm:gap-0">
 					<div className="flex items-center gap-4">
 						<Moon className="text-primary" />
 						<span className="font-medium">{t("darkMode")}</span>
@@ -354,10 +356,17 @@ function Page() {
 				</div></div>
 
 				{deletionNotice && <p role="status" className="rounded-2xl border border-emerald-900 bg-emerald-950/40 p-4 text-sm text-emerald-200">{deletionNotice}</p>}
+				{/* Phones keep the destructive action folded away. */}
 				{showAccountDeletion && (
-					<div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-red-900/70 bg-slate-900/60 p-5">
+					<button type="button" aria-expanded={showDeletionInfo} aria-controls="profile-deletion" onClick={() => setShowDeletionInfo(open => !open)} className="flex min-h-12 w-full items-center justify-between rounded-2xl border border-slate-800 px-4 text-sm font-medium text-red-300 sm:hidden">
+						{t("deleteAccountTitle")}
+						<ChevronRight size={18} aria-hidden="true" className={showDeletionInfo ? "rotate-90" : ""} />
+					</button>
+				)}
+				{showAccountDeletion && (
+					<div id="profile-deletion" className={`flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-red-900/70 bg-slate-900/60 p-5 ${showDeletionInfo ? "" : "max-sm:hidden"}`}>
 						<div className="min-w-0">
-							<h2 className="font-semibold text-red-300">{t("deleteAccountTitle")}</h2>
+							<h2 className="font-semibold text-red-300 max-sm:hidden">{t("deleteAccountTitle")}</h2>
 							<p className="mt-1 text-sm text-slate-300">{t("deleteAccountDescription")}</p>
 						</div>
 						<button
