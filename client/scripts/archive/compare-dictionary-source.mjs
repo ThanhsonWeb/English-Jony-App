@@ -1,10 +1,10 @@
 // Read-only report; run from any directory:
-// node client/scripts/compare-dictionary-source.mjs
+// node client/scripts/archive/compare-dictionary-source.mjs
 import fs from "node:fs";
 import readline from "node:readline";
 import { createHash } from "node:crypto";
 
-const directory = new URL("../app/_lib/dictionary/", import.meta.url);
+const directory = new URL("../../app/_lib/dictionary/", import.meta.url);
 const files = [1, 2, 3, 4].map(number => `freq-tier1-0${number}.jsonl`);
 const words = "improve leader mail meeting matter it input interested break watch version unit web feeling team making planning bring".split(" ");
 const current = JSON.parse(fs.readFileSync(new URL("dictionary-v2.json", directory), "utf8"));

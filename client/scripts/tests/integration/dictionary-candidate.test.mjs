@@ -4,9 +4,9 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { DatabaseSync } from "node:sqlite";
-import { buildCandidate, sha256, withSQLiteSnapshot } from "../../build-dictionary-candidate.mjs";
-import { evaluateCandidate } from "../../evaluate-dictionary-candidate.mjs";
-import { rankSenses } from "../../extract-dictionary-v2.mjs";
+import { buildCandidate, sha256, withSQLiteSnapshot } from "../../archive/build-dictionary-candidate.mjs";
+import { evaluateCandidate } from "../../archive/evaluate-dictionary-candidate.mjs";
+import { rankSenses } from "../../archive/extract-dictionary-v2.mjs";
 import { sourceDirectory, prototypeDirectory, readJSON, readContentFiles,
 	createCandidateLookup, morphologyCandidates, tokenize } from "../../lib/dictionary-candidate.mjs";
 import { findPreferredLookup } from "../../../app/_lib/dictionary/findPreferredLookup.js";

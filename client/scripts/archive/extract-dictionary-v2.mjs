@@ -1,4 +1,4 @@
-// Node.js 22.13+: node client/scripts/extract-dictionary-v2.mjs
+// Node.js 22.13+: node client/scripts/archive/extract-dictionary-v2.mjs
 // SQLite supplies senses/IPA; cleaned JSON supplies the allowlist and a soft POS
 // hint. It is not a translation source. Only explicit overrides add edited text.
 import assert from "node:assert/strict";
@@ -8,7 +8,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { DatabaseSync } from "node:sqlite";
 
-const directory = fileURLToPath(new URL("../app/_lib/dictionary/", import.meta.url));
+const directory = fileURLToPath(new URL("../../app/_lib/dictionary/", import.meta.url));
 const types = { N: "noun", V: "verb", A: "adjective", D: "adverb", E: "preposition", P: "pronoun", C: "conjunction", O: "interjection", M: "number", X: "word", n: "noun", adj: "adjective", adv: "adverb", pron: "pronoun" };
 const normalizeType = value => types[value] || value || "word";
 const clean = text => text.normalize("NFC").toLocaleLowerCase("vi").replace(/\s+/gu, " ").replace(/^[\s,;:.]+|[\s,;:.]+$/gu, "").trim();

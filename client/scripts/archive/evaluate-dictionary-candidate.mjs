@@ -7,13 +7,13 @@ import { spawnSync } from "node:child_process";
 import { performance } from "node:perf_hooks";
 import { gzipSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
-import { findPreferredLookup } from "../app/_lib/dictionary/findPreferredLookup.js";
-import { resolveMeaning } from "../app/_lib/dictionary/resolveMeaning.js";
+import { findPreferredLookup } from "../../app/_lib/dictionary/findPreferredLookup.js";
+import { resolveMeaning } from "../../app/_lib/dictionary/resolveMeaning.js";
 import { sha256 } from "./build-dictionary-candidate.mjs";
 import {
 	clientRoot, contentDirectory, sourceDirectory, prototypeDirectory,
 	readJSON, normalize, tokenize, readContentFiles, createCandidateLookup,
-} from "./lib/dictionary-candidate.mjs";
+} from "../lib/dictionary-candidate.mjs";
 
 const percent = (hit, total) => Number((hit / total * 100).toFixed(4));
 const markdown = value => String(value ?? "—").replaceAll("|", "\\|").replaceAll("\n", " ");
@@ -216,7 +216,7 @@ export function renderReview(report) {
 		"## Licensing and production protection", "",
 		"Data remains [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credits and the unchanged upstream notices are in ATTRIBUTION.md and LICENSE, with the derivative change notice in README.md. [Skypedia upstream attribution](https://github.com/skypediacode/english-vietnamese-dictionary/blob/main/ATTRIBUTION.md) includes MinhQND and the underlying resources. Existing production attribution is unchanged.", "",
 		"The generator only writes this prototype folder. Input SHA-256 hashes are stored in build-review.json and checked before evaluation. The SQLite source is copied to a disposable directory, preserving original DB/WAL/SHM files. Production dictionary-v3.json, popup code, and existing uncommitted edits are untouched. Tests check generator determinism, ranking order independence, lemma safeguards, phrase parity, no coverage regressions, licensing metadata, and protected inputs.", "",
-		"Reproduce: node client/scripts/build-dictionary-candidate.mjs; node client/scripts/evaluate-dictionary-candidate.mjs; node --test client/scripts/tests/integration/dictionary-candidate.test.mjs.", ""];
+		"Reproduce: node client/scripts/archive/build-dictionary-candidate.mjs; node client/scripts/archive/evaluate-dictionary-candidate.mjs; node --test client/scripts/tests/integration/dictionary-candidate.test.mjs.", ""];
 	return lines.join("\n");
 }
 

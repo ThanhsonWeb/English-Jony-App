@@ -4,7 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import test from "node:test";
-import { buildDictionary, dictionaryDirectory, loadSources, lowValueHeadword, overrides, selectSenses, senseQuality, validationWords } from "../../build-dictionary-v3.mjs";
+import { buildDictionary, dictionaryDirectory, loadSources, lowValueHeadword, overrides, selectSenses, senseQuality, validationWords } from "../../archive/build-dictionary-v3.mjs";
 
 const snapshot = () => Object.fromEntries(fs.readdirSync(dictionaryDirectory).map(file => [file,
 	createHash("sha256").update(fs.readFileSync(path.join(dictionaryDirectory, file))).digest("hex"),

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 import test from "node:test";
-import { buildDictionary, overrides, rankSenses, rejectionReason } from "../../extract-dictionary-v2.mjs";
+import { buildDictionary, overrides, rankSenses, rejectionReason } from "../../archive/extract-dictionary-v2.mjs";
 
 const directory = new URL("../../../app/_lib/dictionary/", import.meta.url);
 const snapshot = () => Object.fromEntries(fs.readdirSync(directory).map(name => [name,
