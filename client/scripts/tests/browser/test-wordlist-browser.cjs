@@ -241,7 +241,7 @@ async function run() {
 		await lookup.page.locator('input[name="english"]').fill("hello");
 		await lookup.page.locator('input[name="vietnamese"]').fill("chào bạn");
 		await lookup.page.waitForFunction(() =>
-			document.querySelector('input[name="pronunciation"]')?.value === "/həˈloʊ/",
+			document.querySelector('[data-testid="word-ipa"]')?.textContent === "/həˈloʊ/",
 		);
 		assert.equal(await lookup.page.locator('input[name="vietnamese"]').inputValue(), "chào bạn");
 		assert.equal(await lookup.page.locator('textarea[name="example"]').inputValue(), "Hello, my friend!");
@@ -259,11 +259,12 @@ async function run() {
 		await selectStatus(fallback.page, 390, "all");
 		await fallback.page.getByRole("rowheader", { name: /nature/ }).waitFor();
 		await fallback.page.getByRole("button", { name: messages.addWord, exact: true }).click();
-		await fallback.page.locator('input[name="english"]').fill("hello");
+		// A word the built-in dictionary does not have, so the failed lookup is visible.
+		await fallback.page.locator('input[name="english"]').fill("tent");
 		await fallback.page.getByText(messages.lookupUnavailable).waitFor();
 		await fallback.page.locator('input[name="vietnamese"]').fill("xin chào");
 		await fallback.page.getByRole("button", { name: messages.save, exact: true }).click();
-		await fallback.page.getByRole("rowheader", { name: /hello/ }).waitFor();
+		await fallback.page.getByRole("rowheader", { name: /tent/ }).waitFor();
 		await fallback.page.close();
 		console.log("PASS manual save after dictionary failure");
 		for (const width of [1440, 390])

@@ -5,7 +5,10 @@ const { createDictionaryLookup } = require("../services/dictionaryLookup");
 
 // Native HTTP timeout plus no automatic paid-request retries.
 const translate = new Translate({ timeout: 3000, autoRetry: false, maxRetries: 0 });
-const FAST_DICTIONARY_TIMEOUT_MS = 900;
+// Free providers often need about a second.
+const FAST_DICTIONARY_TIMEOUT_MS = 2500;
+// The Google client can keep waiting far past its own timeout (e.g. when rate limited).
+const TRANSLATE_TIMEOUT_MS = 3000;
 const BACKGROUND_DICTIONARY_TIMEOUT_MS = 5000;
 
 async function readProviderJson(response) {
@@ -140,25 +143,20 @@ function getDictionaryFields(entry) {
  * ----------------------------------------
  */
 
-async function translateWord(word) {
+async function translateText(text) {
+	if (!text) return "";
+	let timer;
 	try {
-		const [translation] = await translate.translate(word, "vi");
+		const [translation] = await Promise.race([
+			translate.translate(text, "vi"),
+			new Promise((resolve) => { timer = setTimeout(() => resolve([""]), TRANSLATE_TIMEOUT_MS); }),
+		]);
 
 		return translation || "";
 	} catch {
 		return "";
-	}
-}
-
-async function translateExample(example) {
-	if (!example) return "";
-
-	try {
-		const [translation] = await translate.translate(example, "vi");
-
-		return translation || "";
-	} catch {
-		return "";
+	} finally {
+		clearTimeout(timer);
 	}
 }
 
@@ -172,28 +170,29 @@ function boundFields(fields) {
 }
 
 const dictionary = createDictionaryLookup({
-	async lookup(word) {
-		const [vietnamese, entry] = await Promise.all([translateWord(word), fetchDictionaryEntry(word, FAST_DICTIONARY_TIMEOUT_MS)]);
+	async lookup(word, { translate: wantsMeaning }) {
+		const [vietnamese, entry] = await Promise.all([wantsMeaning ? translateText(word) : "", fetchDictionaryEntry(word, FAST_DICTIONARY_TIMEOUT_MS)]);
 		const fields = boundFields(getDictionaryFields(entry));
 		if (!vietnamese && !fields.pronunciation && !fields.example && !fields.partOfSpeech) throw new AppError("Dictionary is temporarily unavailable", 503);
-		return { dictionaryComplete: Boolean(entry), data: {
+		return { dictionaryComplete: Boolean(entry), partial: wantsMeaning && !vietnamese, data: {
 			english: word, vietnamese: limited(vietnamese, 1000), ...fields, exampleVietnamese: "",
 		} };
 	},
-	async enrich(word, cached) {
+	async enrich(word, cached, { translate: wantsMeaning }) {
 		let data = { ...cached.data }, dictionaryComplete = cached.dictionaryComplete;
 		if (!dictionaryComplete) {
 			const entry = await fetchDictionaryEntry(word, BACKGROUND_DICTIONARY_TIMEOUT_MS);
 			if (entry) { data = { ...data, ...boundFields(getDictionaryFields(entry)) }; dictionaryComplete = true; }
 		}
-		if (data.example && !data.exampleVietnamese) data.exampleVietnamese = limited(await translateExample(data.example), 2000);
+		if (wantsMeaning && data.example && !data.exampleVietnamese) data.exampleVietnamese = limited(await translateText(data.example), 2000);
 		return { data, dictionaryComplete };
 	},
 });
 
 exports.lookupWord = catchAsync(async (req, res) => {
 	try {
-		const data = await dictionary.lookup(req.params.word);
+		// ?translate=0: the caller already has the meaning, so skip the paid translation.
+		const data = await dictionary.lookup(req.params.word, { translate: req.query.translate !== "0" });
 		res.status(200).json({ status: "success", data });
 	} catch (error) {
 		if (error.statusCode === 503) res.set("Retry-After", "5");

@@ -1,4 +1,4 @@
-// node client/scripts/build-dictionary-v3.mjs
+// node client/scripts/archive/build-dictionary-v3.mjs
 // Writes ONLY dictionary-v3.json. No imports from old dictionary generators.
 // pos/pron are arrays to preserve multiple forms. sourceForms keeps the exact
 // original POS/pron pairs, including incorrect POS corrected by an override.
@@ -8,7 +8,7 @@ import path from "node:path";
 import readline from "node:readline";
 import { fileURLToPath } from "node:url";
 
-export const dictionaryDirectory = fileURLToPath(new URL("../app/_lib/dictionary/", import.meta.url));
+export const dictionaryDirectory = fileURLToPath(new URL("../../app/_lib/dictionary/", import.meta.url));
 const files = [1, 2, 3, 4].map(number => `freq-tier1-0${number}.jsonl`);
 export const validationWords = "improve leader mail meeting matter it input interested break watch version unit web feeling team making planning bring".split(" ");
 const clean = text => text.normalize("NFC").replace(/\s+/gu, " ").trim().replace(/[.;]+$/u, "");

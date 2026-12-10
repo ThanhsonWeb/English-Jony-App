@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
+import { useDelayedFinish } from "@/app/_lib/useDelayedFinish.mjs";
 import { useParams, useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
@@ -73,6 +74,7 @@ export default function QuizReviewPage() {
 	});
 	const { resetAnswers, pending, failed } = reviewSave;
 	const [sessionFinished, setSessionFinished] = useState(false);
+	const [finishing, finishSession] = useDelayedFinish(useCallback(() => setSessionFinished(true), []));
 	const [practiceMode, setPracticeMode] = useState(false);
 	const [notEnoughChoices, setNotEnoughChoices] = useState(false);
 
@@ -81,8 +83,8 @@ export default function QuizReviewPage() {
 	const waitingForContinue = sessionState?.waitingForContinue ?? false;
 	const currentQuestion = questions[currentIndex];
 	const correctFeedback = useCorrectFeedback(state => {
-		dispatchQuestionState({ type: "session-changed", sessionState: state });
-		if (state.finished) setSessionFinished(true);
+		if (state.finished) finishSession();
+		else dispatchQuestionState({ type: "session-changed", sessionState: state });
 	});
 
 	useEffect(() => {
@@ -223,8 +225,8 @@ export default function QuizReviewPage() {
 	function continueAfterWrong() {
 		const nextSession = sessionRef.current?.continueAfterWrong();
 		if (!nextSession?.accepted) return;
-		dispatchQuestionState({ type: "session-changed", sessionState: nextSession.state });
-		if (nextSession.state.finished) setSessionFinished(true);
+		if (nextSession.state.finished) finishSession();
+		else dispatchQuestionState({ type: "session-changed", sessionState: nextSession.state });
 	}
 
 	function handleSubmit(event) {
@@ -256,7 +258,7 @@ export default function QuizReviewPage() {
 			if (document.querySelector("dialog[open]")) return;
 			const target = event.target;
 			if (sessionFinished || !currentQuestion || event.repeat || event.altKey || event.metaKey || event.shiftKey) return;
-			if (waitingForContinue && event.key === "Enter") { event.preventDefault(); const next = sessionRef.current?.continueAfterWrong(); if (next?.accepted) { dispatchQuestionState({ type: "session-changed", sessionState: next.state }); if (next.state.finished) setSessionFinished(true); } return; }
+			if (waitingForContinue && event.key === "Enter") { event.preventDefault(); const next = sessionRef.current?.continueAfterWrong(); if (next?.accepted) { if (next.state.finished) finishSession(); else dispatchQuestionState({ type: "session-changed", sessionState: next.state }); } return; }
 			if (target instanceof HTMLElement && target.closest("input, textarea, select, [contenteditable='true']")) return;
 			if (event.key === "Control" || (event.key.toLowerCase() === "r" && !event.ctrlKey)) {
 				playWord();
@@ -285,7 +287,7 @@ export default function QuizReviewPage() {
 
 		window.addEventListener("keydown", handleKeyDown);
 		return () => window.removeEventListener("keydown", handleKeyDown);
-	}, [currentQuestion, waitingForContinue, sessionFinished, playWord, correctFeedback.pending]);
+	}, [currentQuestion, waitingForContinue, sessionFinished, playWord, correctFeedback.pending, finishSession]);
 
 	if (authLoading || (userId && (loading || loadedUserId !== reviewKey))) return <Loading />;
 
@@ -376,7 +378,7 @@ export default function QuizReviewPage() {
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? questions.length}
 			remaining={sessionState?.remaining}
-			completed={Math.max(0, (sessionState?.current ?? 1) - 1)}
+			completed={finishing ? sessionState?.total : Math.max(0, (sessionState?.current ?? 1) - 1)}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 

@@ -1,10 +1,13 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, Check, Layers2, X } from "lucide-react";
+import { BookOpen, Languages, Loader2, Pencil, Plus, Quote, Volume2, X } from "lucide-react";
+import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 import styles from "../wordlist.module.css";
 
 export function WordDialog({ word, onClose, onSave, t }) {
 	const dialog = useRef(null);
+	const englishInput = useRef(null);
+	const { play } = useWordPronunciation();
 	const latestEnglish = useRef(word?.english?.trim() || "");
 	const manuallyEdited = useRef({ vietnamese: false, pronunciation: false, example: false });
 	const [fields, setFields] = useState({
@@ -15,37 +18,62 @@ export function WordDialog({ word, onClose, onSave, t }) {
 	});
 	const [lookupState, setLookupState] = useState("idle");
 	const [lookupRequest, setLookupRequest] = useState(0);
-	const [entryType, setEntryType] = useState("word");
+	const [ipaOpen, setIpaOpen] = useState(false);
+	const [exampleOpen, setExampleOpen] = useState(false);
 	const [busy, setBusy] = useState(false);
 	const [error, setError] = useState("");
+	const [suggestions, setSuggestions] = useState([]);
+	const [highlighted, setHighlighted] = useState(-1);
 	useEffect(() => {
 		dialog.current.showModal();
-	}, []);
+		if (!word) englishInput.current.focus();
+	}, [word]);
 	useEffect(() => {
 		if (word || !fields.english.trim()) return;
 		const english = fields.english.trim();
 		const controller = new AbortController();
+		// Fill the form without overwriting anything the learner typed.
+		const fill = (found) => setFields((current) => ({
+			...current,
+			vietnamese: manuallyEdited.current.vietnamese
+				? current.vietnamese : found.vietnamese || current.vietnamese,
+			pronunciation: manuallyEdited.current.pronunciation
+				? current.pronunciation : found.pronunciation || current.pronunciation,
+			example: manuallyEdited.current.example
+				? current.example : found.example || current.example,
+		}));
 		const timer = setTimeout(async () => {
+			let local = {};
 			try {
+				// The built-in dictionary is instant and free; loaded only when needed.
+				const { lookupLearnerWord } = await import("@/app/_lib/dictionary/lookupWord.js");
+				const entry = lookupLearnerWord(english);
+				const meaning = entry?.primaryMeaning || entry?.meaning;
+				if (meaning) local = { vietnamese: meaning, pronunciation: entry.pron?.[0] || "", example: entry.example || "" };
+				if (controller.signal.aborted) return;
+				if (local.vietnamese) fill(local);
+				// Nothing left to ask the server for.
+				if (local.vietnamese && local.pronunciation && local.example) {
+					setLookupState("idle");
+					return;
+				}
 				const response = await fetch(
-					`/api/v1/dictionary/${encodeURIComponent(english)}`,
+					`/api/v1/dictionary/${encodeURIComponent(english)}${local.vietnamese ? "?translate=0" : ""}`,
 					{ credentials: "include", signal: controller.signal },
 				);
 				if (!response.ok) throw new Error("lookup failed");
 				const { data } = await response.json();
 				if (controller.signal.aborted || latestEnglish.current !== english) return;
-				setFields((current) => ({
-					...current,
-					vietnamese: manuallyEdited.current.vietnamese
-						? current.vietnamese : data?.vietnamese || current.vietnamese,
-					pronunciation: manuallyEdited.current.pronunciation
-						? current.pronunciation : data?.pronunciation || current.pronunciation,
-					example: manuallyEdited.current.example
-						? current.example : data?.example || current.example,
-				}));
-				setLookupState("idle");
+				fill({
+					vietnamese: local.vietnamese || data?.vietnamese,
+					pronunciation: local.pronunciation || data?.pronunciation,
+					example: local.example || data?.example,
+				});
+				const missingMeaning = !local.vietnamese && !data?.vietnamese && !manuallyEdited.current.vietnamese;
+				setLookupState(missingMeaning ? "error" : "idle");
 			} catch {
-				if (!controller.signal.aborted) setLookupState("error");
+				// A missing example is not worth an error when the meaning is already there.
+				if (!controller.signal.aborted) setLookupState(local.vietnamese ? "idle" : "error");
 			}
 		}, 400);
 		return () => {
@@ -53,6 +81,37 @@ export function WordDialog({ word, onClose, onSave, t }) {
 			controller.abort();
 		};
 	}, [fields.english, word, lookupRequest]);
+	function closeSuggestions() {
+		setSuggestions([]);
+		setHighlighted(-1);
+	}
+	async function suggest(value) {
+		try {
+			const { suggestWords } = await import("@/app/_lib/dictionary/lookupWord.js");
+			if (latestEnglish.current !== value) return;
+			const matches = suggestWords(value);
+			// Nothing left to suggest once the only match is what was typed.
+			setSuggestions(matches.length === 1 && matches[0].word === value.toLowerCase() ? [] : matches);
+			setHighlighted(-1);
+		} catch {
+			// Suggestions are optional; typing the whole word still works.
+		}
+	}
+	function chooseSuggestion(value) {
+		changeField({ target: { name: "english", value } });
+		closeSuggestions();
+	}
+	function handleWordKeys(event) {
+		if (!suggestions.length || event.nativeEvent.isComposing) return;
+		const last = suggestions.length - 1;
+		if (event.key === "ArrowDown") setHighlighted((current) => (current >= last ? 0 : current + 1));
+		else if (event.key === "ArrowUp") setHighlighted((current) => (current <= 0 ? last : current - 1));
+		else if (event.key === "Enter" && highlighted >= 0) chooseSuggestion(suggestions[highlighted].word);
+		else if (event.key === "Escape") closeSuggestions();
+		else return;
+		// Also keeps Escape from closing the whole dialog.
+		event.preventDefault();
+	}
 	function changeField(event) {
 		const { name, value } = event.target;
 		if (name === "english") {
@@ -71,6 +130,13 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		}
 		manuallyEdited.current[name] = true;
 		setFields((current) => ({ ...current, [name]: value }));
+	}
+	const english = fields.english.trim();
+	const canSave = Boolean(english && fields.vietnamese.trim());
+	const showExample = exampleOpen || Boolean(fields.example);
+	function playWord() {
+		// The stored audio only matches the word it was saved with.
+		play({ english, audioUrl: english === word?.english?.trim() ? word.audioUrl : undefined });
 	}
 	async function submit(event) {
 		event.preventDefault();
@@ -91,7 +157,7 @@ export function WordDialog({ word, onClose, onSave, t }) {
 	return (
 		<dialog
 			ref={dialog}
-			className={`${styles.dialog} ${styles.wordDialog} ${!word ? styles.addWordDialog : ""}`}
+			className={`${styles.dialog} ${styles.wordDialog}`}
 			onCancel={(event) => {
 				if (busy) event.preventDefault();
 				else onClose();
@@ -100,14 +166,10 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		>
 			<form onSubmit={submit}>
 				<div className={styles.dialogHeading}>
-					<div className={styles.dialogTitle}>
-						<span className={styles.dialogIcon} aria-hidden="true">
-							<BookOpen size={21} />
-						</span>
-						<div>
-							<h2 id="word-dialog-title">{t(word ? "editTitle" : "addWord")}</h2>
-							{!word && <p className={styles.addWordSubtitle}>{t("addWordSubtitle")}</p>}
-						</div>
+					<div>
+						<span className={styles.wordChip}>{t("wordChip")}</span>
+						<h2 id="word-dialog-title">{t(word ? "editTitle" : "addWord")}</h2>
+						<p>{t("addWordSubtitle")}</p>
 					</div>
 					<button
 						type="button"
@@ -119,57 +181,60 @@ export function WordDialog({ word, onClose, onSave, t }) {
 						<X size={20} />
 					</button>
 				</div>
-				{!word && (
-					<div className={styles.entryTypeSwitch} role="group" aria-label={t("entryTypeLabel")}>
-						<button type="button" aria-pressed={entryType === "word"} disabled={busy} onClick={() => setEntryType("word")}>
-							<BookOpen size={21} aria-hidden="true" /> {t("entryTypeWord")}
-						</button>
-						<button type="button" aria-pressed={entryType === "phrase"} disabled={busy} onClick={() => setEntryType("phrase")}>
-							<Layers2 size={21} aria-hidden="true" /> {t("entryTypePhrase")}
-						</button>
-					</div>
-				)}
-				<div className={styles.wordFields}>
-					<div className={styles.wordFieldMain}>
-						<label className={styles.field}>
-							{t(word ? "word" : entryType === "phrase" ? "entryTypePhrase" : "addWordField")}{!word && <span className={styles.requiredMark} aria-hidden="true"> *</span>}
-							<input name="english" value={fields.english} placeholder={t(word ? "wordPlaceholder" : entryType === "phrase" ? "phraseInputPlaceholder" : "wordInputPlaceholder")} onChange={changeField} required maxLength={500} disabled={busy} autoComplete="off" />
-						</label>
-						{!word && <button type="button" className={styles.quickLookup} disabled={busy || !fields.english.trim()} onClick={() => { setLookupState("loading"); setLookupRequest((current) => current + 1); }}>✨ {t("quickLookup")}</button>}
-						{lookupState !== "idle" && <span className={styles.lookupHint} role="status">{lookupState === "loading" ? t("lookingUpWord") : t("lookupUnavailable")}</span>}
-					</div>
-					<label className={styles.field}>{t("ipa")}<input name="pronunciation" value={fields.pronunciation} placeholder="/ˈlɪs.ən/" onChange={changeField} maxLength={500} disabled={busy} autoComplete="off" /></label>
-				</div>
-				{[
-					["vietnamese", word ? "meaning" : "vietnameseMeaning", word ? "meaningPlaceholder" : entryType === "phrase" ? "phraseMeaningPlaceholder" : "wordMeaningPlaceholder"],
-					["example", "example", word ? "examplePlaceholder" : entryType === "phrase" ? "phraseExamplePlaceholder" : "wordExamplePlaceholder"],
-				].map(([name, label, placeholder]) => (
-					<label key={name} className={styles.field}>
-						{t(label)}
-						{!word && name !== "example" && <span className={styles.requiredMark} aria-hidden="true"> *</span>}
-						{name === "example" && (
-							<small>{word ? " · " : " ("}{t(word ? "optional" : "addWordOptional")}{!word && ")"}</small>
+				<div className={styles.wordCard}>
+				<div className={styles.field}>
+					<label htmlFor="word-english"><span className={styles.fieldIcon} aria-hidden="true"><BookOpen size={15} /></span>{t("wordOrPhrase")}</label>
+					<div className={styles.wordInput}>
+						<input ref={englishInput} id="word-english" name="english" value={fields.english} placeholder={t("wordPlaceholder")} onChange={(event) => { changeField(event); if (!word) suggest(event.target.value.trim()); }} onKeyDown={handleWordKeys} onBlur={closeSuggestions} required maxLength={500} disabled={busy} autoComplete="off" role="combobox" aria-autocomplete="list" aria-expanded={suggestions.length > 0} aria-controls="word-suggestions" aria-activedescendant={highlighted >= 0 ? `word-suggestion-${highlighted}` : undefined} />
+						<div className={styles.wordInputActions}>
+							{lookupState === "loading" && <span role="status" aria-label={t("lookingUpWord")}><Loader2 size={18} className="animate-spin" aria-hidden="true" /></span>}
+							{english && <button type="button" onClick={playWord} aria-label={t("playWord", { word: english })} title={t("playWord", { word: english })}><Volume2 size={18} aria-hidden="true" /></button>}
+						</div>
+						{suggestions.length > 0 && (
+							<ul id="word-suggestions" role="listbox" aria-label={t("suggestions")} className={styles.suggestions}>
+								{suggestions.map((item, index) => (
+									// mousedown is prevented so the input keeps focus until the click lands.
+									<li key={item.word} id={`word-suggestion-${index}`} role="option" aria-selected={index === highlighted} onMouseDown={(event) => event.preventDefault()} onMouseEnter={() => setHighlighted(index)} onClick={() => chooseSuggestion(item.word)}>
+										<strong>{item.word}</strong>
+										<span>{item.meaning}</span>
+									</li>
+								))}
+							</ul>
 						)}
-						{name === "example" ? <textarea
-							name={name}
-							value={fields[name]}
-							placeholder={t(placeholder)}
-							onChange={changeField}
-							maxLength={2000}
-							disabled={busy}
-							rows={2}
-						/> : <input
-							name={name}
-							value={fields[name]}
-							placeholder={t(placeholder)}
-							onChange={changeField}
-							required={name === "english" || name === "vietnamese"}
-							maxLength={500}
-							disabled={busy}
-							autoComplete="off"
-						/>}
+					</div>
+				</div>
+				{ipaOpen ? (
+					<label className={styles.field}>{t("ipa")}<input name="pronunciation" value={fields.pronunciation} placeholder="/ˈlɪs.ən/" onChange={changeField} maxLength={500} disabled={busy} autoComplete="off" autoFocus /></label>
+				) : english && (
+					<button type="button" className={styles.inlineAction} disabled={busy} onClick={() => setIpaOpen(true)} aria-label={t(fields.pronunciation ? "editIpa" : "addIpa")}>
+						{fields.pronunciation ? <><span data-testid="word-ipa">{fields.pronunciation}</span><Pencil size={13} aria-hidden="true" /></> : <><Plus size={14} aria-hidden="true" />{t("addIpa")}</>}
+					</button>
+				)}
+				{lookupState === "error" && (
+					<p className={styles.lookupHint} role="status">
+						{t("lookupUnavailable")}{" "}
+						<button type="button" className={styles.retryLookup} disabled={busy} onClick={() => { setLookupState("loading"); setLookupRequest((current) => current + 1); }}>{t("retryLookup")}</button>
+					</p>
+				)}
+				</div>
+				<div className={styles.wordCard} data-accent="meaning">
+				<label className={styles.field}>
+					<span className={styles.fieldIcon} aria-hidden="true"><Languages size={15} /></span>{t("vietnameseMeaning")}
+					<input name="vietnamese" value={fields.vietnamese} placeholder={t("meaningPlaceholder")} onChange={changeField} required maxLength={500} disabled={busy} autoComplete="off" />
+				</label>
+				</div>
+				<div className={showExample ? styles.wordCard : undefined} data-accent="example">
+				{showExample ? (
+					<label className={styles.field}>
+						<span className={styles.fieldIcon} aria-hidden="true"><Quote size={15} /></span>{t("example")} <small>({t("optional")})</small>
+						<textarea name="example" value={fields.example} placeholder={t("examplePlaceholder")} onChange={(event) => { setExampleOpen(true); changeField(event); }} maxLength={2000} disabled={busy} rows={2} autoFocus={exampleOpen && !fields.example} />
 					</label>
-				))}
+				) : (
+					<button type="button" className={styles.inlineAction} disabled={busy} onClick={() => setExampleOpen(true)}>
+						<Plus size={14} aria-hidden="true" />{t("addExample")}
+					</button>
+				)}
+				</div>
 				{error && <p role="alert">{error}</p>}
 				<div className={styles.dialogActions}>
 					<button
@@ -180,8 +245,8 @@ export function WordDialog({ word, onClose, onSave, t }) {
 					>
 						{t("cancel")}
 					</button>
-					<button disabled={busy} className={styles.primary}>
-						{!word && <Check size={19} aria-hidden="true" />}{t(busy ? "saving" : "save")}
+					<button disabled={busy || !canSave} className={styles.primary}>
+						{t(busy ? "saving" : "save")}
 					</button>
 				</div>
 			</form>

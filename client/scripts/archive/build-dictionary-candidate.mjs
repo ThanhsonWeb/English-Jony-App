@@ -11,7 +11,7 @@ import { rankSenses, rejectionReason } from "./extract-dictionary-v2.mjs";
 import {
 	clientRoot, contentDirectory, sourceDirectory, prototypeDirectory,
 	readJSON, readContentFiles, normalize, tokenize, morphologyCandidates,
-} from "./lib/dictionary-candidate.mjs";
+} from "../lib/dictionary-candidate.mjs";
 
 const posCodes = { noun: "n", verb: "v", adjective: "adj", adverb: "adv", preposition: "prep", pronoun: "pron", conjunction: "conj", interjection: "interj", number: "num", word: "word" };
 const grammarReference = /^(?:số nhiều|quá khứ|phân từ|hiện tại phân từ|động từ chia|động từ quá khứ|đồng từ quá khứ|dạng |ngôi |so sánh hơn|so sánh nhất|cấp so sánh|xem\s|như\s|dùng như\s)/iu;
@@ -117,7 +117,7 @@ export function buildCandidate() {
 	for (const { lines } of content) for (const line of lines) for (const word of tokenize(line.text)) vocabulary.add(normalize(word[0]));
 	const sourceFiles = [databasePath, v3Path, phrasesPath, hintPath, cleanedPath, overridesPath, ...frequencyFiles,
 		...content.map(({ file }) => path.join(contentDirectory, file)), ...additional.files,
-		path.join(clientRoot, "scripts/extract-dictionary-v2.mjs"),
+		path.join(clientRoot, "scripts/archive/extract-dictionary-v2.mjs"),
 		fileURLToPath(import.meta.url), path.join(clientRoot, "scripts/lib/dictionary-candidate.mjs"),
 		path.join(sourceDirectory, "findPreferredLookup.js"), path.join(sourceDirectory, "lookupWord.js"),
 		path.join(sourceDirectory, "resolveMeaning.js")];
