@@ -8,7 +8,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useLeaderboardResource } from "@/app/_lib/useStudyResources";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
-import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
+import { Award, Check, Flame, Info, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
 import RankGuestView from "./RankGuestView";
 
@@ -155,6 +155,8 @@ export default function RankDashboard() {
 	const [limit, setLimit] = useState(15);
 	const [selectedUser, setSelectedUser] = useState(null);
 	const openerRef = useRef(null);
+	// Phones keep the points guide behind the info button.
+	const [showPoints, setShowPoints] = useState(false);
 	const { data, error: loadError, loading: queryLoading, refresh } = useLeaderboardResource(
 		signedInUser?._id || signedInUser?.id, period, "current", !authLoading && Boolean(signedInUser), limit,
 	);
@@ -187,6 +189,7 @@ export default function RankDashboard() {
 			<div className={styles.heading}>
 				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>
+			{signedInUser && <button type="button" className={styles.pointsToggle} aria-label={t("pointsGuideTitle")} aria-expanded={showPoints} aria-controls="rank-points" onClick={() => setShowPoints(open => !open)}><Info size={20} aria-hidden="true" /></button>}
 			{signedInUser ? <div className={styles.periodSwitch} role="group" aria-label={t("periodLabel")}>
 				{["month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(15); }}>{t(value === "all" ? "allTimeShort" : "month")}</button>)}
 			</div> : null}
@@ -231,7 +234,7 @@ export default function RankDashboard() {
 				</section>
 				</div>
 				<aside className={styles.sideColumn}>
-				<section className={styles.sideCard} aria-labelledby="rank-study-title">
+				<section className={`${styles.sideCard} ${styles.studyCard}`} aria-labelledby="rank-study-title">
 					<h2 id="rank-study-title">{t("studyGoalTitle")}</h2>
 					<p className={styles.streakCount}><Flame size={22} aria-hidden="true" />{currentUser ? t("days", { count: currentUser.streakDays }) : "—"}</p>
 					<ul className={styles.studyDays} aria-label={t("studyWeek")}>
@@ -244,9 +247,9 @@ export default function RankDashboard() {
 						})}
 					</ul>
 					<p className={styles.dailyXpUnavailable}>{t("dailyXpUnavailable")}</p>
-					<Link href="/dialogue" className={styles.studyAction}>{t("practiceForXp")} <span aria-hidden="true">→</span></Link>
+					<Link href="/dialogue" className={styles.studyAction} aria-label={t("practiceForXp")}><span className={styles.studyActionFull}>{t("practiceForXp")}</span><span className={styles.studyActionShort}>{t("studyShort")}</span> <span aria-hidden="true">→</span></Link>
 				</section>
-				<section className={styles.sideCard} aria-labelledby="rank-points-title">
+				<section id="rank-points" className={`${styles.sideCard} ${styles.pointsCard}`} data-open={showPoints} aria-labelledby="rank-points-title">
 					<h2 id="rank-points-title">{t("pointsGuideTitle")}</h2>
 					<ul className={styles.pointsGuide}>
 						{[["pointsDialogue", 10], ["pointsQuiz", 5], ["pointsFlashcard", 2]].map(([key, points]) => <li key={key}><span>{t(key)}</span><strong className={styles.pointsBadge}>{t("pointsBadge", { points })}</strong></li>)}

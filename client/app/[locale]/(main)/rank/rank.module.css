@@ -487,3 +487,46 @@
 .pointsBadge { flex-shrink: 0; padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--sj-primary) 15%, var(--sj-surface)); color: var(--sj-brand-text); font-size: 12px; font-weight: 700; white-space: nowrap; }
 .pointsNote { padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--sj-border) 75%, transparent); }
 @media (prefers-reduced-motion: reduce) { .studyAction { transition: none; } .studyAction:active { transform: none; } }
+
+.pointsToggle, .studyActionShort { display: none; }
+/* Phones: the ranking comes first; the streak is a slim strip and the points guide is on demand. */
+@media (max-width: 639px) {
+	.pointsToggle { display: inline-grid; flex: none; place-items: center; width: 40px; height: 40px; margin-right: auto; border-radius: 50%; color: var(--sj-text-secondary); cursor: pointer; }
+	.pointsToggle[aria-expanded="true"] { background: var(--sj-primary-soft); color: var(--sj-brand-text); }
+	.pageHeader { flex-wrap: nowrap; margin-bottom: 12px; }
+	.raceLayout { display: flex; flex-direction: column; align-items: stretch; gap: 14px; }
+	.heading h1 { gap: 6px; font-size: 18px; white-space: nowrap; }
+	.heading h1 img { width: 26px; height: 26px; }
+	.pageHeader { gap: 4px; }
+	.pointsToggle { width: 32px; height: 40px; }
+	.periodSwitch button { min-width: 46px; padding-inline: 8px; }
+	.leaderboardRow th > div { flex-wrap: nowrap; }
+	.raceMain, .sideColumn { display: contents; }
+	.pointsCard { order: 0; }
+	.pointsCard:not([data-open="true"]) { display: none; }
+	.podium { order: 1; }
+	.studyCard { order: 2; }
+	.leaderboardPanel { order: 3; }
+
+	.podium { grid-template-columns: 1fr 1.15fr 1fr; align-items: end; gap: 6px; margin: 0; padding: 4px 0 0; }
+	.podium .topCard { overflow: visible; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+	.podium .topCard::after { content: ""; order: 3; width: 100%; height: 34px; margin-top: 8px; border-radius: 10px 10px 0 0; background: linear-gradient(color-mix(in srgb, var(--medal) 34%, var(--sj-surface)), color-mix(in srgb, var(--medal) 8%, var(--sj-surface))); }
+	.podium .topCard[data-medal="gold"]::after { height: 58px; }
+	.podium .topCard[data-medal="bronze"]::after { height: 28px; }
+	.podium .winner .avatarLarge { width: 68px; height: 68px; }
+	.podium .topCard h3 { display: -webkit-box; margin-top: 8px; overflow: hidden; white-space: normal; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+	.podium .topStats { margin-top: 2px; }
+	.podium .rowLevel { display: none; }
+	.podium .compactMedal { top: auto; bottom: 3px; left: 50%; transform: translateX(-50%); }
+
+	.studyCard { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 10px; }
+	.studyCard h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.studyCard .streakCount { gap: 4px; margin: 0; font-size: 14px; white-space: nowrap; }
+	.studyCard .streakCount svg { width: 18px; }
+	.studyCard .studyDays { gap: 1px; }
+	.studyCard .studyDays li { gap: 2px; font-size: 9px; }
+	.studyCard .studyDayComplete, .studyCard .studyDayPending { width: 20px; height: 20px; }
+	.studyCard .dailyXpUnavailable, .studyActionFull { display: none; }
+	.studyActionShort { display: inline; }
+	.studyCard .studyAction { width: auto; min-height: 40px; gap: 4px; margin: 0; padding: 8px 10px; white-space: nowrap; }
+}
