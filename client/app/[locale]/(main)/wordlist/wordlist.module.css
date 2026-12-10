@@ -803,6 +803,7 @@
 	background: #0007;
 	backdrop-filter: blur(4px);
 }
+.wordDialog h2 { margin: 0; }
 .dialog h2 {
 	font-size: 22px;
 	font-weight: 700;
@@ -820,26 +821,9 @@
 	align-items: center;
 }
 .wordDialog {
-	width: min(540px, calc(100vw - 32px));
-	padding: 28px;
+	padding: 24px;
 	border-color: color-mix(in srgb, var(--sj-primary) 22%, var(--sj-border));
 	box-shadow: 0 28px 90px #0008, 0 0 0 1px #ffffff05 inset;
-}
-.dialogTitle {
-	display: flex;
-	align-items: center;
-	gap: 12px;
-}
-.dialogTitle h2 { margin: 0; }
-.dialogIcon {
-	display: grid;
-	place-items: center;
-	width: 42px;
-	height: 42px;
-	color: var(--sj-primary);
-	background: color-mix(in srgb, var(--sj-primary) 13%, transparent);
-	border: 1px solid color-mix(in srgb, var(--sj-primary) 25%, transparent);
-	border-radius: 12px;
 }
 .dialogClose {
 	display: grid;
@@ -857,7 +841,6 @@
 	background: color-mix(in srgb, var(--sj-text) 7%, transparent);
 	border-color: var(--sj-border);
 }
-.wordDialog .dialogHeading { margin-bottom: 24px; }
 .field {
 	display: block;
 	margin-top: 18px;
@@ -910,70 +893,40 @@
 	justify-content: end;
 	gap: 12px;
 }
-.wordDialog .dialogActions {
-	padding-top: 20px;
-	border-top: 1px solid var(--sj-border);
-}
-.addWordDialog {
-	width: min(696px, calc(100vw - 32px));
-	padding: 28px 32px 22px;
+.wordInput { position: relative; margin-top: 8px; }
+.field .wordInput input { margin-top: 0; padding-right: 76px; }
+.wordInputActions { position: absolute; top: 0; bottom: 0; right: 6px; display: flex; align-items: center; gap: 2px; color: var(--sj-brand-text); }
+.wordInputActions button { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; }
+.wordInputActions button:hover { background: var(--sj-primary-soft); }
+.suggestions { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; right: 0; padding: 6px; border: 1px solid var(--sj-border); border-radius: 12px; background: var(--sj-elevated); box-shadow: 0 14px 32px #0005; }
+.suggestions li { display: flex; align-items: baseline; gap: 12px; min-height: 40px; padding: 9px 10px; border-radius: 8px; cursor: pointer; }
+.suggestions li[aria-selected="true"] { background: var(--sj-hover); }
+.suggestions strong { font-size: 15px; font-weight: 600; }
+.suggestions span { flex: 1; min-width: 0; overflow: hidden; color: var(--sj-text-secondary); font-size: 13px; font-weight: 400; text-align: right; text-overflow: ellipsis; white-space: nowrap; }
+.inlineAction { display: flex; align-items: center; gap: 6px; margin-top: 10px; padding: 2px 4px; border-radius: 6px; color: var(--sj-brand-text); font-size: 13px; font-weight: 600; }
+.dialog .lookupHint { font-size: 12px; }
+.retryLookup { color: var(--sj-brand-text); font-weight: 650; text-decoration: underline; }
+/* The word dialog shares the look of the practice popup, tinted from the theme colours. */
+.dialog.wordDialog {
+	padding: 28px;
+	border-radius: 28px;
 	border-color: var(--sj-border);
+	background: linear-gradient(135deg, color-mix(in srgb, var(--sj-primary) 9%, var(--sj-elevated)), var(--sj-elevated) 50%, color-mix(in srgb, #a78bfa 11%, var(--sj-elevated)));
+	font-family: "Be Vietnam Pro", var(--font-be-vietnam-pro), sans-serif;
 }
-.addWordDialog .dialogHeading { align-items: flex-start; margin-bottom: 24px; }
-.addWordDialog .dialogTitle { align-items: flex-start; gap: 14px; }
-.addWordDialog .dialogTitle h2 { font-size: 26px; line-height: 1.2; }
-.addWordDialog .dialogIcon { width: 56px; height: 56px; flex: 0 0 56px; border-radius: 15px; }
-.addWordDialog .dialogIcon svg { width: 28px; height: 28px; }
-.addWordDialog .addWordSubtitle { margin: 3px 0 0; color: var(--sj-text-secondary); font-size: 15px; line-height: 1.4; }
-.entryTypeSwitch {
-	display: flex;
-	padding: 2px;
-	border: 1px solid var(--sj-border);
-	border-radius: 13px;
-	background: var(--sj-input);
-}
-.entryTypeSwitch button {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	gap: 6px;
-	width: 50%;
-	min-height: 32px;
-	padding: 6px 8px;
-	border: 1px solid transparent;
-	border-radius: 10px;
-	color: var(--sj-text-secondary);
-	font-size: 12px;
-	font-weight: 600;
-}
-.entryTypeSwitch button svg { width: 16px; height: 16px; }
-.entryTypeSwitch button[aria-pressed="true"] {
-	border-color: #00c7a0;
-	background: #087c68;
-	color: #fff;
-	box-shadow: inset 0 0 0 1px #00a989;
-}
-.addWordDialog .field { margin-top: 22px; font-size: 16px; font-weight: 650; }
-.addWordDialog .field small { color: inherit; font-size: inherit; font-weight: 400; }
-.requiredMark { color: #2dd4bf; }
-.wordFields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 12px; align-items: start; }
-.wordFieldMain { position: relative; min-width: 0; }
-.wordFieldMain input { padding-right: 105px; }
-.quickLookup { position: absolute; right: 6px; top: 54px; padding: 5px 8px; border-radius: 8px; background: var(--sj-primary-soft); color: var(--sj-brand-text); font-size: 12px; font-weight: 650; }
-.quickLookup:hover { background: var(--sj-hover); }
-.addWordDialog .field input,
-.addWordDialog .field textarea { margin-top: 8px; border-radius: 11px; font-size: 16px; font-weight: 400; }
-.addWordDialog .field input { height: 45px; }
-.addWordDialog .field textarea { min-height: 64px; resize: none; }
-.addWordDialog .dialogActions { margin-top: 26px; padding-top: 22px; }
-.addWordDialog .secondary { color: var(--sj-text); border-color: var(--sj-border); background: transparent; }
-.addWordDialog .primary { background: #00a994; border-color: #00a994; }
-.addWordDialog .primary:hover { background: #008f7e; }
-:global(html[data-theme="dark"]) .addWordDialog { background: #151a20; border-color: #303a42; }
-:global(html[data-theme="dark"]) .addWordDialog .entryTypeSwitch { background: #101419; border-color: #48545c; }
-:global(html[data-theme="dark"]) .addWordDialog .field input,
-:global(html[data-theme="dark"]) .addWordDialog .field textarea { background: #1a2026; border-color: #59666e; }
-:global(html[data-theme="dark"]) .addWordDialog .secondary { border-color: #52606a; }
+.wordDialog .dialogHeading { align-items: flex-start; margin-bottom: 20px; }
+.wordDialog h2 { margin: 10px 0 0; font-size: clamp(26px, 6vw, 32px); line-height: 1.2; }
+.wordDialog .dialogHeading p { margin-top: 4px; }
+.wordDialog .dialogClose { flex: none; width: 42px; height: 42px; border-color: var(--sj-border); border-radius: 50%; }
+.wordChip { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--sj-primary-soft); color: var(--sj-brand-text); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.wordCard { margin-top: 12px; padding: 14px; border: 1px solid var(--sj-border); border-radius: 16px; background: var(--sj-surface); }
+.wordCard > .field:first-child { margin-top: 0; }
+.wordDialog .field label,
+.wordDialog label.field { font-size: 14px; font-weight: 650; }
+.fieldIcon { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; vertical-align: middle; border-radius: 9px; border: 1px solid var(--sj-border); background: var(--sj-input); color: var(--sj-text-secondary); }
+.wordDialog .field input:focus,
+.wordDialog .field textarea:focus { border-color: var(--sj-text-secondary); }
+:global(html[data-theme="dark"]) .dialog.wordDialog { border-color: rgba(255,255,255,.12); background: linear-gradient(135deg, #0d1e20, #0f101b 50%, #1b162f); }
 @media (min-width: 768px) and (max-width: 1199px) {
 	.heroHeader .stats { gap: 8px; }
 	.heroHeader .stat { gap: 9px; padding: 8px 9px; }
@@ -989,12 +942,6 @@
 @media (max-width: 767px) {
 	:is(.emptyNotebook, .guestEmpty) .emptyImage { width: min(200px, 100%); }
 	.firstWordEmpty:is(.emptyNotebook, .guestEmpty) .primary { width: 100%; }
-	.addWordDialog { padding: 20px; }
-	.addWordDialog .dialogTitle h2 { font-size: 21px; }
-	.addWordDialog .dialogIcon { width: 46px; height: 46px; flex-basis: 46px; }
-	.addWordDialog .dialogHeading { margin-bottom: 20px; }
-	.addWordDialog .field { margin-top: 18px; }
-	.addWordDialog .dialogActions { margin-top: 20px; }
 	.wordDialog .field input,
 	.wordDialog .field textarea {
 		font-size: 16px;
