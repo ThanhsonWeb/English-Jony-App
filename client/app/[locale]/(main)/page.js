@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getLocale, getTranslations } from "next-intl/server";
-import { ArrowRight, BookOpen, Bookmark, CalendarCheck, Check, Coffee, Headphones, Play, Volume2, Zap } from "lucide-react";
+import { ArrowRight, BookOpen, Bookmark, CalendarCheck, Check, ChevronRight, Coffee, Headphones, Play, Volume2, Zap } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 import { lessonData } from "./dialogue/_data/lessonData";
@@ -42,6 +42,8 @@ export default async function Home() {
 							<div className={styles.featureTop}><span className={styles.iconBox}><Icon size={24} aria-hidden="true" /></span><span className={styles.number}>0{index + 1}</span></div>
 							<h2>{t(`features.${key}.title`)}</h2>
 							<p>{t(`features.${key}.description`)}</p>
+							<span className={styles.featureShort}>{t(`features.${key}.short`)}</span>
+							<ChevronRight className={styles.rowArrow} size={18} aria-hidden="true" />
 							<div className={styles.featureVisual} aria-hidden="true">
 								<span className={styles.circleArrow}><ArrowRight size={18} /></span>
 								{key === "dialogues" && <div className={styles.dialoguePreview}><Image src="/home/hero.png" alt="" fill sizes="250px" /></div>}

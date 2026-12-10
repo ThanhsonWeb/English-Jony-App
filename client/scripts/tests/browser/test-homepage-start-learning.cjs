@@ -90,6 +90,8 @@ async function startLearning(browser, locale, signedIn, completedTaskIds, expect
 async function exploreRemainsCatalogue(browser) {
 	const f = await fixture(browser, { locale: "en" });
 	try {
+		// Phones only show Start learning in the hero; this link is desktop and tablet.
+		await f.page.setViewportSize({ width: 1280, height: 800 });
 		await openHome(f);
 		await f.page.getByRole("link", { name: f.messages.Home.exploreDialogues, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === "/en/dialogue");
