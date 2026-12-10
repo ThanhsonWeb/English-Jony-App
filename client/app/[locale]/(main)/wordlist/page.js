@@ -165,6 +165,13 @@ export default function WordlistPage() {
 		window.speechSynthesis.speak(utterance);
 	}
 	const [practiceOpen, setPracticeOpen] = useState(false);
+	// The dictionary is large, so it loads after the page.
+	const [getPartsOfSpeech, setGetPartsOfSpeech] = useState(null);
+	useEffect(() => {
+		import("@/app/_lib/dictionary/lookupWord.js")
+			.then((module) => setGetPartsOfSpeech(() => module.partsOfSpeech))
+			.catch(() => {});
+	}, []);
 	const practiceRef = useRef(null);
 	const practiceDialogRef = useRef(null);
 	const [page, setPage] = useState(1);
@@ -481,6 +488,7 @@ export default function WordlistPage() {
 																	<Volume2 size={19} />
 																</button>
 																					{word.pronunciation?.trim() && <span className={styles.mobileIpa}>{word.pronunciation}</span>}
+																{getPartsOfSpeech?.(word.english).length > 0 && <span className={styles.partOfSpeech}>{getPartsOfSpeech(word.english).map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
 															</div>
 														</th>
 														<td className={styles.ipa}>

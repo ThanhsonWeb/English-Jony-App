@@ -51,6 +51,13 @@ export function lookupLearnerWord(text) {
   return lookupWord(text);
 }
 
+// Word classes for the notebook table. Saved words do not store them.
+export function partsOfSpeech(text) {
+  // Anything with two or more words is a phrase, listed in the dictionary or not.
+  if (normalize(text).includes(" ")) return ["phrase"];
+  return (lookupLearnerWord(text)?.pos ?? []).slice(0, 2);
+}
+
 // Prefix suggestions from the built-in dictionary, shortest (usually most basic) first.
 export function suggestWords(text, limit = 6) {
   const prefix = normalize(text);

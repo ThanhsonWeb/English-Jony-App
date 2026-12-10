@@ -24,3 +24,18 @@ test("every StudyJony entry is complete and not shadowed by a phrase", () => {
 test("suggestions include StudyJony words", () => {
 	for (const word of ["hungry", "you"]) assert.equal(suggestWords(word)[0].word, word);
 });
+
+test("word class: multi-word entries are phrases, quiet and near use learner classes", async () => {
+  const { partsOfSpeech } = await import("./lookupWord.js");
+  for (const text of ["almost done", "good morning", "fire pit"]) assert.deepEqual(partsOfSpeech(text), ["phrase"]);
+  assert.equal(partsOfSpeech("quiet")[0], "adj");
+  assert.equal(partsOfSpeech("near")[0], "prep");
+});
+
+test("StudyJony meanings never repeat the primary meaning", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const entries = JSON.parse(await readFile(new URL("./dictionary-studyjony.json", import.meta.url), "utf8"));
+  for (const [word, entry] of Object.entries(entries)) {
+    assert.ok(!entry.meanings.includes(entry.primaryMeaning), word);
+  }
+});
