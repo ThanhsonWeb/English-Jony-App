@@ -26,7 +26,7 @@ test("Story of Life and Anime remain separate categories", () => {
 	assert.equal(englishMessages.DialogueLanding.categories.anime, "Anime");
 	assert.equal(vietnameseMessages.DialogueLanding.categories.anime, "Anime");
 	assert.equal(englishMessages.DialogueLanding.categories.story, "Story of Life");
-	assert.equal(vietnameseMessages.DialogueLanding.categories.story, "Câu truyện");
+	assert.equal(vietnameseMessages.DialogueLanding.categories.story, "Câu chuyện");
 	assert.equal("life" in englishMessages.DialogueLanding.categories, false);
 	assert.equal("life" in vietnameseMessages.DialogueLanding.categories, false);
 	assert.equal("daily" in englishMessages.DialogueLanding.categories, false);

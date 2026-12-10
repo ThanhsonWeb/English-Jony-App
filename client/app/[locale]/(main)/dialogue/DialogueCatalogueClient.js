@@ -148,13 +148,21 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const [selectedCategory, setSelectedCategory] = useState(initialCategory);
 	const startIntentHandled = useRef(false);
 	const categoryNavRef = useRef(null);
-	const levelFilterRef = useRef(null);
 	const searchRef = useRef(null);
 	const [categoryScroll, setCategoryScroll] = useState({
 		left: false,
 		right: false,
 	});
 	const selectedLevelLabel = levelOptions.find(option => option.value === selectedLevel)?.label;
+	const shortLevelLabel = { beginner: "A1–A2", intermediate: "B1–B2", advanced: "C1–C2" }[selectedLevel] || t("levelShort");
+	const [isPhone, setIsPhone] = useState(false);
+	useEffect(() => {
+		const query = window.matchMedia("(max-width: 639px)");
+		const update = () => setIsPhone(query.matches);
+		update();
+		query.addEventListener("change", update);
+		return () => query.removeEventListener("change", update);
+	}, []);
 
 	useEffect(() => {
 		function focusSearch(event) {
@@ -172,7 +180,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	useEffect(() => {
 		if (!levelMenuOpen) return;
 		const closeOnOutsideClick = event => {
-			if (!levelFilterRef.current?.contains(event.target)) setLevelMenuOpen(false);
+			if (!event.target.closest("[data-level-filter]")) setLevelMenuOpen(false);
 		};
 		document.addEventListener("pointerdown", closeOnOutsideClick);
 		return () => document.removeEventListener("pointerdown", closeOnOutsideClick);
@@ -343,26 +351,64 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		);
 	}
 
+	// Rendered in two places; CSS shows only the one that fits the screen.
+	const renderLevelFilter = (compact = false) => (
+		<div data-level-filter className="relative shrink-0">
+			<button
+				type="button"
+				aria-label={t("levelFilter")}
+				aria-haspopup="listbox"
+				aria-expanded={levelMenuOpen}
+				onClick={() => setLevelMenuOpen(open => !open)}
+				className={`flex cursor-pointer items-center rounded-xl border bg-surface text-sm font-medium text-main outline-none transition hover:border-primary/40 focus:border-primary focus:ring-2 focus:ring-primary/20 ${compact ? "h-12 gap-1.5 px-3" : "h-11 min-w-56 gap-3 pl-3 pr-3"} ${compact && selectedLevel !== "all" ? "border-primary" : "border-app"}`}
+			>
+				{!compact && <GraduationCap className="h-4 w-4 shrink-0 text-brand-text" />}
+				<span className="flex-1 whitespace-nowrap text-left">{compact ? shortLevelLabel : selectedLevelLabel}</span>
+				<ChevronDown className={`h-4 w-4 shrink-0 text-secondary transition-transform ${levelMenuOpen ? "rotate-180" : ""}`} />
+			</button>
+			{levelMenuOpen && (
+				<div role="listbox" aria-label={t("levelFilter")} className={`absolute right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-app bg-surface p-1 shadow-xl ${compact ? "w-max min-w-44" : "w-full"}`}>
+					{levelOptions.map(option => (
+						<button
+							key={option.value}
+							type="button"
+							role="option"
+							aria-selected={selectedLevel === option.value}
+							onClick={() => {
+								setSelectedLevel(option.value);
+								setLevelMenuOpen(false);
+							}}
+							className={`block w-full cursor-pointer rounded-lg px-3 py-2 text-left text-sm transition ${selectedLevel === option.value ? "bg-primary/15 text-primary" : "text-main hover:bg-hover"}`}
+						>
+							{option.label}
+						</button>
+					))}
+				</div>
+			)}
+		</div>
+	);
+
 	return (
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
-				<section className="relative overflow-hidden bg-hero md:flex md:min-h-[220px] md:items-center">
-					<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%]" aria-hidden="true" />
-					<div className={heroStyles.overlay} aria-hidden="true" />
-					<div className="relative w-full px-5 py-6 sm:px-8 sm:py-7 lg:px-8">
+				<section className="relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center">
+					<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
+					<div className={`${heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
+					<div className="relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 sm:py-7 lg:px-8">
 						<div className="min-w-0 max-w-lg md:max-w-[44%]">
-							<h1 className="text-3xl font-bold tracking-tight text-main sm:text-4xl">
+							<h1 className="text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">
 								{t.rich("title", {
 									accent: (text) => (
 										<span className="text-brand-text">{text}</span>
 									),
 								})}
 							</h1>
-							<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary sm:text-base">
+							<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
 								{t("subtitle")}
 							</p>
-						<label className="relative mt-4 block w-full">
+						<div className="mt-4 flex gap-2 max-sm:mt-3">
+						<label className="relative block min-w-0 flex-1">
 							<span className="sr-only">{t("searchLabel")}</span>
 							<Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-secondary" />
 							<input
@@ -370,11 +416,13 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								type="search"
 								value={search}
 								onChange={(event) => setSearch(event.target.value)}
-								placeholder={t("searchPlaceholder")}
-								className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-14 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
+								placeholder={t(isPhone ? "searchPlaceholderShort" : "searchPlaceholder")}
+								className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-14 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
 							/>
 							<kbd aria-hidden="true" className="pointer-events-none absolute right-8 top-1/2 hidden -translate-y-1/2 rounded border border-app bg-surface-muted px-1.5 py-0.5 text-xs text-secondary sm:flex">/</kbd>
 						</label>
+						<div className="sm:hidden">{renderLevelFilter(true)}</div>
+						</div>
 						</div>
 					</div>
 				</section>
@@ -394,8 +442,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				)}
 				{/* ==================== OTHER COURSES / DISCOVERY ==================== */}
 
-				<section className="mt-6 pb-10">
-					<div className="grid min-w-0 items-stretch gap-5 xl:grid-cols-[272px_minmax(0,1fr)] xl:gap-6">
+				<section className="mt-6 pb-10 max-sm:mt-3">
+					<div className="grid min-w-0 items-stretch gap-5 max-sm:gap-3 xl:grid-cols-[272px_minmax(0,1fr)] xl:gap-6">
 						<div className="min-w-0 xl:border-r xl:border-app xl:pr-6">
 						<div className="min-w-0 self-start lg:sticky lg:top-20 lg:z-10 lg:h-fit lg:bg-page">
 							<h2 className="mb-3 hidden px-3 text-xs font-semibold uppercase tracking-wider text-secondary xl:block">{t("categoryHeading")}</h2>
@@ -476,49 +524,12 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						</div>
 						</div>
 						<div className="min-w-0">
-							<div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+							<div className="mb-4 flex flex-wrap items-center justify-between gap-3 max-sm:hidden">
 								<h2 className="pb-3 text-2xl font-bold text-main">
 									{t("explore")}
 								</h2>
 								<div className="flex items-center gap-4">
-									<div ref={levelFilterRef} className="relative">
-										<span id="dialogue-level-filter-label" className="sr-only">{t("levelFilter")}</span>
-										<button
-											type="button"
-											aria-labelledby="dialogue-level-filter-label"
-											aria-haspopup="listbox"
-											aria-expanded={levelMenuOpen}
-											onClick={() => setLevelMenuOpen(open => !open)}
-											className="flex h-11 min-w-56 cursor-pointer items-center gap-3 rounded-xl border border-app bg-surface pl-3 pr-3 text-sm font-medium text-main outline-none transition hover:border-primary/40 focus:border-primary focus:ring-2 focus:ring-primary/20"
-										>
-											<GraduationCap className="h-4 w-4 shrink-0 text-brand-text" />
-											<span className="flex-1 text-left">{selectedLevelLabel}</span>
-											<ChevronDown className={`h-4 w-4 shrink-0 text-secondary transition-transform ${levelMenuOpen ? "rotate-180" : ""}`} />
-										</button>
-										{levelMenuOpen && (
-											<div
-												role="listbox"
-												aria-labelledby="dialogue-level-filter-label"
-												className="absolute right-0 top-full z-50 mt-2 w-full overflow-hidden rounded-xl border border-app bg-surface p-1 shadow-xl"
-											>
-												{levelOptions.map(option => (
-													<button
-														key={option.value}
-														type="button"
-														role="option"
-														aria-selected={selectedLevel === option.value}
-														onClick={() => {
-															setSelectedLevel(option.value);
-															setLevelMenuOpen(false);
-														}}
-														className={`block w-full cursor-pointer rounded-lg px-3 py-2 text-left text-sm transition ${selectedLevel === option.value ? "bg-primary/15 text-primary" : "text-main hover:bg-hover"}`}
-													>
-														{option.label}
-													</button>
-												))}
-											</div>
-										)}
-									</div>
+									{renderLevelFilter()}
 								</div>
 							</div>
 							{visibleCourses.length > 0 ? (
@@ -526,7 +537,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								{sections.map(({ category, items }) => {
 									const Icon = category ? categoryIcons[category] : null;
 									return <section key={category || "results"}>
-									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="inline-flex items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
+									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="inline-flex items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
 									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
 									{(category ? items.slice(0, 3) : items).map((course) => {
 										const primaryStats = courseStats[course.id];
@@ -554,7 +565,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 															className="group flex h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none"
 											>
 												{/* Thumbnail */}
-													<div className="relative aspect-[2.1/1] overflow-hidden rounded-[14px] bg-slate-900">
+													<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden rounded-[14px] bg-slate-900">
 													<Image
 														src={getCourseImage(course.id)}
 													alt={getLocalizedCourseValue(course, "title")}
