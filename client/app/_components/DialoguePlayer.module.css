@@ -10,3 +10,25 @@
 		inset: -4px;
 	}
 }
+
+.stage { position: absolute; inset: 0; }
+
+/* Phones: captions sit under the artwork so the characters stay visible. */
+@media (max-width: 639px) {
+	.stage { position: relative; height: 260px; overflow: hidden; }
+	.stage .character { --height: min(244px, 66vw); left: var(--slot); right: auto; width: calc(var(--height) * .75); max-width: none; height: var(--height); max-height: none; margin-left: calc(var(--height) * -.375); transform-origin: bottom; }
+	.stage .character[data-active="false"] { scale: .96; }
+	.stage .character[data-solo="true"] { translate: 0; }
+	.panel.panel { position: static; background: var(--sj-surface); backdrop-filter: none; }
+	.captions { min-height: 118px; }
+	.captions.captions p:global(.dialogue-subtitle-text), .captions.captions p:global(.dialogue-subtitle-translation) { color: var(--sj-text) !important; }
+	.captions.captions p:global(.dialogue-subtitle-speaker) { color: var(--sj-brand-text) !important; }
+	.captions > div { text-align: left; }
+	.captions > div > div { justify-content: flex-start; }
+	.toolbar.toolbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); justify-items: center; padding-block: 10px; }
+	.toolbar [data-slot="speed"] { order: 1; }
+	.toolbar [data-slot="previous"] { order: 2; }
+	.toolbar [data-slot="play"] { order: 3; width: 56px; height: 56px; }
+	.toolbar [data-slot="next"] { order: 4; }
+	.toolbar [data-slot="captions"] { order: 5; }
+}

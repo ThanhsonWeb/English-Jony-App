@@ -484,6 +484,20 @@ export default function DialoguePlayer({
 		}
 	}
 
+	// Phones use one captions button: English, then both languages, then hidden.
+	const captionsMode = !showSubtitles ? "captionsOff" : showTranslation ? "captionsBoth" : "captionsEnglish";
+	const [captionsNotice, setCaptionsNotice] = useState("");
+	const captionsNoticeTimer = useRef(null);
+	useEffect(() => () => clearTimeout(captionsNoticeTimer.current), []);
+	function cycleCaptions() {
+		const next = captionsMode === "captionsEnglish" ? "captionsBoth" : captionsMode === "captionsBoth" ? "captionsOff" : "captionsEnglish";
+		setShowSubtitles(next !== "captionsOff");
+		setShowTranslation(next === "captionsBoth");
+		setCaptionsNotice(next);
+		clearTimeout(captionsNoticeTimer.current);
+		captionsNoticeTimer.current = setTimeout(() => setCaptionsNotice(""), 1500);
+	}
+
 	const handleTranslate = async () => {
 		if (showTranslation) {
 			setShowTranslation(false);
@@ -497,24 +511,25 @@ export default function DialoguePlayer({
 		<div className="min-h-screen px-4 pb-8 pt-4 text-white md:px-8">
 			<div className="md:mx-auto md:max-w-4xl">
 				{/* Header */}
-				<div>
+				<div className="max-sm:flex max-sm:items-center max-sm:gap-1">
 					<Link
 							href={`/dialogue/${lessonId}`}
-							className="-ml-2 mb-3 inline-flex items-center gap-2 rounded-lg px-2 py-1 font-medium text-secondary transition hover:bg-hover hover:text-main"
+							className="-ml-2 mb-3 inline-flex items-center gap-2 rounded-lg px-2 py-1 font-medium text-secondary transition hover:bg-hover hover:text-main max-sm:mb-0 max-sm:min-h-11"
 						>
 							<ArrowLeft size={18} />
-							{t("back")}
+							<span className="max-sm:sr-only">{t("back")}</span>
 					</Link>
 
-					<h1 className=" text-2xl font-bold sm:text-3xl">{task.title} 🎧</h1>
+					<h1 className=" text-2xl font-bold max-sm:min-w-0 max-sm:text-xl sm:text-3xl">{task.title} 🎧</h1>
 
 					<p className="mt-2 hidden text-slate-400 sm:block">{task.description}</p>
 				</div>
 
 				{/* Player */}
-				<div className="mt-5 overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1020] shadow-xl md:mt-8">
+				<div className="mt-5 overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1020] shadow-xl max-sm:mt-3 md:mt-8">
 					{/* Scene */}
-					<div className="relative h-[360px] bg-cover bg-center md:h-[460px]">
+					<div className="relative h-[360px] bg-cover bg-center max-sm:h-auto md:h-[460px]">
+						<div className={styles.stage}>
 						{activeScene && (
 							<A2MediaImage
 								key={activeScene}
@@ -558,21 +573,21 @@ export default function DialoguePlayer({
 							return (
 								<Image
 									key={characterName}
+									data-active={isActive}
+									data-solo={characterCount === 1}
 									src={imageUrl}
 									alt={characterName}
 									width={400}
 									height={520}
 									sizes={CHARACTER_IMAGE_SIZES}
 									quality={DIALOGUE_IMAGE_QUALITY}
-									style={
-										usesSpeakerSpecificScenes && hasStarted && !dialogueFinished
-											? {
-													animation:
-														"dialogue-speaker-fade-in 450ms ease-out both",
-												}
-											: undefined
-									}
-									className={`absolute bottom-0 w-auto object-contain transition-all duration-700 ease-out ${getCharacterPosition(characterIndex)} ${
+									style={{
+										"--slot": `${((characterIndex + 0.5) / characterCount) * 100}%`,
+										...(usesSpeakerSpecificScenes && hasStarted && !dialogueFinished
+											? { animation: "dialogue-speaker-fade-in 450ms ease-out both" }
+											: {}),
+									}}
+									className={`${styles.character} absolute bottom-0 w-auto object-contain transition-all duration-700 ease-out ${getCharacterPosition(characterIndex)} ${
 										hasStarted && !dialogueFinished
 											? "translate-x-0 opacity-100"
 											: isRightSide
@@ -583,8 +598,11 @@ export default function DialoguePlayer({
 							);
 						})}
 
+						</div>
+
 						{/* Subtitle + controls */}
-						<div className="player-overlay absolute inset-x-0 bottom-0 z-20 bg-black/55 backdrop-blur-md">
+						<div className={`player-overlay absolute inset-x-0 bottom-0 z-20 bg-black/55 backdrop-blur-md ${styles.panel}`}>
+							<div className={styles.captions}>
 							{/* Subtitle - only visible while playing */}
 							{hasStarted && showSubtitles && !dialogueFinished && (
 								<div
@@ -630,10 +648,19 @@ export default function DialoguePlayer({
 								</div>
 							)}
 
+							</div>
+							<div className="flex items-center gap-3 px-4 pb-2 sm:hidden">
+								<div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-800" aria-hidden="true">
+									<div className="h-full rounded-full bg-emerald-500" style={{ width: `${((currentLine + 1) / task.dialogue.length) * 100}%` }} />
+								</div>
+								<span className="text-xs text-secondary">{currentLine + 1} / {task.dialogue.length}</span>
+							</div>
+							<p role="status" className="min-h-4 text-center text-xs text-secondary sm:hidden">{captionsNotice && t(captionsNotice)}</p>
+
 							{/* Controls */}
-							<div className="flex items-center justify-between border-t border-white/10 bg-player-toolbar px-3 py-1.5 md:px-5 md:py-2">
-								<div className="flex items-center gap-2">
-									<button type="button" onClick={() => handleTranscriptClick(currentLine - 1)} disabled={isPreparing || currentLine === 0} aria-label={t("previousDialogueLine")} title={t("previousDialogueLine")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+							<div className={`flex items-center justify-between border-t border-white/10 bg-player-toolbar px-3 py-1.5 md:px-5 md:py-2 ${styles.toolbar}`}>
+								<div className="flex items-center gap-2 max-sm:contents">
+									<button type="button" onClick={() => handleTranscriptClick(currentLine - 1)} data-slot="previous" disabled={isPreparing || currentLine === 0} aria-label={t("previousDialogueLine")} title={t("previousDialogueLine")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
 										<SkipBack size={18} />
 									</button>
 									{/* Play */}
@@ -642,6 +669,7 @@ export default function DialoguePlayer({
 										onClick={handlePlayPause}
 										aria-label={isPlaying ? t("pause") : t("play")}
 										aria-busy={isPreparing}
+										data-slot="play"
 										title={`Ctrl: ${t("play")} / ${t("pause")}`}
 										className="relative z-30 flex h-11 w-11 items-center justify-center rounded-full border border-slate-700 bg-[#111827] text-slate-100 shadow-md transition hover:border-violet-500/50 hover:bg-[#1a2235] hover:text-violet-300 active:scale-95 cursor-pointer md:h-12 md:w-12"
 									>
@@ -654,11 +682,11 @@ export default function DialoguePlayer({
 										)}
 									</button>
 
-									<button type="button" onClick={() => handleTranscriptClick(currentLine + 1)} disabled={isPreparing || currentLine >= task.dialogue.length - 1} aria-label={t("nextDialogueLine")} title={t("nextDialogueLine")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
+									<button type="button" onClick={() => handleTranscriptClick(currentLine + 1)} data-slot="next" disabled={isPreparing || currentLine >= task.dialogue.length - 1} aria-label={t("nextDialogueLine")} title={t("nextDialogueLine")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
 										<SkipForward size={18} />
 									</button>
 
-									<div className="relative sm:hidden">
+									<div className="relative sm:hidden" data-slot="speed">
 										<button
 											type="button"
 											onClick={() => setShowSpeedMenu((current) => !current)}
@@ -718,8 +746,11 @@ export default function DialoguePlayer({
 									</div>
 								</div>
 
-								<div className="flex items-center gap-1 sm:gap-3">
-									<button type="button" onClick={handleTranslate} aria-label={t("translateSentence")} title={t("translateSentence")} className={`${styles.touchTarget} flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition ${showTranslation ? "bg-violet-500/15 text-violet-400" : "text-slate-400 hover:bg-white/10 hover:text-white"}`}>
+								<div className="flex items-center gap-1 max-sm:contents sm:gap-3">
+									<button type="button" onClick={cycleCaptions} data-slot="captions" aria-label={t("captionsButton", { mode: t(captionsMode) })} title={t(captionsMode)} className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition sm:hidden ${showSubtitles ? "bg-violet-500/15 text-violet-400" : "text-slate-400"}`}>
+										<Captions size={26} />
+									</button>
+									<button type="button" onClick={handleTranslate} aria-label={t("translateSentence")} title={t("translateSentence")} className={`${styles.touchTarget} flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition max-sm:hidden ${showTranslation ? "bg-violet-500/15 text-violet-400" : "text-slate-400 hover:bg-white/10 hover:text-white"}`}>
 										<Languages size={16} />
 									</button>
 									<button
@@ -727,7 +758,7 @@ export default function DialoguePlayer({
 										onClick={() => setShowSubtitles((current) => !current)}
 										aria-label={showSubtitles ? t("hideSubtitles") : t("showSubtitles")}
 										title={showSubtitles ? t("hideSubtitles") : t("showSubtitles")}
-										className={`flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition md:h-11 md:w-11 ${
+										className={`flex h-10 w-10 cursor-pointer items-center justify-center rounded-full transition max-sm:hidden md:h-11 md:w-11 ${
 											showSubtitles
 												? "bg-violet-500/15 text-violet-400"
 												: "text-slate-400 hover:bg-white/10 hover:text-white"
@@ -736,7 +767,7 @@ export default function DialoguePlayer({
 										<Captions size={26} />
 									</button>
 
-									<p className="text-xs text-slate-400">
+									<p className="text-xs text-slate-400 max-sm:hidden">
 										{currentLine + 1} / {task.dialogue.length}
 									</p>
 								</div>

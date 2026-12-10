@@ -137,25 +137,26 @@ async function checkPlayer(browser, width, locale, theme, capture = false) {
 	const { page, prefix, ready, finish } = await setup(browser, width, locale, theme);
 	const t = (locale === "en" ? en : vi).DialogueFeature;
 	await page.goto(`${baseURL}${prefix}/dialogue/coffee-shop/ordering-a-coffee`); await ready();
-	const translation = page.getByRole("button", { name: t.translateSentence, exact: true });
-	await translation.waitFor();
 	const play = page.getByRole("button", { name: t.play, exact: true });
-	const subtitles = page.getByRole("button", { name: t.hideSubtitles, exact: true });
-	const toolbar = translation.locator("../..");
-	assert.equal((await translation.boundingBox()).width, 36, "Translation visual size stays unchanged");
-	assert.equal((await translation.locator("svg").boundingBox()).width, 16);
+	await play.waitFor();
 	if (width < 640) {
+		// Phones merge translation and subtitles into one button with three modes.
+		const captions = mode => page.getByRole("button", { name: t.captionsButton.replace("{mode}", t[mode]), exact: true });
+		for (const [mode, next] of [["captionsEnglish", "captionsBoth"], ["captionsBoth", "captionsOff"], ["captionsOff", "captionsEnglish"]]) {
+			const bounds = await captions(mode).boundingBox();
+			assert.ok(bounds.width >= 44 && bounds.height >= 44, "Captions touch area is at least 44px");
+			await captions(mode).click();
+			await page.getByRole("status").filter({ hasText: t[next] }).waitFor();
+		}
+		const toolbar = captions("captionsEnglish").locator("../..");
 		const speed = page.getByRole("button", { name: t.choosePlaybackSpeed.replace("{rate}", "1"), exact: true });
-		for (const button of [translation, speed]) {
+		for (const button of [speed]) {
 			const hitSize = await button.evaluate(element => {
 				const css = getComputedStyle(element, "::after"), rect = element.getBoundingClientRect();
 				return { width: rect.width - parseFloat(css.left) - parseFloat(css.right), height: rect.height - parseFloat(css.top) - parseFloat(css.bottom) };
 			});
 			assert.ok(hitSize.width >= 44 && hitSize.height >= 44, "Extended touch area is at least 44px");
 		}
-		const selected = await translation.evaluate(element => element.classList.contains("bg-violet-500/15"));
-		await tapExtendedArea(page, translation);
-		assert.equal(await translation.evaluate(element => element.classList.contains("bg-violet-500/15")), !selected);
 		await tapExtendedArea(page, speed);
 		assert.equal(await speed.getAttribute("aria-expanded"), "true");
 		const options = speed.locator("..").locator('div button');
@@ -171,6 +172,11 @@ async function checkPlayer(browser, width, locale, theme, capture = false) {
 				.every(button => { const b = button.getBoundingClientRect(); return b.left >= rect.left && b.right <= rect.right; });
 		}), "Toolbar buttons fit at phone width");
 	} else {
+		const translation = page.getByRole("button", { name: t.translateSentence, exact: true });
+		const subtitles = page.getByRole("button", { name: t.hideSubtitles, exact: true });
+		const toolbar = translation.locator("../..");
+		assert.equal((await translation.boundingBox()).width, 36, "Translation visual size stays unchanged");
+		assert.equal((await translation.locator("svg").boundingBox()).width, 16);
 		const rates = page.locator('div[aria-label]').filter({ has: page.locator('button[aria-pressed]') }).filter({ hasText: "0.5x" });
 		compareBaseline(`player-${width}-${locale}-${theme}`, await geometry({ toolbar, translation, play, subtitles, rates }), capture);
 	}
