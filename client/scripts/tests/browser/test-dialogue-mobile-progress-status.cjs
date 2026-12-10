@@ -101,7 +101,12 @@ function dialogueRows(f) {
 	return section.locator('button[aria-expanded]');
 }
 
+// Phones show a tick or a task count, with the status name for screen readers only.
 async function visibleStatus(row) {
+	if (row.page().viewportSize().width < 640) {
+		const mark = row.getByTestId("dialogue-progress-status").last();
+		return (await mark.locator(".sr-only").textContent()).trim();
+	}
 	const badges = await row.getByTestId("dialogue-progress-status").all();
 	const visible = [];
 	for (const badge of badges) if (await badge.isVisible()) visible.push(badge);
@@ -123,7 +128,7 @@ async function assertNoStatuses(f) {
 
 async function waitForVisibleStatus(f, status) {
 	await f.page.waitForFunction(expected => [...document.querySelectorAll('[data-testid="dialogue-progress-status"]')]
-		.some(element => element.getClientRects().length > 0 && element.textContent.trim() === expected), status);
+		.some(element => element.getClientRects().length > 0 && (element.querySelector(".sr-only") || element).textContent.trim() === expected), status);
 }
 
 async function confirmed(browser, locale, width, theme) {

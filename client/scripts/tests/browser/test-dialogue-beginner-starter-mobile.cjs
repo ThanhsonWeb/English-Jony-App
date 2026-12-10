@@ -66,10 +66,12 @@ async function run(browser, locale, width, state) {
 		} else {
 			const expectedStatus = state === "completed" ? t.completed : state === "inProgress" ? t.continue : t.notStarted;
 			await page.waitForFunction(({ status }) => [...document.querySelectorAll('[data-testid="dialogue-progress-status"]')]
-				.some(element => element.textContent.trim() === status), { status: expectedStatus });
+				.some(element => (element.querySelector(".sr-only") || element).textContent.trim() === status), { status: expectedStatus });
 			const badges = await row.getByTestId("dialogue-progress-status").all();
 			let visibleStatus = null;
 			for (const badge of badges) if (await badge.isVisible()) visibleStatus = await badge.innerText();
+			// Phones show a tick or a task count, with the status name for screen readers only.
+			if (page.viewportSize().width < 640) visibleStatus = (await badges.at(-1).locator(".sr-only").textContent()).trim();
 			assert.equal(visibleStatus, expectedStatus, `${state} progress status is retained`);
 		}
 
