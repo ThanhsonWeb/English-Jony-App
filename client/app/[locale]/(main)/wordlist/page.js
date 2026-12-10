@@ -21,6 +21,7 @@ import {
 	Filter,
 	Sparkles,
 	MessageCircle,
+	MoreVertical,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -82,6 +83,7 @@ function StatusFilter({ value, onChange, t, options }) {
 			<button
 				type="button"
 				className={styles.statusTrigger}
+				data-filtered={value !== "all"}
 				onClick={() => setIsOpen((open) => !open)}
 				aria-expanded={isOpen}
 				aria-haspopup="listbox"
@@ -139,6 +141,26 @@ export default function WordlistPage() {
 	}
 	const [editor, setEditor] = useState(null);
 	const [deleting, setDeleting] = useState(null);
+	const [openWordMenu, setOpenWordMenu] = useState(null);
+	const wordMenuRef = useRef(null);
+	useEffect(() => {
+		if (!openWordMenu) return undefined;
+		function onPointerDown(event) {
+			if (!wordMenuRef.current?.contains(event.target)) setOpenWordMenu(null);
+		}
+		function onKeyDown(event) {
+			if (event.key === "Escape") {
+				wordMenuRef.current?.querySelector("button")?.focus();
+				setOpenWordMenu(null);
+			}
+		}
+		document.addEventListener("pointerdown", onPointerDown);
+		window.addEventListener("keydown", onKeyDown);
+		return () => {
+			document.removeEventListener("pointerdown", onPointerDown);
+			window.removeEventListener("keydown", onKeyDown);
+		};
+	}, [openWordMenu]);
 	const [masteredPending, setMasteredPending] = useState({});
 	const [masteredError, setMasteredError] = useState(false);
 	const masteredErrorTimer = useRef(null);
@@ -196,6 +218,16 @@ export default function WordlistPage() {
 	const totalWords = counts.all;
 	const activeFilter = resolveWordlistFilter(searchParams.get("status"), counts, loading);
 	const [selectedSource, setSelectedSource] = useState("all");
+	// Phones scroll the filter row sideways, so keep the selected filter in view.
+	const filtersRef = useRef(null);
+	useEffect(() => {
+		const row = filtersRef.current;
+		const selected = row?.querySelector('[aria-pressed="true"]');
+		if (!selected) return;
+		const rowBox = row.getBoundingClientRect(), box = selected.getBoundingClientRect();
+		if (box.right > rowBox.right) row.scrollLeft += box.right - rowBox.right;
+		if (box.left < rowBox.left) row.scrollLeft -= rowBox.left - box.left;
+	}, [activeFilter, totalWords]);
 	const sourceGroups = new Map();
 	for (const word of words) {
 		const key = sourceKey(word);
@@ -267,6 +299,11 @@ export default function WordlistPage() {
 						<h1>{t("title")}</h1>
 						<p>{t("subtitle")}</p>
 					</div>
+					{totalWords > 0 && (
+						<button type="button" className={styles.headerAdd} aria-label={t("addWord")} disabled={!user || loading || Boolean(error)} onClick={() => setEditor({ word: null })}>
+							<Plus size={22} aria-hidden="true" />
+						</button>
+					)}
 					<div className={styles.stats}>
 						{[
 							["total", counts.all, BookOpen, "all"],
@@ -318,11 +355,12 @@ export default function WordlistPage() {
 									setPage(1);
 								}}
 							/>
-							<div className={styles.mobileFilters} aria-label={t("status")}>
+							<div ref={filtersRef} className={styles.mobileFilters} aria-label={t("status")}>
 								{statuses.map((status) => (
 									<button key={status} type="button" aria-pressed={activeFilter === status}
 										onClick={() => { setFilter(status); setPage(1); }}>
 										{t(status)}
+										<span className={styles.filterCount}>{counts[status]}</span>
 									</button>
 								))}
 							</div>
@@ -472,11 +510,13 @@ export default function WordlistPage() {
 												const status = getWordStatus(word, now);
 												const Icon = statusIcons[status];
 												const isMastered = (masteredPending[word._id] ?? (word.status === true)) === true;
+												const wordParts = getPartsOfSpeech?.(word.english) || [];
 												return (
 													<tr key={word._id}>
 														<th scope="row">
 															<div className={styles.word}>
 																<strong>{word.english}</strong>
+																<span className={styles.statusDot} data-status={status} role="img" aria-label={t(status)} />
 																<button
 																	onClick={() =>
 																		setAudioError(!speakWord(word.english))
@@ -487,9 +527,13 @@ export default function WordlistPage() {
 																>
 																	<Volume2 size={19} />
 																</button>
-																					{word.pronunciation?.trim() && <span className={styles.mobileIpa}>{word.pronunciation}</span>}
-																{getPartsOfSpeech?.(word.english).length > 0 && <span className={styles.partOfSpeech}>{getPartsOfSpeech(word.english).map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
+																			{wordParts.length > 0 && <span className={styles.partOfSpeech}>{wordParts.map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
 															</div>
+																	{(word.pronunciation?.trim() || wordParts.length > 0) && <div className={styles.mobileMetadata}>
+																		{word.pronunciation?.trim() && <span>{word.pronunciation}</span>}
+																		{word.pronunciation?.trim() && wordParts.length > 0 && <span aria-hidden="true"> · </span>}
+																		{wordParts.length > 0 && <span>{wordParts.map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
+																	</div>}
 														</th>
 														<td className={styles.ipa}>
 																			{word.pronunciation?.trim() || <span className={styles.desktopIpaPlaceholder}>—</span>}
@@ -526,7 +570,8 @@ export default function WordlistPage() {
 																{t(status)}
 															</span>
 														</td>
-														<td className={styles.actions}>
+																	<td className={styles.actions}>
+																		<div className={styles.desktopActions}>
 															<button
 																type="button"
 																className={styles.masteredButton}
@@ -550,6 +595,15 @@ export default function WordlistPage() {
 															>
 																<Trash2 size={17} />
 															</button>
+																		</div>
+																		<div className={styles.mobileActions} ref={openWordMenu === word._id ? wordMenuRef : null}>
+																			<button type="button" aria-label={t("wordActions", { word: word.english })} aria-expanded={openWordMenu === word._id} aria-haspopup="true" onClick={() => setOpenWordMenu(openWordMenu === word._id ? null : word._id)}><MoreVertical size={20} aria-hidden="true" /></button>
+																			{openWordMenu === word._id && <div className={styles.wordMenu}>
+																				<button type="button" disabled={masteredPending[word._id] !== undefined} onClick={() => { setOpenWordMenu(null); void toggleMastered(word); }}><CheckCircle2 size={17} aria-hidden="true" />{t(isMastered ? "menuUnmaster" : "menuMaster")}</button>
+																				<button type="button" onClick={() => { setOpenWordMenu(null); setEditor({ word }); }}><Pencil size={17} aria-hidden="true" />{t("menuEdit")}</button>
+																				<button type="button" onClick={() => { setOpenWordMenu(null); setDeleting(word); }}><Trash2 size={17} aria-hidden="true" />{t("remove")}</button>
+																			</div>}
+																		</div>
 														</td>
 													</tr>
 												);

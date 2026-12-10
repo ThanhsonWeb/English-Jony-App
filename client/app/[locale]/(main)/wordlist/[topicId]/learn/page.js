@@ -58,7 +58,7 @@ export default function LearnPage() {
 	const router = useRouter();
 
 	return (
-		<main className="min-h-[calc(100vh-80px)] bg-[#030616] px-4 py-8 text-white sm:px-6 sm:py-12">
+		<main className="min-h-[calc(100vh-80px)] bg-[#030616] px-4 py-5 text-white sm:px-6 sm:py-12">
 			<div className="mx-auto w-full max-w-6xl">
 				<header className="relative mx-auto max-w-3xl text-center">
 					<button
@@ -84,7 +84,7 @@ export default function LearnPage() {
 					</p>
 				</header>
 
-				<section className="mt-10 grid gap-4 md:grid-cols-3" aria-label={t("modesLabel")}>
+				<section className="mt-6 grid gap-3 sm:mt-10 sm:gap-4 md:grid-cols-3" aria-label={t("modesLabel")}>
 					{learningModes.map((mode) => {
 						const styles = modeStyles[mode.accent];
 						const Icon = mode.Icon;
@@ -96,13 +96,13 @@ export default function LearnPage() {
 								onClick={() =>
 									router.push(`/wordlist/${topicId}/learn/${mode.id}`)
 								}
-								className={`group relative overflow-hidden rounded-3xl border border-slate-800 bg-[#0c1423] p-6 text-left shadow-2xl transition duration-300 hover:-translate-y-1 ${styles.card}`}
+								className={`group relative overflow-hidden rounded-3xl border border-slate-800 bg-[#0c1423] p-4 text-left shadow-2xl transition duration-300 hover:-translate-y-1 sm:p-6 ${styles.card}`}
 							>
 								<div
 									className={`pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full blur-3xl ${styles.glow}`}
 								/>
 
-								<div className="relative flex min-h-64 flex-col">
+								<div className="relative flex flex-col sm:min-h-64">
 									<div className="flex items-start justify-between gap-3">
 										<div className={`grid h-14 w-14 place-items-center rounded-2xl border ${styles.icon}`}>
 											<Icon className="h-6 w-6" />
@@ -114,12 +114,12 @@ export default function LearnPage() {
 										)}
 									</div>
 
-									<h2 className="mt-7 text-2xl font-bold">{t(`modes.${mode.id}.title`)}</h2>
-									<p className="mt-2 min-h-12 text-sm leading-6 text-slate-400">
+									<h2 className="mt-3 text-xl font-bold sm:mt-7 sm:text-2xl">{t(`modes.${mode.id}.title`)}</h2>
+									<p className="mt-1 text-sm leading-5 text-slate-400 sm:mt-2 sm:min-h-12 sm:leading-6">
 										{t(`modes.${mode.id}.description`)}
 									</p>
 
-									<div className="mt-5 flex items-center gap-4 border-t border-slate-800 pt-4 text-xs text-slate-500">
+									<div className="mt-3 flex items-center gap-4 border-t border-slate-800 pt-2 text-xs text-slate-500 sm:mt-5 sm:pt-4">
 										<span>{t(`modes.${mode.id}.detail`)}</span>
 										<span className="inline-flex items-center gap-1.5">
 											<Clock3 className="h-3.5 w-3.5" />
@@ -127,7 +127,7 @@ export default function LearnPage() {
 										</span>
 									</div>
 
-									<div className="mt-auto flex items-center justify-between pt-7 text-sm font-semibold text-slate-200">
+									<div className="mt-auto flex items-center justify-between pt-2 text-sm font-semibold text-slate-200 sm:pt-7">
 										<span>{t("start")}</span>
 										<span className={`grid h-9 w-9 place-items-center rounded-full bg-slate-800 transition duration-300 group-hover:translate-x-1 ${styles.cta}`}>
 											<ArrowRight className="h-4 w-4" />

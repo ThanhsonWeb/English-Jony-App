@@ -28,15 +28,45 @@ import { useVocabularyResource } from "@/app/_lib/useStudyResources";
 import { useCachedResource } from "@/app/_lib/useCachedResource";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { createLatestDictionaryLookup, lookupDictionaryWord } from "@/app/_lib/latestDictionaryLookup.mjs";
+import { DeleteDialog } from "../_components/WordDialogs";
 
 export default function WordPage() {
 	const t = useTranslations("WordlistDetail");
+	const notebookT = useTranslations("Notebook");
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	// state
 	const [viewMode, setViewMode] = useState("list");
 	const [suggestions, setSuggestions] = useState([]);
 	const [isOpen, setIsOpen] = useState(false);
+	const [deleting, setDeleting] = useState(null);
+	const [openWordMenu, setOpenWordMenu] = useState(null);
+	const [masteredPending, setMasteredPending] = useState({});
+	const [masteredError, setMasteredError] = useState(false);
+	const [getPartsOfSpeech, setGetPartsOfSpeech] = useState(null);
+	useEffect(() => {
+		import("@/app/_lib/dictionary/lookupWord.js")
+			.then(module => setGetPartsOfSpeech(() => module.partsOfSpeech))
+			.catch(() => {});
+	}, []);
+	useEffect(() => {
+		if (!openWordMenu) return undefined;
+		function onPointerDown(event) {
+			if (!event.target.closest("[data-topic-word-menu]")) setOpenWordMenu(null);
+		}
+		function onKeyDown(event) {
+			if (event.key === "Escape") {
+				document.querySelector('[data-topic-word-menu] button[aria-expanded="true"]')?.focus();
+				setOpenWordMenu(null);
+			}
+		}
+		document.addEventListener("pointerdown", onPointerDown);
+		window.addEventListener("keydown", onKeyDown);
+		return () => {
+			document.removeEventListener("pointerdown", onPointerDown);
+			window.removeEventListener("keydown", onKeyDown);
+		};
+	}, [openWordMenu]);
 	const { topicId } = useParams();
 	const { data: cachedWords, loading: queryLoading } = useVocabularyResource(userId, topicId, !authLoading);
 	const words = cachedWords || [];
@@ -197,10 +227,19 @@ export default function WordPage() {
 	}
 
 	async function handleDelete(id) {
+		await mutateVocabulary({ userId, id, topicId, method: "DELETE" });
+	}
+	async function toggleMastered(word) {
+		if (masteredPending[word._id] !== undefined) return;
+		const next = word.status !== true;
+		setMasteredPending(previous => ({ ...previous, [word._id]: next }));
+		setMasteredError(false);
 		try {
-			await mutateVocabulary({ userId, id, topicId, method: "DELETE" });
-		} catch (error) {
-			console.log(error);
+			await mutateVocabulary({ userId, id: word._id, topicId, method: "PATCH", body: { status: next } });
+		} catch {
+			setMasteredError(true);
+		} finally {
+			setMasteredPending(previous => { const { [word._id]: _done, ...rest } = previous; return rest; });
 		}
 	}
 	async function handleFix(
@@ -329,7 +368,7 @@ export default function WordPage() {
 							<Filter className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
 						</div>
 
-						<div className="flex shrink-0 items-center rounded-xl border border-slate-700/70 bg-[#080f1d] p-1">
+						<div className="flex shrink-0 items-center rounded-xl border border-slate-700/70 bg-[#080f1d] p-1 max-sm:hidden">
 							<button
 								type="button"
 								onClick={() => handleViewModeChange("list")}
@@ -525,6 +564,7 @@ export default function WordPage() {
 					)}
 
 					{/* Word */}
+					{masteredError && <p role="alert" className="mb-3 text-sm text-red-600">{notebookT("masteredError")}</p>}
 					{words.length === 0 ? (
 						<div className="py-16 text-center">
 							<div className="mb-4 text-4xl">📚</div>
@@ -561,9 +601,16 @@ export default function WordPage() {
 								<Word
 									key={word._id}
 									word={word}
-									onDelete={handleDelete}
+									onDelete={() => setDeleting(word)}
 									onFix={handleFix}
 									variant={viewMode}
+									parts={getPartsOfSpeech?.(word.english) || []}
+									menuOpen={openWordMenu === word._id}
+									onMenuToggle={() => setOpenWordMenu(current => current === word._id ? null : word._id)}
+									onMenuClose={() => setOpenWordMenu(null)}
+									isMastered={masteredPending[word._id] ?? (word.status === true)}
+									masteredPending={masteredPending[word._id] !== undefined}
+									onToggleMastered={() => void toggleMastered(word)}
 								/>
 							))}
 						</div>
@@ -594,6 +641,7 @@ export default function WordPage() {
 					</div>
 				</div>
 			</div>
+			{deleting && <DeleteDialog word={deleting} onClose={() => setDeleting(null)} onDelete={handleDelete} t={notebookT} />}
 		</div>
 	);
 }

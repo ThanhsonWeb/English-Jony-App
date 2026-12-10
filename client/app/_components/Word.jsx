@@ -17,8 +17,10 @@ import Button from "./Button";
 import { createPortal } from "react-dom";
 import { useTranslations } from "next-intl";
 import { getWordStatus, speakWord } from "@/app/_lib/vocabulary.mjs";
+import { splitExample } from "@/app/_lib/exampleHighlight.mjs";
+import styles from "../[locale]/(main)/wordlist/wordlist.module.css";
 
-function Word({ word, onDelete, onFix, variant = "list" }) {
+function Word({ word, onDelete, onFix, variant = "list", parts = [], menuOpen, onMenuToggle, onMenuClose, isMastered, masteredPending, onToggleMastered }) {
 	const t = useTranslations("WordlistDetail");
 	const notebookT = useTranslations("Notebook");
 	const [isEditing, setIsEditing] = useState(false);
@@ -53,6 +55,31 @@ function Word({ word, onDelete, onFix, variant = "list" }) {
 
 	return (
 		<>
+			<div className={styles.topicMobileCard}>
+				<div className={styles.topicMobileHeader}>
+					<div className={styles.topicMobileWord}>
+						<strong>{word.english}</strong>
+						<button type="button" onClick={playPronunciation} aria-label={t("audioLabel", { word: word.english })}><Volume2 size={19} aria-hidden="true" /></button>
+					</div>
+					<span className={styles.badge} data-status={wordStatus}>{notebookT(wordStatus)}</span>
+					<div className={styles.topicMobileActions} data-topic-word-menu={menuOpen ? "" : undefined}>
+						<button type="button" onClick={onMenuToggle} aria-label={notebookT("wordActions", { word: word.english })} aria-expanded={menuOpen} aria-haspopup="true"><MoreVertical size={20} aria-hidden="true" /></button>
+						{menuOpen && <div className={styles.topicWordMenu}>
+							<button type="button" disabled={masteredPending} onClick={() => { onMenuClose(); onToggleMastered(); }}><span aria-hidden="true">✓</span>{notebookT(isMastered ? "menuUnmaster" : "menuMaster")}</button>
+							<button type="button" onClick={() => { onMenuClose(); openEditor(); }}><Edit2 size={17} aria-hidden="true" />{notebookT("menuEdit")}</button>
+							<button type="button" onClick={() => { onMenuClose(); onDelete(word._id); }}><Trash2 size={17} aria-hidden="true" />{notebookT("remove")}</button>
+						</div>}
+					</div>
+				</div>
+				{(word.pronunciation?.trim() || parts.length > 0) && <p className={styles.topicMobileMeta}>
+					{word.pronunciation?.trim()}{word.pronunciation?.trim() && parts.length > 0 && " · "}{parts.map(pos => notebookT(`partOfSpeech.${pos}`)).join(", ")}
+				</p>}
+				<p className={styles.topicMobileMeaning}>{word.vietnamese}</p>
+				{word.example && <button type="button" className={styles.topicMobileExample} onClick={() => speakWord(word.example)} aria-label={notebookT("audio", { word: word.example })}>
+					<Volume2 size={18} aria-hidden="true" /><span>{splitExample(word.example, word.english).map((part, index) => part.matched ? <strong key={index} className={styles.exampleMatch}>{part.text}</strong> : part.text)}</span>
+				</button>}
+			</div>
+			<div className="hidden sm:block">
 			{variant === "card" ? (
 				<div
 					className={`relative min-h-[120px] rounded-xl border border-l-[3px] border-slate-800/80 bg-gradient-to-br from-[#151d30] to-[#10182a] p-4 shadow-md transition-colors hover:border-slate-700 ${cardAccentClass}`}
@@ -101,7 +128,7 @@ function Word({ word, onDelete, onFix, variant = "list" }) {
 									type="button"
 									onClick={() => setIsMenuOpen((open) => !open)}
 									aria-label={t("actionsLabel", { word: word.english })}
-									className="rounded p-1 text-slate-500 transition hover:bg-slate-700/60 hover:text-white"
+									className="inline-flex min-h-11 min-w-11 items-center justify-center rounded p-1 text-slate-500 transition hover:bg-slate-700/60 hover:text-white md:min-h-0 md:min-w-0"
 								>
 									<MoreVertical className="h-4 w-4" />
 								</button>
@@ -126,7 +153,7 @@ function Word({ word, onDelete, onFix, variant = "list" }) {
 												setIsMenuOpen(false);
 												onDelete(word._id);
 											}}
-											className="flex w-full items-center gap-2 px-3 py-2 text-left text-xs text-red-400 transition hover:bg-red-500/10"
+											className="flex min-h-11 w-full items-center gap-2 px-3 py-2 text-left text-xs text-red-400 transition hover:bg-red-500/10 md:min-h-0"
 										>
 											<Trash2 className="h-3.5 w-3.5" />
 											{t("delete")}
@@ -227,13 +254,14 @@ function Word({ word, onDelete, onFix, variant = "list" }) {
 					<button
 						onClick={() => onDelete(word._id)}
 						aria-label={t("deleteLabel", { word: word.english })}
-						className="cursor-pointer rounded-lg p-2 text-slate-500 transition hover:bg-red-500/10 hover:text-red-400"
+						className="inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-lg p-2 text-slate-500 transition hover:bg-red-500/10 hover:text-red-400 md:min-h-0 md:min-w-0"
 					>
 						<Trash2 className="w-4 h-4" />
 					</button>
 				</div>
 			</div>
 			)}
+			</div>
 
 			{isEditing &&
 				createPortal(

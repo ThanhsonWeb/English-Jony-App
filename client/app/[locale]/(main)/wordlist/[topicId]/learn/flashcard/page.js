@@ -294,7 +294,7 @@ function Page() {
 					</button>
 				</div>
 				{/* ================= ANSWER SECTION ================= */}
-				{!showAnswer ? <div className="mt-4"><button type="button" className={`${styles.flipAction} w-full rounded-xl bg-teal-600 px-6 py-4 text-lg font-semibold text-white transition hover:bg-teal-500 active:scale-[0.99]`} onClick={revealCard}>{t("flashcard.flipAction")}</button></div> : <div className="mt-4">
+				{!showAnswer ? <div className="mt-4"><button type="button" className={`${styles.flipAction} w-full rounded-xl bg-teal-600 px-6 py-4 text-lg font-semibold text-white transition hover:bg-teal-500 active:scale-[0.99]`} onClick={revealCard}><span className="sm:hidden">{t("flashcard.flipActionMobile")}</span><span className="hidden sm:inline">{t("flashcard.flipAction")}</span></button></div> : <div className="mt-4">
 					<div className="mb-2 flex items-center justify-between">
 						<p className="text-sm font-medium text-secondary">
 							{t("flashcard.recallQuestion")}

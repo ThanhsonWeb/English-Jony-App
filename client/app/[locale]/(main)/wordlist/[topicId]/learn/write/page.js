@@ -342,11 +342,11 @@ export default function WriteReviewPage() {
 								{currentWord.vietnamese}
 							</h2>
 
-							<div className="mt-9 flex items-center justify-between gap-3">
+							<div className="mt-9 flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
 								<label htmlFor="write-answer" className="text-sm font-medium text-slate-400">{t("writing.answerLabel")}</label>
-								{!showingResult && <div className="flex shrink-0 items-center gap-3">
-									<button type="button" onClick={() => playPronunciation(currentWord)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text"><Volume2 size={16} aria-hidden="true" />{t("writing.listenHint")}</button>
-									<button type="button" onClick={() => setShowHint(true)} className="rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-amber-400 focus-visible:outline-2 focus-visible:outline-brand-text">💡 {t("writing.hint")}</button>
+								{!showingResult && <div className="flex max-w-full flex-wrap items-center gap-x-3 sm:shrink-0">
+									<button type="button" onClick={() => playPronunciation(currentWord)} className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text sm:min-h-0"><Volume2 size={16} aria-hidden="true" />{t("writing.listenHint")}</button>
+									<button type="button" onClick={() => setShowHint(true)} className="min-h-11 rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-amber-400 focus-visible:outline-2 focus-visible:outline-brand-text sm:min-h-0">💡 {t("writing.hint")}</button>
 								</div>}
 							</div>
 							<input
@@ -374,7 +374,7 @@ export default function WriteReviewPage() {
 							>
 								{t("common.check")}
 							</button>
-							<p className="mt-2 text-center text-xs text-slate-400">{t("writing.keyboardHint")}</p>
+							<p className="mt-2 hidden text-center text-xs text-slate-400 sm:block">{t("writing.keyboardHint")}</p>
 							</>}
 						</div>
 				</div>
@@ -390,12 +390,12 @@ export default function WriteReviewPage() {
 			>
 				<div className="grid min-w-0 flex-1 gap-x-5 gap-y-1 break-words sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
 					<div className="min-w-0">
-						<p className="text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-2xl font-bold">{currentWord.english}</strong></p>
-						{currentWord.pronunciation && <p className="mt-1 text-base italic text-[#ffffff]">{currentWord.pronunciation}</p>}
+						<p className="text-base sm:text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-lg font-bold sm:text-2xl">{currentWord.english}</strong></p>
+						{currentWord.pronunciation && <p className="text-sm italic text-[#ffffff] sm:mt-1 sm:text-base">{currentWord.pronunciation}</p>}
 					</div>
 					<div className="min-w-0">
-						<p className="text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentWord.vietnamese}</p>
-						{currentWord.example && <p className="mt-1 text-base italic text-[#ffffff]"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentWord.example}</p>}
+						<p className="text-sm sm:text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentWord.vietnamese}</p>
+						{currentWord.example && <p className="text-sm italic text-[#ffffff] sm:mt-1 sm:text-base"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentWord.example}</p>}
 					</div>
 				</div>
 			</ReviewFeedbackBanner>}

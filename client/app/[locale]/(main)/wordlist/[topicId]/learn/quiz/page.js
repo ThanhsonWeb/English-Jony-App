@@ -423,7 +423,7 @@ export default function QuizReviewPage() {
 							>
 								{waitingForContinue ? t("common.continue") : t("common.check")}
 							</button>
-							<p className="mt-3 text-center text-xs text-slate-400">
+							<p className="mt-3 hidden text-center text-xs text-slate-400 sm:block">
 								{t("quiz.shortcuts")}
 							</p>
 							</>}
@@ -441,12 +441,12 @@ export default function QuizReviewPage() {
 			>
 				<div className="grid min-w-0 flex-1 gap-x-5 gap-y-1 break-words sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
 					<div className="min-w-0">
-						<p className="text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-2xl font-bold">{currentQuestion.word.english}</strong></p>
-						{currentQuestion.word.pronunciation && <p className="mt-1 text-base italic text-[#ffffff]">{currentQuestion.word.pronunciation}</p>}
+						<p className="text-base sm:text-lg"><span className="font-medium text-[#ffffff]">{t("quiz.feedbackWord")}: </span><strong className="text-lg font-bold sm:text-2xl">{currentQuestion.word.english}</strong></p>
+						{currentQuestion.word.pronunciation && <p className="text-sm italic text-[#ffffff] sm:mt-1 sm:text-base">{currentQuestion.word.pronunciation}</p>}
 					</div>
 					<div className="min-w-0">
-						<p className="text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentQuestion.correctAnswer}</p>
-						{currentQuestion.word.example && <p className="mt-1 text-base italic text-[#ffffff]"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentQuestion.word.example}</p>}
+						<p className="text-sm sm:text-lg"><strong>{t("quiz.feedbackMeaning")}: </strong>{currentQuestion.correctAnswer}</p>
+						{currentQuestion.word.example && <p className="text-sm italic text-[#ffffff] sm:mt-1 sm:text-base"><strong className="not-italic">{t("quiz.feedbackExample")}: </strong>{currentQuestion.word.example}</p>}
 					</div>
 				</div>
 			</ReviewFeedbackBanner>}
