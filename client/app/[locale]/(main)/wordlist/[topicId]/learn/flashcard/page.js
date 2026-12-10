@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
+import { useDelayedFinish } from "@/app/_lib/useDelayedFinish.mjs";
 import { useParams, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
@@ -51,6 +52,7 @@ function Page() {
 	const currentIndex = questionState.sessionState.currentIndex;
 	const showAnswer = questionState.revealed;
 	const [sessionFinished, setSessionFinished] = useState(false);
+	const [finishing, finishSession] = useDelayedFinish(useCallback(() => setSessionFinished(true), []));
 	const [hasFlipped, setHasFlipped] = useState(false);
 	const [uncertainWords, setUncertainWords] = useState([]);
 	const [results, setResults] = useState({
@@ -137,7 +139,7 @@ function Page() {
 		if (level < 2) setUncertainWords(previous => [...previous, word]);
 		const outcome = ["forgot", "hard", "medium", "easy"][level];
 		setResults(previous => ({ ...previous, [outcome]: previous[outcome] + 1 }));
-		if (currentIndex === words.length - 1) setSessionFinished(true);
+		if (currentIndex === words.length - 1) finishSession();
 		else dispatchQuestionState({ type: "question-changed", index: currentIndex + 1 });
 	}
 
@@ -241,6 +243,7 @@ function Page() {
 			headerAction={<SfxToggleButton muted={muted} onToggle={toggleSfx} />}
 			current={currentIndex + 1}
 			total={words.length}
+			completed={finishing ? words.length : currentIndex}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 		>
 

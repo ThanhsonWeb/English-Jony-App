@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from "react";
+import { useDelayedFinish } from "@/app/_lib/useDelayedFinish.mjs";
 import { useParams, useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
@@ -69,6 +70,7 @@ export default function WriteReviewPage() {
 	const reviewSave = useBackgroundReviewSave(onReviewSaved);
 	const { resetAnswers, pending, failed } = reviewSave;
 	const [sessionFinished, setSessionFinished] = useState(false);
+	const [finishing, finishSession] = useDelayedFinish(useCallback(() => setSessionFinished(true), []));
 	const [practiceMode, setPracticeMode] = useState(false);
 	const [showHint, setShowHint] = useState(false);
 
@@ -78,8 +80,8 @@ export default function WriteReviewPage() {
 	const waitingForContinue = sessionState?.waitingForContinue ?? false;
 	const currentWord = words[currentIndex];
 	const correctFeedback = useCorrectFeedback(state => {
-		dispatchQuestionState({ type: "session-changed", sessionState: state });
-		if (state.finished) setSessionFinished(true);
+		if (state.finished) finishSession();
+		else dispatchQuestionState({ type: "session-changed", sessionState: state });
 	});
 
 	useEffect(() => {
@@ -180,12 +182,12 @@ export default function WriteReviewPage() {
 			event.preventDefault();
 			const next = sessionRef.current?.continueAfterWrong();
 			if (!next?.accepted) return;
-			dispatchQuestionState({ type: "session-changed", sessionState: next.state });
-			if (next.state.finished) setSessionFinished(true);
+			if (next.state.finished) finishSession();
+			else dispatchQuestionState({ type: "session-changed", sessionState: next.state });
 		}
 		window.addEventListener("keydown", onKeyDown);
 		return () => window.removeEventListener("keydown", onKeyDown);
-	}, [waitingForContinue]);
+	}, [waitingForContinue, finishSession]);
 
 	function checkAnswer() {
 		if (!currentWord || !answer.trim() || correctFeedback.pending || sessionRef.current?.getSnapshot().waitingForContinue) return;
@@ -224,8 +226,8 @@ export default function WriteReviewPage() {
 	function continueAfterWrong() {
 		const nextSession = sessionRef.current?.continueAfterWrong();
 		if (!nextSession?.accepted) return;
-		dispatchQuestionState({ type: "session-changed", sessionState: nextSession.state });
-		if (nextSession.state.finished) setSessionFinished(true);
+		if (nextSession.state.finished) finishSession();
+		else dispatchQuestionState({ type: "session-changed", sessionState: nextSession.state });
 	}
 
 	function handleSubmit(event) {
@@ -325,7 +327,7 @@ export default function WriteReviewPage() {
 			current={sessionState?.current ?? 1}
 			total={sessionState?.total ?? words.length}
 			remaining={sessionState?.remaining}
-			completed={Math.max(0, (sessionState?.current ?? 1) - 1)}
+			completed={finishing ? sessionState?.total : Math.max(0, (sessionState?.current ?? 1) - 1)}
 			onBack={() => router.push(topicId ? `/wordlist/${topicId}` : "/wordlist")}
 			headerAction={<SfxToggleButton muted={muted} onToggle={toggleSfx} />}
 		>
