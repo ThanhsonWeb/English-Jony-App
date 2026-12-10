@@ -173,3 +173,20 @@ test("actual dictionary HTTP adapters abort on timeout and return a controlled r
 	assert.equal(aborted, 2); assert.ok(Date.now() - started < 3000);
 	assert.equal((await response.json()).message, "Dictionary is temporarily unavailable");
 });
+
+test("sentence punctuation is ignored, abbreviations keep their dot", () => {
+	assert.equal(normalizeDictionaryWord("How are you?"), "how are you");
+	assert.equal(normalizeDictionaryWord("Hello, how are you?!"), "hello how are you");
+	assert.equal(normalizeDictionaryWord("I like apples."), "i like apples");
+	assert.equal(normalizeDictionaryWord("see mr."), "see mr.");
+});
+
+test("partial results expire quickly; meaning-free lookups are cached separately", async t => {
+	let time = 0, calls = 0;
+	const d = fixture(t, { now: () => time, policy: { failureTtlMs: 20 }, lookup: async (word, { translate }) => ({ ...result(word), partial: translate && ++calls === 1,
+		data: { english: word, vietnamese: translate && calls > 1 ? "meaning" : "", example: "" } }) });
+	assert.equal((await d.lookup("apple", { translate: false })).vietnamese, "");
+	assert.equal((await d.lookup("apple")).vietnamese, "");
+	time = 21;
+	assert.equal((await d.lookup("apple")).vietnamese, "meaning");
+});
