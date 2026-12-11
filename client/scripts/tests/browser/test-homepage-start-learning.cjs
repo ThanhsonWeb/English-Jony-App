@@ -66,7 +66,7 @@ async function startLearning(browser, locale, signedIn, completedTaskIds, expect
 		await openHome(f);
 		const startLinks = f.page.getByRole("link", { name: f.messages.Home.startLearning, exact: true });
 		await startLinks.first().waitFor({ state: "visible" });
-		assert.equal(await startLinks.count(), 2, "Both homepage Start learning buttons use the onboarding route");
+		assert.equal(await startLinks.count(), 1, "Phones show one Start learning button");
 		for (const link of await startLinks.all()) {
 			const url = new URL(await link.getAttribute("href"), baseURL);
 			assert.equal(url.pathname, `${f.prefix}/dialogue`);

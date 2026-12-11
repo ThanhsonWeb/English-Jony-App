@@ -107,30 +107,22 @@
 	},
 	"Home": {
 		"eyebrow": "Học tiếng Anh thực tế mỗi ngày",
-		"heroTitle": "Học tiếng Anh qua những tình huống bạn <accent>thực sự gặp</accent>",
-		"heroDescription": "Nghe hội thoại, học từ trong ngữ cảnh và ôn lại theo cách phù hợp với bạn.",
-		"demoVideo": "Video giới thiệu StudyJony",
-		"demoPlay": "Phát video",
-		"demoPause": "Tạm dừng video",
-		"demoMute": "Tắt tiếng video",
-		"demoUnmute": "Bật tiếng video",
+		"heroTitle": "Học tiếng Anh qua <accent>tình huống thật</accent>",
+		"heroDescription": "Nghe hội thoại ngắn, lưu từ mới và ôn lại mỗi ngày.",
 		"heroAlt": "Hai người bạn luyện tiếng Anh ở quán cà phê cùng máy tính và một chú mèo đang ngủ",
 		"startLearning": "Bắt đầu học",
 		"exploreDialogues": "Khám phá hội thoại",
 		"featuresLabel": "Các cách học cùng StudyJony",
 		"features": {
 			"dialogues": {
-				"short": "Nghe và luyện theo tình huống đời thường",
 				"title": "Hội thoại thực tế",
 				"description": "Nghe và luyện tập qua những tình huống thường gặp trong công việc, du lịch, mua sắm, ăn uống..."
 			},
 			"vocabulary": {
-				"short": "Lưu từ kèm nghĩa, phát âm, ví dụ",
 				"title": "Từ vựng theo ngữ cảnh",
 				"description": "Học từ mới trong ngữ cảnh, xem nghĩa, phát âm và ví dụ thực tế."
 			},
 			"review": {
-				"short": "Flashcard, Quiz, Viết từ theo lịch ôn",
 				"title": "Ôn tập thông minh",
 				"description": "Ôn lại với Flashcard, Quiz, Viết từ và hệ thống lặp lại ngắt quãng (SRS) để nhớ lâu hơn."
 			}
@@ -160,7 +152,7 @@
 		"newWord": "từ mới",
 		"savedToNotebook": "đã lưu vào sổ tay",
 		"topicsEyebrow": "Nhiều chủ đề thực tế",
-		"topicsTitle": "Hội thoại cho mọi tình huống",
+		"topicsTitle": "Chủ đề hội thoại",
 		"topicsDescription": "Từ hỏi đường đến những cuộc trò chuyện đời thường.",
 		"viewAll": "Xem tất cả",
 		"closingTitle": "Mỗi cuộc hội thoại là một bước tiến nhỏ mỗi ngày.",
@@ -527,15 +519,10 @@
 		"loadError": "Không thể tải bảng xếp hạng. Vui lòng thử lại.",
 		"signIn": "Đăng nhập để xem bảng xếp hạng.",
 		"guest": {
-			"title": "Đăng nhập để xem bảng xếp hạng!",
-			"trackStreak": "Theo dõi chuỗi học",
-			"seeLevel": "Xem cấp độ",
-			"compareLearners": "So sánh với người học khác",
-			"login": "Đăng nhập để xem bảng xếp hạng",
-			"signup": "Tạo tài khoản miễn phí",
-			"previewCaption": "Bản xem trước minh họa. Thông tin người học được ẩn.",
-			"hiddenInfo": "Thông tin được ẩn",
-			"previewMessage": "Đăng nhập để xem đầy đủ bảng xếp hạng."
+			"title": "Bạn đứng hạng mấy?",
+			"body": "Đăng nhập để đua top cùng mọi người nhé!",
+			"login": "Đăng nhập",
+			"signup": "Tạo tài khoản miễn phí"
 		},
 		"retry": "Thử lại",
 		"empty": "Chưa có KN trong khoảng thời gian này.",
