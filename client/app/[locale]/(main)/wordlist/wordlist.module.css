@@ -711,6 +711,7 @@
 }
 .firstWordEmpty h2 {
 	max-width: 720px;
+	text-wrap: balance;
 	font-size: clamp(24px, 2.5vw, 30px);
 	line-height: 1.2;
 }
@@ -963,7 +964,8 @@
 }
 @media (max-width: 767px) {
 	:is(.emptyNotebook, .guestEmpty) .emptyImage { width: min(200px, 100%); }
-	.firstWordEmpty:is(.emptyNotebook, .guestEmpty) .primary { width: 100%; }
+	.firstWordEmpty:is(.emptyNotebook, .guestEmpty) .primary,
+	.firstWordEmpty.guestEmpty .secondary { width: 100%; }
 	.wordDialog .field input,
 	.wordDialog .field textarea {
 		font-size: 16px;
@@ -1098,8 +1100,6 @@
 	.firstWordEmpty .primary { margin-top: 4px; }
 	.firstWordEmpty .secondary { display: flex; justify-content: space-evenly; color: var(--sj-text); border-color: color-mix(in srgb, var(--sj-primary) 42%, var(--sj-border)); background: var(--sj-elevated); }
 	.firstWordEmpty .secondary svg:first-child { color: var(--sj-brand-text); }
-	.authDesktopEmpty { display: none; }
-	.mobileAuthEmpty { display: flex; }
 	.desktopEmptyCopy { display: none; }
 	.table,
 	.table tbody {
@@ -1160,7 +1160,6 @@
 @media (min-width: 768px) {
 	.mobileFilters { display: none; }
 	.mobileEmptyCopy { display: none; }
-	.mobileAuthEmpty { display: none; }
 }
 @media (max-width: 639px) {
 	.topicMobileCard { display: block; position: relative; padding: 12px; border: 1px solid var(--sj-border); border-radius: 16px; background: var(--sj-surface); color: var(--sj-text); overflow-wrap: anywhere; }
@@ -1216,6 +1215,21 @@
 	.firstWordEmpty p { max-width: 295px; font-size: 14px; line-height: 1.5; }
 	.firstWordEmpty .primary,
 	.firstWordEmpty .secondary { width: min(100%, 240px); min-height: 44px; border-radius: 13px; }
+}
+
+/* Guest card: little text, so it is bigger. It ends with a button, so no extra space below. */
+.firstWordEmpty.guestEmpty p { font-size: 16px; }
+.firstWordEmpty.guestEmpty :is(.primary, .secondary) { min-height: 52px; font-size: 16px; }
+@media (max-width: 767px) {
+	.firstWordEmpty.guestEmpty { gap: 14px; padding-bottom: 20px; }
+	.firstWordEmpty.guestEmpty h2 { font-size: 22px; line-height: 1.3; }
+}
+
+/* Phones: guests get no card; the invitation fills the screen so it does not look cut off. */
+@media (max-width: 639px) {
+	.firstWordEmpty.guestEmpty { width: 100%; min-height: calc(100dvh - 160px); padding: 0 0 24px; border: 0; background: none; box-shadow: none; }
+	.firstWordEmpty.guestEmpty .emptyImage { width: min(300px, 88%); max-height: 220px; }
+	.firstWordEmpty.guestEmpty::before { display: none; }
 }
 
 /* Phones: the words come first, so the header and filters stay light. */

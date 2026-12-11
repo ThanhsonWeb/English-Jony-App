@@ -304,25 +304,27 @@ export default function WordlistPage() {
 							<Plus size={22} aria-hidden="true" />
 						</button>
 					)}
-					<div className={styles.stats}>
-						{[
-							["total", counts.all, BookOpen, "all"],
-							["learning", counts.learning, GraduationCap, "learning"],
-							["mastered", counts.mastered, CheckCircle2, "mastered"],
-							["dueToday", counts.review, CalendarDays, "review"],
-						].map(([label, count, Icon, filter]) => (
-							<button type="button" key={label} className={styles.stat} aria-pressed={activeFilter === filter} onClick={() => setFilter(filter)}>
-								<svg className={styles.statWave} data-wave={label} viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
-									<path d="M0 90C45 90 40 60 95 55S150 5 220 25V90Z" fill="currentColor" fillOpacity=".10" stroke="currentColor" strokeOpacity=".25" />
-								</svg>
-								<span className={styles.statIcon} data-tone={label}><Icon size={24} /></span>
-								<span>
-									<span className={styles.statLabel}>{t(label)}</span>
-									<strong>{loading || error || !user ? "—" : count}</strong>
-								</span>
-							</button>
-						))}
-					</div>
+					{(user || loading) && (
+						<div className={styles.stats}>
+							{[
+								["total", counts.all, BookOpen, "all"],
+								["learning", counts.learning, GraduationCap, "learning"],
+								["mastered", counts.mastered, CheckCircle2, "mastered"],
+								["dueToday", counts.review, CalendarDays, "review"],
+							].map(([label, count, Icon, filter]) => (
+								<button type="button" key={label} className={styles.stat} aria-pressed={activeFilter === filter} onClick={() => setFilter(filter)}>
+									<svg className={styles.statWave} data-wave={label} viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
+										<path d="M0 90C45 90 40 60 95 55S150 5 220 25V90Z" fill="currentColor" fillOpacity=".10" stroke="currentColor" strokeOpacity=".25" />
+									</svg>
+									<span className={styles.statIcon} data-tone={label}><Icon size={24} /></span>
+									<span>
+										<span className={styles.statLabel}>{t(label)}</span>
+										<strong>{loading || error || !user ? "—" : count}</strong>
+									</span>
+								</button>
+							))}
+						</div>
+					)}
 				</header>
 				<div className={styles.content}>
 					<div className={styles.mainColumn}>
@@ -435,22 +437,13 @@ export default function WordlistPage() {
 								{t("loading")}
 							</div>
 						) : !user || error === "unauthorized" ? (
-							<>
-			<div className={`${styles.empty} ${styles.firstWordEmpty} ${styles.guestEmpty} ${styles.authDesktopEmpty}`}>
-				<Image src="/wordlist-hero-2.png" alt="" width={300} height={200} className={styles.emptyImage} />
-				<h2>{t("emptyTitle")}</h2>
-				<p>{t("guestEmptyBody")}</p>
-				<Link className={styles.primary} href="/dialogue"><MessageCircle size={18} />{t("learnFirstDialogue")}</Link>
-				<Link className={styles.manualAdd} href="/login">{t("signInOrCreateAccount")}</Link>
-			</div>
-							<div className={`${styles.empty} ${styles.firstWordEmpty} ${styles.guestEmpty} ${styles.mobileAuthEmpty}`}>
+							<div className={`${styles.empty} ${styles.firstWordEmpty} ${styles.guestEmpty}`}>
 								<Image src="/wordlist-hero-2.png" alt="" width={300} height={200} className={styles.emptyImage} />
 								<h2>{t("emptyTitle")}</h2>
 								<p>{t("guestEmptyBody")}</p>
 								<Link className={styles.primary} href="/dialogue"><MessageCircle size={18} />{t("learnFirstDialogue")}</Link>
-								<Link className={styles.manualAdd} href="/login">{t("signInOrCreateAccount")}</Link>
+								<Link className={styles.secondary} href="/login">{t("signInOrCreateAccount")}</Link>
 							</div>
-							</>
 						) : error ? (
 							<div className={styles.empty} role="alert">
 								<p>{t("loadError")}</p>
