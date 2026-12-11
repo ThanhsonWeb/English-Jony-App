@@ -185,7 +185,7 @@ export default function RankDashboard() {
 		requestAnimationFrame(() => openerRef.current?.focus());
 	}, []);
 	const pageHeader = (
-		<header className={styles.pageHeader}>
+		<header className={styles.pageHeader} data-guest={!authLoading && !signedInUser ? "true" : undefined}>
 			<div className={styles.heading}>
 				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>

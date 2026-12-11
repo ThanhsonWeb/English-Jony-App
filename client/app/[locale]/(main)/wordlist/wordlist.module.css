@@ -120,14 +120,14 @@
 }
 .stats {
 	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
 	gap: 12px;
 	margin-bottom: 18px;
 }
 .heroHeader .stats {
 	position: relative;
 	z-index: 1;
-	width: min(900px, calc(100% - 270px));
+	width: min(670px, calc(100% - 270px));
 	margin: 0;
 }
 .stat {
@@ -997,7 +997,7 @@
 		left: 16px;
 		width: calc(100% - 32px);
 		max-width: none;
-		grid-template-columns: repeat(4, minmax(0, 1fr));
+		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 0;
 		padding: 8px 4px;
 		border-radius: 20px;
@@ -1268,4 +1268,34 @@
 		transition: none;
 	}
 	.stat:hover { transform: none; }
+}
+
+.titlePhone { display: none; }
+.totalNode { display: inline-flex; align-items: baseline; gap: 8px; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.totalNode strong { font-size: 2.2em; line-height: 1; font-weight: 800; color: #2dd4bf; font-variant-numeric: tabular-nums; }
+@media (max-width: 639px) {
+	.titleWide { display: none; }
+	.titlePhone { display: inline; }
+}
+
+/* Guest on larger screens: the banner is only a picture; its title is still read aloud. */
+@media (min-width: 640px) {
+	.heroHeader[data-guest] .heroCopy { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+/* The total sits above the three counts and has no frame of its own. */
+@media (min-width: 768px) {
+	.heroHeader[data-linked] { justify-content: flex-start; gap: 16px; padding-block: 20px 16px; }
+	.heroHeader[data-linked] .heroCopy { position: relative; z-index: 1; width: min(670px, calc(100% - 270px)); }
+	.heroHeader[data-linked] .heroCopy { padding: 0; text-align: center; }
+	.heroHeader[data-linked] .heroCopy h1 { font-size: 20px; }
+	.heroHeader[data-linked] .totalNode { text-shadow: 0 2px 14px rgb(0 0 0 / 45%); }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+	.heroHeader[data-linked] .heroCopy { width: min(670px, calc(100% - 270px)); }
+}
+
+/* Wide screens: longer count boxes, with the total still centred above them. */
+@media (min-width: 1200px) {
+	.heroHeader[data-linked] .heroCopy, .heroHeader[data-linked] .stats { width: min(730px, calc(100% - 270px)); max-width: none; }
 }

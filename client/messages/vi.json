@@ -309,6 +309,7 @@
 		"guestLater": "Để sau"
 	},
 	"Notebook": {
+		"wordCount": "<num>{count}</num> từ đã lưu",
 		"partOfSpeech": {
 			"n": "danh từ",
 			"v": "động từ",
@@ -519,10 +520,17 @@
 		"loadError": "Không thể tải bảng xếp hạng. Vui lòng thử lại.",
 		"signIn": "Đăng nhập để xem bảng xếp hạng.",
 		"guest": {
-			"title": "Bạn đứng hạng mấy?",
-			"body": "Đăng nhập để đua top cùng mọi người nhé!",
+			"title": "Đăng nhập để xem bảng xếp hạng!",
+			"trackStreak": "Theo dõi chuỗi học",
+			"seeLevel": "Xem cấp độ",
+			"compareLearners": "So sánh với người học khác",
 			"login": "Đăng nhập",
-			"signup": "Tạo tài khoản miễn phí"
+			"signup": "Tạo tài khoản miễn phí",
+			"previewCaption": "Bản xem trước minh họa. Thông tin người học được ẩn.",
+			"hiddenInfo": "Thông tin được ẩn",
+			"previewMessage": "Đăng nhập để xem đầy đủ bảng xếp hạng.",
+			"shortTitle": "Bạn đứng hạng mấy?",
+			"shortBody": "Đăng nhập để đua top cùng mọi người nhé!"
 		},
 		"retry": "Thử lại",
 		"empty": "Chưa có KN trong khoảng thời gian này.",

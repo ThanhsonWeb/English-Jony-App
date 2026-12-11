@@ -138,7 +138,7 @@ async function run() {
 			assert.equal(await page.locator('tr[aria-current="true"]').count(), 0);
 			mode = "auth";
 			await open();
-			await page.getByRole("heading", { name: require("../../../messages/en.json").Rank.guest.title, exact: true }).waitFor();
+			await page.getByRole("heading", { name: width <= 639 ? "What’s your rank?" : "Sign in to see the leaderboard!", exact: true }).waitFor();
 			mode = "empty";
 			await page.context().clearCookies();
 			language = "vi";
@@ -153,14 +153,24 @@ async function run() {
 				const messages = require(`../../../messages/${locale}.json`).Rank;
 				const requestCount = requests.length;
 				await page.goto(`${process.env.RANK_TEST_URL || "http://localhost:3000"}/${locale}/rank`);
-				const hero = page.getByRole("region", { name: messages.guest.title });
+				const phone = width <= 639;
+				const hero = page.getByRole("region", { name: phone ? messages.guest.shortTitle : messages.guest.title });
 				await hero.waitFor();
+				assert.equal(await hero.getByRole("listitem").count(), phone ? 0 : 3);
 				const login = hero.getByRole("link", { name: messages.guest.login, exact: true });
 				const signup = hero.getByRole("link", { name: messages.guest.signup, exact: true });
 				assert.match(await login.getAttribute("href"), /\/login$/);
 				assert.match(await signup.getAttribute("href"), /\/signup$/);
-				assert.equal(await page.locator("main table").count(), 0, "Guests see no leaderboard");
-				assert.doesNotMatch(await page.locator("main").innerText(), /Current Learner|Learner \d|27,500|never-show/);
+				if (phone) {
+					assert.equal(await page.getByRole("table").count(), 0, "Phones hide the preview");
+				} else {
+					const preview = page.getByRole("region", { name: messages.leaderboard, exact: true });
+					assert.equal(await preview.locator("tbody tr").count(), 3);
+					assert.equal(await preview.getByRole("columnheader").count(), 5);
+					await preview.getByText(messages.guest.previewMessage, { exact: true }).waitFor();
+					assert.doesNotMatch(await page.locator("main").innerText(), /Current Learner|Learner \d|27,500|never-show/);
+					assert.equal(await preview.locator("button, a").count(), 0, "Preview contains no real profiles");
+				}
 				await hero.locator("img").evaluate(image => image.decode());
 				const artwork = await hero.locator("img").evaluate(image => {
 					const bounds = image.getBoundingClientRect();
@@ -181,7 +191,7 @@ async function run() {
 				assert.equal(await page.getByRole("button", { name: messages.week, exact: true }).count(), 0, "Guest preview has no active ranking filters");
 			}
 			assert.deepEqual(errors, []);
-			console.log(`PASS ${width}px: signed-in all-time rankings/profile, private guest hero, VI/EN, four themes, uncropped artwork, no guest ranking requests or overflow`);
+			console.log(`PASS ${width}px: signed-in all-time rankings/profile, guest hero and private preview, VI/EN, four themes, uncropped artwork, no guest ranking requests or overflow`);
 			await page.close();
 		}
 	} finally {

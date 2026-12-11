@@ -294,10 +294,17 @@ export default function WordlistPage() {
 	return (
 		<main className={styles.page}>
 			<div className={styles.container}>
-				<header className={styles.heroHeader}>
+				<header className={styles.heroHeader} data-guest={!user && !loading ? "true" : undefined} data-linked={user && totalWords > 0 ? "true" : undefined}>
 					<div className={styles.heroCopy}>
-						<h1>{t("title")}</h1>
-						<p>{t("subtitle")}</p>
+						{user && totalWords > 0 ? (
+							<h1>
+								<button type="button" className={`${styles.titleWide} ${styles.totalNode}`} title={t("viewAllWords", { count: totalWords })} aria-pressed={activeFilter === "all"} onClick={() => setFilter("all")}>
+									{t.rich("wordCount", { count: totalWords, num: chunks => <strong>{chunks}</strong> })}
+								</button>
+								<span className={styles.titlePhone}>{t("title")}</span>
+							</h1>
+						) : <h1>{t("title")}</h1>}
+						{!totalWords && <p>{t("subtitle")}</p>}
 					</div>
 					{totalWords > 0 && (
 						<button type="button" className={styles.headerAdd} aria-label={t("addWord")} disabled={!user || loading || Boolean(error)} onClick={() => setEditor({ word: null })}>
@@ -307,7 +314,6 @@ export default function WordlistPage() {
 					{(user || loading) && (
 						<div className={styles.stats}>
 							{[
-								["total", counts.all, BookOpen, "all"],
 								["learning", counts.learning, GraduationCap, "learning"],
 								["mastered", counts.mastered, CheckCircle2, "mastered"],
 								["dueToday", counts.review, CalendarDays, "review"],

@@ -127,7 +127,6 @@ async function run() {
 				await page.getByRole("rowheader", { name: /nature/ }).waitFor();
 				if (theme === "dark" || theme === "black") {
 					for (const [tone, color, background] of [
-						["total", "rgb(66, 245, 224)", "rgba(45, 212, 191, 0.14)"],
 						["learning", "rgb(196, 181, 253)", "rgba(167, 139, 250, 0.16)"],
 						["dueToday", "rgb(252, 211, 77)", "rgba(251, 191, 36, 0.16)"],
 					]) {
