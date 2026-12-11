@@ -265,7 +265,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		<div>
 			<div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
 				{/* Scene */}
-				<div className="relative aspect-[4/3] overflow-hidden">
+				<div className="relative aspect-[4/3] overflow-hidden max-sm:aspect-[16/10]">
 					{hasScene && (
 						<A2MediaImage
 							src={task.scene}
@@ -284,7 +284,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 							className={`absolute bottom-0 left-1/2 z-10 h-[94%] w-[70%] -translate-x-1/2 transition-all duration-500 ease-out ${
 								showCharacter
 									? "translate-y-0 opacity-100"
-									: "translate-y-8 opacity-0"
+									: "translate-y-8 opacity-0 max-sm:translate-y-0 max-sm:opacity-100"
 							}`}
 						>
 							{/* Original character */}
