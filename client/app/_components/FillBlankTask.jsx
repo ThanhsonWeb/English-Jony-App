@@ -10,7 +10,7 @@ import { isUsefulBlankFeedback } from "../_utils/fillBlankFeedback.mjs";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "../_contexts/AuthContext";
 import { DialogueProgressLink } from "./DialogueProgressSave";
-import { CircleX } from "lucide-react";
+import { CircleX, Volume2 } from "lucide-react";
 
 function getExpectedAnswers(task) {
 	return Array.isArray(task.answers) ? task.answers : [task.answer];
@@ -187,9 +187,12 @@ function FillBlankTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
-						<p className="mt-2 text-slate-400">
-							{task.instruction || t("fillBlankFallback")}
-						</p>
+						<div className="mt-2 flex items-center justify-between gap-3">
+							<p className="text-slate-400">{task.instruction || t("fillBlankFallback")}</p>
+							<button type="button" onClick={() => audioSceneRef.current?.replay()} aria-label={t("replayShortcut")} title={t("replayShortcut")} className="flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-700 text-slate-300 transition hover:bg-white/10 hover:text-white active:scale-95">
+								<Volume2 size={20} aria-hidden="true" />
+							</button>
+						</div>
 						{review && <p role="status" className="mt-3 font-semibold text-emerald-400">{t("completedCorrectAnswers")}</p>}
 
 						<div className="mt-4 min-w-0 rounded-2xl border-2 border-slate-600 bg-slate-900/60 p-4 sm:mt-6 sm:p-6">
@@ -223,7 +226,7 @@ function FillBlankTask({
 														borderBottomColor: getInputBorderColor(index),
 																		transition: review ? "none" : undefined,
 													}}
-														className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-1 py-0.5 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+														className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-1 py-2 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
 												/>
 											)}
 										</Fragment>
@@ -251,7 +254,7 @@ function FillBlankTask({
 												borderBottomColor: getInputBorderColor(0),
 															transition: review ? "none" : undefined,
 											}}
-										className={`mx-1 max-w-full border-0 border-b-2 bg-transparent px-1 py-0.5 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+										className={`mx-1 max-w-full border-0 border-b-2 bg-transparent px-1 py-2 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
 										/>{" "}
 										{task.sentenceAfter || ""}
 									</>
