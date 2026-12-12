@@ -98,6 +98,11 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		}
 	}
 	function chooseSuggestion(value) {
+		// Same word as typed: nothing changes, so the lookup effect would never re-run and the spinner would hang.
+		if (value === fields.english) {
+			closeSuggestions();
+			return;
+		}
 		changeField({ target: { name: "english", value } });
 		closeSuggestions();
 	}
