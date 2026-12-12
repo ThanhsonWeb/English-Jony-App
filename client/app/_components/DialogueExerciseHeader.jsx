@@ -40,7 +40,7 @@ export default function DialogueExerciseHeader({
 				<button
 					type="button"
 					onClick={() => setIsExitOpen(true)}
-					className="-ml-2 inline-flex min-h-10 items-center gap-2 rounded-lg px-2 text-sm font-semibold text-secondary transition hover:bg-surface-muted hover:text-main"
+					className="-ml-2 inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 text-sm font-semibold text-secondary transition hover:bg-surface-muted hover:text-main"
 				>
 					<ArrowLeft size={18} />
 					{t("exit")}
@@ -72,7 +72,7 @@ export default function DialogueExerciseHeader({
 					>
 						<Image src="/practice-leave-boy-cat-2.png" alt="" width={1507} height={1044} className="relative z-10 mx-auto -mb-8 h-[clamp(7rem,23dvh,12rem)] w-auto object-contain sm:-mb-10" />
 						<div className="relative rounded-3xl border border-app bg-surface px-6 pb-7 pt-12 shadow-xl sm:px-10 sm:pb-9 sm:pt-14">
-						<button type="button" onClick={() => setIsExitOpen(false)} aria-label={t("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
+						<button type="button" onClick={() => setIsExitOpen(false)} aria-label={t("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
 						<h2 id="exit-dialogue-title" className="sr-only">
 							{t("leaveLesson")}
 						</h2>
@@ -88,7 +88,7 @@ export default function DialogueExerciseHeader({
 								ref={continueButtonRef}
 								type="button"
 								onClick={() => setIsExitOpen(false)}
-								className="min-h-12 rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
+								className="min-h-12 cursor-pointer rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
 							>
 								{t("keepLearning")}
 							</button>
@@ -96,7 +96,7 @@ export default function DialogueExerciseHeader({
 								type="button"
 								onClick={() => router.push(`/dialogue/${lessonId}`)}
 								disabled={progress && !progress.canLeave}
-								className="min-h-12 rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text disabled:opacity-50"
+								className="min-h-12 cursor-pointer rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text disabled:cursor-not-allowed disabled:opacity-50"
 							>
 								{t("exit")}
 							</button>
