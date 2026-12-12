@@ -189,7 +189,7 @@ function FillBlankTask({
 						/>
 						<div className="mt-2 flex items-center justify-between gap-3">
 							<p className="text-slate-400">{task.instruction || t("fillBlankFallback")}</p>
-							<button type="button" onClick={() => audioSceneRef.current?.replay()} aria-label={t("replayShortcut")} title={t("replayShortcut")} className="flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-700 text-slate-300 transition hover:bg-white/10 hover:text-white active:scale-95">
+							<button type="button" onClick={() => audioSceneRef.current?.replay()} aria-label={t("replayShortcut")} title={t("replayShortcut")} className="flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-700 max-sm:hidden text-slate-300 transition hover:bg-white/10 hover:text-white active:scale-95">
 								<Volume2 size={20} aria-hidden="true" />
 							</button>
 						</div>

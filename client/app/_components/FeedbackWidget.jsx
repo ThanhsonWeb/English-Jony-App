@@ -93,7 +93,7 @@ export default function FeedbackWidget() {
 
 	return (
 		<>
-			<div className={keepsMobileContentClear ? "relative z-[90] flex justify-end px-4 pb-4 md:contents" : "contents"}>
+			<div className={keepsMobileContentClear ? "relative z-[90] flex justify-end px-4 pb-4 max-md:hidden md:contents" : "contents"}>
 				<button
 					type="button"
 					onClick={() => {
@@ -101,7 +101,7 @@ export default function FeedbackWidget() {
 						setError("");
 						setOpen(true);
 					}}
-					className={`${keepsMobileContentClear ? "relative md:fixed md:bottom-6 md:right-6" : "fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] sm:bottom-6 sm:right-6"} group z-[90] inline-flex h-10 min-w-10 cursor-pointer items-center justify-center whitespace-nowrap rounded-full bg-primary px-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-primary-hover dark:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 focus-visible:ring-offset-page`}
+					className={`${keepsMobileContentClear ? "relative md:fixed md:bottom-6 md:right-6" : "fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] max-sm:hidden sm:bottom-6 sm:right-6"} group z-[90] inline-flex h-10 min-w-10 cursor-pointer items-center justify-center whitespace-nowrap rounded-full bg-primary px-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-primary-hover dark:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 focus-visible:ring-offset-2 focus-visible:ring-offset-page`}
 					aria-label={t("button")}
 					aria-haspopup="dialog"
 					aria-expanded={open}

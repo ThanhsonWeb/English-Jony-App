@@ -131,19 +131,19 @@ export function DialogueTaskNavigation({
 
 	return (
 		<nav
-			className={compact ? "grid w-full grid-cols-[2rem_1fr_2rem] items-center gap-1" : "mb-4 grid w-full grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3"}
+			className={compact ? "grid w-full grid-cols-[2rem_1fr_2rem] items-center gap-1" : "mb-4 grid w-full grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3 max-sm:mb-1 max-sm:grid-cols-[2rem_1fr_2rem]"}
 			aria-label={t("exerciseNavigation")}
 		>
 			{previousTask ? (
 				<DialogueProgressLink requireSave={false}
 					href={taskHref(previousTask.id)}
 					aria-label={t("previousExercise")}
-					className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
+					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
 				>
 					<ChevronLeft size={20} />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronLeft size={20} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronLeft size={20} /></span>
 			)}
 
 			<span className={`${compact ? "text-xs sm:text-sm" : "text-base"} whitespace-nowrap text-center font-semibold text-main`}>
@@ -156,12 +156,12 @@ export function DialogueTaskNavigation({
 					onPointerEnter={() => void preloadTaskImages(nextTask)}
 					onFocus={() => void preloadTaskImages(nextTask)}
 					aria-label={t("nextExercise")}
-					className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
+					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
 				>
 					<ChevronRight size={20} />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronRight size={20} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronRight size={20} /></span>
 			)}
 		</nav>
 	);

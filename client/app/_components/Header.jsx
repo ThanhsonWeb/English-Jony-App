@@ -83,7 +83,8 @@ function Header() {
 				</div>
 
 				<div className="col-start-2 row-start-1 flex shrink-0 items-center justify-end gap-1 sm:gap-2 xl:gap-3 lg:col-start-3">
-					<LanguageSwitcher />
+					{/* Signed-in learners change language in Profile; the phone header stays roomy. Guests keep it. */}
+					<div className={loading || user ? "max-sm:hidden" : "contents"}><LanguageSwitcher /></div>
 					<ThemeSelector borderless />
 					{loading ? (
 						// Show a blur blank space
