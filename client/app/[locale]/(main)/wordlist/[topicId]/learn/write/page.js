@@ -333,16 +333,16 @@ export default function WriteReviewPage() {
 		>
 
 			<form onSubmit={handleSubmit} className={lastFeedback ? "pb-52 sm:pb-44" : ""} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
-				<div className="relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 sm:p-10">
+				<div className="relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 max-sm:p-4 sm:p-10">
 						<div className="relative">
 							<p className="text-sm font-semibold text-brand-text">
 								{t("writing.vietnameseMeaning")}
 							</p>
-							<h2 className="mt-4 max-w-2xl break-words text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
+							<h2 className="mt-4 max-w-2xl break-words text-4xl font-bold leading-tight tracking-tight max-sm:mt-2 max-sm:text-3xl sm:text-6xl">
 								{currentWord.vietnamese}
 							</h2>
 
-							<div className="mt-9 flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+							<div className="mt-9 flex flex-col items-start gap-1 max-sm:mt-4 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
 								<label htmlFor="write-answer" className="text-sm font-medium text-slate-400">{t("writing.answerLabel")}</label>
 								{!showingResult && <div className="flex max-w-full flex-wrap items-center gap-x-3 sm:shrink-0">
 									<button type="button" onClick={() => playPronunciation(currentWord)} className="inline-flex min-h-11 items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-slate-300 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text sm:min-h-0"><Volume2 size={16} aria-hidden="true" />{t("writing.listenHint")}</button>
@@ -361,7 +361,7 @@ export default function WriteReviewPage() {
 								autoCapitalize="none"
 								autoCorrect="off"
 								placeholder={t("writing.placeholder")}
-								className={`mt-2 w-full rounded-2xl border bg-input px-5 py-4 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${lastFeedback?.type === "wrong" ? "border-red-500/60" : lastFeedback?.type === "correct" ? "border-emerald-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
+								className={`mt-2 w-full rounded-2xl border bg-input px-5 py-4 max-sm:py-3 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${lastFeedback?.type === "wrong" ? "border-red-500/60" : lastFeedback?.type === "correct" ? "border-emerald-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
 							/>
 							{lastFeedback?.type === "wrong" && <p className="mt-3 text-lg font-semibold text-emerald-300" aria-hidden="true">✓ {t("quiz.correctAnswer", { answer: currentWord.english })}</p>}
 							{showHint && !waitingForContinue && <p className="mt-2 text-sm tracking-wider text-amber-300" aria-live="polite">{currentWord.english.replace(/[\p{L}\p{N}]+/gu, (part) => Array.from(part).map((character, index) => index === 0 ? character : "_").join(" "))}</p>}
@@ -370,7 +370,7 @@ export default function WriteReviewPage() {
 							<button
 								type="submit"
 								disabled={!answer.trim()}
-								className="mt-6 w-full rounded-xl bg-primary px-6 py-4 text-lg font-semibold text-white transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40"
+								className="mt-6 w-full rounded-xl bg-primary px-6 py-4 text-lg font-semibold max-sm:mt-4 max-sm:py-3 text-white transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40"
 							>
 								{t("common.check")}
 							</button>

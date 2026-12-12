@@ -383,7 +383,7 @@ export default function QuizReviewPage() {
 		>
 
 			<form ref={formRef} onSubmit={handleSubmit} onClickCapture={event => { if (correctFeedback.pending && !event.target.closest("button")) correctFeedback.advance(); }} className={lastFeedback ? "pb-52 sm:pb-44" : ""}>
-				<div className="quiz-review-card relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-5 sm:p-8">
+				<div className="quiz-review-card relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-5 max-sm:p-4 sm:p-8">
 						<div className="relative">
 							<button type="button" onClick={playWord} aria-label={t("flashcard.playAudio", { word: currentQuestion.listening && !lastFeedback ? t("quiz.audioWord") : currentQuestion.word.english })} className={`${currentQuestion.listening && !lastFeedback ? "mx-auto mb-4 flex h-24 w-24 items-center justify-center" : "absolute right-0 top-0"} rounded-full bg-primary-soft p-3 text-brand-text transition hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-brand-text`}><Volume2 size={currentQuestion.listening && !lastFeedback ? 44 : 20} aria-hidden="true" /></button>
 							<p className="text-center text-sm font-semibold text-brand-text">
@@ -391,17 +391,17 @@ export default function QuizReviewPage() {
 							</p>
 							{audioFailed && currentQuestion.listening && <p role="status" className="mt-2 text-center text-sm text-secondary">{t("quiz.audioBlocked")}</p>}
 							{(!currentQuestion.listening || lastFeedback) && <>
-							<h2 className="mt-4 break-words text-center text-4xl font-bold tracking-tight sm:text-5xl">
+							<h2 className="mt-4 break-words text-center text-4xl font-bold tracking-tight max-sm:mt-2 max-sm:text-3xl sm:text-5xl">
 								{currentQuestion.word.english}
 							</h2>
 							{currentQuestion.word.pronunciation && (
-								<p className="mt-3 text-center font-mono text-sm text-brand-text sm:text-base">
+								<p className="mt-3 text-center font-mono text-sm text-brand-text max-sm:mt-1 sm:text-base">
 									{currentQuestion.word.pronunciation}
 								</p>
 							)}
 							</>}
 
-							<div className="mt-8 grid gap-3 sm:grid-cols-2">
+							<div className="mt-8 grid gap-3 max-sm:mt-4 max-sm:gap-2 sm:grid-cols-2">
 								{currentQuestion.choices.map((choice, index) => (
 									<ChoiceButton
 										key={normalizeText(choice)}
@@ -419,7 +419,7 @@ export default function QuizReviewPage() {
 							<button
 								type="submit"
 								disabled={!waitingForContinue && !selectedChoice}
-								className="mt-6 w-full rounded-xl bg-primary px-6 py-4 text-lg font-semibold text-white transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40"
+								className="mt-6 w-full rounded-xl bg-primary px-6 py-4 text-lg font-semibold max-sm:mt-4 max-sm:py-3 text-white transition hover:bg-primary-hover active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40"
 							>
 								{waitingForContinue ? t("common.continue") : t("common.check")}
 							</button>
@@ -482,7 +482,7 @@ function ChoiceButton({
 			type="button"
 			onClick={() => onSelect(choice)}
 			disabled={reveal}
-			className={`flex min-h-16 items-center gap-3 rounded-2xl border border-b-4 px-4 py-4 text-left font-medium transition duration-150 hover:-translate-y-0.5 active:translate-y-0.5 active:border-b disabled:cursor-default focus-visible:outline-2 focus-visible:outline-brand-text ${stateClass}`}
+			className={`flex min-h-16 items-center gap-3 rounded-2xl border border-b-4 px-4 py-4 max-sm:min-h-12 max-sm:py-2.5 text-left font-medium transition duration-150 hover:-translate-y-0.5 active:translate-y-0.5 active:border-b disabled:cursor-default focus-visible:outline-2 focus-visible:outline-brand-text ${stateClass}`}
 		>
 			<span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-current/20 bg-black/10 text-xs font-bold opacity-80">
 				{index + 1}

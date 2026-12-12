@@ -49,9 +49,9 @@ export function ReviewShell({
 	}, [confirming]);
 
 	return (
-		<main className="min-h-[calc(100vh-80px)] bg-page px-4 py-6 text-main sm:px-6 sm:py-9">
+		<main className="min-h-[calc(100vh-80px)] bg-page px-4 py-6 text-main max-sm:py-3 sm:px-6 sm:py-9">
 			<div className="mx-auto w-full max-w-4xl">
-				<header className="mb-7">
+				<header className="mb-7 max-sm:mb-3">
 					<div className="flex items-center gap-3 sm:gap-4">
 						<button
 							type="button"
@@ -86,7 +86,7 @@ export function ReviewShell({
 						</div>
 					</div>
 
-					<p className="mt-3 text-sm text-secondary sm:hidden">{description}</p>
+					<p className="sr-only">{description}</p>
 
 					<div className="mt-4 flex items-center gap-3">
 						<div className="h-3.5 flex-1 overflow-hidden rounded-full bg-surface-muted">
