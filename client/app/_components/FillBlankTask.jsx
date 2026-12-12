@@ -156,6 +156,18 @@ function FillBlankTask({
 		actionRef.current?.click();
 	}
 
+	// Keep phone keyboards from correcting, capitalising or suggesting the answer, and label the Enter key.
+	function getTypingProps(index) {
+		return {
+			type: "text",
+			autoComplete: "off",
+			autoCorrect: "off",
+			autoCapitalize: "off",
+			spellCheck: false,
+			enterKeyHint: index < expectedAnswers.length - 1 ? "next" : "done",
+		};
+	}
+
 	return (
 		<div className="px-4 py-3 text-white sm:px-8">
 			<div className="mx-auto max-w-7xl">
@@ -188,6 +200,7 @@ function FillBlankTask({
 											{part}
 											{index < expectedAnswers.length && (
 												<input
+													{...getTypingProps(index)}
 													ref={(input) => {
 														inputRefs.current[index] = input;
 													}}
@@ -219,6 +232,7 @@ function FillBlankTask({
 									<>
 										{task.sentenceBefore || ""}{" "}
 										<input
+											{...getTypingProps(0)}
 											ref={(input) => {
 												inputRefs.current[0] = input;
 											}}
