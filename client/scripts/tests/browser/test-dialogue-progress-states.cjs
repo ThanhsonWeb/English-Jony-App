@@ -67,6 +67,17 @@ async function assertNoUnconfirmedZero(f) {
 	}
 }
 
+// The catalogue shows no badge for unstarted courses; the lesson page still labels them.
+async function waitForConfirmedEmpty(f) {
+	if (f.path === "/dialogue") {
+		await f.page.getByRole("status").filter({ hasText: f.messages.progressLoading }).waitFor({ state: "detached" });
+		await f.page.getByRole("alert").filter({ hasText: f.messages.progressUnavailable }).waitFor({ state: "detached" });
+		assert.equal(await f.page.getByText(f.messages.notStarted, { exact: true }).count(), 0, "Catalogue hides the Not started badge");
+		return;
+	}
+	await f.page.getByText(f.messages.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+}
+
 async function waitForAttached(locator) {
 	await locator.first().waitFor({ state: "attached" });
 }
@@ -96,7 +107,7 @@ async function loading(browser, routeType, locale, width) {
 		await assertNoUnconfirmedZero(f);
 		await assertPracticeLinksRemain(f);
 		f.release();
-		await f.page.getByText(f.messages.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+		await waitForConfirmedEmpty(f);
 		assert.deepEqual(f.pageErrors, []);
 		console.log(`PASS ${routeType} ${locale} ${width}px: loading hides zero progress; confirmed empty shows Not started`);
 	} finally { await f.close(); }
@@ -111,7 +122,7 @@ async function failedThenRetry(browser, routeType, locale, width) {
 		await assertPracticeLinksRemain(f);
 		f.setSuccessful();
 		await f.page.getByRole("button", { name: f.messages.retryProgressLoad, exact: true }).click();
-		await f.page.getByText(f.messages.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+		await waitForConfirmedEmpty(f);
 		assert.deepEqual(f.pageErrors, []);
 		console.log(`PASS ${routeType} ${locale} ${width}px: API failure hides zero progress; retry restores confirmed empty state`);
 	} finally { await f.close(); }
@@ -121,7 +132,7 @@ async function confirmedZero(browser, routeType, locale, width) {
 	const f = await fixture(browser, { routeType, locale, width, state: "zero" });
 	try {
 		await f.open();
-		await f.page.getByText(f.messages.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+		await waitForConfirmedEmpty(f);
 		assert.equal(await f.page.getByRole("status").filter({ hasText: f.messages.progressLoading }).count(), 0, "Loading message clears after successful response");
 		if (f.path !== "/dialogue") {
 			await f.page.getByText(/^0\/\d+/).waitFor();

@@ -177,6 +177,18 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		return () => window.removeEventListener("keydown", focusSearch);
 	}, []);
 
+	// The filter row sticks right under the site header, whose height varies.
+	const [headerHeight, setHeaderHeight] = useState(64);
+	useEffect(() => {
+		const header = document.querySelector("header");
+		if (!header) return;
+		const update = () => setHeaderHeight(header.offsetHeight);
+		const observer = new ResizeObserver(update);
+		observer.observe(header);
+		update();
+		return () => observer.disconnect();
+	}, []);
+
 	useEffect(() => {
 		if (!levelMenuOpen) return;
 		const closeOnOutsideClick = event => {
@@ -205,7 +217,6 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		};
 
 		const keepSelectedVisible = () => {
-			if (window.innerWidth >= 1280) return;
 			const selected = nav.querySelector('[aria-pressed="true"]');
 			if (!selected) return;
 			const navRect = nav.getBoundingClientRect();
@@ -443,11 +454,10 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				{/* ==================== OTHER COURSES / DISCOVERY ==================== */}
 
 				<section className="mt-6 pb-10 max-sm:mt-3">
-					<div className="grid min-w-0 items-stretch gap-5 max-sm:gap-3 xl:grid-cols-[272px_minmax(0,1fr)] xl:gap-6">
-						<div className="min-w-0 xl:border-r xl:border-app xl:pr-6">
-						<div className="min-w-0 self-start lg:sticky lg:top-20 lg:z-10 lg:h-fit lg:bg-page">
-							<h2 className="mb-3 hidden px-3 text-xs font-semibold uppercase tracking-wider text-secondary xl:block">{t("categoryHeading")}</h2>
-							<div className="flex min-w-0 items-center gap-1 xl:block">
+					<h2 className="sr-only">{t("explore")}</h2>
+					<div className="min-w-0">
+						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2">
+							<div className="flex min-w-0 flex-1 items-center gap-1">
 								{categoryScroll.left && (
 									<button
 										type="button"
@@ -458,7 +468,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 												behavior: "smooth",
 											})
 										}
-										className="hidden h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-app bg-surface text-secondary hover:bg-hover hover:text-main focus-visible:outline-2 focus-visible:outline-primary md:flex xl:hidden"
+										className="hidden h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-app bg-surface text-secondary hover:bg-hover hover:text-main focus-visible:outline-2 focus-visible:outline-primary md:flex"
 									>
 										<ChevronLeft className="h-5 w-5" />
 									</button>
@@ -466,7 +476,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								<nav
 									ref={categoryNavRef}
 									aria-label={t("categoryNavLabel")}
-									className="flex min-w-0 flex-1 flex-nowrap gap-1 overflow-x-auto overflow-y-hidden overscroll-x-contain pb-2 touch-pan-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden xl:flex-col xl:overflow-visible xl:pb-0"
+									className="flex min-w-0 flex-1 flex-nowrap gap-2 overflow-x-auto overflow-y-hidden overscroll-x-contain py-1 touch-pan-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
 								>
 									{dialogueCategories.map((category) => {
 										const isActive = selectedCategory === category;
@@ -483,22 +493,20 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 												type="button"
 												aria-pressed={isActive}
 												onClick={() => setSelectedCategory(category)}
-												className={`relative flex min-h-10 shrink-0 items-center gap-3 rounded-xl border px-3 py-2 text-left text-sm font-medium transition-all duration-200 xl:w-full ${
+												className={`relative flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all duration-200 ${
 													isActive
-																				? "border-teal-500/35 bg-teal-500/15 text-brand-text"
-																: "border-transparent text-secondary hover:bg-hover hover:text-main"
+														? "border-teal-500/35 bg-teal-500/15 text-brand-text"
+														: "border-app bg-surface text-secondary hover:bg-hover hover:text-main"
 												}`}
 											>
 												<Icon
-													className={`h-5 w-5 shrink-0 ${isActive ? "text-primary" : ""}`}
+													className={`h-4 w-4 shrink-0 ${isActive ? "text-primary" : ""}`}
 													strokeWidth={1.8}
 												/>
 												<span className="whitespace-nowrap">
 													{t(`categories.${category}`)}
 												</span>
-												<span
-															className={`ml-auto hidden min-w-8 rounded-full px-2 py-1 text-center text-xs xl:inline-block ${isActive ? "bg-teal-500/20 text-brand-text" : "bg-surface-muted text-secondary"}`}
-												>
+												<span className={`hidden text-xs tabular-nums sm:inline ${isActive ? "text-brand-text" : "text-muted"}`}>
 													{count}
 												</span>
 											</button>
@@ -515,31 +523,23 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 												behavior: "smooth",
 											})
 										}
-										className="hidden h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-app bg-surface text-secondary hover:bg-hover hover:text-main focus-visible:outline-2 focus-visible:outline-primary md:flex xl:hidden"
+										className="hidden h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-app bg-surface text-secondary hover:bg-hover hover:text-main focus-visible:outline-2 focus-visible:outline-primary md:flex"
 									>
 										<ChevronRight className="h-5 w-5" />
 									</button>
 								)}
 							</div>
-						</div>
+							<div className="max-sm:hidden">{renderLevelFilter()}</div>
 						</div>
 						<div className="min-w-0">
-							<div className="mb-4 flex flex-wrap items-center justify-between gap-3 max-sm:hidden">
-								<h2 className="pb-3 text-2xl font-bold text-main">
-									{t("explore")}
-								</h2>
-								<div className="flex items-center gap-4">
-									{renderLevelFilter()}
-								</div>
-							</div>
 							{visibleCourses.length > 0 ? (
 								<div className="space-y-6">
 								{sections.map(({ category, items }) => {
 									const Icon = category ? categoryIcons[category] : null;
 									return <section key={category || "results"}>
-									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="inline-flex items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
-									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-									{(category ? items.slice(0, 3) : items).map((course) => {
+									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className={`inline-flex cursor-pointer items-center gap-1 text-sm font-medium text-brand-text hover:underline ${items.length === 4 ? "xl:hidden" : ""}`}>{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
+									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+									{(category ? items.slice(0, 4) : items).map((course, index) => {
 										const primaryStats = courseStats[course.id];
 										const secondary = course.secondaryCourseId ? lessonData[course.secondaryCourseId] : null;
 										const secondaryStats = secondary && courseStats[secondary.id];
@@ -551,18 +551,17 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 												? t("completed")
 												: stats.isStarted
 													? t("learning")
-													: t("notStarted");
+													: null;
 										const statusClassName = stats.isCompleted
 											? "border-sky-400/40 bg-sky-950/85 text-sky-300"
-											: stats.isStarted
-																			? "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300"
-																			: "course-status-not-started border-white/15 bg-slate-950/80 text-slate-300";
+											: "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300";
+										const exerciseCount = primaryStats.totalTaskCount + (secondaryStats?.totalTaskCount || 0);
 
 										return (
 											<Link
 												key={course.id}
 												href={`/dialogue/${targetId}`}
-															className="group flex h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none"
+															className={`group h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none ${index === 3 ? "hidden xl:flex" : "flex"}`}
 											>
 												{/* Thumbnail */}
 													<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden rounded-[14px] bg-slate-900">
@@ -571,7 +570,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 													alt={getLocalizedCourseValue(course, "title")}
 														fill
 																			className="object-cover transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
-														sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+														sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
 													/>
 
 													<div className="absolute inset-0 bg-gradient-to-t from-[#0b1424]/30 via-transparent to-transparent" />
@@ -598,8 +597,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 																				</p>
 
 															<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-slate-500">
-																	<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })}</span>
-																				<span className="inline-flex items-center gap-1 font-medium text-emerald-400">{t("exploreAction")} <ArrowRight size={14} className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" /></span>
+																	<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })} · {t("exercises", { count: exerciseCount })}</span>
+																				<ArrowRight size={14} className="shrink-0 text-emerald-400 opacity-0 transition duration-200 group-hover:translate-x-1 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
 															</div>
 
 												</div>

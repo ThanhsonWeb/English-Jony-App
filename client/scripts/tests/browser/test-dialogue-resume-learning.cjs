@@ -102,6 +102,13 @@ function courseLink(f) {
 	return f.page.locator(`a[href="${f.prefix}/dialogue/${lessonId}"]`);
 }
 
+// Unstarted catalogue cards carry no badge, so wait for loading to finish instead.
+async function waitForConfirmedEmpty(f) {
+	await courseLink(f).waitFor();
+	await f.page.getByRole("status").filter({ hasText: f.t.progressLoading }).waitFor({ state: "detached" });
+	assert.equal(await f.page.getByText(f.t.notStarted, { exact: true }).count(), 0, "Catalogue hides the Not started badge");
+}
+
 async function assertNoContinue(f) {
 	assert.equal(await continueLink(f).count(), 0, "No Continue action is shown without confirmed in-progress data");
 }
@@ -147,7 +154,7 @@ async function confirmedZeroKeepsStartBehavior(browser, locale, width) {
 	const f = await fixture(browser, { locale, width });
 	try {
 		await f.open();
-		await f.page.getByText(f.t.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+		await waitForConfirmedEmpty(f);
 		await assertNoContinue(f);
 		await assertCourseOverviewRemains(f, "Zero progress retains the existing course start route");
 		assert.deepEqual(f.pageErrors, []);
@@ -201,7 +208,7 @@ async function guestKeepsCourseNavigation(browser, locale, width) {
 	const f = await fixture(browser, { locale, width, signedIn: false });
 	try {
 		await f.open();
-		await f.page.getByText(f.t.notStarted, { exact: true }).first().waitFor({ state: "attached" });
+		await waitForConfirmedEmpty(f);
 		await assertNoContinue(f);
 		assert.equal(f.progressRequests, 0, "Guest navigation does not fetch saved account progress");
 		await assertCourseOverviewRemains(f, "Guest start still opens the lesson overview");
