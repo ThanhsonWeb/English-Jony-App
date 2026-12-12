@@ -4,7 +4,7 @@ function GoogleSignInButton({ onClick, disabled = false, text }) {
 			type="button"
 			onClick={onClick}
 			disabled={disabled}
-			className="flex w-full items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
+			className="flex w-full cursor-pointer items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-60"
 		>
 			<svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 shrink-0">
 				<path

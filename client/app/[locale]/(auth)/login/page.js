@@ -268,7 +268,7 @@ function LoginPage() {
 					<button
 						type="submit"
 						disabled={loading}
-						className="mt-6 rounded-xl bg-blue-600 px-4 py-3.5 text-base font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+						className="mt-6 cursor-pointer rounded-xl bg-blue-600 px-4 py-3.5 text-base font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
 					>
 						{t(loading ? "loggingIn" : "login")}
 					</button>
