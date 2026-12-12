@@ -88,9 +88,13 @@ const dialogueCategories = [
 	"other",
 ];
 
-function matchesCategory(course, category) {
+const topicCategories = ["travel", "food", "anime", "story"];
+// A topic with fewer courses than this folds into "other" instead of getting its own chip.
+const MIN_CATEGORY_COURSES = 2;
+
+function matchesCategory(course, category, sparseCategories) {
 	return category === "other"
-		? !["travel", "food", "anime", "story"].some(value => matchesCourseCategory(course, value))
+		? !topicCategories.filter(value => !sparseCategories.has(value)).some(value => matchesCourseCategory(course, value))
 		: matchesCourseCategory(course, category);
 }
 
@@ -102,6 +106,18 @@ const categoryIcons = {
 	story: BookOpen,
 	other: FolderOpen,
 };
+
+const levelRank = { beginner: 1, a1: 1, a2: 2, intermediate: 3, b1: 3, b2: 4, advanced: 5, c1: 5, c2: 6 };
+
+// Easiest level a course covers, so beginners see A1 material first.
+function getCourseRank(course) {
+	const levels = course.catalogueSearchLevels || [course.level?.toLowerCase()];
+	return Math.min(...levels.map(level => levelRank[level] ?? 99));
+}
+
+function sortByLevel(items) {
+	return [...items].sort((a, b) => getCourseRank(a) - getCourseRank(b));
+}
 
 function getCefrLevelLabel(level) {
 	const normalizedLevel = level?.toLowerCase();
@@ -129,6 +145,9 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 			.filter((course) => !secondaryIds.has(course.id))
 			.map((course) => pairByPrimary.has(course.id) ? { ...course, catalogueLevelLabel: "A1–A2", catalogueSearchLevels: ["a1", "a2"], secondaryCourseId: pairByPrimary.get(course.id) } : course);
 	}, [allCourses]);
+	const sparseCategories = useMemo(() => new Set(topicCategories.filter(category =>
+		courses.filter(course => matchesCourseCategory(course, category)).length < MIN_CATEGORY_COURSES)), [courses]);
+	const shownCategories = dialogueCategories.filter(category => !sparseCategories.has(category));
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const {
@@ -145,7 +164,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const [search, setSearch] = useState("");
 	const [selectedLevel, setSelectedLevel] = useState("all");
 	const [levelMenuOpen, setLevelMenuOpen] = useState(false);
-	const [selectedCategory, setSelectedCategory] = useState(initialCategory);
+	const [selectedCategory, setSelectedCategory] = useState(sparseCategories.has(initialCategory) ? "other" : initialCategory);
 	const startIntentHandled = useRef(false);
 	const categoryNavRef = useRef(null);
 	const searchRef = useRef(null);
@@ -320,7 +339,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		);
 	};
 	const courseMatchesCategory = (course) =>
-		matchesCategory(course, selectedCategory);
+		matchesCategory(course, selectedCategory, sparseCategories);
 	const courseMatchesFilters = (course) =>
 		courseMatchesSearch(course) && courseMatchesLevel(course);
 	const visibleCourses = courses.filter(
@@ -328,8 +347,13 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	);
 	const groupedView = selectedCategory === "all" && !normalizedSearch;
 	const sections = groupedView
-		? dialogueCategories.filter(category => category !== "all").map(category => ({ category, items: visibleCourses.filter(course => matchesCategory(course, category)) })).filter(section => section.items.length).sort((a, b) => b.items.length - a.items.length)
-		: [{ category: null, items: visibleCourses }];
+		? shownCategories
+			.filter(category => category !== "all")
+			.map(category => ({ category, items: sortByLevel(visibleCourses.filter(course => matchesCategory(course, category, sparseCategories))) }))
+			.filter(section => section.items.length)
+			// Sections open with their easiest course; ties keep the bigger section first.
+			.sort((a, b) => getCourseRank(a.items[0]) - getCourseRank(b.items[0]) || b.items.length - a.items.length)
+		: [{ category: null, items: sortByLevel(visibleCourses) }];
 
 	useEffect(() => {
 		if (startIntentHandled.current || !isStartIntent) return;
@@ -399,6 +423,24 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		</div>
 	);
 
+	const renderSearch = () => (
+		<div className="flex gap-2">
+			<label className="relative block min-w-0 flex-1">
+				<span className="sr-only">{t("searchLabel")}</span>
+				<Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-secondary" />
+				<input
+					ref={searchRef}
+					type="search"
+					value={search}
+					onChange={(event) => setSearch(event.target.value)}
+					placeholder={t(isPhone ? "searchPlaceholderShort" : "searchPlaceholder")}
+					className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-4 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
+				/>
+			</label>
+			<div className="sm:hidden">{renderLevelFilter(true)}</div>
+		</div>
+	);
+
 	return (
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
@@ -418,22 +460,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 							<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
 								{t("subtitle")}
 							</p>
-						<div className="mt-4 flex gap-2 max-sm:mt-3">
-						<label className="relative block min-w-0 flex-1">
-							<span className="sr-only">{t("searchLabel")}</span>
-							<Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-secondary" />
-							<input
-								ref={searchRef}
-								type="search"
-								value={search}
-								onChange={(event) => setSearch(event.target.value)}
-								placeholder={t(isPhone ? "searchPlaceholderShort" : "searchPlaceholder")}
-								className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-14 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
-							/>
-							<kbd aria-hidden="true" className="pointer-events-none absolute right-8 top-1/2 hidden -translate-y-1/2 rounded border border-app bg-surface-muted px-1.5 py-0.5 text-xs text-secondary sm:flex">/</kbd>
-						</label>
-						<div className="sm:hidden">{renderLevelFilter(true)}</div>
-						</div>
+							<div className="mt-4 max-sm:mt-3">{renderSearch()}</div>
 						</div>
 					</div>
 				</section>
@@ -478,14 +505,14 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									aria-label={t("categoryNavLabel")}
 									className="flex min-w-0 flex-1 flex-nowrap gap-2 overflow-x-auto overflow-y-hidden overscroll-x-contain py-1 touch-pan-x [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
 								>
-									{dialogueCategories.map((category) => {
+									{shownCategories.map((category) => {
 										const isActive = selectedCategory === category;
 										const Icon = categoryIcons[category];
 										const count =
 											category === "all"
 												? courses.length
 												: courses.filter((course) =>
-																matchesCategory(course, category),
+																matchesCategory(course, category, sparseCategories),
 													).length;
 										return (
 											<button
@@ -592,7 +619,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 										{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
 														</span>
 													</div>
-																				<p className="mb-3 line-clamp-1 text-sm leading-5 text-slate-400">
+																				<p className="mb-3 line-clamp-2 min-h-10 text-sm leading-5 text-slate-400">
 																					{getLocalizedCourseValue(course, "description")}
 																				</p>
 
