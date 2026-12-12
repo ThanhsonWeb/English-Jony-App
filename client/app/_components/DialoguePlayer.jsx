@@ -116,6 +116,17 @@ export default function DialoguePlayer({
 			task.dialogue.map((line) => line.scene || task.scene).filter(Boolean),
 		).size > 1;
 
+	// Keep the old background under the new one while it fades in, so a scene change never shows an empty frame.
+	const [sceneLayers, setSceneLayers] = useState({ current: activeScene, previous: null });
+	if (sceneLayers.current !== activeScene) {
+		setSceneLayers({ current: activeScene, previous: sceneLayers.current });
+	}
+	useEffect(() => {
+		if (!sceneLayers.previous) return;
+		const timer = setTimeout(() => setSceneLayers((layers) => ({ ...layers, previous: null })), 700);
+		return () => clearTimeout(timer);
+	}, [sceneLayers]);
+
 	useEffect(() => {
 		if (!activeScene || !hasStarted) return;
 
@@ -530,10 +541,10 @@ export default function DialoguePlayer({
 					{/* Scene */}
 					<div className="relative h-[360px] bg-cover bg-center max-sm:h-auto md:h-[460px]">
 						<div className={styles.stage}>
-						{activeScene && (
+						{[sceneLayers.previous, sceneLayers.current].filter(Boolean).map((src) => (
 							<A2MediaImage
-								key={activeScene}
-								src={activeScene}
+								key={src}
+								src={src}
 								alt=""
 								fill
 								priority
@@ -541,11 +552,11 @@ export default function DialoguePlayer({
 								sizes={SCENE_IMAGE_SIZES}
 								aria-hidden="true"
 								className="object-cover"
-								style={{
+								style={src === activeScene ? {
 									animation: "dialogue-scene-fade-in 500ms ease-out both",
-								}}
+								} : undefined}
 							/>
-						)}
+						))}
 
 						{/* Small overlay */}
 						<div className="absolute inset-0 bg-black/5" />
