@@ -10,8 +10,13 @@ async function main() {
 	// not depend on media settings, so expose no host environment or process API.
 	const context = vm.createContext({ process: Object.freeze({ env: Object.freeze({}) }) });
 	const cache = new Map();
-	async function load(filename) {
-		if (cache.has(filename)) return cache.get(filename);
+	// Cache the in-flight promise, not the module: a file imported by two lessons at once
+	// must only be handed out after it is fully linked.
+	function load(filename) {
+		if (!cache.has(filename)) cache.set(filename, loadOnce(filename));
+		return cache.get(filename);
+	}
+	async function loadOnce(filename) {
 		const source = await fs.readFile(filename, "utf8");
 		let module;
 		try {
@@ -21,7 +26,6 @@ async function main() {
 		} catch (error) {
 			throw new Error(`Could not parse dialogue data module ${filename}: ${error.message}`, { cause: error });
 		}
-		cache.set(filename, module);
 		await module.link(async (specifier, parent) => {
 			const resolved = specifier.startsWith("@/") ? path.resolve(client, specifier.slice(2)) : path.resolve(path.dirname(parent.identifier), specifier);
 			if (!resolved.startsWith(client + path.sep)) throw new Error(`Unexpected data import: ${specifier}`);
