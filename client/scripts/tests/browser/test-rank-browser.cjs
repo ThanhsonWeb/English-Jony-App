@@ -60,26 +60,26 @@ async function run() {
 			});
 			const open = () => page.goto(`${process.env.RANK_TEST_URL || "http://localhost:3000"}/en/rank`);
 			await open();
-			await page.getByRole("cell", { name: "42", exact: true }).waitFor();
+			await page.getByRole("cell", { name: "#42", exact: true }).waitFor();
 			assert.deepEqual(requests.at(-1), { period: "all", timeframe: "current", limit: "15" });
 			assert.equal(await page.locator("tbody tr").count(), 13);
-			assert.equal(await page.locator("tbody tr").first().locator("td").first().innerText(), "4");
+			assert.equal(await page.locator("tbody tr").first().locator("td").first().innerText(), "#4");
 			await page.getByRole("button", { name: "Show more" }).click();
-			await page.getByRole("cell", { name: "25", exact: true }).waitFor();
+			await page.getByRole("cell", { name: "#25", exact: true }).waitFor();
 			assert.equal(requests.at(-1).limit, "25");
 			assert.equal(await page.locator("tbody tr").count(), 23);
 			await page.getByRole("button", { name: "Show more" }).click();
-			await page.getByRole("cell", { name: "27", exact: true }).waitFor();
+			await page.getByRole("cell", { name: "#27", exact: true }).waitFor();
 			assert.equal(await page.getByRole("button", { name: "Show more" }).count(), 0);
 			assert.equal(await page.locator("article").count(), 3);
 			assert.equal(await page.locator('tr[aria-current="true"]').count(), 1);
 			assert.match(await page.locator('tr[aria-current="true"]').innerText(), /27,500 KN/);
-			assert.match(await page.locator('tr[aria-current="true"]').innerText(), /2 days/);
+			assert.match(await page.getByRole("region", { name: "Study streak & today's goal" }).innerText(), /2 days/);
 			assert.equal(await page.getByRole("list", { name: "Study days this week" }).getByRole("listitem", { name: /: Studied$/ }).count(), 2);
-			assert.equal(await page.getByRole("region", { name: "Total KN" }).getByText("27,500 KN", { exact: true }).count(), 1);
-			assert.equal(await page.getByRole("region", { name: "Level" }).getByText("Lv. 20", { exact: true }).count(), 1);
-			assert.equal(await page.getByRole("progressbar").getAttribute("value"), "100");
-			assert.equal(await page.getByText("Max level", { exact: true }).count(), 1);
+			// The side column now holds the study streak and the XP guide; level and total XP live in the leaderboard row.
+			assert.match(await page.locator('tr[aria-current="true"]').innerText(), /Lv\. 20/);
+			if (width > 639) assert.equal(await page.getByRole("region", { name: "How to earn XP" }).getByRole("listitem").count(), 3);
+			else assert.equal(await page.getByRole("region", { name: "How to earn XP" }).count(), 0, "Phones keep the XP guide behind the info button");
 			assert.equal(await page.getByRole("button", { name: "View Current Learner's profile" }).count(), 0);
 			profileMode = "slow";
 			await page.getByRole("button", { name: "View Learner 2's profile" }).first().click();
@@ -93,13 +93,15 @@ async function run() {
 			assert.match(await profileDialog.innerText(), /3 days/);
 			assert.doesNotMatch(await profileDialog.innerText(), /never-show|@example.com/);
 			assert.deepEqual(profileRequests.at(-1), { id: "user-2", period: "all" });
+			await page.waitForTimeout(500); // let the open animation finish before measuring
 			const bounds = await profileDialog.evaluate(element => {
 				const rect = element.getBoundingClientRect();
 				return { centerX: rect.left + rect.width / 2, centerY: rect.top + rect.height / 2, bottom: rect.bottom };
 			});
-			if (width < 640) assert.ok(Math.abs(bounds.bottom - 1000) < 2, "Mobile profile is a bottom sheet");
-			else assert.ok(Math.abs(bounds.centerX - width / 2) < 2 && Math.abs(bounds.centerY - 500) < 2, "Desktop profile is centered");
+// The profile is a centered dialog on phones too (16px page padding).
+			assert.ok(Math.abs(bounds.centerX - width / 2) < 2 && Math.abs(bounds.centerY - 500) < 2, "Profile dialog is centered");
 			await page.keyboard.press("Escape");
+			await page.getByRole("dialog").waitFor({ state: "detached" }); // closing is animated
 			assert.equal(await page.getByRole("dialog").count(), 0);
 			profileMode = "error";
 			await page.getByRole("row", { name: /Learner 4/ }).getByRole("button", { name: "View Learner 4's profile" }).click();
@@ -108,9 +110,11 @@ async function run() {
 			await page.getByRole("dialog").getByRole("button", { name: "Try again" }).click();
 			await page.getByRole("dialog").getByText("Current rank").waitFor();
 			await page.mouse.click(5, 5);
+			await page.getByRole("dialog").waitFor({ state: "detached" }); // closing is animated
 			assert.equal(await page.getByRole("dialog").count(), 0, "Outside click closes profile");
 			await page.getByRole("button", { name: "View Learner 3's profile" }).first().click();
 			await page.getByRole("dialog").getByRole("button", { name: "Close profile" }).click();
+			await page.getByRole("dialog").waitFor({ state: "detached" }); // closing is animated
 			assert.equal(await page.getByRole("dialog").count(), 0, "X closes profile");
 			await page.getByRole("columnheader", { name: "Total KN" }).waitFor();
 			assert.match(await page.getByRole("article", { name: "Rank 1: Learner 1" }).innerText(), /49,900 KN/);
@@ -126,7 +130,8 @@ async function run() {
 			mode = "empty";
 			await open();
 			await page.getByText("No KN earned yet.").waitFor();
-			assert.equal(await page.getByText("Unranked", { exact: true }).count(), 1);
+			assert.equal(await page.locator('tr[aria-current="true"] td').first().innerText(), "—", "Unranked learners show a dash");
+			assert.equal(await page.getByText(/Your rank: Unranked/).count(), 1, "Screen readers hear the unranked state");
 			assert.equal(await page.locator("article").count(), 0);
 			assert.match(await page.locator('tr[aria-current="true"]').innerText(), /0 KN/);
 			assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
@@ -137,9 +142,8 @@ async function run() {
 			await page.getByRole("button", { name: "Try again" }).click();
 			await page.getByRole("article", { name: "Rank 1: Current Learner" }).waitFor();
 			assert.equal(await page.locator("article").count(), 1);
-			assert.equal(await page.getByRole("region", { name: "Level" }).getByText("Lv. 5", { exact: true }).count(), 1);
-			assert.equal(await page.getByText("22 / 600 KN", { exact: true }).count(), 1);
-			assert.equal(await page.getByRole("progressbar").getAttribute("value"), String(22 / 600 * 100));
+			// Phones drop the level chip from the podium to save room.
+			assert.match(await page.getByRole("article", { name: "Rank 1: Current Learner" }).innerText(), width > 639 ? /Lv\. 5/ : /1,422 KN/);
 			assert.equal(await page.locator('tr[aria-current="true"]').count(), 0);
 			mode = "auth";
 			await open();
@@ -149,7 +153,7 @@ async function run() {
 			language = "vi";
 			await page.setExtraHTTPHeaders({ "Accept-Language": "vi" });
 			await page.goto(`${process.env.RANK_TEST_URL || "http://localhost:3000"}/rank`);
-			await page.getByText("Chưa xếp hạng", { exact: true }).waitFor();
+			await page.getByText(/Chưa xếp hạng/).waitFor({ state: "attached" });
 			assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
 			await page.screenshot({ path: path.join(os.tmpdir(), `studyjony-rank-vi-${width}.png`), fullPage: true });
 
