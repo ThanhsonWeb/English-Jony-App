@@ -1,6 +1,7 @@
 "use client";
 
 import StudyHeatmap from "@/app/_components/StudyHeatmap";
+import ProfileStats from "@/app/_components/ProfileStats";
 import LanguageSwitcher from "@/app/_components/LanguageSwitcher";
 import ThemeSelector from "@/app/_components/ThemeSelector";
 import MobileDialogOverlay from "@/app/_components/MobileDialogOverlay";
@@ -330,6 +331,7 @@ function Page() {
 			)}
 			{cropRequest && <AvatarCropper file={cropRequest.file} t={t} busy={isUploadingAvatar} onCancel={() => setCropRequest(null)} onSave={saveCroppedAvatar} />}
 
+			<ProfileStats />
 			<StudyHeatmap />
 
 			{/* Settings */}
@@ -351,7 +353,7 @@ function Page() {
 						<span className="font-medium">{t("darkMode")}</span>
 					</div>
 
-					<ThemeSelector />
+					<ThemeSelector showLabel />
 				</div>
 				</div></div>
 

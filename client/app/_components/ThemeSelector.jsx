@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Coffee, Eclipse, MonitorCog, Moon, Sun } from "lucide-react";
+import { Check, ChevronDown, Coffee, Eclipse, MonitorCog, Moon, Sun } from "lucide-react";
 import { useTheme } from "@/app/_contexts/ThemeContext";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
@@ -33,7 +33,8 @@ const themeOptions = [
 	{ value: "system", labelKey: "system", Icon: MonitorCog },
 ];
 
-export default function ThemeSelector({ borderless = false }) {
+// showLabel: a roomy button that names the current theme (used in Profile settings); the default is the compact icon for the header.
+export default function ThemeSelector({ borderless = false, showLabel = false }) {
 	const { theme, setTheme, saveFailed, saveErrorCode } = useTheme();
 	const t = useTranslations("Theme");
 	const containerRef = useRef(null);
@@ -68,13 +69,15 @@ export default function ThemeSelector({ borderless = false }) {
 			<button
 				type="button"
 				onClick={() => setIsOpen((open) => !open)}
-				aria-label={t("choose")}
+				aria-label={showLabel ? `${t("choose")}: ${currentLabel}` : t("choose")}
 				aria-expanded={isOpen}
 				aria-haspopup="menu"
 				title={currentLabel}
-				className={`flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-secondary outline-none transition hover:bg-hover hover:text-main focus-visible:ring-2 focus-visible:ring-primary/20 ${borderless ? "bg-transparent" : "border border-app bg-surface focus-visible:border-primary"}`}
+				className={showLabel ? "flex h-12 min-w-40 cursor-pointer items-center gap-2.5 rounded-xl border border-app bg-surface px-3.5 text-sm font-semibold text-main outline-none transition hover:border-primary/50 hover:bg-surface-muted focus-visible:ring-2 focus-visible:ring-primary/30" : `flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-secondary outline-none transition hover:bg-hover hover:text-main focus-visible:ring-2 focus-visible:ring-primary/20 ${borderless ? "bg-transparent" : "border border-app bg-surface focus-visible:border-primary"}`}
 			>
-				<ThemeIcon aria-hidden="true" className="h-[18px] w-[18px]" />
+				<ThemeIcon aria-hidden="true" className={showLabel ? "h-5 w-5 shrink-0 text-primary" : "h-[18px] w-[18px]"} />
+				{showLabel && <span className="flex-1 whitespace-nowrap text-left">{currentLabel}</span>}
+				{showLabel && <ChevronDown aria-hidden="true" className={`h-3.5 w-3.5 shrink-0 text-slate-400 transition ${isOpen ? "rotate-180" : ""}`} />}
 			</button>
 
 			{saveFailed && !isOpen && (
@@ -86,7 +89,7 @@ export default function ThemeSelector({ borderless = false }) {
 				<div
 					role="menu"
 					aria-label={t("choose")}
-					className="absolute right-0 top-full z-[60] mt-2 w-56 overflow-hidden rounded-xl border border-app bg-elevated p-1.5 shadow-xl"
+					className={`absolute right-0 z-[60] w-56 overflow-hidden rounded-xl border border-app bg-elevated p-1.5 shadow-xl ${showLabel ? "bottom-full mb-2" : "top-full mt-2"}`}
 				>
 					{themeOptions.map((option) => {
 						const OptionIcon = option.Icon;

@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { buildStudyHeatmapDays, vietnamStudyDay } from "../../../app/_lib/studyHeatmap.mjs";
+import { buildStudyHeatmapDays, longestStudyStreak, vietnamStudyDay } from "../../../app/_lib/studyHeatmap.mjs";
 const now = new Date("2026-10-06T10:00:00Z");
 const currentDay = activities => buildStudyHeatmapDays(activities, now).at(-1);
 
@@ -62,4 +62,12 @@ test("device timezones and DST do not change Vietnam heatmap days", () => {
 for (const locale of ["vi", "en"]) test(`${locale} has pending, retry-error and qualified-activity labels`, () => {
 	const messages = JSON.parse(readFileSync(new URL(`../../../messages/${locale}.json`, import.meta.url)));
 	for (const value of [messages.Auth.signingUp, messages.WordlistDetail.form.adding, messages.WordlistDetail.form.addError, messages.Profile.qualifiedActivityTooltip, messages.Profile.activitySummary]) assert.ok(value?.trim());
+});
+
+test("longestStudyStreak finds the longest run of qualified days", () => {
+	const day = (date, hasQualifiedStudy = true) => ({ date, count: 1, hasQualifiedStudy });
+	assert.equal(longestStudyStreak([], now), 0);
+	assert.equal(longestStudyStreak([day("2026-10-01"), day("2026-10-02"), day("2026-10-03"), day("2026-10-05"), day("2026-10-06")], now), 3);
+	assert.equal(longestStudyStreak([day("2026-10-01"), day("2026-10-02", false), day("2026-10-03")], now), 1);
+	assert.equal(longestStudyStreak([day("2026-10-06"), day("2026-10-06")], now), 1);
 });

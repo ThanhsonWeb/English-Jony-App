@@ -4,6 +4,23 @@ export function vietnamStudyDay(now = new Date()) {
 	}).format(now);
 }
 
+// Longest run of consecutive Vietnam days with qualified study, using the same rule as the current streak.
+// It only sees the activities given (the API returns the last 365 days), not the account's whole history.
+export function longestStudyStreak(activities, now = new Date()) {
+	const today = vietnamStudyDay(now);
+	const days = [...new Set(activities.filter(activity => activity.hasQualifiedStudy === true && activity.date <= today).map(activity => activity.date))].sort();
+	let longest = 0;
+	let run = 0;
+	let previous = null;
+	for (const day of days) {
+		const follows = previous !== null && Date.parse(`${day}T00:00:00Z`) - Date.parse(`${previous}T00:00:00Z`) === 86400000;
+		run = follows ? run + 1 : 1;
+		longest = Math.max(longest, run);
+		previous = day;
+	}
+	return longest;
+}
+
 function vocabularyLevel(count) {
 	if (count === 0) return 0;
 	if (count <= 2) return 1;
