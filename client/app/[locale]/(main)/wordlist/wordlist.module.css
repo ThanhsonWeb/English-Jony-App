@@ -1278,8 +1278,8 @@
 	.titlePhone { display: inline; }
 }
 
-/* Guest on larger screens: the banner is only a picture; its title is still read aloud. */
-@media (min-width: 640px) {
+/* Guest on phones and small tablets: the banner is only a picture; its title is still read aloud. */
+@media (min-width: 640px) and (max-width: 767px) {
 	.heroHeader[data-guest] .heroCopy { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 
@@ -1299,3 +1299,53 @@
 @media (min-width: 1200px) {
 	.heroHeader[data-linked] .heroCopy, .heroHeader[data-linked] .stats { width: min(730px, calc(100% - 270px)); max-width: none; }
 }
+
+/* Guest on tablets and desktops: locked toolbar and sample rows above the invitation. Phones keep only the invitation. */
+.guestPreview, .guestStats { display: none; }
+@media (min-width: 768px) {
+	.guestPreview { display: block; margin-bottom: 22px; }
+	.guestStats { display: grid; }
+}
+.guestStats .stat { cursor: default; }
+.guestPreview .toolbar { margin-bottom: 14px; }
+.guestLockedNote { margin-left: auto; color: var(--sj-text-secondary); font-size: 13px; white-space: nowrap; }
+.guestSampleNote { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; color: var(--sj-text-secondary); font-size: 13px; }
+.guestSampleBadge { padding: 2px 10px; border: 1px solid color-mix(in srgb, var(--sj-primary) 55%, transparent); border-radius: 999px; background: var(--sj-primary-soft); color: var(--sj-brand-text); font-size: 12px; font-weight: 650; }
+.guestMutedIcon { color: var(--sj-text-muted); }
+.guestExample { color: var(--sj-text-secondary); }
+.guestPreview .table tbody tr { opacity: 1; }
+.guestBlur { display: inline-block; height: 13px; max-width: 100%; border-radius: 6px; background: color-mix(in srgb, var(--sj-text-muted) 25%, var(--sj-surface-muted)); filter: blur(4px); }
+.guestYourWords { margin: 0; padding: 14px 8px; border-top: 1px solid var(--sj-border); color: var(--sj-text-secondary); font-size: 13px; text-align: center; }
+
+/* Guest on tablets and desktops: banner shows the title above the locked counts (like a signed-in learner), and the invitation is one compact row so the page fits a single screen. */
+.guestCta { display: flex; align-items: center; gap: 24px; margin-top: 18px; padding: 14px 24px; border: 1px solid var(--sj-border); border-radius: 16px; background: linear-gradient(125deg, color-mix(in srgb, var(--sj-primary) 12%, var(--sj-surface)), var(--sj-surface)); }
+.guestCtaImage { width: 120px; height: auto; flex-shrink: 0; }
+.guestCtaCopy { flex: 1; min-width: 0; }
+.guestCtaCopy h2 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 750; }
+.guestCtaCopy p { margin: 4px 0 0; color: var(--sj-text-secondary); font-size: 14px; }
+.guestCtaActions { display: flex; flex-shrink: 0; gap: 12px; }
+.guestCtaActions :is(.primary, .secondary) { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border-radius: 12px; font-size: 15px; font-weight: 650; white-space: nowrap; }
+@media (min-width: 768px) {
+	.page .firstWordEmpty.guestEmpty { display: none; }
+	.heroHeader[data-guest] .heroCopy p { display: none; }
+	.guestPreview .tableWrap .table th, .guestPreview .tableWrap .table td { padding-block: 13px; }
+}
+@media (max-width: 1099px) {
+	.guestCta { flex-wrap: wrap; }
+	.guestCtaActions { width: 100%; }
+	.guestCtaActions > * { flex: 1; }
+}
+.guestTotal { cursor: default; }
+.guestExample { display: inline-flex; align-items: center; gap: 12px; }
+/* The invitation is the footer of the sample table, so it reads as one block. */
+.tableWrap > .guestCta { margin-top: 0; padding: 14px 24px; border: 0; border-top: 1px solid var(--sj-border); border-radius: 0; }
+.guestSampleHint { display: block; margin-top: 6px; color: var(--sj-text-muted); font-size: 12px; }
+/* Locked controls are links: tapping any of them opens the sign-up page. */
+.guestPreview .search, .guestPreview .statusTrigger, .guestPreview .addButton, .guestPreview .practiceTrigger { cursor: pointer; text-decoration: none; }
+.guestPreview .search { min-height: 52px; }
+.guestPreview .search:hover { border-color: color-mix(in srgb, var(--sj-primary) 50%, var(--sj-border)); }
+.guestPreview .search:focus-visible { outline: 2px solid var(--sj-primary); outline-offset: 2px; }
+.guestSearchText { color: var(--sj-text-muted); font-size: 14px; }
+.guestAction { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; color: var(--sj-text-muted); transition: color .15s, background .15s; }
+.guestAction:hover { color: var(--sj-text); background: var(--sj-hover); }
+.guestAction:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }

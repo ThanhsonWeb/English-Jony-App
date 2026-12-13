@@ -33,6 +33,7 @@ import {
 } from "@/app/_lib/vocabulary.mjs";
 import { mutateVocabulary } from "@/app/_lib/vocabularyMutation.mjs";
 import { WordDialog, DeleteDialog } from "./_components/WordDialogs";
+import WordlistGuestPreview from "./_components/WordlistGuestPreview";
 import styles from "./wordlist.module.css";
 import { splitExample } from "@/app/_lib/exampleHighlight.mjs";
 import { useVocabularyResource } from "@/app/_lib/useStudyResources";
@@ -294,7 +295,7 @@ export default function WordlistPage() {
 	return (
 		<main className={styles.page}>
 			<div className={styles.container}>
-				<header className={styles.heroHeader} data-guest={!user && !loading ? "true" : undefined} data-linked={user && totalWords > 0 ? "true" : undefined}>
+				<header className={styles.heroHeader} data-guest={!user && !loading ? "true" : undefined} data-linked={(user && totalWords > 0) || (!user && !loading) ? "true" : undefined}>
 					<div className={styles.heroCopy}>
 						{user && totalWords > 0 ? (
 							<h1>
@@ -303,6 +304,12 @@ export default function WordlistPage() {
 								</button>
 								<span className={styles.titlePhone}>{t("title")}</span>
 							</h1>
+						) : !user && !loading ? (
+							<h1>
+								<span className="sr-only">{t("title")}</span>
+								<span className={`${styles.titleWide} ${styles.totalNode} ${styles.guestTotal}`} aria-hidden="true">{t.rich("wordCount", { count: 0, num: chunks => <strong>{chunks}</strong> })}</span>
+								<span className={styles.titlePhone} aria-hidden="true">{t("title")}</span>
+							</h1>
 						) : <h1>{t("title")}</h1>}
 						{!totalWords && <p>{t("subtitle")}</p>}
 					</div>
@@ -310,6 +317,19 @@ export default function WordlistPage() {
 						<button type="button" className={styles.headerAdd} aria-label={t("addWord")} disabled={!user || loading || Boolean(error)} onClick={() => setEditor({ word: null })}>
 							<Plus size={22} aria-hidden="true" />
 						</button>
+					)}
+					{!user && !loading && (
+						<div className={`${styles.stats} ${styles.guestStats}`}>
+							{[["learning", GraduationCap], ["mastered", CheckCircle2], ["dueToday", CalendarDays]].map(([label, Icon]) => (
+								<div key={label} className={styles.stat}>
+									<svg className={styles.statWave} data-wave={label} viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
+										<path d="M0 90C45 90 40 60 95 55S150 5 220 25V90Z" fill="currentColor" fillOpacity=".10" stroke="currentColor" strokeOpacity=".25" />
+									</svg>
+									<span className={styles.statIcon} data-tone={label}><Icon size={24} /></span>
+									<span><span className={styles.statLabel}>{t(label)}</span><strong>—</strong></span>
+								</div>
+							))}
+						</div>
 					)}
 					{(user || loading) && (
 						<div className={styles.stats}>
@@ -443,6 +463,8 @@ export default function WordlistPage() {
 								{t("loading")}
 							</div>
 						) : !user || error === "unauthorized" ? (
+							<>
+							<WordlistGuestPreview t={t} />
 							<div className={`${styles.empty} ${styles.firstWordEmpty} ${styles.guestEmpty}`}>
 								<Image src="/wordlist-hero-2.png" alt="" width={300} height={200} className={styles.emptyImage} />
 								<h2>{t("emptyTitle")}</h2>
@@ -450,6 +472,7 @@ export default function WordlistPage() {
 								<Link className={styles.primary} href="/dialogue"><MessageCircle size={18} />{t("learnFirstDialogue")}</Link>
 								<Link className={styles.secondary} href="/login">{t("signInOrCreateAccount")}</Link>
 							</div>
+							</>
 						) : error ? (
 							<div className={styles.empty} role="alert">
 								<p>{t("loadError")}</p>
