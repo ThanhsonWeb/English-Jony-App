@@ -19,8 +19,7 @@ export default function FeedbackWidget() {
 		/^\/dialogue\/[^/]+\/[^/]+\/(?!useful-words(?:\/|$))[^/]+$/.test(routePath);
 	const isDialogueLessonOverview = /^\/dialogue\/[^/]+$/.test(routePath);
 	const isDialogueUsefulWords = /^\/dialogue\/[^/]+\/[^/]+\/useful-words(?:\/|$)/.test(routePath);
-	const isSignup = routePath === "/signup";
-	const keepsMobileContentClear = isDialoguePractice || isDialogueLessonOverview || isDialogueUsefulWords || isSignup;
+	const keepsMobileContentClear = isDialoguePractice || isDialogueLessonOverview || isDialogueUsefulWords;
 	const [open, setOpen] = useState(false);
 	const [form, setForm] = useState(initialForm);
 	const [status, setStatus] = useState("idle");

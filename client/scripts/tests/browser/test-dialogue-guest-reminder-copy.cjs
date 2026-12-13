@@ -51,12 +51,6 @@ async function checkCase(browser, locale, width) {
 		await login.click();
 		await f.page.waitForURL((url) => url.pathname === `${f.prefix}/login`);
 		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), exercise);
-		const signup = f.page.locator('a[href*="/signup"]');
-		await signup.waitFor({ state: "visible" });
-		assert.equal(new URL(await signup.getAttribute("href"), baseURL).searchParams.get("returnTo"), exercise);
-		await signup.click();
-		await f.page.waitForURL((url) => url.pathname === `${f.prefix}/signup`);
-		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), exercise);
 		assert.deepEqual(f.errors, []);
 	} finally { await f.context.close(); }
 
@@ -67,7 +61,7 @@ async function checkCase(browser, locale, width) {
 		assert.equal(f.getProgressWrites(), 0);
 		assert.deepEqual(f.errors, []);
 	} finally { await f.context.close(); }
-	console.log(`PASS ${locale} ${width}px: reminder copy, sign-in/sign-up return path, and Later`);
+	console.log(`PASS ${locale} ${width}px: reminder copy, sign-in return path, and Later`);
 }
 
 (async () => {

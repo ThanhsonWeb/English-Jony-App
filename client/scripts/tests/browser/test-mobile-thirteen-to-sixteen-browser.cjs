@@ -74,8 +74,6 @@ async function checkAuth(browser, width, locale, theme, mode) {
 	await page.goto(`${baseURL}${prefix}/${mode}`); await ready();
 	assert.equal(await page.locator("h1").innerText(), t[mode]);
 	await page.getByRole("button", { name: t[mode === "login" ? "googleLogin" : "googleSignup"], exact: true }).waitFor();
-	const other = mode === "login" ? "signup" : "login";
-	assert.equal(await page.getByRole("link", { name: t[other], exact: true }).getAttribute("href"), `${prefix}/${other}`);
 	assert.equal(await page.getByRole("link", { name: t.close, exact: true }).getAttribute("href"), prefix || "/");
 	if (mode === "login") await page.getByText(`${t.loginSubtitle} 🚀`, { exact: true }).waitFor();
 	else assert.equal(await page.locator('input[name="name"]').getAttribute("placeholder"), t.namePlaceholder);
@@ -223,7 +221,7 @@ async function run() {
 	try {
 		for (const width of capture ? [768, 1280] : [320, 375, 430, 768, 1280])
 			for (const locale of ["vi", "en"]) for (const theme of ["light", "dark"]) {
-				if (!capture) for (const mode of ["login", "signup"]) await checkAuth(browser, width, locale, theme, mode);
+				if (!capture) await checkAuth(browser, width, locale, theme, "login");
 				await checkPlayer(browser, width, locale, theme, capture);
 				for (const authenticated of [false, true]) await checkEmpty(browser, width, locale, theme, authenticated, capture);
 				console.log(`PASS ${width}px ${locale} ${theme}: ${capture ? "baseline geometry" : "localized auth/autofill, player targets, empty cards"}`);

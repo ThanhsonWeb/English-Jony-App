@@ -41,7 +41,7 @@ wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.
 				return route.fulfill({ json: { status: "success", data: { user: null, vocabularies: [], topics: [], activities: [], progress: [] } } });
 			});
 			try {
-				for (const path of ["/", "/login", "/signup", "/wordlist", "/dialogue/asking-for-directions/finding-a-cafe", "/dialogue/ten-minutes-a-day/the-old-book"]) {
+				for (const path of ["/", "/login", "/wordlist", "/dialogue/asking-for-directions/finding-a-cafe", "/dialogue/ten-minutes-a-day/the-old-book"]) {
 					const response = await page.goto(baseURL + prefix + path, { waitUntil: "networkidle" });
 					assert.equal(response.status(), 200); const headers = await response.allHeaders();
 					assert.match(headers["content-type"], /text\/html/); assert.match(headers["content-security-policy"], /frame-ancestors 'none'/);
@@ -49,15 +49,10 @@ wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.
 					assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
 					await page.waitForFunction(() => window.analyticsLoaded === true);
 					assert.deepEqual(await page.evaluate(() => window.cspFailures), []);
-					if (path === "/login" || path === "/signup") {
+					if (path === "/login") {
 						await page.waitForFunction(() => window.googleLoaded === true);
-						await page.getByRole("button", { name: messages.Auth[path === "/login" ? "googleLogin" : "googleSignup"], exact: true }).click();
+						await page.getByRole("button", { name: messages.Auth.googleLogin, exact: true }).click();
 						await page.waitForFunction(() => window.googleStarted === true);
-					}
-					if (path === "/signup") {
-						await page.locator('input[name="name"]').fill("Byte Learner"); await page.locator('input[name="email"]').fill("byte@example.test");
-						await page.locator('input[name="password"]').fill("ế".repeat(25)); await page.locator('input[name="passwordConfirm"]').fill("ế".repeat(25));
-						await page.locator('button[type="submit"]').click(); await page.getByRole("alert").filter({ hasText: messages.Auth.passwordTooLong }).waitFor();
 					}
 					assert.deepEqual(errors, []); checks++;
 				}

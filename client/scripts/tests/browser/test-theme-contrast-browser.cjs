@@ -23,7 +23,6 @@ const pages = [
 	},
 	{ name: "Wordlist overview", path: "/en/wordlist" },
 	{ name: "Login", path: "/en/login" },
-	{ name: "Sign up", path: "/en/signup" },
 ];
 
 function checkSummary(checks = []) {

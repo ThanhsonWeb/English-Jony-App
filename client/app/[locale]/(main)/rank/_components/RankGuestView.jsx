@@ -49,7 +49,7 @@ export default function RankGuestView({ t }) {
 					</ul>
 					<div className={styles.guestActions}>
 						<Link href="/login" className={styles.guestLogin}><LogIn size={18} aria-hidden="true" />{t("guest.login")}</Link>
-						<Link href="/signup" className={styles.guestSignup}>{t("guest.signup")}</Link>
+						<Link href="/login" className={styles.guestSignup}>{t("guest.signup")}</Link>
 					</div>
 				</div>
 				<div className={styles.guestArtwork}>
@@ -160,7 +160,7 @@ export default function RankGuestView({ t }) {
 							<h2 id="rank-invite-title">{t("guest.shortTitle")}</h2>
 							<p>{t("guest.shortBody")}</p>
 							<Link href="/login" className={styles.studyAction}><LogIn size={18} aria-hidden="true" />{t("guest.login")}</Link>
-							<Link href="/signup" className={styles.guestInviteLink}>{t("guest.signup")}</Link>
+							<Link href="/login" className={styles.guestInviteLink}>{t("guest.signup")}</Link>
 						</section>
 						<section className={`${styles.sideCard} ${styles.pointsCard}`} data-open="true" aria-labelledby="rank-guest-points-title">
 							<h2 id="rank-guest-points-title">{t("pointsGuideTitle")}</h2>

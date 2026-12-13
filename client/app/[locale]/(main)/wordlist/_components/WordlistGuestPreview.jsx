@@ -25,15 +25,15 @@ export default function WordlistGuestPreview({ t }) {
 	return (
 		<section className={styles.guestPreview} aria-label={t("guestPreviewLabel")}>
 			<div className={styles.toolbar}>
-				<Link href="/signup" className={styles.search} aria-label={t("search")}>
+				<Link href="/login" className={styles.search} aria-label={t("search")}>
 					<Search size={21} aria-hidden="true" />
 					<span className={styles.guestSearchText}>{t("search")}</span>
 				</Link>
 				<div className={styles.statusFilter}>
-					<Link href="/signup" className={styles.statusTrigger} aria-label={t("topicFilter")}><Filter aria-hidden="true" size={18} /><strong>{t("allTopics")}</strong><ChevronDown aria-hidden="true" size={17} /></Link>
+					<Link href="/login" className={styles.statusTrigger} aria-label={t("topicFilter")}><Filter aria-hidden="true" size={18} /><strong>{t("allTopics")}</strong><ChevronDown aria-hidden="true" size={17} /></Link>
 				</div>
-				<Link href="/signup" className={`${styles.secondary} ${styles.addButton}`}><Plus size={18} aria-hidden="true" /> {t("addWord")}</Link>
-				<Link href="/signup" className={styles.practiceTrigger}><Sparkles size={18} aria-hidden="true" />{t("practice")}</Link>
+				<Link href="/login" className={`${styles.secondary} ${styles.addButton}`}><Plus size={18} aria-hidden="true" /> {t("addWord")}</Link>
+				<Link href="/login" className={styles.practiceTrigger}><Sparkles size={18} aria-hidden="true" />{t("practice")}</Link>
 			</div>
 			<div className={styles.tableWrap}>
 				<table className={styles.table}>
@@ -49,7 +49,7 @@ export default function WordlistGuestPreview({ t }) {
 									<td className={styles.meaning}>{word.vietnamese}</td>
 									<td className={styles.example}><span className={styles.guestExample}><Volume2 size={17} aria-hidden="true" className={styles.guestMutedIcon} /><span>{highlight(word.example, word.match)}</span></span></td>
 									<td className={styles.statusCell}><span className={styles.badge} data-status={word.status}><Icon size={14} aria-hidden="true" />{t(word.status)}</span></td>
-									<td className={styles.actions}><div className={styles.desktopActions}>{[[CheckCircle2, "masteredToggleOff"], [Pencil, "edit"], [Trash2, "remove"]].map(([Icon, key]) => <Link key={key} href="/signup" className={styles.guestAction} aria-label={`${t(key === "masteredToggleOff" ? "masteredTipOff" : key)} ${word.english}`}><Icon size={17} aria-hidden="true" /></Link>)}</div></td>
+									<td className={styles.actions}><div className={styles.desktopActions}>{[[CheckCircle2, "masteredToggleOff"], [Pencil, "edit"], [Trash2, "remove"]].map(([Icon, key]) => <Link key={key} href="/login" className={styles.guestAction} aria-label={`${t(key === "masteredToggleOff" ? "masteredTipOff" : key)} ${word.english}`}><Icon size={17} aria-hidden="true" /></Link>)}</div></td>
 								</tr>
 							);
 						})}

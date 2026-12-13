@@ -170,7 +170,7 @@ async function run() {
 				const login = hero.getByRole("link", { name: messages.guest.login, exact: true });
 				const signup = hero.getByRole("link", { name: messages.guest.signup, exact: true });
 				assert.match(await login.getAttribute("href"), /\/login$/);
-				assert.match(await signup.getAttribute("href"), /\/signup$/);
+				assert.match(await signup.getAttribute("href"), /\/login$/, "Google creates the account from the login popup");
 				if (phone) {
 					assert.equal(await page.getByRole("table").count(), 0, "Phones hide the preview");
 				} else {

@@ -129,7 +129,7 @@ async function run() {
 		for (const width of [320, 375, 430]) {
 			for (const locale of ["vi", "en"]) {
 				for (const theme of ["light", "dark"]) {
-					for (const route of ["login", "signup"]) await checkAuth(browser, width, locale, theme, route);
+					await checkAuth(browser, width, locale, theme, "login");
 					await checkWordlist(browser, width, locale, theme);
 					await checkUsefulWords(browser, width, locale, theme);
 					console.log(`PASS ${width}px ${locale} ${theme}: auth scroll/keyboard, filters, actions/safe area`);

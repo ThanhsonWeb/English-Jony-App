@@ -60,27 +60,25 @@ async function run(browser, locale, theme, width) {
 		const password = page.getByLabel(messages.password, { exact: true });
 		const showPassword = page.getByRole("button", { name: messages.showPassword, exact: true });
 		const eye = page.locator("button[aria-pressed]");
-		const signup = page.getByRole("link", { name: messages.signup, exact: true });
-		for (const control of [close, showPassword, signup]) assert.equal(await control.count(), 1, `${locale}: labeled control exists`);
+		const google = page.getByRole("button", { name: messages.googleLogin, exact: true });
+		for (const control of [close, showPassword, google]) assert.equal(await control.count(), 1, `${locale}: labeled control exists`);
 
 		const closeHitArea = await hitArea(close);
-		const signupHitArea = await hitArea(signup);
+		const googleHitArea = await hitArea(google);
 		const eyeBounds = await eye.boundingBox();
 		const eyeHitArea = { x: eyeBounds.x, y: eyeBounds.y, width: eyeBounds.width, height: eyeBounds.height };
-		for (const [name, area] of [["close", closeHitArea], ["password visibility", eyeHitArea], ["sign-up", signupHitArea]]) {
+		for (const [name, area] of [["close", closeHitArea], ["password visibility", eyeHitArea], ["Google", googleHitArea]]) {
 			assert.ok(area.width >= 44 && area.height >= 44, `${locale} ${width}px ${name} hit area is at least 44x44: ${area.width}x${area.height}`);
 		}
-		assert.ok(!overlaps(closeHitArea, eyeHitArea) && !overlaps(closeHitArea, signupHitArea) && !overlaps(eyeHitArea, signupHitArea), "Login touch targets do not overlap");
+		assert.ok(!overlaps(closeHitArea, eyeHitArea) && !overlaps(closeHitArea, googleHitArea) && !overlaps(eyeHitArea, googleHitArea), "Login touch targets do not overlap");
 		assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), "No horizontal overflow");
 
 		const visibleSizes = await page.evaluate(() => ({
 			close: getComputedStyle(document.querySelector('a[aria-label]')).fontSize,
 			eye: getComputedStyle(document.querySelector('#login-password + button svg')).width,
-			signup: getComputedStyle(document.querySelector('a[href$="/signup"]')).fontSize,
 		}));
 		assert.equal(visibleSizes.close, "30px", "Close icon uses the larger tap-friendly size");
 		assert.equal(visibleSizes.eye, "20px", "Password eye icon size is unchanged");
-		assert.equal(visibleSizes.signup, "14px", "Sign-up text size is unchanged");
 
 		await email.focus();
 		await page.keyboard.press("Tab");
@@ -98,15 +96,6 @@ async function run(browser, locale, theme, width) {
 		await eye.click({ position: { x: 1, y: 1 } });
 		assert.equal(await password.getAttribute("type"), "text", "Password toggle remains pointer-clickable");
 
-		await signup.focus();
-		await page.keyboard.press("Enter");
-		await page.waitForURL(url => url.pathname === `${prefix}/signup`);
-		await page.goto(`${baseURL}${prefix}/login`, { waitUntil: "domcontentloaded" });
-		await page.waitForFunction(value => document.documentElement.dataset.theme === value, theme);
-		const signupAgain = page.getByRole("link", { name: messages.signup, exact: true });
-		const pointerSignupPoint = await hitArea(signupAgain);
-		await activateAt(page, pointerSignupPoint, width < 768);
-		await page.waitForURL(url => url.pathname === `${prefix}/signup`);
 		await page.goto(`${baseURL}${prefix}/login`, { waitUntil: "domcontentloaded" });
 		await page.waitForFunction(value => document.documentElement.dataset.theme === value, theme);
 		const closeAgain = page.getByRole("link", { name: messages.close, exact: true });
@@ -121,7 +110,7 @@ async function run(browser, locale, theme, width) {
 		await page.keyboard.press("Enter");
 		await page.waitForURL(url => url.pathname === (prefix || "/"));
 		assert.deepEqual(errors, []);
-		console.log(`PASS ${locale} ${theme} ${width}px: close ${closeHitArea.width}x${closeHitArea.height}px, password ${eyeHitArea.width}x${eyeHitArea.height}px, sign-up ${signupHitArea.width}x${signupHitArea.height}px; pointer and keyboard access`);
+		console.log(`PASS ${locale} ${theme} ${width}px: close ${closeHitArea.width}x${closeHitArea.height}px, password ${eyeHitArea.width}x${eyeHitArea.height}px, Google ${googleHitArea.width}x${googleHitArea.height}px; pointer and keyboard access`);
 	} finally {
 		await context.close();
 	}

@@ -2,7 +2,7 @@
 
 import { useAuth } from "@/app/_contexts/AuthContext";
 import Image from "next/image";
-import { Link, getPathname, useRouter } from "@/i18n/navigation";
+import { Link, useRouter } from "@/i18n/navigation";
 import { useSearchParams } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
@@ -195,6 +195,8 @@ function LoginForm({ variant = "page" }) {
 				disabled={!googleClientId}
 				text={t("googleLogin")}
 			/>
+			{/* Google creates the account on first sign-in, so there is no separate sign-up. */}
+			<p className="mt-2 text-center text-xs text-slate-400">{t("googleCreatesAccount")}</p>
 
 			{/* Divider */}
 			<div className="my-6 flex items-center gap-4">
@@ -290,21 +292,6 @@ function LoginForm({ variant = "page" }) {
 				{t(loading ? "loggingIn" : "login")}
 			</button>
 
-			{/* Signup */}
-			<p className="mt-5 text-center text-sm text-slate-400">
-				{t("noAccount")}{" "}
-				{isModal ? (
-					// Swap the popup in place, so closing it still returns to the page underneath.
-					<Link href={returnTo ? `/signup?returnTo=${encodeURIComponent(returnTo)}` : "/signup"} replace onClick={() => cancelCredentialAttempt(attemptRef.current)} className="relative inline-flex items-center font-semibold text-blue-400 hover:text-blue-300 hover:underline after:absolute after:left-1/2 after:top-1/2 after:z-10 after:h-11 after:w-11 after:-translate-x-1/2 after:-translate-y-1/2 after:content-[''] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900">
-						{t("signup")}
-					</Link>
-				) : (
-					// A full load keeps the sign-up page as a page instead of opening the popup over this one.
-					<a href={getPathname({ href: returnTo ? { pathname: "/signup", query: { returnTo } } : "/signup", locale })} className="relative inline-flex items-center font-semibold text-blue-400 hover:text-blue-300 hover:underline after:absolute after:left-1/2 after:top-1/2 after:z-10 after:h-11 after:w-11 after:-translate-x-1/2 after:-translate-y-1/2 after:content-[''] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900">
-						{t("signup")}
-					</a>
-				)}
-			</p>
 		</form>
 	);
 

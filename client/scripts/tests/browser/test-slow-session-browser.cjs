@@ -62,7 +62,7 @@ async function submitWithoutScripts(browser, path) {
 			await visit(browser, { saved: { "studyjony-theme": theme }, expected: [theme] });
 			await visit(browser, { saved: { "studyjony-theme": "light", "studyjony-last-theme": theme }, account: theme, expected: [theme] });
 		}
-		for (const path of ["/login", "/signup"]) await submitWithoutScripts(browser, path);
+		await submitWithoutScripts(browser, "/login");
 		console.log("PASS slow session: page visible, no theme flash, no password in URL");
 	} finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -1,6 +1,9 @@
-import SignUpForm from "@/app/_components/auth/SignupForm";
+import { redirect } from "@/i18n/navigation";
+import { getSafeAuthReturnPath } from "@/app/_lib/authReturnPath.mjs";
 
-// Full sign-up page: direct visits and reloads. In-app links open the popup in @modal instead.
-export default function SignUpPage() {
-	return <SignUpForm variant="page" />;
+// Google creates the account on first sign-in, so old /signup links go to login.
+export default async function SignUpPage({ params, searchParams }) {
+	const { locale } = await params;
+	const returnTo = getSafeAuthReturnPath((await searchParams).returnTo);
+	redirect({ href: returnTo ? { pathname: "/login", query: { returnTo } } : "/login", locale });
 }

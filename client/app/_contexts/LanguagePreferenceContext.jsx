@@ -34,7 +34,7 @@ export function LanguagePreferenceProvider({ children, initialGuestLanguage }) {
 		if (locale !== preferred) {
 			// Successful auth flows already navigate to their destination. Let that
 			// navigation complete rather than racing it back to a login/callback page.
-			if (user && ["/login", "/signup", "/oauth/google/callback"].includes(pathname)) return;
+			if (user && ["/login", "/oauth/google/callback"].includes(pathname)) return;
 			// Use the canonical URL directly; next-intl's explicit locale option
 			// first adds /vi and requires another redirect for the default locale.
 			const href = languagePath(pathname, preferred) + window.location.search;

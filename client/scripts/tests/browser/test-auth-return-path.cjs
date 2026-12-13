@@ -25,7 +25,7 @@ async function fixture(browser, locale, width) {
 		HTMLMediaElement.prototype.play = function() { return Promise.resolve(); };
 		HTMLMediaElement.prototype.pause = function() {};
 		window.google = { accounts: { oauth2: { initCodeClient: () => ({
-			requestCode() { window.__signupOAuthStarted = true; },
+			requestCode() { window.__googleOAuthStarted = true; },
 		}) } } };
 	});
 	await context.route("**/*", route => new URL(route.request().url()).origin === new URL(baseURL).origin
@@ -37,12 +37,6 @@ async function fixture(browser, locale, width) {
 		const path = new URL(request.url()).pathname;
 		if (path.endsWith("/users/me")) return route.fulfill({ status: signedIn ? 200 : 401,
 			json: signedIn ? { status: "success", data: { user } } : { status: "fail" } });
-		if (path.endsWith("/auth/credentials/signup")) {
-			signedIn = true;
-			return route.fulfill({ json: { status: "success", data: {
-				user, credentialAttempt: request.headers()["x-studyjony-auth-attempt"],
-			} } });
-		}
 		if (path.endsWith("/auth/google/state")) return route.fulfill({ json: { status: "success", data: {
 			clientId: "browser-test-client", redirectUri: `${baseURL}/api/v1/auth/google/callback`, state: "browser-test-state",
 		} } });
@@ -63,26 +57,20 @@ async function open(f, path) {
 	await session;
 }
 
-async function submitSignup(f) {
-	assert.equal(await f.page.locator("#signup-name").count(), 0);
-	await f.page.locator("#signup-email").fill("learner@example.test");
-	await f.page.locator("#signup-password").fill("safe-test-password");
-	await f.page.locator("#signup-password-confirm").fill("safe-test-password");
-	for (const [id, showKey, hideKey] of [
-		["signup-password", "showPassword", "hidePassword"],
-		["signup-password-confirm", "showPasswordConfirm", "hidePasswordConfirm"],
-	]) {
-		const field = f.page.locator(`#${id}`);
-		assert.equal(await field.getAttribute("type"), "password");
-		await f.page.getByRole("button", { name: f.messages.Auth[showKey], exact: true }).click();
-		assert.equal(await field.getAttribute("type"), "text");
-		await f.page.getByRole("button", { name: f.messages.Auth[hideKey], exact: true }).click();
-		assert.equal(await field.getAttribute("type"), "password");
-	}
-	await f.page.locator("form").getByRole("button", { name: f.messages.Auth.signup, exact: true }).click();
+async function startGoogle(f, scope) {
+	await scope.getByRole("button", { name: f.messages.Auth.googleLogin, exact: true }).click();
+	await f.page.waitForFunction(() => window.__googleOAuthStarted === true);
 }
 
-async function guestReminderToSignup(browser, locale, width) {
+async function finishGoogle(f, expectedPath) {
+	f.signIn();
+	await f.page.goto(`${baseURL}${f.prefix}/oauth/google/callback`, { waitUntil: "domcontentloaded" });
+	await f.page.waitForURL(url => url.pathname === `${f.prefix}${expectedPath}`);
+	assert.equal(await f.page.evaluate(key => sessionStorage.getItem(key), returnKey), null);
+}
+
+// There is no sign-up form: Google creates the account on first sign-in.
+async function guestReminderToGoogle(browser, locale, width) {
 	const f = await fixture(browser, locale, width);
 	try {
 		await open(f, dialoguePath);
@@ -95,18 +83,13 @@ async function guestReminderToSignup(browser, locale, width) {
 		await reminder.getByRole("link", { name: f.messages.DialogueFeature.signIn, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/login`);
 		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath);
-		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}/signup`);
-		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath);
-		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.login, exact: true }).click();
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}/login`);
-		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath, "Switching back keeps the safe path");
-		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}/signup`);
-		await submitSignup(f);
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}${dialoguePath}`);
+		const dialog = f.page.getByRole("dialog");
+		await dialog.getByText(f.messages.Auth.googleCreatesAccount, { exact: true }).waitFor();
+		await startGoogle(f, dialog);
+		assert.equal(await f.page.evaluate(key => sessionStorage.getItem(key), returnKey), dialoguePath);
+		await finishGoogle(f, dialoguePath);
 		assert.deepEqual(f.errors, []);
-		console.log(`PASS ${locale} ${width}px: guest reminder -> login -> signup returns to the exercise`);
+		console.log(`PASS ${locale} ${width}px: guest reminder -> login popup -> Google returns to the exercise`);
 	} finally { await f.context.close(); }
 }
 
@@ -115,9 +98,6 @@ async function closeLogin(browser, locale, width, value, expectedPath) {
 	try {
 		const query = value === null ? "" : `?returnTo=${encodeURIComponent(value)}`;
 		await open(f, `/login${query}`);
-		const signup = f.page.getByRole("link", { name: f.messages.Auth.signup, exact: true });
-		assert.equal(new URL(await signup.getAttribute("href"), baseURL).searchParams.get("returnTo"),
-			expectedPath === dialoguePath ? dialoguePath : null, "Only a safe path is passed to signup");
 		await f.page.getByRole("link", { name: f.messages.Auth.close, exact: true }).click();
 		const localizedPath = expectedPath === "/" && f.prefix ? f.prefix : `${f.prefix}${expectedPath}`;
 		await f.page.waitForURL(url => url.pathname === localizedPath);
@@ -126,35 +106,32 @@ async function closeLogin(browser, locale, width, value, expectedPath) {
 	} finally { await f.context.close(); }
 }
 
-async function signupFallback(browser, locale, width, value) {
+// Old /signup links land on the login page and keep only a safe return path.
+async function signupRedirect(browser, locale, width, value, expectedReturn) {
 	const f = await fixture(browser, locale, width);
 	try {
 		const query = value === null ? "" : `?returnTo=${encodeURIComponent(value)}`;
-		await open(f, `/signup${query}`);
-		const login = f.page.getByRole("link", { name: f.messages.Auth.login, exact: true });
-		assert.equal(new URL(await login.getAttribute("href"), baseURL).searchParams.has("returnTo"), false);
-		await submitSignup(f);
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}/wordlist`);
+		await f.page.goto(`${baseURL}${f.prefix}/signup${query}`, { waitUntil: "domcontentloaded", timeout: 90000 });
+		await f.page.waitForURL(url => url.pathname === `${f.prefix}/login`);
+		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), expectedReturn);
+		await f.page.getByRole("heading", { name: f.messages.Auth.login, exact: true }).waitFor();
+		assert.equal(await f.page.getByRole("dialog").count(), 0, "A direct visit shows the full page");
 		assert.deepEqual(f.errors, []);
-		console.log(`PASS ${locale} ${width}px: ${value === null ? "missing" : "invalid"} signup return uses Wordlist`);
+		console.log(`PASS ${locale} ${width}px: /signup redirects to login (returnTo ${expectedReturn})`);
 	} finally { await f.context.close(); }
 }
 
-async function googleSignup(browser, locale, width, value, expectedPath) {
+async function googleFromLoginPage(browser, locale, width, value, expectedPath) {
 	const f = await fixture(browser, locale, width);
 	try {
 		const query = value === null ? "" : `?returnTo=${encodeURIComponent(value)}`;
-		await open(f, `/signup${query}`);
+		await open(f, `/login${query}`);
 		if (expectedPath !== dialoguePath) await f.page.evaluate(([key, path]) => sessionStorage.setItem(key, path), [returnKey, dialoguePath]);
-		await f.page.getByRole("button", { name: f.messages.Auth.googleSignup, exact: true }).click();
-		await f.page.waitForFunction(() => window.__signupOAuthStarted === true);
+		await startGoogle(f, f.page);
 		assert.equal(await f.page.evaluate(key => sessionStorage.getItem(key), returnKey), expectedPath === dialoguePath ? dialoguePath : null);
-		f.signIn();
-		await f.page.goto(`${baseURL}${f.prefix}/oauth/google/callback`, { waitUntil: "domcontentloaded" });
-		await f.page.waitForURL(url => url.pathname === `${f.prefix}${expectedPath}`);
-		assert.equal(await f.page.evaluate(key => sessionStorage.getItem(key), returnKey), null);
+		await finishGoogle(f, expectedPath);
 		assert.deepEqual(f.errors, []);
-		console.log(`PASS ${locale} ${width}px: Google signup uses the validated return path`);
+		console.log(`PASS ${locale} ${width}px: Google sign-in uses the validated return path`);
 	} finally { await f.context.close(); }
 }
 
@@ -162,14 +139,14 @@ async function googleSignup(browser, locale, width, value, expectedPath) {
 	const browser = await chromium.launch({ channel: "chrome", headless: true });
 	try {
 		for (const locale of ["vi", "en"]) for (const width of [390, 1280]) {
-			await guestReminderToSignup(browser, locale, width);
+			await guestReminderToGoogle(browser, locale, width);
 			await closeLogin(browser, locale, width, dialoguePath, dialoguePath);
 			await closeLogin(browser, locale, width, null, "/");
 			await closeLogin(browser, locale, width, "//attacker.example/path", "/");
-			await signupFallback(browser, locale, width, null);
-			await signupFallback(browser, locale, width, "https://attacker.example/path");
-			await googleSignup(browser, locale, width, dialoguePath, dialoguePath);
-			await googleSignup(browser, locale, width, "//attacker.example/path", "/wordlist");
+			await signupRedirect(browser, locale, width, dialoguePath, dialoguePath);
+			await signupRedirect(browser, locale, width, "https://attacker.example/path", null);
+			await googleFromLoginPage(browser, locale, width, dialoguePath, dialoguePath);
+			await googleFromLoginPage(browser, locale, width, "//attacker.example/path", "/wordlist");
 		}
 	} finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });
