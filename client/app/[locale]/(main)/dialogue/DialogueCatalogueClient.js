@@ -175,12 +175,21 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const selectedLevelLabel = levelOptions.find(option => option.value === selectedLevel)?.label;
 	const shortLevelLabel = { beginner: "A1–A2", intermediate: "B1–B2", advanced: "C1–C2" }[selectedLevel] || t("levelShort");
 	const [isPhone, setIsPhone] = useState(false);
+	const [isWide, setIsWide] = useState(false);
 	useEffect(() => {
-		const query = window.matchMedia("(max-width: 639px)");
-		const update = () => setIsPhone(query.matches);
+		const phoneQuery = window.matchMedia("(max-width: 639px)");
+		const wideQuery = window.matchMedia("(min-width: 1024px)");
+		const update = () => {
+			setIsPhone(phoneQuery.matches);
+			setIsWide(wideQuery.matches);
+		};
 		update();
-		query.addEventListener("change", update);
-		return () => query.removeEventListener("change", update);
+		phoneQuery.addEventListener("change", update);
+		wideQuery.addEventListener("change", update);
+		return () => {
+			phoneQuery.removeEventListener("change", update);
+			wideQuery.removeEventListener("change", update);
+		};
 	}, []);
 
 	useEffect(() => {
@@ -312,6 +321,28 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		);
 	}, [allCourses, progressByLesson]);
 
+	// Most recently studied unfinished course, linked straight to its first open task.
+	const continueTarget = useMemo(() => {
+		if (!userId || !hasConfirmedProgress) return null;
+		const course = allCourses
+			.filter(item => courseStats[item.id]?.isStarted && !courseStats[item.id].isCompleted)
+			.sort((a, b) => courseStats[b.id].latestUpdatedAt - courseStats[a.id].latestUpdatedAt)[0];
+		if (!course) return null;
+		const completedByDialogue = new Map((progressByLesson[course.id] || []).map(entry => [entry.dialogueId, new Set((entry.completedTaskIds || []).map(String))]));
+		let href = `/dialogue/${course.id}`;
+		let nextDialogue = null;
+		for (const dialogue of course.dialogues) {
+			const nextTask = dialogue.tasks.find(task => !completedByDialogue.get(dialogue.id)?.has(String(task.id)));
+			if (nextTask) {
+				href = `/dialogue/${course.id}/${dialogue.id}/${nextTask.id}`;
+				nextDialogue = dialogue;
+				break;
+			}
+		}
+		const imageId = Object.entries(combinedCourses).find(([, secondaryId]) => secondaryId === course.id)?.[0] || course.id;
+		return { course, stats: courseStats[course.id], href, imageId, nextDialogue };
+	}, [allCourses, courseStats, hasConfirmedProgress, progressByLesson, userId]);
+
 	const normalizedSearch = search.trim().toLocaleLowerCase(locale);
 	const courseMatchesSearch = (course) => {
 		if (!normalizedSearch) return true;
@@ -423,6 +454,16 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		</div>
 	);
 
+	const continueButton = continueTarget && (
+		<Link
+			href={continueTarget.href}
+			className="inline-flex h-12 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border-b-4 border-black/15 bg-primary px-5 font-bold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text max-sm:w-full"
+		>
+			{t("continue")}
+			<ArrowRight size={18} aria-hidden="true" />
+		</Link>
+	);
+
 	const renderSearch = () => (
 		<div className="flex gap-2">
 			<label className="relative block min-w-0 flex-1">
@@ -446,24 +487,80 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
 				<section className="relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center">
-					<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
+					{continueTarget ? (
+						// The banner shows the course being studied. Its art starts right where the text ends and fades into the banner,
+						// so text and picture read as one block; half the width keeps most of the picture visible.
+						<div className="absolute inset-y-0 right-0 w-1/2 max-sm:hidden" style={{ maskImage: "linear-gradient(90deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(90deg, transparent, black 9%)" }} aria-hidden="true">
+							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="50vw" className="object-cover object-[50%_30%]" />
+						</div>
+					) : (
+						<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
+					)}
 					<div className={`${heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
+					{continueTarget && (
+						// A soft glow of the theme colour rising from the bottom-left gives the text side some depth (dark themes only, see the stylesheet).
+						<div className={heroStyles.glow} aria-hidden="true" />
+					)}
+					{continueTarget && (
+						// A few faint stars and dots in the empty strip between the text and the picture; only on very wide screens, where that strip exists.
+						<svg aria-hidden="true" viewBox="0 0 160 300" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none absolute inset-y-0 left-[38%] hidden h-full w-[10%] text-primary opacity-30 min-[1700px]:block">
+							<path d="M50 70l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" />
+							<path d="M118 140v12M112 146h12" />
+							<path d="M80 225l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" />
+							<circle cx="120" cy="60" r="2.5" fill="currentColor" />
+							<circle cx="30" cy="160" r="2" fill="currentColor" />
+							<circle cx="105" cy="250" r="2.5" fill="currentColor" />
+							<circle cx="60" cy="110" r="1.5" fill="currentColor" />
+						</svg>
+					)}
 					<div className="relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 sm:py-7 lg:px-8">
-						<div className="min-w-0 max-w-lg md:max-w-[44%]">
-							<h1 className="text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">
+						<div className={`min-w-0 max-w-lg ${continueTarget ? "md:max-w-[56%] lg:max-w-[52%]" : "md:max-w-[44%]"}`}>
+							<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
 								{t.rich("title", {
 									accent: (text) => (
 										<span className="text-brand-text">{text}</span>
 									),
 								})}
 							</h1>
-							<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
-								{t("subtitle")}
-							</p>
-							<div className="mt-4 max-sm:mt-3">{renderSearch()}</div>
+							{continueTarget ? (
+								// The course being studied is the headline, matching the picture beside it.
+								<>
+									<p className="text-xs font-semibold uppercase tracking-wide text-brand-text">{t("learning")}</p>
+									<div className="mt-1 flex min-w-0 items-center gap-3">
+										<h2 className="min-w-0 truncate text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
+										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
+									</div>
+									<p className="mt-1.5 line-clamp-1 max-w-md text-sm leading-6 text-secondary max-sm:hidden">{getLocalizedCourseValue(continueTarget.course, "description")}</p>
+									<div className="mt-3 flex max-w-sm items-center gap-3">
+										<div className="h-2 flex-1 overflow-hidden rounded-full bg-surface-muted">
+											<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.stats.progressPercent}%` }} />
+										</div>
+										<span className="shrink-0 text-sm font-semibold tabular-nums text-secondary">
+											{t("completedCount", { completed: continueTarget.stats.completedTaskCount, total: continueTarget.stats.totalTaskCount })}
+										</span>
+									</div>
+									<div className="mt-4 flex min-w-0 items-center gap-4 max-sm:mt-3">
+										{continueButton}
+										{continueTarget.nextDialogue && (
+											<span className="min-w-0 truncate text-sm text-secondary max-sm:hidden">
+												{t("upNext", { title: getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale) })}
+											</span>
+										)}
+									</div>
+								</>
+							) : (
+								<>
+									<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
+										{t("subtitle")}
+									</p>
+									<div className="mt-4 max-sm:mt-3">{renderSearch()}</div>
+								</>
+							)}
 						</div>
 					</div>
 				</section>
+				{/* While the banner shows the course being studied, search sits below it (on wide screens it joins the filter row instead). */}
+				{continueTarget && !isWide && <div className="mt-4 max-sm:mt-3">{renderSearch()}</div>}
 				{isProgressLoading && (
 					<div role="status" aria-live="polite" className="mt-4 flex items-center gap-2 rounded-xl border border-app bg-surface px-4 py-3 text-sm text-secondary">
 						<LoaderCircle size={17} aria-hidden="true" className="shrink-0 animate-spin text-brand-text" />
@@ -556,6 +653,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									</button>
 								)}
 							</div>
+							{continueTarget && isWide && <div className="w-64 shrink-0 xl:w-80">{renderSearch()}</div>}
 							<div className="max-sm:hidden">{renderLevelFilter()}</div>
 						</div>
 						<div className="min-w-0">
