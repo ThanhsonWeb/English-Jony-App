@@ -721,7 +721,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 																					{getLocalizedCourseValue(course, "description")}
 																				</p>
 
-															<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-slate-500">
+															<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-secondary">
 																	<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })} · {t("exercises", { count: exerciseCount })}</span>
 																				<ArrowRight size={14} className="shrink-0 text-emerald-400 opacity-0 transition duration-200 group-hover:translate-x-1 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
 															</div>

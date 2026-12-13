@@ -271,7 +271,7 @@
 	padding: 9px 14px;
 	border: 1px solid var(--sj-primary);
 	border-radius: 12px;
-	background: #0d9488;
+	background: #0f766e;
 	color: #fff;
 	font-size: 13px;
 	font-weight: 650;
@@ -279,7 +279,7 @@
 }
 .practiceTrigger:hover,
 .practiceTrigger[aria-expanded="true"] {
-	background: #14b8a6;
+	background: #115e59;
 }
 .practiceTrigger > svg:first-child { color: inherit; }
 .practiceMenu {
@@ -729,7 +729,8 @@
 :is(.emptyNotebook, .guestEmpty)::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 55% 45% at 50% 25%, color-mix(in srgb, var(--sj-primary) 14%, transparent), transparent 100%); }
 :global(html:is([data-theme="light"], [data-theme="cream"])) :is(.emptyNotebook, .guestEmpty)::before { background: radial-gradient(ellipse 55% 45% at 50% 25%, color-mix(in srgb, var(--sj-primary) 10%, transparent), transparent 100%); }
 :is(.emptyNotebook, .guestEmpty) .emptyImage { width: min(240px, 100%); height: auto; }
-:is(.emptyNotebook, .guestEmpty) .manualAdd { padding: 4px; border: 0; background: transparent; color: var(--sj-text-secondary); font-size: 13px; cursor: pointer; }
+/* Quiet text link, but still a 44px tap target. */
+:is(.emptyNotebook, .guestEmpty) .manualAdd { min-height: 44px; padding: 4px 12px; border: 0; background: transparent; color: var(--sj-text-secondary); font-size: 13px; cursor: pointer; }
 :is(.emptyNotebook, .guestEmpty) .manualAdd:hover { color: var(--sj-text); text-decoration: underline; }
 :is(.emptyNotebook, .guestEmpty) .manualAdd:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 3px; }
 .firstWordEmpty .primary,
