@@ -195,8 +195,6 @@ function LoginForm({ variant = "page" }) {
 				disabled={!googleClientId}
 				text={t("googleLogin")}
 			/>
-			{/* Google creates the account on first sign-in, so there is no separate sign-up. */}
-			<p className="mt-2 text-center text-xs text-slate-400">{t("googleCreatesAccount")}</p>
 
 			{/* Divider */}
 			<div className="my-6 flex items-center gap-4">
@@ -292,6 +290,8 @@ function LoginForm({ variant = "page" }) {
 				{t(loading ? "loggingIn" : "login")}
 			</button>
 
+			{/* Google creates the account on first sign-in, so there is no separate sign-up. */}
+			<p className="mt-4 text-center text-xs text-slate-400">{t("googleCreatesAccount")}</p>
 		</form>
 	);
 
