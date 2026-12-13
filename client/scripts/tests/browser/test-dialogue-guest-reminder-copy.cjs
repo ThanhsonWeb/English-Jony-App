@@ -57,6 +57,8 @@ async function checkCase(browser, locale, width) {
 	f = await openReminder(browser, locale, width);
 	try {
 		await f.reminder.getByRole("button", { name: t.guestLater, exact: true }).click();
+		// Fill-blank exercises wait for the learner: dismissing the reminder does not move on by itself.
+		await f.page.getByRole("button", { name: t.continue, exact: true }).click();
 		await f.page.waitForURL((url) => url.pathname === `${f.prefix}/dialogue/ten-minutes-a-day/the-old-book/2`);
 		assert.equal(f.getProgressWrites(), 0);
 		assert.deepEqual(f.errors, []);

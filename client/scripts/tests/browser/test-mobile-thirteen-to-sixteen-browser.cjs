@@ -29,14 +29,17 @@ async function setup(browser, width, locale, theme, authenticated = false) {
 	await page.route("https://va.vercel-scripts.com/**", route => route.fulfill({ contentType: "application/javascript", body: "" }));
 	await page.route("**/api/v1/**", async route => {
 		const url = new URL(route.request().url());
-		if (/\/auth\/(login|signup)$/.test(url.pathname)) {
+		if (/\/auth\/credentials\/login$/.test(url.pathname)) {
 			submissions.push(route.request().postDataJSON());
 			await new Promise(resolve => setTimeout(resolve, 400));
-			return route.fulfill({ status: authReply.status === "success" ? 200 : 400, json: authReply });
+			// A successful reply must echo this sign-in attempt, like the server does.
+			const credentialAttempt = route.request().headers()["x-studyjony-auth-attempt"];
+			const json = authReply.status === "success" ? { ...authReply, data: { ...authReply.data, credentialAttempt } } : authReply;
+			return route.fulfill({ status: authReply.status === "success" ? 200 : 400, json });
 		}
 		if (url.pathname === "/api/v1/auth/google/state") return route.fulfill({ status: 400, json: { message: "Test server error" } });
 		if (url.pathname === "/api/v1/users/me") return route.fulfill({ status: authenticated ? 200 : 401,
-			json: { data: { user: authenticated ? { _id: "learner", name: "Learner", theme } : null } } });
+			json: { data: { user: authenticated ? { _id: "learner", name: "Learner", theme, language: locale } : null } } });
 		if (url.pathname === "/api/v1/vocab") return route.fulfill({ json: { data: { vocabularies: [] } } });
 		return route.fulfill({ json: { data: {} } });
 	});
@@ -114,7 +117,7 @@ async function checkAuth(browser, width, locale, theme, mode) {
 		await noOverflow();
 	}
 	if (locale === "en") assert.ok(!/Đăng|Mật khẩu|Tên người dùng|HOẶC|Dữ liệu/.test(await page.locator("body").innerText()), "English auth has no Vietnamese UI copy");
-	setReply({ status: "success", data: { user: { _id: "learner", name: "Learner", theme } } });
+	setReply({ status: "success", data: { user: { _id: "learner", name: "Learner", theme, language: locale } } });
 	await submit.click(); await page.waitForURL(`${baseURL}${prefix}/wordlist`);
 	if (mode === "login") for (const [code, key] of [["google_session_failed", "googleSessionFailed"], ["google_oauth_failed", "googleOAuthFailed"]]) {
 		await page.goto(`${baseURL}${prefix}/login?error=${code}`);
@@ -185,6 +188,15 @@ async function checkEmpty(browser, width, locale, theme, authenticated, capture 
 	const { page, prefix, ready, finish } = await setup(browser, width, locale, theme, authenticated);
 	const t = (locale === "en" ? en : vi).Notebook;
 	await page.goto(`${baseURL}${prefix}/wordlist`); await ready();
+	if (!authenticated && width >= 768) {
+		// Wider screens show guests a locked sample table whose footer invites them in.
+		const preview = page.getByRole("region", { name: t.guestPreviewLabel, exact: true });
+		await preview.getByRole("heading", { level: 2, name: t.emptyTitle }).waitFor();
+		assert.equal(await preview.getByRole("link", { name: t.learnFirstDialogue }).getAttribute("href"), `${prefix}/dialogue`);
+		assert.equal(await preview.getByRole("link", { name: t.signInOrCreateAccount }).getAttribute("href"), `${prefix}/login`);
+		await finish();
+		return;
+	}
 	const heading = page.getByRole("heading", { level: 2 }).last();
 	await heading.waitFor(); const card = heading.locator("..");
 	const image = card.locator("img");
@@ -192,14 +204,17 @@ async function checkEmpty(browser, width, locale, theme, authenticated, capture 
 	const text = card.locator("p"), actions = card.locator("button,a");
 	assert.equal(await actions.count(), 2);
 	if (width < 768) {
-		assert.equal(await text.evaluate(element => getComputedStyle(element).fontSize), "14px");
+		// The guest card has little text, so it uses a larger size.
+		assert.equal(await text.evaluate(element => getComputedStyle(element).fontSize), authenticated ? "14px" : "16px");
 		assert.ok(await text.evaluate(element => parseFloat(getComputedStyle(element).lineHeight) >= 20));
 		for (const action of await actions.all()) {
-			const bounds = await action.boundingBox(); assert.ok(bounds.width >= 44 && bounds.height >= 44);
+			const bounds = await action.boundingBox(); assert.ok(bounds.width >= 44 && bounds.height >= 44, `${authenticated ? "signed-in" : "guest"} ${width}px action "${await action.innerText()}" is ${Math.round(bounds.width)}x${Math.round(bounds.height)}`);
 			await action.click({ trial: true, position: { x: 3, y: 3 } });
 		}
 		if (authenticated) {
-			await actions.first().click({ position: { x: 3, y: 3 } });
+			// The main action goes to the dialogues; adding by hand opens the word editor.
+			assert.equal(await actions.first().getAttribute("href"), `${prefix}/dialogue`);
+			await actions.last().click({ position: { x: 3, y: 3 } });
 			await page.getByRole("dialog").getByRole("button", { name: t.close, exact: true }).click();
 		} else {
 			assert.equal(await actions.first().getAttribute("href"), `${prefix}/dialogue`);

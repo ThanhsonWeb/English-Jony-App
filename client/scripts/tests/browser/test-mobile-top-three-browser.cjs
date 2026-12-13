@@ -93,10 +93,11 @@ async function checkWordlist(browser, width, locale, theme) {
 	const { page, prefix } = await setup(browser, width, locale, theme, true);
 	await page.goto(`${baseURL}${prefix}/wordlist`);
 	const t = require(`../../../messages/${locale}.json`).Notebook;
-	const filters = page.locator('button[aria-pressed]');
+	// The banner counts are hidden on phones; the status chips are the visible filters, each with a count.
+	const filters = page.locator('button[aria-pressed]:visible');
 	await filters.first().waitFor();
 	await assertTheme(page, theme);
-	assert.deepEqual(await filters.allTextContents(), statuses.map(status => t[status]));
+	assert.deepEqual((await filters.allTextContents()).map(text => text.replace(/\d+$/, "")), statuses.map(status => t[status]));
 	await filters.nth(1).click();
 	assert.equal(await filters.nth(1).getAttribute("aria-pressed"), "true");
 	await assertNoOverflow(page);

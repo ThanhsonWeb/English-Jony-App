@@ -117,7 +117,7 @@ async function checkSubtitleWordStates(browser, theme, failures) {
 		await waitUntilInteractive(page);
 		await assertThemeApplied(page, theme);
 		await page.getByRole("button", { name: "Transcript" }).click();
-		await page.getByRole("button").filter({ has: page.locator("p.mt-1") }).first().click();
+		await page.locator("#dialogue-transcript-panel button").first().click();
 
 		const word = page.locator('.dialogue-subtitle-text [data-dictionary-token="true"]').filter({ hasText: /^are$/i });
 		await word.waitFor();

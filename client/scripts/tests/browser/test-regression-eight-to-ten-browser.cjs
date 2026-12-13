@@ -3,23 +3,29 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const baseURL = process.env.STUDYJONY_TEST_URL || "http://localhost:3000";
 const topicId = "000000000000000000000099";
+const dictionaryShown = process.env.STUDYJONY_TEST_DICTIONARY === "1";
 const fixedTime = new Date("2026-10-06T17:00:00Z"); // Oct 7 in Vietnam, Oct 6 in California.
 function deferred() { let resolve; const promise = new Promise(done => resolve = done); return { resolve, promise }; }
 const frame = page => page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-async function setup(browser, width, locale, theme, { guest = false, topics = [], words = [], activities = [] } = {}) {
+async function setup(browser, width, locale, theme, { guest = false, topics = [], words = [], activities = [], clockSensitive = false } = {}) {
 	const page = await browser.newPage({ viewport: { width, height: 740 }, hasTouch: width < 768, colorScheme: theme, timezoneId: "America/Los_Angeles" });
 	page.setDefaultTimeout(15000);
 	await page.clock.setFixedTime(fixedTime);
 	const messages = require(`../../../messages/${locale}.json`), prefix = locale === "en" ? "/en" : "";
-	const account = { _id: "A", name: "Fresh learner", email: "fresh@example.com", theme };
+	// The account language matches the page, otherwise the app switches language first.
+	const account = { _id: "A", name: "Fresh learner", email: "fresh@example.com", theme, language: locale };
 	let user = guest ? null : account, handler, topicPosts = 0;
 	const errors = [], storedWords = [...words];
-	page.on("pageerror", error => errors.push(error.message));
+	// The fixed test clock cannot reach the server, so date-based markup differs on first render.
+	const clockMismatch = text => clockSensitive && text.startsWith("Hydration failed because the server rendered text");
+	page.on("pageerror", error => { if (!clockMismatch(error.message)) errors.push(error.message); });
 	page.on("console", message => {
-		if (message.type() !== "error") return;
+		if (message.type() !== "error" || clockMismatch(message.text())) return;
+		// Dev-only React warning about the theme script in the root layout <head>.
+		if (message.text().startsWith("Encountered a script tag while rendering React component")) return;
 		if (message.text().startsWith("Failed to load resource") && message.location().url.includes("/api/v1/")) return;
-		// Topic Add Word's existing catch logs the deliberately injected network failure.
-		if (message.text().includes("TypeError: Failed to fetch") && page.url().includes(`/wordlist/${topicId}`)) return;
+		// Topic Add Word's existing catch logs the deliberately injected 400 and network failure.
+		if (/TypeError: Failed to fetch|Vocabulary was not saved/.test(message.text()) && page.url().includes(`/wordlist/${topicId}`)) return;
 		errors.push(message.text());
 	});
 	await page.addInitScript(theme => localStorage.setItem("studyjony-theme", theme), theme);
@@ -65,40 +71,44 @@ async function submitThreeTimes(form) {
 		form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
 	});
 }
-async function signupCase(browser, width, locale, theme) {
+// Email sign-in (there is no separate sign-up form: Google creates new accounts).
+async function loginCase(browser, width, locale, theme) {
 	const c = await setup(browser, width, locale, theme, { guest: true }), p = c.page, t = c.messages.Auth;
 	const attempts = Array.from({ length: 3 }, () => ({ started: deferred(), release: deferred() }));
 	let posts = 0, successes = 0;
 	c.handle(async (route, path) => {
-		if (!path.endsWith("/auth/signup")) return false;
+		if (!path.endsWith("/auth/credentials/login")) return false;
 		const number = posts++, attempt = attempts[number];
-		assert.ok(attempt, "No extra signup POST");
+		assert.ok(attempt, "No extra login POST");
+		const credentialAttempt = route.request().headers()["x-studyjony-auth-attempt"];
 		attempt.started.resolve(); await attempt.release.promise;
-		if (number === 0) await route.fulfill({ status: 400, json: { status: "fail", error: { code: 11000 } } });
+		if (number === 0) await route.fulfill({ status: 401, json: { status: "fail", message: "Email hoặc mật khẩu không chính xác!" } });
 		else if (number === 1) await route.abort("failed");
-		else { successes += 1; c.signIn(); await route.fulfill({ json: { status: "success", data: { user: c.account } } }); }
+		else { successes += 1; c.signIn(); await route.fulfill({ json: { status: "success", data: { user: c.account, credentialAttempt } } }); }
 		return true;
 	});
-	await c.goto("/signup");
+	await c.goto("/login");
 	const form = p.locator("form");
-	await p.locator("#signup-email").waitFor();
+	await p.locator("#login-email").waitFor();
+	await p.waitForFunction(() => document.documentElement.dataset.hydrated === "true");
 	await form.evaluate(form => form.requestSubmit()); await frame(p);
 	assert.equal(posts, 0, "Required-field validation is preserved");
-	await p.locator("#signup-email").fill("fresh@example.com");
-	await p.locator("#signup-password").fill("password-123");
-	await p.locator("#signup-password-confirm").fill("password-123");
+	await p.locator("#login-email").fill("fresh@example.com");
+	await p.locator("#login-password").fill("password-123");
 	for (let index = 0; index < attempts.length; index++) {
-		await submitThreeTimes(form); await attempts[index].started.promise;
+		// A newer sign-in replaces an older one by design, so the lock is the disabled button, not the handler.
+		await form.evaluate(form => form.requestSubmit()); await attempts[index].started.promise;
 		assert.equal(posts, index + 1);
-		const pending = form.getByRole("button", { name: t.signingUp, exact: true });
+		const pending = form.getByRole("button", { name: t.loggingIn, exact: true });
 		await pending.waitFor(); assert.equal(await pending.isDisabled(), true);
-		await submitThreeTimes(form); await frame(p); assert.equal(posts, index + 1);
+		await pending.evaluate(button => { button.click(); button.click(); }); await frame(p); assert.equal(posts, index + 1);
 		attempts[index].release.resolve();
 		if (index < 2) {
-			await form.getByRole("button", { name: t.signup, exact: true }).waitFor();
-			assert.equal(await form.getByRole("button", { name: t.signup, exact: true }).isEnabled(), true);
-			await form.getByRole("alert").filter({ hasText: index === 0 ? t.emailInUse : t.signupFailed }).waitFor();
-			assert.equal(await p.locator("#signup-email").inputValue(), "fresh@example.com");
+			const submit = form.locator('button[type="submit"]');
+			await form.getByRole("alert").filter({ hasText: index === 0 ? t.invalidCredentials : t.loginFailed }).waitFor();
+			await p.waitForFunction(() => !document.querySelector('form button[type="submit"]').disabled);
+			assert.equal(await submit.innerText(), t.login);
+			assert.equal(await p.locator("#login-email").inputValue(), "fresh@example.com");
 		}
 	}
 	await p.waitForURL(url => url.pathname === `${c.prefix}/wordlist`);
@@ -139,15 +149,15 @@ async function topicCase(browser, width, locale, theme) {
 		if (index < 2) {
 			await dialog.getByRole("button", { name: t.form.add, exact: true }).waitFor();
 			assert.equal(await dialog.getByRole("button", { name: t.form.add, exact: true }).isEnabled(), true);
-			await dialog.getByRole("alert").filter({ hasText: index === 0 ? "Test validation message" : t.form.addError }).waitFor();
+			await dialog.getByRole("alert").filter({ hasText: t.form.addError }).waitFor(); // Server text is not shown; one localized message.
 			assert.equal(await dialog.locator('[name="word"]').inputValue(), "book");
 		}
 	}
 	await dialog.waitFor({ state: "hidden" });
 	assert.equal(posts, 3); assert.equal(c.storedWords.length, 1);
-	await p.getByText("book", { exact: true }).first().waitFor();
+	await p.getByText("book", { exact: true }).locator("visible=true").first().waitFor();
 	await c.goto("/wordlist");
-	await p.getByText("book", { exact: true }).first().waitFor();
+	await p.getByText("book", { exact: true }).locator("visible=true").first().waitFor();
 	await c.finish();
 }
 async function heatmapCase(browser, width, locale, theme) {
@@ -159,18 +169,21 @@ async function heatmapCase(browser, width, locale, theme) {
 		{ date: "2026-10-06", count: 3, hasQualifiedStudy: true },
 		{ date: "2026-10-07", count: 0, hasQualifiedStudy: false },
 	];
-	const c = await setup(browser, width, locale, theme, { activities }), p = c.page, t = c.messages.Profile;
+	const c = await setup(browser, width, locale, theme, { activities, clockSensitive: true }), p = c.page, t = c.messages.Profile;
 	await c.goto("/profile");
-	const cells = p.locator("div.grid.grid-rows-7 > div[title]");
-	await cells.first().waitFor();
-	const tail = await cells.evaluateAll(cells => cells.slice(-6).map(cell => ({ title: cell.title, classes: cell.className })));
+	// Day cells are focusable buttons; their label carries the date and tooltip text.
+	const cells = p.locator("div.grid.grid-rows-7 > button[aria-label]");
+	// Wait for the mocked activities, not the server-rendered empty grid.
+	await p.waitForFunction(text => [...document.querySelectorAll("div.grid.grid-rows-7 > button[aria-label]")].some(cell => cell.getAttribute("aria-label").endsWith(text)), t.qualifiedActivityTooltip);
+	const tail = await cells.evaluateAll(cells => cells.slice(-6).map(cell => ({ title: cell.getAttribute("aria-label"), classes: cell.className })));
 	const levels = ["dark:bg-slate-900", "bg-emerald-600", "bg-emerald-950", "bg-emerald-950", "bg-emerald-800", "dark:bg-slate-900"];
 	for (let index = 0; index < tail.length; index++) assert.ok(tail[index].classes.includes(levels[index]));
 	assert.ok(tail[2].title.endsWith(t.qualifiedActivityTooltip));
 	assert.ok(tail[3].title.endsWith(t.qualifiedActivityTooltip));
 	const lastLabel = await p.evaluate(locale => new Date("2026-10-07T00:00:00").toLocaleDateString(locale), locale);
 	assert.ok(tail.at(-1).title.startsWith(lastLabel), "Includes the Vietnam day despite California device timezone");
-	await p.getByText(t.activitySummary.replace("{days}", "4").replace("{count}", "9"), { exact: true }).waitFor();
+	if (width >= 640) await p.getByText(t.activitySummary.replace("{days}", "4").replace("{count}", "9"), { exact: true }).waitFor();
+	else await p.locator("span.sm\\:hidden").filter({ hasText: /4\D+9/ }).first().waitFor(); // Short plural summary on phones.
 	if (width < 768) assert.equal(await p.getByRole("button", { name: c.messages.MiniDictionary.toggle, exact: true }).isVisible(), false, "Existing desktop-only dictionary visibility is preserved");
 	await c.finish();
 }
@@ -249,11 +262,12 @@ async function dictionaryCase(browser, width, locale, theme, withTopic) {
 	let cases = 0;
 	try {
 		for (const width of [320, 375, 430, 768, 1280]) for (const locale of ["vi", "en"]) for (const theme of ["light", "dark"]) {
-			await signupCase(browser, width, locale, theme); cases += 1;
+			await loginCase(browser, width, locale, theme); cases += 1;
 			await topicCase(browser, width, locale, theme); cases += 1;
 			await heatmapCase(browser, width, locale, theme); cases += 1;
-			if (width >= 768) for (const withTopic of [false, true]) { await dictionaryCase(browser, width, locale, theme, withTopic); cases += 1; }
-			console.log(`PASS ${width}px ${locale} ${theme}: signup/Add Word submission locks, heatmap${width >= 768 ? ", dictionary global/topic saves" : ", existing dictionary visibility"}`);
+			// The quick dictionary is hidden for now; set STUDYJONY_TEST_DICTIONARY=1 once it is shown again.
+			if (width >= 768 && dictionaryShown) for (const withTopic of [false, true]) { await dictionaryCase(browser, width, locale, theme, withTopic); cases += 1; }
+			console.log(`PASS ${width}px ${locale} ${theme}: sign-in/Add Word submission locks, heatmap${width >= 768 && dictionaryShown ? ", dictionary global/topic saves" : ""}`);
 		}
 		console.log(`PASS ${cases} browser cases`);
 	} finally { await browser.close(); }
