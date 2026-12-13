@@ -8,7 +8,8 @@ import { DEFAULT_LANGUAGE, guestLanguage } from "@/app/_lib/languagePreference.m
 import { selectedSessionCookies } from "@/i18n/accountLanguage.mjs";
 import FeedbackWidget from "@/app/_components/FeedbackWidget";
 
-export default async function LocaleLayout({ children, params }) {
+// modal: the @modal slot, which shows sign-in and sign-up over the current page during in-app navigation.
+export default async function LocaleLayout({ children, modal, params }) {
 	const { locale } = await params;
 
 	if (!hasLocale(routing.locales, locale)) {
@@ -20,7 +21,7 @@ export default async function LocaleLayout({ children, params }) {
 	return (
 		<NextIntlClientProvider>
 			<LanguagePreferenceProvider initialGuestLanguage={initialGuestLanguage}>
-				<DialogueBackgroundProgressProvider>{children}<FeedbackWidget /></DialogueBackgroundProgressProvider>
+				<DialogueBackgroundProgressProvider>{children}{modal}<FeedbackWidget /></DialogueBackgroundProgressProvider>
 			</LanguagePreferenceProvider>
 		</NextIntlClientProvider>
 	);

@@ -95,13 +95,13 @@ async function guestReminderToSignup(browser, locale, width) {
 		await reminder.getByRole("link", { name: f.messages.DialogueFeature.signIn, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/login`);
 		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath);
-		await f.page.getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
+		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/signup`);
 		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath);
-		await f.page.getByRole("link", { name: f.messages.Auth.login, exact: true }).click();
+		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.login, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/login`);
 		assert.equal(new URL(f.page.url()).searchParams.get("returnTo"), dialoguePath, "Switching back keeps the safe path");
-		await f.page.getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
+		await f.page.getByRole("dialog").getByRole("link", { name: f.messages.Auth.signup, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/signup`);
 		await submitSignup(f);
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}${dialoguePath}`);

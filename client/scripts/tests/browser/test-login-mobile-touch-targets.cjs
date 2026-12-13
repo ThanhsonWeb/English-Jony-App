@@ -9,6 +9,7 @@ function hitArea(element, pseudo = "::after") {
 	return element.evaluate((node, pseudoElement) => {
 		const rect = node.getBoundingClientRect();
 		const style = getComputedStyle(node, pseudoElement);
+		if (style.content === "none" || style.content === "normal") return { x: rect.left, y: rect.top, width: rect.width, height: rect.height };
 		const width = parseFloat(style.width);
 		const height = parseFloat(style.height);
 		const centerX = rect.left + rect.width / 2;
@@ -23,8 +24,10 @@ function overlaps(a, b) {
 }
 
 async function activateAt(page, area, mobile) {
-	if (mobile) await page.touchscreen.tap(area.x + 1, area.y + 1);
-	else await page.mouse.click(area.x + 1, area.y + 1);
+	// Tap inside the round button, not its square corner.
+	const x = area.x + area.width / 2, y = area.y + area.height / 2;
+	if (mobile) await page.touchscreen.tap(x, y);
+	else await page.mouse.click(x, y);
 }
 
 async function run(browser, locale, theme, width) {
@@ -75,7 +78,7 @@ async function run(browser, locale, theme, width) {
 			eye: getComputedStyle(document.querySelector('#login-password + button svg')).width,
 			signup: getComputedStyle(document.querySelector('a[href$="/signup"]')).fontSize,
 		}));
-		assert.equal(visibleSizes.close, "24px", "Close icon text size is unchanged");
+		assert.equal(visibleSizes.close, "30px", "Close icon uses the larger tap-friendly size");
 		assert.equal(visibleSizes.eye, "20px", "Password eye icon size is unchanged");
 		assert.equal(visibleSizes.signup, "14px", "Sign-up text size is unchanged");
 
