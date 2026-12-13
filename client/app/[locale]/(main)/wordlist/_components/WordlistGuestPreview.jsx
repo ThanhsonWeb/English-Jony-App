@@ -12,6 +12,7 @@ const sampleWords = [
 	{ english: "restaurant", ipa: "/ˈrestrɒnt/", vietnamese: "nhà hàng", example: "Let's eat at a restaurant.", match: "restaurant", status: "learning", pos: "n" },
 	{ english: "menu", ipa: "/ˈmenjuː/", vietnamese: "thực đơn", example: "Can I see the menu, please?", match: "menu", status: "mastered", pos: "n" },
 	{ english: "order", ipa: "/ˈɔːdə(r)/", vietnamese: "gọi món", example: "I'd like to order now.", match: "order", status: "review", pos: "v" },
+	{ english: "table", ipa: "/ˈteɪbl/", vietnamese: "cái bàn", example: "A table for two, please.", match: "table", status: "learning", pos: "n" },
 ];
 
 function highlight(example, match) {

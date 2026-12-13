@@ -305,11 +305,8 @@ export default function WordlistPage() {
 								<span className={styles.titlePhone}>{t("title")}</span>
 							</h1>
 						) : !user && !loading ? (
-							<h1>
-								<span className="sr-only">{t("title")}</span>
-								<span className={`${styles.titleWide} ${styles.totalNode} ${styles.guestTotal}`} aria-hidden="true">{t.rich("wordCount", { count: 0, num: chunks => <strong>{chunks}</strong> })}</span>
-								<span className={styles.titlePhone} aria-hidden="true">{t("title")}</span>
-							</h1>
+							// Guests see sample rows, so the banner shows the page title, not a "0 saved words" count.
+							<h1 className={styles.guestTitle}>{t("title")}</h1>
 						) : <h1>{t("title")}</h1>}
 						{!totalWords && <p>{t("subtitle")}</p>}
 					</div>

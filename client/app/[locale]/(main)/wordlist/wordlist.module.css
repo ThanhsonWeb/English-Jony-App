@@ -1327,15 +1327,24 @@
 .guestCtaActions :is(.primary, .secondary) { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 10px 20px; border-radius: 12px; font-size: 15px; font-weight: 650; white-space: nowrap; }
 @media (min-width: 768px) {
 	.page .firstWordEmpty.guestEmpty { display: none; }
-	.heroHeader[data-guest] .heroCopy p { display: none; }
 	.guestPreview .tableWrap .table th, .guestPreview .tableWrap .table td { padding-block: 13px; }
+	/* The sample table fills the screen: the invitation grows to the bottom instead of leaving an empty strip. */
+	.page:has(.guestPreview) { display: flex; flex-direction: column; }
+	.page:has(.guestPreview) :is(.container, .content, .mainColumn, .guestPreview, .tableWrap) { display: flex; flex: 1; flex-direction: column; }
+	.page:has(.guestPreview) .guestPreview > .toolbar { flex: none; }
+	.page:has(.guestPreview) .heroHeader { flex: none; }
+	.tableWrap > .guestCta { flex: 1; min-height: 132px; }
+}
+/* Short screens (small laptops): drop the 4th sample row so the invitation stays in view without scrolling. */
+@media (min-width: 768px) and (max-height: 819px) {
+	.guestPreview tbody tr:nth-child(n + 4) { display: none; }
 }
 @media (max-width: 1099px) {
 	.guestCta { flex-wrap: wrap; }
 	.guestCtaActions { width: 100%; }
 	.guestCtaActions > * { flex: 1; }
 }
-.guestTotal { cursor: default; }
+.guestTitle { text-shadow: 0 2px 14px rgb(0 0 0 / 45%); }
 .guestExample { display: inline-flex; align-items: center; gap: 12px; }
 /* The invitation is the footer of the sample table, so it reads as one block. */
 .tableWrap > .guestCta { margin-top: 0; padding: 14px 24px; border: 0; border-top: 1px solid var(--sj-border); border-radius: 0; }
