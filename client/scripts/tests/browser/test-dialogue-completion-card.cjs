@@ -88,7 +88,12 @@ async function assertAccessibleSelection(page) {
 	assert.deepEqual(result.violations.map(item => `${item.id}: ${item.help}`), [], "Vocabulary selection passes axe WCAG 2.1 AA checks");
 }
 
-async function assertFeedbackDoesNotCoverCompletionActions(f, width) {
+async function assertFeedbackDoesNotCoverCompletionActions(f, width, signedIn) {
+	// Signed-in learners reach Feedback from the account menu, so the floating launcher is guest-only.
+	if (signedIn) {
+		assert.equal(await f.page.getByRole("button", { name: f.feedbackMessages.button, exact: true }).count(), 0, "Signed-in pages show no floating Feedback launcher");
+		return;
+	}
 	const feedbackButton = f.page.getByRole("button", { name: f.feedbackMessages.button, exact: true });
 	await feedbackButton.scrollIntoViewIfNeeded();
 	const feedbackBox = await feedbackButton.boundingBox();
@@ -226,7 +231,7 @@ async function verifyCompletionCard(browser, locale, width, theme, signedIn) {
 				await actionBar.screenshot({ path: path.join(screenshotDirectory, "vi-390-light-guest-actions.png"), animations: "disabled" });
 			}
 		}
-		await assertFeedbackDoesNotCoverCompletionActions(f, width);
+		await assertFeedbackDoesNotCoverCompletionActions(f, width, signedIn);
 		assert.equal(f.writes, 0, "Viewing selection does not write learning progress");
 		await assertAccessibleSelection(f.page);
 		if ((locale === "vi" && width === 390 && theme === "light" && !signedIn)
@@ -260,7 +265,7 @@ async function verifySavedWordCountAndActions(browser) {
 		assert.ok(await card.getByRole("heading", { name: f.messages.dialogueCompletionTitle, exact: true }).isVisible());
 		assert.ok(await f.page.getByRole("button", { name: f.messages.continue, exact: true }).isVisible(), "Existing Continue action remains available");
 		assert.ok(await f.page.getByRole("link", { name: /^(Next:|Tiếp theo:)/ }).isVisible(), "Next Dialogue navigation remains available after saving words");
-		await assertFeedbackDoesNotCoverCompletionActions(f, 390);
+		await assertFeedbackDoesNotCoverCompletionActions(f, 390, true);
 		await assertAccessibleCard(f.page);
 		await f.page.evaluate(() => window.scrollTo(0, 0));
 		await f.page.screenshot({ path: path.join(screenshotDirectory, "en-390-light-post-save-celebration.png"), fullPage: false, animations: "disabled" });
