@@ -36,7 +36,6 @@ wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.
 			await context.route("**/_vercel/insights/**", route => route.request().url().endsWith("script.js") ? route.fulfill({ contentType: "application/javascript", body: analyticsScript }) : route.fulfill({ status: 204 }));
 			await context.route("**/api/v1/**", route => {
 				const path = new URL(route.request().url()).pathname;
-				if (path.endsWith("/credentials/signup")) return route.fulfill({ status: 400, json: { status: "fail", code: "passwordTooLong", message: "Password must be at most 72 UTF-8 bytes" } });
 				if (path.endsWith("/google/state")) return route.fulfill({ json: { status: "success", data: { state: "mock-state", clientId: "mock-client", redirectUri: baseURL + "/api/v1/auth/google/callback" } } });
 				return route.fulfill({ json: { status: "success", data: { user: null, vocabularies: [], topics: [], activities: [], progress: [] } } });
 			});

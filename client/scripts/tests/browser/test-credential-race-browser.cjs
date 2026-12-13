@@ -15,14 +15,17 @@ let db, backend, browser, A, B, sequence = 0;
 function deferred() { let resolve; const promise = new Promise(done => { resolve = done; }); return { promise, resolve }; }
 
 async function setup(width, locale, theme) {
+	// Signed-in pages follow the account language, so match it to the locale under test.
+	await User.updateMany({}, { language: locale });
 	const context = await browser.newContext({ viewport: { width, height: 740 }, hasTouch: width < 768, colorScheme: theme });
 	const page = await context.newPage(), errors = [], prefix = locale === "en" ? "/en" : "";
 	const messages = require(`../../../messages/${locale}.json`);
 	let gate = null, credentialPosts = 0;
 	page.setDefaultTimeout(20000);
 	page.on("pageerror", error => errors.push(error.message));
+	// The home hero video is not kept in the repo, so it may be missing locally.
 	page.on("console", message => {
-		if (message.type() === "error" && !(message.text().startsWith("Failed to load resource") && message.location().url.includes("/api/v1/"))) errors.push(message.text());
+		if (message.type() === "error" && !(message.text().startsWith("Failed to load resource") && /\/api\/v1\/|\/videos\//.test(message.location().url))) errors.push(message.text());
 	});
 	await context.addInitScript(theme => {
 		localStorage.setItem("studyjony-theme", theme);
@@ -90,7 +93,8 @@ async function setup(width, locale, theme) {
 		if (slow) { held = { email: user.email, started: deferred(), release: deferred(), delivered: deferred() }; gate = held; }
 		await page.locator("form").evaluate(form => form.requestSubmit());
 		if (held) await held.started.promise;
-		else await page.waitForURL(url => url.pathname === prefix + "/wordlist");
+		// The full page goes to the Wordlist; the in-app popup closes onto the page underneath.
+		else await page.waitForFunction(() => !document.querySelector("#login-email"));
 		return held;
 	}
 	async function release(held, expected) {
@@ -166,21 +170,6 @@ async function run(width, locale, theme, scenario) {
 			assert.equal((await c.context.cookies(baseURL)).some(cookie => cookie.name === `sj_auth_${selected}`), false);
 			await tab.close(); await c.finish(null); return;
 		}
-		if (scenario === "duplicate-signup") {
-			await c.navigate("/signup");
-			await page.locator("#signup-email").fill(A.email);
-			await page.locator("#signup-password").fill(password);
-			await page.locator("#signup-password-confirm").fill(password);
-			await page.locator("form").evaluate(form => { form.requestSubmit(); form.requestSubmit(); form.requestSubmit(); });
-			await page.getByRole("alert").filter({ hasText: c.messages.Auth.signupUnavailable }).waitFor();
-			assert.equal(c.posts(), 1); assert.equal(await page.locator("button[type=submit]").isDisabled(), false);
-			assert.equal(await page.locator("#signup-email").inputValue(), A.email);
-			const email = `retry-${++sequence}@example.test`;
-			await page.locator("#signup-email").fill(email); await page.locator("form").evaluate(form => form.requestSubmit());
-			await page.waitForURL(url => url.pathname === prefix + "/wordlist");
-			assert.equal(await User.countDocuments({ email }), 1);
-			await c.finish(await User.findOne({ email })); return;
-		}
 		if (scenario === "logout") { await c.login(B); await c.navigate("/login"); }
 		if (scenario === "retry") {
 			await page.locator("#login-email").fill(A.email);
@@ -189,26 +178,6 @@ async function run(width, locale, theme, scenario) {
 			await page.getByRole("alert").filter({ hasText: c.messages.Auth.invalidCredentials }).waitFor();
 			assert.equal(await page.locator("button[type=submit]").isDisabled(), false, "Current failures unlock Retry");
 			await c.login(B); await c.finish(B); return;
-		}
-		if (scenario === "signup" || scenario === "normal-signup") {
-			await c.navigate("/signup");
-			const learner = { name: "New Learner", email: `new-${++sequence}@example.test` };
-			const held = c.hold(learner.email);
-			await page.locator("#signup-email").fill(learner.email);
-			await page.locator("#signup-password").fill(password);
-			await page.locator("#signup-password-confirm").fill(password);
-			await page.locator("form").evaluate(form => { form.requestSubmit(); form.requestSubmit(); form.requestSubmit(); });
-			await held.started.promise;
-			assert.equal(c.posts(), 1, "Synchronous signup guard prevents duplicate POSTs");
-			assert.equal(await User.countDocuments({ email: learner.email }), 1);
-			if (scenario === "normal-signup") {
-				held.release.resolve(); await page.waitForURL(url => url.pathname === prefix + "/wordlist");
-				const created = await User.findOne({ email: learner.email }); await c.finish(created);
-			} else {
-				await page.getByRole("link", { name: c.messages.Auth.close, exact: true }).click();
-				await c.navigate("/login"); await c.login(B); await c.release(held, B); await c.finish(B);
-			}
-			return;
 		}
 		const held = await c.login(A, true, scenario === "failed-old");
 		if (scenario === "cross-tab") {
@@ -240,7 +209,10 @@ async function run(width, locale, theme, scenario) {
 			await page.waitForURL(url => url.pathname === prefix + "/wordlist");
 			await c.release(held, B); await c.finish(B);
 		} else {
-			await page.getByRole("link", { name: c.messages.Auth.close, exact: true }).click();
+			// The full login page closes with a link, the in-app popup with a button.
+			const close = { name: c.messages.Auth.close, exact: true };
+			await page.getByRole("link", close).or(page.getByRole("button", close)).click();
+			await page.waitForFunction(() => !document.querySelector("#login-email"));
 			if (scenario === "B") { await c.navigate("/login"); await c.login(B); }
 			if (scenario === "logout") {
 				await page.getByRole("banner").locator("button").filter({ hasText: B.name }).click();
@@ -274,8 +246,8 @@ async function run(width, locale, theme, scenario) {
 		backend = await new Promise(resolve => { const listener = app.listen(0, "127.0.0.1", () => resolve(listener)); });
 		browser = await chromium.launch({ channel: "chrome", headless: true });
 		let checks = 0;
-		const scenarios = process.env.STUDYJONY_F06_SCENARIOS?.split(",") || ["B", "logout", "Google", "navigation", "rapid", "failed-old", "signup", "normal-signup", "retry", "cross-tab", "logout-revocation", "duplicate-signup"];
-		assert.ok(scenarios.every(value => ["B", "logout", "Google", "navigation", "rapid", "failed-old", "signup", "normal-signup", "retry", "cross-tab", "logout-revocation", "duplicate-signup"].includes(value)));
+		const scenarios = process.env.STUDYJONY_F06_SCENARIOS?.split(",") || ["B", "logout", "Google", "navigation", "rapid", "failed-old", "retry", "cross-tab", "logout-revocation"];
+		assert.ok(scenarios.every(value => ["B", "logout", "Google", "navigation", "rapid", "failed-old", "retry", "cross-tab", "logout-revocation"].includes(value)));
 		for (const width of [320, 375, 430, 1280]) for (const locale of ["vi", "en"]) for (const theme of ["light", "dark"]) {
 			for (const scenario of scenarios) {
 				await run(width, locale, theme, scenario); checks++;

@@ -106,10 +106,15 @@ async function setup(browser, width = 1440, theme = "cream", state = "normal") {
 	await page.goto("http://localhost:3000/wordlist");
 	return { page, requests, errors };
 }
+// Wide screens filter by status from the banner: the word total shows all, each count card one status.
+const statusCardTone = { learning: "learning", mastered: "mastered", review: "dueToday" };
+function wideStatusButton(page, status) {
+	return status === "all" ? page.locator("h1 button[aria-pressed]")
+		: page.locator("button[aria-pressed]").filter({ has: page.locator(`[data-tone="${statusCardTone[status]}"]`) });
+}
 async function selectStatus(page, width, status) {
 	if (width >= 768) {
-		await page.locator('[aria-haspopup="listbox"]').click();
-		await page.getByRole("option", { name: messages[status], exact: true }).click();
+		await wideStatusButton(page, status).click();
 		return;
 	}
 	await page.locator(`[aria-label="${messages.status}"] button[aria-pressed]`).filter({ hasText: messages[status] }).click();
@@ -120,12 +125,15 @@ async function run() {
 		for (const width of [1440, 390]) {
 			for (const theme of ["light", "cream", "dark", "black", "system"]) {
 				const { page, requests, errors } = await setup(browser, width, theme);
-				if (width >= 768) assert.match(await page.locator('[aria-haspopup="listbox"]').getAttribute("aria-label"), new RegExp(messages.review));
-				else assert.equal(await page.locator(`[aria-label="${messages.status}"] button[aria-pressed="true"]`).innerText(), messages.review);
-				assert.deepEqual((await page.locator("tbody tr").allTextContents()).map(row => row.toLowerCase().includes("challenge")), [true], "Default Review filter shows the due fixture");
+				if (width >= 768) assert.equal(await wideStatusButton(page, "review").getAttribute("aria-pressed"), "true");
+				else assert.equal((await page.locator(`[aria-label="${messages.status}"] button[aria-pressed="true"]`).innerText()).replace(/\d+$/, ""), messages.review); // Chips show a count.
+				await page.locator("tbody tr").first().waitFor();
+				// "Due" lists every word to review, new words included.
+				assert.deepEqual((await page.locator("tbody tr th").allTextContents()).map(cell => cell.match(/^[a-z]+/)?.[0]), ["challenge", "travel"], "Default Review filter shows the due and new fixtures");
 				await selectStatus(page, width, "all");
 				await page.getByRole("rowheader", { name: /nature/ }).waitFor();
-				if (theme === "dark" || theme === "black") {
+				// The count cards are only in the wide banner.
+				if ((theme === "dark" || theme === "black") && width >= 768) {
 					for (const [tone, color, background] of [
 						["learning", "rgb(196, 181, 253)", "rgba(167, 139, 250, 0.16)"],
 						["dueToday", "rgb(252, 211, 77)", "rgba(251, 191, 36, 0.16)"],
@@ -168,7 +176,7 @@ async function run() {
 					theme === "system" ? "light" : theme,
 				);
 				await selectStatus(page, width, "review");
-				assert.equal(await page.locator("tbody tr").count(), 1);
+				assert.equal(await page.locator("tbody tr").count(), 2);
 				await selectStatus(page, width, "all");
 				await page
 					.getByRole("textbox", { name: messages.search })
@@ -258,63 +266,55 @@ async function run() {
 		await selectStatus(fallback.page, 390, "all");
 		await fallback.page.getByRole("rowheader", { name: /nature/ }).waitFor();
 		await fallback.page.getByRole("button", { name: messages.addWord, exact: true }).click();
-		// A word the built-in dictionary does not have, so the failed lookup is visible.
-		await fallback.page.locator('input[name="english"]').fill("tent");
+		// A made-up word the built-in dictionary cannot have, so the failed lookup is visible.
+		await fallback.page.locator('input[name="english"]').fill("glimbert");
 		await fallback.page.getByText(messages.lookupUnavailable).waitFor();
 		await fallback.page.locator('input[name="vietnamese"]').fill("xin chào");
 		await fallback.page.getByRole("button", { name: messages.save, exact: true }).click();
-		await fallback.page.getByRole("rowheader", { name: /tent/ }).waitFor();
+		await fallback.page.getByRole("rowheader", { name: /glimbert/ }).waitFor();
 		await fallback.page.close();
 		console.log("PASS manual save after dictionary failure");
 		for (const width of [1440, 390])
 			for (const mode of ["flashcard", "quiz", "write"]) {
 				const { page, requests, errors } = await setup(browser, width);
-				assert.equal((await page.locator("tbody tr").allTextContents()).length, 1, "Default Review shows only due words");
+				await page.locator("tbody tr").first().waitFor();
+				assert.equal(await page.locator("tbody tr").count(), 2, "Default Review shows the due and new words");
 				await page.getByRole("button", { name: messages.practice, exact: true }).click();
 				await page.locator(`[data-mode="${mode}"]`).click();
-				await page.waitForURL(`**/wordlist/review/${mode}`);
-				if (mode === "flashcard") {
-					await page
-						.getByRole("heading", { name: "challenge", exact: true })
-						.waitFor();
-					await page.getByRole("button", { name: /Còn mơ hồ/ }).click();
-					await page
-						.getByRole("heading", { name: "nature", exact: true })
-						.waitFor();
-				} else {
-					if (mode === "write")
-						await page.locator('input[type="text"]').first().fill("challenge");
-					else await page.getByRole("button", { name: /thu thach/ }).click();
-					await page
-						.getByRole("button", { name: "Kiểm tra", exact: true })
-						.click();
-					await page
-						.getByRole("button", { name: "Tiếp tục", exact: true })
-						.waitFor();
-				}
-				const review = requests.find((r) => r.path.endsWith("/review"));
-				assert.ok(review.path.includes(fixtures()[1]._id));
-				assert.equal(review.body.mode, mode === "write" ? "writing" : mode);
-				if (mode !== "flashcard") await page.getByRole("button", { name: "Tiếp tục", exact: true }).click();
-				for (const index of [0, 3, 4]) {
-					const word = fixtures()[index];
+				await page.waitForURL(url => url.pathname.endsWith(`/wordlist/review/${mode}`)); // May carry ?reviewMode=due
+				// The Due session holds the due word and the new word; answer each card once.
+				const due = fixtures().filter(word => ["challenge", "travel"].includes(word.english));
+				const seen = [];
+				for (let card = 0; card < due.length; card++) {
+					await page.getByText(`${card + 1}/${due.length}`).first().waitFor();
+					const text = await page.locator("main").innerText();
+					// Writing shows the meaning and asks for the English word.
+					const word = due.find(item => !seen.includes(item.english) && text.includes(mode === "write" ? item.vietnamese : item.english));
+					assert.ok(word, "Each card shows one of the due words");
+					seen.push(word.english);
 					if (mode === "flashcard") {
-						await page.getByRole("heading", { name: word.english, exact: true }).waitFor();
+						await page.getByRole("button", { name: /Lật thẻ để xem nghĩa/ }).click(); // Rating shows after the flip.
 						await page.getByRole("button", { name: /Còn mơ hồ/ }).click();
 					} else {
 						if (mode === "write") await page.locator('input[type="text"]').first().fill(word.english);
 						else await page.getByRole("button", { name: new RegExp(word.vietnamese) }).click();
 						await page.getByRole("button", { name: "Kiểm tra", exact: true }).click();
-						await page.getByRole("button", { name: "Tiếp tục", exact: true }).click();
+						// A correct answer moves on by itself after a short countdown ("Tiếp tục (2s)").
+						await page.getByRole("button", { name: /^Tiếp tục \(\d+s\)$/ }).waitFor();
 					}
 				}
-				await page.getByRole("button", { name: "Quay lại danh sách từ", exact: true }).click();
-				await page.waitForURL("**/wordlist");
-				assert.equal(requests.filter(r => r.path.endsWith("/review")).length, 4);
+				const reviews = requests.filter(r => r.path.endsWith("/review"));
+				assert.deepEqual(reviews.map(r => r.path.split("/")[4]).sort(), due.map(word => word._id).sort());
+				assert.ok(reviews.every(r => r.body.mode === (mode === "write" ? "writing" : mode)));
+				// Leave from the completion screen, not the in-session header button.
+				await page.getByRole("heading", { name: /^Hoàn thành/ }).waitFor(); // Title differs per mode.
+				await page.getByRole("button", { name: "Quay lại danh sách từ", exact: true }).last().click();
+				await page.waitForURL(url => url.pathname === "/wordlist");
+				assert.equal(requests.filter(r => r.path.endsWith("/review")).length, 2);
 				assert.deepEqual(errors, []);
 				await page.close();
 				console.log(
-					`PASS global ${width}px ${mode}: due first, existing review API`,
+					`PASS due review ${width}px ${mode}: due and new words, existing review API`,
 				);
 			}
 		for (const state of ["empty", "error", "unauthorized"]) {
@@ -326,20 +326,14 @@ async function run() {
 							? "emptyTitle"
 							: state === "error"
 								? "loadError"
-								: "unauthorized"
+								: "guestEmptyBody" // An expired session shows the guest invitation.
 					],
 				)
+				.locator("visible=true") // The title has a phone and a wide variant.
+				.first()
 				.waitFor();
-			assert.equal(
-				await page
-					.getByRole("link", { name: messages.reviewNow, exact: true })
-					.count(),
-				0,
-			);
-			assert.equal(
-				await page.getByRole("button", { name: messages.reviewNow, exact: true }).isDisabled(),
-				true,
-			);
+			// Without words there is nothing to review: no practice session link is offered.
+			assert.equal(await page.locator('a[href*="/wordlist/review/"]').count(), 0);
 			await page.close();
 			console.log(`PASS ${state} state`);
 		}
