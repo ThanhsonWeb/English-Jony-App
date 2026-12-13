@@ -5,7 +5,8 @@ import AuthButtons from "./AuthButtons";
 import { useAuth } from "../_contexts/AuthContext";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { useEffect, useRef, useState } from "react";
-import { User, LogOut, MessageSquareText, ChevronDown } from "lucide-react";
+import { User, LogOut, MessageSquare, MessageSquareText, ChevronDown } from "lucide-react";
+import { OPEN_FEEDBACK_EVENT } from "./FeedbackWidget";
 import ThemeSelector from "./ThemeSelector";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useTranslations } from "next-intl";
@@ -38,6 +39,7 @@ function UserAvatar({ user, avatarAlt }) {
 
 function Header() {
 	const t = useTranslations("Header");
+	const tFeedback = useTranslations("Feedback");
 	const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 	const dropdownRef = useRef(null);
 	const router = useRouter();
@@ -134,6 +136,17 @@ function Header() {
 										>
 											<User size={18} />
 											{t("profile")}
+										</button>
+										<button
+											onClick={() => {
+												setIsDropdownOpen(false);
+												window.dispatchEvent(new Event(OPEN_FEEDBACK_EVENT));
+											}}
+											aria-haspopup="dialog"
+											className="flex w-full cursor-pointer items-center gap-3 rounded-lg px-3 py-2 text-sm text-secondary transition hover:bg-surface-muted hover:text-main"
+										>
+											<MessageSquare size={18} aria-hidden="true" />
+											{tFeedback("button")}
 										</button>
 										{user.role === "admin" && (
 											<button

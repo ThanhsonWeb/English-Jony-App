@@ -4,11 +4,15 @@ import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { usePathname } from "@/i18n/navigation";
 import { MessageSquare, X } from "lucide-react";
+import { useAuth } from "@/app/_contexts/AuthContext";
 
 const initialForm = { type: "suggestion", message: "" };
+// Signed-in learners open the form from the account menu, which dispatches this event.
+export const OPEN_FEEDBACK_EVENT = "studyjony:open-feedback";
 
 export default function FeedbackWidget() {
 	const t = useTranslations("Feedback");
+	const { user, loading } = useAuth();
 	const pathname = usePathname();
 	const routePath = pathname.replace(/^\/(en|vi)(?=\/|$)/, "") || "/";
 	const isDialoguePractice =
@@ -23,6 +27,16 @@ export default function FeedbackWidget() {
 	const [error, setError] = useState("");
 	const dialogRef = useRef(null);
 	const honeypotRef = useRef(null);
+
+	useEffect(() => {
+		const openFromMenu = () => {
+			setStatus("idle");
+			setError("");
+			setOpen(true);
+		};
+		window.addEventListener(OPEN_FEEDBACK_EVENT, openFromMenu);
+		return () => window.removeEventListener(OPEN_FEEDBACK_EVENT, openFromMenu);
+	}, []);
 
 	useEffect(() => {
 		if (!open) return undefined;
@@ -93,7 +107,7 @@ export default function FeedbackWidget() {
 
 	return (
 		<>
-			<div className={keepsMobileContentClear ? "relative z-[90] flex justify-end px-4 pb-4 max-md:hidden md:contents" : "contents"}>
+			{!loading && !user && <div className={keepsMobileContentClear ? "relative z-[90] flex justify-end px-4 pb-4 max-md:hidden md:contents" : "contents"}>
 				<button
 					type="button"
 					onClick={() => {
@@ -109,7 +123,7 @@ export default function FeedbackWidget() {
 					<MessageSquare size={17} aria-hidden="true" />
 					<span aria-hidden="true" className="max-w-0 overflow-hidden opacity-0 transition-all duration-200 group-hover:ml-2 group-hover:max-w-24 group-hover:opacity-100 group-focus-visible:ml-2 group-focus-visible:max-w-24 group-focus-visible:opacity-100 motion-reduce:transition-none">{t("button")}</span>
 				</button>
-			</div>
+			</div>}
 
 			{open && (
 				<div
