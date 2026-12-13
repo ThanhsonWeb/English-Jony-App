@@ -1,6 +1,6 @@
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
-const { getLeaderboard } = require("../services/leaderboard");
+const { getLeaderboard, getPublicPreview } = require("../services/leaderboard");
 
 exports.getLeaderboard = catchAsync(async (req, res) => {
 	const { period = "month", timeframe = "current", limit = "10" } = req.query;
@@ -23,4 +23,10 @@ exports.getPublicProfile = catchAsync(async (req, res) => {
 		id, name, avatar, level, streakDays,
 		...(allTime ? { rank, lifetimeXp } : { monthlyRank: rank, monthlyXp: periodXp }),
 	} } });
+});
+
+exports.getPreview = catchAsync(async (req, res) => {
+	const leaderboard = await getPublicPreview({ limit: 3 });
+	res.set("Cache-Control", "public, max-age=300");
+	res.status(200).json({ status: "success", data: { leaderboard } });
 });

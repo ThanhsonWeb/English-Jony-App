@@ -81,8 +81,18 @@
 .previewBar { width: min(65%, 64px); height: 12px; border-radius: 6px; }
 .previewTable tbody tr:nth-child(2) .previewName { width: min(65%, 180px); }
 .previewTable tbody tr:nth-child(3) .previewName { width: min(40%, 120px); }
-.previewMessage { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 0; padding: 14px 8px; border-top: 1px solid var(--sj-border); color: var(--sj-text-secondary); font-size: 13px; line-height: 1.6; text-align: center; }
+.previewMessage { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 0; padding: 14px 8px;  color: var(--sj-brand-text); font-weight: 600; cursor: pointer; transition: background .18s; font-size: 14px; line-height: 1.6; text-align: center; }
 .previewMessage svg { flex-shrink: 0; color: var(--sj-brand-text); }
+.previewMessage:hover { background: var(--sj-hover); border-radius: 0 0 17px 17px; }
+.previewMessage:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: -2px; border-radius: 0 0 17px 17px; }
+.previewInitial { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; flex-shrink: 0; border-radius: 50%; background: var(--sj-primary-soft, var(--sj-surface-muted)); color: var(--sj-brand-text); font-size: 14px; font-weight: 700; }
+.previewRealName { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; color: var(--sj-text); }
+.previewValue { font-size: 14px; color: var(--sj-text-secondary); font-variant-numeric: tabular-nums; }
+.previewTable tbody tr:nth-child(3) .previewValue:last-child, .previewValue:last-child { color: var(--sj-text); font-weight: 600; }
+.previewYou { background: color-mix(in srgb, var(--sj-primary) 7%, transparent); color: var(--sj-text-secondary); font-size: 14px; }
+.previewYouBadge { padding: 3px 12px; border-radius: 999px; background: var(--sj-primary); color: #fff; font-size: 12px; font-weight: 650; }
+.previewHint { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0; padding: 10px 8px 0; border-top: 1px solid var(--sj-border); color: var(--sj-text-muted); font-size: 12px; line-height: 1.5; text-align: center; }
+.previewHint svg { flex-shrink: 0; }
 
 @media (max-width: 900px) {
 	.guestContent { width: 100%; max-width: none; }
@@ -534,7 +544,26 @@
 }
 
 /* Guest on larger screens: the invitation is the title, so the page heading is only read aloud. */
-@media (min-width: 640px) {
+@media (min-width: 640px) and (max-width: 767px) {
 	.pageHeader[data-guest] { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; overflow: hidden; clip-path: inset(50%); }
 	.pageHeader[data-guest] + .guestHero { padding-top: 32px; }
 }
+
+
+/* Guest on tablets and desktops: the same podium + list + side cards as a signed-in learner, with masked or blurred content. */
+.guestDesktop { display: none; }
+@media (min-width: 768px) {
+	.guestOld { display: none; }
+	.guestDesktop { display: block; }
+}
+.guestRace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(250px, 1fr); gap: 24px; align-items: start; }
+.guestBlurStack { display: grid; justify-items: center; gap: 12px; padding: 18px 0 6px; }
+.guestBlurStack .previewAvatar { width: 64px; height: 64px; }
+.guestBlurStack .previewName { width: 90px; }
+.guestJoinRow { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 52px; margin-top: 4px; border: 1px dashed var(--sj-border-strong); border-radius: 13px; color: var(--sj-brand-text); font-size: 14px; font-weight: 650; transition: background .18s; }
+.guestJoinRow:hover { background: var(--sj-hover); }
+.guestJoinRow:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 3px; }
+.guestInvite { display: flex; flex-direction: column; align-items: stretch; text-align: center; }
+.guestInvite img { width: 100%; height: auto; margin: -4px 0 6px; }
+.guestInvite p { margin: 6px 0 4px; color: var(--sj-text-secondary); font-size: 13px; line-height: 1.5; }
+.guestInviteLink { margin-top: 10px; color: var(--sj-brand-text); font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

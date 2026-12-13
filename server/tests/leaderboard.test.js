@@ -332,3 +332,18 @@ test("invalid filters and limits are rejected", async () => {
 test("leaderboard requires authentication", async () => {
 	assert.equal((await request("", null)).status, 401);
 });
+
+test("public preview needs no login and exposes only the masked all-time top three", async () => {
+	await learner("Nguyễn Văn An", 9000);
+	await learner("Single", 7000);
+	await learner("Tran Thi Binh", 6000);
+	await learner("Fourth Place", 100);
+	await learner("No Points", 0);
+	const response = await request("/preview", null);
+	assert.equal(response.status, 200);
+	assert.equal(response.cacheControl, "public, max-age=300");
+	const rows = response.body.data.leaderboard;
+	assert.deepEqual(rows.map(row => [row.rank, row.name, row.periodXp]), [[1, "An N.", 9000], [2, "Single", 7000], [3, "Binh T.", 6000]]);
+	for (const row of rows) assert.deepEqual(Object.keys(row).sort(), ["avatar", "level", "name", "periodXp", "photo", "rank", "streakDays"]);
+	assert.doesNotMatch(JSON.stringify(response.body), /example\.com|private-|Nguyễn|Current Learner/);
+});

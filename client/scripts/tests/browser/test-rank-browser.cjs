@@ -18,6 +18,7 @@ async function run() {
 			let profileMode = "normal";
 			const profileRequests = [];
 			const requests = [];
+			const previewRequests = [];
 			const person = (rank, self = false) => ({
 				id: self ? "self" : `user-${rank}`, rank, name: self ? "Current Learner" : `Learner ${rank}`,
 				avatar: "", periodXp: rank === null ? 0 : 1200 - rank * 10, lifetimeXp: rank === null ? 0 : self ? 27500 : 50000 - rank * 100, isCurrentUser: self,
@@ -39,6 +40,10 @@ async function run() {
 						rank: 2, lifetimeXp: 49800, streakDays: 3,
 						email: "never-show@example.com", password: "never-show",
 					} } } });
+				}
+				if (url.pathname === "/api/v1/leaderboard/preview") {
+					previewRequests.push(url.search);
+					return route.fulfill({ json: { status: "success", data: { leaderboard: [["Ann B.", 9000, 12], ["Cara D.", 5000, 9], ["Eve F.", 3000, 7]].map(([name, periodXp, level], index) => ({ rank: index + 1, name, avatar: "", photo: "", periodXp, level, streakDays: index })) } } });
 				}
 				if (url.pathname !== "/api/v1/leaderboard") return route.fulfill({ status: 401, json: { status: "fail" } });
 				requests.push(Object.fromEntries(url.searchParams));
@@ -138,7 +143,7 @@ async function run() {
 			assert.equal(await page.locator('tr[aria-current="true"]').count(), 0);
 			mode = "auth";
 			await open();
-			await page.getByRole("heading", { name: width <= 639 ? "What’s your rank?" : "Sign in to see the leaderboard!", exact: true }).waitFor();
+			await page.getByRole("heading", { name: "What’s your rank?", exact: true }).waitFor();
 			mode = "empty";
 			await page.context().clearCookies();
 			language = "vi";
@@ -154,9 +159,10 @@ async function run() {
 				const requestCount = requests.length;
 				await page.goto(`${process.env.RANK_TEST_URL || "http://localhost:3000"}/${locale}/rank`);
 				const phone = width <= 639;
-				const hero = page.getByRole("region", { name: phone ? messages.guest.shortTitle : messages.guest.title });
+				// Phones show the hero; larger screens show the invitation card beside the podium. Both are named by the short title.
+				const hero = page.getByRole("region", { name: messages.guest.shortTitle });
 				await hero.waitFor();
-				assert.equal(await hero.getByRole("listitem").count(), phone ? 0 : 3);
+				assert.equal(await hero.getByRole("listitem").count(), 0);
 				const login = hero.getByRole("link", { name: messages.guest.login, exact: true });
 				const signup = hero.getByRole("link", { name: messages.guest.signup, exact: true });
 				assert.match(await login.getAttribute("href"), /\/login$/);
@@ -164,12 +170,16 @@ async function run() {
 				if (phone) {
 					assert.equal(await page.getByRole("table").count(), 0, "Phones hide the preview");
 				} else {
+					const podium = page.getByRole("region", { name: messages.topThree });
+					await podium.getByText("Ann B.", { exact: true }).waitFor();
+					assert.equal(await podium.locator("article").count(), 3);
 					const preview = page.getByRole("region", { name: messages.leaderboard, exact: true });
-					assert.equal(await preview.locator("tbody tr").count(), 3);
-					assert.equal(await preview.getByRole("columnheader").count(), 5);
-					await preview.getByText(messages.guest.previewMessage, { exact: true }).waitFor();
+					assert.equal(await preview.locator("tbody tr").count(), 5, "Four blurred rows plus the placeholder for you");
+					assert.equal(await preview.getByRole("columnheader").count(), 3);
+					assert.deepEqual(await preview.getByRole("link").evaluateAll(links => links.map(link => link.getAttribute("href").replace(/^\/(vi|en)/, ""))), ["/login"], "Only the join link is interactive");
+					assert.equal(await preview.locator("button").count(), 0, "Preview contains no real profiles");
 					assert.doesNotMatch(await page.locator("main").innerText(), /Current Learner|Learner \d|27,500|never-show/);
-					assert.equal(await preview.locator("button, a").count(), 0, "Preview contains no real profiles");
+					assert.ok(previewRequests.length > 0, "Guests load the masked public top three");
 				}
 				await hero.locator("img").evaluate(image => image.decode());
 				const artwork = await hero.locator("img").evaluate(image => {
@@ -187,7 +197,7 @@ async function run() {
 					assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, `${locale}/${theme}: no horizontal overflow`);
 					await page.screenshot({ path: path.join(os.tmpdir(), `studyjony-rank-guest-${locale}-${theme}-${width}.png`), fullPage: true });
 				}
-				assert.equal(requests.length, requestCount, "Logged-out preview never requests protected rankings");
+				assert.equal(requests.length, requestCount, "Logged-out view never requests protected rankings");
 				assert.equal(await page.getByRole("button", { name: messages.week, exact: true }).count(), 0, "Guest preview has no active ranking filters");
 			}
 			assert.deepEqual(errors, []);

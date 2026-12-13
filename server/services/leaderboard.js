@@ -113,4 +113,27 @@ async function getLeaderboard({ userId, period = "month", timeframe = "current",
 	};
 }
 
-module.exports = { getPeriodBounds, getLeaderboard };
+// "Nguyễn Văn An" -> "An N." so a signed-out visitor never sees a full real name.
+function maskName(name) {
+	const parts = String(name ?? "").trim().split(/\s+/).filter(Boolean);
+	if (parts.length < 2) return parts[0] || "Learner";
+	return `${parts.at(-1)} ${Array.from(parts[0])[0].toUpperCase()}.`;
+}
+
+// All-time top for signed-out visitors: masked name, avatar, level, streak and total XP only. No ids or emails.
+async function getPublicPreview({ limit = 3, now = new Date() } = {}) {
+	const rows = await User.find({ totalXp: { $gt: 0 }, ...activeAccountFilter() })
+		.sort({ totalXp: -1, _id: 1 }).limit(limit).select("name avatar photo totalXp").lean();
+	const streaks = await getStudyStreaks(rows.map(row => String(row._id)), now);
+	return rows.map((row, index) => ({
+		rank: index + 1,
+		name: maskName(row.name),
+		avatar: row.avatar || "",
+		photo: row.photo || "",
+		periodXp: row.totalXp,
+		level: getLearnerLevel(row.totalXp).level,
+		streakDays: streaks.get(String(row._id))?.streakDays ?? 0,
+	}));
+}
+
+module.exports = { getPeriodBounds, getLeaderboard, getPublicPreview, maskName };
