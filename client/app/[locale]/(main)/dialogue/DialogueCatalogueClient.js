@@ -546,7 +546,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 							{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
 						</span>
 					</div>
-					<p className="mb-3 line-clamp-2 min-h-10 text-sm leading-5 text-slate-400">
+					<p className="mb-3 line-clamp-1 text-sm leading-5 text-slate-400">
 						{getLocalizedCourseValue(course, "description")}
 					</p>
 

@@ -2,7 +2,7 @@ const greetingsAndIntroductions = {
 	courseId: "greetings-and-introductions",
 	contentType: "dialogue",
 	level: "a1",
-	title: "Chào hỏi & Giới thiệu bản thân",
+	title: "Giới thiệu bản thân",
 	description:
 		"Practice greeting people, introducing yourself, asking simple questions, and saying goodbye.",
 	characters: ["Emma", "Ben"],
