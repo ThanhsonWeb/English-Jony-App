@@ -15,6 +15,7 @@ import {
 	LoaderCircle,
 	Plane,
 	Search,
+	Sparkles,
 	FolderOpen,
 	Utensils,
 } from "lucide-react";
@@ -47,6 +48,8 @@ const courseImages = {
 	"naruto-season-1": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 };
+// Shown first to new learners under "Start here"; falls back to the easiest A1 course if it is missing.
+const STARTER_COURSE_ID = "greetings-and-introductions";
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",
@@ -148,6 +151,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const sparseCategories = useMemo(() => new Set(topicCategories.filter(category =>
 		courses.filter(course => matchesCourseCategory(course, category)).length < MIN_CATEGORY_COURSES)), [courses]);
 	const shownCategories = dialogueCategories.filter(category => !sparseCategories.has(category));
+	const categoryCounts = useMemo(() => Object.fromEntries(dialogueCategories.map(category => [category,
+		category === "all" ? courses.length : courses.filter(course => matchesCategory(course, category, sparseCategories)).length])), [courses, sparseCategories]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const {
@@ -331,16 +336,26 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		const completedByDialogue = new Map((progressByLesson[course.id] || []).map(entry => [entry.dialogueId, new Set((entry.completedTaskIds || []).map(String))]));
 		let href = `/dialogue/${course.id}`;
 		let nextDialogue = null;
+		let dialogueStats = null;
 		for (const dialogue of course.dialogues) {
-			const nextTask = dialogue.tasks.find(task => !completedByDialogue.get(dialogue.id)?.has(String(task.id)));
+			const completedIds = completedByDialogue.get(dialogue.id);
+			const nextTask = dialogue.tasks.find(task => !completedIds?.has(String(task.id)));
 			if (nextTask) {
 				href = `/dialogue/${course.id}/${dialogue.id}/${nextTask.id}`;
 				nextDialogue = dialogue;
+				// The banner shows how far the learner is in this dialogue, the one "Continue" opens.
+				dialogueStats = {
+					completedTaskCount: dialogue.tasks.filter(task => completedIds?.has(String(task.id))).length,
+					totalTaskCount: dialogue.tasks.length,
+				};
 				break;
 			}
 		}
+		const stats = courseStats[course.id];
+		const progress = dialogueStats || stats;
+		const progressPercent = progress.totalTaskCount ? Math.round((progress.completedTaskCount / progress.totalTaskCount) * 100) : 0;
 		const imageId = Object.entries(combinedCourses).find(([, secondaryId]) => secondaryId === course.id)?.[0] || course.id;
-		return { course, stats: courseStats[course.id], href, imageId, nextDialogue };
+		return { course, stats, progress: { ...progress, progressPercent }, href, imageId, nextDialogue };
 	}, [allCourses, courseStats, hasConfirmedProgress, progressByLesson, userId]);
 
 	const normalizedSearch = search.trim().toLocaleLowerCase(locale);
@@ -377,10 +392,23 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		(course) => courseMatchesFilters(course) && courseMatchesCategory(course),
 	);
 	const groupedView = selectedCategory === "all" && !normalizedSearch;
+	// New learners (nothing started yet) get the easiest A1 course on top. It links to the A1 half of a combined
+	// A1–A2 course, so the card shows A1 and only that half's counts.
+	const hasAnyProgress = Object.values(courseStats).some(stats => stats.isStarted);
+	const starterId = visibleCourses.some(course => course.id === STARTER_COURSE_ID)
+		? STARTER_COURSE_ID
+		: sortByLevel(visibleCourses).find(course => getCourseRank(course) === levelRank.a1)?.id;
+	const starterCourse = groupedView && hasConfirmedProgress && !hasAnyProgress && selectedLevel !== "intermediate" && selectedLevel !== "advanced" && starterId
+		? lessonData[starterId]
+		: null;
 	const sections = groupedView
 		? shownCategories
 			.filter(category => category !== "all")
-			.map(category => ({ category, items: sortByLevel(visibleCourses.filter(course => matchesCategory(course, category, sparseCategories))) }))
+			.map(category => {
+				const all = visibleCourses.filter(course => matchesCategory(course, category, sparseCategories));
+				// The starter course already sits on top, so its section skips it but still counts it.
+				return { category, total: all.length, items: sortByLevel(all.filter(course => course.id !== starterCourse?.id)) };
+			})
 			.filter(section => section.items.length)
 			// Sections open with their easiest course; ties keep the bigger section first.
 			.sort((a, b) => getCourseRank(a.items[0]) - getCourseRank(b.items[0]) || b.items.length - a.items.length)
@@ -464,6 +492,71 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		</Link>
 	);
 
+	const renderCourseCard = (course) => {
+		const primaryStats = courseStats[course.id];
+		const secondary = course.secondaryCourseId ? lessonData[course.secondaryCourseId] : null;
+		const secondaryStats = secondary && courseStats[secondary.id];
+		const stats = secondaryStats ? { ...primaryStats, isCompleted: primaryStats.isCompleted || secondaryStats.isCompleted, isStarted: primaryStats.isStarted || secondaryStats.isStarted } : primaryStats;
+		const targetId = secondaryStats?.isStarted && (!primaryStats.isStarted || secondaryStats.latestUpdatedAt > primaryStats.latestUpdatedAt) ? secondary.id : course.id;
+		const statusLabel = !hasConfirmedProgress
+			? null
+			: stats.isCompleted
+				? t("completed")
+				: stats.isStarted
+					? t("learning")
+					: null;
+		const statusClassName = stats.isCompleted
+			? "border-sky-400/40 bg-sky-950/85 text-sky-300"
+			: "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300";
+		const exerciseCount = primaryStats.totalTaskCount + (secondaryStats?.totalTaskCount || 0);
+
+		return (
+			<Link
+				key={course.id}
+				href={`/dialogue/${targetId}`}
+				className={`group h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none flex`}
+			>
+				{/* Thumbnail */}
+				<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden rounded-[14px] bg-slate-900">
+					<Image
+						src={getCourseImage(course.id)}
+						alt={getLocalizedCourseValue(course, "title")}
+						fill
+						className="object-cover transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+						sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+					/>
+					<div className="absolute inset-0 bg-gradient-to-t from-[#0b1424]/30 via-transparent to-transparent" />
+					{statusLabel && (
+						<span className={`absolute bottom-2 right-2 rounded-md border px-2.5 py-1 text-[10px] font-semibold shadow-sm backdrop-blur-md ${statusClassName}`}>
+							{stats.isCompleted && <span aria-hidden="true" className="mr-1">✓</span>}{statusLabel}
+						</span>
+					)}
+				</div>
+
+				{/* Content */}
+				<div className="flex flex-1 flex-col px-1 pb-1 pt-2 sm:pt-3">
+					{/* Long titles wrap to a second line instead of being cut off. */}
+					<div className="mb-3 flex min-w-0 items-start gap-2">
+						<h3 className="min-w-0 flex-1 line-clamp-2 break-words text-lg font-bold leading-snug text-slate-50 transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
+							{getLocalizedCourseValue(course, "title")}
+						</h3>
+						<span className="mt-0.5 shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">
+							{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
+						</span>
+					</div>
+					<p className="mb-3 line-clamp-2 min-h-10 text-sm leading-5 text-slate-400">
+						{getLocalizedCourseValue(course, "description")}
+					</p>
+
+					<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-secondary">
+						<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })} · {t("exercises", { count: exerciseCount })}</span>
+						<ArrowRight size={14} className="shrink-0 text-emerald-400 opacity-0 transition duration-200 group-hover:translate-x-1 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
+					</div>
+				</div>
+			</Link>
+		);
+	};
+
 	const renderSearch = () => (
 		<div className="flex gap-2">
 			<label className="relative block min-w-0 flex-1">
@@ -513,7 +606,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 							<circle cx="60" cy="110" r="1.5" fill="currentColor" />
 						</svg>
 					)}
-					<div className="relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 sm:py-7 lg:px-8">
+					<div className={`relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 lg:px-8 ${continueTarget ? "" : "sm:py-7"}`}>
 						<div className={`min-w-0 max-w-lg ${continueTarget ? "md:max-w-[56%] lg:max-w-[52%]" : "md:max-w-[44%]"}`}>
 							<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
 								{t.rich("title", {
@@ -530,22 +623,20 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 										<h2 className="min-w-0 truncate text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
 										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
 									</div>
-									<p className="mt-1.5 line-clamp-1 max-w-md text-sm leading-6 text-secondary max-sm:hidden">{getLocalizedCourseValue(continueTarget.course, "description")}</p>
-									<div className="mt-3 flex max-w-sm items-center gap-3">
-										<div className="h-2 flex-1 overflow-hidden rounded-full bg-surface-muted">
-											<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.stats.progressPercent}%` }} />
-										</div>
-										<span className="shrink-0 text-sm font-semibold tabular-nums text-secondary">
-											{t("completedCount", { completed: continueTarget.stats.completedTaskCount, total: continueTarget.stats.totalTaskCount })}
+									{/* Kept compact so this banner is exactly as tall as the guest banner (220px on tablet and desktop). */}
+									<div className="mt-3 flex max-w-sm items-baseline justify-between gap-3 text-sm">
+										<span className="min-w-0 truncate font-medium text-main">
+											{continueTarget.nextDialogue && t("currentLesson", { title: getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale) })}
+										</span>
+										<span className="shrink-0 font-semibold tabular-nums text-secondary">
+											{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
 										</span>
 									</div>
-									<div className="mt-4 flex min-w-0 items-center gap-4 max-sm:mt-3">
+									<div className={`mt-2 h-2 max-w-sm overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
+										<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
+									</div>
+									<div className="mt-3 flex min-w-0 items-center gap-4">
 										{continueButton}
-										{continueTarget.nextDialogue && (
-											<span className="min-w-0 truncate text-sm text-secondary max-sm:hidden">
-												{t("upNext", { title: getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale) })}
-											</span>
-										)}
 									</div>
 								</>
 							) : (
@@ -578,10 +669,36 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				{/* ==================== OTHER COURSES / DISCOVERY ==================== */}
 
 				<section className="mt-6 pb-10 max-sm:mt-3">
-					<h2 className="sr-only">{t("explore")}</h2>
+					{/* Desktop: categories in a sticky menu on the left. Smaller screens: the chip row above the cards. */}
+					<div className="xl:grid xl:grid-cols-[272px_minmax(0,1fr)] xl:items-start xl:gap-6">
+					<aside className="hidden self-stretch border-r border-app pr-6 xl:block">
+						<div style={{ top: headerHeight + 16 }} className="sticky">
+							<h2 className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-secondary">{t("categoryHeading")}</h2>
+							<nav aria-label={t("categoryNavLabel")} className="flex flex-col gap-1">
+								{shownCategories.map(category => {
+									const isActive = selectedCategory === category;
+									const Icon = categoryIcons[category];
+									return (
+										<button
+											key={category}
+											type="button"
+											aria-pressed={isActive}
+											onClick={() => setSelectedCategory(category)}
+											className={`flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl border px-3 py-2 text-left text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary ${isActive ? "border-teal-500/35 bg-teal-500/15 text-brand-text" : "border-transparent text-secondary hover:bg-hover hover:text-main"}`}
+										>
+											<Icon className={`h-5 w-5 shrink-0 ${isActive ? "text-primary" : ""}`} strokeWidth={1.8} aria-hidden="true" />
+											<span className="min-w-0 flex-1 truncate">{t(`categories.${category}`)}</span>
+											<span className={`min-w-8 rounded-full px-2 py-1 text-center text-xs tabular-nums ${isActive ? "bg-teal-500/20 text-brand-text" : "bg-surface-muted text-secondary"}`}>{categoryCounts[category]}</span>
+										</button>
+									);
+								})}
+							</nav>
+						</div>
+					</aside>
 					<div className="min-w-0">
 						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2">
-							<div className="flex min-w-0 flex-1 items-center gap-1">
+							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:flex-1 xl:truncate">{t("explore")}</h2>
+							<div className="flex min-w-0 flex-1 items-center gap-1 xl:hidden">
 								{categoryScroll.left && (
 									<button
 										type="button"
@@ -605,12 +722,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									{shownCategories.map((category) => {
 										const isActive = selectedCategory === category;
 										const Icon = categoryIcons[category];
-										const count =
-											category === "all"
-												? courses.length
-												: courses.filter((course) =>
-																matchesCategory(course, category, sparseCategories),
-													).length;
+										const count = categoryCounts[category];
 										return (
 											<button
 												key={category}
@@ -659,77 +771,23 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						<div className="min-w-0">
 							{visibleCourses.length > 0 ? (
 								<div className="space-y-6">
-								{sections.map(({ category, items }) => {
+								{starterCourse && (
+									<section data-testid="dialogue-start-here">
+										<div className="mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+											<h3 className="flex items-center gap-2 text-lg font-bold text-main"><Sparkles size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t("startHere")}</h3>
+											<p className="text-sm text-secondary">{t("startHereHint")}</p>
+										</div>
+										<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+											{renderCourseCard(starterCourse)}
+										</div>
+									</section>
+								)}
+								{sections.map(({ category, items, total }) => {
 									const Icon = category ? categoryIcons[category] : null;
 									return <section key={category || "results"}>
-									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({items.length})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className={`inline-flex cursor-pointer items-center gap-1 text-sm font-medium text-brand-text hover:underline ${items.length === 4 ? "xl:hidden" : ""}`}>{t("viewCategory", { count: items.length })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
-									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-									{(category ? items.slice(0, 4) : items).map((course, index) => {
-										const primaryStats = courseStats[course.id];
-										const secondary = course.secondaryCourseId ? lessonData[course.secondaryCourseId] : null;
-										const secondaryStats = secondary && courseStats[secondary.id];
-										const stats = secondaryStats ? { ...primaryStats, isCompleted: primaryStats.isCompleted || secondaryStats.isCompleted, isStarted: primaryStats.isStarted || secondaryStats.isStarted } : primaryStats;
-										const targetId = secondaryStats?.isStarted && (!primaryStats.isStarted || secondaryStats.latestUpdatedAt > primaryStats.latestUpdatedAt) ? secondary.id : course.id;
-										const statusLabel = !hasConfirmedProgress
-											? null
-											: stats.isCompleted
-												? t("completed")
-												: stats.isStarted
-													? t("learning")
-													: null;
-										const statusClassName = stats.isCompleted
-											? "border-sky-400/40 bg-sky-950/85 text-sky-300"
-											: "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300";
-										const exerciseCount = primaryStats.totalTaskCount + (secondaryStats?.totalTaskCount || 0);
-
-										return (
-											<Link
-												key={course.id}
-												href={`/dialogue/${targetId}`}
-															className={`group h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none ${index === 3 ? "hidden xl:flex" : "flex"}`}
-											>
-												{/* Thumbnail */}
-													<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden rounded-[14px] bg-slate-900">
-													<Image
-														src={getCourseImage(course.id)}
-													alt={getLocalizedCourseValue(course, "title")}
-														fill
-																			className="object-cover transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
-														sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-													/>
-
-													<div className="absolute inset-0 bg-gradient-to-t from-[#0b1424]/30 via-transparent to-transparent" />
-
-												{statusLabel && <span
-																						className={`absolute bottom-2 right-2 rounded-md border px-2.5 py-1 text-[10px] font-semibold shadow-sm backdrop-blur-md ${statusClassName}`}
-													>
-																	{stats.isCompleted && <span aria-hidden="true" className="mr-1">✓</span>}{statusLabel}
-													</span>}
-												</div>
-
-												{/* Content */}
-															<div className="flex flex-1 flex-col px-1 pb-1 pt-2 sm:pt-3">
-															<div className="mb-3 flex min-w-0 items-center gap-2">
-																		<h3 className="min-w-0 flex-1 line-clamp-1 text-lg font-bold text-slate-50 transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
-															{getLocalizedCourseValue(course, "title")}
-														</h3>
-																								<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">
-										{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
-														</span>
-													</div>
-																				<p className="mb-3 line-clamp-2 min-h-10 text-sm leading-5 text-slate-400">
-																					{getLocalizedCourseValue(course, "description")}
-																				</p>
-
-															<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-secondary">
-																	<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })} · {t("exercises", { count: exerciseCount })}</span>
-																				<ArrowRight size={14} className="shrink-0 text-emerald-400 opacity-0 transition duration-200 group-hover:translate-x-1 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
-															</div>
-
-												</div>
-											</Link>
-										);
-									})}
+									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({total})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="inline-flex cursor-pointer items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: total })} <ArrowRight size={16} aria-hidden="true" /></button>}</div>}
+									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+									{(category ? items.slice(0, 3) : items).map(course => renderCourseCard(course))}
 									</div>
 								</section>})}
 								</div>
@@ -750,6 +808,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								</div>
 							)}
 						</div>
+					</div>
 					</div>
 				</section>
 			</div>

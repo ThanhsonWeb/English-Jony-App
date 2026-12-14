@@ -17,6 +17,11 @@
 	display: none;
 }
 
+/* On cream the muted surface is nearly the banner colour, so the empty part of the progress bar uses the darker border tone. */
+:global(html[data-theme="cream"]) .progressTrack {
+	background: var(--sj-border);
+}
+
 @media (max-width: 639px) {
 	.glow {
 		display: none;
