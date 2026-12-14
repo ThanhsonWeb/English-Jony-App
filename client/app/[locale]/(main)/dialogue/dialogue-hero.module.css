@@ -13,6 +13,19 @@
 	background: linear-gradient(270deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 25%, color-mix(in srgb, var(--sj-hero) 65%, transparent) 40%, transparent 52%);
 }
 
+/* On large screens the picture is narrower (2/5, then 1/3), so the fade reaches further left. */
+@media (min-width: 1024px) {
+	.overlayEnd {
+		background: linear-gradient(270deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 52%, color-mix(in srgb, var(--sj-hero) 60%, transparent) 59%, transparent 65%);
+	}
+}
+
+@media (min-width: 1280px) {
+	.overlayEnd {
+		background: linear-gradient(270deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 58%, color-mix(in srgb, var(--sj-hero) 60%, transparent) 65%, transparent 71%);
+	}
+}
+
 /* Soft theme-colour glow in the bottom-right of the "continue learning" banner. On the warm cream theme it looks dirty, so it stays hidden there (and on phones, where the banner has no background). */
 .glow {
 	position: absolute;

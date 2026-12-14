@@ -150,6 +150,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	}, [allCourses]);
 	const sparseCategories = useMemo(() => new Set(topicCategories.filter(category =>
 		courses.filter(course => matchesCourseCategory(course, category)).length < MIN_CATEGORY_COURSES)), [courses]);
+	// Every course is A1–A2 for now, so a level filter has nothing to narrow. It returns by itself with the first B1+ course.
+	const showLevelFilter = courses.some(course => ["intermediate", "advanced"].includes(getCourseLevelFilter(course.level)));
 	const shownCategories = dialogueCategories.filter(category => !sparseCategories.has(category));
 	const categoryCounts = useMemo(() => Object.fromEntries(dialogueCategories.map(category => [category,
 		category === "all" ? courses.length : courses.filter(course => matchesCategory(course, category, sparseCategories)).length])), [courses, sparseCategories]);
@@ -571,7 +573,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-4 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
 				/>
 			</label>
-			<div className="sm:hidden">{renderLevelFilter(true)}</div>
+			{showLevelFilter && <div className="sm:hidden">{renderLevelFilter(true)}</div>}
 		</div>
 	);
 
@@ -581,10 +583,10 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				{/* ==================== HERO SECTION ==================== */}
 				<section className="relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center">
 					{continueTarget ? (
-						// The banner shows the course being studied. Its art fills the left half and fades into the banner right where
+						// The banner shows the course being studied. Its art fills the left side (one third on large screens) and fades into the banner right where
 						// the text begins, so text and picture read as one block.
-						<div className="absolute inset-y-0 left-0 w-1/2 max-sm:hidden" style={{ maskImage: "linear-gradient(270deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(270deg, transparent, black 9%)" }} aria-hidden="true">
-							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="50vw" className="object-cover object-[50%_10%]" />
+						<div className="absolute inset-y-0 left-0 w-1/2 max-sm:hidden lg:w-2/5 xl:w-1/3" style={{ maskImage: "linear-gradient(270deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(270deg, transparent, black 9%)" }} aria-hidden="true">
+							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="(min-width: 1280px) 34vw, (min-width: 1024px) 40vw, 50vw" className="object-cover object-[50%_10%]" />
 						</div>
 					) : (
 						<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
@@ -595,7 +597,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						<div className={heroStyles.glow} aria-hidden="true" />
 					)}
 					<div className={`relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 lg:px-8 ${continueTarget ? "" : "sm:py-7"}`}>
-						<div className={`min-w-0 ${continueTarget ? "md:ml-[50%] md:pl-4 lg:pl-10" : "max-w-lg md:max-w-[44%]"}`}>
+						<div className={`min-w-0 ${continueTarget ? "md:ml-[50%] md:pl-4 lg:ml-[40%] lg:pl-8 xl:ml-[33.333%] xl:pl-10" : "max-w-lg md:max-w-[44%]"}`}>
 							<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
 								{t.rich("title", {
 									accent: (text) => (
@@ -611,20 +613,25 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 										<h2 className="min-w-0 truncate text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
 										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
 									</div>
-									{/* Kept compact so this banner is exactly as tall as the guest banner (220px on tablet and desktop). */}
-									<div className="mt-3 flex items-baseline justify-between gap-3 text-sm">
-										<span className="min-w-0 truncate font-medium text-main">
-											{continueTarget.nextDialogue && t("currentLesson", { title: getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale) })}
-										</span>
-										<span className="shrink-0 font-semibold tabular-nums text-secondary">
-											{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
-										</span>
-									</div>
-									<div className={`mt-2 h-2 overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
-										<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
-									</div>
-									<div className="mt-3 flex min-w-0 justify-end">
-										{continueButton}
+									<p className="mt-3 hidden truncate text-sm text-secondary lg:block">{getLocalizedCourseValue(continueTarget.course, "description")}</p>
+									{/* Large screens put the button beside the progress, so the banner stays as tall as the guest one (220px). */}
+									<div className="mt-3 lg:mt-5 lg:flex lg:items-end lg:gap-8">
+										<div className="min-w-0 flex-1">
+											<div className="flex items-baseline justify-between gap-3 text-sm">
+												<span className="min-w-0 truncate font-medium text-main">
+													{continueTarget.nextDialogue && getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale)}
+												</span>
+												<span className="shrink-0 font-semibold tabular-nums text-secondary">
+													{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
+												</span>
+											</div>
+											<div className={`mt-2.5 h-2 overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
+												<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
+											</div>
+										</div>
+										<div className="mt-3 flex min-w-0 justify-end lg:mt-0">
+											{continueButton}
+										</div>
 									</div>
 								</>
 							) : (
@@ -638,7 +645,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						</div>
 					</div>
 				</section>
-				{/* While the banner shows the course being studied, search sits below it (on wide screens it joins the filter row instead). */}
+				{/* While the banner shows the course being studied, search sits below it (on large screens it joins the filter row; the desktop sidebar has no search). */}
 				{continueTarget && !isWide && <div className="mt-4 max-sm:mt-3">{renderSearch()}</div>}
 				{isProgressLoading && (
 					<div role="status" aria-live="polite" className="mt-4 flex items-center gap-2 rounded-xl border border-app bg-surface px-4 py-3 text-sm text-secondary">
@@ -661,6 +668,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					<div className="xl:grid xl:grid-cols-[272px_minmax(0,1fr)] xl:items-start xl:gap-6">
 					<aside className="hidden self-stretch border-r border-app pr-6 xl:block">
 						<div style={{ top: headerHeight + 16 }} className="sticky">
+							{showLevelFilter && <div className="mb-5 [&_[aria-haspopup]]:w-full">{renderLevelFilter()}</div>}
 							<h2 className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-secondary">{t("categoryHeading")}</h2>
 							<nav aria-label={t("categoryNavLabel")} className="flex flex-col gap-1">
 								{shownCategories.map(category => {
@@ -684,8 +692,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						</div>
 					</aside>
 					<div className="min-w-0">
-						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2">
-							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:flex-1 xl:truncate">{t("explore")}</h2>
+						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2 xl:hidden">
+							<h2 className="sr-only">{t("explore")}</h2>
 							<div className="flex min-w-0 flex-1 items-center gap-1 xl:hidden">
 								{categoryScroll.left && (
 									<button
@@ -754,7 +762,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								)}
 							</div>
 							{continueTarget && isWide && <div className="w-64 shrink-0 xl:w-80">{renderSearch()}</div>}
-							<div className="max-sm:hidden">{renderLevelFilter()}</div>
+							{showLevelFilter && <div className="max-sm:hidden">{renderLevelFilter()}</div>}
 						</div>
 						<div className="min-w-0">
 							{visibleCourses.length > 0 ? (
