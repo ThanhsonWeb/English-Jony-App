@@ -5,12 +5,20 @@
 	background: linear-gradient(90deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 25%, color-mix(in srgb, var(--sj-hero) 65%, transparent) 40%, transparent 52%);
 }
 
-/* Soft theme-colour glow in the bottom-left of the "continue learning" banner. On the warm cream theme it looks dirty, so it stays hidden there (and on phones, where the banner has no background). */
+/* The "continue learning" banner has its picture on the left, so its overlay fades in from the right. */
+.overlayEnd {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+	background: linear-gradient(270deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 94%, transparent) 25%, color-mix(in srgb, var(--sj-hero) 65%, transparent) 40%, transparent 52%);
+}
+
+/* Soft theme-colour glow in the bottom-right of the "continue learning" banner. On the warm cream theme it looks dirty, so it stays hidden there (and on phones, where the banner has no background). */
 .glow {
 	position: absolute;
 	inset: 0;
 	pointer-events: none;
-	background: radial-gradient(ellipse 60% 110% at 0% 100%, color-mix(in srgb, var(--sj-primary) 16%, transparent), transparent 70%);
+	background: radial-gradient(ellipse 60% 110% at 100% 100%, color-mix(in srgb, var(--sj-primary) 16%, transparent), transparent 70%);
 }
 
 :global(html[data-theme="cream"]) .glow {

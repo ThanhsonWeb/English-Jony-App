@@ -581,33 +581,21 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				{/* ==================== HERO SECTION ==================== */}
 				<section className="relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center">
 					{continueTarget ? (
-						// The banner shows the course being studied. Its art starts right where the text ends and fades into the banner,
-						// so text and picture read as one block; half the width keeps most of the picture visible.
-						<div className="absolute inset-y-0 right-0 w-1/2 max-sm:hidden" style={{ maskImage: "linear-gradient(90deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(90deg, transparent, black 9%)" }} aria-hidden="true">
-							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="50vw" className="object-cover object-[50%_30%]" />
+						// The banner shows the course being studied. Its art fills the left half and fades into the banner right where
+						// the text begins, so text and picture read as one block.
+						<div className="absolute inset-y-0 left-0 w-1/2 max-sm:hidden" style={{ maskImage: "linear-gradient(270deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(270deg, transparent, black 9%)" }} aria-hidden="true">
+							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="50vw" className="object-cover object-[50%_10%]" />
 						</div>
 					) : (
 						<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
 					)}
-					<div className={`${heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
+					<div className={`${continueTarget ? heroStyles.overlayEnd : heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
 					{continueTarget && (
-						// A soft glow of the theme colour rising from the bottom-left gives the text side some depth (dark themes only, see the stylesheet).
+						// A soft glow of the theme colour rising from the bottom-right gives the text side some depth (dark themes only, see the stylesheet).
 						<div className={heroStyles.glow} aria-hidden="true" />
 					)}
-					{continueTarget && (
-						// A few faint stars and dots in the empty strip between the text and the picture; only on very wide screens, where that strip exists.
-						<svg aria-hidden="true" viewBox="0 0 160 300" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="pointer-events-none absolute inset-y-0 left-[38%] hidden h-full w-[10%] text-primary opacity-30 min-[1700px]:block">
-							<path d="M50 70l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" />
-							<path d="M118 140v12M112 146h12" />
-							<path d="M80 225l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" />
-							<circle cx="120" cy="60" r="2.5" fill="currentColor" />
-							<circle cx="30" cy="160" r="2" fill="currentColor" />
-							<circle cx="105" cy="250" r="2.5" fill="currentColor" />
-							<circle cx="60" cy="110" r="1.5" fill="currentColor" />
-						</svg>
-					)}
 					<div className={`relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 lg:px-8 ${continueTarget ? "" : "sm:py-7"}`}>
-						<div className={`min-w-0 max-w-lg ${continueTarget ? "md:max-w-[56%] lg:max-w-[52%]" : "md:max-w-[44%]"}`}>
+						<div className={`min-w-0 ${continueTarget ? "md:ml-[50%] md:pl-4 lg:pl-10" : "max-w-lg md:max-w-[44%]"}`}>
 							<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
 								{t.rich("title", {
 									accent: (text) => (
@@ -624,7 +612,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
 									</div>
 									{/* Kept compact so this banner is exactly as tall as the guest banner (220px on tablet and desktop). */}
-									<div className="mt-3 flex max-w-sm items-baseline justify-between gap-3 text-sm">
+									<div className="mt-3 flex items-baseline justify-between gap-3 text-sm">
 										<span className="min-w-0 truncate font-medium text-main">
 											{continueTarget.nextDialogue && t("currentLesson", { title: getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale) })}
 										</span>
@@ -632,10 +620,10 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 											{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
 										</span>
 									</div>
-									<div className={`mt-2 h-2 max-w-sm overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
+									<div className={`mt-2 h-2 overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
 										<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
 									</div>
-									<div className="mt-3 flex min-w-0 items-center gap-4">
+									<div className="mt-3 flex min-w-0 justify-end">
 										{continueButton}
 									</div>
 								</>
