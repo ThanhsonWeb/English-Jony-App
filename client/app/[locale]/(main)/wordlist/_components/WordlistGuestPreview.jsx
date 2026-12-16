@@ -39,14 +39,13 @@ export default function WordlistGuestPreview({ t }) {
 			<div className={styles.tableWrap}>
 				<table className={styles.table}>
 					<caption className="sr-only">{t("guestPreviewLabel")}</caption>
-					<thead><tr>{["word", "ipa", "meaning", "example", "status", "actions"].map(label => <th key={label} scope="col">{t(label)}</th>)}</tr></thead>
+					<thead><tr>{["word", "meaning", "example", "status", "actions"].map(label => <th key={label} scope="col">{t(label)}</th>)}</tr></thead>
 					<tbody>
 						{sampleWords.map(word => {
 							const Icon = statusIcons[word.status];
 							return (
 								<tr key={word.english}>
-									<th scope="row"><div className={styles.word}><strong>{word.english}</strong><span className={styles.statusDot} data-status={word.status} /><Volume2 size={19} aria-hidden="true" className={styles.guestMutedIcon} /><span className={styles.partOfSpeech}>{t(`partOfSpeech.${word.pos}`)}</span></div></th>
-									<td className={styles.ipa}>{word.ipa}</td>
+									<th scope="row"><div className={styles.word}><strong>{word.english}</strong><span className={styles.statusDot} data-status={word.status} /><Volume2 size={19} aria-hidden="true" className={styles.guestMutedIcon} /></div><div className={styles.mobileMetadata}><span>{word.ipa}</span><span className={styles.posChip}>{t(`partOfSpeech.${word.pos}`)}</span></div></th>
 									<td className={styles.meaning}>{word.vietnamese}</td>
 									<td className={styles.example}><span className={styles.guestExample}><Volume2 size={17} aria-hidden="true" className={styles.guestMutedIcon} /><span>{highlight(word.example, word.match)}</span></span></td>
 									<td className={styles.statusCell}><span className={styles.badge} data-status={word.status}><Icon size={14} aria-hidden="true" />{t(word.status)}</span></td>

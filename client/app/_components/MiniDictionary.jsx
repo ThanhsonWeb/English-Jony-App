@@ -371,6 +371,7 @@ export default function MiniDictionary() {
 					vietnamese: result.vietnamese,
 					pronunciation: result.pronunciation || "",
 					example: result.example || "",
+					exampleVietnamese: result.example ? result.exampleVietnamese || "" : "",
 					...(topics[0] ? { topic: topics[0]._id } : {}),
 				}),
 			});

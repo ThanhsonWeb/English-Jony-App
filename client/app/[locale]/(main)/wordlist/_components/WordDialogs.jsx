@@ -15,6 +15,7 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		vietnamese: word?.vietnamese || "",
 		pronunciation: word?.pronunciation || "",
 		example: word?.example || "",
+		exampleVietnamese: word?.exampleVietnamese || "",
 	});
 	const [lookupState, setLookupState] = useState("idle");
 	const [lookupRequest, setLookupRequest] = useState(0);
@@ -129,6 +130,7 @@ export function WordDialog({ word, onClose, onSave, t }) {
 					vietnamese: manuallyEdited.current.vietnamese ? current.vietnamese : "",
 					pronunciation: manuallyEdited.current.pronunciation ? current.pronunciation : "",
 					example: manuallyEdited.current.example ? current.example : "",
+					exampleVietnamese: manuallyEdited.current.exampleVietnamese ? current.exampleVietnamese : "",
 				}),
 			}));
 			return;
@@ -230,10 +232,16 @@ export function WordDialog({ word, onClose, onSave, t }) {
 				</div>
 				<div className={showExample ? styles.wordCard : undefined} data-accent="example">
 				{showExample ? (
+					<>
 					<label className={styles.field}>
 						<span className={styles.fieldIcon} aria-hidden="true"><Quote size={15} /></span>{t("example")} <small>({t("optional")})</small>
 						<textarea name="example" value={fields.example} placeholder={t("examplePlaceholder")} onChange={(event) => { setExampleOpen(true); changeField(event); }} maxLength={2000} disabled={busy} rows={2} autoFocus={exampleOpen && !fields.example} />
 					</label>
+					<label className={styles.field}>
+						<span className={styles.fieldIcon} aria-hidden="true"><Languages size={15} /></span>{t("exampleVietnamese")} <small>({t("optional")})</small>
+						<textarea name="exampleVietnamese" value={fields.exampleVietnamese} placeholder={t("exampleVietnamesePlaceholder")} onChange={changeField} maxLength={2000} disabled={busy} rows={2} />
+					</label>
+					</>
 				) : (
 					<button type="button" className={styles.inlineAction} disabled={busy} onClick={() => setExampleOpen(true)}>
 						<Plus size={14} aria-hidden="true" />{t("addExample")}

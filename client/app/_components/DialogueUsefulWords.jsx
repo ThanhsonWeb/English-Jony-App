@@ -155,6 +155,7 @@ export default function DialogueUsefulWords({
 							vietnamese: item.translation || item.meaning,
 							pronunciation: item.pronunciation || "",
 							example: item.example || "",
+							exampleVietnamese: item.exampleVietnamese || "",
 							source: {
 								type: "dialogue",
 								lessonId,

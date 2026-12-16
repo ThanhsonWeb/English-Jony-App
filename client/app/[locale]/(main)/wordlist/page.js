@@ -22,6 +22,7 @@ import {
 	Sparkles,
 	MessageCircle,
 	MoreVertical,
+	Languages,
 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -44,6 +45,7 @@ const statuses = ["all", "new", "learning", "review", "mastered"];
 // Words to study first come first: due, then new, then learning, then mastered.
 const statusPriority = { review: 0, new: 1, learning: 2, mastered: 3 };
 const WORDS_PER_PAGE = 10;
+const EXAMPLE_TRANSLATION_KEY = "studyjony-notebook-example-translation";
 const reviewModes = [
 	{ value: "flashcard", Icon: BookOpen },
 	{ value: "quiz", Icon: GraduationCap },
@@ -55,6 +57,21 @@ const statusIcons = {
 	review: Clock3,
 	mastered: Check,
 };
+
+function ExampleCell({ word, t, playing, onPlay, showTranslation }) {
+	return (
+		<>
+			<button type="button" className={styles.exampleButton} data-playing={playing} onClick={onPlay} aria-label={t("audio", { word: word.example })} title={t("audio", { word: word.example })}>
+				<span>
+					{splitExample(word.example, word.english).map((part, index) => (
+						part.matched ? <span key={index} className={styles.exampleMatch}>{part.text}</span> : part.text
+					))}
+				</span>
+			</button>
+			{showTranslation && word.exampleVietnamese && <p className={styles.exampleTranslation}>({word.exampleVietnamese})</p>}
+		</>
+	);
+}
 
 function StatusFilter({ value, onChange, t, options }) {
 	const [isOpen, setIsOpen] = useState(false);
@@ -166,8 +183,22 @@ export default function WordlistPage() {
 	const [masteredError, setMasteredError] = useState(false);
 	const masteredErrorTimer = useRef(null);
 	useEffect(() => () => clearTimeout(masteredErrorTimer.current), []);
+	// A short notice after a word is deleted.
+	const [deletedWord, setDeletedWord] = useState(null);
+	const deletedTimer = useRef(null);
+	useEffect(() => () => clearTimeout(deletedTimer.current), []);
 	const [audioError, setAudioError] = useState(false);
 	const [playingExample, setPlayingExample] = useState(null);
+	// Learners who do not want the Vietnamese example translations can hide them; the choice is remembered.
+	const [showExampleTranslations, setShowExampleTranslations] = useState(true);
+	useEffect(() => {
+		try { if (localStorage.getItem(EXAMPLE_TRANSLATION_KEY) === "hidden") queueMicrotask(() => setShowExampleTranslations(false)); } catch { /* Storage is optional. */ }
+	}, []);
+	function toggleExampleTranslations() {
+		const next = !showExampleTranslations;
+		setShowExampleTranslations(next);
+		try { localStorage.setItem(EXAMPLE_TRANSLATION_KEY, next ? "shown" : "hidden"); } catch { /* Storage is optional. */ }
+	}
 	const exampleUtteranceRef = useRef(null);
 	useEffect(() => () => {
 		if (exampleUtteranceRef.current) {
@@ -254,7 +285,7 @@ export default function WordlistPage() {
 	const filtered = words.filter(
 		(word) =>
 		matchesWordStatus(word, activeFilter, now) && (selectedSource === "all" || sourceKey(word) === selectedSource) &&
-			[word.english, word.vietnamese, word.example, word.pronunciation].some(
+			[word.english, word.vietnamese, word.example, word.exampleVietnamese, word.pronunciation].some(
 				(value) => value?.toLocaleLowerCase().includes(query),
 			),
 	).sort((a, b) => statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]);
@@ -291,6 +322,9 @@ export default function WordlistPage() {
 	async function deleteWord(id) {
 		const oldWord = words.find(word => word._id === id);
 		await mutateVocabulary({ userId, id, method: "DELETE", topicId: oldWord?.topic?._id || oldWord?.topic });
+		setDeletedWord(oldWord?.english || "");
+		clearTimeout(deletedTimer.current);
+		deletedTimer.current = setTimeout(() => setDeletedWord(null), 3500);
 	}
 	return (
 		<main className={styles.page}>
@@ -512,7 +546,6 @@ export default function WordlistPage() {
 											<tr>
 												{[
 													"word",
-													"ipa",
 													"meaning",
 													"example",
 													"status",
@@ -520,6 +553,11 @@ export default function WordlistPage() {
 												].map((label) => (
 													<th key={label} scope="col">
 														{t(label)}
+														{label === "example" && words.some((word) => word.exampleVietnamese) && (
+															<button type="button" className={styles.exampleHeadToggle} aria-pressed={showExampleTranslations} aria-label={t(showExampleTranslations ? "hideExampleTranslations" : "showExampleTranslations")} title={t(showExampleTranslations ? "hideExampleTranslations" : "showExampleTranslations")} onClick={toggleExampleTranslations}>
+																<Languages size={16} aria-hidden="true" />
+															</button>
+														)}
 													</th>
 												))}
 											</tr>
@@ -546,39 +584,17 @@ export default function WordlistPage() {
 																>
 																	<Volume2 size={19} />
 																</button>
-																			{wordParts.length > 0 && <span className={styles.partOfSpeech}>{wordParts.map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
 															</div>
 																	{(word.pronunciation?.trim() || wordParts.length > 0) && <div className={styles.mobileMetadata}>
 																		{word.pronunciation?.trim() && <span>{word.pronunciation}</span>}
-																		{word.pronunciation?.trim() && wordParts.length > 0 && <span aria-hidden="true"> · </span>}
-																		{wordParts.length > 0 && <span>{wordParts.map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
+																		{wordParts.length > 0 && <span className={styles.posChip}>{wordParts.map((pos) => t(`partOfSpeech.${pos}`)).join(", ")}</span>}
 																	</div>}
 														</th>
-														<td className={styles.ipa}>
-																			{word.pronunciation?.trim() || <span className={styles.desktopIpaPlaceholder}>—</span>}
-														</td>
 														<td className={styles.meaning}>
 															{word.vietnamese}
 														</td>
 														<td className={styles.example}>
-																			{word.example && <button type="button" className={styles.exampleButton} data-playing={playingExample === word._id} onClick={() => playExample(word)} aria-label={t("audio", { word: word.example })}>
-																<span className={styles.exampleIcon}><Volume2 size={17} aria-hidden="true" /></span>
-																<span>
-															{splitExample(word.example, word.english).map(
-																(part, index) =>
-																	part.matched ? (
-																		<span
-																			key={index}
-																			className={styles.exampleMatch}
-																		>
-																			{part.text}
-																		</span>
-																	) : (
-																		part.text
-																	),
-															)}
-																</span>
-															</button>}
+															{word.example && <ExampleCell word={word} t={t} playing={playingExample === word._id} onPlay={() => playExample(word)} showTranslation={showExampleTranslations} />}
 														</td>
 														<td className={styles.statusCell}>
 															<span
@@ -657,6 +673,12 @@ export default function WordlistPage() {
 					onClose={() => setEditor(null)}
 					onSave={saveWord}
 				/>
+			)}
+			{deletedWord !== null && (
+				<div role="status" aria-live="polite" className={styles.deletedToast}>
+					<CheckCircle2 size={20} aria-hidden="true" />
+					<span>{t("deleteSuccess", { word: deletedWord })}</span>
+				</div>
 			)}
 			{deleting && (
 				<DeleteDialog

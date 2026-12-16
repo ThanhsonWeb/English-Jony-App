@@ -189,9 +189,10 @@
 	width: 100%;
 	min-height: 52px;
 	padding: 0 14px;
-	border: 1px solid var(--sj-border);
+	border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border));
 	border-radius: 12px;
 	background: var(--sj-input);
+	box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
 	color: var(--sj-text);
 	font-size: 13px;
 	transition: border-color 0.15s, background 0.15s;
@@ -252,11 +253,13 @@
 	padding: 9px 15px;
 	font-size: 13px;
 	white-space: nowrap;
-	background: #1e293b;
-	border-color: #334155;
-	color: #e2e8f0;
+	background: var(--sj-surface);
+	border-color: color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border));
+	color: var(--sj-text);
+	box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
 }
-.addButton:hover { background: #334155; }
+.addButton > svg { color: var(--sj-brand-text); }
+.addButton:hover { background: var(--sj-primary-soft); border-color: color-mix(in srgb, var(--sj-primary) 55%, var(--sj-border)); }
 .practiceControl {
 	position: relative;
 	flex: 0 0 auto;
@@ -301,7 +304,7 @@
 .practiceHeader p { margin-top: 4px; color: var(--sj-text-secondary); font-size: 13px; }
 .practiceHeader button { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--sj-text-secondary); cursor: pointer; }
 .practiceHeader button:hover { background: var(--sj-surface-muted); color: var(--sj-text); }
-.exampleMatch { color: var(--sj-brand-text); font-weight: 650; }
+.exampleMatch { color: var(--sj-brand-text); font-weight: 550; }
 .filteredEmptyIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: rgb(20 184 166 / 10%); border: 1px solid rgb(20 184 166 / 20%); color: #2dd4bf; }
 .filteredEmpty p { max-width: 32rem; color: var(--sj-text-secondary); }
 .filteredEmptyActions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
@@ -373,9 +376,10 @@
 	display: flex;
 	align-items: center;
 	gap: 12px;
-	border: 1px solid var(--sj-border);
+	border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border));
 	border-radius: 12px;
 	background: var(--sj-input);
+	box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
 	padding: 0 17px;
 	color: var(--sj-text-muted);
 }
@@ -395,10 +399,12 @@
 	color: var(--sj-text-muted);
 }
 .tableWrap {
-	border: 1px solid var(--sj-border);
+	/* A clearer edge and a soft lift, so the table stands out from the page. */
+	border: 1px solid color-mix(in srgb, var(--sj-border-strong) 55%, var(--sj-border));
 	border-radius: 16px;
 	overflow: hidden;
 	background: var(--sj-surface);
+	box-shadow: 0 10px 30px rgb(0 0 0 / 16%), 0 1px 0 color-mix(in srgb, var(--sj-text) 6%, transparent) inset;
 }
 .table {
 	width: 100%;
@@ -424,22 +430,23 @@
 	text-transform: uppercase;
 }
 .table thead th:nth-child(1) {
-	width: 19%;
+	width: 21%;
 }
 .table thead th:nth-child(2) {
-	width: 13%;
+	width: 19%;
 }
 .table thead th:nth-child(3) {
-	width: 17%;
+	width: 30%;
 }
 .table thead th:nth-child(4) {
-	width: 25%;
+	width: 15%;
 }
 .table thead th:nth-child(5) {
-	width: 13%;
+	width: 15%;
 }
-.table thead th:nth-child(6) {
-	width: 13%;
+/* Meaning sits close to its word, and the example column starts clear of it. */
+@media (min-width: 768px) {
+	.table .meaning { padding-right: 28px; }
 }
 .table tbody tr + tr {
 	border-top: 1px solid var(--sj-border);
@@ -466,7 +473,13 @@
 .word button {
 	flex-shrink: 0;
 }
-.mobileMetadata, .mobileActions { display: none; }
+.mobileActions { display: none; }
+/* The pronunciation and part of speech sit under the word on every screen size. */
+.mobileMetadata { margin-top: 3px; color: var(--sj-text-muted); font-size: 13px; font-weight: 400; line-height: 1.4; }
+.mobileMetadata > :first-child:not(.posChip) { font-style: italic; }
+/* Part of speech as a small tag, so it reads apart from the pronunciation. */
+.posChip { display: inline-block; margin-left: 8px; padding: 0 8px; border: 1px solid var(--sj-border); border-radius: 999px; color: var(--sj-text-muted); font-size: 11.5px; font-style: normal; line-height: 1.6; vertical-align: 1px; }
+.mobileMetadata > .posChip:first-child { margin-left: 0; }
 .topicMobileCard { display: none; }
 .headerAdd, .filterCount, .statusDot { display: none; }
 .table button {
@@ -497,6 +510,25 @@
 	transition: color 200ms;
 }
 .table .exampleButton:hover { background: transparent; color: var(--sj-text); }
+/* No speaker icon: the sentence itself plays, and it turns teal while it does. */
+.table .exampleButton { cursor: pointer; }
+.table .exampleButton[data-playing="true"] { color: var(--sj-brand-text); }
+/* Lines up with the sentence, after the speaker icon. */
+.table .exampleHeadToggle {
+	display: inline-flex;
+	align-items: center;
+	vertical-align: middle;
+	margin-left: 8px;
+	padding: 4px;
+	color: var(--sj-text-muted);
+}
+.table .exampleHeadToggle[aria-pressed="true"] { color: var(--sj-brand-text); }
+.exampleTranslation {
+	margin: 3px 0 0;
+	color: var(--sj-text-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
 .exampleIcon {
 	display: grid;
 	place-items: center;
@@ -1359,3 +1391,39 @@
 .guestAction { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; color: var(--sj-text-muted); transition: color .15s, background .15s; }
 .guestAction:hover { color: var(--sj-text); background: var(--sj-hover); }
 .guestAction:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+
+/* Tablets and desktops: bigger example sentences and roomier rows. */
+@media (min-width: 768px) {
+	.table th,
+	.table td { padding-block: 20px; }
+	.example { font-size: 16px; }
+	.exampleTranslation { font-size: 14px; }
+	.table tbody .meaning { font-size: 16px; }
+}
+
+/* Confirmation after a word is deleted. */
+.deletedToast {
+	position: fixed;
+	z-index: 80;
+	bottom: calc(24px + env(safe-area-inset-bottom));
+	left: 0;
+	right: 0;
+	width: fit-content;
+	max-width: calc(100vw - 32px);
+	margin-inline: auto;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 18px;
+	border: 1px solid color-mix(in srgb, var(--sj-success) 35%, transparent);
+	border-radius: 14px;
+	background: var(--sj-surface);
+	color: var(--sj-text);
+	font-size: 14px;
+	font-weight: 600;
+	box-shadow: 0 12px 32px rgb(0 0 0 / 28%);
+	animation: deletedToastIn 220ms ease-out both;
+}
+.deletedToast svg { flex-shrink: 0; color: var(--sj-success); }
+@keyframes deletedToastIn { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .deletedToast { animation: none; } }
