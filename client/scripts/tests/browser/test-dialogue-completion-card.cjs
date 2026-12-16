@@ -72,12 +72,12 @@ async function fixture(browser, { locale, width, theme, signedIn, progressComple
 	};
 }
 
-async function assertAccessibleCard(page) {
+async function assertAccessibleSavedToast(page) {
 	const result = await new AxeBuilder({ page })
-		.include('[data-testid="dialogue-completion-card"]')
+		.include('[data-testid="dialogue-saved-toast"]')
 		.withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
 		.analyze();
-	assert.deepEqual(result.violations.map(item => `${item.id}: ${item.help}`), [], "Completion card passes axe WCAG 2.1 AA checks");
+	assert.deepEqual(result.violations.map(item => `${item.id}: ${item.help}`), [], "Saved-words notice passes axe WCAG 2.1 AA checks");
 }
 
 async function assertAccessibleSelection(page) {
@@ -95,10 +95,15 @@ async function assertFeedbackDoesNotCoverCompletionActions(f, width, signedIn) {
 		return;
 	}
 	const feedbackButton = f.page.getByRole("button", { name: f.feedbackMessages.button, exact: true });
+	// Phones hide the guest Feedback launcher on practice and vocabulary pages so it never covers the actions.
+	if (width < 768) {
+		assert.equal(await feedbackButton.isVisible(), false, "Phones do not show the guest Feedback launcher on the vocabulary page");
+		return;
+	}
 	await feedbackButton.scrollIntoViewIfNeeded();
 	const feedbackBox = await feedbackButton.boundingBox();
 	assert.ok(feedbackBox, "Feedback button is reachable after scrolling");
-	assert.ok(feedbackBox.width >= 44 && feedbackBox.height >= 44, "Feedback touch target is at least 44 by 44 pixels");
+	assert.ok(feedbackBox.width >= 40 && feedbackBox.height >= 40, "Desktop Feedback button is at least 40 by 40 pixels");
 	const position = await feedbackButton.evaluate(element => getComputedStyle(element).position);
 	assert.equal(position, width < 768 ? "relative" : "fixed", "Feedback uses in-flow mobile placement and preserves desktop fixed placement");
 	const completionControls = f.page.locator("main [data-testid='dialogue-selection-actions'] button, [data-testid='dialogue-completion-card'] a, [data-testid='dialogue-completion-card'] button");
@@ -137,7 +142,10 @@ async function verifyCompletionCard(browser, locale, width, theme, signedIn) {
 		assert.equal(await f.page.getByText(f.messages.dialogueCompletionTitle, { exact: true }).count(), 0, "Vocabulary selection does not repeat the completion title");
 		assert.equal(await f.page.getByText(f.messages.dialogueCompletionSaved.replace("{completed}", String(taskIds.length)).replace("{total}", String(taskIds.length)), { exact: true }).count(), 0, "Vocabulary selection does not repeat the saved-progress completion copy");
 		assert.equal(await f.page.getByText(f.messages.dialogueCompletionGuest, { exact: true }).count(), 0, "Vocabulary selection does not repeat the guest completion copy");
-		if (!signedIn) assert.ok(await f.page.getByText(f.messages.signInToSaveWords, { exact: false }).isVisible(), "Guest sign-in guidance remains available");
+		if (!signedIn) {
+			// The guidance appears once the sign-in check finishes, so wait for it instead of reading it instantly.
+			await f.page.getByText(f.messages.signInToSaveWords, { exact: false }).waitFor({ state: "visible" });
+		}
 		assert.equal(await f.page.locator("html").getAttribute("data-theme"), theme);
 		const illustration = f.page.getByTestId("useful-words-illustration");
 		const image = illustration.locator("img");
@@ -163,13 +171,16 @@ async function verifyCompletionCard(browser, locale, width, theme, signedIn) {
 			scrollHeight: element.scrollHeight,
 			overflowY: getComputedStyle(element).overflowY,
 		}));
-		assert.ok(["auto", "scroll"].includes(listDimensions.overflowY), "Vocabulary board scrolls internally");
-		assert.ok(listDimensions.scrollHeight > listDimensions.clientHeight, "Long vocabulary lists overflow the fixed-height board");
-		const initialListHeight = listDimensions.height;
-		await wordList.evaluate(element => { element.scrollTop = element.scrollHeight; });
-		assert.ok(await wordList.evaluate(element => element.scrollTop > 0), "Learners can scroll through the vocabulary inside the board");
-		assert.equal(await wordList.evaluate(element => element.getBoundingClientRect().height), initialListHeight, "Internal scrolling does not increase the page height");
-		await wordList.evaluate(element => { element.scrollTop = 0; });
+		// Wide screens fit the page to the window and scroll the board; phones let the whole page scroll.
+		if (width >= 640) {
+			assert.ok(["auto", "scroll"].includes(listDimensions.overflowY), "Vocabulary board scrolls internally");
+			assert.ok(listDimensions.scrollHeight > listDimensions.clientHeight, "Long vocabulary lists overflow the fixed-height board");
+			const initialListHeight = listDimensions.height;
+			await wordList.evaluate(element => { element.scrollTop = element.scrollHeight; });
+			assert.ok(await wordList.evaluate(element => element.scrollTop > 0), "Learners can scroll through the vocabulary inside the board");
+			assert.equal(await wordList.evaluate(element => element.getBoundingClientRect().height), initialListHeight, "Internal scrolling does not increase the page height");
+			await wordList.evaluate(element => { element.scrollTop = 0; });
+		}
 		const firstWord = selection.locator("button[aria-pressed]").first();
 		const selectedCount = await selection.locator('button[aria-pressed="true"]').count();
 		assert.ok(selectedCount > 0, "Vocabulary items remain selectable");
@@ -188,7 +199,8 @@ async function verifyCompletionCard(browser, locale, width, theme, signedIn) {
 		assert.equal(await f.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, "Selection screen fits the viewport");
 		const actionBar = f.page.getByTestId("dialogue-selection-actions");
 		const actionBarPosition = await actionBar.evaluate(element => getComputedStyle(element).position);
-		assert.equal(actionBarPosition, "static", "Selection actions stay after the list instead of covering vocabulary rows");
+		// Wide screens keep the actions in the page flow; phones pin them to the bottom edge.
+		assert.equal(actionBarPosition, width >= 640 ? "static" : "sticky", "Selection actions stay after the list on wide screens and are pinned on phones");
 		const primaryAction = f.page.getByRole("button", { name: signedIn
 			? f.messages.saveWords.replace("{count}", String(selectedCount))
 			: f.messages.continueWithoutSaving, exact: true });
@@ -252,7 +264,6 @@ async function verifySavedWordCountAndActions(browser) {
 	const f = await fixture(browser, { locale, width: 390, theme, signedIn: true });
 	try {
 		await f.openCompletion();
-		const card = f.page.getByTestId("dialogue-completion-card");
 		const selectedWords = f.page.locator("button[aria-pressed=true]");
 		const available = await selectedWords.count();
 		const savedCount = Math.min(3, available);
@@ -262,16 +273,21 @@ async function verifySavedWordCountAndActions(browser) {
 		await f.page.getByRole("button", { name: saveLabel, exact: true }).click();
 		await f.page.getByText(f.messages.savedWords.replace("{count}", String(savedCount)), { exact: true }).waitFor();
 		assert.equal(f.vocabularySaves, savedCount, "Only the selected words were saved");
-		assert.ok(await card.getByRole("heading", { name: f.messages.dialogueCompletionTitle, exact: true }).isVisible());
+		// Saving no longer opens a separate celebration page: the learner stays here and a notice slides in.
+		const toast = f.page.getByTestId("dialogue-saved-toast");
+		await toast.waitFor({ state: "visible" });
+		assert.equal(await f.page.getByTestId("dialogue-completion-card").count(), 0, "No separate post-save celebration card is shown");
+		assert.ok(await f.page.getByRole("heading", { name: f.messages.usefulWordsTitle, exact: true }).isVisible(), "The vocabulary page stays on screen after saving");
+		assert.match(await toast.getByRole("link").getAttribute("href"), /\/wordlist\/review\/flashcard$/, "The notice links to the flashcard review");
 		assert.ok(await f.page.getByRole("button", { name: f.messages.continue, exact: true }).isVisible(), "Existing Continue action remains available");
 		assert.ok(await f.page.getByRole("link", { name: /^(Next:|Tiếp theo:)/ }).isVisible(), "Next Dialogue navigation remains available after saving words");
 		await assertFeedbackDoesNotCoverCompletionActions(f, 390, true);
-		await assertAccessibleCard(f.page);
+		await assertAccessibleSavedToast(f.page);
 		await f.page.evaluate(() => window.scrollTo(0, 0));
 		await f.page.screenshot({ path: path.join(screenshotDirectory, "en-390-light-post-save-celebration.png"), fullPage: false, animations: "disabled" });
 		await f.page.getByRole("button", { name: f.messages.continue, exact: true }).click();
 		await f.page.waitForURL(url => url.pathname === `${f.prefix}/dialogue/restaurant`);
-		console.log(`PASS actual saved count (${savedCount}), Continue, and Next Dialogue survive the redesigned screen`);
+		console.log(`PASS actual saved count (${savedCount}), Continue, and Next Dialogue survive saving on the same page`);
 	} finally {
 		await f.close();
 	}

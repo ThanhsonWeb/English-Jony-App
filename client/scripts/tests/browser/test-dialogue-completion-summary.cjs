@@ -34,14 +34,14 @@ function contrastRatio(foreground, background) {
 	return (Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05);
 }
 
-async function assertCompletionContrast(page) {
-	const colors = await page.getByTestId("dialogue-completion-card").evaluate(card => ({
-		background: getComputedStyle(card).backgroundColor,
-		title: getComputedStyle(card.querySelector("[data-completion-title]")).color,
-		body: getComputedStyle(card.querySelector("[data-completion-description]")).color,
+async function assertSavedToastContrast(page) {
+	const colors = await page.getByTestId("dialogue-saved-toast").evaluate(toast => ({
+		background: getComputedStyle(toast).backgroundColor,
+		title: getComputedStyle(toast.querySelector("p")).color,
+		link: getComputedStyle(toast.querySelector("a")).color,
 	}));
-	assert.ok(contrastRatio(colors.title, colors.background) >= 4.5, "Completion title meets normal-text contrast");
-	assert.ok(contrastRatio(colors.body, colors.background) >= 4.5, "Completion description meets normal-text contrast");
+	assert.ok(contrastRatio(colors.title, colors.background) >= 4.5, "Saved-words title meets normal-text contrast");
+	assert.ok(contrastRatio(colors.link, colors.background) >= 4.5, "Saved-words link meets normal-text contrast");
 }
 
 async function fixture(browser, { locale, signedIn, outcome = "success", theme = "light" }) {
@@ -93,10 +93,20 @@ async function fixture(browser, { locale, signedIn, outcome = "success", theme =
 		releasePatch() { holdPatch = false; releasePatch(); },
 		async openFinalTask() {
 			await page.goto(`${baseURL}${prefix}/dialogue/${lessonId}/${dialogueId}/${finalTaskId}`, { waitUntil: "domcontentloaded", timeout: 90000 });
-			await page.getByRole("button", { name: messages.typeAnswer, exact: true }).click();
-			const inputs = page.locator("[data-cloze-line] input");
-			for (let index = 0; index < finalAnswers.length; index++) await inputs.nth(index).fill(finalAnswers[index]);
+			// On a phone the blanks are filled by tapping words from the suggestion list, in the order of the blanks.
+			const spentChips = page.locator("aside button[disabled]");
+			for (const [position, answer] of finalAnswers.entries()) {
+				const escaped = answer.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+				// Clicks made before the page finished loading are ignored, so retry until the word is really placed.
+				for (let attempt = 0; attempt < 40 && await spentChips.count() <= position; attempt++) {
+					await page.locator("aside button:not([disabled])").filter({ hasText: new RegExp(`^${escaped}$`) }).first().click();
+					await pause(150);
+				}
+				assert.ok(await spentChips.count() > position, `Word "${answer}" was placed`);
+			}
 			await page.getByRole("button", { name: messages.check, exact: true }).click();
+			// The final task waits for the learner to confirm instead of advancing by itself.
+			await page.getByRole("button", { name: messages.completeDialogue, exact: true }).click();
 		},
 		async close() { await context.close(); },
 	};
@@ -143,12 +153,12 @@ async function confirmedCompletion(browser, locale, theme) {
 		assert.equal(await f.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, "Completion banner fits the mobile viewport");
 		await saveWordsButton.click();
 		await f.page.getByText(f.messages.savedWords.replace("{count}", String(unsavedWordCount)), { exact: true }).waitFor();
-		await f.page.getByRole("heading", { name: f.messages.dialogueCompletionTitle, exact: true }).waitFor();
-		await f.page.getByText(f.messages.dialogueCompletionSaved.replace("{completed}", "25").replace("{total}", "25"), { exact: true }).waitFor();
-		await f.page.getByRole("button", { name: f.messages.continue, exact: true }).waitFor();
+		// The learner stays on this page; a notice confirms the save and nothing else replaces the screen.
+		await f.page.getByTestId("dialogue-saved-toast").waitFor({ state: "visible" });
+		assert.ok(await f.page.getByRole("heading", { name: f.messages.usefulWordsTitle, exact: true }).isVisible(), "Saving words keeps the vocabulary page on screen");
 		await f.page.getByRole("link", { name: /^(Next:|Tiếp theo:)/ }).waitFor();
-		await assertCompletionContrast(f.page);
-		console.log(`PASS ${locale} signed-in ${theme} completion waits for confirmed final save and post-save shows 25/25`);
+		await assertSavedToastContrast(f.page);
+		console.log(`PASS ${locale} signed-in ${theme} completion waits for confirmed final save and saving words shows a notice on the same page`);
 	} finally { f.releasePatch(); await f.close(); }
 }
 
