@@ -5,11 +5,11 @@
   "characters": {
     "Emma": {
       "meaning": "Emma",
-      "role": "Giáo viên tiếng Anh."
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
     },
     "Ben": {
       "meaning": "Ben",
-      "role": "Nhân viên quán cà phê."
+      "role": "Bạn của Emma, đến từ Chicago."
     }
   },
   "entries": {
@@ -31,7 +31,7 @@
     },
     "word-you": {
       "word": "you",
-      "meaning": "bạn",
+      "meaning": "cậu",
       "pos": [
         "pron"
       ]
@@ -95,7 +95,7 @@
     },
     "word-your": {
       "word": "your",
-      "meaning": "của bạn",
+      "meaning": "của cậu",
       "pos": [
         "det"
       ]
@@ -268,25 +268,11 @@
         "adv"
       ]
     },
-    "word-after": {
-      "word": "after",
-      "meaning": "sau",
-      "pos": [
-        "prep"
-      ]
-    },
     "word-this": {
       "word": "this",
       "meaning": "này",
       "pos": [
         "det"
-      ]
-    },
-    "word-class": {
-      "word": "class",
-      "meaning": "lớp học",
-      "pos": [
-        "n"
       ]
     },
     "word-can": {
@@ -377,7 +363,7 @@
     },
     "phrase-1-what-do-you-do": {
       "word": "what do you do",
-      "meaning": "bạn làm nghề gì",
+      "meaning": "cậu làm nghề gì",
       "pos": [
         "phrase"
       ]
@@ -412,7 +398,21 @@
     },
     "phrase-12-would-like-to-see-you-there": {
       "word": "would like to see you there",
-      "meaning": "muốn gặp bạn ở đó",
+      "meaning": "muốn gặp cậu ở đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-afternoon-l10": {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-10-this-afternoon": {
+      "word": "this afternoon",
+      "meaning": "chiều nay",
       "pos": [
         "phrase"
       ]
@@ -422,7 +422,7 @@
     "1": {
       "speaker": "Ben",
       "text": "What do you do, Emma?",
-      "translation": "Emma làm nghề gì?",
+      "translation": "Cậu làm nghề gì vậy, Emma?",
       "tokens": [
         "What",
         "do",
@@ -480,7 +480,7 @@
     "3": {
       "speaker": "Ben",
       "text": "Do you like your job?",
-      "translation": "Bạn có thích công việc của mình không?",
+      "translation": "Cậu có thích công việc của mình không?",
       "tokens": [
         "Do",
         "you",
@@ -529,7 +529,7 @@
     "5": {
       "speaker": "Emma",
       "text": "What do you do, Ben?",
-      "translation": "Ben làm nghề gì?",
+      "translation": "Còn cậu làm nghề gì, Ben?",
       "tokens": [
         "What",
         "do",
@@ -580,7 +580,7 @@
     "7": {
       "speaker": "Emma",
       "text": "Do you make coffee every day?",
-      "translation": "Bạn pha cà phê mỗi ngày à?",
+      "translation": "Ngày nào cậu cũng pha cà phê à?",
       "tokens": [
         "Do",
         "you",
@@ -628,7 +628,7 @@
     "9": {
       "speaker": "Emma",
       "text": "That sounds busy. Are you working today?",
-      "translation": "Nghe có vẻ bận rộn. Hôm nay bạn có làm không?",
+      "translation": "Nghe bận rộn ghê. Hôm nay cậu có đi làm không?",
       "tokens": [
         "That",
         "sounds",
@@ -658,32 +658,37 @@
     },
     "10": {
       "speaker": "Ben",
-      "text": "Yes. I am working after this class.",
-      "translation": "Có. Mình làm việc sau buổi học này.",
+      "text": "Yes. I am working this afternoon.",
+      "translation": "Có. Chiều nay mình đi làm.",
       "tokens": [
         "Yes",
         "I",
         "am",
         "working",
-        "after",
         "this",
-        "class"
+        "afternoon"
       ],
       "words": [
         "word-yes",
         "word-i",
         "word-am",
         "word-working",
-        "word-after",
         "word-this",
-        "word-class"
+        "word-afternoon-l10"
       ],
-      "phrases": []
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "this afternoon",
+          "entry": "phrase-10-this-afternoon"
+        }
+      ]
     },
     "11": {
       "speaker": "Emma",
       "text": "I can visit the cafe this week.",
-      "translation": "Tuần này mình có thể ghé quán cà phê.",
+      "translation": "Tuần này mình có thể ghé quán của cậu.",
       "tokens": [
         "I",
         "can",
@@ -707,7 +712,7 @@
     "12": {
       "speaker": "Ben",
       "text": "Great. I would like to see you there.",
-      "translation": "Tuyệt. Mình muốn gặp bạn ở đó.",
+      "translation": "Tuyệt. Mình muốn gặp cậu ở đó.",
       "tokens": [
         "Great",
         "I",
@@ -740,7 +745,7 @@
     "13": {
       "speaker": "Emma",
       "text": "Thank you. I like talking with you.",
-      "translation": "Cảm ơn nhé. Mình thích trò chuyện với bạn.",
+      "translation": "Cảm ơn nhé. Mình thích trò chuyện với cậu.",
       "tokens": [
         "Thank",
         "you",

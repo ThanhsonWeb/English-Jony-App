@@ -5,11 +5,11 @@
   "characters": {
     "Emma": {
       "meaning": "Emma",
-      "role": "Học viên lớp tiếng Anh, bạn của Ben."
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
     },
     "Ben": {
       "meaning": "Ben",
-      "role": "Học viên lớp tiếng Anh, bạn của Emma."
+      "role": "Bạn của Emma, đến từ Chicago."
     }
   },
   "entries": {
@@ -20,25 +20,11 @@
         "det"
       ]
     },
-    "word-class": {
-      "word": "class",
-      "meaning": "lớp học",
-      "pos": [
-        "n"
-      ]
-    },
     "word-is": {
       "word": "is",
       "meaning": "là, thì",
       "pos": [
         "v"
-      ]
-    },
-    "word-over": {
-      "word": "over",
-      "meaning": "kết thúc",
-      "pos": [
-        "adj"
       ]
     },
     "word-thank": {
@@ -50,7 +36,7 @@
     },
     "word-you": {
       "word": "you",
-      "meaning": "bạn",
+      "meaning": "cậu",
       "pos": [
         "pron"
       ]
@@ -74,20 +60,6 @@
       "meaning": "mình",
       "pos": [
         "pron"
-      ]
-    },
-    "word-like": {
-      "word": "like",
-      "meaning": "thích",
-      "pos": [
-        "v"
-      ]
-    },
-    "word-this": {
-      "word": "this",
-      "meaning": "này",
-      "pos": [
-        "det"
       ]
     },
     "word-need": {
@@ -131,13 +103,6 @@
       "meaning": "vui, dễ chịu",
       "pos": [
         "adj"
-      ]
-    },
-    "word-study": {
-      "word": "study",
-      "meaning": "học",
-      "pos": [
-        "v"
       ]
     },
     "word-with": {
@@ -187,13 +152,6 @@
       "meaning": "đến",
       "pos": [
         "v"
-      ]
-    },
-    "word-on": {
-      "word": "on",
-      "meaning": "vào",
-      "pos": [
-        "prep"
       ]
     },
     "word-monday": {
@@ -247,25 +205,11 @@
         "aux"
       ]
     },
-    "word-save": {
-      "word": "save",
-      "meaning": "giữ, dành",
-      "pos": [
-        "v"
-      ]
-    },
     "word-a": {
       "word": "a",
       "meaning": "mạo từ không xác định",
       "pos": [
         "det"
-      ]
-    },
-    "word-seat": {
-      "word": "seat",
-      "meaning": "chỗ ngồi",
-      "pos": [
-        "n"
       ]
     },
     "word-have": {
@@ -339,27 +283,6 @@
         "n"
       ]
     },
-    "word-happy": {
-      "word": "happy",
-      "meaning": "vui",
-      "pos": [
-        "adj"
-      ]
-    },
-    "word-again": {
-      "word": "again",
-      "meaning": "lại",
-      "pos": [
-        "adv"
-      ]
-    },
-    "phrase-1-the-class-is-over": {
-      "word": "the class is over",
-      "meaning": "lớp học kết thúc",
-      "pos": [
-        "phrase"
-      ]
-    },
     "phrase-3-need-to-go-now": {
       "word": "need to go now",
       "meaning": "cần đi ngay",
@@ -369,7 +292,7 @@
     },
     "phrase-5-see-you-next-week": {
       "word": "see you next week",
-      "meaning": "hẹn gặp bạn tuần sau",
+      "meaning": "hẹn gặp cậu tuần sau",
       "pos": [
         "phrase"
       ]
@@ -394,27 +317,167 @@
       "pos": [
         "phrase"
       ]
+    },
+    "word-it-l1": {
+      "word": "it",
+      "meaning": "trời (chỉ thời gian)",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-late-l1": {
+      "word": "late",
+      "meaning": "muộn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-now-l1": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-1-it-is-late": {
+      "word": "it is late",
+      "meaning": "đã muộn rồi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-today-l2": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-really-l2": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-fun-l2": {
+      "word": "fun",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-it-l4": {
+      "word": "it",
+      "meaning": "nơi đó, việc đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-be-l4": {
+      "word": "be",
+      "meaning": "ở cùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-park-l6": {
+      "word": "park",
+      "meaning": "công viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-on-l6": {
+      "word": "on",
+      "meaning": "vào (thứ trong tuần)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-6-to-the-park": {
+      "word": "to the park",
+      "meaning": "đến công viên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-bring-l8": {
+      "word": "bring",
+      "meaning": "mang đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee-l8": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-8-bring-you-a-coffee": {
+      "word": "bring you a coffee",
+      "meaning": "mang cà phê cho cậu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-on-l11": {
+      "word": "on",
+      "meaning": "vào (thứ trong tuần)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-monday-l11": {
+      "word": "monday",
+      "meaning": "thứ Hai",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too-l13": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-bye-l13": {
+      "word": "bye",
+      "meaning": "tạm biệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-to-l6": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
     }
   },
   "lines": {
     "1": {
       "speaker": "Emma",
-      "text": "The class is over. Thank you, Ben.",
-      "translation": "Lớp học kết thúc rồi. Cảm ơn Ben nhé.",
+      "text": "It is late now. Thank you, Ben.",
+      "translation": "Muộn rồi. Cảm ơn cậu nhé, Ben.",
       "tokens": [
-        "The",
-        "class",
+        "It",
         "is",
-        "over",
+        "late",
+        "now",
         "Thank",
         "you",
         "Ben"
       ],
       "words": [
-        "word-the",
-        "word-class",
+        "word-it-l1",
         "word-is",
-        "word-over",
+        "word-late-l1",
+        "word-now-l1",
         "word-thank",
         "word-you",
         "word-ben"
@@ -422,40 +485,40 @@
       "phrases": [
         {
           "start": 0,
-          "end": 3,
-          "text": "The class is over",
-          "entry": "phrase-1-the-class-is-over"
+          "end": 2,
+          "text": "It is late",
+          "entry": "phrase-1-it-is-late"
         }
       ]
     },
     "2": {
       "speaker": "Ben",
-      "text": "Thank you, Emma. I like this class.",
-      "translation": "Cảm ơn Emma. Mình thích lớp học này.",
+      "text": "Thank you, Emma. Today is really fun.",
+      "translation": "Cảm ơn Emma. Hôm nay vui thật.",
       "tokens": [
         "Thank",
         "you",
         "Emma",
-        "I",
-        "like",
-        "this",
-        "class"
+        "Today",
+        "is",
+        "really",
+        "fun"
       ],
       "words": [
         "word-thank",
         "word-you",
         "word-emma",
-        "word-i",
-        "word-like",
-        "word-this",
-        "word-class"
+        "word-today-l2",
+        "word-is",
+        "word-really-l2",
+        "word-fun-l2"
       ],
       "phrases": []
     },
     "3": {
       "speaker": "Emma",
       "text": "I need to go now.",
-      "translation": "Bây giờ mình cần đi rồi.",
+      "translation": "Giờ mình phải đi rồi.",
       "tokens": [
         "I",
         "need",
@@ -481,23 +544,23 @@
     },
     "4": {
       "speaker": "Ben",
-      "text": "It is nice to study with you.",
-      "translation": "Học cùng bạn thật vui.",
+      "text": "It is nice to be with you.",
+      "translation": "Đi chơi với cậu vui lắm.",
       "tokens": [
         "It",
         "is",
         "nice",
         "to",
-        "study",
+        "be",
         "with",
         "you"
       ],
       "words": [
-        "word-it",
+        "word-it-l4",
         "word-is",
         "word-nice",
         "word-to",
-        "word-study",
+        "word-be-l4",
         "word-with",
         "word-you"
       ],
@@ -506,7 +569,7 @@
     "5": {
       "speaker": "Emma",
       "text": "Yes, it is. See you next week.",
-      "translation": "Ừ, đúng vậy. Hẹn gặp bạn tuần sau.",
+      "translation": "Ừ, đúng vậy. Tuần sau gặp nhé.",
       "tokens": [
         "Yes",
         "it",
@@ -536,14 +599,15 @@
     },
     "6": {
       "speaker": "Ben",
-      "text": "Are you coming to class on Monday?",
-      "translation": "Thứ Hai bạn có đến lớp không?",
+      "text": "Are you coming to the park on Monday?",
+      "translation": "Thứ Hai cậu có đến công viên không?",
       "tokens": [
         "Are",
         "you",
         "coming",
         "to",
-        "class",
+        "the",
+        "park",
         "on",
         "Monday"
       ],
@@ -551,12 +615,20 @@
         "word-are",
         "word-you",
         "word-coming",
-        "word-to",
-        "word-class",
-        "word-on",
+        "word-to-l6",
+        "word-the",
+        "word-park-l6",
+        "word-on-l6",
         "word-monday"
       ],
-      "phrases": []
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "to the park",
+          "entry": "phrase-6-to-the-park"
+        }
+      ]
     },
     "7": {
       "speaker": "Emma",
@@ -591,32 +663,39 @@
     },
     "8": {
       "speaker": "Ben",
-      "text": "Great. I can save you a seat.",
-      "translation": "Tuyệt. Mình có thể giữ chỗ cho bạn.",
+      "text": "Great. I can bring you a coffee.",
+      "translation": "Tuyệt. Mình có thể mang cà phê cho cậu.",
       "tokens": [
         "Great",
         "I",
         "can",
-        "save",
+        "bring",
         "you",
         "a",
-        "seat"
+        "coffee"
       ],
       "words": [
         "word-great",
         "word-i",
         "word-can",
-        "word-save",
+        "word-bring-l8",
         "word-you",
         "word-a",
-        "word-seat"
+        "word-coffee-l8"
       ],
-      "phrases": []
+      "phrases": [
+        {
+          "start": 3,
+          "end": 6,
+          "text": "bring you a coffee",
+          "entry": "phrase-8-bring-you-a-coffee"
+        }
+      ]
     },
     "9": {
       "speaker": "Emma",
       "text": "Thank you. Have a good weekend, Ben.",
-      "translation": "Cảm ơn nhé. Chúc Ben cuối tuần vui vẻ.",
+      "translation": "Cảm ơn nhé. Chúc cậu cuối tuần vui vẻ, Ben.",
       "tokens": [
         "Thank",
         "you",
@@ -640,7 +719,7 @@
     "10": {
       "speaker": "Ben",
       "text": "You too, Emma. Have a safe trip home.",
-      "translation": "Emma cũng vậy nhé. Chúc bạn về nhà an toàn.",
+      "translation": "Cậu cũng vậy nhé, Emma. Về nhà cẩn thận.",
       "tokens": [
         "You",
         "too",
@@ -672,30 +751,30 @@
     },
     "11": {
       "speaker": "Emma",
-      "text": "Goodbye, Ben. See you next week.",
-      "translation": "Tạm biệt Ben. Hẹn gặp bạn tuần sau.",
+      "text": "Goodbye, Ben. See you on Monday.",
+      "translation": "Tạm biệt Ben. Hẹn gặp cậu thứ Hai.",
       "tokens": [
         "Goodbye",
         "Ben",
         "See",
         "you",
-        "next",
-        "week"
+        "on",
+        "Monday"
       ],
       "words": [
         "word-goodbye",
         "word-ben",
         "word-see",
         "word-you",
-        "word-next",
-        "word-week"
+        "word-on-l11",
+        "word-monday-l11"
       ],
       "phrases": []
     },
     "12": {
       "speaker": "Ben",
       "text": "Goodbye, Emma. Take care.",
-      "translation": "Tạm biệt Emma. Bảo trọng nhé.",
+      "translation": "Tạm biệt Emma. Giữ gìn sức khỏe nhé.",
       "tokens": [
         "Goodbye",
         "Emma",
@@ -719,25 +798,19 @@
     },
     "13": {
       "speaker": "Emma",
-      "text": "I am happy to see you again.",
-      "translation": "Mình rất vui được gặp lại bạn.",
+      "text": "You too, Ben. Bye!",
+      "translation": "Cậu cũng vậy, Ben. Bai nhé!",
       "tokens": [
-        "I",
-        "am",
-        "happy",
-        "to",
-        "see",
-        "you",
-        "again"
+        "You",
+        "too",
+        "Ben",
+        "Bye"
       ],
       "words": [
-        "word-i",
-        "word-am",
-        "word-happy",
-        "word-to",
-        "word-see",
         "word-you",
-        "word-again"
+        "word-too-l13",
+        "word-ben",
+        "word-bye-l13"
       ],
       "phrases": []
     }

@@ -5,11 +5,11 @@
   "characters": {
     "Emma": {
       "meaning": "Emma",
-      "role": "Học viên mới trong lớp tiếng Anh."
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
     },
     "Ben": {
       "meaning": "Ben",
-      "role": "Học viên trong lớp tiếng Anh."
+      "role": "Bạn của Emma, đến từ Chicago."
     }
   },
   "entries": {
@@ -142,39 +142,11 @@
         "adj"
       ]
     },
-    "word-english": {
-      "word": "english",
-      "meaning": "tiếng Anh",
-      "pos": [
-        "n"
-      ]
-    },
-    "word-class": {
-      "word": "class",
-      "meaning": "lớp học",
-      "pos": [
-        "n"
-      ]
-    },
     "word-yes": {
       "word": "yes",
       "meaning": "vâng, đúng vậy",
       "pos": [
         "int"
-      ]
-    },
-    "word-it": {
-      "word": "it",
-      "meaning": "điều đó",
-      "pos": [
-        "pron"
-      ]
-    },
-    "word-study": {
-      "word": "study",
-      "meaning": "học",
-      "pos": [
-        "v"
       ]
     },
     "word-where": {
@@ -212,23 +184,9 @@
         "name"
       ]
     },
-    "word-canada": {
-      "word": "canada",
-      "meaning": "Canada",
-      "pos": [
-        "name"
-      ]
-    },
     "word-like": {
       "word": "like",
       "meaning": "thích",
-      "pos": [
-        "v"
-      ]
-    },
-    "word-thank": {
-      "word": "thank",
-      "meaning": "cảm ơn",
       "pos": [
         "v"
       ]
@@ -238,13 +196,6 @@
       "meaning": "gặp, nhìn thấy",
       "pos": [
         "v"
-      ]
-    },
-    "word-in": {
-      "word": "in",
-      "meaning": "ở, trong",
-      "pos": [
-        "prep"
       ]
     },
     "word-goodbye": {
@@ -289,13 +240,6 @@
         "phrase"
       ]
     },
-    "phrase-5-first-english-class": {
-      "word": "first english class",
-      "meaning": "lớp tiếng Anh đầu tiên",
-      "pos": [
-        "phrase"
-      ]
-    },
     "phrase-7-where-are-you-from": {
       "word": "where are you from",
       "meaning": "bạn đến từ đâu",
@@ -310,18 +254,95 @@
         "phrase"
       ]
     },
-    "phrase-9-from-canada": {
-      "word": "from canada",
-      "meaning": "đến từ Canada",
-      "pos": [
-        "phrase"
-      ]
-    },
     "phrase-11-have-a-good-day": {
       "word": "have a good day",
       "meaning": "chúc một ngày tốt lành",
       "pos": [
         "phrase"
+      ]
+    },
+    "word-time-l5": {
+      "word": "time",
+      "meaning": "lần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here-l5": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-5-first-time": {
+      "word": "first time",
+      "meaning": "lần đầu tiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it-l6": {
+      "word": "it",
+      "meaning": "nơi đó, việc đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-live-l6": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near-l6": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-6-near-here": {
+      "word": "near here",
+      "meaning": "gần đây",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-chicago-l9": {
+      "word": "chicago",
+      "meaning": "thành phố Chicago",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-place-l9": {
+      "word": "place",
+      "meaning": "nơi, chỗ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it-l10": {
+      "word": "it",
+      "meaning": "nơi đó, việc đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-too-l10": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-soon-l10": {
+      "word": "soon",
+      "meaning": "sớm, sắp tới",
+      "pos": [
+        "adv"
       ]
     }
   },
@@ -419,56 +440,63 @@
     },
     "5": {
       "speaker": "Ben",
-      "text": "Is this your first English class?",
-      "translation": "Đây có phải là lớp tiếng Anh đầu tiên của bạn không?",
+      "text": "Is this your first time here?",
+      "translation": "Đây là lần đầu bạn đến đây à?",
       "tokens": [
         "Is",
         "this",
         "your",
         "first",
-        "English",
-        "class"
+        "time",
+        "here"
       ],
       "words": [
         "word-is",
         "word-this",
         "word-your",
         "word-first",
-        "word-english",
-        "word-class"
+        "word-time-l5",
+        "word-here-l5"
       ],
       "phrases": [
         {
           "start": 3,
-          "end": 5,
-          "text": "first English class",
-          "entry": "phrase-5-first-english-class"
+          "end": 4,
+          "text": "first time",
+          "entry": "phrase-5-first-time"
         }
       ]
     },
     "6": {
       "speaker": "Emma",
-      "text": "Yes, it is. I study English here.",
-      "translation": "Đúng vậy. Mình học tiếng Anh ở đây.",
+      "text": "Yes, it is. I live near here.",
+      "translation": "Đúng vậy. Mình sống gần đây.",
       "tokens": [
         "Yes",
         "it",
         "is",
         "I",
-        "study",
-        "English",
+        "live",
+        "near",
         "here"
       ],
       "words": [
         "word-yes",
-        "word-it",
+        "word-it-l6",
         "word-is",
         "word-i",
-        "word-study",
-        "word-english",
+        "word-live-l6",
+        "word-near-l6",
         "word-here"
       ],
-      "phrases": []
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "near here",
+          "entry": "phrase-6-near-here"
+        }
+      ]
     },
     "7": {
       "speaker": "Ben",
@@ -532,56 +560,51 @@
     },
     "9": {
       "speaker": "Ben",
-      "text": "I am from Canada. I like this class.",
-      "translation": "Mình đến từ Canada. Mình thích lớp học này.",
+      "text": "I am from Chicago. I like this place.",
+      "translation": "Mình đến từ Chicago. Mình thích nơi này.",
       "tokens": [
         "I",
         "am",
         "from",
-        "Canada",
+        "Chicago",
         "I",
         "like",
         "this",
-        "class"
+        "place"
       ],
       "words": [
         "word-i",
         "word-am",
         "word-from",
-        "word-canada",
+        "word-chicago-l9",
         "word-i",
         "word-like",
         "word-this",
-        "word-class"
+        "word-place-l9"
       ],
-      "phrases": [
-        {
-          "start": 2,
-          "end": 3,
-          "text": "from Canada",
-          "entry": "phrase-9-from-canada"
-        }
-      ]
+      "phrases": []
     },
     "10": {
       "speaker": "Emma",
-      "text": "Thank you. See you in class.",
-      "translation": "Cảm ơn bạn. Hẹn gặp bạn trong lớp nhé.",
+      "text": "I like it too. See you soon.",
+      "translation": "Mình cũng thích. Hẹn sớm gặp lại bạn nhé.",
       "tokens": [
-        "Thank",
-        "you",
+        "I",
+        "like",
+        "it",
+        "too",
         "See",
         "you",
-        "in",
-        "class"
+        "soon"
       ],
       "words": [
-        "word-thank",
-        "word-you",
+        "word-i",
+        "word-like",
+        "word-it-l10",
+        "word-too-l10",
         "word-see",
         "word-you",
-        "word-in",
-        "word-class"
+        "word-soon-l10"
       ],
       "phrases": []
     },

@@ -7,7 +7,7 @@
     "localizationVersion": 1,
     "localized": {
       "courseTitle": {
-        "vi": "Chào hỏi & Giới thiệu bản thân",
+        "vi": "Giới thiệu bản thân",
         "en": "Greetings and Introductions"
       },
       "courseDescription": {
@@ -19,70 +19,70 @@
         "en": "Saying Goodbye"
       },
       "description": {
-        "vi": "Sau giờ học tiếng Anh, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
-        "en": "After English class, Emma and Ben thank each other, plan to meet again, and say goodbye for the weekend."
+        "vi": "Trời đã muộn, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
+        "en": "It is late. Emma and Ben thank each other, plan to meet again, and say goodbye for the weekend."
       }
     },
     "level": "a1",
     "a1ContentRulesVersion": 3,
     "teachesContractions": [],
-    "situation": "Sau giờ học tiếng Anh, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
-    "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+    "situation": "Trời đã muộn, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
+    "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
     "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp"
   },
   "dialogue": [
     {
       "speaker": "Emma",
-      "text": "The class is over. Thank you, Ben.",
-      "translation": "Lớp học kết thúc rồi. Cảm ơn Ben nhé.",
+      "text": "It is late now. Thank you, Ben.",
+      "translation": "Muộn rồi. Cảm ơn cậu nhé, Ben.",
       "practicePriority": "important",
       "id": 1,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-01.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "Thank you, Emma. I like this class.",
-      "translation": "Cảm ơn Emma. Mình thích lớp học này.",
+      "text": "Thank you, Emma. Today is really fun.",
+      "translation": "Cảm ơn Emma. Hôm nay vui thật.",
       "practicePriority": "important",
       "id": 2,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-01.mp3"
     },
     {
       "speaker": "Emma",
       "text": "I need to go now.",
-      "translation": "Bây giờ mình cần đi rồi.",
+      "translation": "Giờ mình phải đi rồi.",
       "practicePriority": "important",
       "id": 3,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-02.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "It is nice to study with you.",
-      "translation": "Học cùng bạn thật vui.",
+      "text": "It is nice to be with you.",
+      "translation": "Đi chơi với cậu vui lắm.",
       "practicePriority": "simple",
       "id": 4,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-02.mp3"
     },
     {
       "speaker": "Emma",
       "text": "Yes, it is. See you next week.",
-      "translation": "Ừ, đúng vậy. Hẹn gặp bạn tuần sau.",
+      "translation": "Ừ, đúng vậy. Tuần sau gặp nhé.",
       "practicePriority": "important",
       "id": 5,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-03.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "Are you coming to class on Monday?",
-      "translation": "Thứ Hai bạn có đến lớp không?",
+      "text": "Are you coming to the park on Monday?",
+      "translation": "Thứ Hai cậu có đến công viên không?",
       "practicePriority": "veryImportant",
       "id": 6,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-03.mp3"
     },
     {
@@ -91,70 +91,70 @@
       "translation": "Có. Mình định đến sớm.",
       "practicePriority": "important",
       "id": 7,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-04.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "Great. I can save you a seat.",
-      "translation": "Tuyệt. Mình có thể giữ chỗ cho bạn.",
+      "text": "Great. I can bring you a coffee.",
+      "translation": "Tuyệt. Mình có thể mang cà phê cho cậu.",
       "practicePriority": "simple",
       "id": 8,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-04.mp3"
     },
     {
       "speaker": "Emma",
       "text": "Thank you. Have a good weekend, Ben.",
-      "translation": "Cảm ơn nhé. Chúc Ben cuối tuần vui vẻ.",
+      "translation": "Cảm ơn nhé. Chúc cậu cuối tuần vui vẻ, Ben.",
       "practicePriority": "simple",
       "id": 9,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-05.mp3"
     },
     {
       "speaker": "Ben",
       "text": "You too, Emma. Have a safe trip home.",
-      "translation": "Emma cũng vậy nhé. Chúc bạn về nhà an toàn.",
+      "translation": "Cậu cũng vậy nhé, Emma. Về nhà cẩn thận.",
       "practicePriority": "simple",
       "id": 10,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-05.mp3"
     },
     {
       "speaker": "Emma",
-      "text": "Goodbye, Ben. See you next week.",
-      "translation": "Tạm biệt Ben. Hẹn gặp bạn tuần sau.",
+      "text": "Goodbye, Ben. See you on Monday.",
+      "translation": "Tạm biệt Ben. Hẹn gặp cậu thứ Hai.",
       "practicePriority": "simple",
       "id": 11,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-06.mp3"
     },
     {
       "speaker": "Ben",
       "text": "Goodbye, Emma. Take care.",
-      "translation": "Tạm biệt Emma. Bảo trọng nhé.",
+      "translation": "Tạm biệt Emma. Giữ gìn sức khỏe nhé.",
       "practicePriority": "simple",
       "id": 12,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-06.mp3"
     },
     {
       "speaker": "Emma",
-      "text": "I am happy to see you again.",
-      "translation": "Mình rất vui được gặp lại bạn.",
+      "text": "You too, Ben. Bye!",
+      "translation": "Cậu cũng vậy, Ben. Bai nhé!",
       "practicePriority": "simple",
       "id": 13,
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-07.mp3"
     }
   ],
   "usefulWords": [
     {
-      "word": "over",
-      "pronunciation": "/ˈoʊvər/",
-      "meaning": "kết thúc",
-      "example": "The class is over."
+      "word": "late",
+      "pronunciation": "/leɪt/",
+      "meaning": "muộn",
+      "example": "It is late now."
     },
     {
       "word": "need",
@@ -163,10 +163,10 @@
       "example": "I need to go now."
     },
     {
-      "word": "study",
-      "pronunciation": "/ˈstʌdi/",
-      "meaning": "học",
-      "example": "It is nice to study with you."
+      "word": "fun",
+      "pronunciation": "/fʌn/",
+      "meaning": "vui",
+      "example": "Today is really fun."
     },
     {
       "word": "next week",
@@ -209,22 +209,22 @@
         }
       },
       "parts": [
-        "The class is ",
-        ". Thank you, Ben."
+        "It is ",
+        " now. Thank you, Ben."
       ],
       "answers": [
-        "over"
+        "late"
       ],
       "speaker": "Emma",
-      "transcript": "The class is over. Thank you, Ben.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "It is late now. Thank you, Ben.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-01.mp3"
     },
     {
       "id": 2,
       "dialogueLineId": 1,
       "type": "multipleChoice",
-      "question": "Emma cảm ơn Ben vì điều gì?",
+      "question": "Emma cảm ơn Ben. Câu đầu cho biết điều gì?",
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -235,64 +235,64 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Emma cảm ơn Ben vì điều gì?",
-          "en": "What is Emma thanking Ben for?"
+          "vi": "Emma cảm ơn Ben. Câu đầu cho biết điều gì?",
+          "en": "What does Emma say first?"
         },
         "options": [
           {
-            "vi": "Buổi học cùng nhau.",
-            "en": "The class they shared."
+            "vi": "Trời đã muộn.",
+            "en": "It is late."
           },
           {
-            "vi": "Một tách trà.",
-            "en": "A cup of tea."
+            "vi": "Trời đang mưa.",
+            "en": "It is raining."
           },
           {
-            "vi": "Một chuyến đi.",
-            "en": "A trip."
+            "vi": "Cô ấy đói.",
+            "en": "She is hungry."
           },
           {
-            "vi": "Một công việc mới.",
-            "en": "A new job."
+            "vi": "Cô ấy vừa đến.",
+            "en": "She has just arrived."
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Emma cảm ơn Ben sau buổi học.",
-            "en": "Emma thanks Ben after their class."
+            "vi": "Đúng: Emma nói bây giờ đã muộn.",
+            "en": "Correct: Emma says it is late now."
           },
           {
-            "vi": "Trà không được nhắc đến trong đoạn này.",
-            "en": "Tea is not mentioned in this exchange."
+            "vi": "Chưa đúng: Emma nói bây giờ đã muộn.",
+            "en": "Not quite: Emma says it is late now."
           },
           {
-            "vi": "Họ đang kết thúc buổi học, không nói về chuyến đi.",
-            "en": "They are ending class, not talking about a trip."
+            "vi": "Chưa đúng: Emma nói bây giờ đã muộn.",
+            "en": "Not quite: Emma says it is late now."
           },
           {
-            "vi": "Công việc không phải lý do Emma cảm ơn Ben ở đây.",
-            "en": "A job is not why Emma thanks Ben here."
+            "vi": "Chưa đúng: Emma nói bây giờ đã muộn.",
+            "en": "Not quite: Emma says it is late now."
           }
         ]
       },
       "mcCategory": "comprehension",
-      "mcTarget": "Thank you",
+      "mcTarget": "Thank you, Ben",
       "options": [
-        "Buổi học cùng nhau.",
-        "Một tách trà.",
-        "Một chuyến đi.",
-        "Một công việc mới."
+        "Trời đã muộn.",
+        "Trời đang mưa.",
+        "Cô ấy đói.",
+        "Cô ấy vừa đến."
       ],
-      "answer": "Buổi học cùng nhau.",
+      "answer": "Trời đã muộn.",
       "speaker": "Emma",
-      "transcript": "The class is over. Thank you, Ben.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "It is late now. Thank you, Ben.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-01.mp3",
       "optionFeedback": [
-        "Emma cảm ơn Ben sau buổi học.",
-        "Trà không được nhắc đến trong đoạn này.",
-        "Họ đang kết thúc buổi học, không nói về chuyến đi.",
-        "Công việc không phải lý do Emma cảm ơn Ben ở đây."
+        "Đúng: Emma nói bây giờ đã muộn.",
+        "Chưa đúng: Emma nói bây giờ đã muộn.",
+        "Chưa đúng: Emma nói bây giờ đã muộn.",
+        "Chưa đúng: Emma nói bây giờ đã muộn."
       ]
     },
     {
@@ -310,15 +310,15 @@
         }
       },
       "parts": [
-        "Thank you, Emma. I like this ",
+        "Thank you, Emma. Today is really ",
         "."
       ],
       "answers": [
-        "class"
+        "fun"
       ],
       "speaker": "Ben",
-      "transcript": "Thank you, Emma. I like this class.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "Thank you, Emma. Today is really fun.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-01.mp3"
     },
     {
@@ -387,7 +387,7 @@
       "answer": "Đi ngay bây giờ.",
       "speaker": "Emma",
       "transcript": "I need to go now.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-02.mp3",
       "optionFeedback": [
         "Emma không nói cô ấy sẽ dạy một lớp.",
@@ -415,11 +415,11 @@
         " with you."
       ],
       "answers": [
-        "study"
+        "be"
       ],
       "speaker": "Ben",
-      "transcript": "It is nice to study with you.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "It is nice to be with you.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-02.mp3"
     },
     {
@@ -445,14 +445,14 @@
       ],
       "speaker": "Emma",
       "transcript": "Yes, it is. See you next week.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-03.mp3"
     },
     {
       "id": 7,
       "dialogueLineId": 6,
       "type": "multipleChoice",
-      "question": "Câu hỏi này hỏi về dự định nào?",
+      "question": "Câu này hỏi về kế hoạch nào?",
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -463,21 +463,21 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Câu hỏi này hỏi về dự định nào?",
+          "vi": "Câu này hỏi về kế hoạch nào?",
           "en": "What plan does this question ask about?"
         },
         "options": [
           {
-            "vi": "Đi làm cuối tuần.",
+            "vi": "Làm việc cuối tuần.",
             "en": "Working on the weekend."
           },
           {
-            "vi": "Ghé quán cà phê.",
+            "vi": "Đến quán cà phê.",
             "en": "Visiting the cafe."
           },
           {
-            "vi": "Đến lớp vào thứ Hai.",
-            "en": "Coming to class on Monday."
+            "vi": "Đến công viên vào thứ Hai.",
+            "en": "Coming to the park on Monday."
           },
           {
             "vi": "Về nhà an toàn.",
@@ -486,41 +486,41 @@
         ],
         "optionFeedback": [
           {
-            "vi": "Họ không nói về lịch làm cuối tuần.",
-            "en": "They do not discuss a work schedule for the weekend."
+            "vi": "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+            "en": "Not quite: Ben asks about coming to the park on Monday."
           },
           {
-            "vi": "Quán cà phê không có trong câu hỏi này.",
-            "en": "The cafe is not part of this question."
+            "vi": "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+            "en": "Not quite: Ben asks about coming to the park on Monday."
           },
           {
-            "vi": "Ben hỏi Emma có đến lớp vào thứ Hai không.",
-            "en": "Ben asks if Emma is coming to class on Monday."
+            "vi": "Đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+            "en": "Correct: Ben asks about coming to the park on Monday."
           },
           {
-            "vi": "Câu hỏi nói về lớp học, không phải chuyến về nhà.",
-            "en": "The question is about class, not the trip home."
+            "vi": "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+            "en": "Not quite: Ben asks about coming to the park on Monday."
           }
         ]
       },
       "mcCategory": "grammar",
-      "mcTarget": "Are you coming",
+      "mcTarget": "Are you coming to",
       "options": [
-        "Đi làm cuối tuần.",
-        "Ghé quán cà phê.",
-        "Đến lớp vào thứ Hai.",
+        "Làm việc cuối tuần.",
+        "Đến quán cà phê.",
+        "Đến công viên vào thứ Hai.",
         "Về nhà an toàn."
       ],
-      "answer": "Đến lớp vào thứ Hai.",
+      "answer": "Đến công viên vào thứ Hai.",
       "speaker": "Ben",
-      "transcript": "Are you coming to class on Monday?",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "Are you coming to the park on Monday?",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-03.mp3",
       "optionFeedback": [
-        "Họ không nói về lịch làm cuối tuần.",
-        "Quán cà phê không có trong câu hỏi này.",
-        "Ben hỏi Emma có đến lớp vào thứ Hai không.",
-        "Câu hỏi nói về lớp học, không phải chuyến về nhà."
+        "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+        "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+        "Đúng: Ben hỏi Emma có đến công viên vào thứ Hai không.",
+        "Chưa đúng: Ben hỏi Emma có đến công viên vào thứ Hai không."
       ]
     },
     {
@@ -589,7 +589,7 @@
       "answer": "Mình định đến sớm.",
       "speaker": "Emma",
       "transcript": "Yes. I am going to come early.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-04.mp3",
       "optionFeedback": [
         "Câu này nói Emma cần đi ngay, không phải kế hoạch đến sớm.",
@@ -614,14 +614,14 @@
       },
       "parts": [
         "Great. I can ",
-        " you a seat."
+        " you a coffee."
       ],
       "answers": [
-        "save"
+        "bring"
       ],
       "speaker": "Ben",
-      "transcript": "Great. I can save you a seat.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "Great. I can bring you a coffee.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-04.mp3"
     },
     {
@@ -647,7 +647,7 @@
       ],
       "speaker": "Emma",
       "transcript": "Thank you. Have a good weekend, Ben.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-05.mp3"
     },
     {
@@ -673,7 +673,7 @@
       ],
       "speaker": "Ben",
       "transcript": "You too, Emma. Have a safe trip home.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-05.mp3"
     },
     {
@@ -691,15 +691,15 @@
         }
       },
       "parts": [
-        "",
-        ", Ben. See you next week."
+        "Goodbye, Ben. ",
+        " you on Monday."
       ],
       "answers": [
-        "Goodbye"
+        "See"
       ],
       "speaker": "Emma",
-      "transcript": "Goodbye, Ben. See you next week.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "Goodbye, Ben. See you on Monday.",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-06.mp3"
     },
     {
@@ -725,7 +725,7 @@
       ],
       "speaker": "Ben",
       "transcript": "Goodbye, Emma. Take care.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/ben-06.mp3"
     },
     {
@@ -743,15 +743,15 @@
         }
       },
       "parts": [
-        "I am ",
-        " to see you again."
+        "You ",
+        ", Ben. Bye!"
       ],
       "answers": [
-        "happy"
+        "too"
       ],
       "speaker": "Emma",
-      "transcript": "I am happy to see you again.",
-      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg.webp",
+      "transcript": "You too, Ben. Bye!",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/saying-goodbye/audio/emma-07.mp3"
     },
     {
@@ -772,22 +772,22 @@
           "dialogueLineId": 1,
           "speaker": "Emma",
           "parts": [
-            "The class is ",
+            "It is ",
             {
               "id": "1",
-              "blank": "over"
+              "blank": "late"
             },
-            ". Thank you, Ben."
+            " now. Thank you, Ben."
           ]
         },
         {
           "dialogueLineId": 2,
           "speaker": "Ben",
           "parts": [
-            "Thank you, Emma. I like this ",
+            "Thank you, Emma. Today is really ",
             {
               "id": "2",
-              "blank": "class"
+              "blank": "fun"
             },
             "."
           ]
@@ -811,7 +811,7 @@
             "It is nice to ",
             {
               "id": "4",
-              "blank": "study"
+              "blank": "be"
             },
             " with you."
           ]
@@ -837,7 +837,7 @@
               "id": "6",
               "blank": "coming"
             },
-            " to class on Monday?"
+            " to the park on Monday?"
           ]
         },
         {
@@ -859,9 +859,9 @@
             "Great. I can ",
             {
               "id": "8",
-              "blank": "save"
+              "blank": "bring"
             },
-            " you a seat."
+            " you a coffee."
           ]
         },
         {
@@ -897,7 +897,7 @@
               "id": "11",
               "blank": "Goodbye"
             },
-            ", Ben. See you next week."
+            ", Ben. See you on Monday."
           ]
         },
         {
@@ -916,12 +916,12 @@
           "dialogueLineId": 13,
           "speaker": "Emma",
           "parts": [
-            "I am ",
+            "You ",
             {
               "id": "13",
-              "blank": "happy"
+              "blank": "too"
             },
-            " to see you again."
+            ", Ben. Bye!"
           ]
         }
       ]
@@ -931,7 +931,7 @@
     {
       "title": "Present Continuous: Hỏi về dự định",
       "explanation": "Dùng hiện tại tiếp diễn để hỏi về một kế hoạch đã sắp xếp.",
-      "example": "Are you coming to class on Monday?",
+      "example": "Are you coming to the park on Monday?",
       "translation": "Dùng hiện tại tiếp diễn để hỏi về một kế hoạch đã sắp xếp.",
       "localized": {
         "title": {

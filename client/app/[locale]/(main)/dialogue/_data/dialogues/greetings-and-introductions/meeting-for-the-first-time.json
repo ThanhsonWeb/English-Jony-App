@@ -19,14 +19,14 @@
         "en": "Meeting for the First Time"
       },
       "description": {
-        "vi": "Emma và Ben lần đầu gặp nhau trong lớp tiếng Anh. Họ chào hỏi, giới thiệu bản thân và nói rằng họ rất vui được gặp nhau.",
-        "en": "Emma and Ben meet for the first time at an English class. They greet each other, introduce themselves, and say that they are happy to meet."
+        "vi": "Emma và Ben lần đầu gặp nhau tại một buổi giao lưu ở Mỹ. Họ chào hỏi, giới thiệu bản thân và nói rằng rất vui được gặp nhau.",
+        "en": "Emma and Ben meet for the first time at a community event in the US. They greet each other and introduce themselves."
       }
     },
     "level": "a1",
     "a1ContentRulesVersion": 3,
     "teachesContractions": [],
-    "situation": "Emma và Ben lần đầu gặp nhau trong lớp tiếng Anh. Họ chào hỏi, giới thiệu bản thân và nói rằng họ rất vui được gặp nhau.",
+    "situation": "Emma và Ben lần đầu gặp nhau tại một buổi giao lưu ở Mỹ. Họ chào hỏi, giới thiệu bản thân và nói rằng rất vui được gặp nhau.",
     "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
     "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp"
   },
@@ -69,8 +69,8 @@
     },
     {
       "speaker": "Ben",
-      "text": "Is this your first English class?",
-      "translation": "Đây có phải là lớp tiếng Anh đầu tiên của bạn không?",
+      "text": "Is this your first time here?",
+      "translation": "Đây là lần đầu bạn đến đây à?",
       "practicePriority": "important",
       "id": 5,
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
@@ -78,8 +78,8 @@
     },
     {
       "speaker": "Emma",
-      "text": "Yes, it is. I study English here.",
-      "translation": "Đúng vậy. Mình học tiếng Anh ở đây.",
+      "text": "Yes, it is. I live near here.",
+      "translation": "Đúng vậy. Mình sống gần đây.",
       "practicePriority": "important",
       "id": 6,
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
@@ -105,8 +105,8 @@
     },
     {
       "speaker": "Ben",
-      "text": "I am from Canada. I like this class.",
-      "translation": "Mình đến từ Canada. Mình thích lớp học này.",
+      "text": "I am from Chicago. I like this place.",
+      "translation": "Mình đến từ Chicago. Mình thích nơi này.",
       "practicePriority": "important",
       "id": 9,
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
@@ -114,8 +114,8 @@
     },
     {
       "speaker": "Emma",
-      "text": "Thank you. See you in class.",
-      "translation": "Cảm ơn bạn. Hẹn gặp bạn trong lớp nhé.",
+      "text": "I like it too. See you soon.",
+      "translation": "Mình cũng thích. Hẹn sớm gặp lại bạn nhé.",
       "practicePriority": "simple",
       "id": 10,
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
@@ -142,13 +142,13 @@
       "word": "first",
       "pronunciation": "/fɜrst/",
       "meaning": "đầu tiên",
-      "example": "This is my first class."
+      "example": "This is my first time here."
     },
     {
-      "word": "English class",
-      "pronunciation": "/ˈɪŋɡlɪʃ klæs/",
-      "meaning": "lớp tiếng Anh",
-      "example": "I study English in class."
+      "word": "first time",
+      "pronunciation": "/fɜːrst taɪm/",
+      "meaning": "lần đầu tiên",
+      "example": "It is my first time here."
     },
     {
       "word": "Nice to meet you",
@@ -160,13 +160,13 @@
       "word": "from",
       "pronunciation": "/frʌm/",
       "meaning": "đến từ",
-      "example": "I am from Canada."
+      "example": "I am from Chicago."
     },
     {
       "word": "like",
       "pronunciation": "/laɪk/",
       "meaning": "thích",
-      "example": "I like this class."
+      "example": "I like this place."
     },
     {
       "word": "Goodbye",
@@ -302,13 +302,13 @@
       },
       "parts": [
         "Is this your ",
-        " English class?"
+        " time here?"
       ],
       "answers": [
         "first"
       ],
       "speaker": "Ben",
-      "transcript": "Is this your first English class?",
+      "transcript": "Is this your first time here?",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-03.mp3"
     },
@@ -336,54 +336,54 @@
             "en": "Whether Emma is a teacher."
           },
           {
-            "vi": "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
-            "en": "Whether this is Emma's first English class."
+            "vi": "Đây có phải lần đầu Emma đến đây không.",
+            "en": "Whether this is Emma's first time here."
           },
           {
-            "vi": "Emma học tiếng Anh ở đâu.",
-            "en": "Where Emma studies English."
+            "vi": "Emma làm việc ở đâu.",
+            "en": "Where Emma works."
           },
           {
-            "vi": "Emma muốn gặp ai trong lớp.",
-            "en": "Whom Emma wants to meet in class."
+            "vi": "Emma muốn gặp ai ở đây.",
+            "en": "Whom Emma wants to meet here."
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Ben hỏi đây có phải lớp tiếng Anh đầu tiên của Emma không, chứ không hỏi nghề nghiệp của cô ấy.",
-            "en": "Ben asks whether this is Emma's first English class, not about her job."
+            "vi": "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+            "en": "Not quite: Ben asks whether this is Emma's first time here."
           },
           {
-            "vi": "Đúng: Ben hỏi liệu đây có phải lớp tiếng Anh đầu tiên của Emma hay không.",
-            "en": "Ben asks whether this is Emma's first English class."
+            "vi": "Đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+            "en": "Correct: Ben asks whether this is Emma's first time here."
           },
           {
-            "vi": "Ben hỏi về lớp học đầu tiên, không hỏi Emma học tiếng Anh ở đâu.",
-            "en": "Ben asks about her first English class, not where Emma studies English."
+            "vi": "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+            "en": "Not quite: Ben asks whether this is Emma's first time here."
           },
           {
-            "vi": "Ben hỏi về trải nghiệm lớp học của Emma, không hỏi cô ấy muốn gặp ai.",
-            "en": "Ben asks about Emma's class experience, not whom she wants to meet."
+            "vi": "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+            "en": "Not quite: Ben asks whether this is Emma's first time here."
           }
         ]
       },
       "mcCategory": "comprehension",
       "options": [
         "Emma có phải là giáo viên không.",
-        "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
-        "Emma học tiếng Anh ở đâu.",
-        "Emma muốn gặp ai trong lớp."
+        "Đây có phải lần đầu Emma đến đây không.",
+        "Emma làm việc ở đâu.",
+        "Emma muốn gặp ai ở đây."
       ],
-      "answer": "Đây có phải lớp tiếng Anh đầu tiên của Emma không.",
+      "answer": "Đây có phải lần đầu Emma đến đây không.",
       "speaker": "Ben",
-      "transcript": "Is this your first English class?",
+      "transcript": "Is this your first time here?",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-03.mp3",
       "optionFeedback": [
-        "Ben hỏi đây có phải lớp tiếng Anh đầu tiên của Emma không, chứ không hỏi nghề nghiệp của cô ấy.",
-        "Đúng: Ben hỏi liệu đây có phải lớp tiếng Anh đầu tiên của Emma hay không.",
-        "Ben hỏi về lớp học đầu tiên, không hỏi Emma học tiếng Anh ở đâu.",
-        "Ben hỏi về trải nghiệm lớp học của Emma, không hỏi cô ấy muốn gặp ai."
+        "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+        "Đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+        "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không.",
+        "Chưa đúng: Ben hỏi đây có phải lần đầu Emma đến đây không."
       ]
     },
     {
@@ -402,13 +402,13 @@
       },
       "parts": [
         "Yes, it is. I ",
-        " English here."
+        " near here."
       ],
       "answers": [
-        "study"
+        "live"
       ],
       "speaker": "Emma",
-      "transcript": "Yes, it is. I study English here.",
+      "transcript": "Yes, it is. I live near here.",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-03.mp3"
     },
@@ -628,14 +628,14 @@
         }
       },
       "parts": [
-        "I am from Canada. I ",
-        " this class."
+        "I am from Chicago. I ",
+        " this place."
       ],
       "answers": [
         "like"
       ],
       "speaker": "Ben",
-      "transcript": "I am from Canada. I like this class.",
+      "transcript": "I am from Chicago. I like this place.",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-05.mp3"
     },
@@ -659,8 +659,8 @@
         },
         "options": [
           {
-            "vi": "Mình cũng vậy. Lớp học rất hay.",
-            "en": "Me too. The class is nice."
+            "vi": "Mình cũng vậy. Ở đây vui thật.",
+            "en": "Me too. It is nice here."
           },
           {
             "vi": "Mình đến từ Đà Nẵng.",
@@ -677,41 +677,41 @@
         ],
         "optionFeedback": [
           {
-            "vi": "Đúng: Ben nói thích lớp học, nên Emma có thể đồng tình và khen lớp học.",
-            "en": "Ben says he likes the class, so Emma can agree and say something positive about it."
+            "vi": "Đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+            "en": "Correct: Ben says he likes this place, so Emma can agree."
           },
           {
-            "vi": "Câu này nói về quê quán, không phản hồi ý kiến của Ben về lớp học.",
-            "en": "This is about where Emma is from, not Ben's opinion of the class."
+            "vi": "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+            "en": "Not quite: Ben says he likes this place, so Emma can agree."
           },
           {
-            "vi": "Họ đã giới thiệu tên; câu này không đáp lại cảm nhận của Ben về lớp học.",
-            "en": "They have already introduced themselves, and this does not respond to Ben's opinion of the class."
+            "vi": "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+            "en": "Not quite: Ben says he likes this place, so Emma can agree."
           },
           {
-            "vi": "Lời tạm biệt kết thúc cuộc trò chuyện thay vì đáp lại nhận xét của Ben.",
-            "en": "A goodbye ends the conversation instead of responding to Ben's comment."
+            "vi": "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+            "en": "Not quite: Ben says he likes this place, so Emma can agree."
           }
         ]
       },
       "mcCategory": "usage",
       "options": [
-        "Mình cũng vậy. Lớp học rất hay.",
+        "Mình cũng vậy. Ở đây vui thật.",
         "Mình đến từ Đà Nẵng.",
         "Bạn tên là gì?",
         "Tạm biệt. Chúc bạn một ngày tốt lành."
       ],
-      "answer": "Mình cũng vậy. Lớp học rất hay.",
+      "answer": "Mình cũng vậy. Ở đây vui thật.",
       "speaker": "Ben",
-      "transcript": "I am from Canada. I like this class.",
+      "transcript": "I am from Chicago. I like this place.",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/ben-05.mp3",
-      "mcTarget": "I like this class",
+      "mcTarget": "I like this place",
       "optionFeedback": [
-        "Đúng: Ben nói thích lớp học, nên Emma có thể đồng tình và khen lớp học.",
-        "Câu này nói về quê quán, không phản hồi ý kiến của Ben về lớp học.",
-        "Họ đã giới thiệu tên; câu này không đáp lại cảm nhận của Ben về lớp học.",
-        "Lời tạm biệt kết thúc cuộc trò chuyện thay vì đáp lại nhận xét của Ben."
+        "Đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+        "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+        "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình.",
+        "Chưa đúng: Ben nói thích nơi này, nên Emma có thể đồng tình."
       ]
     },
     {
@@ -729,14 +729,14 @@
         }
       },
       "parts": [
-        "Thank you. See you in ",
+        "I like it too. See you ",
         "."
       ],
       "answers": [
-        "class"
+        "soon"
       ],
       "speaker": "Emma",
-      "transcript": "Thank you. See you in class.",
+      "transcript": "I like it too. See you soon.",
       "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/audio/emma-05.mp3"
     },
@@ -837,7 +837,7 @@
               "id": "5",
               "blank": "first"
             },
-            " English class?"
+            " time here?"
           ]
         },
         {
@@ -847,9 +847,9 @@
             "Yes, it is. I ",
             {
               "id": "6",
-              "blank": "study"
+              "blank": "live"
             },
-            " English here."
+            " near here."
           ]
         },
         {
@@ -885,19 +885,19 @@
               "id": "9",
               "blank": "am"
             },
-            " from Canada. I like this class."
+            " from Chicago. I like this place."
           ]
         },
         {
           "dialogueLineId": 10,
           "speaker": "Emma",
           "parts": [
-            "",
+            "I like it too. See you ",
             {
               "id": "10",
-              "blank": "Thank"
+              "blank": "soon"
             },
-            " you. See you in class."
+            "."
           ]
         },
         {

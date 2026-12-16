@@ -7,7 +7,7 @@
     "localizationVersion": 1,
     "localized": {
       "courseTitle": {
-        "vi": "Chào hỏi & Giới thiệu bản thân",
+        "vi": "Giới thiệu bản thân",
         "en": "Greetings and Introductions"
       },
       "courseDescription": {
@@ -19,43 +19,43 @@
         "en": "Asking Names and Countries"
       },
       "description": {
-        "vi": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên, nhắc đến quê quán và nói về Canada.",
-        "en": "Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada."
+        "vi": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên và trò chuyện về quê quán.",
+        "en": "Emma and Ben meet again at an event. They spell their names and talk about where they are from."
       }
     },
     "level": "a1",
     "a1ContentRulesVersion": 3,
     "teachesContractions": [],
-    "situation": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên, nhắc đến quê quán và nói về Canada.",
-    "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+    "situation": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên và trò chuyện về quê quán.",
+    "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
     "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp"
   },
   "dialogue": [
     {
       "speaker": "Emma",
       "text": "It is nice to see you again, Ben.",
-      "translation": "Rất vui được gặp lại bạn, Ben.",
+      "translation": "Rất vui được gặp lại cậu, Ben.",
       "practicePriority": "important",
       "id": 1,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-01.mp3"
     },
     {
       "speaker": "Ben",
       "text": "Yes. We are both at the event.",
-      "translation": "Ừ. Cả hai chúng ta đều ở sự kiện này.",
+      "translation": "Ừ. Tụi mình cùng đến sự kiện này.",
       "practicePriority": "simple",
       "id": 2,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-01.mp3"
     },
     {
       "speaker": "Emma",
       "text": "Do you remember how to spell my name?",
-      "translation": "Bạn còn nhớ đánh vần tên mình thế nào không?",
+      "translation": "Cậu còn nhớ đánh vần tên mình thế nào không?",
       "practicePriority": "important",
       "id": 3,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-02.mp3"
     },
     {
@@ -64,79 +64,79 @@
       "translation": "E-M-M-A. Tên Ben đánh vần thế nào?",
       "practicePriority": "veryImportant",
       "id": 4,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-02.mp3"
     },
     {
       "speaker": "Emma",
-      "text": "B-E-N. You are from Canada, right?",
-      "translation": "B-E-N. Bạn đến từ Canada, đúng không?",
+      "text": "B-E-N. You are from Chicago, right?",
+      "translation": "B-E-N. Cậu đến từ Chicago, đúng không?",
       "practicePriority": "important",
       "id": 5,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-03.mp3"
     },
     {
       "speaker": "Ben",
       "text": "Yes, I am. You are from Da Nang.",
-      "translation": "Đúng vậy. Bạn đến từ Đà Nẵng.",
+      "translation": "Đúng rồi. Còn cậu đến từ Đà Nẵng.",
       "practicePriority": "important",
       "id": 6,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-03.mp3"
     },
     {
       "speaker": "Emma",
       "text": "Yes. I live here now. I am from Da Nang.",
-      "translation": "Ừ. Bây giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
+      "translation": "Ừ. Giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
       "practicePriority": "important",
       "id": 7,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-04.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "I live in Toronto. Do you like Canada?",
-      "translation": "Mình sống ở Toronto. Bạn có thích Canada không?",
+      "text": "Do you like it here in America?",
+      "translation": "Cậu có thích sống ở Mỹ không?",
       "practicePriority": "important",
       "id": 8,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3"
     },
     {
       "speaker": "Emma",
-      "text": "Yes, I do. I want to visit one day.",
-      "translation": "Có chứ. Một ngày nào đó mình muốn đến thăm.",
+      "text": "Yes, I do. I want to visit Chicago too.",
+      "translation": "Có chứ. Mình cũng muốn đến thăm Chicago.",
       "practicePriority": "simple",
       "id": 9,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-05.mp3"
     },
     {
       "speaker": "Ben",
       "text": "I can show you some nice places.",
-      "translation": "Mình có thể chỉ cho bạn vài nơi đẹp.",
+      "translation": "Mình có thể dẫn cậu đi vài nơi đẹp.",
       "practicePriority": "simple",
       "id": 10,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-05.mp3"
     },
     {
       "speaker": "Emma",
-      "text": "Thanks. I want to learn about Canada.",
-      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Canada.",
+      "text": "Thanks. I want to learn about Chicago.",
+      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Chicago.",
       "practicePriority": "simple",
       "id": 11,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-06.mp3"
     },
     {
       "speaker": "Ben",
-      "text": "Great. I can tell you more about Canada.",
-      "translation": "Hay quá. Mình có thể kể thêm cho bạn về Canada.",
+      "text": "Great. I can tell you more about Chicago.",
+      "translation": "Hay quá. Mình có thể kể thêm cho cậu về Chicago.",
       "practicePriority": "simple",
       "id": 12,
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-06.mp3"
     }
   ],
@@ -202,7 +202,7 @@
       ],
       "speaker": "Emma",
       "transcript": "It is nice to see you again, Ben.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-01.mp3"
     },
     {
@@ -228,7 +228,7 @@
       ],
       "speaker": "Ben",
       "transcript": "Yes. We are both at the event.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-01.mp3"
     },
     {
@@ -254,7 +254,7 @@
       ],
       "speaker": "Emma",
       "transcript": "Do you remember how to spell my name?",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-02.mp3"
     },
     {
@@ -323,7 +323,7 @@
       "answer": "Cách đánh vần tên cô ấy.",
       "speaker": "Ben",
       "transcript": "E-M-M-A. How do you spell Ben?",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-02.mp3",
       "optionFeedback": [
         "Ben muốn biết cách đánh vần tên Emma.",
@@ -356,55 +356,55 @@
             "en": "Ben lives in Da Nang."
           },
           {
-            "vi": "Ben đến từ Canada.",
-            "en": "Ben is from Canada."
+            "vi": "Ben đến từ Chicago.",
+            "en": "Ben is from Chicago."
           },
           {
             "vi": "Ben làm giáo viên.",
             "en": "Ben is a teacher."
           },
           {
-            "vi": "Ben đang học tiếng Anh.",
-            "en": "Ben is studying English."
+            "vi": "Ben đang bận.",
+            "en": "Ben is busy."
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Đà Nẵng là quê của Emma, không phải nơi Ben sống.",
-            "en": "Da Nang is Emma's hometown, not where Ben lives."
+            "vi": "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+            "en": "Not quite: Emma checks whether Ben is from Chicago."
           },
           {
-            "vi": "Emma xác nhận xem Ben có đến từ Canada không.",
-            "en": "Emma checks whether Ben is from Canada."
+            "vi": "Đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+            "en": "Correct: Emma checks whether Ben is from Chicago."
           },
           {
-            "vi": "Họ chưa nói về công việc trong đoạn này.",
-            "en": "They do not discuss jobs in this exchange."
+            "vi": "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+            "en": "Not quite: Emma checks whether Ben is from Chicago."
           },
           {
-            "vi": "Ben nói về quê quán, không nói mình đang học.",
-            "en": "Ben is talking about where he is from, not studying."
+            "vi": "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+            "en": "Not quite: Emma checks whether Ben is from Chicago."
           }
         ]
       },
       "mcCategory": "comprehension",
-      "mcTarget": "You are from Canada",
+      "mcTarget": "You are from Chicago,",
       "options": [
         "Ben sống ở Đà Nẵng.",
-        "Ben đến từ Canada.",
+        "Ben đến từ Chicago.",
         "Ben làm giáo viên.",
-        "Ben đang học tiếng Anh."
+        "Ben đang bận."
       ],
-      "answer": "Ben đến từ Canada.",
+      "answer": "Ben đến từ Chicago.",
       "speaker": "Emma",
-      "transcript": "B-E-N. You are from Canada, right?",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "B-E-N. You are from Chicago, right?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-03.mp3",
       "optionFeedback": [
-        "Đà Nẵng là quê của Emma, không phải nơi Ben sống.",
-        "Emma xác nhận xem Ben có đến từ Canada không.",
-        "Họ chưa nói về công việc trong đoạn này.",
-        "Ben nói về quê quán, không nói mình đang học."
+        "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+        "Đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+        "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không.",
+        "Chưa đúng: Emma xác nhận xem Ben có đến từ Chicago không."
       ]
     },
     {
@@ -430,7 +430,7 @@
       ],
       "speaker": "Ben",
       "transcript": "Yes, I am. You are from Da Nang.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-03.mp3"
     },
     {
@@ -456,7 +456,7 @@
       ],
       "speaker": "Emma",
       "transcript": "Yes. I live here now. I am from Da Nang.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-04.mp3"
     },
     {
@@ -474,22 +474,22 @@
         }
       },
       "parts": [
-        "I live in Toronto. Do you ",
-        " Canada?"
+        "Do you ",
+        " it here in America?"
       ],
       "answers": [
         "like"
       ],
       "speaker": "Ben",
-      "transcript": "I live in Toronto. Do you like Canada?",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "Do you like it here in America?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3"
     },
     {
       "id": 9,
       "dialogueLineId": 8,
       "type": "multipleChoice",
-      "question": "Ben nói anh ấy sống ở đâu?",
+      "question": "Ben hỏi Emma điều gì?",
       "localized": {
         "title": {
           "vi": "Kiểm tra mức độ hiểu",
@@ -500,64 +500,64 @@
           "en": "Choose the best answer."
         },
         "question": {
-          "vi": "Ben nói anh ấy sống ở đâu?",
-          "en": "Where does Ben say he lives?"
+          "vi": "Ben hỏi Emma điều gì?",
+          "en": "What does Ben ask Emma?"
         },
         "options": [
           {
-            "vi": "Đà Nẵng.",
-            "en": "Da Nang."
+            "vi": "Cô ấy làm việc ở đâu.",
+            "en": "Where she works."
           },
           {
-            "vi": "Canada, nhưng không nói thành phố.",
-            "en": "Canada, but no city."
+            "vi": "Cách đánh vần tên cô ấy.",
+            "en": "How to spell her name."
           },
           {
-            "vi": "Toronto.",
-            "en": "Toronto."
+            "vi": "Cô ấy có thích sống ở Mỹ không.",
+            "en": "Whether she likes it in America."
           },
           {
-            "vi": "Anh ấy chưa nói.",
-            "en": "He does not say."
+            "vi": "Khi nào cô ấy về nhà.",
+            "en": "When she goes home."
           }
         ],
         "optionFeedback": [
           {
-            "vi": "Đà Nẵng là quê của Emma.",
-            "en": "Da Nang is Emma's hometown."
+            "vi": "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+            "en": "Not quite: Ben asks whether Emma likes it in America."
           },
           {
-            "vi": "Ben nêu tên thành phố Toronto.",
-            "en": "Ben gives the city name Toronto."
+            "vi": "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+            "en": "Not quite: Ben asks whether Emma likes it in America."
           },
           {
-            "vi": "Ben nói rõ mình sống ở Toronto.",
-            "en": "Ben clearly says he lives in Toronto."
+            "vi": "Đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+            "en": "Correct: Ben asks whether Emma likes it in America."
           },
           {
-            "vi": "Ben nói “I live in Toronto.”",
-            "en": "Ben says, “I live in Toronto.”"
+            "vi": "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+            "en": "Not quite: Ben asks whether Emma likes it in America."
           }
         ]
       },
       "mcCategory": "comprehension",
-      "mcTarget": "I live in Toronto",
+      "mcTarget": "Do you like it",
       "options": [
-        "Đà Nẵng.",
-        "Canada, nhưng không nói thành phố.",
-        "Toronto.",
-        "Anh ấy chưa nói."
+        "Cô ấy làm việc ở đâu.",
+        "Cách đánh vần tên cô ấy.",
+        "Cô ấy có thích sống ở Mỹ không.",
+        "Khi nào cô ấy về nhà."
       ],
-      "answer": "Toronto.",
+      "answer": "Cô ấy có thích sống ở Mỹ không.",
       "speaker": "Ben",
-      "transcript": "I live in Toronto. Do you like Canada?",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "Do you like it here in America?",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-04.mp3",
       "optionFeedback": [
-        "Đà Nẵng là quê của Emma.",
-        "Ben nêu tên thành phố Toronto.",
-        "Ben nói rõ mình sống ở Toronto.",
-        "Ben nói “I live in Toronto.”"
+        "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+        "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+        "Đúng: Ben hỏi Emma có thích sống ở Mỹ không.",
+        "Chưa đúng: Ben hỏi Emma có thích sống ở Mỹ không."
       ]
     },
     {
@@ -576,14 +576,14 @@
       },
       "parts": [
         "Yes, I do. I want to ",
-        " one day."
+        " Chicago too."
       ],
       "answers": [
         "visit"
       ],
       "speaker": "Emma",
-      "transcript": "Yes, I do. I want to visit one day.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "Yes, I do. I want to visit Chicago too.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-05.mp3"
     },
     {
@@ -652,7 +652,7 @@
       "answer": "Chỉ cho Emma vài nơi đẹp.",
       "speaker": "Ben",
       "transcript": "I can show you some nice places.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-05.mp3",
       "optionFeedback": [
         "Họ đánh vần tên, nhưng Ben không đề nghị dạy đánh vần.",
@@ -677,14 +677,14 @@
       },
       "parts": [
         "Thanks. I want to ",
-        " about Canada."
+        " about Chicago."
       ],
       "answers": [
         "learn"
       ],
       "speaker": "Emma",
-      "transcript": "Thanks. I want to learn about Canada.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "Thanks. I want to learn about Chicago.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/emma-06.mp3"
     },
     {
@@ -703,14 +703,14 @@
       },
       "parts": [
         "Great. I can ",
-        " you more about Canada."
+        " you more about Chicago."
       ],
       "answers": [
         "tell"
       ],
       "speaker": "Ben",
-      "transcript": "Great. I can tell you more about Canada.",
-      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg.webp",
+      "transcript": "Great. I can tell you more about Chicago.",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/asking-names-and-countries/audio/ben-06.mp3"
     },
     {
@@ -779,7 +779,7 @@
           "dialogueLineId": 5,
           "speaker": "Emma",
           "parts": [
-            "B-E-N. You are from Canada, ",
+            "B-E-N. You are from Chicago, ",
             {
               "id": "5",
               "blank": "right"
@@ -815,12 +815,12 @@
           "dialogueLineId": 8,
           "speaker": "Ben",
           "parts": [
-            "I ",
+            "Do you ",
             {
               "id": "8",
-              "blank": "live"
+              "blank": "like"
             },
-            " in Toronto. Do you like Canada?"
+            " it here in America?"
           ]
         },
         {
@@ -832,7 +832,7 @@
               "id": "9",
               "blank": "visit"
             },
-            " one day."
+            " Chicago too."
           ]
         },
         {
@@ -856,7 +856,7 @@
               "id": "11",
               "blank": "learn"
             },
-            " about Canada."
+            " about Chicago."
           ]
         },
         {
@@ -868,7 +868,7 @@
               "id": "12",
               "blank": "tell"
             },
-            " you more about Canada."
+            " you more about Chicago."
           ]
         }
       ]

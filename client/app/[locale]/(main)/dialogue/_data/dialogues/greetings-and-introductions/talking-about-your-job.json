@@ -19,14 +19,14 @@
         "en": "Talking About Your Job"
       },
       "description": {
-        "vi": "Trước giờ học, Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích trong công việc.",
-        "en": "Before class, Emma and Ben ask about each other's jobs and share what they like about their work."
+        "vi": "Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích.",
+        "en": "Emma and Ben ask about each other's jobs and share what they like about their work."
       }
     },
     "level": "a1",
     "a1ContentRulesVersion": 3,
     "teachesContractions": [],
-    "situation": "Trước giờ học, Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích trong công việc.",
+    "situation": "Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích.",
     "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
     "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/talking-about-your-job.webp"
   },
@@ -34,7 +34,7 @@
     {
       "speaker": "Ben",
       "text": "What do you do, Emma?",
-      "translation": "Emma làm nghề gì?",
+      "translation": "Cậu làm nghề gì vậy, Emma?",
       "practicePriority": "veryImportant",
       "id": 1,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -52,7 +52,7 @@
     {
       "speaker": "Ben",
       "text": "Do you like your job?",
-      "translation": "Bạn có thích công việc của mình không?",
+      "translation": "Cậu có thích công việc của mình không?",
       "practicePriority": "important",
       "id": 3,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -70,7 +70,7 @@
     {
       "speaker": "Emma",
       "text": "What do you do, Ben?",
-      "translation": "Ben làm nghề gì?",
+      "translation": "Còn cậu làm nghề gì, Ben?",
       "practicePriority": "veryImportant",
       "id": 5,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -88,7 +88,7 @@
     {
       "speaker": "Emma",
       "text": "Do you make coffee every day?",
-      "translation": "Bạn pha cà phê mỗi ngày à?",
+      "translation": "Ngày nào cậu cũng pha cà phê à?",
       "practicePriority": "important",
       "id": 7,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -106,7 +106,7 @@
     {
       "speaker": "Emma",
       "text": "That sounds busy. Are you working today?",
-      "translation": "Nghe có vẻ bận rộn. Hôm nay bạn có làm không?",
+      "translation": "Nghe bận rộn ghê. Hôm nay cậu có đi làm không?",
       "practicePriority": "important",
       "id": 9,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -114,8 +114,8 @@
     },
     {
       "speaker": "Ben",
-      "text": "Yes. I am working after this class.",
-      "translation": "Có. Mình làm việc sau buổi học này.",
+      "text": "Yes. I am working this afternoon.",
+      "translation": "Có. Chiều nay mình đi làm.",
       "practicePriority": "simple",
       "id": 10,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -124,7 +124,7 @@
     {
       "speaker": "Emma",
       "text": "I can visit the cafe this week.",
-      "translation": "Tuần này mình có thể ghé quán cà phê.",
+      "translation": "Tuần này mình có thể ghé quán của cậu.",
       "practicePriority": "simple",
       "id": 11,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -133,7 +133,7 @@
     {
       "speaker": "Ben",
       "text": "Great. I would like to see you there.",
-      "translation": "Tuyệt. Mình muốn gặp bạn ở đó.",
+      "translation": "Tuyệt. Mình muốn gặp cậu ở đó.",
       "practicePriority": "simple",
       "id": 12,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -142,7 +142,7 @@
     {
       "speaker": "Emma",
       "text": "Thank you. I like talking with you.",
-      "translation": "Cảm ơn nhé. Mình thích trò chuyện với bạn.",
+      "translation": "Cảm ơn nhé. Mình thích trò chuyện với cậu.",
       "practicePriority": "simple",
       "id": 13,
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
@@ -640,13 +640,13 @@
       },
       "parts": [
         "Yes. I am ",
-        " after this class."
+        " this afternoon."
       ],
       "answers": [
         "working"
       ],
       "speaker": "Ben",
-      "transcript": "Yes. I am working after this class.",
+      "transcript": "Yes. I am working this afternoon.",
       "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
       "audioUrl": "/dialogue/greetings-and-introductions/talking-about-your-job/audio/ben-05.mp3"
     },
@@ -859,7 +859,7 @@
               "id": "10",
               "blank": "working"
             },
-            " after this class."
+            " this afternoon."
           ]
         },
         {
@@ -921,7 +921,7 @@
     {
       "title": "Present Continuous: Việc đang diễn ra",
       "explanation": "Dùng “am/is/are + động từ -ing” cho việc đang diễn ra hoặc quanh thời điểm hiện tại.",
-      "example": "Yes. I am working after this class.",
+      "example": "Yes. I am working this afternoon.",
       "translation": "Dùng “am/is/are + động từ -ing” cho việc đang diễn ra hoặc quanh thời điểm hiện tại.",
       "localized": {
         "title": {

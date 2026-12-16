@@ -34,4 +34,169 @@ After authoring, run:
 npm run glossary:check -- greetings-and-introductions-a2 asking-names-and-countries
 Then the existing dialogue:build command validates again before any promotion.
 
-After saving draft.json, run npm run glossary:prepare -- greetings-and-introductions-a2 asking-names-and-countries to prepare exact token mappings and an updated authoring request.
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-a2",
+    "dialogueId": "asking-names-and-countries",
+    "contextualGlossaryVersion": 1,
+    "title": "Hỏi tên và quê quán",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân",
+        "en": "Greetings and Introductions"
+      },
+      "courseDescription": {
+        "vi": "Luyện cách chào hỏi, giới thiệu tên và quê quán, hỏi về công việc và nói lời tạm biệt trong các cuộc gặp thường ngày.",
+        "en": "Practice greeting people, introducing yourself, asking simple questions, and saying goodbye."
+      },
+      "title": {
+        "vi": "Hỏi tên và quê quán",
+        "en": "Asking Names and Countries"
+      },
+      "description": {
+        "vi": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên và trò chuyện về quê quán.",
+        "en": "Emma and Ben meet again at an event. They spell their names and talk about where they are from."
+      }
+    },
+    "level": "a2",
+    "situation": "Emma và Ben gặp lại nhau tại một sự kiện. Họ đánh vần tên và trò chuyện về quê quán.",
+    "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp",
+    "a2ContentRulesVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "Hi, Ben! It's good to see you again at this event today.",
+      "translation": "Chào Ben! Thật vui được gặp lại cậu ở sự kiện hôm nay.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Good to see you too, Emma. I remember you live near here.",
+      "translation": "Mình cũng vui được gặp lại cậu, Emma. Mình nhớ cậu sống gần đây.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "That's right. I came from Da Nang, but I live nearby now.",
+      "translation": "Đúng vậy. Mình đến từ Đà Nẵng, nhưng giờ sống gần đây.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "I grew up in Chicago, but I live near you now.",
+      "translation": "Mình lớn lên ở Chicago, nhưng giờ mình sống gần cậu.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "I'm adding you to my phone. Is it just B-E-N?",
+      "translation": "Để mình lưu số của cậu. Tên cậu chỉ là B-E-N thôi à?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "Yes, just B-E-N. How do you spell your name, Emma?",
+      "translation": "Ừ, chỉ B-E-N thôi. Còn tên cậu đánh vần thế nào, Emma?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "E-M-M-A. People sometimes spell it with one M, though.",
+      "translation": "E-M-M-A. Nhưng đôi khi người ta viết tên mình chỉ có một chữ M.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "Thanks. Do people here often ask where you come from?",
+      "translation": "Cảm ơn. Ở đây mọi người có hay hỏi cậu đến từ đâu không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "Yes, they do. They usually ask about my home country.",
+      "translation": "Có chứ. Họ thường hỏi về quê hương của mình.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Chicago is my hometown, but this city feels like home now.",
+      "translation": "Chicago là quê mình, nhưng giờ ở đây cũng như nhà rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/ben-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Emma",
+      "text": "That's interesting. Maybe you can tell me more after our event.",
+      "translation": "Thú vị đấy. Sau sự kiện cậu kể thêm cho mình nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/asking-names-and-countries/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "see you again",
+      "pronunciation": "/siː juː əˈɡen/",
+      "meaning": "gặp lại bạn",
+      "example": "It is nice to see you again."
+    },
+    {
+      "word": "spell",
+      "pronunciation": "/spel/",
+      "meaning": "đánh vần",
+      "example": "How do you spell your name?"
+    },
+    {
+      "word": "grew up",
+      "pronunciation": "/ɡruː ʌp/",
+      "meaning": "lớn lên",
+      "example": "I grew up in Chicago."
+    },
+    {
+      "word": "home country",
+      "pronunciation": "/hoʊm ˈkʌntri/",
+      "meaning": "quê hương",
+      "example": "What is your home country?"
+    },
+    {
+      "word": "hometown",
+      "pronunciation": "/ˈhoʊmtaʊn/",
+      "meaning": "quê nhà",
+      "example": "Chicago is my hometown."
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-a2",
+  "dialogueId": "talking-about-your-job",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn của Emma, đến từ Chicago."
+    }
+  },
+  "entries": {
+    "word-it's": {
+      "word": "it's",
+      "meaning": "thật là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "dấu hiệu động từ nguyên mẫu",
+      "pos": [
+        "part"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-few": {
+      "word": "few",
+      "meaning": "vài",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-see-you-again": {
+      "word": "see you again",
+      "meaning": "gặp lại cậu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-a-few-minutes": {
+      "word": "a few minutes",
+      "meaning": "vài phút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "được chứ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không (xin phép)",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-ask": {
+      "word": "ask",
+      "meaning": "hỏi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "điều gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do-2": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "công việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-for-work": {
+      "word": "for work",
+      "meaning": "làm nghề (gì)",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-english": {
+      "word": "english",
+      "meaning": "tiếng Anh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-teacher": {
+      "word": "teacher",
+      "meaning": "giáo viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-helping": {
+      "word": "helping",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "mọi người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-learn": {
+      "word": "learn",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-english-teacher": {
+      "word": "english teacher",
+      "meaning": "giáo viên tiếng Anh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-important": {
+      "word": "important",
+      "meaning": "quan trọng, ý nghĩa",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "thường",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-work-2": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-during": {
+      "word": "during",
+      "meaning": "trong suốt",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ban ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-during-the-day": {
+      "word": "during the day",
+      "meaning": "vào ban ngày",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "đúng, ừ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-do-3": {
+      "word": "do",
+      "meaning": "có (nhấn mạnh)",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "học viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-meeting": {
+      "word": "meeting",
+      "meaning": "gặp gỡ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "họ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-what-2": {
+      "word": "what",
+      "meaning": "thế còn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-said": {
+      "word": "said",
+      "meaning": "đã nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của cậu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-job": {
+      "word": "job",
+      "meaning": "công việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-what-about-you": {
+      "word": "what about you",
+      "meaning": "còn cậu thì sao",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-shop": {
+      "word": "shop",
+      "meaning": "quán",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-people-2": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-work-at": {
+      "word": "work at",
+      "meaning": "làm việc ở",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-coffee-shop": {
+      "word": "coffee shop",
+      "meaning": "quán cà phê",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-making": {
+      "word": "making",
+      "meaning": "pha",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-talking": {
+      "word": "talking",
+      "meaning": "trò chuyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-customers": {
+      "word": "customers",
+      "meaning": "khách hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-talking-with-customers": {
+      "word": "talking with customers",
+      "meaning": "trò chuyện với khách",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-visit": {
+      "word": "visit",
+      "meaning": "ghé thăm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "rảnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-free-time": {
+      "word": "free time",
+      "meaning": "thời gian rảnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "sẽ (giả định)",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "ghé, đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-come-to": {
+      "word": "come to",
+      "meaning": "ghé đến",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-this-week": {
+      "word": "this week",
+      "meaning": "tuần này",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "It's nice to see you again, Ben. Do you have a few minutes?",
+      "translation": "Thật vui được gặp lại cậu, Ben. Cậu rảnh vài phút không?",
+      "tokens": [
+        "It's",
+        "nice",
+        "to",
+        "see",
+        "you",
+        "again",
+        "Ben",
+        "Do",
+        "you",
+        "have",
+        "a",
+        "few",
+        "minutes"
+      ],
+      "words": [
+        "word-it's",
+        "word-nice",
+        "word-to",
+        "word-see",
+        "word-you",
+        "word-again",
+        "word-ben",
+        "word-do",
+        "word-you",
+        "word-have",
+        "word-a",
+        "word-few",
+        "word-minutes"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "see you again",
+          "entry": "phrase-see-you-again"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "text": "a few minutes",
+          "entry": "phrase-a-few-minutes"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Sure. Can I ask what you do for work?",
+      "translation": "Được chứ. Mình hỏi cậu làm nghề gì được không?",
+      "tokens": [
+        "Sure",
+        "Can",
+        "I",
+        "ask",
+        "what",
+        "you",
+        "do",
+        "for",
+        "work"
+      ],
+      "words": [
+        "word-sure",
+        "word-can",
+        "word-i",
+        "word-ask",
+        "word-what",
+        "word-you",
+        "word-do-2",
+        "word-for",
+        "word-work"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 8,
+          "text": "for work",
+          "entry": "phrase-for-work"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "I'm an English teacher, and I enjoy helping people learn.",
+      "translation": "Mình là giáo viên tiếng Anh và thích giúp mọi người học.",
+      "tokens": [
+        "I'm",
+        "an",
+        "English",
+        "teacher",
+        "and",
+        "I",
+        "enjoy",
+        "helping",
+        "people",
+        "learn"
+      ],
+      "words": [
+        "word-i'm",
+        "word-an",
+        "word-english",
+        "word-teacher",
+        "word-and",
+        "word-i",
+        "word-enjoy",
+        "word-helping",
+        "word-people",
+        "word-learn"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "English teacher",
+          "entry": "phrase-english-teacher"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "That sounds important. Do you usually work during the day?",
+      "translation": "Nghe ý nghĩa đấy. Cậu thường làm việc ban ngày à?",
+      "tokens": [
+        "That",
+        "sounds",
+        "important",
+        "Do",
+        "you",
+        "usually",
+        "work",
+        "during",
+        "the",
+        "day"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-important",
+        "word-do",
+        "word-you",
+        "word-usually",
+        "word-work-2",
+        "word-during",
+        "word-the",
+        "word-day"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "during the day",
+          "entry": "phrase-during-the-day"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, I do. I help students learn and enjoy meeting them.",
+      "translation": "Ừ. Mình giúp học viên học và thích gặp gỡ họ.",
+      "tokens": [
+        "Yes",
+        "I",
+        "do",
+        "I",
+        "help",
+        "students",
+        "learn",
+        "and",
+        "enjoy",
+        "meeting",
+        "them"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-do-3",
+        "word-i",
+        "word-help",
+        "word-students",
+        "word-learn",
+        "word-and",
+        "word-enjoy",
+        "word-meeting",
+        "word-them"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "What about you? You said you like your job.",
+      "translation": "Còn cậu thì sao? Cậu nói cậu thích công việc của mình mà.",
+      "tokens": [
+        "What",
+        "about",
+        "you",
+        "You",
+        "said",
+        "you",
+        "like",
+        "your",
+        "job"
+      ],
+      "words": [
+        "word-what-2",
+        "word-about",
+        "word-you",
+        "word-you",
+        "word-said",
+        "word-you",
+        "word-like",
+        "word-your",
+        "word-job"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "What about you",
+          "entry": "phrase-what-about-you"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "I work at a coffee shop, so I meet many people.",
+      "translation": "Mình làm ở quán cà phê nên gặp rất nhiều người.",
+      "tokens": [
+        "I",
+        "work",
+        "at",
+        "a",
+        "coffee",
+        "shop",
+        "so",
+        "I",
+        "meet",
+        "many",
+        "people"
+      ],
+      "words": [
+        "word-i",
+        "word-work-2",
+        "word-at",
+        "word-a",
+        "word-coffee",
+        "word-shop",
+        "word-so",
+        "word-i",
+        "word-meet",
+        "word-many",
+        "word-people-2"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "work at",
+          "entry": "phrase-work-at"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "text": "coffee shop",
+          "entry": "phrase-coffee-shop"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "I like making coffee, and I enjoy talking with customers.",
+      "translation": "Mình thích pha cà phê và trò chuyện với khách.",
+      "tokens": [
+        "I",
+        "like",
+        "making",
+        "coffee",
+        "and",
+        "I",
+        "enjoy",
+        "talking",
+        "with",
+        "customers"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-making",
+        "word-coffee",
+        "word-and",
+        "word-i",
+        "word-enjoy",
+        "word-talking",
+        "word-with",
+        "word-customers"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "talking with customers",
+          "entry": "phrase-talking-with-customers"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "I could visit you there; I have some free time.",
+      "translation": "Mình có thể ghé chỗ cậu; mình đang có chút thời gian rảnh.",
+      "tokens": [
+        "I",
+        "could",
+        "visit",
+        "you",
+        "there",
+        "I",
+        "have",
+        "some",
+        "free",
+        "time"
+      ],
+      "words": [
+        "word-i",
+        "word-could",
+        "word-visit",
+        "word-you",
+        "word-there",
+        "word-i",
+        "word-have",
+        "word-some",
+        "word-free",
+        "word-time"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "free time",
+          "entry": "phrase-free-time"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "That would be great. Come to my coffee shop this week.",
+      "translation": "Tuyệt quá. Tuần này ghé quán cà phê của mình nhé.",
+      "tokens": [
+        "That",
+        "would",
+        "be",
+        "great",
+        "Come",
+        "to",
+        "my",
+        "coffee",
+        "shop",
+        "this",
+        "week"
+      ],
+      "words": [
+        "word-that",
+        "word-would",
+        "word-be",
+        "word-great",
+        "word-come",
+        "word-to-2",
+        "word-my",
+        "word-coffee",
+        "word-shop",
+        "word-this",
+        "word-week"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "Come to",
+          "entry": "phrase-come-to"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "text": "coffee shop",
+          "entry": "phrase-coffee-shop"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "text": "this week",
+          "entry": "phrase-this-week"
+        }
+      ]
+    }
+  }
+}

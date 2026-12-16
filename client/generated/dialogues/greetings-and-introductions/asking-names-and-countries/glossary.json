@@ -5,11 +5,11 @@
   "characters": {
     "Emma": {
       "meaning": "Emma",
-      "role": "Người trò chuyện với Ben, đến từ Đà Nẵng."
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
     },
     "Ben": {
       "meaning": "Ben",
-      "role": "Người trò chuyện với Emma, đến từ Canada."
+      "role": "Bạn của Emma, đến từ Chicago."
     }
   },
   "entries": {
@@ -51,7 +51,7 @@
     },
     "word-you": {
       "word": "you",
-      "meaning": "bạn",
+      "meaning": "cậu",
       "pos": [
         "pron"
       ]
@@ -184,13 +184,6 @@
         "prep"
       ]
     },
-    "word-canada": {
-      "word": "canada",
-      "meaning": "Canada",
-      "pos": [
-        "name"
-      ]
-    },
     "word-right": {
       "word": "right",
       "meaning": "đúng không",
@@ -248,20 +241,6 @@
         "adv"
       ]
     },
-    "word-in": {
-      "word": "in",
-      "meaning": "ở, trong",
-      "pos": [
-        "prep"
-      ]
-    },
-    "word-toronto": {
-      "word": "toronto",
-      "meaning": "Toronto",
-      "pos": [
-        "name"
-      ]
-    },
     "word-like": {
       "word": "like",
       "meaning": "thích",
@@ -281,20 +260,6 @@
       "meaning": "đến thăm",
       "pos": [
         "v"
-      ]
-    },
-    "word-one": {
-      "word": "one",
-      "meaning": "một",
-      "pos": [
-        "num"
-      ]
-    },
-    "word-day": {
-      "word": "day",
-      "meaning": "ngày",
-      "pos": [
-        "n"
       ]
     },
     "word-can": {
@@ -369,7 +334,7 @@
     },
     "phrase-1-see-you-again": {
       "word": "see you again",
-      "meaning": "gặp lại bạn",
+      "meaning": "gặp lại cậu",
       "pos": [
         "phrase"
       ]
@@ -383,7 +348,7 @@
     },
     "phrase-4-how-do-you-spell": {
       "word": "how do you spell",
-      "meaning": "bạn đánh vần thế nào",
+      "meaning": "cậu đánh vần thế nào",
       "pos": [
         "phrase"
       ]
@@ -395,18 +360,74 @@
         "phrase"
       ]
     },
-    "phrase-8-live-in-toronto": {
-      "word": "live in toronto",
-      "meaning": "sống ở Toronto",
+    "word-chicago-l5": {
+      "word": "chicago",
+      "meaning": "thành phố Chicago",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it-l8": {
+      "word": "it",
+      "meaning": "nơi đó, việc đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-here-l8": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-in-l8": {
+      "word": "in",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-america-l8": {
+      "word": "america",
+      "meaning": "nước Mỹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-8-like-it-here": {
+      "word": "like it here",
+      "meaning": "thích ở đây",
       "pos": [
         "phrase"
       ]
     },
-    "phrase-12-tell-you-more-about-canada": {
-      "word": "tell you more about canada",
-      "meaning": "kể thêm cho bạn về Canada",
+    "word-chicago-l9": {
+      "word": "chicago",
+      "meaning": "thành phố Chicago",
       "pos": [
-        "phrase"
+        "n"
+      ]
+    },
+    "word-too-l9": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-chicago-l11": {
+      "word": "chicago",
+      "meaning": "thành phố Chicago",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-chicago-l12": {
+      "word": "chicago",
+      "meaning": "thành phố Chicago",
+      "pos": [
+        "n"
       ]
     }
   },
@@ -414,7 +435,7 @@
     "1": {
       "speaker": "Emma",
       "text": "It is nice to see you again, Ben.",
-      "translation": "Rất vui được gặp lại bạn, Ben.",
+      "translation": "Rất vui được gặp lại cậu, Ben.",
       "tokens": [
         "It",
         "is",
@@ -447,7 +468,7 @@
     "2": {
       "speaker": "Ben",
       "text": "Yes. We are both at the event.",
-      "translation": "Ừ. Cả hai chúng ta đều ở sự kiện này.",
+      "translation": "Ừ. Tụi mình cùng đến sự kiện này.",
       "tokens": [
         "Yes",
         "We",
@@ -471,7 +492,7 @@
     "3": {
       "speaker": "Emma",
       "text": "Do you remember how to spell my name?",
-      "translation": "Bạn còn nhớ đánh vần tên mình thế nào không?",
+      "translation": "Cậu còn nhớ đánh vần tên mình thế nào không?",
       "tokens": [
         "Do",
         "you",
@@ -532,14 +553,14 @@
     },
     "5": {
       "speaker": "Emma",
-      "text": "B-E-N. You are from Canada, right?",
-      "translation": "B-E-N. Bạn đến từ Canada, đúng không?",
+      "text": "B-E-N. You are from Chicago, right?",
+      "translation": "B-E-N. Cậu đến từ Chicago, đúng không?",
       "tokens": [
         "B-E-N",
         "You",
         "are",
         "from",
-        "Canada",
+        "Chicago",
         "right"
       ],
       "words": [
@@ -547,7 +568,7 @@
         "word-you",
         "word-are",
         "word-from",
-        "word-canada",
+        "word-chicago-l5",
         "word-right"
       ],
       "phrases": []
@@ -555,7 +576,7 @@
     "6": {
       "speaker": "Ben",
       "text": "Yes, I am. You are from Da Nang.",
-      "translation": "Đúng vậy. Bạn đến từ Đà Nẵng.",
+      "translation": "Đúng rồi. Còn cậu đến từ Đà Nẵng.",
       "tokens": [
         "Yes",
         "I",
@@ -588,7 +609,7 @@
     "7": {
       "speaker": "Emma",
       "text": "Yes. I live here now. I am from Da Nang.",
-      "translation": "Ừ. Bây giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
+      "translation": "Ừ. Giờ mình sống ở đây. Mình đến từ Đà Nẵng.",
       "tokens": [
         "Yes",
         "I",
@@ -617,41 +638,39 @@
     },
     "8": {
       "speaker": "Ben",
-      "text": "I live in Toronto. Do you like Canada?",
-      "translation": "Mình sống ở Toronto. Bạn có thích Canada không?",
+      "text": "Do you like it here in America?",
+      "translation": "Cậu có thích sống ở Mỹ không?",
       "tokens": [
-        "I",
-        "live",
-        "in",
-        "Toronto",
         "Do",
         "you",
         "like",
-        "Canada"
+        "it",
+        "here",
+        "in",
+        "America"
       ],
       "words": [
-        "word-i",
-        "word-live",
-        "word-in",
-        "word-toronto",
         "word-do",
         "word-you",
         "word-like",
-        "word-canada"
+        "word-it-l8",
+        "word-here-l8",
+        "word-in-l8",
+        "word-america-l8"
       ],
       "phrases": [
         {
-          "start": 1,
-          "end": 3,
-          "text": "live in Toronto",
-          "entry": "phrase-8-live-in-toronto"
+          "start": 2,
+          "end": 4,
+          "text": "like it here",
+          "entry": "phrase-8-like-it-here"
         }
       ]
     },
     "9": {
       "speaker": "Emma",
-      "text": "Yes, I do. I want to visit one day.",
-      "translation": "Có chứ. Một ngày nào đó mình muốn đến thăm.",
+      "text": "Yes, I do. I want to visit Chicago too.",
+      "translation": "Có chứ. Mình cũng muốn đến thăm Chicago.",
       "tokens": [
         "Yes",
         "I",
@@ -660,8 +679,8 @@
         "want",
         "to",
         "visit",
-        "one",
-        "day"
+        "Chicago",
+        "too"
       ],
       "words": [
         "word-yes",
@@ -671,15 +690,15 @@
         "word-want",
         "word-to",
         "word-visit",
-        "word-one",
-        "word-day"
+        "word-chicago-l9",
+        "word-too-l9"
       ],
       "phrases": []
     },
     "10": {
       "speaker": "Ben",
       "text": "I can show you some nice places.",
-      "translation": "Mình có thể chỉ cho bạn vài nơi đẹp.",
+      "translation": "Mình có thể dẫn cậu đi vài nơi đẹp.",
       "tokens": [
         "I",
         "can",
@@ -702,8 +721,8 @@
     },
     "11": {
       "speaker": "Emma",
-      "text": "Thanks. I want to learn about Canada.",
-      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Canada.",
+      "text": "Thanks. I want to learn about Chicago.",
+      "translation": "Cảm ơn nhé. Mình muốn tìm hiểu về Chicago.",
       "tokens": [
         "Thanks",
         "I",
@@ -711,7 +730,7 @@
         "to",
         "learn",
         "about",
-        "Canada"
+        "Chicago"
       ],
       "words": [
         "word-thanks",
@@ -720,14 +739,14 @@
         "word-to",
         "word-learn",
         "word-about",
-        "word-canada"
+        "word-chicago-l11"
       ],
       "phrases": []
     },
     "12": {
       "speaker": "Ben",
-      "text": "Great. I can tell you more about Canada.",
-      "translation": "Hay quá. Mình có thể kể thêm cho bạn về Canada.",
+      "text": "Great. I can tell you more about Chicago.",
+      "translation": "Hay quá. Mình có thể kể thêm cho cậu về Chicago.",
       "tokens": [
         "Great",
         "I",
@@ -736,7 +755,7 @@
         "you",
         "more",
         "about",
-        "Canada"
+        "Chicago"
       ],
       "words": [
         "word-great",
@@ -746,16 +765,9 @@
         "word-you",
         "word-more",
         "word-about",
-        "word-canada"
+        "word-chicago-l12"
       ],
-      "phrases": [
-        {
-          "start": 3,
-          "end": 7,
-          "text": "tell you more about Canada",
-          "entry": "phrase-12-tell-you-more-about-canada"
-        }
-      ]
+      "phrases": []
     }
   }
 }

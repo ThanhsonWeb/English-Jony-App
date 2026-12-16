@@ -34,4 +34,160 @@ After authoring, run:
 npm run glossary:check -- greetings-and-introductions-a2 talking-about-your-job
 Then the existing dialogue:build command validates again before any promotion.
 
-After saving draft.json, run npm run glossary:prepare -- greetings-and-introductions-a2 talking-about-your-job to prepare exact token mappings and an updated authoring request.
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-a2",
+    "dialogueId": "talking-about-your-job",
+    "contextualGlossaryVersion": 1,
+    "title": "Nói về công việc",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân",
+        "en": "Greetings and Introductions"
+      },
+      "courseDescription": {
+        "vi": "Luyện cách chào hỏi, giới thiệu tên và quê quán, hỏi về công việc và nói lời tạm biệt trong các cuộc gặp thường ngày.",
+        "en": "Practice greeting people, introducing yourself, asking simple questions, and saying goodbye."
+      },
+      "title": {
+        "vi": "Nói về công việc",
+        "en": "Talking About Your Job"
+      },
+      "description": {
+        "vi": "Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích.",
+        "en": "Emma and Ben ask about each other's jobs and share what they like about their work."
+      }
+    },
+    "level": "a2",
+    "situation": "Emma và Ben hỏi về công việc của nhau và chia sẻ những điều họ thích.",
+    "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/talking-about-your-job.webp",
+    "a2ContentRulesVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "It's nice to see you again, Ben. Do you have a few minutes?",
+      "translation": "Thật vui được gặp lại cậu, Ben. Cậu rảnh vài phút không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Sure. Can I ask what you do for work?",
+      "translation": "Được chứ. Mình hỏi cậu làm nghề gì được không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "I'm an English teacher, and I enjoy helping people learn.",
+      "translation": "Mình là giáo viên tiếng Anh và thích giúp mọi người học.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "That sounds important. Do you usually work during the day?",
+      "translation": "Nghe ý nghĩa đấy. Cậu thường làm việc ban ngày à?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "Yes, I do. I help students learn and enjoy meeting them.",
+      "translation": "Ừ. Mình giúp học viên học và thích gặp gỡ họ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "What about you? You said you like your job.",
+      "translation": "Còn cậu thì sao? Cậu nói cậu thích công việc của mình mà.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/emma-04.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "I work at a coffee shop, so I meet many people.",
+      "translation": "Mình làm ở quán cà phê nên gặp rất nhiều người.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/ben-03.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "I like making coffee, and I enjoy talking with customers.",
+      "translation": "Mình thích pha cà phê và trò chuyện với khách.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "I could visit you there; I have some free time.",
+      "translation": "Mình có thể ghé chỗ cậu; mình đang có chút thời gian rảnh.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "That would be great. Come to my coffee shop this week.",
+      "translation": "Tuyệt quá. Tuần này ghé quán cà phê của mình nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/talking-about-your-job/audio/ben-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "teacher",
+      "pronunciation": "/ˈtiːtʃər/",
+      "meaning": "giáo viên",
+      "example": "She is an English teacher."
+    },
+    {
+      "word": "students",
+      "pronunciation": "/ˈstuːdənts/",
+      "meaning": "học viên",
+      "example": "The teacher helps her students."
+    },
+    {
+      "word": "coffee shop",
+      "pronunciation": "/ˈkɔːfi ʃɑːp/",
+      "meaning": "quán cà phê",
+      "example": "He works at a coffee shop."
+    },
+    {
+      "word": "customer",
+      "pronunciation": "/ˈkʌstəmər/",
+      "meaning": "khách hàng",
+      "example": "I talk with customers."
+    },
+    {
+      "word": "free time",
+      "pronunciation": "/friː taɪm/",
+      "meaning": "thời gian rảnh",
+      "example": "I have some free time."
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-a2",
+  "dialogueId": "meeting-for-the-first-time",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn của Ben, đến từ Đà Nẵng, hiện sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn của Emma, đến từ Chicago."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "đây",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bạn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "đầu tiên",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "lần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-first-time": {
+      "word": "first time",
+      "meaning": "lần đầu tiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "đúng vậy",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "đúng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nervous": {
+      "word": "nervous",
+      "meaning": "lo lắng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-a-little-nervous": {
+      "word": "a little nervous",
+      "meaning": "hơi lo lắng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "dấu hiệu động từ nguyên mẫu",
+      "pos": [
+        "part"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-nervous-2": {
+      "word": "nervous",
+      "meaning": "ngại, lo",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về việc",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-meeting": {
+      "word": "meeting",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-nice-to-meet-you": {
+      "word": "nice to meet you",
+      "meaning": "rất vui được gặp bạn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-nervous-about": {
+      "word": "nervous about",
+      "meaning": "ngại, lo về",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-too-2": {
+      "word": "too",
+      "meaning": "cũng vậy",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "đến từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-where-are-you-from": {
+      "word": "where are you from",
+      "meaning": "bạn đến từ đâu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "Đà (trong tên Đà Nẵng)",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "Nẵng (trong tên Đà Nẵng)",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-here-2": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-near-here": {
+      "word": "near here",
+      "meaning": "gần đây",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-meeting-2": {
+      "word": "meeting",
+      "meaning": "gặp gỡ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "kết (bạn)",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-friends": {
+      "word": "friends",
+      "meaning": "bạn bè",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-that-sounds-good": {
+      "word": "that sounds good",
+      "meaning": "nghe hay đấy",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-make-new-friends": {
+      "word": "make new friends",
+      "meaning": "kết bạn mới",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "đi uống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-this-2": {
+      "word": "this",
+      "meaning": "việc này",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "nếu",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-time-2": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-get-coffee": {
+      "word": "get coffee",
+      "meaning": "đi uống cà phê",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-after-this": {
+      "word": "after this",
+      "meaning": "sau đó, lát nữa",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'd": {
+      "word": "i'd",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích, muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "thường",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-afternoon": {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-in-the-afternoon": {
+      "word": "in the afternoon",
+      "meaning": "vào buổi chiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-glad": {
+      "word": "glad",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-met": {
+      "word": "met",
+      "meaning": "đã gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-later": {
+      "word": "later",
+      "meaning": "sau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-see-you-later": {
+      "word": "see you later",
+      "meaning": "hẹn gặp lại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-see-you-soon": {
+      "word": "see you soon",
+      "meaning": "hẹn sớm gặp lại",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, I'm Emma. Is this your first time here too?",
+      "translation": "Chào bạn, mình là Emma. Đây cũng là lần đầu bạn đến đây à?",
+      "tokens": [
+        "Hi",
+        "I'm",
+        "Emma",
+        "Is",
+        "this",
+        "your",
+        "first",
+        "time",
+        "here",
+        "too"
+      ],
+      "words": [
+        "word-hi",
+        "word-i'm",
+        "word-emma",
+        "word-is",
+        "word-this",
+        "word-your",
+        "word-first",
+        "word-time",
+        "word-here",
+        "word-too"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "first time",
+          "entry": "phrase-first-time"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Yes, it is. I'm Ben, and I'm a little nervous.",
+      "translation": "Đúng vậy. Mình là Ben, và mình hơi lo lắng.",
+      "tokens": [
+        "Yes",
+        "it",
+        "is",
+        "I'm",
+        "Ben",
+        "and",
+        "I'm",
+        "a",
+        "little",
+        "nervous"
+      ],
+      "words": [
+        "word-yes",
+        "word-it",
+        "word-is-2",
+        "word-i'm",
+        "word-ben",
+        "word-and",
+        "word-i'm-2",
+        "word-a",
+        "word-little",
+        "word-nervous"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "a little nervous",
+          "entry": "phrase-a-little-nervous"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben. I'm nervous about meeting new people too.",
+      "translation": "Rất vui được gặp bạn, Ben. Mình cũng hơi ngại khi gặp người mới.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "Ben",
+        "I'm",
+        "nervous",
+        "about",
+        "meeting",
+        "new",
+        "people",
+        "too"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-ben",
+        "word-i'm-2",
+        "word-nervous-2",
+        "word-about",
+        "word-meeting",
+        "word-new",
+        "word-people",
+        "word-too"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "Nice to meet you",
+          "entry": "phrase-nice-to-meet-you"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "text": "nervous about",
+          "entry": "phrase-nervous-about"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma. Where are you from?",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma. Bạn đến từ đâu?",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "Emma",
+        "Where",
+        "are",
+        "you",
+        "from"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-too-2",
+        "word-emma",
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-from"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 9,
+          "text": "Where are you from",
+          "entry": "phrase-where-are-you-from"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "I'm from Da Nang, but I live near here now.",
+      "translation": "Mình đến từ Đà Nẵng, nhưng giờ mình sống gần đây.",
+      "tokens": [
+        "I'm",
+        "from",
+        "Da",
+        "Nang",
+        "but",
+        "I",
+        "live",
+        "near",
+        "here",
+        "now"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-from",
+        "word-da",
+        "word-nang",
+        "word-but",
+        "word-i",
+        "word-live",
+        "word-near",
+        "word-here-2",
+        "word-now"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 8,
+          "text": "near here",
+          "entry": "phrase-near-here"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I come here because I enjoy meeting new people.",
+      "translation": "Mình đến đây vì thích gặp gỡ những người mới.",
+      "tokens": [
+        "I",
+        "come",
+        "here",
+        "because",
+        "I",
+        "enjoy",
+        "meeting",
+        "new",
+        "people"
+      ],
+      "words": [
+        "word-i",
+        "word-come",
+        "word-here-2",
+        "word-because",
+        "word-i",
+        "word-enjoy",
+        "word-meeting-2",
+        "word-new",
+        "word-people"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "That sounds good. I want to make new friends here.",
+      "translation": "Hay đấy. Mình muốn kết thêm bạn mới ở đây.",
+      "tokens": [
+        "That",
+        "sounds",
+        "good",
+        "I",
+        "want",
+        "to",
+        "make",
+        "new",
+        "friends",
+        "here"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-good",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-make",
+        "word-new",
+        "word-friends",
+        "word-here"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "That sounds good",
+          "entry": "phrase-that-sounds-good"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "text": "make new friends",
+          "entry": "phrase-make-new-friends"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "We can get coffee after this if you have time.",
+      "translation": "Nếu bạn rảnh, lát nữa mình đi uống cà phê nhé.",
+      "tokens": [
+        "We",
+        "can",
+        "get",
+        "coffee",
+        "after",
+        "this",
+        "if",
+        "you",
+        "have",
+        "time"
+      ],
+      "words": [
+        "word-we",
+        "word-can",
+        "word-get",
+        "word-coffee",
+        "word-after",
+        "word-this-2",
+        "word-if",
+        "word-you",
+        "word-have",
+        "word-time-2"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "get coffee",
+          "entry": "phrase-get-coffee"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "text": "after this",
+          "entry": "phrase-after-this"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "I'd like that. I usually have time in the afternoon.",
+      "translation": "Mình rất muốn. Buổi chiều mình thường rảnh.",
+      "tokens": [
+        "I'd",
+        "like",
+        "that",
+        "I",
+        "usually",
+        "have",
+        "time",
+        "in",
+        "the",
+        "afternoon"
+      ],
+      "words": [
+        "word-i'd",
+        "word-like",
+        "word-that",
+        "word-i",
+        "word-usually",
+        "word-have",
+        "word-time-2",
+        "word-in",
+        "word-the",
+        "word-afternoon"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "in the afternoon",
+          "entry": "phrase-in-the-afternoon"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Great! I'm glad we met, and I'll see you later.",
+      "translation": "Tuyệt! Mình rất vui vì đã gặp bạn, hẹn gặp lại nhé.",
+      "tokens": [
+        "Great",
+        "I'm",
+        "glad",
+        "we",
+        "met",
+        "and",
+        "I'll",
+        "see",
+        "you",
+        "later"
+      ],
+      "words": [
+        "word-great",
+        "word-i'm-2",
+        "word-glad",
+        "word-we",
+        "word-met",
+        "word-and",
+        "word-i'll",
+        "word-see",
+        "word-you",
+        "word-later"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "see you later",
+          "entry": "phrase-see-you-later"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "I'm glad we met too. See you soon, Emma.",
+      "translation": "Mình cũng rất vui vì đã gặp bạn. Hẹn sớm gặp lại, Emma.",
+      "tokens": [
+        "I'm",
+        "glad",
+        "we",
+        "met",
+        "too",
+        "See",
+        "you",
+        "soon",
+        "Emma"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-glad",
+        "word-we",
+        "word-met",
+        "word-too",
+        "word-see",
+        "word-you",
+        "word-soon",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "See you soon",
+          "entry": "phrase-see-you-soon"
+        }
+      ]
+    }
+  }
+}

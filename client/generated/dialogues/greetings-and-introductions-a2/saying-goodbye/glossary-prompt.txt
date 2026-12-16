@@ -34,4 +34,160 @@ After authoring, run:
 npm run glossary:check -- greetings-and-introductions-a2 saying-goodbye
 Then the existing dialogue:build command validates again before any promotion.
 
-After saving draft.json, run npm run glossary:prepare -- greetings-and-introductions-a2 saying-goodbye to prepare exact token mappings and an updated authoring request.
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-a2",
+    "dialogueId": "saying-goodbye",
+    "contextualGlossaryVersion": 1,
+    "title": "Chào tạm biệt",
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân",
+        "en": "Greetings and Introductions"
+      },
+      "courseDescription": {
+        "vi": "Luyện cách chào hỏi, giới thiệu tên và quê quán, hỏi về công việc và nói lời tạm biệt trong các cuộc gặp thường ngày.",
+        "en": "Practice greeting people, introducing yourself, asking simple questions, and saying goodbye."
+      },
+      "title": {
+        "vi": "Chào tạm biệt",
+        "en": "Saying Goodbye"
+      },
+      "description": {
+        "vi": "Trời đã muộn, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
+        "en": "It is late. Emma and Ben thank each other, plan to meet again, and say goodbye for the weekend."
+      }
+    },
+    "level": "a2",
+    "situation": "Trời đã muộn, Emma và Ben cảm ơn nhau, hẹn gặp lại và chúc nhau cuối tuần vui vẻ.",
+    "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp",
+    "a2ContentRulesVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "It's getting late. Thanks for spending time with me today.",
+      "translation": "Muộn rồi. Cảm ơn cậu đã dành thời gian cho mình hôm nay.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "You're welcome, Ben. I enjoyed our conversation about work and travel.",
+      "translation": "Không có gì, Ben. Mình rất thích trò chuyện về công việc và du lịch.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I enjoyed it too, and I feel more relaxed after our talk.",
+      "translation": "Mình cũng thích. Nói chuyện xong mình thấy thoải mái hơn hẳn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "I'm glad to hear that. Would you like to meet again next week?",
+      "translation": "Mình vui khi nghe vậy. Tuần sau tụi mình gặp tiếp nhé?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Yes, I'd love to. Are you free on Monday?",
+      "translation": "Ừ, mình rất muốn. Thứ Hai cậu có rảnh không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "Yes, I'm going to visit your coffee shop on Monday.",
+      "translation": "Có, mình định ghé quán cà phê của cậu vào thứ Hai.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "That sounds perfect. I'll message you to confirm the time tomorrow.",
+      "translation": "Tuyệt đấy. Mai mình nhắn cậu để chốt giờ nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "Great. Have a relaxing weekend, and I hope work goes well.",
+      "translation": "Được. Chúc cậu cuối tuần thư giãn và công việc thuận lợi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Thanks, Emma. Enjoy your weekend too, and see you next week.",
+      "translation": "Cảm ơn Emma. Chúc cậu cuối tuần vui vẻ, tuần sau gặp.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "See you then, Ben. Goodbye, and have a safe trip home.",
+      "translation": "Hẹn gặp lại nhé, Ben. Tạm biệt, về nhà cẩn thận.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2/saying-goodbye/audio/emma-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "relaxed",
+      "pronunciation": "/rɪˈlækst/",
+      "meaning": "thoải mái, thư giãn",
+      "example": "I feel relaxed."
+    },
+    {
+      "word": "next week",
+      "pronunciation": "/nekst wiːk/",
+      "meaning": "tuần sau",
+      "example": "See you next week."
+    },
+    {
+      "word": "free",
+      "pronunciation": "/friː/",
+      "meaning": "rảnh",
+      "example": "Are you free on Monday?"
+    },
+    {
+      "word": "confirm",
+      "pronunciation": "/kənˈfɜːrm/",
+      "meaning": "xác nhận",
+      "example": "Please confirm the time."
+    },
+    {
+      "word": "Have a relaxing weekend",
+      "pronunciation": "/hæv ə rɪˈlæksɪŋ ˌwiːkˈend/",
+      "meaning": "chúc cuối tuần thư giãn",
+      "example": "Have a relaxing weekend!"
+    }
+  ]
+}

@@ -18,7 +18,7 @@ const greetingsAndIntroductions = {
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp",
 			situation:
-				"Emma and Ben meet for the first time at an English class. They greet each other, introduce themselves, and say that they are happy to meet.",
+				"Emma and Ben meet for the first time at a community event in the US. They greet each other and introduce themselves.",
 		},
 		{
 			dialogueId: "asking-names-and-countries",
@@ -27,7 +27,7 @@ const greetingsAndIntroductions = {
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp",
 			situation:
-				"Emma and Ben meet again at an event. They spell their names, revisit where they are from, and talk about Canada.",
+				"Emma and Ben meet again at an event. They spell their names and talk about where they are from.",
 		},
 		{
 			dialogueId: "talking-about-your-job",
@@ -36,7 +36,7 @@ const greetingsAndIntroductions = {
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/talking-about-your-job.webp",
 			situation:
-				"Before class, Emma and Ben ask about each other's jobs and share what they like about their work.",
+				"Emma and Ben ask about each other's jobs and share what they like about their work.",
 		},
 		{
 			dialogueId: "saying-goodbye",
@@ -45,7 +45,7 @@ const greetingsAndIntroductions = {
 			thumbnail:
 				"/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp",
 			situation:
-				"After English class, Emma and Ben thank each other, plan to meet again, and say goodbye for the weekend.",
+				"It is late. Emma and Ben thank each other, plan to meet again, and say goodbye for the weekend.",
 		},
 	],
 };
