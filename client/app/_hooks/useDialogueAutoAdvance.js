@@ -3,6 +3,15 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "@/i18n/navigation";
 import { useDialogueProgress } from "../_components/DialogueProgressSave";
+import { playQuizSfx, QUIZ_SFX_MUTED_KEY } from "../_lib/quizSfx.mjs";
+
+// Same right/wrong sounds as vocabulary practice, honouring its mute setting.
+function playAnswerSfx(correct) {
+	try {
+		if (localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1") return;
+	} catch { /* Storage is optional. */ }
+	void playQuizSfx(correct);
+}
 
 // Both story and dialogue exercises use the same durable progress queue.
 export default function useDialogueAutoAdvance({ onComplete, href, manual = false }) {
@@ -68,9 +77,13 @@ export default function useDialogueAutoAdvance({ onComplete, href, manual = fals
 			router.push(href);
 			return true;
 		},
+		incorrect() {
+			if (!submitted.current) playAnswerSfx(false);
+		},
 		complete(input) {
 			if (submitted.current) return;
 			submitted.current = true;
+			playAnswerSfx(true);
 			setCompletion(input);
 		},
 	};

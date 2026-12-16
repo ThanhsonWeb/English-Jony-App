@@ -76,7 +76,7 @@ function DialogueReviewTask({
 									: completionHref || `/dialogue/${lessonId}`
 						}
 						onClick={() => onComplete?.({ acknowledged: true })}
-						className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500"
+						className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 					>
 						{nextTask ? t("continueArrow") : t("completeDialogue")}
 					</Link>

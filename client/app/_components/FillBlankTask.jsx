@@ -10,7 +10,7 @@ import { isUsefulBlankFeedback } from "../_utils/fillBlankFeedback.mjs";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "../_contexts/AuthContext";
 import { DialogueProgressLink } from "./DialogueProgressSave";
-import { CircleX, Volume2 } from "lucide-react";
+import { CircleX } from "lucide-react";
 
 function getExpectedAnswers(task) {
 	return Array.isArray(task.answers) ? task.answers : [task.answer];
@@ -18,9 +18,25 @@ function getExpectedAnswers(task) {
 
 function getInputWidth(expectedAnswer) {
 	const answerLength = String(expectedAnswer ?? "").trim().length;
-	const characterWidth = Math.max(answerLength + 2, 4);
+	const characterWidth = Math.max(answerLength + 4, 6);
 
-	return `clamp(48px, ${characterWidth}ch, 280px)`;
+	return `clamp(64px, ${characterWidth}ch, 280px)`;
+}
+
+// Shows what the learner typed followed by one dot for every letter still missing.
+function BlankSlot({ value, expected, children }) {
+	const typed = String(value ?? "");
+	const remaining = Math.max(String(expected ?? "").trim().length - typed.length, 0);
+
+	return (
+		<span className="relative mx-1.5 my-1.5 inline-block max-w-[calc(100%-0.75rem)] align-baseline">
+			{children}
+			<span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border-2 border-transparent px-3 leading-snug tracking-wide text-white">
+				{typed}
+				<span className="tracking-[0.35em] text-slate-500/60">{"_".repeat(remaining)}</span>
+			</span>
+		</span>
+	);
 }
 
 function FillBlankTask({
@@ -123,13 +139,14 @@ function FillBlankTask({
 			input?.setSelectionRange(input.value.length, input.value.length);
 		}
 		if (isCorrect) autoAdvance.complete({ answers: answerValues });
+		else autoAdvance.incorrect();
 	}
 
 	function getInputBorderColor(index) {
 		if (review) return "rgba(148, 163, 184, 0.55)";
 		if (blankResults[index] === "correct") return "#22c55e";
 		if (blankResults[index] === "wrong") return "#ef4444";
-		return "var(--sj-primary)";
+		return undefined; // Untouched blanks use the class colours: muted, brand colour on focus.
 	}
 
 	function isWrongAnswer(index) {
@@ -189,20 +206,18 @@ function FillBlankTask({
 						/>
 						<div className="mt-2 flex items-center justify-between gap-3">
 							<p className="text-slate-400">{task.instruction || t("fillBlankFallback")}</p>
-							<button type="button" onClick={() => audioSceneRef.current?.replay()} aria-label={t("replayShortcut")} title={t("replayShortcut")} className="flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-slate-700 max-sm:hidden text-slate-300 transition hover:bg-white/10 hover:text-white active:scale-95">
-								<Volume2 size={20} aria-hidden="true" />
-							</button>
 						</div>
 						{review && <p role="status" className="mt-3 font-semibold text-emerald-400">{t("completedCorrectAnswers")}</p>}
 
-						<div className="mt-4 min-w-0 rounded-2xl border-2 border-slate-600 bg-slate-900/60 p-4 sm:mt-6 sm:p-6">
+						<div className="mt-4 min-w-0 rounded-lg border-2 border-slate-600 bg-slate-900/60 p-4 sm:mt-6 sm:p-6">
 							<p className="min-w-0 max-w-full whitespace-normal break-words text-lg leading-10">
 								{isMultiBlank ? (
 									task.parts.map((part, index) => (
 										<Fragment key={index}>
 											{part}
 											{index < expectedAnswers.length && (
-												<input
+												<BlankSlot value={review ? expectedAnswers[index] : answerValues[index] || ""} expected={expectedAnswers[index]}>
+													<input
 													{...getTypingProps(index)}
 													ref={(input) => {
 														inputRefs.current[index] = input;
@@ -219,22 +234,26 @@ function FillBlankTask({
 																	tabIndex={review ? -1 : undefined}
 																	onMouseDown={review ? (event) => event.preventDefault() : undefined}
 													readOnly={review || blankResults[index] === "correct"}
-													placeholder="..."
+													placeholder=""
 													style={{
 														width: getInputWidth(expectedAnswers[index]),
 												maxWidth: "calc(100% - 0.5rem)",
-														borderBottomColor: getInputBorderColor(index),
+														borderColor: getInputBorderColor(index),
+														outline: "none",
+														boxShadow: "none",
 																		transition: review ? "none" : undefined,
 													}}
-														className={`mx-1 inline-block max-w-[calc(100%-0.5rem)] border-0 border-b-2 bg-transparent px-1 py-2 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
+														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
 												/>
+												</BlankSlot>
 											)}
 										</Fragment>
 									))
 								) : (
 									<>
 										{task.sentenceBefore || ""}{" "}
-										<input
+										<BlankSlot value={review ? expectedAnswers[0] : answerValues[0] || ""} expected={expectedAnswers[0]}>
+											<input
 											{...getTypingProps(0)}
 											ref={(input) => {
 												inputRefs.current[0] = input;
@@ -247,15 +266,18 @@ function FillBlankTask({
 											tabIndex={review ? -1 : undefined}
 											onMouseDown={review ? (event) => event.preventDefault() : undefined}
 											readOnly={review || blankResults[0] === "correct"}
-											placeholder="..."
+											placeholder=""
 											style={{
 												width: getInputWidth(expectedAnswers[0]),
 												maxWidth: "100%",
-												borderBottomColor: getInputBorderColor(0),
+												borderColor: getInputBorderColor(0),
+												outline: "none",
+												boxShadow: "none",
 															transition: review ? "none" : undefined,
 											}}
-										className={`mx-1 max-w-full border-0 border-b-2 bg-transparent px-1 py-2 text-center text-white outline-none focus:outline-none focus-visible:outline-none transition-[border-color] ${review ? "cursor-default caret-transparent" : ""} `}
-										/>{" "}
+										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
+										/>
+										</BlankSlot>{" "}
 										{task.sentenceAfter || ""}
 									</>
 								)}
@@ -272,7 +294,7 @@ function FillBlankTask({
 												type="button"
 												onClick={() => selectChoice(choice)}
 												disabled={review || isUsed || result === "correct"}
-												className="rounded-lg border border-slate-700 bg-slate-950/60 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-violet-500 hover:bg-violet-500/10 disabled:cursor-not-allowed disabled:opacity-35"
+												className="cursor-pointer rounded-lg border border-slate-700 bg-slate-950/60 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-violet-500 hover:bg-violet-500/10 disabled:cursor-not-allowed disabled:opacity-35"
 											>
 												{choice}
 											</button>
@@ -290,7 +312,7 @@ function FillBlankTask({
 						)}
 
 						<div role="status" aria-live="polite">
-							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-base leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
+							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
 							{(result === "correct" || review) && <GrammarNote grammar={task.grammar} compact />}
@@ -298,7 +320,7 @@ function FillBlankTask({
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false}
 										href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`}
-										className="inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40">
+										className="inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">
 										{t("continue")}
 									</DialogueProgressLink>
 								) : result === "correct" ? (
@@ -307,7 +329,7 @@ function FillBlankTask({
 									type="button"
 									onClick={() => autoAdvance.continue()}
 									disabled={!autoAdvance.canContinue}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40"
+									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("continue")}
 								</button>
@@ -316,7 +338,7 @@ function FillBlankTask({
 									ref={actionRef}
 									type="button"
 									onClick={checkAnswer}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40"
+									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 									</button>

@@ -77,6 +77,7 @@ export default function DialogueUsefulWordsPage() {
 			dialogueId={dialogueId}
 			dialogueTitle={getLocalizedDialogueValue(dialogue, "title", locale)}
 			completionMessage={completionMessage}
+			celebrate={completionRequested}
 			nextDialogue={completionMessage && nextDialogue ? {
 				href: `/dialogue/${lessonId}/${nextDialogue.id}`,
 				title: getLocalizedDialogueValue(nextDialogue, "title", locale),

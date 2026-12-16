@@ -50,6 +50,7 @@ function MultipleChoiceTask({
 
 		setResult(isCorrect ? "correct" : "wrong");
 		if (isCorrect) autoAdvance.complete({ optionIndex: task.options.indexOf(selected) });
+		else autoAdvance.incorrect();
 	}
 
 	return (
@@ -116,7 +117,7 @@ function MultipleChoiceTask({
 											setResult(null);
 											if (event.detail > 0) event.currentTarget.blur();
 										}}
-										className={`flex w-full items-start gap-3 border-b border-app px-5 py-4 text-left text-main transition last:border-b-0 ${
+										className={`flex w-full cursor-pointer items-start gap-3 border-b border-app px-5 py-4 text-left text-main transition last:border-b-0 disabled:cursor-default ${
 											isWrongSelection
 												? "bg-rose-500/[0.06]"
 												: isCorrectAnswer
@@ -171,14 +172,14 @@ function MultipleChoiceTask({
 							{(result || review) && <GrammarNote grammar={task.grammar} />}
 							<div className="ml-auto shrink-0">
 								{review ? (
-									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500">{t("continue")}</DialogueProgressLink>
+									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
 								) : result === "correct" ? (
 									<button
 										ref={actionRef}
 										type="button"
 										onClick={() => autoAdvance.continue()}
 										disabled={!autoAdvance.canContinue}
-										className="rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white transition hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40"
+										className="rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 									>
 										{t("continue")}
 									</button>
@@ -188,7 +189,7 @@ function MultipleChoiceTask({
 									type="button"
 									onClick={checkAnswer}
 									disabled={!selected}
-									className="rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white transition hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40"
+									className="rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 									</button>

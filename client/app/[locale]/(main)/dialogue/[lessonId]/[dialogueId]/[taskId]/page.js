@@ -108,6 +108,9 @@ export default function DialogueTaskPage() {
 				(locale === "en" ? englishMcOptions[lessonId]?.[dialogueId]?.[task.id] : undefined),
 			explanation: task.localized?.explanation?.[locale] ?? task.explanation,
 		} : {}),
+		...(task.type === "arrangeWords" ? {
+			explanation: task.localized?.explanation?.[locale] ?? (locale === "en" ? undefined : task.explanation),
+		} : {}),
 		scene: task.scene || dialogue.scene,
 		translation: task.translation || matchingDialogueLine?.translation,
 	};
@@ -133,6 +136,7 @@ export default function DialogueTaskPage() {
 		task: taskWithTranslation,
 		dialogueLine: matchingDialogueLine,
 		dialogueLines: dialogue.dialogue,
+		level: String(dialogue.metadata?.level || lesson.level || "").toLowerCase(),
 		lessonId,
 		dialogueId,
 		previousTask,

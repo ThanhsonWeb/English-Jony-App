@@ -510,7 +510,6 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		const statusClassName = stats.isCompleted
 			? "border-sky-400/40 bg-sky-950/85 text-sky-300"
 			: "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300";
-		const exerciseCount = primaryStats.totalTaskCount + (secondaryStats?.totalTaskCount || 0);
 
 		return (
 			<Link
@@ -551,8 +550,11 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					</p>
 
 					<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-secondary">
-						<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })} · {t("exercises", { count: exerciseCount })}</span>
-						<ArrowRight size={14} className="shrink-0 text-emerald-400 opacity-0 transition duration-200 group-hover:translate-x-1 group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
+						<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })}</span>
+						<span className="inline-flex shrink-0 items-center gap-1 font-semibold text-emerald-400">
+							{t("exploreAction")}
+							<ArrowRight size={14} className="transition duration-200 group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
+						</span>
 					</div>
 				</div>
 			</Link>
@@ -581,7 +583,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
-				<section className="relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center">
+				<section className={`relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center ${continueTarget ? "sm:mt-5 sm:rounded-3xl sm:border sm:border-primary/40" : ""}`}>
 					{continueTarget ? (
 						// The banner shows the course being studied. Its art fills the left side (one third on large screens) and fades into the banner right where
 						// the text begins, so text and picture read as one block.
@@ -610,7 +612,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								<>
 									<p className="text-xs font-semibold uppercase tracking-wide text-brand-text">{t("learning")}</p>
 									<div className="mt-1 flex min-w-0 items-center gap-3">
-										<h2 className="min-w-0 truncate text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
+										<h2 className="min-w-0 truncate text-2xl font-bold tracking-tight text-main sm:text-3xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
 										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
 									</div>
 									<p className="mt-3 hidden truncate text-sm text-secondary lg:block">{getLocalizedCourseValue(continueTarget.course, "description")}</p>

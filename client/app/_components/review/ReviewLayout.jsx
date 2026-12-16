@@ -4,6 +4,7 @@ import { ArrowLeft, BellOff, BellRing, RotateCcw, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+import { playCelebrationSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 
 // Sound-effects toggle shown in the header of Quiz and Writing.
 export function SfxToggleButton({ muted, onToggle }) {
@@ -137,6 +138,16 @@ export function ReviewCompletion({
 }) {
 	const t = useTranslations("WordlistReview.common");
 	const completionTitle = title || t("completionTitle");
+	const celebratedRef = useRef(false);
+	// Finishing a practice session plays the same chime as finishing a dialogue, unless muted.
+	useEffect(() => {
+		if (celebratedRef.current) return;
+		celebratedRef.current = true;
+		try {
+			if (localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1") return;
+		} catch { /* Storage is optional. */ }
+		void playCelebrationSfx();
+	}, []);
 	// Mistakes come first: fixing them now helps memory more than moving on.
 	const primaryAction = onRetry || onContinue || onBack;
 	const primaryLabel = onRetry ? retryLabel : onContinue ? t("continueReview") : t("back");

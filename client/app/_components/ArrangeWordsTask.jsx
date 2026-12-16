@@ -1,4 +1,5 @@
-import { useRef, useState } from "react";
+import { CircleX, RotateCcw } from "lucide-react";
+import { useLayoutEffect, useRef, useState } from "react";
 import DialogueShortcutHint from "./DialogueShortcutHint";
 import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
 import GrammarNote from "./GrammarNote";
@@ -10,6 +11,20 @@ import { useTranslations } from "next-intl";
 function getAnswerText(answer) {
 	return Array.isArray(answer) ? answer.join(" ") : String(answer || "");
 }
+
+// Each tile keeps a stable id so it survives reordering while being dragged.
+function toTiles(words) {
+	return words.map((word, index) => ({ id: `${index}-${word}`, word }));
+}
+
+function moveItem(items, from, to) {
+	const next = [...items];
+	const [item] = next.splice(from, 1);
+	next.splice(to, 0, item);
+	return next;
+}
+
+const DRAG_THRESHOLD = 6;
 
 function normalizeAnswer(answer) {
 	return getAnswerText(answer)
@@ -67,9 +82,12 @@ function ArrangeWordsTask({
 }) {
 	const t = useTranslations("DialogueFeature");
 	const [availableWords, setAvailableWords] = useState(() =>
-		mixWordsForInitialRender(task.words || []),
+		mixWordsForInitialRender(toTiles(task.words || [])),
 	);
 	const [selectedWords, setSelectedWords] = useState([]);
+	const [drag, setDrag] = useState(null);
+	const dragRef = useRef(null);
+	const suppressClickRef = useRef(false);
 	const [result, setResult] = useState(null);
 	const autoAdvance = useDialogueAutoAdvance({
 		onComplete,
@@ -77,6 +95,8 @@ function ArrangeWordsTask({
 	});
 	const actionRef = useRef(null);
 	const audioSceneRef = useRef(null);
+	const rootRef = useRef(null);
+	const flipRef = useRef(null);
 
 	useDialogueShortcuts({
 		onEnter: () => actionRef.current?.click(),
@@ -86,18 +106,46 @@ function ArrangeWordsTask({
 		task.audioUrl || task.scene || task.character?.image,
 	);
 
-	function selectWord(word, index) {
+	// FLIP: remember where every tile is now, so tiles glide to their new place after the state change.
+	function captureTilePositions() {
+		if (!rootRef.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+		const positions = new Map();
+		rootRef.current.querySelectorAll("[data-tile-id]").forEach((element) => positions.set(element.dataset.tileId, element.getBoundingClientRect()));
+		flipRef.current = positions;
+	}
+
+	useLayoutEffect(() => {
+		const before = flipRef.current;
+		flipRef.current = null;
+		if (!before || !rootRef.current) return;
+		rootRef.current.querySelectorAll("[data-tile-id]").forEach((element) => {
+			const from = before.get(element.dataset.tileId);
+			if (!from) return;
+			const to = element.getBoundingClientRect();
+			const dx = from.left - to.left;
+			const dy = from.top - to.top;
+			if (!dx && !dy) return;
+			element.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "translate(0, 0)" }], { duration: 300, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
+		});
+	}, [selectedWords, availableWords]);
+
+	function selectWord(tile, index) {
 		if (autoAdvance.isSubmitted()) return;
-		setSelectedWords((previous) => [...previous, word]);
+		captureTilePositions();
+		setSelectedWords((previous) => [...previous, tile]);
 		setAvailableWords((previous) =>
 			previous.filter((_, wordIndex) => wordIndex !== index),
 		);
 		setResult(null);
 	}
 
-	function removeWord(word, index) {
-		if (autoAdvance.isSubmitted()) return;
-		setAvailableWords((previous) => [...previous, word]);
+	function removeWord(tile, index) {
+		if (autoAdvance.isSubmitted() || suppressClickRef.current) {
+			suppressClickRef.current = false;
+			return;
+		}
+		captureTilePositions();
+		setAvailableWords((previous) => [...previous, tile]);
 		setSelectedWords((previous) =>
 			previous.filter((_, wordIndex) => wordIndex !== index),
 		);
@@ -107,23 +155,85 @@ function ArrangeWordsTask({
 	function checkAnswer() {
 		if (autoAdvance.isSubmitted()) return;
 		const isCorrect =
-			normalizeAnswer(selectedWords) === normalizeAnswer(task.answer);
+			normalizeAnswer(selectedWords.map((tile) => tile.word)) === normalizeAnswer(task.answer);
 
 		setResult(isCorrect ? "correct" : "wrong");
-		if (isCorrect) autoAdvance.complete({ answers: [selectedWords.join(" ")] });
+		if (isCorrect) autoAdvance.complete({ answers: [selectedWords.map((tile) => tile.word).join(" ")] });
+		else autoAdvance.incorrect();
 	}
 
 	function resetAnswer() {
 		if (autoAdvance.isSubmitted()) return;
-		setAvailableWords(shuffleWords(task.words || []));
+		setAvailableWords(shuffleWords(toTiles(task.words || [])));
 		setSelectedWords([]);
+		setResult(null);
+	}
+
+	// Drag a chosen word to a new place; a tap without movement still removes it.
+	function startDrag(event, tile) {
+		if (autoAdvance.isSubmitted() || event.button > 0) return;
+		dragRef.current = { id: tile.id, word: tile.word, startX: event.clientX, startY: event.clientY, active: false };
+		event.currentTarget.setPointerCapture?.(event.pointerId);
+	}
+
+	function moveDrag(event) {
+		const current = dragRef.current;
+		if (!current) return;
+		const { clientX: x, clientY: y } = event;
+		if (!current.active) {
+			if (Math.hypot(x - current.startX, y - current.startY) < DRAG_THRESHOLD) return;
+			current.active = true;
+		}
+		setDrag({ id: current.id, word: current.word, x, y });
+		const target = document.elementFromPoint(x, y)?.closest("[data-answer-tile]");
+		const targetId = target?.getAttribute("data-answer-tile");
+		if (!targetId || targetId === current.id) return;
+		const rect = target.getBoundingClientRect();
+		setSelectedWords((previous) => {
+			const from = previous.findIndex((item) => item.id === current.id);
+			const to = previous.findIndex((item) => item.id === targetId);
+			if (from < 0 || to < 0) return previous;
+			// Wait until the pointer passes the middle of the neighbour, so tiles of different widths do not flicker.
+			const sameRow = y >= rect.top && y <= rect.bottom;
+			const passedMiddle = to > from ? x > rect.left + rect.width / 2 : x < rect.left + rect.width / 2;
+			return sameRow && !passedMiddle ? previous : moveItem(previous, from, to);
+		});
+		setResult(null);
+	}
+
+	function endDrag() {
+		if (dragRef.current?.active) {
+			// The click that ends a drag must not remove the word; clear the flag even if no click follows.
+			suppressClickRef.current = true;
+			setTimeout(() => { suppressClickRef.current = false; }, 80);
+		}
+		dragRef.current = null;
+		setDrag(null);
+	}
+
+	function moveWithKeyboard(event, index) {
+		if (autoAdvance.isSubmitted()) return;
+		const offset = event.key === "ArrowLeft" ? -1 : event.key === "ArrowRight" ? 1 : 0;
+		const to = index + offset;
+		if (!offset || to < 0 || to >= selectedWords.length) return;
+		event.preventDefault();
+		setSelectedWords((previous) => moveItem(previous, index, to));
 		setResult(null);
 	}
 
 	return (
 		<div className="px-4 py-3 text-white sm:px-8">
-			<div className="mx-auto max-w-6xl">
+			<div ref={rootRef} className="mx-auto max-w-6xl">
 				<h1 className="sr-only">{task.title}</h1>
+				{drag && (
+					<div
+						aria-hidden="true"
+						className="pointer-events-none fixed z-50 -translate-x-1/2 -translate-y-1/2 rounded-xl border border-primary bg-surface px-4 py-2 font-medium text-main shadow-lg ring-2 ring-primary/40"
+						style={{ left: drag.x, top: drag.y }}
+					>
+						{drag.word}
+					</div>
+				)}
 
 				<div
 					className={`grid gap-4 sm:gap-8 lg:items-start ${
@@ -148,58 +258,76 @@ function ArrangeWordsTask({
 							{task.instruction || t("arrangeWordsFallback")}
 						</p>
 
-						<div className={`mt-6 min-h-24 rounded-2xl border border-dashed ${result === "correct" ? "border-green-500" : "border-slate-700"} bg-slate-900/40 p-4`}>
+						<div className={`mt-5 min-h-[4.5rem] rounded-lg border-2 ${result === "correct" ? "border-green-500" : "border-slate-600"} bg-slate-900/60 p-4`}>
 							{selectedWords.length === 0 ? (
 								<p className="text-sm text-slate-500">{t("chooseWordsPrompt")}</p>
 							) : (
+								<>
 								<div className="flex flex-wrap gap-2">
-									{selectedWords.map((word, index) => (
+									{selectedWords.map((tile, index) => (
 										<button
-											key={`${word}-${index}`}
+											key={tile.id}
 											type="button"
+											data-answer-tile={tile.id}
+											data-tile-id={tile.id}
 											disabled={result === "correct"}
-											onClick={() => removeWord(word, index)}
-											className="rounded-lg bg-blue-600 px-4 py-2 font-medium hover:bg-blue-500"
+											onClick={() => removeWord(tile, index)}
+											onPointerDown={(event) => startDrag(event, tile)}
+											onPointerMove={moveDrag}
+											onPointerUp={endDrag}
+											onPointerCancel={endDrag}
+											data-arrow-keys
+											onKeyDown={(event) => moveWithKeyboard(event, index)}
+											className={`touch-none select-none rounded-xl border border-primary/60 bg-primary/15 px-4 py-2 font-medium text-main transition duration-150 hover:bg-primary/25 ${result === "correct" ? "" : "hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 motion-reduce:transform-none"} ${result === "correct" ? "" : "cursor-grab active:cursor-grabbing"} ${drag?.id === tile.id ? "opacity-30" : ""}`}
 										>
-											{word}
+											{tile.word}
 										</button>
 									))}
 								</div>
+								{selectedWords.length > 1 && result !== "correct" && (
+									<p className="mt-3 text-xs text-slate-500">{t("arrangeWordsDragHint")}</p>
+								)}
+								</>
 							)}
 						</div>
 
-						<div className="mt-6 flex flex-wrap gap-3">
-							{availableWords.map((word, index) => (
+						<div className="mt-4 flex flex-wrap gap-3">
+							{availableWords.map((tile, index) => (
 								<button
-									key={`${word}-${index}`}
+									key={tile.id}
+									data-tile-id={tile.id}
 									type="button"
 									disabled={result === "correct"}
-									onClick={() => selectWord(word, index)}
-									className="rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-slate-200 transition hover:border-blue-500 hover:text-white"
+									onClick={() => selectWord(tile, index)}
+									className="cursor-pointer rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-slate-200 transition duration-150 hover:-translate-y-0.5 hover:border-blue-500 hover:text-white hover:shadow-lg hover:shadow-black/25 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
 								>
-									{word}
+									{tile.word}
 								</button>
 							))}
 						</div>
 
 						{result === "wrong" && (
-							<div className="mt-6 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-red-400">
-								❌ {t("wrongTryAgain")}
+							<div className="mt-3" role="status">
+								<p className="flex items-center gap-2 text-base text-red-400"><CircleX size={15} aria-hidden="true" />{t("wrongTryAgain")}</p>
+								{task.explanation && (
+									<p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">{task.explanation.replace(/`/g, "")}</p>
+								)}
 							</div>
 						)}
 
 						<span className="sr-only" role="status">{result === "correct" ? t("correct") : ""}</span>
 						{!hasMedia && <DialogueShortcutHint showReplay={false} />}
-						<div className="mt-4 flex items-start justify-between gap-4">
-							<div className="flex items-start gap-4">
+						<div className="mt-5 flex items-center justify-between gap-4">
+							<div className="flex items-center gap-4">
+								{result !== "correct" && (
 								<button
 									type="button"
-									disabled={result === "correct"}
 									onClick={resetAnswer}
-									className="py-2 text-sm text-slate-400 hover:text-white"
+									className="inline-flex cursor-pointer items-center gap-1.5 py-2 text-sm text-slate-400 underline-offset-4 transition hover:text-white hover:underline disabled:cursor-not-allowed disabled:opacity-50 disabled:no-underline"
 								>
-									{t("tryAgain")}
+									<RotateCcw size={14} aria-hidden="true" />{t("tryAgain")}
 								</button>
+								)}
 								{result && <GrammarNote grammar={task.grammar} />}
 							</div>
 
@@ -210,7 +338,7 @@ function ArrangeWordsTask({
 									type="button"
 									onClick={checkAnswer}
 									disabled={selectedWords.length === 0}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40"
+									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:bg-slate-800 disabled:text-slate-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 								</button>

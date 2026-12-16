@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ChevronLeft, ChevronRight, TentTree, X } from "lucide-react";
+import { ArrowLeft, ChevronsLeft, ChevronsRight, MessagesSquare, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "@/i18n/navigation";
@@ -34,7 +34,7 @@ export default function DialogueExerciseHeader({
 
 	return (
 		<>
-			<header className={`w-full px-4 pb-3 sm:px-8 ${compact ? "pt-1" : "pt-6"}`}>
+			<header className={`w-full px-4 pb-3 sm:px-8 ${compact ? "pt-4" : "pt-6"}`}>
 				<div className="mx-auto max-w-7xl">
 				<div className="flex min-w-0 items-center gap-3">
 				<button
@@ -46,10 +46,10 @@ export default function DialogueExerciseHeader({
 					{t("exit")}
 				</button>
 				<div className="flex min-w-0 items-center gap-2 text-sm sm:text-base">
-					<TentTree size={20} className="shrink-0 text-secondary" />
-					<span className="truncate text-secondary">{lessonTitle}</span>
+					<MessagesSquare size={20} className="shrink-0 text-muted" />
+					<span className="truncate text-muted">{lessonTitle}</span>
 					<span className="text-muted">/</span>
-					<span className="truncate font-medium text-main">{dialogueTitle}</span>
+					<span className="truncate font-bold text-main">{dialogueTitle}</span>
 				</div>
 				</div>
 				</div>
@@ -120,6 +120,29 @@ export function DialogueTaskNavigation({
 }) {
 	const t = useTranslations("DialogueFeature");
 	const taskHref = (id) => `/dialogue/${lessonId}/${dialogueId}/${id}`;
+	const navRef = useRef(null);
+	const hasPrevious = Boolean(previousTask);
+	const hasNext = Boolean(nextTask);
+
+	// Left / Right arrow keys move between exercises, unless the learner is typing or moving a word tile.
+	useEffect(() => {
+		function handleKeyDown(event) {
+			if (event.repeat || event.defaultPrevented) return;
+			if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+			if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+			const target = event.target;
+			if (target instanceof Element && target.closest("input, textarea, select, [contenteditable]:not([contenteditable=\"false\"]), [data-arrow-keys]")) return;
+			if (document.querySelector("[aria-modal=\"true\"]")) return;
+			const wanted = event.key === "ArrowLeft" ? "prev" : "next";
+			if ((wanted === "prev" && !hasPrevious) || (wanted === "next" && !hasNext)) return;
+			const link = navRef.current?.querySelector(`a[data-task-nav="${wanted}"]`);
+			if (!link) return;
+			event.preventDefault();
+			link.click();
+		}
+		window.addEventListener("keydown", handleKeyDown);
+		return () => window.removeEventListener("keydown", handleKeyDown);
+	}, [hasPrevious, hasNext]);
 
 	useEffect(() => {
 		if (!nextTask) return;
@@ -131,6 +154,7 @@ export function DialogueTaskNavigation({
 
 	return (
 		<nav
+			ref={navRef}
 			className={compact ? "grid w-full grid-cols-[2rem_1fr_2rem] items-center gap-1" : "mb-4 grid w-full grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3 max-sm:mb-1 max-sm:grid-cols-[2rem_1fr_2rem]"}
 			aria-label={t("exerciseNavigation")}
 		>
@@ -138,12 +162,13 @@ export function DialogueTaskNavigation({
 				<DialogueProgressLink requireSave={false}
 					href={taskHref(previousTask.id)}
 					aria-label={t("previousExercise")}
+					data-task-nav="prev"
 					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
 				>
-					<ChevronLeft size={20} />
+					<ChevronsLeft size={18} />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronLeft size={20} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsLeft size={18} /></span>
 			)}
 
 			<span className={`${compact ? "text-xs sm:text-sm" : "text-base"} whitespace-nowrap text-center font-semibold text-main`}>
@@ -156,12 +181,13 @@ export function DialogueTaskNavigation({
 					onPointerEnter={() => void preloadTaskImages(nextTask)}
 					onFocus={() => void preloadTaskImages(nextTask)}
 					aria-label={t("nextExercise")}
+					data-task-nav="next"
 					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
 				>
-					<ChevronRight size={20} />
+					<ChevronsRight size={18} />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronRight size={20} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsRight size={18} /></span>
 			)}
 		</nav>
 	);

@@ -315,8 +315,8 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 
 					{/* Subtitle */}
 					{showSubtitleBackground && (
-						<div className="absolute inset-x-0 bottom-0 z-20 bg-black/55 px-4 py-3 text-center backdrop-blur-md sm:px-6">
-							<div className={showSubtitleText ? "" : "invisible"}>
+						<div className="sj-caption-panel absolute inset-x-0 bottom-0 z-20 bg-black/55 px-4 py-3 text-center backdrop-blur-md sm:px-6">
+							<div key={showSubtitleText ? "visible" : "hidden"} className={showSubtitleText ? "sj-caption-text" : "invisible"}>
 								<p className="dialogue-subtitle-speaker text-sm font-bold">
 									{task.character?.name}
 								</p>
@@ -328,7 +328,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 								</p>
 
 								{showTranslation && task.translation && (
-									<p className="dialogue-subtitle-translation mt-2 text-sm">
+									<p className="dialogue-subtitle-translation sj-caption-text mt-2 text-sm">
 										{task.translation}
 									</p>
 								)}
@@ -416,35 +416,40 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 								</div>
 							)}
 						</div>
-					
-					<button
-						type="button"
-						onClick={handleTranslate}
-						aria-label={t("translateSentence")}
-						aria-pressed={showTranslation}
-						title={t("translateSentence")}
-						className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition ${
-							showTranslation
-								? "bg-violet-500/15 text-violet-400"
-								: "text-slate-400 hover:bg-white/10 hover:text-white"
-						}`}
-					>
-						<Languages size={16} />
-					</button>
 					</div>
-					<button
-						type="button"
-						onClick={handleCaptionsClick}
-						aria-label={t("toggleSubtitles")}
-						aria-pressed={showCaptions}
-						className={`flex h-9 w-11 cursor-pointer items-center justify-center rounded-md transition ${
-							showCaptions
-								? "bg-white text-slate-950"
-								: "bg-slate-800 text-slate-400 hover:text-white"
-						}`}
-					>
-						<Captions size={21} />
-					</button>
+					<div className="flex shrink-0 items-center gap-2">
+						{/* Translate only makes sense once subtitles are on; keep it while a translation is showing so it can be turned off. */}
+						{(showCaptions || showTranslation) && (
+							<button
+								type="button"
+								onClick={handleTranslate}
+								aria-label={t("translateSentence")}
+								aria-pressed={showTranslation}
+								title={t("translateSentence")}
+								className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition ${
+									showTranslation
+										? "text-brand-text"
+										: "text-slate-500 hover:text-white"
+								}`}
+							>
+								<Languages size={24} />
+							</button>
+						)}
+						<button
+							type="button"
+							onClick={handleCaptionsClick}
+							aria-label={t("toggleSubtitles")}
+							aria-pressed={showCaptions}
+							title={t("toggleSubtitles")}
+							className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition ${
+								showCaptions
+									? "text-brand-text"
+									: "text-slate-500 hover:text-white"
+							}`}
+						>
+							<Captions size={28} />
+						</button>
+					</div>
 				</div>
 			</div>
 			<DialogueWordPopup lookup={showSubtitleText ? selectedLookup : null}

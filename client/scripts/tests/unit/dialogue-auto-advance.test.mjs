@@ -7,8 +7,8 @@ const source = readFileSync(new URL("../../../app/_hooks/useDialogueAutoAdvance.
 	.replace(/^import .*;\r?\n/gm, "")
 	.replace("export default function", "function") + "\nthis.hook = useDialogueAutoAdvance;";
 
-function harness({ manual = false, progress = null, save = async () => true } = {}) {
-	let slots = [], cursor = 0, pending = [], timers = [], modal = false, routes = [];
+function harness({ manual = false, progress = null, save = async () => true, muted = false } = {}) {
+	let slots = [], cursor = 0, pending = [], timers = [], modal = false, routes = [], chimes = [];
 	const env = {
 		useRef(value) { const i = cursor++; return slots[i] ||= { current: value }; },
 		useState(value) { const i = cursor++; if (!(i in slots)) slots[i] = value; return [slots[i], (next) => { slots[i] = next; }]; },
@@ -25,10 +25,13 @@ function harness({ manual = false, progress = null, save = async () => true } = 
 		document: { body: {}, querySelector: () => modal ? {} : null },
 		MutationObserver: class { observe() {} disconnect() {} },
 		Promise,
+		playQuizSfx: (correct) => { chimes.push(correct); },
+		QUIZ_SFX_MUTED_KEY: "studyjony-quiz-sfx-muted",
+		localStorage: { getItem: () => (muted ? "1" : "0") },
 	};
 	vm.runInNewContext(source, env);
 	function render() { cursor = 0; const value = env.hook({ manual, onComplete: save, href: "/next" }); const effects = pending; pending = []; effects.forEach((effect) => effect()); return value; }
-	return { render, routes, setProgress: (value) => { progress = value; }, setModal: (value) => { modal = value; }, tick: () => { const current = timers; timers = []; current.forEach((fn) => fn()); } };
+	return { render, routes, chimes, setProgress: (value) => { progress = value; }, setModal: (value) => { modal = value; }, tick: () => { const current = timers; timers = []; current.forEach((fn) => fn()); } };
 }
 
 test("manual mode saves once and requires an explicit Continue", async () => {
@@ -62,4 +65,24 @@ test("default mode retains the timed automatic advance", async () => {
 	const h = harness(); h.render().complete({ answers: ["yes"] }); h.render();
 	await new Promise(setImmediate); h.render(); assert.equal(h.routes.length, 0);
 	h.tick(); h.render(); assert.deepEqual(h.routes, ["/next"]);
+});
+
+test("a correct answer plays the vocabulary chime once unless muted", () => {
+	const h = harness();
+	const hook = h.render();
+	hook.complete({ answers: ["yes"] });
+	hook.complete({ answers: ["yes"] });
+	assert.deepEqual(h.chimes, [true]);
+	const muted = harness({ muted: true });
+	muted.render().complete({ answers: ["yes"] });
+	assert.deepEqual(muted.chimes, []);
+});
+
+test("a wrong answer plays the low sound, and nothing after completion", () => {
+	const h = harness();
+	const hook = h.render();
+	hook.incorrect();
+	hook.complete({ answers: ["yes"] });
+	hook.incorrect();
+	assert.deepEqual(h.chimes, [false, true]);
 });
