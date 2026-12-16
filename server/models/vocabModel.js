@@ -47,6 +47,12 @@ const vocabSchema = new mongoose.Schema({
 	example: {
 		type: String,
 	},
+	// Vietnamese translation of the example sentence, e.g. taken from the dialogue line.
+	exampleVietnamese: {
+		type: String,
+		trim: true,
+		maxlength: 2000,
+	},
 	learningLevel: {
 		type: Number,
 		default: 0,

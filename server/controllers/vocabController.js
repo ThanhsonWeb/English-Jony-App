@@ -64,7 +64,7 @@ exports.getVocab = catchAsync(async (req, res, next) => {
 exports.updateVocab = catchAsync(async (req, res, next) => {
 	const updates = {};
 	for (const field of [
-		"english", "vietnamese", "pronunciation", "example", "status", "topic",
+		"english", "vietnamese", "pronunciation", "example", "exampleVietnamese", "status", "topic",
 	]) {
 		if (Object.hasOwn(req.body, field)) updates[field] = req.body[field];
 	}
@@ -109,7 +109,7 @@ exports.updateVocab = catchAsync(async (req, res, next) => {
 
 exports.createNewVocab = catchAsync(async (req, res, next) => {
 	const fields = {};
-	for (const field of ["english", "vietnamese", "pronunciation", "example", "topic"]) {
+	for (const field of ["english", "vietnamese", "pronunciation", "example", "exampleVietnamese", "topic"]) {
 		if (Object.hasOwn(req.body, field)) fields[field] = req.body[field];
 	}
 	if (Object.hasOwn(req.body, "source")) {

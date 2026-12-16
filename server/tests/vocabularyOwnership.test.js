@@ -103,7 +103,7 @@ test("PATCH cannot edit another user's word, even when claiming ownership", asyn
 test("editable text, learned status, owned topic reassignment and clearing a topic remain supported", async () => {
 	const secondTopic = await Topic.create({ name: "Second topic", user: user.id });
 	const response = await request(`/${word.id}`, "PATCH", {
-		english: " good morning ", vietnamese: " chao buoi sang ", pronunciation: "/morning/", example: "Good morning!", status: true, topic: secondTopic.id,
+		english: " good morning ", vietnamese: " chao buoi sang ", pronunciation: "/morning/", example: "Good morning!", exampleVietnamese: " Chào buổi sáng! ", status: true, topic: secondTopic.id,
 	});
 	assert.equal(response.status, 200);
 	const saved = (await response.json()).data.updatedVocab;
@@ -111,6 +111,7 @@ test("editable text, learned status, owned topic reassignment and clearing a top
 	assert.equal(saved.vietnamese, "chao buoi sang");
 	assert.equal(saved.pronunciation, "/morning/");
 	assert.equal(saved.example, "Good morning!");
+	assert.equal(saved.exampleVietnamese, "Chào buổi sáng!");
 	assert.equal(saved.status, true);
 	assert.equal(saved.topic, secondTopic.id);
 	assert.equal((await request(`/${word.id}`, "PATCH", { topic: null })).status, 200);
@@ -135,11 +136,12 @@ test("ordinary edits keep legacy topic links and still run field validation", as
 });
 
 test("create, read, update and delete keep ownership checks and notebook words working", async () => {
-	const created = await request("", "POST", { english: "water", vietnamese: "nuoc", user: otherUser.id });
+	const created = await request("", "POST", { english: "water", vietnamese: "nuoc", example: "I drink water.", exampleVietnamese: "Mình uống nước.", user: otherUser.id });
 	assert.equal(created.status, 201);
 	const saved = (await created.json()).data.newVocab;
 	assert.equal(saved.user, user.id);
 	assert.equal(saved.topic, undefined);
+	assert.equal(saved.exampleVietnamese, "Mình uống nước.");
 	assert.equal((await request(`/${saved._id}`)).status, 200);
 	assert.equal((await request(`/${saved._id}`, "PATCH", { example: "Drink water" })).status, 200);
 	assert.equal((await request(`/${otherWord.id}`, "DELETE")).status, 204);
