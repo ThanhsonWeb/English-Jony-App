@@ -10,6 +10,63 @@ const supportedTaskTypes = new Set([
 	"dialogueCloze",
 ]);
 
+// arrangeWords is introduced with A1 v6 / A2 v4 only.
+const v6V4TaskTypes = new Set([...supportedTaskTypes, "arrangeWords"]);
+
+const mainCharacters = new Set(["emma", "ben"]);
+const vietnameseWord = (word) => new RegExp(`(?<![\\p{L}])${word}(?![\\p{L}])`, "iu");
+// "bạn" as a noun (friend) is not a form of address.
+const bạnNounPattern = /(?<![\p{L}])(?:bạn bè|kết bạn|bạn mới|người bạn|bạn thân|những bạn|các bạn|bạn của)(?![\p{L}])/giu;
+
+function validateCharacterVoice(dialogueLines, errors) {
+	let usesBạn = false;
+	let usesCậu = false;
+	for (const [index, line] of dialogueLines.entries()) {
+		if (!mainCharacters.has(String(line.speaker || "").toLowerCase())) continue;
+		const translation = String(line.translation || "");
+		if (vietnameseWord("tôi").test(translation)) errors.push(`Dialogue line ${index + 1}: Emma and Ben never say "tôi"; use "mình" (see docs/character-bible.md).`);
+		const address = translation.replace(bạnNounPattern, " ");
+		if (vietnameseWord("bạn").test(address)) usesBạn = true;
+		if (vietnameseWord("cậu").test(address)) usesCậu = true;
+	}
+	if (usesBạn && usesCậu) errors.push('Emma and Ben must not mix "bạn" and "cậu" in one lesson (see docs/character-bible.md).');
+}
+
+function collectFeedbackStrings(task) {
+	const values = [task.explanation, task.localized?.explanation?.vi, task.localized?.explanation?.en];
+	for (const list of [task.optionFeedback, task.blankFeedback, task.localized?.blankFeedback?.vi, task.localized?.blankFeedback?.en]) {
+		if (Array.isArray(list)) values.push(...list);
+	}
+	if (Array.isArray(task.localized?.optionFeedback)) {
+		for (const item of task.localized.optionFeedback) values.push(item?.vi, item?.en);
+	}
+	return values.filter(value => typeof value === "string");
+}
+
+function validateFeedbackQuality(data, errors) {
+	for (const [index, task] of (Array.isArray(data?.tasks) ? data.tasks : []).entries()) {
+		for (const value of collectFeedbackStrings(task)) {
+			const pattern = structureRules.boilerplateFeedbackPatterns.find(item => value.toLowerCase().includes(item));
+			if (pattern) {
+				errors.push(`Task ${task.id ?? index + 1}: feedback uses boilerplate "${pattern}"; explain this specific word or choice.`);
+				break;
+			}
+		}
+	}
+}
+
+function findA2GrammarForms(text) {
+	const checks = {
+		"past simple": /\b(?:was|were|did|went|had|got|came|saw|made|took|said|bought|ate|met|found|left|told|thought|felt)\b|\b(?!(?:need|feed|speed|seed|red|bed|shed|bleed|indeed)\b)\w+ed\b/iu,
+		will: /\b(?:will|won't|\w+['’]ll)\b/iu,
+		comparative: /\b(?:\w+er than|more \w+ than|less \w+ than|better than|worse than|the most \w+|the \w+est)\b/iu,
+		should: /\bshould(?:n['’]t)?\b/iu,
+		"have to": /\b(?:have|has|had) to\b/iu,
+		could: /\bcould(?:n['’]t)?\b/iu,
+	};
+	return Object.entries(checks).filter(([, pattern]) => pattern.test(String(text || ""))).map(([name]) => name);
+}
+
 const practicePriorityRanges = Object.freeze({
 	simple: { min: 1, max: 1 },
 	important: { min: 2, max: 2 },
@@ -405,6 +462,12 @@ export function validateDialogue(data, options = {}) {
 		isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 3;
 	const strictA1V4Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 4;
 	const strictA1V5Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 5;
+	// A1 v6 / A2 v4 build on v5 / v2-v3 with shorter lessons and arrangeWords.
+	const strictA1V6Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 6;
+	const strictA2V4Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 4;
+	const a2BlankQualityRules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 3;
+	const v6V4Rules = strictA1V6Rules || strictA2V4Rules;
+	const versionLabel = strictA1V6Rules ? "A1 v6" : strictA2V4Rules ? "A2 v4" : strictA1V5Rules ? "A1 v5" : "A2 v2";
 	const fillBlankRange =
 		normalizedLevel === "a1" || normalizedLevel === "beginner"
 			? strictA1V5Rules ? structureRules.a1V5FillBlankRange : strictA1V3Rules
@@ -435,8 +498,9 @@ export function validateDialogue(data, options = {}) {
 		quizTypeDistribution: { comprehension: 0, intent: 0, grammar: 0, response: 0 },
 		legacyCategoryDistribution: { comprehension: 0, grammar: 0, usage: 0 },
 	};
-	const restrictedA1ContractionPattern =
-		/\b(?:i['’](?:ll|d|ve)|we['’](?:ll|ve)|you['’]d)\b/giu;
+	const restrictedA1ContractionPattern = strictA1V6Rules
+		? /\b(?:i['’](?:d|ve)|we['’](?:ll|ve)|you['’]d)\b/giu
+		: /\b(?:i['’](?:ll|d|ve)|we['’](?:ll|ve)|you['’]d)\b/giu;
 	const allowedMcCategories = new Set([
 		"comprehension",
 		"grammar",
@@ -468,9 +532,28 @@ export function validateDialogue(data, options = {}) {
 
 	if (strictA2V2Rules && dialogueLines?.length) {
  const average = dialogueLines.reduce((total, line) => total + countDialogueWords(line.text), 0) / dialogueLines.length;
- if (dialogueLines.length < 12 || dialogueLines.length > 16) errors.push("A2 v2 requires 12-16 dialogue lines.");
- if (average < 8 || average > 11) errors.push("A2 v2 requires an average of 8-11 words per line.");
+ const averageRange = strictA2V4Rules ? structureRules.a2V4AverageWordsRange : structureRules.a2V2AverageWordsRange;
+ if (dialogueLines.length < 12 || dialogueLines.length > 16) errors.push(`${strictA2V4Rules ? "A2 v4" : "A2 v2"} requires 12-16 dialogue lines.`);
+ if (average < averageRange.min || average > averageRange.max) errors.push(`${strictA2V4Rules ? "A2 v4" : "A2 v2"} requires an average of ${averageRange.min}-${averageRange.max} words per line; found ${average.toFixed(1)}.`);
 }
+	if (strictA2V4Rules && dialogueLines?.length) {
+		if (Object.hasOwn(data.metadata || {}, "a1ContentRulesVersion")) errors.push("A2 v4 lessons must not carry metadata.a1ContentRulesVersion.");
+		const connector = new RegExp(`\\b(?:${structureRules.a2V4Connectors.join("|")})\\b`, "iu");
+		const connectorLines = dialogueLines.filter(line => connector.test(String(line.text || ""))).length;
+		if (connectorLines < structureRules.a2V4MinConnectorLines) errors.push(`A2 v4 requires at least ${structureRules.a2V4MinConnectorLines} lines with because/so/when/but/if; found ${connectorLines}.`);
+		const forms = findA2GrammarForms(dialogueLines.map(line => line.text).join(" "));
+		if (forms.length < structureRules.a2V4MinGrammarForms) errors.push(`A2 v4 requires at least ${structureRules.a2V4MinGrammarForms} A2 grammar forms (past simple, will, comparative, should, have to, could); found ${forms.join(", ") || "none"}.`);
+	}
+	if (v6V4Rules && dialogueLines?.length) validateCharacterVoice(dialogueLines, errors);
+	if (strictA1V6Rules && dialogueLines?.length) {
+		const lineRange = structureRules.a1V6DialogueRange;
+		if (dialogueLines.length < lineRange.min || dialogueLines.length > lineRange.max) errors.push(`A1 v6 requires ${lineRange.min}-${lineRange.max} dialogue lines; found ${dialogueLines.length}.`);
+		for (const [index, line] of dialogueLines.entries()) {
+			const stiff = String(line.text || "").match(/\b(?:I am|it is|that is|what is|there is|let us|do not|does not|is not|are not|cannot|can not|we are|you are)\b/iu);
+			if (stiff) warnings.push(`Dialogue line ${index + 1}: "${stiff[0]}" may sound stiff; use the natural contraction unless the stress is intended.`);
+		}
+	}
+	if (v6V4Rules) validateFeedbackQuality(data, errors);
 const dialogueById = new Map();
 
 	if (!dialogueLines) {
@@ -644,11 +727,14 @@ const dialogueById = new Map();
 		errors.push("tasks must not be empty.");
 	} else {
 		const tasks = data.tasks;
-		if (strictA1V5Rules && tasks.length !== 16) errors.push(`A1 v5 requires exactly 16 tasks; found ${tasks.length}.`);
+		if (strictA1V6Rules) {
+			const range = structureRules.a1V6TaskCountRange;
+			if (tasks.length < range.min || tasks.length > range.max) errors.push(`A1 v6 requires ${range.min}-${range.max} tasks; found ${tasks.length}.`);
+		} else if (strictA1V5Rules && tasks.length !== 16) errors.push(`A1 v5 requires exactly 16 tasks; found ${tasks.length}.`);
 		else if (strictA1V4Rules && !strictA1V5Rules && (tasks.length < 14 || tasks.length > 16)) errors.push(`A1 v4 requires 14-16 tasks; found ${tasks.length}.`);
 		if (strictA1V4Rules && (!Array.isArray(data.grammarNotes) || data.grammarNotes.length < 2 || data.grammarNotes.length > 3)) errors.push("A1 v4 requires 2-3 grammarNotes.");
 		if (strictA2Rules) {
-			const range = strictA2V2Rules ? structureRules.a2V2TaskCountRange : structureRules.a2TaskCountRange;
+			const range = strictA2V4Rules ? structureRules.a2V4TaskCountRange : strictA2V2Rules ? structureRules.a2V2TaskCountRange : structureRules.a2TaskCountRange;
 			if (tasks.length < range.min || tasks.length > range.max) errors.push(`A2 requires ${range.min}-${range.max} tasks; found ${tasks.length}.`);
 			const notes = Array.isArray(data.grammarNotes) ? data.grammarNotes : [];
 			if (strictA2V2Rules ? notes.length < 2 : notes.length < 3 || notes.length > 4) errors.push(strictA2V2Rules ? "A2 v2 requires at least 2 grammarNotes." : `A2 v1 requires 3-4 grammarNotes; found ${notes.length}.`);
@@ -660,7 +746,7 @@ const dialogueById = new Map();
 				const example = String(note.example || "").split(/[=—]/)[0].trim().toLowerCase();
 				if (!example || !tasks.some(task => String(task.transcript || "").trim().toLowerCase() === example)) errors.push(`A2 v1 grammar note example must match a task transcript: ${note.example || "(missing)"}.`);
 				if (strictA2V2Rules) {
-					const linked = tasks.filter(task => String(task.transcript || "").trim().toLowerCase() === example && ["fillBlank", "multipleChoice"].includes(task.type));
+					const linked = tasks.filter(task => String(task.transcript || "").trim().toLowerCase() === example && ["fillBlank", "multipleChoice", ...(strictA2V4Rules ? ["arrangeWords"] : [])].includes(task.type));
  if (linked.length < 2) errors.push(`A2 v2 grammar note example must match at least two practice tasks: ${note.example || "(missing)"}.`);
 				}
 			}
@@ -702,7 +788,7 @@ const finalTask = tasks.at(-1);
 		const fillBlankCount = practiceTasks.filter(
 			(task) => task.type === "fillBlank",
 		).length;
-		if (strictA1V5Rules && fillBlankCount > 0 && practiceTasks.filter(task => task.type === "fillBlank" && Array.isArray(task.answers) && task.answers.length === 2).length <= fillBlankCount / 2) {
+		if (strictA1V5Rules && !strictA1V6Rules && fillBlankCount > 0 && practiceTasks.filter(task => task.type === "fillBlank" && Array.isArray(task.answers) && task.answers.length === 2).length <= fillBlankCount / 2) {
 			errors.push("A1 v5 requires most Fill Blank tasks to have two blanks.");
 		}
 
@@ -710,8 +796,15 @@ const finalTask = tasks.at(-1);
 			(task) => task.type === "multipleChoice",
 		);
 		const multipleChoiceCount = multipleChoiceTasks.length;
-		if (strictA1V5Rules && (fillBlankCount !== 10 || multipleChoiceCount !== 5)) errors.push(`A1 v5 requires 10 fillBlank and 5 multipleChoice tasks; found ${fillBlankCount} and ${multipleChoiceCount}.`);
-		if (strictA2V2Rules && (multipleChoiceCount < 9 || multipleChoiceCount > 10)) errors.push(`A2 v2 requires 9-10 multipleChoice tasks; found ${multipleChoiceCount}.`);
+		const arrangeWordsTasks = practiceTasks.filter((task) => task.type === "arrangeWords");
+		if (v6V4Rules) {
+			const prefix = strictA1V6Rules ? "a1V6" : "a2V4";
+			for (const [name, count, key] of [["fillBlank", fillBlankCount, "FillBlankTaskRange"], ["arrangeWords", arrangeWordsTasks.length, "ArrangeWordsRange"], ["multipleChoice", multipleChoiceCount, "MultipleChoiceRange"]]) {
+				const range = structureRules[prefix + key];
+				if (count < range.min || count > range.max) errors.push(`${versionLabel} requires ${range.min}-${range.max} ${name} tasks; found ${count}.`);
+			}
+		} else if (strictA1V5Rules && (fillBlankCount !== 10 || multipleChoiceCount !== 5)) errors.push(`A1 v5 requires 10 fillBlank and 5 multipleChoice tasks; found ${fillBlankCount} and ${multipleChoiceCount}.`);
+		if (strictA2V2Rules && !strictA2V4Rules && (multipleChoiceCount < 9 || multipleChoiceCount > 10)) errors.push(`A2 v2 requires 9-10 multipleChoice tasks; found ${multipleChoiceCount}.`);
 		if (strictA1V5Rules || strictA2V2Rules) {
 			const counts = Object.fromEntries(structureRules.quizTypes.map(type => [type, 0]));
 			for (const task of multipleChoiceTasks) {
@@ -720,11 +813,11 @@ const finalTask = tasks.at(-1);
 				if (task.quizType === "grammar" && task.showGrammarBeforeQuestion !== true) errors.push(`Task ${task.id}: grammar quiz requires showGrammarBeforeQuestion: true.`);
 				if (task.showGrammarBeforeQuestion === true && task.quizType !== "grammar") errors.push(`Task ${task.id}: showGrammarBeforeQuestion is reserved for grammar quizzes.`);
 			}
-			const expected = strictA1V5Rules ? { comprehension: [2,2], intent: [1,1], grammar: [1,1], response: [1,1] } : { comprehension: [3,3], intent: [2,3], grammar: [2,2], response: [2,2] };
-			for (const [type, [min,max]] of Object.entries(expected)) if (counts[type] < min || counts[type] > max) errors.push(`${strictA1V5Rules ? "A1 v5" : "A2 v2"} requires ${min === max ? min : `${min}-${max}`} ${type} quiz questions; found ${counts[type]}.`);
-			const required = strictA1V5Rules ? 1 : 2;
+			const expected = strictA1V6Rules ? { comprehension: [1,2], intent: [1,1], grammar: [1,1], response: [1,1] } : strictA2V4Rules ? { comprehension: [2,3], intent: [1,2], grammar: [1,2], response: [1,2] } : strictA1V5Rules ? { comprehension: [2,2], intent: [1,1], grammar: [1,1], response: [1,1] } : { comprehension: [3,3], intent: [2,3], grammar: [2,2], response: [2,2] };
+			for (const [type, [min,max]] of Object.entries(expected)) if (counts[type] < min || counts[type] > max) errors.push(`${versionLabel} requires ${min === max ? min : `${min}-${max}`} ${type} quiz questions; found ${counts[type]}.`);
+			const required = strictA1V5Rules || strictA2V4Rules ? 1 : 2;
 			const grammarTasks = multipleChoiceTasks.filter(task => task.showGrammarBeforeQuestion === true);
-			if (grammarTasks.length < required) errors.push(`${strictA1V5Rules ? "A1 v5" : "A2 v2"} requires at least ${required} multipleChoice task(s) with showGrammarBeforeQuestion: true.`);
+			if (grammarTasks.length < required) errors.push(`${versionLabel} requires at least ${required} multipleChoice task(s) with showGrammarBeforeQuestion: true.`);
 			for (const task of grammarTasks) {
 				const matchingNote = (Array.isArray(data.grammarNotes) ? data.grammarNotes : []).some(note => normalizeText(String(note.example || '').split(/[=—]/)[0]) === normalizeText(task.transcript || ''));
 				if (!matchingNote) errors.push(`Task ${task.id}: showGrammarBeforeQuestion requires a grammar note matching the transcript.`);
@@ -738,6 +831,7 @@ const finalTask = tasks.at(-1);
 		}
 
 		const fillBlankTasksPerLine = new Map();
+		const arrangeWordsLines = new Set();
 		const v5FillIndices = new Map();
 		let v5Articles = 0;
 		let v5EasyPronouns = 0;
@@ -780,7 +874,7 @@ const finalTask = tasks.at(-1);
 			// Type
 			// ----------------------------------------------------------
 
-			if (!supportedTaskTypes.has(task.type)) {
+			if (!(v6V4Rules ? v6V4TaskTypes : supportedTaskTypes).has(task.type)) {
 				errors.push(`${taskLabel}: unsupported type "${task.type}".`);
 				return;
 			}
@@ -876,6 +970,18 @@ const finalTask = tasks.at(-1);
 				const answer = Array.isArray(task.answer) ? task.answer.join(" ") : task.answer;
 				const normalize = value => String(value || "").toLowerCase().replace(/[.,!?;:]/g, "").replace(/\s+/g, " ").trim();
 				if (!Array.isArray(task.words) || task.words.length === 0 || task.words.some(word => typeof word !== "string" || !word.trim()) || !isPresent(answer) || normalize(answer) !== normalize(sourceLine.text) || normalize([...task.words].sort().join(" ")) !== normalize(String(answer || "").split(/\s+/).sort().join(" "))) errors.push(`${taskLabel}: arrangeWords requires words matching the answer and source transcript.`);
+				if (v6V4Rules) {
+					const range = strictA1V6Rules ? structureRules.a1V6ArrangeWordsLineWords : structureRules.a2V4ArrangeWordsLineWords;
+					const lineWords = countDialogueWords(sourceLine.text);
+					if (lineWords < range.min || lineWords > range.max) errors.push(`${taskLabel}: arrangeWords lines must have ${range.min}-${range.max} words for mobile; found ${lineWords}.`);
+					if (Array.isArray(task.words) && task.words.length > range.max) errors.push(`${taskLabel}: arrangeWords may show at most ${range.max} word tiles.`);
+					if (Array.isArray(task.words) && normalize(task.words.join(" ")) === normalize(answer)) errors.push(`${taskLabel}: arrangeWords tiles must be shuffled.`);
+					arrangeWordsLines.add(String(task.dialogueLineId));
+					validateLocalizedPair(task.localized?.instruction, `${taskLabel} instruction`, errors);
+					validateLocalizedPair(task.localized?.explanation, `${taskLabel} explanation`, errors);
+					if (!isPresent(task.instruction) || task.instruction !== task.localized?.instruction?.vi) errors.push(`${taskLabel}: instruction must match localized.instruction.vi.`);
+					if (!isPresent(task.explanation) || task.explanation !== task.localized?.explanation?.vi) errors.push(`${taskLabel}: explanation must match localized.explanation.vi.`);
+				}
 			}
 
 			// ----------------------------------------------------------
@@ -883,7 +989,7 @@ const finalTask = tasks.at(-1);
 			// ----------------------------------------------------------
 
 			if (task.type === "fillBlank") {
-				if (strictA2V3Rules && (task.instruction !== "Nghe và điền các từ còn thiếu." || task.localized?.instruction?.vi !== "Nghe và điền các từ còn thiếu.")) errors.push(`${taskLabel}: A2 v3 instruction and localized.instruction.vi must be "Nghe và điền các từ còn thiếu."`);
+				if (a2BlankQualityRules && (task.instruction !== "Nghe và điền các từ còn thiếu." || task.localized?.instruction?.vi !== "Nghe và điền các từ còn thiếu.")) errors.push(`${taskLabel}: A2 v3 instruction and localized.instruction.vi must be "Nghe và điền các từ còn thiếu."`);
 				const lineKey = String(task.dialogueLineId);
 				fillBlankTasksPerLine.set(
 					lineKey,
@@ -930,7 +1036,7 @@ const finalTask = tasks.at(-1);
 					const hasValidAnswers = task.answers.every(
 						(answer) => typeof answer === "string" && answer.length > 0,
 					);
-					if (strictA2V3Rules && hasValidAnswers && hasValidParts) {
+					if (a2BlankQualityRules && hasValidAnswers && hasValidParts) {
 						if (task.answers.some(answer => /['’]/u.test(answer))) errors.push(`${taskLabel}: A2 v3 must not blank apostrophes or contractions.`);
 						if (task.answers.some(answer => !/^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u.test(answer))) errors.push(`${taskLabel}: A2 v3 answers must each be one word without punctuation.`);
 						if (task.answers.filter(answer => structureRules.a2V3ShortFunctionWords.includes(answer.toLowerCase())).length > 1) errors.push(`${taskLabel}: A2 v3 allows at most one short function word.`);
@@ -959,7 +1065,7 @@ const finalTask = tasks.at(-1);
 							v5EasyPronouns += task.answers.filter(answer => structureRules.a1V5PersonalPronouns.includes(answer.toLowerCase())).length;
 							if (v5EasyPronouns > structureRules.a1V5MaxEasyPronouns) errors.push(`${taskLabel}: A1 v5 allows at most 2 personal pronoun blanks in two-blank Fill Blank tasks per lesson.`);
 							if (!/[\p{L}\p{N}]/u.test(task.parts[1] || "")) errors.push(`${taskLabel}: two blanks must have at least one visible word between them.`);
-							if (!task.answers.some(answer => structureRules.a1V5EasyWords.includes(answer.toLowerCase()))) errors.push(`${taskLabel}: two blanks require at least one easy function or familiar word.`);
+							if (!strictA1V6Rules && !task.answers.some(answer => structureRules.a1V5EasyWords.includes(answer.toLowerCase()))) errors.push(`${taskLabel}: two blanks require at least one easy function or familiar word.`);
 						}
 						const validFeedback = values => Array.isArray(values) && values.length === task.answers.length && values.every(value => typeof value === "string" && value.trim());
 						if (!validFeedback(task.blankFeedback) || !validFeedback(task.localized?.blankFeedback?.vi) || !validFeedback(task.localized?.blankFeedback?.en) || task.blankFeedback?.some((value, i) => value !== task.localized?.blankFeedback?.vi?.[i])) errors.push(`${taskLabel}: A1 v5 requires matching blankFeedback and localized vi/en feedback for each blank.`);
@@ -1186,6 +1292,8 @@ const finalTask = tasks.at(-1);
 		// ------------------------------------------------------------
 		// Multiple Choice quality and distribution
 		// ------------------------------------------------------------
+
+		for (const lineId of arrangeWordsLines) if (fillBlankTasksPerLine.has(lineId)) errors.push(`Dialogue line ${lineId}: arrangeWords and fillBlank must practice different lines.`);
 
 		const answerPositions = multipleChoiceTasks
 			.map(getAnswerPosition)

@@ -25,7 +25,8 @@
 		"dialogue:thumbnails:prepare": "node scripts/prepare-dialogue-thumbnails.mjs",
 		"create:dialogue": "node scripts/create-dialogue.mjs",
 		"glossary:prepare": "node scripts/contextual-glossary.mjs prepare",
-		"glossary:check": "node scripts/contextual-glossary.mjs check"
+		"glossary:check": "node scripts/contextual-glossary.mjs check",
+		"dialogue:check": "node scripts/check-dialogue.mjs"
 	},
 	"dependencies": {
 		"@vercel/analytics": "^2.0.1",

@@ -119,7 +119,9 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 		const aOrder = lineOrder.get(String(a.dialogueLineId)) ?? dialogueOrder.get(a.audioUrl) ?? Infinity;
 		const bOrder = lineOrder.get(String(b.dialogueLineId)) ?? dialogueOrder.get(b.audioUrl) ?? Infinity;
 		if (aOrder !== bOrder) return aOrder - bOrder;
-		return (a.type === "fillBlank" ? 0 : 1) - (b.type === "fillBlank" ? 0 : 1);
+		// Within one line: fillBlank, then arrangeWords, then multipleChoice.
+		const typeOrder = { fillBlank: 0, arrangeWords: 1 };
+		return (typeOrder[a.type] ?? 2) - (typeOrder[b.type] ?? 2);
 	}).map((task, index) => {
 		const grammar = task.grammar;
 		const firstOccurrence = grammar && !shownNotes.has(grammar);

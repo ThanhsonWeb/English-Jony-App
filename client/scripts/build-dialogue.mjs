@@ -112,10 +112,9 @@ function getReportNumber(output, label) {
 
 function formatMcSummary(output) {
 	const total = getReportNumber(output, "Total MC count");
-	const comprehension = getReportNumber(output, "Comprehension");
-	const grammar = getReportNumber(output, "Grammar");
-	const usage = getReportNumber(output, "Usage");
-	return `MC ${total} (${comprehension} comprehension, ${grammar} grammar, ${usage} usage)`;
+	// The validator reports quiz types (A1 v5+/A2) or, for older lessons, legacy categories.
+	const detail = output.match(/^- (?:Quiz types|Legacy categories): (.+)$/m)?.[1];
+	return detail ? `MC ${total} (${detail})` : `MC ${total}`;
 }
 
 function getPassedTestCount(output) {
@@ -463,7 +462,8 @@ async function main() {
 	}
 	// All glossary checks precede production, registration and audio writes.
 	const glossaryPlan = await planGlossary(ROOT, config, draft,
-		draft.metadata.contextualGlossaryVersion === 1 || !(await exists(productionPath)));
+		draft.metadata.contextualGlossaryVersion === 1 || !(await exists(productionPath))
+		|| Number(draft.metadata.a1ContentRulesVersion) >= 6 || Number(draft.metadata.a2ContentRulesVersion) >= 4);
 	console.log(glossaryPlan.glossary ? "✅ Contextual glossary validated" : "Existing lesson: production dictionary fallback retained");
 
 	const optimized = await optimizeImages(["--lesson", courseId, dialogueId]);

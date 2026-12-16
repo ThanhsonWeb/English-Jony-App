@@ -49,6 +49,33 @@ export const structureRules = Object.freeze({
 		"aren't",
 	],
 	a1RestrictedContractions: ["I'll", "we'll", "I'd", "you'd", "I've", "we've"],
+
+	// A1 v6 / A2 v4: shorter lessons with arrangeWords practice.
+	a1V6TaskCountRange: { min: 14, max: 18 },
+	// A1 must stay shorter than A2 (12-16 lines) in both lines and words.
+	a1V6DialogueRange: { min: 10, max: 12 },
+	a1V6FillBlankTaskRange: { min: 6, max: 8 },
+	a1V6ArrangeWordsRange: { min: 3, max: 4 },
+	a1V6MultipleChoiceRange: { min: 4, max: 5 },
+	a1V6ArrangeWordsLineWords: { min: 4, max: 8 },
+	a1V6AllowedContractions: ["I'm", "you're", "he's", "she's", "it's", "we're", "they're", "don't", "doesn't", "can't", "isn't", "aren't", "I'll", "let's", "that's", "what's", "there's"],
+	a2V4TaskCountRange: { min: 16, max: 22 },
+	a2V4FillBlankTaskRange: { min: 7, max: 9 },
+	a2V4ArrangeWordsRange: { min: 3, max: 4 },
+	a2V4MultipleChoiceRange: { min: 5, max: 8 },
+	a2V4ArrangeWordsLineWords: { min: 4, max: 8 },
+	a2V4AverageWordsRange: { min: 9, max: 12 },
+	a2V4MinConnectorLines: 3,
+	a2V4Connectors: ["because", "so", "when", "but", "if"],
+	a2V4MinGrammarForms: 2,
+	boilerplateFeedbackPatterns: [
+		"dùng để diễn đạt",
+		"phù hợp với tình huống",
+		"phù hợp với ngữ cảnh",
+		"this fits the situation",
+		"this fits the context",
+		"is used to express",
+	],
 });
 
 export const grammarNoteFormattingRule = "In both Vietnamese and English explanations, wrap the main formula or keyword in backticks and use __double underscores__ for an accompanying secondary term when useful; do not nest the two formats or underline full sentences.";

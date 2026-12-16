@@ -5,6 +5,17 @@ import {
 	structureRules,
 } from "./dialogue-rules.mjs";
 import { getPublicAssetPath } from "../lib/dialogue-content-paths.mjs";
+import fs from "node:fs";
+
+// The character bible is shared with writers; internal to-do notes are left out of prompts.
+function loadCharacterBible() {
+	try {
+		const text = fs.readFileSync(new URL("../../../docs/character-bible.md", import.meta.url), "utf8");
+		return text.split(/\n## Chưa thống nhất/u)[0].trim();
+	} catch {
+		return "";
+	}
+}
 
 function formatRules(rules) {
 	return rules.map((rule) => `- ${rule}`).join("\n");
@@ -65,7 +76,13 @@ export function buildDialoguePrompt(lessonConfig) {
 	const normalizedLevel = normalizeLevel(level);
 	const isA1V5 = normalizedLevel === "a1" && Number(a1ContentRulesVersion) >= 5;
 	const isA2V3 = normalizedLevel === "a2" && Number(a2ContentRulesVersion) === 3;
-	const selectedLevelRules = normalizedLevel === "a2" ? ["Write 12-16 lines, aiming for 14-16 when the situation supports it. Mix natural 5-8 word replies with 9-14 word clauses using because, so, when, but or if. Average 8-11 words per line; hard maximum 15. Never pad lines with filler. Use natural spoken contractions such as I'll, I'm, don't, didn't, we've, that's and can't when context allows; avoid repeating names and use them at most once or twice per dialogue. Include context-appropriate everyday reactions, such as Actually or Sounds good, and develop a small meaningful turn in the situation rather than a mechanical question-and-answer exchange.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
+	// A1 v6 / A2 v4: 14-22 tasks with arrangeWords; v4 keeps the v3 blank-quality rules.
+	const isA1V6 = normalizedLevel === "a1" && Number(a1ContentRulesVersion) >= 6;
+	const isA2V4 = normalizedLevel === "a2" && Number(a2ContentRulesVersion) >= 4;
+	const isA2V3Plus = isA2V3 || isA2V4;
+	const isV6V4 = isA1V6 || isA2V4;
+	const characterBible = isV6V4 ? loadCharacterBible() : "";
+	const selectedLevelRules = normalizedLevel === "a2" ? ["Write 12-16 lines, aiming for 14-16 when the situation supports it. Mix natural 5-8 word replies with 9-14 word clauses using because, so, when, but or if. " + (isA2V4 ? "Average 9-12 words per line; hard maximum 15. At least 3 lines use because, so, when, but or if. Use at least 2 A2 forms naturally: Past Simple, will, comparatives, should, have to or could." : "Average 8-11 words per line; hard maximum 15.") + " Never pad lines with filler. Use natural spoken contractions such as I'll, I'm, don't, didn't, we've, that's and can't when context allows; avoid repeating names and use them at most once or twice per dialogue. Include context-appropriate everyday reactions, such as Actually or Sounds good, and develop a small meaningful turn in the situation rather than a mechanical question-and-answer exchange.", ...levelRules.a2.slice(1)] : normalizedLevel === "a1" ? ["Aim for 5-8 words per dialogue line; never exceed 10.", ...levelRules.a1] : levelRules[normalizedLevel];
 	const fillBlankRange =
 		normalizedLevel === "a1"
 			? isA1V5 ? structureRules.a1V5FillBlankRange : structureRules.a1V3FillBlankRange
@@ -73,9 +90,9 @@ export function buildDialoguePrompt(lessonConfig) {
 	const a1FillBlankRules =
 		normalizedLevel === "a1"
 			? isA1V5 ? `
-A1 v5 Fill Blank rules:
+A1 v${isA1V6 ? 6 : 5} Fill Blank rules:
 - Use 1-2 single-word blanks. Do not hide proper names or words containing an apostrophe, including contractions. Never blank distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")} (including plural forms).
-- If using two blanks, include one easy function or familiar word (${structureRules.a1V5EasyWords.join(", ")}) and one meaningful learning target. Keep at least one complete visible word between them.
+${isA1V6 ? "- Use two blanks only when both are meaningful targets; one good blank is better than a forced second one. Keep at least one complete visible word between two blanks." : `- If using two blanks, include one easy function or familiar word (${structureRules.a1V5EasyWords.join(", ")}) and one meaningful learning target. Keep at least one complete visible word between them.`}
 - In two-blank Fill Blank tasks, use I, you, he, she, we or they as a blank at most twice across the whole lesson. Prefer suitable polite words, question words, or familiar location words when available, without forcing unnatural targets.
 - Across all Fill Blank tasks, hide a or the no more than once in total.
 - Use at most one Fill Blank task per dialogueLineId. Keep tasks in dialogue order without revisiting earlier lines.
@@ -102,11 +119,11 @@ BAD:
 "____ the bread for this week."
 Answer: ["We need to buy"]
 `
-			: normalizedLevel === "a2" ? `A2 Fill Blank: use ${isA2V3 ? "3-4" : "2-3"} blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names or distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")}${isA2V3 ? ", pizza" : ""} (including plural forms). Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.${isA2V3 ? " Do not blank apostrophe-containing words. Allow at most one adjacent pair and never three adjacent blanks. At most one answer may be a, an, the, I, you, is, or to. Prefer main verbs, -ed endings, auxiliaries, modals, meaningful adjectives/adverbs and prepositions. Aim for 3 blanks in 8-10-word lines and 4 in longer lines; progress from 3 early to 4 later where natural. Set instruction and localized.instruction.vi to Nghe và điền các từ còn thiếu." : ""}` : "";
+			: normalizedLevel === "a2" ? `A2 Fill Blank: use ${isA2V3 ? "3-4" : "2-3"} blanks, each a single word without spaces. Prefer auxiliary and main verbs, phrasal verbs, or related prepositions. Never hide proper names or distinctive international food or drink names, including ${structureRules.protectedFoodDrinkWords.join(", ")}${isA2V3 ? ", pizza" : ""} (including plural forms). Include blankFeedback and localized.blankFeedback with vi and en arrays matching answers; each vi item must equal blankFeedback at the same index.${isA2V3Plus ? " Do not blank apostrophe-containing words. Allow at most one adjacent pair and never three adjacent blanks. At most one answer may be a, an, the, I, you, is, or to. Prefer main verbs, -ed endings, auxiliaries, modals, meaningful adjectives/adverbs and prepositions." + (isA2V3 ? " Aim for 3 blanks in 8-10-word lines and 4 in longer lines; progress from 3 early to 4 later where natural." : " Aim for 2 blanks in shorter lines and 3 in longer lines.") + " Set instruction and localized.instruction.vi to Nghe và điền các từ còn thiếu." : ""}` : "";
 	const a1MultipleChoiceRules =
 		normalizedLevel === "a1"
 			? isA1V5 ? `
-A1 v5 Multiple Choice: exactly 5 questions: 2 detail comprehension, 1 communication intent, 1 contextual grammar and 1 natural English response. Assign quizType as comprehension, intent, grammar or response. Mark the grammar question showGrammarBeforeQuestion: true and link it to a matching grammarNotes example. Assign mcCategory comprehension, grammar, or usage; use mcTarget for grammar and usage.
+${isA1V6 ? "A1 v6 Multiple Choice: 4-5 questions: 1-2 detail comprehension" : "A1 v5 Multiple Choice: exactly 5 questions: 2 detail comprehension"}, 1 communication intent, 1 contextual grammar and 1 natural English response. Assign quizType as comprehension, intent, grammar or response. Mark the grammar question showGrammarBeforeQuestion: true and link it to a matching grammarNotes example. Assign mcCategory comprehension, grammar, or usage; use mcTarget for grammar and usage.
 ` : `
 A1 Multiple Choice balance:
 
@@ -125,18 +142,28 @@ A1 Multiple Choice balance:
 			? `
 A1 contractions:
 
-- Only these listed contractions may be used freely: ${structureRules.a1AllowedContractions.join(", ")}.
-- Avoid every other contraction by default, including ${structureRules.a1RestrictedContractions.join(", ")}.
+- Only these listed contractions may be used freely: ${(isA1V6 ? structureRules.a1V6AllowedContractions : structureRules.a1AllowedContractions).join(", ")}.${isA1V6 ? "\n- Prefer these natural contractions over stiff full forms such as I am, it is or do not, unless the full form is stressed on purpose." : ""}
+- Avoid every other contraction by default, including ${structureRules.a1RestrictedContractions.filter(item => !isA1V6 || item !== "I'll").join(", ")}.
 - Use a contraction outside the allowed list only when this lesson intentionally teaches it. List each exact form in metadata.teachesContractions and explain it in grammarNotes.
 ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContractions.join(", ")}.` : ""}
 `
 			: "";
 	const a1MetadataFields =
 		normalizedLevel === "a1"
-			? `\n\t\t"a1ContentRulesVersion": ${isA1V5 ? 5 : 4},\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
+			? `\n\t\t"a1ContentRulesVersion": ${isA1V5 ? Number(a1ContentRulesVersion) : 4},\n\t\t"teachesContractions": ${JSON.stringify(teachesContractions)},`
 			: normalizedLevel === "a2" ? `\n\t\t"a2ContentRulesVersion": ${Number(a2ContentRulesVersion)},` : "";
 	const a1McCategoryField =
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
+
+	const v6V4Range = (key) => structureRules[(isA1V6 ? "a1V6" : "a2V4") + key];
+	const v6V4ExerciseRules = isV6V4 ? `- Create ${v6V4Range("TaskCountRange").min}-${v6V4Range("TaskCountRange").max} total tasks: ${v6V4Range("FillBlankTaskRange").min}-${v6V4Range("FillBlankTaskRange").max} fillBlank, ${v6V4Range("ArrangeWordsRange").min}-${v6V4Range("ArrangeWordsRange").max} arrangeWords, ${v6V4Range("MultipleChoiceRange").min}-${v6V4Range("MultipleChoiceRange").max} multipleChoice and exactly one final dialogueCloze. Include ${isA1V6 ? "2-3" : "at least 2"} grammarNotes with bilingual detailed explanations and extraExample.
+- Multiple Choice quizType counts: ${isA1V6 ? "1-2 comprehension, 1 intent, 1 grammar and 1 response" : "2-3 comprehension, 1-2 intent, 1-2 grammar and 1-2 response"}. Mark grammar questions showGrammarBeforeQuestion: true and link each to a matching grammarNotes example.
+- arrangeWords: choose short dialogue lines of 4-8 words (also at A2) so the word tiles fit a phone screen. Never put arrangeWords on a line that already has a fillBlank. Put the shuffled tiles in words (one tile per word, keep punctuation attached to its word), the full line in answer, and never give the tiles in the correct order.
+- Every arrangeWords task needs instruction (equal to localized.instruction.vi) and explanation (equal to localized.explanation.vi) with vi and en; the explanation names the word-order point of that sentence, such as the question word first or the adjective before the noun.
+- Use at most one fillBlank per dialogueLineId. Never blank words with an apostrophe (I'll, let's, that's, don't...): contractions stay visible because learners mistype apostrophes on phones.
+- Spread the task types so learners do not meet the same type many times in a row. For each line, order fillBlank, then arrangeWords, then multipleChoice; keep lines in dialogue order and put the dialogueCloze last.
+- Feedback must explain the specific word or choice. Never write generic feedback such as "dùng để diễn đạt ... trong câu này" or "This fits the situation".
+- Give every task a unique sequential numeric id; linked tasks must preserve their line's speaker, transcript, scene and audioUrl.` : "";
 
 	if (!selectedLevelRules) {
 		throw new Error(`Unsupported CEFR level: ${normalizedLevel}`);
@@ -213,7 +240,26 @@ LOCALIZATION (REQUIRED FOR EVERY NEW DRAFT)
 - Keep dialogue.text and task transcripts in English. Keep dialogue.translation and vocabulary meanings in Vietnamese for learning.
 - Generic buttons and statuses such as Continue, Check, Correct, and Try again belong to shared UI translation files; do not add them to this JSON.
 
+${characterBible ? `==================================================
+CHARACTER BIBLE
 ==================================================
+
+Follow these character facts whenever Emma or Ben appear. The Vietnamese pronoun rules apply to every lesson: never translate Emma or Ben with "tôi", and never mix "bạn" and "cậu" as forms of address in one lesson.
+
+${characterBible}
+
+` : ""}${isV6V4 ? `==================================================
+LENGTH AND STORY COHERENCE (CHECK BEFORE OUTPUT)
+==================================================
+
+- Write ${isA1V6 ? `${structureRules.a1V6DialogueRange.min}-${structureRules.a1V6DialogueRange.max}` : "12-16"} dialogue lines.${isA1V6 ? " An A1 lesson must stay shorter than an A2 lesson." : ""}
+- Every line must answer or follow from the line before it. When a character asks a question, the next speaker answers it; when staff give a price, a customer reacts to it.
+- Never contradict an earlier detail (for example, a hot day followed by ordering a hot drink without a reason, or a choice that changes with no explanation).
+- Do not repeat the same information, such as saying the same order twice, unless the repetition has a clear purpose like staff confirming the order.
+- Avoid using one word with two different meanings in the same lesson when it could confuse beginners (for example, hot weather and a hot drink).
+- Before answering, read the dialogue from start to finish as the learner would and fix any line that does not follow naturally.
+
+` : ""}==================================================
 DIALOGUE RULES
 ==================================================
 
@@ -294,7 +340,7 @@ Dialogue = what the learner hears and understands.
 EXERCISE RULES
 ==================================================
 
-${normalizedLevel === "a2" ? `- Create 21-24 total tasks including at least 5 fillBlank, 9-10 multipleChoice and one final dialogueCloze. Include 3 paraphrased comprehension, 2-3 communication intent, 2 contextual grammar and 2 natural English response questions. Assign quizType as comprehension, intent, grammar or response. Mark both grammar questions showGrammarBeforeQuestion: true and link each to a matching grammarNotes example. Include at least 2 grammarNotes; each example must match the transcripts of at least two practice tasks.
+${isV6V4 ? v6V4ExerciseRules : normalizedLevel === "a2" ? `- Create 21-24 total tasks including at least 5 fillBlank, 9-10 multipleChoice and one final dialogueCloze. Include 3 paraphrased comprehension, 2-3 communication intent, 2 contextual grammar and 2 natural English response questions. Assign quizType as comprehension, intent, grammar or response. Mark both grammar questions showGrammarBeforeQuestion: true and link each to a matching grammarNotes example. Include at least 2 grammarNotes; each example must match the transcripts of at least two practice tasks.
 - Build a purposeful learning sequence: listen to selected details, check comprehension, practice useful grammar in context, and choose realistic responses when appropriate.
 - Give every exercise a distinct learning purpose and avoid unnecessary repetition. Make multiple choice distinguish tense, prepositions, or structures in context.
 - Use only fillBlank, multipleChoice and the final dialogueCloze; arrangeWords = 0. A rich dialogue line may have consecutive fillBlank and multipleChoice tasks. Short reactions may have no tasks.
@@ -561,10 +607,10 @@ Use this structure:
 		{
 			"id": 1,
 			"dialogueLineId": 1,
-			"type": "fillBlank",${isA2V3 ? '\n\t\t\t"instruction": "Nghe và điền các từ còn thiếu.",' : ''}
+			"type": "fillBlank",${isA2V3Plus ? '\n\t\t\t"instruction": "Nghe và điền các từ còn thiếu.",' : ''}
 			"localized": {
 				"title": { "vi": "", "en": "" },
-				"instruction": { "vi": "${isA2V3 ? 'Nghe và điền các từ còn thiếu.' : ''}", "en": "" }${normalizedLevel === "a2" || isA1V5 ? `,\n\t\t\t\t"blankFeedback": { "vi": ${isA2V3 ? '["", "", ""]' : '["", ""]'}, "en": ${isA2V3 ? '["", "", ""]' : '["", ""]'} }` : ""}
+				"instruction": { "vi": "${isA2V3Plus ? 'Nghe và điền các từ còn thiếu.' : ''}", "en": "" }${normalizedLevel === "a2" || isA1V5 ? `,\n\t\t\t\t"blankFeedback": { "vi": ${isA2V3 ? '["", "", ""]' : '["", ""]'}, "en": ${isA2V3 ? '["", "", ""]' : '["", ""]'} }` : ""}
 			},
 			"parts": ${isA2V3 ? '["", "", "", ""]' : normalizedLevel === "a2" ? '["", "", ""]' : '["", ""]'},
 			"answers": ${isA2V3 ? '["", "", ""]' : normalizedLevel === "a2" ? '["", ""]' : '[""]'},
@@ -574,7 +620,26 @@ Use this structure:
 			"scene": "",
 			"audioUrl": ""
 		},
-
+${isV6V4 ? `
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "",
+			"localized": {
+				"title": { "vi": "", "en": "" },
+				"instruction": { "vi": "Sắp xếp các từ thành câu đúng.", "en": "Put the words in the correct order." },
+				"explanation": { "vi": "", "en": "" }
+			},
+			"words": ["", "", "", ""],
+			"answer": "",
+			"speaker": "",
+			"transcript": "",
+			"scene": "",
+			"audioUrl": ""
+		},
+` : ""}
 		{
 			"id": 2,
 			"dialogueLineId": 1,
