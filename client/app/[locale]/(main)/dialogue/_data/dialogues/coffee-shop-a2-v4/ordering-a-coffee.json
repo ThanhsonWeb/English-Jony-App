@@ -1,0 +1,1405 @@
+{
+	"metadata": {
+		"courseId": "coffee-shop-a2-v4",
+		"dialogueId": "ordering-a-coffee",
+		"title": "Gọi cà phê",
+		"level": "a2",
+		"situation": "Ben và Emma gọi đồ uống buổi sáng. Emma muốn thử món mới nên hỏi Alex về trà đá và nước chanh, còn Ben trả tiền vì lần trước Emma đã trả.",
+		"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+		"thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Quán cà phê (thử v4)",
+				"en": "Coffee Shop (v4 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A2 v4: gọi đồ uống ở quán cà phê.",
+				"en": "A2 v4 rules test: ordering drinks at a café."
+			},
+			"title": {
+				"vi": "Gọi cà phê",
+				"en": "Ordering a Coffee"
+			},
+			"description": {
+				"vi": "Ben và Emma gọi đồ uống buổi sáng. Emma muốn thử món mới nên hỏi Alex về trà đá và nước chanh, còn Ben trả tiền vì lần trước Emma đã trả.",
+				"en": "Ben and Emma order their morning drinks. Emma asks Alex about iced tea and lemonade, and Ben pays because Emma paid last time."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "I didn't sleep well last night, so I really need coffee.",
+			"translation": "Tối qua mình ngủ không ngon, nên giờ mình rất cần cà phê.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Me too. Let's order before it gets busy.",
+			"translation": "Mình cũng vậy. Gọi món trước khi quán đông nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Alex",
+			"text": "Good morning! What would you like to drink today?",
+			"translation": "Chào buổi sáng ạ! Hôm nay anh chị muốn uống gì ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-01.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "I'll have a large latte with an extra shot, please.",
+			"translation": "Cho mình một ly latte lớn, thêm một shot cà phê nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Alex",
+			"text": "Sure. And for you? Our iced coffee is very popular.",
+			"translation": "Dạ vâng. Còn chị thì sao ạ? Cà phê đá của quán được nhiều người thích lắm.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "I usually get iced coffee, but I want something different today.",
+			"translation": "Mình hay uống cà phê đá, nhưng hôm nay mình muốn thử món khác.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "Is your iced tea sweeter than the lemonade?",
+			"translation": "Trà đá của quán có ngọt hơn nước chanh không?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Alex",
+			"text": "No, the lemonade is sweeter because we add honey to it.",
+			"translation": "Dạ không, nước chanh ngọt hơn vì quán cho thêm mật ong ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Emma",
+			"text": "Then I'll try the iced tea. It sounds more refreshing.",
+			"translation": "Vậy mình thử trà đá. Nghe có vẻ mát hơn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Alex",
+			"text": "Great choice. That's eleven dollars. Do you want a receipt?",
+			"translation": "Chị chọn hay quá. Của anh chị hết mười một đô. Anh chị có lấy hóa đơn không ạ?",
+			"practicePriority": "simple",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "No, thanks. Let me pay, because you paid last time.",
+			"translation": "Không cần đâu, cảm ơn. Để mình trả nhé, vì lần trước cậu trả rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thanks! You should try their cookies next time.",
+			"translation": "Cảm ơn cậu! Lần sau cậu nên thử bánh quy ở đây.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "Good idea. We can come back here after work tomorrow.",
+			"translation": "Ý hay đó. Mai tan làm tụi mình quay lại đây nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-04.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "Perfect. See you here at five, then.",
+			"translation": "Tuyệt. Vậy năm giờ gặp cậu ở đây nhé.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "busy",
+			"pronunciation": "/ˈbɪzi/",
+			"meaning": "đông khách, bận rộn",
+			"example": "The café gets busy at noon."
+		},
+		{
+			"word": "extra",
+			"pronunciation": "/ˈekstrə/",
+			"meaning": "thêm",
+			"example": "Can I have extra milk?"
+		},
+		{
+			"word": "popular",
+			"pronunciation": "/ˈpɑːpjələr/",
+			"meaning": "được nhiều người thích",
+			"example": "This cake is very popular."
+		},
+		{
+			"word": "different",
+			"pronunciation": "/ˈdɪfrənt/",
+			"meaning": "khác",
+			"example": "I want something different."
+		},
+		{
+			"word": "sweeter",
+			"pronunciation": "/ˈswiːtər/",
+			"meaning": "ngọt hơn",
+			"example": "This juice is sweeter than tea."
+		},
+		{
+			"word": "honey",
+			"pronunciation": "/ˈhʌni/",
+			"meaning": "mật ong",
+			"example": "I add honey to my tea."
+		},
+		{
+			"word": "refreshing",
+			"pronunciation": "/rɪˈfreʃɪŋ/",
+			"meaning": "mát, sảng khoái",
+			"example": "Cold water is refreshing."
+		},
+		{
+			"word": "receipt",
+			"pronunciation": "/rɪˈsiːt/",
+			"meaning": "hóa đơn",
+			"example": "Can I have a receipt?"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sleep” đi sau `didn't`, nên giữ nguyên dạng động từ.",
+						"“night” trong `last night` = tối qua.",
+						"“need” = cần. Ben cần cà phê vì ngủ không ngon."
+					],
+					"en": [
+						"“sleep” follows `didn't`, so it stays in the base form.",
+						"“night” in `last night` means the night before.",
+						"“need” shows Ben really wants coffee after a bad night."
+					]
+				}
+			},
+			"parts": [
+				"I didn't ",
+				" well last ",
+				", so I really ",
+				" coffee."
+			],
+			"answers": [
+				"sleep",
+				"night",
+				"need"
+			],
+			"blankFeedback": [
+				"“sleep” đi sau `didn't`, nên giữ nguyên dạng động từ.",
+				"“night” trong `last night` = tối qua.",
+				"“need” = cần. Ben cần cà phê vì ngủ không ngon."
+			],
+			"speaker": "Ben",
+			"transcript": "I didn't sleep well last night, so I really need coffee.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben rất cần cà phê?",
+			"options": [
+				"Vì anh ấy sắp đi làm muộn",
+				"Vì tối qua anh ấy ngủ không ngon",
+				"Vì Emma mời anh ấy",
+				"Vì quán đang giảm giá"
+			],
+			"answer": "Vì tối qua anh ấy ngủ không ngon",
+			"optionFeedback": [
+				"Ben không nói mình bị muộn. Anh nói tối qua ngủ không ngon.",
+				"Đúng. `I didn't sleep well last night, so…` cho biết lý do.",
+				"Emma không mời ở câu này. Lý do nằm ở giấc ngủ của Ben.",
+				"Không ai nhắc đến giảm giá trong bài."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben rất cần cà phê?",
+					"en": "Why does Ben really need coffee?"
+				},
+				"options": [
+					{
+						"vi": "Vì anh ấy sắp đi làm muộn",
+						"en": "Because he is late for work"
+					},
+					{
+						"vi": "Vì tối qua anh ấy ngủ không ngon",
+						"en": "Because he didn't sleep well last night"
+					},
+					{
+						"vi": "Vì Emma mời anh ấy",
+						"en": "Because Emma invited him"
+					},
+					{
+						"vi": "Vì quán đang giảm giá",
+						"en": "Because the café has a sale"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói mình bị muộn. Anh nói tối qua ngủ không ngon.",
+						"en": "Ben does not say he is late. He says he did not sleep well."
+					},
+					{
+						"vi": "Đúng. `I didn't sleep well last night, so…` cho biết lý do.",
+						"en": "Correct. `I didn't sleep well last night, so…` gives the reason."
+					},
+					{
+						"vi": "Emma không mời ở câu này. Lý do nằm ở giấc ngủ của Ben.",
+						"en": "Emma does not invite him here. The reason is Ben's sleep."
+					},
+					{
+						"vi": "Không ai nhắc đến giảm giá trong bài.",
+						"en": "Nobody mentions a sale in this dialogue."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I didn't sleep well last night, so I really need coffee.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Let's` + động từ `order` để rủ cùng gọi món. Mệnh đề `before it gets busy` đứng sau để nói thời điểm.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Let's` + động từ `order` để rủ cùng gọi món. Mệnh đề `before it gets busy` đứng sau để nói thời điểm.",
+					"en": "`Let's` + the verb `order` suggests ordering together. The clause `before it gets busy` comes after it to show when."
+				}
+			},
+			"words": [
+				"before",
+				"gets",
+				"Me",
+				"order",
+				"busy.",
+				"too.",
+				"it",
+				"Let's"
+			],
+			"answer": "Me too. Let's order before it gets busy.",
+			"speaker": "Emma",
+			"transcript": "Me too. Let's order before it gets busy.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“morning” trong lời chào `Good morning`.",
+						"`would` + `you like` là cách hỏi lịch sự của nhân viên.",
+						"“drink” đứng sau `to`: `like to drink` = muốn uống."
+					],
+					"en": [
+						"“morning” completes the greeting `Good morning`.",
+						"`would` + `you like` is the polite way staff ask.",
+						"“drink” follows `to`: `like to drink`."
+					]
+				}
+			},
+			"parts": [
+				"Good ",
+				"! What ",
+				" you like to ",
+				" today?"
+			],
+			"answers": [
+				"morning",
+				"would",
+				"drink"
+			],
+			"blankFeedback": [
+				"“morning” trong lời chào `Good morning`.",
+				"`would` + `you like` là cách hỏi lịch sự của nhân viên.",
+				"“drink” đứng sau `to`: `like to drink` = muốn uống."
+			],
+			"speaker": "Alex",
+			"transcript": "Good morning! What would you like to drink today?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“large” chỉ cỡ ly và đứng trước tên đồ uống.",
+						"“extra” = thêm. `an extra shot` là thêm một shot cà phê."
+					],
+					"en": [
+						"“large” is the cup size and comes before the drink.",
+						"“extra” means one more: `an extra shot` of coffee."
+					]
+				}
+			},
+			"parts": [
+				"I'll have a ",
+				" latte with an ",
+				" shot, please."
+			],
+			"answers": [
+				"large",
+				"extra"
+			],
+			"blankFeedback": [
+				"“large” chỉ cỡ ly và đứng trước tên đồ uống.",
+				"“extra” = thêm. `an extra shot` là thêm một shot cà phê."
+			],
+			"speaker": "Ben",
+			"transcript": "I'll have a large latte with an extra shot, please.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex nói `Our iced coffee is very popular` để làm gì?",
+			"options": [
+				"Để gợi ý một món cho Emma",
+				"Để báo quán hết cà phê đá",
+				"Để hỏi giá của Emma",
+				"Để mời Emma ngồi"
+			],
+			"answer": "Để gợi ý một món cho Emma",
+			"optionFeedback": [
+				"Đúng. Alex giới thiệu món được nhiều người thích để Emma tham khảo.",
+				"Alex nói món này rất được yêu thích, không nói là hết.",
+				"Khách không báo giá cho nhân viên. Alex đang gợi ý món.",
+				"Câu này nói về đồ uống, không nói về chỗ ngồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex nói `Our iced coffee is very popular` để làm gì?",
+					"en": "Why does Alex say `Our iced coffee is very popular`?"
+				},
+				"options": [
+					{
+						"vi": "Để gợi ý một món cho Emma",
+						"en": "To suggest a drink to Emma"
+					},
+					{
+						"vi": "Để báo quán hết cà phê đá",
+						"en": "To say the iced coffee is sold out"
+					},
+					{
+						"vi": "Để hỏi giá của Emma",
+						"en": "To ask Emma about the price"
+					},
+					{
+						"vi": "Để mời Emma ngồi",
+						"en": "To offer Emma a seat"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Alex giới thiệu món được nhiều người thích để Emma tham khảo.",
+						"en": "Correct. Alex mentions a popular drink to help Emma choose."
+					},
+					{
+						"vi": "Alex nói món này rất được yêu thích, không nói là hết.",
+						"en": "Alex says it is popular, not that it is sold out."
+					},
+					{
+						"vi": "Khách không báo giá cho nhân viên. Alex đang gợi ý món.",
+						"en": "Customers do not give prices to staff. Alex is suggesting a drink."
+					},
+					{
+						"vi": "Câu này nói về đồ uống, không nói về chỗ ngồi.",
+						"en": "The line is about drinks, not seats."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Sure. And for you? Our iced coffee is very popular.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“usually” = thường. Trạng từ tần suất đứng trước động từ `get`.",
+						"“but” nối hai ý trái ngược: thường uống cà phê đá nhưng hôm nay muốn khác.",
+						"“different” = khác. `something different` = một món khác."
+					],
+					"en": [
+						"“usually” is a frequency word and comes before the verb `get`.",
+						"“but” joins two opposite ideas: her usual drink and today's change.",
+						"“different” means not the same: `something different`."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" get iced coffee, ",
+				" I want something ",
+				" today."
+			],
+			"answers": [
+				"usually",
+				"but",
+				"different"
+			],
+			"blankFeedback": [
+				"“usually” = thường. Trạng từ tần suất đứng trước động từ `get`.",
+				"“but” nối hai ý trái ngược: thường uống cà phê đá nhưng hôm nay muốn khác.",
+				"“different” = khác. `something different` = một món khác."
+			],
+			"speaker": "Emma",
+			"transcript": "I usually get iced coffee, but I want something different today.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`your` = của quán (của anh). Emma hỏi về trà đá của quán.",
+						"“lemonade” = nước chanh, món Emma đem ra so sánh."
+					],
+					"en": [
+						"`your` means the café's own iced tea.",
+						"“lemonade” is the drink Emma compares the tea with."
+					]
+				}
+			},
+			"parts": [
+				"Is ",
+				" iced tea sweeter than the ",
+				"?"
+			],
+			"answers": [
+				"your",
+				"lemonade"
+			],
+			"blankFeedback": [
+				"`your` = của quán (của anh). Emma hỏi về trà đá của quán.",
+				"“lemonade” = nước chanh, món Emma đem ra so sánh."
+			],
+			"speaker": "Emma",
+			"transcript": "Is your iced tea sweeter than the lemonade?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Is your iced tea ___ than the lemonade?`",
+			"options": [
+				"`sweet`",
+				"`sweetest`",
+				"`more sweet`",
+				"`sweeter`"
+			],
+			"answer": "`sweeter`",
+			"optionFeedback": [
+				"Khi so sánh với `than`, tính từ ngắn cần thêm `-er`.",
+				"`-est` là so sánh nhất, không đi với `than`.",
+				"Tính từ một âm tiết như `sweet` dùng `-er`, không dùng `more`.",
+				"Đúng. `sweeter than` = ngọt hơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Is your iced tea ___ than the lemonade?`",
+					"en": "Choose the correct word: `Is your iced tea ___ than the lemonade?`"
+				},
+				"options": [
+					{
+						"vi": "`sweet`",
+						"en": "`sweet`"
+					},
+					{
+						"vi": "`sweetest`",
+						"en": "`sweetest`"
+					},
+					{
+						"vi": "`more sweet`",
+						"en": "`more sweet`"
+					},
+					{
+						"vi": "`sweeter`",
+						"en": "`sweeter`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Khi so sánh với `than`, tính từ ngắn cần thêm `-er`.",
+						"en": "With `than`, a short adjective needs `-er`."
+					},
+					{
+						"vi": "`-est` là so sánh nhất, không đi với `than`.",
+						"en": "`-est` is the superlative and does not go with `than`."
+					},
+					{
+						"vi": "Tính từ một âm tiết như `sweet` dùng `-er`, không dùng `more`.",
+						"en": "One-syllable adjectives like `sweet` use `-er`, not `more`."
+					},
+					{
+						"vi": "Đúng. `sweeter than` = ngọt hơn.",
+						"en": "Correct. `sweeter than` means more sweet than."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Is your iced tea sweeter than the lemonade?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“because” nêu lý do nước chanh ngọt hơn.",
+						"“add” = cho thêm vào. Quán thêm mật ong vào nước chanh.",
+						"“honey” = mật ong, lý do khiến nước chanh ngọt."
+					],
+					"en": [
+						"“because” gives the reason the lemonade is sweeter.",
+						"“add” means put in: the café adds honey.",
+						"“honey” is what makes the lemonade sweet."
+					]
+				}
+			},
+			"parts": [
+				"No, the lemonade is sweeter ",
+				" we ",
+				" ",
+				" to it."
+			],
+			"answers": [
+				"because",
+				"add",
+				"honey"
+			],
+			"blankFeedback": [
+				"“because” nêu lý do nước chanh ngọt hơn.",
+				"“add” = cho thêm vào. Quán thêm mật ong vào nước chanh.",
+				"“honey” = mật ong, lý do khiến nước chanh ngọt."
+			],
+			"speaker": "Alex",
+			"transcript": "No, the lemonade is sweeter because we add honey to it.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cuối cùng Emma chọn món gì?",
+			"options": [
+				"Cà phê đá",
+				"Nước chanh mật ong",
+				"Trà đá",
+				"Latte lớn"
+			],
+			"answer": "Trà đá",
+			"optionFeedback": [
+				"Emma thường uống cà phê đá, nhưng hôm nay muốn món khác.",
+				"Alex nói nước chanh ngọt hơn, nhưng Emma không chọn nó.",
+				"Đúng. Emma nói `I'll try the iced tea`.",
+				"Latte lớn là món của Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cuối cùng Emma chọn món gì?",
+					"en": "What does Emma choose in the end?"
+				},
+				"options": [
+					{
+						"vi": "Cà phê đá",
+						"en": "Iced coffee"
+					},
+					{
+						"vi": "Nước chanh mật ong",
+						"en": "Honey lemonade"
+					},
+					{
+						"vi": "Trà đá",
+						"en": "Iced tea"
+					},
+					{
+						"vi": "Latte lớn",
+						"en": "A large latte"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma thường uống cà phê đá, nhưng hôm nay muốn món khác.",
+						"en": "Emma usually gets iced coffee, but today she wants a change."
+					},
+					{
+						"vi": "Alex nói nước chanh ngọt hơn, nhưng Emma không chọn nó.",
+						"en": "Alex says the lemonade is sweeter, but Emma does not pick it."
+					},
+					{
+						"vi": "Đúng. Emma nói `I'll try the iced tea`.",
+						"en": "Correct. Emma says `I'll try the iced tea`."
+					},
+					{
+						"vi": "Latte lớn là món của Ben.",
+						"en": "The large latte is Ben's drink."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Then I'll try the iced tea. It sounds more refreshing.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
+						"“eleven” là số 11. Hãy nghe kỹ số tiền.",
+						"“receipt” = hóa đơn. Chữ p trong receipt không phát âm."
+					],
+					"en": [
+						"`Great choice` is how staff praise an order.",
+						"“eleven” is the number 11. Listen carefully for the price.",
+						"“receipt” is the paper for the payment. The p is silent."
+					]
+				}
+			},
+			"parts": [
+				"Great ",
+				". That's ",
+				" dollars. Do you want a ",
+				"?"
+			],
+			"answers": [
+				"choice",
+				"eleven",
+				"receipt"
+			],
+			"blankFeedback": [
+				"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
+				"“eleven” là số 11. Hãy nghe kỹ số tiền.",
+				"“receipt” = hóa đơn. Chữ p trong receipt không phát âm."
+			],
+			"speaker": "Alex",
+			"transcript": "Great choice. That's eleven dollars. Do you want a receipt?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“pay” đứng sau `Let me`, nên giữ dạng nguyên mẫu.",
+						"“paid” là quá khứ của pay: lần trước Emma đã trả."
+					],
+					"en": [
+						"“pay” follows `Let me`, so it stays in the base form.",
+						"“paid” is the past of pay: Emma paid last time."
+					]
+				}
+			},
+			"parts": [
+				"No, thanks. Let me ",
+				", because you ",
+				" last time."
+			],
+			"answers": [
+				"pay",
+				"paid"
+			],
+			"blankFeedback": [
+				"“pay” đứng sau `Let me`, nên giữ dạng nguyên mẫu.",
+				"“paid” là quá khứ của pay: lần trước Emma đã trả."
+			],
+			"speaker": "Ben",
+			"transcript": "No, thanks. Let me pay, because you paid last time.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben muốn trả tiền lần này?",
+			"options": [
+				"Vì Ben vừa được tăng lương",
+				"Vì Emma quên ví",
+				"Vì lần trước Emma đã trả",
+				"Vì Alex yêu cầu Ben trả"
+			],
+			"answer": "Vì lần trước Emma đã trả",
+			"optionFeedback": [
+				"Không có câu nào nói về lương của Ben.",
+				"Emma không nói quên ví. Ben nhắc đến lần trước.",
+				"Đúng. `because you paid last time` là lý do.",
+				"Alex chỉ hỏi về hóa đơn, không chọn người trả."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben muốn trả tiền lần này?",
+					"en": "Why does Ben want to pay this time?"
+				},
+				"options": [
+					{
+						"vi": "Vì Ben vừa được tăng lương",
+						"en": "Because Ben got a raise"
+					},
+					{
+						"vi": "Vì Emma quên ví",
+						"en": "Because Emma forgot her wallet"
+					},
+					{
+						"vi": "Vì lần trước Emma đã trả",
+						"en": "Because Emma paid last time"
+					},
+					{
+						"vi": "Vì Alex yêu cầu Ben trả",
+						"en": "Because Alex asked Ben to pay"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Không có câu nào nói về lương của Ben.",
+						"en": "Nothing in the dialogue mentions Ben's pay."
+					},
+					{
+						"vi": "Emma không nói quên ví. Ben nhắc đến lần trước.",
+						"en": "Emma does not mention a wallet. Ben talks about last time."
+					},
+					{
+						"vi": "Đúng. `because you paid last time` là lý do.",
+						"en": "Correct. `because you paid last time` is the reason."
+					},
+					{
+						"vi": "Alex chỉ hỏi về hóa đơn, không chọn người trả.",
+						"en": "Alex only asks about a receipt; he does not choose who pays."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "No, thanks. Let me pay, because you paid last time.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 12,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`should` + động từ nguyên mẫu `try` để khuyên ai đó. Tân ngữ `their cookies` đứng sau động từ, thời gian `next time` ở cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`should` + động từ nguyên mẫu `try` để khuyên ai đó. Tân ngữ `their cookies` đứng sau động từ, thời gian `next time` ở cuối.",
+					"en": "`should` + the base verb `try` gives advice. The object `their cookies` follows the verb, and `next time` goes at the end."
+				}
+			},
+			"words": [
+				"try",
+				"Thanks!",
+				"cookies",
+				"should",
+				"time.",
+				"You",
+				"their",
+				"next"
+			],
+			"answer": "Thanks! You should try their cookies next time.",
+			"speaker": "Emma",
+			"transcript": "Thanks! You should try their cookies next time.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ try their cookies next time.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`must to`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không có `to`.",
+				"Đúng. `should` + động từ nguyên mẫu dùng để khuyên.",
+				"`should` không bao giờ thêm `-s`.",
+				"`must` cũng không đi với `to`, và nghe quá mạnh cho một lời gợi ý."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ try their cookies next time.`",
+					"en": "Choose the correct word: `You ___ try their cookies next time.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`must to`",
+						"en": "`must to`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không có `to`.",
+						"en": "There is no `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should` + động từ nguyên mẫu dùng để khuyên.",
+						"en": "Correct. `should` + base verb gives advice."
+					},
+					{
+						"vi": "`should` không bao giờ thêm `-s`.",
+						"en": "`should` never takes `-s`."
+					},
+					{
+						"vi": "`must` cũng không đi với `to`, và nghe quá mạnh cho một lời gợi ý.",
+						"en": "`must` never takes `to` either, and it is too strong for a friendly tip."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thanks! You should try their cookies next time.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 14,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`See you` + nơi chốn `here` + giờ `at five`. Từ `then` đứng cuối để chốt kế hoạch.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`See you` + nơi chốn `here` + giờ `at five`. Từ `then` đứng cuối để chốt kế hoạch.",
+					"en": "`See you` + place `here` + time `at five`. `then` closes the plan at the end."
+				}
+			},
+			"words": [
+				"at",
+				"Perfect.",
+				"you",
+				"then.",
+				"See",
+				"five,",
+				"here"
+			],
+			"answer": "Perfect. See you here at five, then.",
+			"speaker": "Emma",
+			"transcript": "Perfect. See you here at five, then.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `We can come back here after work tomorrow.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"No, I didn't sleep well.",
+				"Sure, it's eleven dollars.",
+				"I usually get iced coffee.",
+				"Perfect. See you here at five, then."
+			],
+			"answer": "Perfect. See you here at five, then.",
+			"optionFeedback": [
+				"Câu này nói về giấc ngủ, không trả lời lời rủ của Ben.",
+				"Đây là câu báo giá của nhân viên, không hợp với Emma.",
+				"Câu này nói thói quen uống, không đồng ý với kế hoạch.",
+				"Đúng. Emma đồng ý và chốt giờ hẹn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `We can come back here after work tomorrow.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `We can come back here after work tomorrow.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "No, I didn't sleep well.",
+						"en": "No, I didn't sleep well."
+					},
+					{
+						"vi": "Sure, it's eleven dollars.",
+						"en": "Sure, it's eleven dollars."
+					},
+					{
+						"vi": "I usually get iced coffee.",
+						"en": "I usually get iced coffee."
+					},
+					{
+						"vi": "Perfect. See you here at five, then.",
+						"en": "Perfect. See you here at five, then."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về giấc ngủ, không trả lời lời rủ của Ben.",
+						"en": "This is about sleep and does not answer Ben's plan."
+					},
+					{
+						"vi": "Đây là câu báo giá của nhân viên, không hợp với Emma.",
+						"en": "This is a staff line about the price and does not fit Emma."
+					},
+					{
+						"vi": "Câu này nói thói quen uống, không đồng ý với kế hoạch.",
+						"en": "This is about her usual drink, not an answer to the plan."
+					},
+					{
+						"vi": "Đúng. Emma đồng ý và chốt giờ hẹn.",
+						"en": "Correct. Emma agrees and sets the time."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Perfect. See you here at five, then.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
+		},
+		{
+			"id": 19,
+			"type": "dialogueCloze",
+			"distractors": [
+				"sweet",
+				"yesterday"
+			],
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"I didn't sleep well last night, so I really need coffee."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Me too. Let's order before it gets ",
+						{
+							"id": "1",
+							"blank": "busy"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Alex",
+					"parts": [
+						"Good morning! What would you like to drink today?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"I'll have a large latte with an extra shot, please."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Alex",
+					"parts": [
+						"Sure. And for you? Our iced coffee is very ",
+						{
+							"id": "2",
+							"blank": "popular"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"I usually get iced coffee, but I want something different today."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"Is your iced tea sweeter than the lemonade?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Alex",
+					"parts": [
+						"No, the lemonade is sweeter because we add honey to it."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Emma",
+					"parts": [
+						"Then I'll try the iced tea. It sounds more ",
+						{
+							"id": "3",
+							"blank": "refreshing"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Alex",
+					"parts": [
+						"Great choice. That's eleven dollars. Do you want a receipt?"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"No, thanks. Let me pay, because you paid last time."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thanks! You should try their ",
+						{
+							"id": "4",
+							"blank": "cookies"
+						},
+						" next time."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"Good idea. We can come back here after work ",
+						{
+							"id": "5",
+							"blank": "tomorrow"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"Perfect. See you here at ",
+						{
+							"id": "6",
+							"blank": "five"
+						},
+						", then."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh hơn với -er than",
+			"explanation": "Với tính từ ngắn, thêm `-er` rồi dùng `than` để so sánh hai thứ: __sweeter than__. Không dùng more với tính từ một âm tiết như sweet.",
+			"example": "Is your iced tea sweeter than the lemonade?",
+			"category": "grammar",
+			"extraExample": "Is tea cheaper than coffee?",
+			"localized": {
+				"title": {
+					"vi": "So sánh hơn với -er than",
+					"en": "Comparatives with -er than"
+				},
+				"explanation": {
+					"vi": "Với tính từ ngắn, thêm `-er` rồi dùng `than` để so sánh hai thứ: __sweeter than__. Không dùng more với tính từ một âm tiết như sweet.",
+					"en": "With short adjectives, add `-er` and use `than` to compare two things: __sweeter than__. Do not use more with one-syllable adjectives like sweet."
+				},
+				"extraExample": {
+					"vi": "Trà có rẻ hơn cà phê không?",
+					"en": "Is tea cheaper than coffee?"
+				}
+			}
+		},
+		{
+			"title": "Khuyên với should",
+			"explanation": "Dùng `should + động từ nguyên mẫu` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
+			"example": "Thanks! You should try their cookies next time.",
+			"category": "grammar",
+			"extraExample": "You should go to bed earlier.",
+			"localized": {
+				"title": {
+					"vi": "Khuyên với should",
+					"en": "Advice with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ nguyên mẫu` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
+					"en": "Use `should + base verb` to give friendly advice. Do not add to after should and do not add -s to the verb, as in __should try__."
+				},
+				"extraExample": {
+					"vi": "Cậu nên đi ngủ sớm hơn.",
+					"en": "You should go to bed earlier."
+				}
+			}
+		}
+	]
+}

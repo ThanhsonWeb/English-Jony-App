@@ -30,6 +30,7 @@ import heroStyles from "./dialogue-hero.module.css";
 const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
+	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"greetings-and-introductions": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
 	"office-introduction":
 		"/dialogue/office-introduction/thumbnails/office-introduction.webp",
@@ -53,6 +54,8 @@ const STARTER_COURSE_ID = "greetings-and-introductions";
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",
+	// Development-only test pair for the A1 v6 / A2 v4 rules.
+	"coffee-shop-v6": "coffee-shop-a2-v4",
 };
 
 function getCourseImage(courseId) {

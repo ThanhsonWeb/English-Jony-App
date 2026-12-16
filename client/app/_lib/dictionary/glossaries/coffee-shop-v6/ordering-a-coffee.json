@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-v6",
+  "dialogueId": "ordering-a-coffee",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn thân của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn thân của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": "Nhân viên quán cà phê."
+    }
+  },
+  "entries": {
+    "word-it's": {
+      "word": "it's",
+      "meaning": "trời thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-hot": {
+      "word": "hot",
+      "meaning": "nóng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "mình cùng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "đi lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-get-a-drink": {
+      "word": "get a drink",
+      "meaning": "đi uống gì đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt, hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-iced": {
+      "word": "iced",
+      "meaning": "có đá",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-good-idea": {
+      "word": "good idea",
+      "meaning": "ý hay đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-get-2": {
+      "word": "get",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-what-can-i-get-for-you": {
+      "word": "what can i get for you",
+      "meaning": "anh chị muốn dùng gì ạ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "bọn mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có, lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-coffees": {
+      "word": "coffees",
+      "meaning": "ly cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-can-we-have": {
+      "word": "can we have",
+      "meaning": "cho bọn mình",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we-2": {
+      "word": "we",
+      "meaning": "chúng em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have-2": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-what-2": {
+      "word": "what",
+      "meaning": "gì, nào",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-cold": {
+      "word": "cold",
+      "meaning": "lạnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-drinks": {
+      "word": "drinks",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-oh-no": {
+      "word": "oh no",
+      "meaning": "ôi, tiếc quá",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-tea": {
+      "word": "tea",
+      "meaning": "trà",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-lemonade": {
+      "word": "lemonade",
+      "meaning": "nước chanh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "propn"
+      ]
+    },
+    "phrase-what-about-you": {
+      "word": "what about you",
+      "meaning": "còn cậu thì sao",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have-3": {
+      "word": "have",
+      "meaning": "lấy, dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-sounds-great": {
+      "word": "sounds great",
+      "meaning": "nghe tuyệt đấy",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-i'll-have-that": {
+      "word": "i'll have that",
+      "meaning": "cho mình món đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "dạ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-nine": {
+      "word": "nine",
+      "meaning": "chín",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "đô la",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-let": {
+      "word": "let",
+      "meaning": "để",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "trả tiền",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-let-me-pay": {
+      "word": "let me pay",
+      "meaning": "để mình trả",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "propn"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "sau",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "lần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "thì là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "lượt",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-time": {
+      "word": "next time",
+      "meaning": "lần sau",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-it's-my-turn": {
+      "word": "it's my turn",
+      "meaning": "đến lượt mình",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "It's so hot today. Let's get a drink.",
+      "translation": "Hôm nay nóng quá. Mình đi uống gì đi.",
+      "tokens": [
+        "It's",
+        "so",
+        "hot",
+        "today",
+        "Let's",
+        "get",
+        "a",
+        "drink"
+      ],
+      "words": [
+        "word-it's",
+        "word-so",
+        "word-hot",
+        "word-today",
+        "word-let's",
+        "word-get",
+        "word-a",
+        "word-drink"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "get a drink",
+          "entry": "phrase-get-a-drink"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Good idea. I want an iced coffee.",
+      "translation": "Ý hay đó. Mình muốn uống cà phê đá.",
+      "tokens": [
+        "Good",
+        "idea",
+        "I",
+        "want",
+        "an",
+        "iced",
+        "coffee"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-i",
+        "word-want",
+        "word-an",
+        "word-iced",
+        "word-coffee"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Good idea",
+          "entry": "phrase-good-idea"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Alex",
+      "text": "Hi! What can I get for you?",
+      "translation": "Chào anh chị! Anh chị muốn dùng gì ạ?",
+      "tokens": [
+        "Hi",
+        "What",
+        "can",
+        "I",
+        "get",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-hi",
+        "word-what",
+        "word-can",
+        "word-i-2",
+        "word-get-2",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 6,
+          "text": "What can I get for you",
+          "entry": "phrase-what-can-i-get-for-you"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Can we have two iced coffees, please?",
+      "translation": "Cho bọn mình hai ly cà phê đá nhé.",
+      "tokens": [
+        "Can",
+        "we",
+        "have",
+        "two",
+        "iced",
+        "coffees",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-we",
+        "word-have",
+        "word-two",
+        "word-iced",
+        "word-coffees",
+        "word-please"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "Can we have",
+          "entry": "phrase-can-we-have"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Alex",
+      "text": "Sorry, we don't have iced coffee today.",
+      "translation": "Xin lỗi anh chị, hôm nay quán hết cà phê đá ạ.",
+      "tokens": [
+        "Sorry",
+        "we",
+        "don't",
+        "have",
+        "iced",
+        "coffee",
+        "today"
+      ],
+      "words": [
+        "word-sorry",
+        "word-we-2",
+        "word-don't",
+        "word-have-2",
+        "word-iced",
+        "word-coffee",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Oh no. What cold drinks do you have?",
+      "translation": "Ôi tiếc quá. Quán có đồ uống lạnh nào ạ?",
+      "tokens": [
+        "Oh",
+        "no",
+        "What",
+        "cold",
+        "drinks",
+        "do",
+        "you",
+        "have"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-what-2",
+        "word-cold",
+        "word-drinks",
+        "word-do",
+        "word-you-2",
+        "word-have-2"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Oh no",
+          "entry": "phrase-oh-no"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Alex",
+      "text": "We have iced tea and lemonade.",
+      "translation": "Dạ quán có trà đá và nước chanh ạ.",
+      "tokens": [
+        "We",
+        "have",
+        "iced",
+        "tea",
+        "and",
+        "lemonade"
+      ],
+      "words": [
+        "word-we-2",
+        "word-have-2",
+        "word-iced",
+        "word-tea",
+        "word-and",
+        "word-lemonade"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "I like lemonade. What about you, Emma?",
+      "translation": "Mình thích nước chanh. Còn cậu thì sao, Emma?",
+      "tokens": [
+        "I",
+        "like",
+        "lemonade",
+        "What",
+        "about",
+        "you",
+        "Emma"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-lemonade",
+        "word-what",
+        "word-about",
+        "word-you-3",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "What about you",
+          "entry": "phrase-what-about-you"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Iced tea sounds great. I'll have that.",
+      "translation": "Trà đá nghe ngon đó. Cho mình ly đó nhé.",
+      "tokens": [
+        "Iced",
+        "tea",
+        "sounds",
+        "great",
+        "I'll",
+        "have",
+        "that"
+      ],
+      "words": [
+        "word-iced",
+        "word-tea",
+        "word-sounds",
+        "word-great",
+        "word-i'll",
+        "word-have-3",
+        "word-that"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "sounds great",
+          "entry": "phrase-sounds-great"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "text": "I'll have that",
+          "entry": "phrase-i'll-have-that"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "Okay, that's nine dollars, please.",
+      "translation": "Dạ, của anh chị hết chín đô ạ.",
+      "tokens": [
+        "Okay",
+        "that's",
+        "nine",
+        "dollars",
+        "please"
+      ],
+      "words": [
+        "word-okay",
+        "word-that's",
+        "word-nine",
+        "word-dollars",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Let me pay today, Emma.",
+      "translation": "Hôm nay để mình trả nhé, Emma.",
+      "tokens": [
+        "Let",
+        "me",
+        "pay",
+        "today",
+        "Emma"
+      ],
+      "words": [
+        "word-let",
+        "word-me",
+        "word-pay",
+        "word-today",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "Let me pay",
+          "entry": "phrase-let-me-pay"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thanks, Ben! Next time, it's my turn.",
+      "translation": "Cảm ơn cậu, Ben! Lần sau đến lượt mình nhé.",
+      "tokens": [
+        "Thanks",
+        "Ben",
+        "Next",
+        "time",
+        "it's",
+        "my",
+        "turn"
+      ],
+      "words": [
+        "word-thanks",
+        "word-ben",
+        "word-next",
+        "word-time",
+        "word-it's-2",
+        "word-my",
+        "word-turn"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "Next time",
+          "entry": "phrase-next-time"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "text": "it's my turn",
+          "entry": "phrase-it's-my-turn"
+        }
+      ]
+    }
+  }
+}

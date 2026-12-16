@@ -27,6 +27,7 @@ export default function DialogueLessonPage() {
 	const levelPairs = [
 		["greetings-and-introductions", "greetings-and-introductions-a2"],
 		["coffee-shop", "coffee-shop-a2"],
+		["coffee-shop-v6", "coffee-shop-a2-v4"],
 	];
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	const [openDialogueId, setOpenDialogueId] = useState(null);

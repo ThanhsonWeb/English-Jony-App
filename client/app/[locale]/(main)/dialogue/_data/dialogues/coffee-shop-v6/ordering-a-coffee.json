@@ -1,0 +1,1178 @@
+{
+	"metadata": {
+		"courseId": "coffee-shop-v6",
+		"dialogueId": "ordering-a-coffee",
+		"title": "Gọi cà phê",
+		"level": "a1",
+		"situation": "Trời nóng, Ben và Emma vào quán gọi cà phê đá. Quán hết cà phê đá nên hai bạn đổi món, rồi Ben trả tiền.",
+		"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+		"thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Quán cà phê (thử v6)",
+				"en": "Coffee Shop (v6 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A1 v6: gọi đồ uống ở quán cà phê.",
+				"en": "A1 v6 rules test: ordering drinks at a café."
+			},
+			"title": {
+				"vi": "Gọi cà phê",
+				"en": "Ordering a Coffee"
+			},
+			"description": {
+				"vi": "Trời nóng, Ben và Emma vào quán gọi cà phê đá. Quán hết cà phê đá nên hai bạn đổi món, rồi Ben trả tiền.",
+				"en": "On a hot day, Ben and Emma order iced coffee. The café has none, so they choose other drinks, and Ben pays."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "It's so hot today. Let's get a drink.",
+			"translation": "Hôm nay nóng quá. Mình đi uống gì đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Good idea. I want an iced coffee.",
+			"translation": "Ý hay đó. Mình muốn uống cà phê đá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Alex",
+			"text": "Hi! What can I get for you?",
+			"translation": "Chào anh chị! Anh chị muốn dùng gì ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-01.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Can we have two iced coffees, please?",
+			"translation": "Cho bọn mình hai ly cà phê đá nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Alex",
+			"text": "Sorry, we don't have iced coffee today.",
+			"translation": "Xin lỗi anh chị, hôm nay quán hết cà phê đá ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Oh no. What cold drinks do you have?",
+			"translation": "Ôi tiếc quá. Quán có đồ uống lạnh nào ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Alex",
+			"text": "We have iced tea and lemonade.",
+			"translation": "Dạ quán có trà đá và nước chanh ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Ben",
+			"text": "I like lemonade. What about you, Emma?",
+			"translation": "Mình thích nước chanh. Còn cậu thì sao, Emma?",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Emma",
+			"text": "Iced tea sounds great. I'll have that.",
+			"translation": "Trà đá nghe ngon đó. Cho mình ly đó nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Alex",
+			"text": "Okay, that's nine dollars, please.",
+			"translation": "Dạ, của anh chị hết chín đô ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Let me pay today, Emma.",
+			"translation": "Hôm nay để mình trả nhé, Emma.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-04.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thanks, Ben! Next time, it's my turn.",
+			"translation": "Cảm ơn cậu, Ben! Lần sau đến lượt mình nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-04.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "drink",
+			"pronunciation": "/drɪŋk/",
+			"meaning": "đồ uống",
+			"example": "Let's get a cold drink."
+		},
+		{
+			"word": "iced",
+			"pronunciation": "/aɪst/",
+			"meaning": "(đồ uống) có đá",
+			"example": "I like iced tea."
+		},
+		{
+			"word": "two",
+			"pronunciation": "/tuː/",
+			"meaning": "hai",
+			"example": "Two teas, please."
+		},
+		{
+			"word": "cold",
+			"pronunciation": "/koʊld/",
+			"meaning": "lạnh",
+			"example": "Do you have cold drinks?"
+		},
+		{
+			"word": "lemonade",
+			"pronunciation": "/ˌleməˈneɪd/",
+			"meaning": "nước chanh",
+			"example": "The lemonade is sweet."
+		},
+		{
+			"word": "pay",
+			"pronunciation": "/peɪ/",
+			"meaning": "trả tiền",
+			"example": "Can I pay now?"
+		},
+		{
+			"word": "turn",
+			"pronunciation": "/tɜːrn/",
+			"meaning": "lượt",
+			"example": "It's your turn."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“so” làm mạnh tính từ: `so hot` = nóng quá.",
+						"“drink” ở đây là danh từ: `get a drink` = đi uống gì đó."
+					],
+					"en": [
+						"“so” makes the adjective stronger: `so hot` = very hot.",
+						"“drink” is a noun here: `get a drink` = go and have something to drink."
+					]
+				}
+			},
+			"parts": [
+				"It's ",
+				" hot today. Let's get a ",
+				"."
+			],
+			"answers": [
+				"so",
+				"drink"
+			],
+			"blankFeedback": [
+				"“so” làm mạnh tính từ: `so hot` = nóng quá.",
+				"“drink” ở đây là danh từ: `get a drink` = đi uống gì đó."
+			],
+			"speaker": "Ben",
+			"transcript": "It's so hot today. Let's get a drink.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Good idea.` là câu đáp riêng ở đầu. Câu sau theo thứ tự `I want` + `an iced coffee`: chủ ngữ, động từ rồi đến món.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Good idea.` là câu đáp riêng ở đầu. Câu sau theo thứ tự `I want` + `an iced coffee`: chủ ngữ, động từ rồi đến món.",
+					"en": "`Good idea.` is a short reply on its own. Then `I want` + `an iced coffee`: subject, verb, then the drink."
+				}
+			},
+			"words": [
+				"want",
+				"Good",
+				"coffee.",
+				"I",
+				"iced",
+				"idea.",
+				"an"
+			],
+			"answer": "Good idea. I want an iced coffee.",
+			"speaker": "Emma",
+			"transcript": "Good idea. I want an iced coffee.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"Nhân viên dùng từ để hỏi `What` để hỏi khách muốn món gì.",
+						"`What can I get for you?` là câu nhân viên quán hay dùng để nhận order."
+					],
+					"en": [
+						"Staff use the question word `What` to ask what you want.",
+						"`What can I get for you?` is a common way for café staff to take an order."
+					]
+				}
+			},
+			"parts": [
+				"Hi! ",
+				" can I ",
+				" for you?"
+			],
+			"answers": [
+				"What",
+				"get"
+			],
+			"blankFeedback": [
+				"Nhân viên dùng từ để hỏi `What` để hỏi khách muốn món gì.",
+				"`What can I get for you?` là câu nhân viên quán hay dùng để nhận order."
+			],
+			"speaker": "Alex",
+			"transcript": "Hi! What can I get for you?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex nói câu này để làm gì?",
+			"options": [
+				"Để chào rồi đi làm việc khác",
+				"Để hỏi giá cà phê",
+				"Để nhận order của khách",
+				"Để mời khách ngồi"
+			],
+			"answer": "Để nhận order của khách",
+			"optionFeedback": [
+				"Alex không đi đâu cả. Anh hỏi khách muốn dùng gì.",
+				"Alex là nhân viên, nên anh không hỏi giá. Anh nhận order.",
+				"Đúng. `What can I get for you?` nghĩa là anh chị muốn dùng gì.",
+				"Câu này không nói về chỗ ngồi. Alex hỏi khách muốn gọi món gì."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex nói câu này để làm gì?",
+					"en": "Why does Alex say this?"
+				},
+				"options": [
+					{
+						"vi": "Để chào rồi đi làm việc khác",
+						"en": "To say hello and then do something else"
+					},
+					{
+						"vi": "Để hỏi giá cà phê",
+						"en": "To ask about the price of coffee"
+					},
+					{
+						"vi": "Để nhận order của khách",
+						"en": "To take the customers' order"
+					},
+					{
+						"vi": "Để mời khách ngồi",
+						"en": "To invite the customers to sit down"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Alex không đi đâu cả. Anh hỏi khách muốn dùng gì.",
+						"en": "Alex does not leave. He asks what they want."
+					},
+					{
+						"vi": "Alex là nhân viên, nên anh không hỏi giá. Anh nhận order.",
+						"en": "Alex works there, so he does not ask the price. He takes the order."
+					},
+					{
+						"vi": "Đúng. `What can I get for you?` nghĩa là anh chị muốn dùng gì.",
+						"en": "Correct. `What can I get for you?` means what would you like to order."
+					},
+					{
+						"vi": "Câu này không nói về chỗ ngồi. Alex hỏi khách muốn gọi món gì.",
+						"en": "This line is not about seats. Alex asks what they want to order."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Hi! What can I get for you?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Can we have…?` là cách gọi món lịch sự: chúng mình có thể lấy… không?",
+						"“two” là số 2. Ben gọi cho cả hai người: `two iced coffees`."
+					],
+					"en": [
+						"`Can we have…?` is a polite way to order for a group.",
+						"“two” is the number 2. Ben orders for both of them: `two iced coffees`."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" we have ",
+				" iced coffees, please?"
+			],
+			"answers": [
+				"Can",
+				"two"
+			],
+			"blankFeedback": [
+				"`Can we have…?` là cách gọi món lịch sự: chúng mình có thể lấy… không?",
+				"“two” là số 2. Ben gọi cho cả hai người: `two iced coffees`."
+			],
+			"speaker": "Ben",
+			"transcript": "Can we have two iced coffees, please?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Sorry” mở đầu câu khi báo một tin không vui cho khách.",
+						"“today” cho biết chỉ hôm nay quán không có cà phê đá."
+					],
+					"en": [
+						"“Sorry” starts the line because Alex gives bad news.",
+						"“today” shows that the café has no iced coffee only today."
+					]
+				}
+			},
+			"parts": [
+				"",
+				", we don't have iced coffee ",
+				"."
+			],
+			"answers": [
+				"Sorry",
+				"today"
+			],
+			"blankFeedback": [
+				"“Sorry” mở đầu câu khi báo một tin không vui cho khách.",
+				"“today” cho biết chỉ hôm nay quán không có cà phê đá."
+			],
+			"speaker": "Alex",
+			"transcript": "Sorry, we don't have iced coffee today.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Có vấn đề gì với món Ben gọi?",
+			"options": [
+				"Cà phê đá quá đắt",
+				"Hôm nay quán không có cà phê đá",
+				"Quán sắp đóng cửa",
+				"Ben gọi quá nhiều ly"
+			],
+			"answer": "Hôm nay quán không có cà phê đá",
+			"optionFeedback": [
+				"Alex không nói về giá. Anh nói hôm nay quán không có cà phê đá.",
+				"Đúng. Alex nói `we don't have iced coffee today`.",
+				"Không có câu nào nói quán sắp đóng cửa.",
+				"Hai ly là cho Ben và Emma. Vấn đề là quán hết cà phê đá."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Có vấn đề gì với món Ben gọi?",
+					"en": "What is the problem with Ben's order?"
+				},
+				"options": [
+					{
+						"vi": "Cà phê đá quá đắt",
+						"en": "The iced coffee is too expensive"
+					},
+					{
+						"vi": "Hôm nay quán không có cà phê đá",
+						"en": "The café has no iced coffee today"
+					},
+					{
+						"vi": "Quán sắp đóng cửa",
+						"en": "The café is closing soon"
+					},
+					{
+						"vi": "Ben gọi quá nhiều ly",
+						"en": "Ben ordered too many drinks"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Alex không nói về giá. Anh nói hôm nay quán không có cà phê đá.",
+						"en": "Alex does not mention the price. He says there is no iced coffee today."
+					},
+					{
+						"vi": "Đúng. Alex nói `we don't have iced coffee today`.",
+						"en": "Correct. Alex says `we don't have iced coffee today`."
+					},
+					{
+						"vi": "Không có câu nào nói quán sắp đóng cửa.",
+						"en": "No line says the café is closing."
+					},
+					{
+						"vi": "Hai ly là cho Ben và Emma. Vấn đề là quán hết cà phê đá.",
+						"en": "Two drinks are for Ben and Emma. The problem is that there is no iced coffee."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Sorry, we don't have iced coffee today.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi `What` + danh từ: `What cold drinks` đứng đầu, sau đó là `do you have?`. `Oh no.` là câu cảm thán riêng ở đầu.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi `What` + danh từ: `What cold drinks` đứng đầu, sau đó là `do you have?`. `Oh no.` là câu cảm thán riêng ở đầu.",
+					"en": "`What` + noun starts the question: `What cold drinks`, then `do you have?`. `Oh no.` is a separate reaction at the start."
+				}
+			},
+			"words": [
+				"you",
+				"cold",
+				"Oh",
+				"What",
+				"have?",
+				"drinks",
+				"no.",
+				"do"
+			],
+			"answer": "Oh no. What cold drinks do you have?",
+			"speaker": "Emma",
+			"transcript": "Oh no. What cold drinks do you have?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`We have` = quán có. Nhân viên dùng `we` để nói về cả quán.",
+						"“and” nối hai món đồ uống: `iced tea and lemonade`."
+					],
+					"en": [
+						"`We have` = the café has. Staff use `we` for the whole café.",
+						"“and” joins the two drinks: `iced tea and lemonade`."
+					]
+				}
+			},
+			"parts": [
+				"We ",
+				" iced tea ",
+				" lemonade."
+			],
+			"answers": [
+				"have",
+				"and"
+			],
+			"blankFeedback": [
+				"`We have` = quán có. Nhân viên dùng `we` để nói về cả quán.",
+				"“and” nối hai món đồ uống: `iced tea and lemonade`."
+			],
+			"speaker": "Alex",
+			"transcript": "We have iced tea and lemonade.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu đầu: `I like lemonade.` Câu hỏi lại bạn: `What about you`, tên người được hỏi đứng cuối sau dấu phẩy.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu đầu: `I like lemonade.` Câu hỏi lại bạn: `What about you`, tên người được hỏi đứng cuối sau dấu phẩy.",
+					"en": "First `I like lemonade.` Then ask back with `What about you`, and put the friend's name last after a comma."
+				}
+			},
+			"words": [
+				"about",
+				"lemonade.",
+				"I",
+				"Emma?",
+				"What",
+				"you,",
+				"like"
+			],
+			"answer": "I like lemonade. What about you, Emma?",
+			"speaker": "Ben",
+			"transcript": "I like lemonade. What about you, Emma?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben chọn đồ uống gì?",
+			"options": [
+				"Nước chanh",
+				"Trà đá",
+				"Cà phê đá",
+				"Cà phê nóng"
+			],
+			"answer": "Nước chanh",
+			"optionFeedback": [
+				"Đúng. Ben nói `I like lemonade`.",
+				"Trà đá là món Emma chọn ở câu sau.",
+				"Quán đã hết cà phê đá, nên Ben phải chọn món khác.",
+				"Trời đang nóng và Ben không nhắc đến cà phê nóng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben chọn đồ uống gì?",
+					"en": "Which drink does Ben choose?"
+				},
+				"options": [
+					{
+						"vi": "Nước chanh",
+						"en": "Lemonade"
+					},
+					{
+						"vi": "Trà đá",
+						"en": "Iced tea"
+					},
+					{
+						"vi": "Cà phê đá",
+						"en": "Iced coffee"
+					},
+					{
+						"vi": "Cà phê nóng",
+						"en": "Hot coffee"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `I like lemonade`.",
+						"en": "Correct. Ben says `I like lemonade`."
+					},
+					{
+						"vi": "Trà đá là món Emma chọn ở câu sau.",
+						"en": "Iced tea is Emma's choice in the next line."
+					},
+					{
+						"vi": "Quán đã hết cà phê đá, nên Ben phải chọn món khác.",
+						"en": "The café has no iced coffee, so Ben chooses something else."
+					},
+					{
+						"vi": "Trời đang nóng và Ben không nhắc đến cà phê nóng.",
+						"en": "It is a hot day, and Ben never mentions hot coffee."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I like lemonade. What about you, Emma?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“tea” = trà. `Iced tea` là món Alex vừa giới thiệu.",
+						"`sounds great` = nghe tuyệt đó, cách khen một lựa chọn."
+					],
+					"en": [
+						"“tea” completes `Iced tea`, the drink Alex just offered.",
+						"`sounds great` is a friendly way to like a choice."
+					]
+				}
+			},
+			"parts": [
+				"Iced ",
+				" sounds ",
+				". I'll have that."
+			],
+			"answers": [
+				"tea",
+				"great"
+			],
+			"blankFeedback": [
+				"“tea” = trà. `Iced tea` là món Alex vừa giới thiệu.",
+				"`sounds great` = nghe tuyệt đó, cách khen một lựa chọn."
+			],
+			"speaker": "Emma",
+			"transcript": "Iced tea sounds great. I'll have that.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "I'll",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Trong câu `I'll have that`, `I'll` là dạng viết tắt của gì?",
+			"options": [
+				"`I will`",
+				"`I would`",
+				"`I am`",
+				"`I all`"
+			],
+			"answer": "`I will`",
+			"optionFeedback": [
+				"Đúng. `I'll` = `I will`. Khi gọi món, `I'll have…` nghĩa là mình chọn món này.",
+				"`I would` viết tắt là `I'd`, không phải `I'll`.",
+				"`I am` viết tắt là `I'm`.",
+				"Không có dạng này. Phần `'ll` luôn là `will`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Trong câu `I'll have that`, `I'll` là dạng viết tắt của gì?",
+					"en": "In `I'll have that`, what is `I'll` short for?"
+				},
+				"options": [
+					{
+						"vi": "`I will`",
+						"en": "`I will`"
+					},
+					{
+						"vi": "`I would`",
+						"en": "`I would`"
+					},
+					{
+						"vi": "`I am`",
+						"en": "`I am`"
+					},
+					{
+						"vi": "`I all`",
+						"en": "`I all`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `I'll` = `I will`. Khi gọi món, `I'll have…` nghĩa là mình chọn món này.",
+						"en": "Correct. `I'll` = `I will`. When ordering, `I'll have…` means this is my choice."
+					},
+					{
+						"vi": "`I would` viết tắt là `I'd`, không phải `I'll`.",
+						"en": "`I would` becomes `I'd`, not `I'll`."
+					},
+					{
+						"vi": "`I am` viết tắt là `I'm`.",
+						"en": "`I am` becomes `I'm`."
+					},
+					{
+						"vi": "Không có dạng này. Phần `'ll` luôn là `will`.",
+						"en": "This form does not exist. `'ll` always stands for `will`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Iced tea sounds great. I'll have that.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“nine” là số 9. Hãy nghe kỹ số tiền: `nine dollars`.",
+						"“please” ở cuối câu làm lời báo giá lịch sự hơn."
+					],
+					"en": [
+						"“nine” is the number 9. Listen for the price: `nine dollars`.",
+						"“please” at the end makes the price sound polite."
+					]
+				}
+			},
+			"parts": [
+				"Okay, that's ",
+				" dollars, ",
+				"."
+			],
+			"answers": [
+				"nine",
+				"please"
+			],
+			"blankFeedback": [
+				"“nine” là số 9. Hãy nghe kỹ số tiền: `nine dollars`.",
+				"“please” ở cuối câu làm lời báo giá lịch sự hơn."
+			],
+			"speaker": "Alex",
+			"transcript": "Okay, that's nine dollars, please.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/alex-04.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Let me` + động từ dùng để đề nghị làm gì đó: `Let me pay`. Thời gian `today` đứng sau động từ, tên người gọi ở cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Let me` + động từ dùng để đề nghị làm gì đó: `Let me pay`. Thời gian `today` đứng sau động từ, tên người gọi ở cuối.",
+					"en": "`Let me` + verb offers to do something: `Let me pay`. The time word `today` follows the verb, and the name comes last."
+				}
+			},
+			"words": [
+				"pay",
+				"Emma.",
+				"Let",
+				"today,",
+				"me"
+			],
+			"answer": "Let me pay today, Emma.",
+			"speaker": "Ben",
+			"transcript": "Let me pay today, Emma.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/ben-04.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "my turn",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Let me pay today, Emma.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"No, I don't like coffee.",
+				"Yes, it's nine dollars.",
+				"Sorry, we don't have tea.",
+				"Thanks, Ben! Next time, it's my turn."
+			],
+			"answer": "Thanks, Ben! Next time, it's my turn.",
+			"optionFeedback": [
+				"Câu này không liên quan việc Ben trả tiền.",
+				"Đây là câu của nhân viên báo giá, không phải lời cảm ơn bạn.",
+				"Đây là câu của nhân viên quán, không hợp với Emma.",
+				"Đúng. Emma cảm ơn và hứa lần sau sẽ trả: `it's my turn`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Let me pay today, Emma.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Let me pay today, Emma.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "No, I don't like coffee.",
+						"en": "No, I don't like coffee."
+					},
+					{
+						"vi": "Yes, it's nine dollars.",
+						"en": "Yes, it's nine dollars."
+					},
+					{
+						"vi": "Sorry, we don't have tea.",
+						"en": "Sorry, we don't have tea."
+					},
+					{
+						"vi": "Thanks, Ben! Next time, it's my turn.",
+						"en": "Thanks, Ben! Next time, it's my turn."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này không liên quan việc Ben trả tiền.",
+						"en": "This reply has nothing to do with Ben paying."
+					},
+					{
+						"vi": "Đây là câu của nhân viên báo giá, không phải lời cảm ơn bạn.",
+						"en": "This is what staff say about the price, not a thank-you to a friend."
+					},
+					{
+						"vi": "Đây là câu của nhân viên quán, không hợp với Emma.",
+						"en": "This is a staff line and does not fit Emma."
+					},
+					{
+						"vi": "Đúng. Emma cảm ơn và hứa lần sau sẽ trả: `it's my turn`.",
+						"en": "Correct. Emma says thanks and offers to pay next time: `it's my turn`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thanks, Ben! Next time, it's my turn.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-v6/ordering-a-coffee/audio/emma-04.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"It's so hot today. Let's get a drink."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Good idea. I ",
+						{
+							"id": "1",
+							"blank": "want"
+						},
+						" an iced coffee."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Alex",
+					"parts": [
+						"Hi! What can I get for you?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Can we have two iced ",
+						{
+							"id": "2",
+							"blank": "coffees"
+						},
+						", please?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Alex",
+					"parts": [
+						"Sorry, we don't have iced coffee today."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Oh no. What ",
+						{
+							"id": "3",
+							"blank": "cold"
+						},
+						" drinks do you have?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Alex",
+					"parts": [
+						"We have iced tea and lemonade."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Ben",
+					"parts": [
+						"I like ",
+						{
+							"id": "4",
+							"blank": "lemonade"
+						},
+						". What about you, Emma?"
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Emma",
+					"parts": [
+						"Iced tea sounds great. I'll have that."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Alex",
+					"parts": [
+						"Okay, that's nine dollars, please."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Let me ",
+						{
+							"id": "5",
+							"blank": "pay"
+						},
+						" today, Emma."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thanks, Ben! Next time, it's my ",
+						{
+							"id": "6",
+							"blank": "turn"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Rủ bạn với Let's",
+			"explanation": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Động từ sau `Let's` giữ nguyên dạng, ví dụ __Let's get__ chứ không nói Let's gets.",
+			"example": "It's so hot today. Let's get a drink.",
+			"category": "grammar",
+			"extraExample": "Let's get lunch.",
+			"localized": {
+				"title": {
+					"vi": "Rủ bạn với Let's",
+					"en": "Suggestions with Let's"
+				},
+				"explanation": {
+					"vi": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Động từ sau `Let's` giữ nguyên dạng, ví dụ __Let's get__ chứ không nói Let's gets.",
+					"en": "Use `Let's + verb` to suggest doing something together. The verb after `Let's` stays in its base form, so say __Let's get__, not Let's gets."
+				},
+				"extraExample": {
+					"vi": "Mình đi ăn trưa nhé.",
+					"en": "Let's get lunch."
+				}
+			}
+		},
+		{
+			"title": "Gọi món với I'll have",
+			"explanation": "`I'll have` + món là cách tự nhiên để chốt món khi gọi đồ. `I'll` là viết tắt của __I will__ và nghe thân thiện hơn khi nói.",
+			"example": "Iced tea sounds great. I'll have that.",
+			"category": "grammar",
+			"extraExample": "I'll have a muffin, please.",
+			"localized": {
+				"title": {
+					"vi": "Gọi món với I'll have",
+					"en": "Ordering with I'll have"
+				},
+				"explanation": {
+					"vi": "`I'll have` + món là cách tự nhiên để chốt món khi gọi đồ. `I'll` là viết tắt của __I will__ và nghe thân thiện hơn khi nói.",
+					"en": "`I'll have` + item is a natural way to make your final choice when ordering. `I'll` is short for __I will__ and sounds friendly in speech."
+				},
+				"extraExample": {
+					"vi": "Cho mình một cái bánh muffin nhé.",
+					"en": "I'll have a muffin, please."
+				}
+			}
+		}
+	]
+}

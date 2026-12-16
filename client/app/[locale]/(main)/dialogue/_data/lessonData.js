@@ -18,6 +18,8 @@ import everydayPlansCourse from "./courses/everyday-plans";
 import greetingsAndIntroductionsCourse from "./courses/greetings-and-introductions";
 import greetingsAndIntroductionsA2Course from "./courses/greetings-and-introductions-a2";
 import coffeeShopA2Course from "./courses/coffee-shop-a2";
+import coffeeShopV6Course from "./courses/coffee-shop-v6";
+import coffeeShopA2V4Course from "./courses/coffee-shop-a2-v4";
 
 export const lessonData = {
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
@@ -38,4 +40,9 @@ export const lessonData = {
    [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
    [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
     [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
+   // Test lessons for the A1 v6 / A2 v4 rules; hidden from production builds.
+   ...(process.env.NODE_ENV !== "production" ? {
+      [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
+      [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
+   } : {}),
 };

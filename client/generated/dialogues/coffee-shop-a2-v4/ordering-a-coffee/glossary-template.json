@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-a2-v4",
+  "dialogueId": "ordering-a-coffee",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sleep": {
+      "word": "sleep",
+      "meaning": "",
+      "pos": []
+    },
+    "word-well": {
+      "word": "well",
+      "meaning": "",
+      "pos": []
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "",
+      "pos": []
+    },
+    "word-night": {
+      "word": "night",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "",
+      "pos": []
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-gets": {
+      "word": "gets",
+      "meaning": "",
+      "pos": []
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-large": {
+      "word": "large",
+      "meaning": "",
+      "pos": []
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "",
+      "pos": []
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "",
+      "pos": []
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "",
+      "pos": []
+    },
+    "word-extra": {
+      "word": "extra",
+      "meaning": "",
+      "pos": []
+    },
+    "word-shot": {
+      "word": "shot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    },
+    "word-iced": {
+      "word": "iced",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-popular": {
+      "word": "popular",
+      "meaning": "",
+      "pos": []
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-something": {
+      "word": "something",
+      "meaning": "",
+      "pos": []
+    },
+    "word-different": {
+      "word": "different",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tea": {
+      "word": "tea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sweeter": {
+      "word": "sweeter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lemonade": {
+      "word": "lemonade",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-add": {
+      "word": "add",
+      "meaning": "",
+      "pos": []
+    },
+    "word-honey": {
+      "word": "honey",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "",
+      "pos": []
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "",
+      "pos": []
+    },
+    "word-refreshing": {
+      "word": "refreshing",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-choice": {
+      "word": "choice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-eleven": {
+      "word": "eleven",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-receipt": {
+      "word": "receipt",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let": {
+      "word": "let",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-paid": {
+      "word": "paid",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-their": {
+      "word": "their",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cookies": {
+      "word": "cookies",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "",
+      "pos": []
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "",
+      "pos": []
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tomorrow": {
+      "word": "tomorrow",
+      "meaning": "",
+      "pos": []
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I didn't sleep well last night, so I really need coffee.",
+      "translation": "Tối qua mình ngủ không ngon, nên giờ mình rất cần cà phê.",
+      "tokens": [
+        "I",
+        "didn't",
+        "sleep",
+        "well",
+        "last",
+        "night",
+        "so",
+        "I",
+        "really",
+        "need",
+        "coffee"
+      ],
+      "words": [
+        "word-i",
+        "word-didn't",
+        "word-sleep",
+        "word-well",
+        "word-last",
+        "word-night",
+        "word-so",
+        "word-i",
+        "word-really",
+        "word-need",
+        "word-coffee"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Me too. Let's order before it gets busy.",
+      "translation": "Mình cũng vậy. Gọi món trước khi quán đông nhé.",
+      "tokens": [
+        "Me",
+        "too",
+        "Let's",
+        "order",
+        "before",
+        "it",
+        "gets",
+        "busy"
+      ],
+      "words": [
+        "word-me",
+        "word-too",
+        "word-let's",
+        "word-order",
+        "word-before",
+        "word-it",
+        "word-gets",
+        "word-busy"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Alex",
+      "text": "Good morning! What would you like to drink today?",
+      "translation": "Chào buổi sáng ạ! Hôm nay anh chị muốn uống gì ạ?",
+      "tokens": [
+        "Good",
+        "morning",
+        "What",
+        "would",
+        "you",
+        "like",
+        "to",
+        "drink",
+        "today"
+      ],
+      "words": [
+        "word-good",
+        "word-morning",
+        "word-what",
+        "word-would",
+        "word-you",
+        "word-like",
+        "word-to",
+        "word-drink",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "I'll have a large latte with an extra shot, please.",
+      "translation": "Cho mình một ly latte lớn, thêm một shot cà phê nhé.",
+      "tokens": [
+        "I'll",
+        "have",
+        "a",
+        "large",
+        "latte",
+        "with",
+        "an",
+        "extra",
+        "shot",
+        "please"
+      ],
+      "words": [
+        "word-i'll",
+        "word-have",
+        "word-a",
+        "word-large",
+        "word-latte",
+        "word-with",
+        "word-an",
+        "word-extra",
+        "word-shot",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Alex",
+      "text": "Sure. And for you? Our iced coffee is very popular.",
+      "translation": "Dạ vâng. Còn chị thì sao ạ? Cà phê đá của quán được nhiều người thích lắm.",
+      "tokens": [
+        "Sure",
+        "And",
+        "for",
+        "you",
+        "Our",
+        "iced",
+        "coffee",
+        "is",
+        "very",
+        "popular"
+      ],
+      "words": [
+        "word-sure",
+        "word-and",
+        "word-for",
+        "word-you",
+        "word-our",
+        "word-iced",
+        "word-coffee",
+        "word-is",
+        "word-very",
+        "word-popular"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I usually get iced coffee, but I want something different today.",
+      "translation": "Mình hay uống cà phê đá, nhưng hôm nay mình muốn thử món khác.",
+      "tokens": [
+        "I",
+        "usually",
+        "get",
+        "iced",
+        "coffee",
+        "but",
+        "I",
+        "want",
+        "something",
+        "different",
+        "today"
+      ],
+      "words": [
+        "word-i",
+        "word-usually",
+        "word-get",
+        "word-iced",
+        "word-coffee",
+        "word-but",
+        "word-i",
+        "word-want",
+        "word-something",
+        "word-different",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Is your iced tea sweeter than the lemonade?",
+      "translation": "Trà đá của quán có ngọt hơn nước chanh không?",
+      "tokens": [
+        "Is",
+        "your",
+        "iced",
+        "tea",
+        "sweeter",
+        "than",
+        "the",
+        "lemonade"
+      ],
+      "words": [
+        "word-is",
+        "word-your",
+        "word-iced",
+        "word-tea",
+        "word-sweeter",
+        "word-than",
+        "word-the",
+        "word-lemonade"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "No, the lemonade is sweeter because we add honey to it.",
+      "translation": "Dạ không, nước chanh ngọt hơn vì quán cho thêm mật ong ạ.",
+      "tokens": [
+        "No",
+        "the",
+        "lemonade",
+        "is",
+        "sweeter",
+        "because",
+        "we",
+        "add",
+        "honey",
+        "to",
+        "it"
+      ],
+      "words": [
+        "word-no",
+        "word-the",
+        "word-lemonade",
+        "word-is",
+        "word-sweeter",
+        "word-because",
+        "word-we",
+        "word-add",
+        "word-honey",
+        "word-to",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Then I'll try the iced tea. It sounds more refreshing.",
+      "translation": "Vậy mình thử trà đá. Nghe có vẻ mát hơn.",
+      "tokens": [
+        "Then",
+        "I'll",
+        "try",
+        "the",
+        "iced",
+        "tea",
+        "It",
+        "sounds",
+        "more",
+        "refreshing"
+      ],
+      "words": [
+        "word-then",
+        "word-i'll",
+        "word-try",
+        "word-the",
+        "word-iced",
+        "word-tea",
+        "word-it",
+        "word-sounds",
+        "word-more",
+        "word-refreshing"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "Great choice. That's eleven dollars. Do you want a receipt?",
+      "translation": "Chị chọn hay quá. Của anh chị hết mười một đô. Anh chị có lấy hóa đơn không ạ?",
+      "tokens": [
+        "Great",
+        "choice",
+        "That's",
+        "eleven",
+        "dollars",
+        "Do",
+        "you",
+        "want",
+        "a",
+        "receipt"
+      ],
+      "words": [
+        "word-great",
+        "word-choice",
+        "word-that's",
+        "word-eleven",
+        "word-dollars",
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-a",
+        "word-receipt"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "No, thanks. Let me pay, because you paid last time.",
+      "translation": "Không cần đâu, cảm ơn. Để mình trả nhé, vì lần trước cậu trả rồi.",
+      "tokens": [
+        "No",
+        "thanks",
+        "Let",
+        "me",
+        "pay",
+        "because",
+        "you",
+        "paid",
+        "last",
+        "time"
+      ],
+      "words": [
+        "word-no",
+        "word-thanks",
+        "word-let",
+        "word-me",
+        "word-pay",
+        "word-because",
+        "word-you",
+        "word-paid",
+        "word-last",
+        "word-time"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thanks! You should try their cookies next time.",
+      "translation": "Cảm ơn cậu! Lần sau cậu nên thử bánh quy ở đây.",
+      "tokens": [
+        "Thanks",
+        "You",
+        "should",
+        "try",
+        "their",
+        "cookies",
+        "next",
+        "time"
+      ],
+      "words": [
+        "word-thanks",
+        "word-you",
+        "word-should",
+        "word-try",
+        "word-their",
+        "word-cookies",
+        "word-next",
+        "word-time"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Good idea. We can come back here after work tomorrow.",
+      "translation": "Ý hay đó. Mai tan làm tụi mình quay lại đây nhé.",
+      "tokens": [
+        "Good",
+        "idea",
+        "We",
+        "can",
+        "come",
+        "back",
+        "here",
+        "after",
+        "work",
+        "tomorrow"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-we",
+        "word-can",
+        "word-come",
+        "word-back",
+        "word-here",
+        "word-after",
+        "word-work",
+        "word-tomorrow"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Perfect. See you here at five, then.",
+      "translation": "Tuyệt. Vậy năm giờ gặp cậu ở đây nhé.",
+      "tokens": [
+        "Perfect",
+        "See",
+        "you",
+        "here",
+        "at",
+        "five",
+        "then"
+      ],
+      "words": [
+        "word-perfect",
+        "word-see",
+        "word-you",
+        "word-here",
+        "word-at",
+        "word-five",
+        "word-then"
+      ],
+      "phrases": []
+    }
+  }
+}
