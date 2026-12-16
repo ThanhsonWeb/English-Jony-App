@@ -2,14 +2,13 @@
 	animation: toast-in 220ms ease-out both;
 }
 
+/* Fade only: a transform here would override the centring transform on phones. */
 @keyframes toast-in {
 	from {
 		opacity: 0;
-		transform: translateY(-12px);
 	}
 	to {
 		opacity: 1;
-		transform: translateY(0);
 	}
 }
 

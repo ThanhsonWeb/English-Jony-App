@@ -332,7 +332,7 @@ export default function DialogueUsefulWords({
 				)}
 
 				{toastOpen && savedCount !== null && (
-					<div role="status" aria-live="polite" data-testid="dialogue-saved-toast" className={`${styles.toast} fixed left-1/2 top-24 z-50 flex w-[min(22rem,calc(100vw-2rem))] -translate-x-1/2 items-center gap-3 rounded-2xl border border-success/30 bg-surface py-3 pl-3 pr-2 text-main shadow-2xl sm:left-auto sm:right-6 sm:translate-x-0`}>
+					<div role="status" aria-live="polite" data-testid="dialogue-saved-toast" className={`${styles.toast} fixed left-1/2 top-24 max-sm:bottom-28 max-sm:top-auto z-50 flex w-[min(22rem,calc(100vw-2rem))] -translate-x-1/2 items-center gap-3 rounded-2xl border border-success/30 bg-surface py-3 pl-3 pr-2 text-main shadow-2xl sm:left-auto sm:right-6 sm:translate-x-0`}>
 						<span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-success-soft text-success">
 							<Check size={20} />
 						</span>
