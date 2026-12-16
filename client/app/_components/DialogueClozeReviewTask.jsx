@@ -305,7 +305,9 @@ function DialogueClozeReviewTask({
 												partIndex,
 											);
 											// The dashes are spaced out, so size the box from the font size (em) instead of letter widths.
-											const width = `calc(${Math.max(part.blank.trim().length, 3)} * 0.78em + 1.5rem)`;
+											const width = tapToFill
+												? `calc(${Math.max(part.blank.trim().length, 3)} * 0.6em + 2rem)`
+												: `calc(${Math.max(part.blank.trim().length, 3)} * 0.78em + 1.5rem)`;
 
 												const filled = isBlankFilled(answers[blankIndex], blankIndex);
 												const remaining = Math.max(part.blank.trim().length - String(answers[blankIndex] ?? "").length, 0);
@@ -341,10 +343,10 @@ function DialogueClozeReviewTask({
 																		: `${filled ? "border-teal-400/70" : "border-slate-500"} bg-slate-950/40 focus:border-teal-400`
 															}`}
 														/>
-														{/* What was typed, then one dash for every letter still missing. */}
+														{/* What was typed; only the typing mode (A2 on desktop) also shows a dash for every letter still missing. */}
 														<span aria-hidden="true" className={`pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border border-transparent px-3 text-lg font-semibold tracking-wide ${textColor}`}>
 															{answers[blankIndex]}
-															<span className="tracking-[0.2em] text-slate-500/60">{"_".repeat(remaining)}</span>
+															{!tapToFill && <span className="tracking-[0.2em] text-slate-500/60">{"_".repeat(remaining)}</span>}
 														</span>
 													</span>
 												);
