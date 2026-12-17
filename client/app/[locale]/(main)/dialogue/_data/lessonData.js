@@ -24,6 +24,8 @@ import tenV6Course from "./courses/ten-minutes-a-day-v6";
 import tenA2V4Course from "./courses/ten-minutes-a-day-a2-v4";
 import lieV6Course from "./courses/a-little-lie-v6";
 import lieA2V4Course from "./courses/a-little-lie-a2-v4";
+import surpriseV6Course from "./courses/a-small-surprise-v6";
+import surpriseA2V4Course from "./courses/a-small-surprise-a2-v4";
 import parkV6Course from "./courses/walk-in-the-park-v6";
 import parkA2V4Course from "./courses/walk-in-the-park-a2-v4";
 import directionsV6Course from "./courses/asking-for-directions-v6";
@@ -48,7 +50,7 @@ export const lessonData = {
    [parkV6Course.id]: withDialogueLocalization(parkV6Course),
    [tenV6Course.id]: withDialogueLocalization(tenV6Course),
    [gratefulV6Course.id]: withDialogueLocalization(gratefulV6Course),
-   [aSmallSurpriseCourse.id]: withDialogueLocalization(aSmallSurpriseCourse),
+   [surpriseV6Course.id]: withDialogueLocalization(surpriseV6Course),
    [narutoSeason1Course.id]: withDialogueLocalization(narutoSeason1Course),
    [lieV6Course.id]: withDialogueLocalization(lieV6Course),
    [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
@@ -63,6 +65,7 @@ export const lessonData = {
    [gratefulA2V4Course.id]: withDialogueLocalization(gratefulA2V4Course),
    [tenA2V4Course.id]: withDialogueLocalization(tenA2V4Course),
    [lieA2V4Course.id]: withDialogueLocalization(lieA2V4Course),
+   [surpriseA2V4Course.id]: withDialogueLocalization(surpriseA2V4Course),
    // Replaced by the v6/v4 courses above. Kept so old links and saved progress still open.
    [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
    [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
@@ -75,7 +78,8 @@ export const lessonData = {
    [gratefulCourse.id]: withDialogueLocalization(gratefulCourse),
    [tenMinutesADayCourse.id]: withDialogueLocalization(tenMinutesADayCourse),
    [aLittleLieCourse.id]: withDialogueLocalization(aLittleLieCourse),
+   [aSmallSurpriseCourse.id]: withDialogueLocalization(aSmallSurpriseCourse),
 };
 
 // Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
-export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id, restaurantCourse.id, askingForDirectionsCourse.id, walkInTheParkCourse.id, gratefulCourse.id, tenMinutesADayCourse.id, aLittleLieCourse.id];
+export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id, restaurantCourse.id, askingForDirectionsCourse.id, walkInTheParkCourse.id, gratefulCourse.id, tenMinutesADayCourse.id, aLittleLieCourse.id, aSmallSurpriseCourse.id];
