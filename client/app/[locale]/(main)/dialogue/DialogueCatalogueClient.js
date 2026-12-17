@@ -19,7 +19,7 @@ import {
 	FolderOpen,
 	Utensils,
 } from "lucide-react";
-import { lessonData } from "./_data/lessonData";
+import { lessonData, legacyCourseIds } from "./_data/lessonData";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 import { matchesCourseCategory } from "@/app/_lib/dialogue/catalogueCategories.mjs";
 import { useLocale, useTranslations } from "next-intl";
@@ -57,6 +57,7 @@ const combinedCourses = {
 	"coffee-shop": "coffee-shop-a2",
 	// Development-only test pair for the A1 v6 / A2 v4 rules.
 	"coffee-shop-v6": "coffee-shop-a2-v4",
+	// Live pair built on the A1 v6 / A2 v4 rules.
 	"grocery-store-v6": "grocery-store-a2-v4",
 };
 
@@ -143,7 +144,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		levelOptions.map((option) => [option.value, option.label]),
 	);
 	const getLocalizedCourseValue = (course, field) => getLocalizedDialogueValue(course, field, locale);
-	const allCourses = useMemo(() => Object.values(lessonData), []);
+	const allCourses = useMemo(() => Object.values(lessonData).filter((course) => !legacyCourseIds.includes(course.id)), []);
 	const courses = useMemo(() => {
 		const courseIds = new Set(allCourses.map((course) => course.id));
 		const availablePairs = Object.entries(combinedCourses).filter(([a1, a2]) => courseIds.has(a1) && courseIds.has(a2));

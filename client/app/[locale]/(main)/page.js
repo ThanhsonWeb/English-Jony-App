@@ -4,7 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight, BookOpen, Bookmark, CalendarCheck, Check, Headphones, Play, Volume2 } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
-import { lessonData } from "./dialogue/_data/lessonData";
+import { lessonData, legacyCourseIds } from "./dialogue/_data/lessonData";
 import HeroDemo from "./HeroDemo";
 import styles from "./home.module.css";
 
@@ -24,7 +24,7 @@ function Waveform() {
 
 export default async function Home() {
 	const [t, notebook, locale] = await Promise.all([getTranslations("Home"), getTranslations("Notebook"), getLocale()]);
-	const courses = Object.values(lessonData).slice(0, 5);
+	const courses = Object.values(lessonData).filter((course) => !legacyCourseIds.includes(course.id)).slice(0, 5);
 	return (
 		<main className={styles.home}>
 			<div className={styles.container}>

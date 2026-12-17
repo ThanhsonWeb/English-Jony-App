@@ -29,7 +29,7 @@ export const lessonData = {
    // [weekendCampingCourse.id]: withDialogueLocalization(weekendCampingCourse),
    [askingForDirectionsCourse.id]: withDialogueLocalization(askingForDirectionsCourse),
    [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
-   [groceryStoreCourse.id]: withDialogueLocalization(groceryStoreCourse),
+   [groceryStoreV6Course.id]: withDialogueLocalization(groceryStoreV6Course),
    [restaurantCourse.id]: withDialogueLocalization(restaurantCourse),
    [walkInTheParkCourse.id]: withDialogueLocalization(walkInTheParkCourse),
    [tenMinutesADayCourse.id]: withDialogueLocalization(tenMinutesADayCourse),
@@ -42,11 +42,15 @@ export const lessonData = {
    [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
    [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
     [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
+   [groceryStoreA2V4Course.id]: withDialogueLocalization(groceryStoreA2V4Course),
+   // Replaced by the v6/v4 grocery courses above. Kept so old links and saved progress still open.
+   [groceryStoreCourse.id]: withDialogueLocalization(groceryStoreCourse),
    // Test lessons for the A1 v6 / A2 v4 rules; hidden from production builds.
    ...(process.env.NODE_ENV !== "production" ? {
       [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
       [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
-      [groceryStoreV6Course.id]: withDialogueLocalization(groceryStoreV6Course),
-      [groceryStoreA2V4Course.id]: withDialogueLocalization(groceryStoreA2V4Course),
    } : {}),
 };
+
+// Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
+export const legacyCourseIds = [groceryStoreCourse.id];
