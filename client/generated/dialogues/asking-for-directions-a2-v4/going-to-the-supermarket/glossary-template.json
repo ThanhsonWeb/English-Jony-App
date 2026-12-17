@@ -1,0 +1,973 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-a2-v4",
+  "dialogueId": "going-to-the-supermarket",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-helped": {
+      "word": "helped",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bus": {
+      "word": "bus",
+      "meaning": "",
+      "pos": []
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yesterday": {
+      "word": "yesterday",
+      "meaning": "",
+      "pos": []
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-remember": {
+      "word": "remember",
+      "meaning": "",
+      "pos": []
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "",
+      "pos": []
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "",
+      "pos": []
+    },
+    "word-supermarket": {
+      "word": "supermarket",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-open": {
+      "word": "open",
+      "meaning": "",
+      "pos": []
+    },
+    "word-until": {
+      "word": "until",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "",
+      "pos": []
+    },
+    "word-night": {
+      "word": "night",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-finished": {
+      "word": "finished",
+      "meaning": "",
+      "pos": []
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "",
+      "pos": []
+    },
+    "word-late": {
+      "word": "late",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-shop": {
+      "word": "shop",
+      "meaning": "",
+      "pos": []
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "",
+      "pos": []
+    },
+    "word-closed": {
+      "word": "closed",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-along": {
+      "word": "along",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-street": {
+      "word": "street",
+      "meaning": "",
+      "pos": []
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "",
+      "pos": []
+    },
+    "word-past": {
+      "word": "past",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bank": {
+      "word": "bank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-left": {
+      "word": "left",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-farther": {
+      "word": "farther",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-station": {
+      "word": "station",
+      "meaning": "",
+      "pos": []
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-closer": {
+      "word": "closer",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "",
+      "pos": []
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "",
+      "pos": []
+    },
+    "word-traffic": {
+      "word": "traffic",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lights": {
+      "word": "lights",
+      "meaning": "",
+      "pos": []
+    },
+    "word-second": {
+      "word": "second",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ones": {
+      "word": "ones",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bakery": {
+      "word": "bakery",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lost": {
+      "word": "lost",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-green": {
+      "word": "green",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sign": {
+      "word": "sign",
+      "meaning": "",
+      "pos": []
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cart": {
+      "word": "cart",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-helpful": {
+      "word": "helpful",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sell": {
+      "word": "sell",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hot": {
+      "word": "hot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cheaper": {
+      "word": "cheaper",
+      "meaning": "",
+      "pos": []
+    },
+    "word-eating": {
+      "word": "eating",
+      "meaning": "",
+      "pos": []
+    },
+    "word-restaurant": {
+      "word": "restaurant",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Hi again! You helped me at the bus stop yesterday.",
+      "translation": "Chào bạn lần nữa! Hôm qua bạn giúp mình ở trạm xe đó.",
+      "tokens": [
+        "Hi",
+        "again",
+        "You",
+        "helped",
+        "me",
+        "at",
+        "the",
+        "bus",
+        "stop",
+        "yesterday"
+      ],
+      "words": [
+        "word-hi",
+        "word-again",
+        "word-you",
+        "word-helped",
+        "word-me",
+        "word-at",
+        "word-the",
+        "word-bus",
+        "word-stop",
+        "word-yesterday"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Oh, hi! I remember you. Did you find your class in time?",
+      "translation": "À, chào! Mình nhớ rồi. Bạn đến lớp kịp giờ không?",
+      "tokens": [
+        "Oh",
+        "hi",
+        "I",
+        "remember",
+        "you",
+        "Did",
+        "you",
+        "find",
+        "your",
+        "class",
+        "in",
+        "time"
+      ],
+      "words": [
+        "word-oh",
+        "word-hi",
+        "word-i",
+        "word-remember",
+        "word-you",
+        "word-did",
+        "word-you",
+        "word-find",
+        "word-your",
+        "word-class",
+        "word-in",
+        "word-time"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Yes, I did, but now I need to buy food for dinner.",
+      "translation": "Kịp, nhưng giờ mình cần mua đồ ăn tối.",
+      "tokens": [
+        "Yes",
+        "I",
+        "did",
+        "but",
+        "now",
+        "I",
+        "need",
+        "to",
+        "buy",
+        "food",
+        "for",
+        "dinner"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-did",
+        "word-but",
+        "word-now",
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-buy",
+        "word-food",
+        "word-for",
+        "word-dinner"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "There's a big supermarket that is open until ten every night.",
+      "translation": "Có một siêu thị lớn mở đến mười giờ mỗi tối.",
+      "tokens": [
+        "There's",
+        "a",
+        "big",
+        "supermarket",
+        "that",
+        "is",
+        "open",
+        "until",
+        "ten",
+        "every",
+        "night"
+      ],
+      "words": [
+        "word-there's",
+        "word-a",
+        "word-big",
+        "word-supermarket",
+        "word-that",
+        "word-is",
+        "word-open",
+        "word-until",
+        "word-ten",
+        "word-every",
+        "word-night"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Great, because I finished work late and the small shop was closed.",
+      "translation": "Hay quá, vì mình tan làm muộn mà tiệm nhỏ đóng cửa rồi.",
+      "tokens": [
+        "Great",
+        "because",
+        "I",
+        "finished",
+        "work",
+        "late",
+        "and",
+        "the",
+        "small",
+        "shop",
+        "was",
+        "closed"
+      ],
+      "words": [
+        "word-great",
+        "word-because",
+        "word-i",
+        "word-finished",
+        "word-work",
+        "word-late",
+        "word-and",
+        "word-the",
+        "word-small",
+        "word-shop",
+        "word-was",
+        "word-closed"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Walk along this street and go past the bank on your left.",
+      "translation": "Đi dọc đường này, qua ngân hàng ở bên trái.",
+      "tokens": [
+        "Walk",
+        "along",
+        "this",
+        "street",
+        "and",
+        "go",
+        "past",
+        "the",
+        "bank",
+        "on",
+        "your",
+        "left"
+      ],
+      "words": [
+        "word-walk",
+        "word-along",
+        "word-this",
+        "word-street",
+        "word-and",
+        "word-go",
+        "word-past",
+        "word-the",
+        "word-bank",
+        "word-on",
+        "word-your",
+        "word-left"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Is it farther than the station, or can I walk there?",
+      "translation": "Nó xa hơn nhà ga không, hay mình đi bộ được?",
+      "tokens": [
+        "Is",
+        "it",
+        "farther",
+        "than",
+        "the",
+        "station",
+        "or",
+        "can",
+        "I",
+        "walk",
+        "there"
+      ],
+      "words": [
+        "word-is",
+        "word-it",
+        "word-farther",
+        "word-than",
+        "word-the",
+        "word-station",
+        "word-or",
+        "word-can",
+        "word-i",
+        "word-walk",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "It's closer than the station, so you can walk in ten minutes.",
+      "translation": "Gần hơn nhà ga, nên đi bộ mười phút là tới.",
+      "tokens": [
+        "It's",
+        "closer",
+        "than",
+        "the",
+        "station",
+        "so",
+        "you",
+        "can",
+        "walk",
+        "in",
+        "ten",
+        "minutes"
+      ],
+      "words": [
+        "word-it's",
+        "word-closer",
+        "word-than",
+        "word-the",
+        "word-station",
+        "word-so",
+        "word-you",
+        "word-can",
+        "word-walk",
+        "word-in",
+        "word-ten",
+        "word-minutes"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Should I turn at the first traffic lights or the second ones?",
+      "translation": "Mình nên rẽ ở đèn giao thông thứ nhất hay thứ hai?",
+      "tokens": [
+        "Should",
+        "I",
+        "turn",
+        "at",
+        "the",
+        "first",
+        "traffic",
+        "lights",
+        "or",
+        "the",
+        "second",
+        "ones"
+      ],
+      "words": [
+        "word-should",
+        "word-i",
+        "word-turn",
+        "word-at",
+        "word-the",
+        "word-first",
+        "word-traffic",
+        "word-lights",
+        "word-or",
+        "word-the",
+        "word-second",
+        "word-ones"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "You should turn right at the second lights, next to the bakery.",
+      "translation": "Bạn nên rẽ phải ở đèn thứ hai, cạnh tiệm bánh.",
+      "tokens": [
+        "You",
+        "should",
+        "turn",
+        "right",
+        "at",
+        "the",
+        "second",
+        "lights",
+        "next",
+        "to",
+        "the",
+        "bakery"
+      ],
+      "words": [
+        "word-you",
+        "word-should",
+        "word-turn",
+        "word-right",
+        "word-at",
+        "word-the",
+        "word-second",
+        "word-lights",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-bakery"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Second lights, then right. I think I'll remember that.",
+      "translation": "Đèn thứ hai rồi rẽ phải. Chắc mình nhớ được.",
+      "tokens": [
+        "Second",
+        "lights",
+        "then",
+        "right",
+        "I",
+        "think",
+        "I'll",
+        "remember",
+        "that"
+      ],
+      "words": [
+        "word-second",
+        "word-lights",
+        "word-then",
+        "word-right",
+        "word-i",
+        "word-think",
+        "word-i'll",
+        "word-remember",
+        "word-that"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "If you get lost, look for the green sign with a cart.",
+      "translation": "Nếu lạc, bạn tìm tấm biển xanh có hình xe đẩy.",
+      "tokens": [
+        "If",
+        "you",
+        "get",
+        "lost",
+        "look",
+        "for",
+        "the",
+        "green",
+        "sign",
+        "with",
+        "a",
+        "cart"
+      ],
+      "words": [
+        "word-if",
+        "word-you",
+        "word-get",
+        "word-lost",
+        "word-look",
+        "word-for",
+        "word-the",
+        "word-green",
+        "word-sign",
+        "word-with",
+        "word-a",
+        "word-cart"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "That's helpful. Do they sell hot food there, too?",
+      "translation": "Hữu ích ghê. Ở đó có bán đồ ăn nóng không?",
+      "tokens": [
+        "That's",
+        "helpful",
+        "Do",
+        "they",
+        "sell",
+        "hot",
+        "food",
+        "there",
+        "too"
+      ],
+      "words": [
+        "word-that's",
+        "word-helpful",
+        "word-do",
+        "word-they",
+        "word-sell",
+        "word-hot",
+        "word-food",
+        "word-there",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Yes, they do, and it's cheaper than eating at a restaurant.",
+      "translation": "Có, mà còn rẻ hơn ăn ở nhà hàng.",
+      "tokens": [
+        "Yes",
+        "they",
+        "do",
+        "and",
+        "it's",
+        "cheaper",
+        "than",
+        "eating",
+        "at",
+        "a",
+        "restaurant"
+      ],
+      "words": [
+        "word-yes",
+        "word-they",
+        "word-do",
+        "word-and",
+        "word-it's",
+        "word-cheaper",
+        "word-than",
+        "word-eating",
+        "word-at",
+        "word-a",
+        "word-restaurant"
+      ],
+      "phrases": []
+    }
+  }
+}

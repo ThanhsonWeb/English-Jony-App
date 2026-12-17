@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-a2-v4",
+  "dialogueId": "finding-a-cafe",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, đang làm quen đường sá trong thành phố."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, rành đường và chỉ đường cho Ben."
+    }
+  },
+  "entries": {
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-walked": {
+      "word": "walked",
+      "meaning": "đã đi bộ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "được",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "vẫn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-guide": {
+      "word": "guide",
+      "meaning": "chỉ đường cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-around": {
+      "word": "around",
+      "meaning": "xung quanh",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-standing": {
+      "word": "standing",
+      "meaning": "đứng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-outside": {
+      "word": "outside",
+      "meaning": "ở ngoài",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bookshop": {
+      "word": "bookshop",
+      "meaning": "hiệu sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "ở đó có",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-bank": {
+      "word": "bank",
+      "meaning": "ngân hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-across": {
+      "word": "across",
+      "meaning": "bên kia",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-street": {
+      "word": "street",
+      "meaning": "đường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-walked-2": {
+      "word": "walked",
+      "meaning": "đã đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-far": {
+      "word": "far",
+      "meaning": "xa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-passed": {
+      "word": "passed",
+      "meaning": "đã đi qua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-second": {
+      "word": "second",
+      "meaning": "thứ hai",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-corner": {
+      "word": "corner",
+      "meaning": "góc đường",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-too-far": {
+      "word": "too far",
+      "meaning": "quá xa",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "có nên",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "hay",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-quicker": {
+      "word": "quicker",
+      "meaning": "nhanh hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-way": {
+      "word": "way",
+      "meaning": "đường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-go-back": {
+      "word": "go back",
+      "meaning": "quay lại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-cross": {
+      "word": "cross",
+      "meaning": "băng qua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-other": {
+      "word": "other",
+      "meaning": "kia",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-side": {
+      "word": "side",
+      "meaning": "bên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-easier": {
+      "word": "easier",
+      "meaning": "dễ hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-follow": {
+      "word": "follow",
+      "meaning": "đi theo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "trời",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-darker": {
+      "word": "darker",
+      "meaning": "tối hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "so với",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-thought": {
+      "word": "thought",
+      "meaning": "đã nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-signs": {
+      "word": "signs",
+      "meaning": "biển hiệu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hard": {
+      "word": "hard",
+      "meaning": "khó",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-red": {
+      "word": "red",
+      "meaning": "đỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-roof": {
+      "word": "roof",
+      "meaning": "mái",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "có",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-warm": {
+      "word": "warm",
+      "meaning": "ấm",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-lights": {
+      "word": "lights",
+      "meaning": "đèn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-under": {
+      "word": "under",
+      "meaning": "bên dưới",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-is-3": {
+      "word": "is",
+      "meaning": "có phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "cái",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-beside": {
+      "word": "beside",
+      "meaning": "bên cạnh",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-bakery": {
+      "word": "bakery",
+      "meaning": "tiệm bánh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "đúng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-should-2": {
+      "word": "should",
+      "meaning": "nên",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "vào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-quickly": {
+      "word": "quickly",
+      "meaning": "nhanh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "trước khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của cậu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-gets": {
+      "word": "gets",
+      "meaning": "trở nên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-cold": {
+      "word": "cold",
+      "meaning": "nguội",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-ordered": {
+      "word": "ordered",
+      "meaning": "đã gọi món",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for-2": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-already": {
+      "word": "already",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "điều đó thật",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-kind": {
+      "word": "kind",
+      "meaning": "tốt bụng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "(của)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-that's-really-kind": {
+      "word": "that's really kind",
+      "meaning": "tốt quá",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-of-2": {
+      "word": "of",
+      "meaning": "(đương)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "nhiên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-always": {
+      "word": "always",
+      "meaning": "luôn luôn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-choose": {
+      "word": "choose",
+      "meaning": "chọn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-same": {
+      "word": "same",
+      "meaning": "giống",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-wave": {
+      "word": "wave",
+      "meaning": "vẫy tay",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-past": {
+      "word": "past",
+      "meaning": "ngang",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-walk-past": {
+      "word": "walk past",
+      "meaning": "đi ngang qua",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "cái bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-by": {
+      "word": "by",
+      "meaning": "cạnh",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-door": {
+      "word": "door",
+      "meaning": "cửa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-miss": {
+      "word": "miss",
+      "meaning": "lỡ",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Emma, I walked for ten minutes, but I still can't find it.",
+      "translation": "Emma, mình đi bộ mười phút rồi mà vẫn chưa thấy quán.",
+      "tokens": [
+        "Emma",
+        "I",
+        "walked",
+        "for",
+        "ten",
+        "minutes",
+        "but",
+        "I",
+        "still",
+        "can't",
+        "find",
+        "it"
+      ],
+      "words": [
+        "word-emma",
+        "word-i",
+        "word-walked",
+        "word-for",
+        "word-ten",
+        "word-minutes",
+        "word-but",
+        "word-i",
+        "word-still",
+        "word-can't",
+        "word-find",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Don't worry, I can guide you. What can you see around you?",
+      "translation": "Đừng lo, mình chỉ cho. Xung quanh cậu có gì?",
+      "tokens": [
+        "Don't",
+        "worry",
+        "I",
+        "can",
+        "guide",
+        "you",
+        "What",
+        "can",
+        "you",
+        "see",
+        "around",
+        "you"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-i",
+        "word-can",
+        "word-guide",
+        "word-you",
+        "word-what",
+        "word-can-2",
+        "word-you",
+        "word-see",
+        "word-around",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I'm standing outside a bookshop, and there's a bank across the street.",
+      "translation": "Mình đang đứng ngoài hiệu sách, bên kia đường có ngân hàng.",
+      "tokens": [
+        "I'm",
+        "standing",
+        "outside",
+        "a",
+        "bookshop",
+        "and",
+        "there's",
+        "a",
+        "bank",
+        "across",
+        "the",
+        "street"
+      ],
+      "words": [
+        "word-i'm",
+        "word-standing",
+        "word-outside",
+        "word-a",
+        "word-bookshop",
+        "word-and",
+        "word-there's",
+        "word-a",
+        "word-bank",
+        "word-across",
+        "word-the",
+        "word-street"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "You walked too far when you passed the second corner.",
+      "translation": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai.",
+      "tokens": [
+        "You",
+        "walked",
+        "too",
+        "far",
+        "when",
+        "you",
+        "passed",
+        "the",
+        "second",
+        "corner"
+      ],
+      "words": [
+        "word-you",
+        "word-walked-2",
+        "word-too",
+        "word-far",
+        "word-when",
+        "word-you",
+        "word-passed",
+        "word-the",
+        "word-second",
+        "word-corner"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "too far",
+          "entry": "phrase-too-far"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Should I go back, or is there a quicker way from here?",
+      "translation": "Mình nên quay lại, hay từ đây có đường nào nhanh hơn?",
+      "tokens": [
+        "Should",
+        "I",
+        "go",
+        "back",
+        "or",
+        "is",
+        "there",
+        "a",
+        "quicker",
+        "way",
+        "from",
+        "here"
+      ],
+      "words": [
+        "word-should",
+        "word-i",
+        "word-go",
+        "word-back",
+        "word-or",
+        "word-is",
+        "word-there",
+        "word-a",
+        "word-quicker",
+        "word-way",
+        "word-from",
+        "word-here"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "go back",
+          "entry": "phrase-go-back"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Cross the street, because the other side is easier to follow.",
+      "translation": "Cậu qua đường đi, vì bên kia dễ đi theo hơn.",
+      "tokens": [
+        "Cross",
+        "the",
+        "street",
+        "because",
+        "the",
+        "other",
+        "side",
+        "is",
+        "easier",
+        "to",
+        "follow"
+      ],
+      "words": [
+        "word-cross",
+        "word-the",
+        "word-street",
+        "word-because",
+        "word-the",
+        "word-other",
+        "word-side",
+        "word-is-2",
+        "word-easier",
+        "word-to",
+        "word-follow"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "It's darker than I thought, so the signs are hard to read.",
+      "translation": "Trời tối hơn mình tưởng, nên biển hiệu khó đọc.",
+      "tokens": [
+        "It's",
+        "darker",
+        "than",
+        "I",
+        "thought",
+        "so",
+        "the",
+        "signs",
+        "are",
+        "hard",
+        "to",
+        "read"
+      ],
+      "words": [
+        "word-it's",
+        "word-darker",
+        "word-than",
+        "word-i",
+        "word-thought",
+        "word-so",
+        "word-the",
+        "word-signs",
+        "word-are",
+        "word-hard",
+        "word-to",
+        "word-read"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "You will see a red roof with warm lights under it.",
+      "translation": "Cậu sẽ thấy mái hiên đỏ có đèn vàng bên dưới.",
+      "tokens": [
+        "You",
+        "will",
+        "see",
+        "a",
+        "red",
+        "roof",
+        "with",
+        "warm",
+        "lights",
+        "under",
+        "it"
+      ],
+      "words": [
+        "word-you",
+        "word-will",
+        "word-see",
+        "word-a",
+        "word-red",
+        "word-roof",
+        "word-with",
+        "word-warm",
+        "word-lights",
+        "word-under",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "I think I see it. Is it the one beside the bakery?",
+      "translation": "Hình như mình thấy rồi. Cái cạnh tiệm bánh đúng không?",
+      "tokens": [
+        "I",
+        "think",
+        "I",
+        "see",
+        "it",
+        "Is",
+        "it",
+        "the",
+        "one",
+        "beside",
+        "the",
+        "bakery"
+      ],
+      "words": [
+        "word-i",
+        "word-think",
+        "word-i",
+        "word-see",
+        "word-it",
+        "word-is-3",
+        "word-it",
+        "word-the",
+        "word-one",
+        "word-beside",
+        "word-the",
+        "word-bakery"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Yes, and you should come in quickly before your coffee gets cold.",
+      "translation": "Đúng, cậu vào nhanh đi kẻo cà phê nguội.",
+      "tokens": [
+        "Yes",
+        "and",
+        "you",
+        "should",
+        "come",
+        "in",
+        "quickly",
+        "before",
+        "your",
+        "coffee",
+        "gets",
+        "cold"
+      ],
+      "words": [
+        "word-yes",
+        "word-and",
+        "word-you",
+        "word-should-2",
+        "word-come",
+        "word-in",
+        "word-quickly",
+        "word-before",
+        "word-your",
+        "word-coffee",
+        "word-gets",
+        "word-cold"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "You ordered for me already? That's really kind of you.",
+      "translation": "Cậu gọi sẵn cho mình rồi à? Tốt quá.",
+      "tokens": [
+        "You",
+        "ordered",
+        "for",
+        "me",
+        "already",
+        "That's",
+        "really",
+        "kind",
+        "of",
+        "you"
+      ],
+      "words": [
+        "word-you",
+        "word-ordered",
+        "word-for-2",
+        "word-me",
+        "word-already",
+        "word-that's",
+        "word-really",
+        "word-kind",
+        "word-of",
+        "word-you"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "That's really kind",
+          "entry": "phrase-that's-really-kind"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Of course, because I know you always choose the same drink.",
+      "translation": "Tất nhiên, vì mình biết cậu lúc nào cũng uống món đó.",
+      "tokens": [
+        "Of",
+        "course",
+        "because",
+        "I",
+        "know",
+        "you",
+        "always",
+        "choose",
+        "the",
+        "same",
+        "drink"
+      ],
+      "words": [
+        "word-of-2",
+        "word-course",
+        "word-because",
+        "word-i",
+        "word-know",
+        "word-you",
+        "word-always",
+        "word-choose",
+        "word-the",
+        "word-same",
+        "word-drink"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Great. Can you wave when I walk past the window?",
+      "translation": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?",
+      "tokens": [
+        "Great",
+        "Can",
+        "you",
+        "wave",
+        "when",
+        "I",
+        "walk",
+        "past",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-great",
+        "word-can-2",
+        "word-you",
+        "word-wave",
+        "word-when",
+        "word-i",
+        "word-walk",
+        "word-past",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "walk past",
+          "entry": "phrase-walk-past"
+        }
+      ]
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Sure. I'm at the table by the door, so you can't miss me.",
+      "translation": "Được. Mình ngồi bàn cạnh cửa, cậu không thể không thấy.",
+      "tokens": [
+        "Sure",
+        "I'm",
+        "at",
+        "the",
+        "table",
+        "by",
+        "the",
+        "door",
+        "so",
+        "you",
+        "can't",
+        "miss",
+        "me"
+      ],
+      "words": [
+        "word-sure",
+        "word-i'm",
+        "word-at",
+        "word-the",
+        "word-table",
+        "word-by",
+        "word-the",
+        "word-door",
+        "word-so",
+        "word-you",
+        "word-can't",
+        "word-miss",
+        "word-me"
+      ],
+      "phrases": []
+    }
+  }
+}

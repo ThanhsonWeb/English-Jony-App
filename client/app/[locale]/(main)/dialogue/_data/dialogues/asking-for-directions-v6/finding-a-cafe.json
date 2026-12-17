@@ -1,0 +1,1186 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-v6",
+		"dialogueId": "finding-a-cafe",
+		"title": "Tìm quán cà phê",
+		"level": "a1",
+		"situation": "Buổi tối, Ben gọi cho Emma vì không tìm thấy quán cà phê. Emma đang ở trong quán và chỉ đường qua điện thoại.",
+		"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-a-cafe.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Tìm quán cà phê",
+				"en": "Finding a Café"
+			},
+			"description": {
+				"vi": "Buổi tối, Ben gọi cho Emma vì không tìm thấy quán cà phê. Emma đang ở trong quán và chỉ đường qua điện thoại.",
+				"en": "In the evening, Ben phones Emma because he cannot find the café. Emma is inside and guides him."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Hi, Emma! I can't find the café.",
+			"translation": "Chào Emma! Mình không tìm thấy quán.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Hi, Ben! I'm inside. Where are you?",
+			"translation": "Chào Ben! Mình ở trong rồi. Cậu đang ở đâu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I'm outside a big bookshop now.",
+			"translation": "Giờ mình đang ở ngoài một hiệu sách lớn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "Can you see the old bank?",
+			"translation": "Cậu thấy cái ngân hàng cũ không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Yes, it's across the street from me.",
+			"translation": "Thấy, nó ở bên kia đường.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Cross the street and walk straight ahead.",
+			"translation": "Cậu qua đường rồi đi thẳng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Is the café next to a bakery?",
+			"translation": "Quán ở cạnh tiệm bánh phải không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "Yes, and it has small tables outside.",
+			"translation": "Đúng, và bên ngoài có mấy bàn nhỏ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Oh, I can see the lights now!",
+			"translation": "À, giờ mình thấy đèn rồi!",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Great. I'm waiting near the front door.",
+			"translation": "Tuyệt. Mình đang đợi gần cửa chính.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Thanks for your help. See you soon!",
+			"translation": "Cảm ơn cậu giúp. Gặp ngay nha!",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "No problem. I'm ordering your coffee now.",
+			"translation": "Không có gì. Mình đang gọi cà phê cho cậu đây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "bookshop",
+			"pronunciation": "/ˈbʊkʃɑːp/",
+			"meaning": "hiệu sách",
+			"example": "I'm outside a big bookshop now.",
+			"exampleVietnamese": "Giờ mình đang ở ngoài một hiệu sách lớn."
+		},
+		{
+			"word": "bank",
+			"pronunciation": "/bæŋk/",
+			"meaning": "ngân hàng",
+			"example": "Can you see the old bank?",
+			"exampleVietnamese": "Cậu thấy cái ngân hàng cũ không?"
+		},
+		{
+			"word": "across",
+			"pronunciation": "/əˈkrɔːs/",
+			"meaning": "bên kia",
+			"example": "Yes, it's across the street from me.",
+			"exampleVietnamese": "Thấy, nó ở bên kia đường."
+		},
+		{
+			"word": "straight ahead",
+			"pronunciation": "/streɪt əˈhed/",
+			"meaning": "đi thẳng",
+			"example": "Cross the street and walk straight ahead.",
+			"exampleVietnamese": "Cậu qua đường rồi đi thẳng."
+		},
+		{
+			"word": "next to",
+			"pronunciation": "/nekst tuː/",
+			"meaning": "bên cạnh",
+			"example": "Is the café next to a bakery?",
+			"exampleVietnamese": "Quán ở cạnh tiệm bánh phải không?"
+		},
+		{
+			"word": "bakery",
+			"pronunciation": "/ˈbeɪkəri/",
+			"meaning": "tiệm bánh",
+			"example": "Is the café next to a bakery?",
+			"exampleVietnamese": "Quán ở cạnh tiệm bánh phải không?"
+		},
+		{
+			"word": "front door",
+			"pronunciation": "/frʌnt dɔːr/",
+			"meaning": "cửa chính",
+			"example": "Great. I'm waiting near the front door.",
+			"exampleVietnamese": "Tuyệt. Mình đang đợi gần cửa chính."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“find” = tìm thấy.",
+						"“café” = quán cà phê."
+					],
+					"en": [
+						"“find” means see where it is.",
+						"“café” serves coffee."
+					]
+				}
+			},
+			"parts": [
+				"Hi, Emma! I can't ",
+				" the ",
+				"."
+			],
+			"answers": [
+				"find",
+				"café"
+			],
+			"blankFeedback": [
+				"“find” = tìm thấy.",
+				"“café” = quán cà phê."
+			],
+			"speaker": "Ben",
+			"transcript": "Hi, Emma! I can't find the café.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`I'm inside.` là một câu, rồi hỏi `Where are you?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`I'm inside.` là một câu, rồi hỏi `Where are you?`",
+					"en": "`I'm inside.` is one sentence, then `Where are you?`"
+				}
+			},
+			"words": [
+				"I'm",
+				"Hi,",
+				"Where",
+				"Ben!",
+				"you?",
+				"inside.",
+				"are"
+			],
+			"answer": "Hi, Ben! I'm inside. Where are you?",
+			"speaker": "Emma",
+			"transcript": "Hi, Ben! I'm inside. Where are you?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“outside” = bên ngoài.",
+						"“bookshop” = hiệu sách."
+					],
+					"en": [
+						"“outside” means not inside.",
+						"“bookshop” sells books."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" a big ",
+				" now."
+			],
+			"answers": [
+				"outside",
+				"bookshop"
+			],
+			"blankFeedback": [
+				"“outside” = bên ngoài.",
+				"“bookshop” = hiệu sách."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm outside a big bookshop now.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để hỏi mua sách",
+				"Để rủ Emma ra hiệu sách",
+				"Để cho Emma biết mình đang ở đâu",
+				"Để báo mình về nhà"
+			],
+			"answer": "Để cho Emma biết mình đang ở đâu",
+			"optionFeedback": [
+				"Ben đang tìm quán.",
+				"Ben muốn đến quán.",
+				"Đúng. Ben tả chỗ mình đứng.",
+				"Ben không về."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi mua sách",
+						"en": "To buy a book"
+					},
+					{
+						"vi": "Để rủ Emma ra hiệu sách",
+						"en": "To ask Emma to the bookshop"
+					},
+					{
+						"vi": "Để cho Emma biết mình đang ở đâu",
+						"en": "To tell Emma where he is"
+					},
+					{
+						"vi": "Để báo mình về nhà",
+						"en": "To say he is going home"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben đang tìm quán.",
+						"en": "He is looking for the café."
+					},
+					{
+						"vi": "Ben muốn đến quán.",
+						"en": "He wants the café."
+					},
+					{
+						"vi": "Đúng. Ben tả chỗ mình đứng.",
+						"en": "Correct. He says where he is."
+					},
+					{
+						"vi": "Ben không về.",
+						"en": "He is not going home."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'm outside a big bookshop now.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“see” = thấy.",
+						"“bank” = ngân hàng."
+					],
+					"en": [
+						"“see” means notice with your eyes.",
+						"“bank” keeps money."
+					]
+				}
+			},
+			"parts": [
+				"Can you ",
+				" the old ",
+				"?"
+			],
+			"answers": [
+				"see",
+				"bank"
+			],
+			"blankFeedback": [
+				"“see” = thấy.",
+				"“bank” = ngân hàng."
+			],
+			"speaker": "Emma",
+			"transcript": "Can you see the old bank?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you see the old bank?`",
+			"options": [
+				"`Are`",
+				"`Can`",
+				"`Is`",
+				"`Am`"
+			],
+			"answer": "`Can`",
+			"optionFeedback": [
+				"`Are you see` là sai.",
+				"Đúng. `Can you see…?` hỏi có thấy không.",
+				"`Is` không đi với `you`.",
+				"`Am` chỉ đi với `I`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you see the old bank?`",
+					"en": "Choose the correct word: `___ you see the old bank?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Can`",
+						"en": "`Can`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Am`",
+						"en": "`Am`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are you see` là sai.",
+						"en": "`Are you see` is wrong."
+					},
+					{
+						"vi": "Đúng. `Can you see…?` hỏi có thấy không.",
+						"en": "Correct. `Can you see…?`"
+					},
+					{
+						"vi": "`Is` không đi với `you`.",
+						"en": "`Is` does not go with `you`."
+					},
+					{
+						"vi": "`Am` chỉ đi với `I`.",
+						"en": "`Am` only goes with `I`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Can you see the old bank?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“across” = bên kia.",
+						"“street” = con đường."
+					],
+					"en": [
+						"“across” means on the other side.",
+						"“street” is a city road."
+					]
+				}
+			},
+			"parts": [
+				"Yes, it's ",
+				" the ",
+				" from me."
+			],
+			"answers": [
+				"across",
+				"street"
+			],
+			"blankFeedback": [
+				"“across” = bên kia.",
+				"“street” = con đường."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, it's across the street from me.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Cross the street` đứng trước, rồi `and walk straight ahead`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Cross the street` đứng trước, rồi `and walk straight ahead`.",
+					"en": "`Cross the street` comes first, then `and walk straight ahead`."
+				}
+			},
+			"words": [
+				"street",
+				"walk",
+				"Cross",
+				"ahead.",
+				"and",
+				"the",
+				"straight"
+			],
+			"answer": "Cross the street and walk straight ahead.",
+			"speaker": "Emma",
+			"transcript": "Cross the street and walk straight ahead.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben cần làm gì trước tiên?",
+			"options": [
+				"Qua đường",
+				"Vào hiệu sách",
+				"Rẽ trái",
+				"Đợi xe buýt"
+			],
+			"answer": "Qua đường",
+			"optionFeedback": [
+				"Đúng. `Cross the street` rồi mới đi thẳng.",
+				"Emma không bảo vậy.",
+				"Emma không nói rẽ.",
+				"Không ai nhắc xe buýt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben cần làm gì trước tiên?",
+					"en": "What should Ben do first?"
+				},
+				"options": [
+					{
+						"vi": "Qua đường",
+						"en": "Cross the street"
+					},
+					{
+						"vi": "Vào hiệu sách",
+						"en": "Go into the bookshop"
+					},
+					{
+						"vi": "Rẽ trái",
+						"en": "Turn left"
+					},
+					{
+						"vi": "Đợi xe buýt",
+						"en": "Wait for a bus"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `Cross the street` rồi mới đi thẳng.",
+						"en": "Correct. Cross the street."
+					},
+					{
+						"vi": "Emma không bảo vậy.",
+						"en": "Emma does not say that."
+					},
+					{
+						"vi": "Emma không nói rẽ.",
+						"en": "Emma does not say turn."
+					},
+					{
+						"vi": "Không ai nhắc xe buýt.",
+						"en": "Nobody mentions a bus."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Cross the street and walk straight ahead.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`next to` = bên cạnh.",
+						"“bakery” = tiệm bánh."
+					],
+					"en": [
+						"`next to` means beside.",
+						"“bakery” sells bread and cakes."
+					]
+				}
+			},
+			"parts": [
+				"Is the café ",
+				" to a ",
+				"?"
+			],
+			"answers": [
+				"next",
+				"bakery"
+			],
+			"blankFeedback": [
+				"`next to` = bên cạnh.",
+				"“bakery” = tiệm bánh."
+			],
+			"speaker": "Ben",
+			"transcript": "Is the café next to a bakery?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Yes,` đứng đầu, rồi `it has small tables` và `outside`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Yes,` đứng đầu, rồi `it has small tables` và `outside`.",
+					"en": "`Yes,` comes first, then `it has small tables` and `outside`."
+				}
+			},
+			"words": [
+				"has",
+				"Yes,",
+				"tables",
+				"it",
+				"outside.",
+				"and",
+				"small"
+			],
+			"answer": "Yes, and it has small tables outside.",
+			"speaker": "Emma",
+			"transcript": "Yes, and it has small tables outside.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Bên ngoài quán có gì?",
+			"options": [
+				"Một trạm xe",
+				"Nhiều xe đẩy",
+				"Một cái cây lớn",
+				"Mấy bàn nhỏ"
+			],
+			"answer": "Mấy bàn nhỏ",
+			"optionFeedback": [
+				"Emma không nói trạm xe.",
+				"Đó là ở siêu thị.",
+				"Emma nói `tables`.",
+				"Đúng. `small tables outside`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Bên ngoài quán có gì?",
+					"en": "What is outside the café?"
+				},
+				"options": [
+					{
+						"vi": "Một trạm xe",
+						"en": "A bus stop"
+					},
+					{
+						"vi": "Nhiều xe đẩy",
+						"en": "Shopping carts"
+					},
+					{
+						"vi": "Một cái cây lớn",
+						"en": "A big tree"
+					},
+					{
+						"vi": "Mấy bàn nhỏ",
+						"en": "Small tables"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không nói trạm xe.",
+						"en": "Emma does not mention it."
+					},
+					{
+						"vi": "Đó là ở siêu thị.",
+						"en": "That is the supermarket."
+					},
+					{
+						"vi": "Emma nói `tables`.",
+						"en": "Emma says `tables`."
+					},
+					{
+						"vi": "Đúng. `small tables outside`.",
+						"en": "Correct. Small tables."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Yes, and it has small tables outside.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“see” = thấy.",
+						"“lights” = đèn."
+					],
+					"en": [
+						"“see” means notice with your eyes.",
+						"“lights” help you see at night."
+					]
+				}
+			},
+			"parts": [
+				"Oh, I can ",
+				" the ",
+				" now!"
+			],
+			"answers": [
+				"see",
+				"lights"
+			],
+			"blankFeedback": [
+				"“see” = thấy.",
+				"“lights” = đèn."
+			],
+			"speaker": "Ben",
+			"transcript": "Oh, I can see the lights now!",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“waiting” = đang đợi.",
+						"“door” = cửa."
+					],
+					"en": [
+						"“waiting” means staying until someone comes.",
+						"“door” is the way in."
+					]
+				}
+			},
+			"parts": [
+				"Great. I'm ",
+				" near the front ",
+				"."
+			],
+			"answers": [
+				"waiting",
+				"door"
+			],
+			"blankFeedback": [
+				"“waiting” = đang đợi.",
+				"“door” = cửa."
+			],
+			"speaker": "Emma",
+			"transcript": "Great. I'm waiting near the front door.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Thanks for your help.` đứng trước, rồi `See you soon!`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Thanks for your help.` đứng trước, rồi `See you soon!`",
+					"en": "`Thanks for your help.` comes first, then `See you soon!`"
+				}
+			},
+			"words": [
+				"your",
+				"See",
+				"Thanks",
+				"soon!",
+				"help.",
+				"for",
+				"you"
+			],
+			"answer": "Thanks for your help. See you soon!",
+			"speaker": "Ben",
+			"transcript": "Thanks for your help. See you soon!",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "coffee",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Thanks for your help. See you soon!` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Where are you?",
+				"No problem. I'm ordering your coffee now.",
+				"Can you see the bank?",
+				"I can't find the café."
+			],
+			"answer": "No problem. I'm ordering your coffee now.",
+			"optionFeedback": [
+				"Ben sắp đến rồi.",
+				"Đúng. Emma đáp và gọi sẵn cà phê.",
+				"Câu này hỏi lúc trước.",
+				"Đây là lời của Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Thanks for your help. See you soon!` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Thanks for your help. See you soon!` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Where are you?",
+						"en": "Where are you?"
+					},
+					{
+						"vi": "No problem. I'm ordering your coffee now.",
+						"en": "No problem. I'm ordering your coffee now."
+					},
+					{
+						"vi": "Can you see the bank?",
+						"en": "Can you see the bank?"
+					},
+					{
+						"vi": "I can't find the café.",
+						"en": "I can't find the café."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben sắp đến rồi.",
+						"en": "Ben is almost there."
+					},
+					{
+						"vi": "Đúng. Emma đáp và gọi sẵn cà phê.",
+						"en": "Correct. Emma orders his coffee."
+					},
+					{
+						"vi": "Câu này hỏi lúc trước.",
+						"en": "This was asked earlier."
+					},
+					{
+						"vi": "Đây là lời của Ben.",
+						"en": "That is Ben's line."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "No problem. I'm ordering your coffee now.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Hi, Emma! I can't ",
+						{
+							"id": "1",
+							"blank": "find"
+						},
+						" the café."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Hi, Ben! I'm inside. Where are you?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I'm outside a big ",
+						{
+							"id": "2",
+							"blank": "bookshop"
+						},
+						" now."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"Can you see the old bank?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, it's ",
+						{
+							"id": "3",
+							"blank": "across"
+						},
+						" the street from me."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Cross the street and walk straight ahead."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Is the café next to a ",
+						{
+							"id": "4",
+							"blank": "bakery"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, and it has small tables outside."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Oh, I can see the ",
+						{
+							"id": "5",
+							"blank": "lights"
+						},
+						" now!"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Great. I'm waiting near the front ",
+						{
+							"id": "6",
+							"blank": "door"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Thanks for your help. See you soon!"
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"No problem. I'm ordering your coffee now."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi có thấy không với Can you see",
+			"explanation": "Dùng `Can you see…?` khi chỉ đường qua điện thoại. Đặt tên nơi làm mốc sau __see__.",
+			"example": "Can you see the old bank?",
+			"category": "grammar",
+			"extraExample": "Can you see the bus stop?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi có thấy không với Can you see",
+					"en": "Asking with Can you see"
+				},
+				"explanation": {
+					"vi": "Dùng `Can you see…?` khi chỉ đường qua điện thoại. Đặt tên nơi làm mốc sau __see__.",
+					"en": "Use `Can you see…?` when you guide someone on the phone. Put the landmark after __see__."
+				},
+				"extraExample": {
+					"vi": "Cậu thấy trạm xe không?",
+					"en": "Can you see the bus stop?"
+				}
+			}
+		},
+		{
+			"title": "Đang làm gì lúc này",
+			"explanation": "Dùng `am/is/are + động từ -ing` cho việc đang diễn ra. Với __I__ ta nói `I'm waiting`.",
+			"example": "Great. I'm waiting near the front door.",
+			"category": "grammar",
+			"extraExample": "I'm walking.",
+			"localized": {
+				"title": {
+					"vi": "Đang làm gì lúc này",
+					"en": "What is happening now"
+				},
+				"explanation": {
+					"vi": "Dùng `am/is/are + động từ -ing` cho việc đang diễn ra. Với __I__ ta nói `I'm waiting`.",
+					"en": "Use `am/is/are + verb -ing` for actions happening now. With __I__ we say `I'm waiting`."
+				},
+				"extraExample": {
+					"vi": "Mình đang đi bộ.",
+					"en": "I'm walking."
+				}
+			}
+		}
+	]
+}

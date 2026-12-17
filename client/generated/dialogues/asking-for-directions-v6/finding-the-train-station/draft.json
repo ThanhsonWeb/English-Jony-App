@@ -1,0 +1,1183 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-v6",
+		"dialogueId": "finding-the-train-station",
+		"title": "Tìm ga tàu",
+		"level": "a1",
+		"situation": "Ben đi Lakeside. Emma giúp mua vé và tìm đúng sân ga.",
+		"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-the-train-station.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Tìm ga tàu",
+				"en": "At the Train Station"
+			},
+			"description": {
+				"vi": "Ben đi Lakeside. Emma giúp mua vé và tìm đúng sân ga.",
+				"en": "Ben is going to Lakeside. Emma helps him buy a ticket and find the right platform."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Hi, Emma! I need a train ticket.",
+			"translation": "Chào Emma! Mình cần một vé tàu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Hi, Ben! Where are you going today?",
+			"translation": "Chào Ben! Hôm nay cậu đi đâu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I'm going to Lakeside this morning.",
+			"translation": "Sáng nay mình đi Lakeside.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "You can use the ticket machine here.",
+			"translation": "Cậu dùng máy bán vé ở đây được.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "How much is a ticket to Lakeside?",
+			"translation": "Vé đi Lakeside giá bao nhiêu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "It's five dollars for one way.",
+			"translation": "Một chiều là năm đô.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Which platform do I need to take?",
+			"translation": "Mình cần ra sân ga số mấy?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "You need platform four, over there.",
+			"translation": "Cậu cần sân ga số bốn, đằng kia.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "What time does the train leave?",
+			"translation": "Mấy giờ tàu chạy?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "It leaves in ten minutes. Hurry up!",
+			"translation": "Mười phút nữa chạy. Nhanh lên!",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Thanks. I'm going to run now.",
+			"translation": "Cảm ơn. Mình chạy ngay đây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Okay. Have a good trip, Ben!",
+			"translation": "Được. Đi vui nha Ben!",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "ticket",
+			"pronunciation": "/ˈtɪkɪt/",
+			"meaning": "vé",
+			"example": "Hi, Emma! I need a train ticket.",
+			"exampleVietnamese": "Chào Emma! Mình cần một vé tàu."
+		},
+		{
+			"word": "ticket machine",
+			"pronunciation": "/ˈtɪkɪt məˈʃiːn/",
+			"meaning": "máy bán vé",
+			"example": "You can use the ticket machine here.",
+			"exampleVietnamese": "Cậu dùng máy bán vé ở đây được."
+		},
+		{
+			"word": "one way",
+			"pronunciation": "/wʌn weɪ/",
+			"meaning": "một chiều",
+			"example": "It's five dollars for one way.",
+			"exampleVietnamese": "Một chiều là năm đô."
+		},
+		{
+			"word": "platform",
+			"pronunciation": "/ˈplætfɔːrm/",
+			"meaning": "sân ga",
+			"example": "Which platform do I need to take?",
+			"exampleVietnamese": "Mình cần ra sân ga số mấy?"
+		},
+		{
+			"word": "leave",
+			"pronunciation": "/liːv/",
+			"meaning": "rời đi, chạy",
+			"example": "What time does the train leave?",
+			"exampleVietnamese": "Mấy giờ tàu chạy?"
+		},
+		{
+			"word": "Hurry up",
+			"pronunciation": "/ˈhɜːri ʌp/",
+			"meaning": "nhanh lên",
+			"example": "It leaves in ten minutes. Hurry up!",
+			"exampleVietnamese": "Mười phút nữa chạy. Nhanh lên!"
+		},
+		{
+			"word": "trip",
+			"pronunciation": "/trɪp/",
+			"meaning": "chuyến đi",
+			"example": "Okay. Have a good trip, Ben!",
+			"exampleVietnamese": "Được. Đi vui nha Ben!"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“need” = cần.",
+						"“ticket” = vé."
+					],
+					"en": [
+						"“need” means must have.",
+						"“ticket” lets you ride."
+					]
+				}
+			},
+			"parts": [
+				"Hi, Emma! I ",
+				" a train ",
+				"."
+			],
+			"answers": [
+				"need",
+				"ticket"
+			],
+			"blankFeedback": [
+				"“need” = cần.",
+				"“ticket” = vé."
+			],
+			"speaker": "Ben",
+			"transcript": "Hi, Emma! I need a train ticket.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Hi, Ben!` đứng đầu, rồi câu hỏi `Where are you going today?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Hi, Ben!` đứng đầu, rồi câu hỏi `Where are you going today?`",
+					"en": "`Hi, Ben!` comes first, then `Where are you going today?`"
+				}
+			},
+			"words": [
+				"Where",
+				"Hi,",
+				"you",
+				"Ben!",
+				"today?",
+				"are",
+				"going"
+			],
+			"answer": "Hi, Ben! Where are you going today?",
+			"speaker": "Emma",
+			"transcript": "Hi, Ben! Where are you going today?",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“going” = đang đi.",
+						"“morning” = buổi sáng."
+					],
+					"en": [
+						"“going” means travelling.",
+						"“morning” is the early day."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" to Lakeside this ",
+				"."
+			],
+			"answers": [
+				"going",
+				"morning"
+			],
+			"blankFeedback": [
+				"“going” = đang đi.",
+				"“morning” = buổi sáng."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm going to Lakeside this morning.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để hỏi giá vé",
+				"Để cho biết mình đi đâu",
+				"Để mời Emma đi cùng",
+				"Để xin về nhà"
+			],
+			"answer": "Để cho biết mình đi đâu",
+			"optionFeedback": [
+				"Câu này không hỏi giá.",
+				"Đúng. Ben đi Lakeside.",
+				"Ben không mời.",
+				"Ben đang đi Lakeside."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá vé",
+						"en": "To ask the price"
+					},
+					{
+						"vi": "Để cho biết mình đi đâu",
+						"en": "To say where he is going"
+					},
+					{
+						"vi": "Để mời Emma đi cùng",
+						"en": "To invite Emma"
+					},
+					{
+						"vi": "Để xin về nhà",
+						"en": "To ask to go home"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này không hỏi giá.",
+						"en": "This does not ask the price."
+					},
+					{
+						"vi": "Đúng. Ben đi Lakeside.",
+						"en": "Correct. He is going to Lakeside."
+					},
+					{
+						"vi": "Ben không mời.",
+						"en": "Ben does not invite her."
+					},
+					{
+						"vi": "Ben đang đi Lakeside.",
+						"en": "He is going to Lakeside."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'm going to Lakeside this morning.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“can” = có thể, được.",
+						"“machine” = máy."
+					],
+					"en": [
+						"“can” shows what is possible.",
+						"“machine” does a job."
+					]
+				}
+			},
+			"parts": [
+				"You ",
+				" use the ticket ",
+				" here."
+			],
+			"answers": [
+				"can",
+				"machine"
+			],
+			"blankFeedback": [
+				"“can” = có thể, được.",
+				"“machine” = máy."
+			],
+			"speaker": "Emma",
+			"transcript": "You can use the ticket machine here.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "use",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You can ___ the ticket machine here.`",
+			"options": [
+				"`uses`",
+				"`using`",
+				"`use`",
+				"`to use`"
+			],
+			"answer": "`use`",
+			"optionFeedback": [
+				"Sau `can` không thêm -s.",
+				"Sau `can` không dùng -ing.",
+				"Đúng. Sau `can` dùng động từ gốc.",
+				"Sau `can` không thêm `to`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You can ___ the ticket machine here.`",
+					"en": "Choose the correct word: `You can ___ the ticket machine here.`"
+				},
+				"options": [
+					{
+						"vi": "`uses`",
+						"en": "`uses`"
+					},
+					{
+						"vi": "`using`",
+						"en": "`using`"
+					},
+					{
+						"vi": "`use`",
+						"en": "`use`"
+					},
+					{
+						"vi": "`to use`",
+						"en": "`to use`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `can` không thêm -s.",
+						"en": "No -s after `can`."
+					},
+					{
+						"vi": "Sau `can` không dùng -ing.",
+						"en": "No -ing after `can`."
+					},
+					{
+						"vi": "Đúng. Sau `can` dùng động từ gốc.",
+						"en": "Correct. Use the base verb after `can`."
+					},
+					{
+						"vi": "Sau `can` không thêm `to`.",
+						"en": "No `to` after `can`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "You can use the ticket machine here.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`How much` = bao nhiêu (tiền).",
+						"“ticket” = vé."
+					],
+					"en": [
+						"`How much` asks the price.",
+						"“ticket” lets you ride."
+					]
+				}
+			},
+			"parts": [
+				"How ",
+				" is a ",
+				" to Lakeside?"
+			],
+			"answers": [
+				"much",
+				"ticket"
+			],
+			"blankFeedback": [
+				"`How much` = bao nhiêu (tiền).",
+				"“ticket” = vé."
+			],
+			"speaker": "Ben",
+			"transcript": "How much is a ticket to Lakeside?",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`It's five dollars` đứng trước, rồi `for one way`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`It's five dollars` đứng trước, rồi `for one way`.",
+					"en": "`It's five dollars` comes first, then `for one way`."
+				}
+			},
+			"words": [
+				"dollars",
+				"one",
+				"It's",
+				"way.",
+				"five",
+				"for"
+			],
+			"answer": "It's five dollars for one way.",
+			"speaker": "Emma",
+			"transcript": "It's five dollars for one way.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vé một chiều giá bao nhiêu?",
+			"options": [
+				"Năm đô",
+				"Bốn đô",
+				"Mười đô",
+				"Một đô"
+			],
+			"answer": "Năm đô",
+			"optionFeedback": [
+				"Đúng. `five dollars`.",
+				"`four` là số sân ga.",
+				"`ten` là số phút.",
+				"`one way` là một chiều."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vé một chiều giá bao nhiêu?",
+					"en": "How much is a one-way ticket?"
+				},
+				"options": [
+					{
+						"vi": "Năm đô",
+						"en": "Five dollars"
+					},
+					{
+						"vi": "Bốn đô",
+						"en": "Four dollars"
+					},
+					{
+						"vi": "Mười đô",
+						"en": "Ten dollars"
+					},
+					{
+						"vi": "Một đô",
+						"en": "One dollar"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `five dollars`.",
+						"en": "Correct. Five dollars."
+					},
+					{
+						"vi": "`four` là số sân ga.",
+						"en": "`four` is the platform."
+					},
+					{
+						"vi": "`ten` là số phút.",
+						"en": "`ten` is the minutes."
+					},
+					{
+						"vi": "`one way` là một chiều.",
+						"en": "`one way` means one direction."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It's five dollars for one way.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“platform” = sân ga.",
+						"“need” = cần."
+					],
+					"en": [
+						"“platform” is where you get on.",
+						"“need” means must."
+					]
+				}
+			},
+			"parts": [
+				"Which ",
+				" do I ",
+				" to take?"
+			],
+			"answers": [
+				"platform",
+				"need"
+			],
+			"blankFeedback": [
+				"“platform” = sân ga.",
+				"“need” = cần."
+			],
+			"speaker": "Ben",
+			"transcript": "Which platform do I need to take?",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`You need platform four,` đứng trước, `over there` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`You need platform four,` đứng trước, `over there` đứng cuối.",
+					"en": "`You need platform four,` comes first, and `over there` is last."
+				}
+			},
+			"words": [
+				"platform",
+				"over",
+				"You",
+				"there.",
+				"need",
+				"four,"
+			],
+			"answer": "You need platform four, over there.",
+			"speaker": "Emma",
+			"transcript": "You need platform four, over there.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben cần ra sân ga nào?",
+			"options": [
+				"Sân ga số một",
+				"Sân ga số hai",
+				"Sân ga số ba",
+				"Sân ga số bốn"
+			],
+			"answer": "Sân ga số bốn",
+			"optionFeedback": [
+				"Emma nói `four`.",
+				"Emma nói `four`.",
+				"Emma nói `four`.",
+				"Đúng. `platform four`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben cần ra sân ga nào?",
+					"en": "Which platform does Ben need?"
+				},
+				"options": [
+					{
+						"vi": "Sân ga số một",
+						"en": "Platform one"
+					},
+					{
+						"vi": "Sân ga số hai",
+						"en": "Platform two"
+					},
+					{
+						"vi": "Sân ga số ba",
+						"en": "Platform three"
+					},
+					{
+						"vi": "Sân ga số bốn",
+						"en": "Platform four"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói `four`.",
+						"en": "Emma says `four`."
+					},
+					{
+						"vi": "Emma nói `four`.",
+						"en": "Emma says `four`."
+					},
+					{
+						"vi": "Emma nói `four`.",
+						"en": "Emma says `four`."
+					},
+					{
+						"vi": "Đúng. `platform four`.",
+						"en": "Correct. Platform four."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "You need platform four, over there.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`What time` = mấy giờ.",
+						"“leave” = rời đi, chạy."
+					],
+					"en": [
+						"`What time` asks the hour.",
+						"“leave” means go."
+					]
+				}
+			},
+			"parts": [
+				"What ",
+				" does the train ",
+				"?"
+			],
+			"answers": [
+				"time",
+				"leave"
+			],
+			"blankFeedback": [
+				"`What time` = mấy giờ.",
+				"“leave” = rời đi, chạy."
+			],
+			"speaker": "Ben",
+			"transcript": "What time does the train leave?",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“leaves” = chạy, rời ga.",
+						"`Hurry up` = nhanh lên."
+					],
+					"en": [
+						"“leaves” means goes.",
+						"`Hurry up` means be quick."
+					]
+				}
+			},
+			"parts": [
+				"It ",
+				" in ten minutes. ",
+				" up!"
+			],
+			"answers": [
+				"leaves",
+				"Hurry"
+			],
+			"blankFeedback": [
+				"“leaves” = chạy, rời ga.",
+				"`Hurry up` = nhanh lên."
+			],
+			"speaker": "Emma",
+			"transcript": "It leaves in ten minutes. Hurry up!",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Thanks.` đứng đầu, rồi `I'm going to run` và `now`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Thanks.` đứng đầu, rồi `I'm going to run` và `now`.",
+					"en": "`Thanks.` comes first, then `I'm going to run` and `now`."
+				}
+			},
+			"words": [
+				"going",
+				"run",
+				"Thanks.",
+				"now.",
+				"I'm",
+				"to"
+			],
+			"answer": "Thanks. I'm going to run now.",
+			"speaker": "Ben",
+			"transcript": "Thanks. I'm going to run now.",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "trip",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Thanks. I'm going to run now.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"It's five dollars.",
+				"Okay. Have a good trip, Ben!",
+				"Where are you going?",
+				"You need platform four."
+			],
+			"answer": "Okay. Have a good trip, Ben!",
+			"optionFeedback": [
+				"Câu này nói giá vé.",
+				"Đúng. Emma chúc đi vui.",
+				"Emma hỏi rồi.",
+				"Emma nói rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Thanks. I'm going to run now.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Thanks. I'm going to run now.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "It's five dollars.",
+						"en": "It's five dollars."
+					},
+					{
+						"vi": "Okay. Have a good trip, Ben!",
+						"en": "Okay. Have a good trip, Ben!"
+					},
+					{
+						"vi": "Where are you going?",
+						"en": "Where are you going?"
+					},
+					{
+						"vi": "You need platform four.",
+						"en": "You need platform four."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói giá vé.",
+						"en": "This is the price."
+					},
+					{
+						"vi": "Đúng. Emma chúc đi vui.",
+						"en": "Correct. Emma wishes him a good trip."
+					},
+					{
+						"vi": "Emma hỏi rồi.",
+						"en": "Emma asked already."
+					},
+					{
+						"vi": "Emma nói rồi.",
+						"en": "Emma said this."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Okay. Have a good trip, Ben!",
+			"scene": "/dialogue/asking-for-directions/finding-the-train-station/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-train-station/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Hi, Emma! I need a train ",
+						{
+							"id": "1",
+							"blank": "ticket"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Hi, Ben! Where are you going today?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I'm going to Lakeside this ",
+						{
+							"id": "2",
+							"blank": "morning"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"You can use the ticket ",
+						{
+							"id": "3",
+							"blank": "machine"
+						},
+						" here."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"How much is a ticket to Lakeside?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"It's five dollars for one way."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Which ",
+						{
+							"id": "4",
+							"blank": "platform"
+						},
+						" do I need to take?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"You need platform four, over there."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"What time does the train leave?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"It leaves in ten ",
+						{
+							"id": "5",
+							"blank": "minutes"
+						},
+						". Hurry up!"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Thanks. I'm going to run now."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Okay. Have a good ",
+						{
+							"id": "6",
+							"blank": "trip"
+						},
+						", Ben!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Chỉ cách làm với You can",
+			"explanation": "Dùng `You can + động từ` để chỉ người khác một cách làm. Sau __can__ không thêm `to`.",
+			"example": "You can use the ticket machine here.",
+			"category": "grammar",
+			"extraExample": "You can sit here.",
+			"localized": {
+				"title": {
+					"vi": "Chỉ cách làm với You can",
+					"en": "Saying what you can use"
+				},
+				"explanation": {
+					"vi": "Dùng `You can + động từ` để chỉ người khác một cách làm. Sau __can__ không thêm `to`.",
+					"en": "Use `You can + verb` to show someone an option. Do not add `to` after __can__."
+				},
+				"extraExample": {
+					"vi": "Cậu có thể ngồi đây.",
+					"en": "You can sit here."
+				}
+			}
+		},
+		{
+			"title": "Việc sắp làm với going to",
+			"explanation": "Dùng `going to + động từ` cho việc sắp làm ngay. Với __I__ ta nói `I'm going to run`.",
+			"example": "Thanks. I'm going to run now.",
+			"category": "grammar",
+			"extraExample": "I'm going to buy a ticket.",
+			"localized": {
+				"title": {
+					"vi": "Việc sắp làm với going to",
+					"en": "Next actions with going to"
+				},
+				"explanation": {
+					"vi": "Dùng `going to + động từ` cho việc sắp làm ngay. Với __I__ ta nói `I'm going to run`.",
+					"en": "Use `going to + verb` for what you are about to do. With __I__ we say `I'm going to run`."
+				},
+				"extraExample": {
+					"vi": "Mình sẽ mua vé.",
+					"en": "I'm going to buy a ticket."
+				}
+			}
+		}
+	]
+}

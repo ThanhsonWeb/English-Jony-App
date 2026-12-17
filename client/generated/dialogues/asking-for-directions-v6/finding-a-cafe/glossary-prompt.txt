@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: asking-for-directions-v6/finding-a-cafe
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=asking-for-directions-v6, dialogueId=finding-a-cafe, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- asking-for-directions-v6 finding-a-cafe
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "asking-for-directions-v6",
+    "dialogueId": "finding-a-cafe",
+    "title": "Tìm quán cà phê",
+    "level": "a1",
+    "situation": "Buổi tối, Ben gọi cho Emma vì không tìm thấy quán cà phê. Emma đang ở trong quán và chỉ đường qua điện thoại.",
+    "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+    "thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-a-cafe.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Hỏi đường (thử v6)",
+        "en": "Asking for Directions (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: hỏi và chỉ đường.",
+        "en": "A1 v6 rules test: asking for directions."
+      },
+      "title": {
+        "vi": "Tìm quán cà phê",
+        "en": "Finding a Café"
+      },
+      "description": {
+        "vi": "Buổi tối, Ben gọi cho Emma vì không tìm thấy quán cà phê. Emma đang ở trong quán và chỉ đường qua điện thoại.",
+        "en": "In the evening, Ben phones Emma because he cannot find the café. Emma is inside and guides him."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Hi, Emma! I can't find the café.",
+      "translation": "Chào Emma! Mình không tìm thấy quán.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Hi, Ben! I'm inside. Where are you?",
+      "translation": "Chào Ben! Mình ở trong rồi. Cậu đang ở đâu?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I'm outside a big bookshop now.",
+      "translation": "Giờ mình đang ở ngoài một hiệu sách lớn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Can you see the old bank?",
+      "translation": "Cậu thấy cái ngân hàng cũ không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Yes, it's across the street from me.",
+      "translation": "Thấy, nó ở bên kia đường.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "Cross the street and walk straight ahead.",
+      "translation": "Cậu qua đường rồi đi thẳng.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Is the café next to a bakery?",
+      "translation": "Quán ở cạnh tiệm bánh phải không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "Yes, and it has small tables outside.",
+      "translation": "Đúng, và bên ngoài có mấy bàn nhỏ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Oh, I can see the lights now!",
+      "translation": "À, giờ mình thấy đèn rồi!",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Great. I'm waiting near the front door.",
+      "translation": "Tuyệt. Mình đang đợi gần cửa chính.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Thanks for your help. See you soon!",
+      "translation": "Cảm ơn cậu giúp. Gặp ngay nha!",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "No problem. I'm ordering your coffee now.",
+      "translation": "Không có gì. Mình đang gọi cà phê cho cậu đây.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-a-cafe/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "bookshop",
+      "pronunciation": "/ˈbʊkʃɑːp/",
+      "meaning": "hiệu sách",
+      "example": "I'm outside a big bookshop now.",
+      "exampleVietnamese": "Giờ mình đang ở ngoài một hiệu sách lớn."
+    },
+    {
+      "word": "bank",
+      "pronunciation": "/bæŋk/",
+      "meaning": "ngân hàng",
+      "example": "Can you see the old bank?",
+      "exampleVietnamese": "Cậu thấy cái ngân hàng cũ không?"
+    },
+    {
+      "word": "across",
+      "pronunciation": "/əˈkrɔːs/",
+      "meaning": "bên kia",
+      "example": "Yes, it's across the street from me.",
+      "exampleVietnamese": "Thấy, nó ở bên kia đường."
+    },
+    {
+      "word": "straight ahead",
+      "pronunciation": "/streɪt əˈhed/",
+      "meaning": "đi thẳng",
+      "example": "Cross the street and walk straight ahead.",
+      "exampleVietnamese": "Cậu qua đường rồi đi thẳng."
+    },
+    {
+      "word": "next to",
+      "pronunciation": "/nekst tuː/",
+      "meaning": "bên cạnh",
+      "example": "Is the café next to a bakery?",
+      "exampleVietnamese": "Quán ở cạnh tiệm bánh phải không?"
+    },
+    {
+      "word": "bakery",
+      "pronunciation": "/ˈbeɪkəri/",
+      "meaning": "tiệm bánh",
+      "example": "Is the café next to a bakery?",
+      "exampleVietnamese": "Quán ở cạnh tiệm bánh phải không?"
+    },
+    {
+      "word": "front door",
+      "pronunciation": "/frʌnt dɔːr/",
+      "meaning": "cửa chính",
+      "example": "Great. I'm waiting near the front door.",
+      "exampleVietnamese": "Tuyệt. Mình đang đợi gần cửa chính."
+    }
+  ]
+}

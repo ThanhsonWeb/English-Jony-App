@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-v6",
+  "dialogueId": "finding-the-train-station",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-train": {
+      "word": "train",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ticket": {
+      "word": "ticket",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lakeside": {
+      "word": "lakeside",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-machine": {
+      "word": "machine",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-way": {
+      "word": "way",
+      "meaning": "",
+      "pos": []
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "",
+      "pos": []
+    },
+    "word-platform": {
+      "word": "platform",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "",
+      "pos": []
+    },
+    "word-four": {
+      "word": "four",
+      "meaning": "",
+      "pos": []
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "",
+      "pos": []
+    },
+    "word-leave": {
+      "word": "leave",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-leaves": {
+      "word": "leaves",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hurry": {
+      "word": "hurry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-up": {
+      "word": "up",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-run": {
+      "word": "run",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-trip": {
+      "word": "trip",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Hi, Emma! I need a train ticket.",
+      "translation": "Chào Emma! Mình cần một vé tàu.",
+      "tokens": [
+        "Hi",
+        "Emma",
+        "I",
+        "need",
+        "a",
+        "train",
+        "ticket"
+      ],
+      "words": [
+        "word-hi",
+        "word-emma",
+        "word-i",
+        "word-need",
+        "word-a",
+        "word-train",
+        "word-ticket"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Hi, Ben! Where are you going today?",
+      "translation": "Chào Ben! Hôm nay cậu đi đâu?",
+      "tokens": [
+        "Hi",
+        "Ben",
+        "Where",
+        "are",
+        "you",
+        "going",
+        "today"
+      ],
+      "words": [
+        "word-hi",
+        "word-ben",
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-going",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I'm going to Lakeside this morning.",
+      "translation": "Sáng nay mình đi Lakeside.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "Lakeside",
+        "this",
+        "morning"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-lakeside",
+        "word-this",
+        "word-morning"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "You can use the ticket machine here.",
+      "translation": "Cậu dùng máy bán vé ở đây được.",
+      "tokens": [
+        "You",
+        "can",
+        "use",
+        "the",
+        "ticket",
+        "machine",
+        "here"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-use",
+        "word-the",
+        "word-ticket",
+        "word-machine",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "How much is a ticket to Lakeside?",
+      "translation": "Vé đi Lakeside giá bao nhiêu?",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "a",
+        "ticket",
+        "to",
+        "Lakeside"
+      ],
+      "words": [
+        "word-how",
+        "word-much",
+        "word-is",
+        "word-a",
+        "word-ticket",
+        "word-to",
+        "word-lakeside"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "It's five dollars for one way.",
+      "translation": "Một chiều là năm đô.",
+      "tokens": [
+        "It's",
+        "five",
+        "dollars",
+        "for",
+        "one",
+        "way"
+      ],
+      "words": [
+        "word-it's",
+        "word-five",
+        "word-dollars",
+        "word-for",
+        "word-one",
+        "word-way"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Which platform do I need to take?",
+      "translation": "Mình cần ra sân ga số mấy?",
+      "tokens": [
+        "Which",
+        "platform",
+        "do",
+        "I",
+        "need",
+        "to",
+        "take"
+      ],
+      "words": [
+        "word-which",
+        "word-platform",
+        "word-do",
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-take"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "You need platform four, over there.",
+      "translation": "Cậu cần sân ga số bốn, đằng kia.",
+      "tokens": [
+        "You",
+        "need",
+        "platform",
+        "four",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-you",
+        "word-need",
+        "word-platform",
+        "word-four",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "What time does the train leave?",
+      "translation": "Mấy giờ tàu chạy?",
+      "tokens": [
+        "What",
+        "time",
+        "does",
+        "the",
+        "train",
+        "leave"
+      ],
+      "words": [
+        "word-what",
+        "word-time",
+        "word-does",
+        "word-the",
+        "word-train",
+        "word-leave"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "It leaves in ten minutes. Hurry up!",
+      "translation": "Mười phút nữa chạy. Nhanh lên!",
+      "tokens": [
+        "It",
+        "leaves",
+        "in",
+        "ten",
+        "minutes",
+        "Hurry",
+        "up"
+      ],
+      "words": [
+        "word-it",
+        "word-leaves",
+        "word-in",
+        "word-ten",
+        "word-minutes",
+        "word-hurry",
+        "word-up"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Thanks. I'm going to run now.",
+      "translation": "Cảm ơn. Mình chạy ngay đây.",
+      "tokens": [
+        "Thanks",
+        "I'm",
+        "going",
+        "to",
+        "run",
+        "now"
+      ],
+      "words": [
+        "word-thanks",
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-run",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Okay. Have a good trip, Ben!",
+      "translation": "Được. Đi vui nha Ben!",
+      "tokens": [
+        "Okay",
+        "Have",
+        "a",
+        "good",
+        "trip",
+        "Ben"
+      ],
+      "words": [
+        "word-okay",
+        "word-have",
+        "word-a",
+        "word-good",
+        "word-trip",
+        "word-ben"
+      ],
+      "phrases": []
+    }
+  }
+}

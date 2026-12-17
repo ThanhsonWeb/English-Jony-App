@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-a2-v4",
+		"dialogueId": "going-to-the-supermarket",
+		"title": "Đi đến siêu thị",
+		"level": "a2",
+		"situation": "Ben gặp lại Emma khi cần mua đồ ăn tối. Emma chỉ đường đến siêu thị còn mở cửa.",
+		"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/going-to-the-supermarket.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Đi đến siêu thị",
+				"en": "Going to the Supermarket"
+			},
+			"description": {
+				"vi": "Ben gặp lại Emma khi cần mua đồ ăn tối. Emma chỉ đường đến siêu thị còn mở cửa.",
+				"en": "Ben meets Emma again when he needs dinner. She directs him to a supermarket that is still open."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Hi again! You helped me at the bus stop yesterday.",
+			"translation": "Chào bạn lần nữa! Hôm qua bạn giúp mình ở trạm xe đó.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Oh, hi! I remember you. Did you find your class in time?",
+			"translation": "À, chào! Mình nhớ rồi. Bạn đến lớp kịp giờ không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "Yes, I did, but now I need to buy food for dinner.",
+			"translation": "Kịp, nhưng giờ mình cần mua đồ ăn tối.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "There's a big supermarket that is open until ten every night.",
+			"translation": "Có một siêu thị lớn mở đến mười giờ mỗi tối.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Great, because I finished work late and the small shop was closed.",
+			"translation": "Hay quá, vì mình tan làm muộn mà tiệm nhỏ đóng cửa rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Walk along this street and go past the bank on your left.",
+			"translation": "Đi dọc đường này, qua ngân hàng ở bên trái.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Is it farther than the station, or can I walk there?",
+			"translation": "Nó xa hơn nhà ga không, hay mình đi bộ được?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "It's closer than the station, so you can walk in ten minutes.",
+			"translation": "Gần hơn nhà ga, nên đi bộ mười phút là tới.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Should I turn at the first traffic lights or the second ones?",
+			"translation": "Mình nên rẽ ở đèn giao thông thứ nhất hay thứ hai?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "You should turn right at the second lights, next to the bakery.",
+			"translation": "Bạn nên rẽ phải ở đèn thứ hai, cạnh tiệm bánh.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Second lights, then right. I think I'll remember that.",
+			"translation": "Đèn thứ hai rồi rẽ phải. Chắc mình nhớ được.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "If you get lost, look for the green sign with a cart.",
+			"translation": "Nếu lạc, bạn tìm tấm biển xanh có hình xe đẩy.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "That's helpful. Do they sell hot food there, too?",
+			"translation": "Hữu ích ghê. Ở đó có bán đồ ăn nóng không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-07.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "Yes, they do, and it's cheaper than eating at a restaurant.",
+			"translation": "Có, mà còn rẻ hơn ăn ở nhà hàng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "until",
+			"pronunciation": "/ənˈtɪl/",
+			"meaning": "đến tận",
+			"example": "There's a big supermarket that is open until ten every night.",
+			"exampleVietnamese": "Có một siêu thị lớn mở đến mười giờ mỗi tối."
+		},
+		{
+			"word": "remember",
+			"pronunciation": "/rɪˈmembər/",
+			"meaning": "nhớ",
+			"example": "Oh, hi! I remember you. Did you find your class in time?",
+			"exampleVietnamese": "À, chào! Mình nhớ rồi. Bạn đến lớp kịp giờ không?"
+		},
+		{
+			"word": "bakery",
+			"pronunciation": "/ˈbeɪkəri/",
+			"meaning": "tiệm bánh",
+			"example": "You should turn right at the second lights, next to the bakery.",
+			"exampleVietnamese": "Bạn nên rẽ phải ở đèn thứ hai, cạnh tiệm bánh."
+		},
+		{
+			"word": "sign",
+			"pronunciation": "/saɪn/",
+			"meaning": "biển hiệu",
+			"example": "If you get lost, look for the green sign with a cart.",
+			"exampleVietnamese": "Nếu lạc, bạn tìm tấm biển xanh có hình xe đẩy."
+		},
+		{
+			"word": "sell",
+			"pronunciation": "/sel/",
+			"meaning": "bán",
+			"example": "That's helpful. Do they sell hot food there, too?",
+			"exampleVietnamese": "Hữu ích ghê. Ở đó có bán đồ ăn nóng không?"
+		},
+		{
+			"word": "helpful",
+			"pronunciation": "/ˈhelpfəl/",
+			"meaning": "hữu ích",
+			"example": "That's helpful. Do they sell hot food there, too?",
+			"exampleVietnamese": "Hữu ích ghê. Ở đó có bán đồ ăn nóng không?"
+		},
+		{
+			"word": "in time",
+			"pronunciation": "/ɪn taɪm/",
+			"meaning": "kịp giờ",
+			"example": "Oh, hi! I remember you. Did you find your class in time?",
+			"exampleVietnamese": "À, chào! Mình nhớ rồi. Bạn đến lớp kịp giờ không?"
+		},
+		{
+			"word": "traffic lights",
+			"pronunciation": "/ˈtræfɪk laɪts/",
+			"meaning": "đèn giao thông",
+			"example": "Should I turn at the first traffic lights or the second ones?",
+			"exampleVietnamese": "Mình nên rẽ ở đèn giao thông thứ nhất hay thứ hai?"
+		},
+		{
+			"word": "get lost",
+			"pronunciation": "/ɡet lɔːst/",
+			"meaning": "bị lạc",
+			"example": "If you get lost, look for the green sign with a cart.",
+			"exampleVietnamese": "Nếu lạc, bạn tìm tấm biển xanh có hình xe đẩy."
+		},
+		{
+			"word": "look for",
+			"pronunciation": "/lʊk fɔːr/",
+			"meaning": "tìm",
+			"example": "If you get lost, look for the green sign with a cart.",
+			"exampleVietnamese": "Nếu lạc, bạn tìm tấm biển xanh có hình xe đẩy."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“helped” là quá khứ của help.",
+						"“stop” = trạm dừng.",
+						"“yesterday” = hôm qua."
+					],
+					"en": [
+						"“helped” is the past of help.",
+						"“stop” is where buses wait.",
+						"“yesterday” is the day before today."
+					]
+				}
+			},
+			"parts": [
+				"Hi again! You ",
+				" me at the bus ",
+				" ",
+				"."
+			],
+			"answers": [
+				"helped",
+				"stop",
+				"yesterday"
+			],
+			"blankFeedback": [
+				"“helped” là quá khứ của help.",
+				"“stop” = trạm dừng.",
+				"“yesterday” = hôm qua."
+			],
+			"speaker": "Ben",
+			"transcript": "Hi again! You helped me at the bus stop yesterday.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma đã giúp Ben ở đâu?",
+			"options": [
+				"Ở ngân hàng",
+				"Ở trạm xe buýt",
+				"Ở siêu thị",
+				"Ở lớp học"
+			],
+			"answer": "Ở trạm xe buýt",
+			"optionFeedback": [
+				"Ngân hàng là mốc hôm nay.",
+				"Đúng. `at the bus stop yesterday`.",
+				"Ben chưa đến siêu thị.",
+				"Ben nói trạm xe."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma đã giúp Ben ở đâu?",
+					"en": "Where did Emma help Ben?"
+				},
+				"options": [
+					{
+						"vi": "Ở ngân hàng",
+						"en": "At the bank"
+					},
+					{
+						"vi": "Ở trạm xe buýt",
+						"en": "At the bus stop"
+					},
+					{
+						"vi": "Ở siêu thị",
+						"en": "At the supermarket"
+					},
+					{
+						"vi": "Ở lớp học",
+						"en": "In class"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ngân hàng là mốc hôm nay.",
+						"en": "The bank is today's landmark."
+					},
+					{
+						"vi": "Đúng. `at the bus stop yesterday`.",
+						"en": "Correct. At the bus stop."
+					},
+					{
+						"vi": "Ben chưa đến siêu thị.",
+						"en": "He has not been there."
+					},
+					{
+						"vi": "Ben nói trạm xe.",
+						"en": "He says bus stop."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Hi again! You helped me at the bus stop yesterday.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“remember” = nhớ.",
+						"“find” = tìm được.",
+						"`in time` = kịp giờ."
+					],
+					"en": [
+						"“remember” means keep in mind.",
+						"“find” means get to it.",
+						"`in time` means not late."
+					]
+				}
+			},
+			"parts": [
+				"Oh, hi! I ",
+				" you. Did you ",
+				" your class in ",
+				"?"
+			],
+			"answers": [
+				"remember",
+				"find",
+				"time"
+			],
+			"blankFeedback": [
+				"“remember” = nhớ.",
+				"“find” = tìm được.",
+				"`in time` = kịp giờ."
+			],
+			"speaker": "Emma",
+			"transcript": "Oh, hi! I remember you. Did you find your class in time?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi câu này để làm gì?",
+			"options": [
+				"Để hỏi giờ hiện tại",
+				"Để mời Ben đi học",
+				"Để hỏi Ben có đến lớp kịp không",
+				"Để hỏi địa chỉ lớp"
+			],
+			"answer": "Để hỏi Ben có đến lớp kịp không",
+			"optionFeedback": [
+				"Emma không hỏi giờ.",
+				"Chuyện lớp học đã qua.",
+				"Đúng. `in time` là kịp giờ.",
+				"Emma không hỏi địa chỉ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi câu này để làm gì?",
+					"en": "Why does Emma ask this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giờ hiện tại",
+						"en": "To ask the time now"
+					},
+					{
+						"vi": "Để mời Ben đi học",
+						"en": "To invite him to class"
+					},
+					{
+						"vi": "Để hỏi Ben có đến lớp kịp không",
+						"en": "To ask if he got to class on time"
+					},
+					{
+						"vi": "Để hỏi địa chỉ lớp",
+						"en": "To ask the class address"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không hỏi giờ.",
+						"en": "She does not ask the time."
+					},
+					{
+						"vi": "Chuyện lớp học đã qua.",
+						"en": "The class was yesterday."
+					},
+					{
+						"vi": "Đúng. `in time` là kịp giờ.",
+						"en": "Correct. She asks if he was on time."
+					},
+					{
+						"vi": "Emma không hỏi địa chỉ.",
+						"en": "She does not ask that."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Oh, hi! I remember you. Did you find your class in time?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“but” = nhưng.",
+						"“need” = cần.",
+						"“dinner” = bữa tối."
+					],
+					"en": [
+						"“but” adds a different idea.",
+						"“need” means must.",
+						"“dinner” is the evening meal."
+					]
+				}
+			},
+			"parts": [
+				"Yes, I did, ",
+				" now I ",
+				" to buy food for ",
+				"."
+			],
+			"answers": [
+				"but",
+				"need",
+				"dinner"
+			],
+			"blankFeedback": [
+				"“but” = nhưng.",
+				"“need” = cần.",
+				"“dinner” = bữa tối."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, I did, but now I need to buy food for dinner.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“open” = mở cửa.",
+						"“until” = đến tận.",
+						"“night” = buổi tối."
+					],
+					"en": [
+						"“open” means you can go in.",
+						"“until” shows the end time.",
+						"“night” is when it is dark."
+					]
+				}
+			},
+			"parts": [
+				"There's a big supermarket that is ",
+				" ",
+				" ten every ",
+				"."
+			],
+			"answers": [
+				"open",
+				"until",
+				"night"
+			],
+			"blankFeedback": [
+				"“open” = mở cửa.",
+				"“until” = đến tận.",
+				"“night” = buổi tối."
+			],
+			"speaker": "Emma",
+			"transcript": "There's a big supermarket that is open until ten every night.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Siêu thị mở đến mấy giờ?",
+			"options": [
+				"Mười giờ tối",
+				"Chín giờ tối",
+				"Nửa đêm",
+				"Sáu giờ chiều"
+			],
+			"answer": "Mười giờ tối",
+			"optionFeedback": [
+				"Đúng. `until ten every night`.",
+				"Emma nói `ten`.",
+				"Emma nói `ten`.",
+				"Emma nói `ten`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Siêu thị mở đến mấy giờ?",
+					"en": "Until when is the supermarket open?"
+				},
+				"options": [
+					{
+						"vi": "Mười giờ tối",
+						"en": "Ten at night"
+					},
+					{
+						"vi": "Chín giờ tối",
+						"en": "Nine at night"
+					},
+					{
+						"vi": "Nửa đêm",
+						"en": "Midnight"
+					},
+					{
+						"vi": "Sáu giờ chiều",
+						"en": "Six in the evening"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `until ten every night`.",
+						"en": "Correct. Until ten."
+					},
+					{
+						"vi": "Emma nói `ten`.",
+						"en": "She says `ten`."
+					},
+					{
+						"vi": "Emma nói `ten`.",
+						"en": "She says `ten`."
+					},
+					{
+						"vi": "Emma nói `ten`.",
+						"en": "She says `ten`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "There's a big supermarket that is open until ten every night.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“along” = dọc theo.",
+						"“past” = đi qua.",
+						"“left” = bên trái."
+					],
+					"en": [
+						"“along” means following the road.",
+						"“past” means go beyond.",
+						"“left” is a side."
+					]
+				}
+			},
+			"parts": [
+				"Walk ",
+				" this street and go ",
+				" the bank on your ",
+				"."
+			],
+			"answers": [
+				"along",
+				"past",
+				"left"
+			],
+			"blankFeedback": [
+				"“along” = dọc theo.",
+				"“past” = đi qua.",
+				"“left” = bên trái."
+			],
+			"speaker": "Emma",
+			"transcript": "Walk along this street and go past the bank on your left.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“than” = hơn (so với).",
+						"“or” = hay, hoặc.",
+						"“walk” = đi bộ."
+					],
+					"en": [
+						"“than” is used to compare.",
+						"“or” gives a choice.",
+						"“walk” means go on foot."
+					]
+				}
+			},
+			"parts": [
+				"Is it farther ",
+				" the station, ",
+				" can I ",
+				" there?"
+			],
+			"answers": [
+				"than",
+				"or",
+				"walk"
+			],
+			"blankFeedback": [
+				"“than” = hơn (so với).",
+				"“or” = hay, hoặc.",
+				"“walk” = đi bộ."
+			],
+			"speaker": "Ben",
+			"transcript": "Is it farther than the station, or can I walk there?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Is it ___ than the station?`",
+			"options": [
+				"`more far`",
+				"`farthest`",
+				"`far`",
+				"`farther`"
+			],
+			"answer": "`farther`",
+			"optionFeedback": [
+				"Không dùng `more` với far.",
+				"`farthest` là “xa nhất”.",
+				"Có `than` thì phải so sánh hơn.",
+				"Đúng. `far` so sánh hơn là `farther`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Is it ___ than the station?`",
+					"en": "Choose the correct word: `Is it ___ than the station?`"
+				},
+				"options": [
+					{
+						"vi": "`more far`",
+						"en": "`more far`"
+					},
+					{
+						"vi": "`farthest`",
+						"en": "`farthest`"
+					},
+					{
+						"vi": "`far`",
+						"en": "`far`"
+					},
+					{
+						"vi": "`farther`",
+						"en": "`farther`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Không dùng `more` với far.",
+						"en": "Do not use `more` with far."
+					},
+					{
+						"vi": "`farthest` là “xa nhất”.",
+						"en": "`farthest` is for more than two."
+					},
+					{
+						"vi": "Có `than` thì phải so sánh hơn.",
+						"en": "With `than`, compare."
+					},
+					{
+						"vi": "Đúng. `far` so sánh hơn là `farther`.",
+						"en": "Correct. The comparative of `far` is `farther`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Is it farther than the station, or can I walk there?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“than” = hơn (so với).",
+						"“so” = nên.",
+						"“minutes” = phút."
+					],
+					"en": [
+						"“than” is used to compare.",
+						"“so” shows a result.",
+						"“minutes” measure time."
+					]
+				}
+			},
+			"parts": [
+				"It's closer ",
+				" the station, ",
+				" you can walk in ten ",
+				"."
+			],
+			"answers": [
+				"than",
+				"so",
+				"minutes"
+			],
+			"blankFeedback": [
+				"“than” = hơn (so với).",
+				"“so” = nên.",
+				"“minutes” = phút."
+			],
+			"speaker": "Emma",
+			"transcript": "It's closer than the station, so you can walk in ten minutes.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Should” = có nên.",
+						"“turn” = rẽ.",
+						"“second” = thứ hai."
+					],
+					"en": [
+						"“Should” asks for advice.",
+						"“turn” means change direction.",
+						"“second” comes after first."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" I ",
+				" at the first traffic lights or the ",
+				" ones?"
+			],
+			"answers": [
+				"Should",
+				"turn",
+				"second"
+			],
+			"blankFeedback": [
+				"“Should” = có nên.",
+				"“turn” = rẽ.",
+				"“second” = thứ hai."
+			],
+			"speaker": "Ben",
+			"transcript": "Should I turn at the first traffic lights or the second ones?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“turn” = rẽ.",
+						"“second” = thứ hai.",
+						"“bakery” = tiệm bánh."
+					],
+					"en": [
+						"“turn” means change direction.",
+						"“second” comes after first.",
+						"“bakery” sells bread and cakes."
+					]
+				}
+			},
+			"parts": [
+				"You should ",
+				" right at the ",
+				" lights, next to the ",
+				"."
+			],
+			"answers": [
+				"turn",
+				"second",
+				"bakery"
+			],
+			"blankFeedback": [
+				"“turn” = rẽ.",
+				"“second” = thứ hai.",
+				"“bakery” = tiệm bánh."
+			],
+			"speaker": "Emma",
+			"transcript": "You should turn right at the second lights, next to the bakery.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ turn right at the second lights.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`should turning`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không thêm `to`.",
+				"Đúng. `should + động từ` = nên làm.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ turn right at the second lights.`",
+					"en": "Choose the correct word: `You ___ turn right at the second lights.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should turning`",
+						"en": "`should turning`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should + động từ` = nên làm.",
+						"en": "Correct. `should + verb` gives advice."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc.",
+						"en": "Use the base verb after `should`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "You should turn right at the second lights, next to the bakery.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“then” = rồi.",
+						"“think” = nghĩ.",
+						"“remember” = nhớ."
+					],
+					"en": [
+						"“then” shows the next step.",
+						"“think” shows an opinion.",
+						"“remember” means keep in mind."
+					]
+				}
+			},
+			"parts": [
+				"Second lights, ",
+				" right. I ",
+				" I'll ",
+				" that."
+			],
+			"answers": [
+				"then",
+				"think",
+				"remember"
+			],
+			"blankFeedback": [
+				"“then” = rồi.",
+				"“think” = nghĩ.",
+				"“remember” = nhớ."
+			],
+			"speaker": "Ben",
+			"transcript": "Second lights, then right. I think I'll remember that.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `You should turn right at the second lights, next to the bakery.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"You helped me yesterday.",
+				"I finished work late.",
+				"Second lights, then right. I think I'll remember that.",
+				"Is it farther than the station?"
+			],
+			"answer": "Second lights, then right. I think I'll remember that.",
+			"optionFeedback": [
+				"Đây là câu mở đầu.",
+				"Câu này nói về công việc.",
+				"Đúng. Ben nhắc lại để nhớ.",
+				"Ben hỏi rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `You should turn right at the second lights, next to the bakery.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `You should turn right at the second lights, next to the bakery.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "You helped me yesterday.",
+						"en": "You helped me yesterday."
+					},
+					{
+						"vi": "I finished work late.",
+						"en": "I finished work late."
+					},
+					{
+						"vi": "Second lights, then right. I think I'll remember that.",
+						"en": "Second lights, then right. I think I'll remember that."
+					},
+					{
+						"vi": "Is it farther than the station?",
+						"en": "Is it farther than the station?"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là câu mở đầu.",
+						"en": "This is the opening line."
+					},
+					{
+						"vi": "Câu này nói về công việc.",
+						"en": "This is about work."
+					},
+					{
+						"vi": "Đúng. Ben nhắc lại để nhớ.",
+						"en": "Correct. Ben repeats it to remember."
+					},
+					{
+						"vi": "Ben hỏi rồi.",
+						"en": "He asked already."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Second lights, then right. I think I'll remember that.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-06.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để bán xe đẩy",
+				"Để khuyên đi taxi",
+				"Để bảo siêu thị đóng cửa",
+				"Để cho Ben một mốc dễ tìm"
+			],
+			"answer": "Để cho Ben một mốc dễ tìm",
+			"optionFeedback": [
+				"Emma không bán gì.",
+				"Không ai nhắc taxi.",
+				"Siêu thị còn mở.",
+				"Đúng. Biển xanh giúp Ben không lạc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để bán xe đẩy",
+						"en": "To sell a cart"
+					},
+					{
+						"vi": "Để khuyên đi taxi",
+						"en": "To suggest a taxi"
+					},
+					{
+						"vi": "Để bảo siêu thị đóng cửa",
+						"en": "To say the shop is closed"
+					},
+					{
+						"vi": "Để cho Ben một mốc dễ tìm",
+						"en": "To give Ben an easy landmark"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không bán gì.",
+						"en": "She is not selling."
+					},
+					{
+						"vi": "Không ai nhắc taxi.",
+						"en": "Nobody mentions a taxi."
+					},
+					{
+						"vi": "Siêu thị còn mở.",
+						"en": "It is open."
+					},
+					{
+						"vi": "Đúng. Biển xanh giúp Ben không lạc.",
+						"en": "Correct. The sign helps him."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "If you get lost, look for the green sign with a cart.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“helpful” = hữu ích.",
+						"“sell” = bán.",
+						"“too” = cũng."
+					],
+					"en": [
+						"“helpful” means useful.",
+						"“sell” means offer for money.",
+						"“too” means also."
+					]
+				}
+			},
+			"parts": [
+				"That's ",
+				". Do they ",
+				" hot food there, ",
+				"?"
+			],
+			"answers": [
+				"helpful",
+				"sell",
+				"too"
+			],
+			"blankFeedback": [
+				"“helpful” = hữu ích.",
+				"“sell” = bán.",
+				"“too” = cũng."
+			],
+			"speaker": "Ben",
+			"transcript": "That's helpful. Do they sell hot food there, too?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `That's helpful. Do they sell hot food there, too?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Yes, they do, and it's cheaper than eating at a restaurant.",
+				"It's open until ten.",
+				"Walk along this street.",
+				"Yes, I remember you."
+			],
+			"answer": "Yes, they do, and it's cheaper than eating at a restaurant.",
+			"optionFeedback": [
+				"Đúng. Emma trả lời có và nói thêm giá rẻ.",
+				"Không trả lời về đồ ăn nóng.",
+				"Câu này chỉ đường.",
+				"Không đúng câu hỏi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `That's helpful. Do they sell hot food there, too?` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `That's helpful. Do they sell hot food there, too?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Yes, they do, and it's cheaper than eating at a restaurant.",
+						"en": "Yes, they do, and it's cheaper than eating at a restaurant."
+					},
+					{
+						"vi": "It's open until ten.",
+						"en": "It's open until ten."
+					},
+					{
+						"vi": "Walk along this street.",
+						"en": "Walk along this street."
+					},
+					{
+						"vi": "Yes, I remember you.",
+						"en": "Yes, I remember you."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma trả lời có và nói thêm giá rẻ.",
+						"en": "Correct. Emma says yes and adds the price."
+					},
+					{
+						"vi": "Không trả lời về đồ ăn nóng.",
+						"en": "This does not answer about food."
+					},
+					{
+						"vi": "Câu này chỉ đường.",
+						"en": "This gives directions."
+					},
+					{
+						"vi": "Không đúng câu hỏi.",
+						"en": "This does not fit."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Yes, they do, and it's cheaper than eating at a restaurant.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-07.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Hi again! You helped me at the bus stop ",
+						{
+							"id": "1",
+							"blank": "yesterday"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Oh, hi! I ",
+						{
+							"id": "2",
+							"blank": "remember"
+						},
+						" you. Did you find your class in time?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, I did, but now I need to buy food for dinner."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"There's a big supermarket that is ",
+						{
+							"id": "3",
+							"blank": "open"
+						},
+						" until ten every night."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Great, because I finished work late and the small shop was closed."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Walk along this street and go ",
+						{
+							"id": "4",
+							"blank": "past"
+						},
+						" the bank on your left."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Is it ",
+						{
+							"id": "5",
+							"blank": "farther"
+						},
+						" than the station, or can I walk there?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"It's ",
+						{
+							"id": "6",
+							"blank": "closer"
+						},
+						" than the station, so you can walk in ten minutes."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Should I turn at the first traffic lights or the ",
+						{
+							"id": "7",
+							"blank": "second"
+						},
+						" ones?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"You should turn right at the second lights, next to the ",
+						{
+							"id": "8",
+							"blank": "bakery"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Second lights, then right. I think I'll remember that."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"If you get lost, look for the green ",
+						{
+							"id": "9",
+							"blank": "sign"
+						},
+						" with a cart."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"That's helpful. Do they sell hot food there, too?"
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, they do, and it's ",
+						{
+							"id": "10",
+							"blank": "cheaper"
+						},
+						" than eating at a restaurant."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh khoảng cách với farther",
+			"explanation": "So sánh hơn của `far` là __farther__, không phải more far. Dùng __than__ để nói so với nơi nào.",
+			"example": "Is it farther than the station, or can I walk there?",
+			"category": "grammar",
+			"extraExample": "My school is farther than the market.",
+			"localized": {
+				"title": {
+					"vi": "So sánh khoảng cách với farther",
+					"en": "Comparing distance"
+				},
+				"explanation": {
+					"vi": "So sánh hơn của `far` là __farther__, không phải more far. Dùng __than__ để nói so với nơi nào.",
+					"en": "The comparative of `far` is __farther__, not more far. Use __than__ to name the other place."
+				},
+				"extraExample": {
+					"vi": "Trường mình xa hơn chợ.",
+					"en": "My school is farther than the market."
+				}
+			}
+		},
+		{
+			"title": "Khuyên với should",
+			"explanation": "Dùng `should + động từ` để khuyên ai nên làm gì. Sau __should__ là động từ gốc.",
+			"example": "You should turn right at the second lights, next to the bakery.",
+			"category": "grammar",
+			"extraExample": "You should go this way.",
+			"localized": {
+				"title": {
+					"vi": "Khuyên với should",
+					"en": "Advice with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ` để khuyên ai nên làm gì. Sau __should__ là động từ gốc.",
+					"en": "Use `should + verb` to give advice. A base verb follows __should__."
+				},
+				"extraExample": {
+					"vi": "Bạn nên đi đường này.",
+					"en": "You should go this way."
+				}
+			}
+		}
+	]
+}

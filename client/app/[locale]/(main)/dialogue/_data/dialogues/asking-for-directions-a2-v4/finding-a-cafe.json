@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-a2-v4",
+		"dialogueId": "finding-a-cafe",
+		"title": "Tìm quán cà phê",
+		"level": "a2",
+		"situation": "Trời tối, Ben đi quá quán cà phê và gọi cho Emma. Emma chỉ đường quay lại và đã gọi sẵn đồ uống.",
+		"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-a-cafe.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Tìm quán cà phê",
+				"en": "Finding a Café"
+			},
+			"description": {
+				"vi": "Trời tối, Ben đi quá quán cà phê và gọi cho Emma. Emma chỉ đường quay lại và đã gọi sẵn đồ uống.",
+				"en": "It is dark and Ben walks past the café. Emma guides him back by phone and has already ordered his drink."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Emma, I walked for ten minutes, but I still can't find it.",
+			"translation": "Emma, mình đi bộ mười phút rồi mà vẫn chưa thấy quán.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Don't worry, I can guide you. What can you see around you?",
+			"translation": "Đừng lo, mình chỉ cho. Xung quanh cậu có gì?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I'm standing outside a bookshop, and there's a bank across the street.",
+			"translation": "Mình đang đứng ngoài hiệu sách, bên kia đường có ngân hàng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "You walked too far when you passed the second corner.",
+			"translation": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Should I go back, or is there a quicker way from here?",
+			"translation": "Mình nên quay lại, hay từ đây có đường nào nhanh hơn?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Cross the street, because the other side is easier to follow.",
+			"translation": "Cậu qua đường đi, vì bên kia dễ đi theo hơn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "It's darker than I thought, so the signs are hard to read.",
+			"translation": "Trời tối hơn mình tưởng, nên biển hiệu khó đọc.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "You will see a red roof with warm lights under it.",
+			"translation": "Cậu sẽ thấy mái hiên đỏ có đèn vàng bên dưới.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "I think I see it. Is it the one beside the bakery?",
+			"translation": "Hình như mình thấy rồi. Cái cạnh tiệm bánh đúng không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Yes, and you should come in quickly before your coffee gets cold.",
+			"translation": "Đúng, cậu vào nhanh đi kẻo cà phê nguội.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "You ordered for me already? That's really kind of you.",
+			"translation": "Cậu gọi sẵn cho mình rồi à? Tốt quá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Of course, because I know you always choose the same drink.",
+			"translation": "Tất nhiên, vì mình biết cậu lúc nào cũng uống món đó.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "Great. Can you wave when I walk past the window?",
+			"translation": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-07.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "Sure. I'm at the table by the door, so you can't miss me.",
+			"translation": "Được. Mình ngồi bàn cạnh cửa, cậu không thể không thấy.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "guide",
+			"pronunciation": "/ɡaɪd/",
+			"meaning": "chỉ đường",
+			"example": "Don't worry, I can guide you. What can you see around you?",
+			"exampleVietnamese": "Đừng lo, mình chỉ cho. Xung quanh cậu có gì?"
+		},
+		{
+			"word": "corner",
+			"pronunciation": "/ˈkɔːrnər/",
+			"meaning": "góc đường",
+			"example": "You walked too far when you passed the second corner.",
+			"exampleVietnamese": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai."
+		},
+		{
+			"word": "roof",
+			"pronunciation": "/ruːf/",
+			"meaning": "mái",
+			"example": "You will see a red roof with warm lights under it.",
+			"exampleVietnamese": "Cậu sẽ thấy mái hiên đỏ có đèn vàng bên dưới."
+		},
+		{
+			"word": "beside",
+			"pronunciation": "/bɪˈsaɪd/",
+			"meaning": "bên cạnh",
+			"example": "I think I see it. Is it the one beside the bakery?",
+			"exampleVietnamese": "Hình như mình thấy rồi. Cái cạnh tiệm bánh đúng không?"
+		},
+		{
+			"word": "already",
+			"pronunciation": "/ɔːlˈredi/",
+			"meaning": "rồi, sẵn",
+			"example": "You ordered for me already? That's really kind of you.",
+			"exampleVietnamese": "Cậu gọi sẵn cho mình rồi à? Tốt quá."
+		},
+		{
+			"word": "wave",
+			"pronunciation": "/weɪv/",
+			"meaning": "vẫy tay",
+			"example": "Great. Can you wave when I walk past the window?",
+			"exampleVietnamese": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?"
+		},
+		{
+			"word": "too far",
+			"pronunciation": "/tuː fɑːr/",
+			"meaning": "quá xa",
+			"example": "You walked too far when you passed the second corner.",
+			"exampleVietnamese": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai."
+		},
+		{
+			"word": "go back",
+			"pronunciation": "/ɡoʊ bæk/",
+			"meaning": "quay lại",
+			"example": "Should I go back, or is there a quicker way from here?",
+			"exampleVietnamese": "Mình nên quay lại, hay từ đây có đường nào nhanh hơn?"
+		},
+		{
+			"word": "Of course",
+			"pronunciation": "/əv kɔːrs/",
+			"meaning": "tất nhiên",
+			"example": "Of course, because I know you always choose the same drink.",
+			"exampleVietnamese": "Tất nhiên, vì mình biết cậu lúc nào cũng uống món đó."
+		},
+		{
+			"word": "walk past",
+			"pronunciation": "/wɔːk pæst/",
+			"meaning": "đi ngang qua",
+			"example": "Great. Can you wave when I walk past the window?",
+			"exampleVietnamese": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“walked” là quá khứ của walk.",
+						"“but” = nhưng.",
+						"“find” = tìm thấy."
+					],
+					"en": [
+						"“walked” is the past of walk.",
+						"“but” adds a different idea.",
+						"“find” means see where it is."
+					]
+				}
+			},
+			"parts": [
+				"Emma, I ",
+				" for ten minutes, ",
+				" I still can't ",
+				" it."
+			],
+			"answers": [
+				"walked",
+				"but",
+				"find"
+			],
+			"blankFeedback": [
+				"“walked” là quá khứ của walk.",
+				"“but” = nhưng.",
+				"“find” = tìm thấy."
+			],
+			"speaker": "Ben",
+			"transcript": "Emma, I walked for ten minutes, but I still can't find it.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben gặp chuyện gì?",
+			"options": [
+				"Điện thoại hết pin",
+				"Không tìm thấy quán",
+				"Quên ví ở nhà",
+				"Xe buýt trễ"
+			],
+			"answer": "Không tìm thấy quán",
+			"optionFeedback": [
+				"Ben đang gọi điện.",
+				"Đúng. `I still can't find it`.",
+				"Ben không nói vậy.",
+				"Ben đang đi bộ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben gặp chuyện gì?",
+					"en": "What is Ben's problem?"
+				},
+				"options": [
+					{
+						"vi": "Điện thoại hết pin",
+						"en": "His phone is dead"
+					},
+					{
+						"vi": "Không tìm thấy quán",
+						"en": "He cannot find the café"
+					},
+					{
+						"vi": "Quên ví ở nhà",
+						"en": "He forgot his wallet"
+					},
+					{
+						"vi": "Xe buýt trễ",
+						"en": "The bus is late"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben đang gọi điện.",
+						"en": "He is on the phone."
+					},
+					{
+						"vi": "Đúng. `I still can't find it`.",
+						"en": "Correct. He cannot find it."
+					},
+					{
+						"vi": "Ben không nói vậy.",
+						"en": "He does not say that."
+					},
+					{
+						"vi": "Ben đang đi bộ.",
+						"en": "He is walking."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Emma, I walked for ten minutes, but I still can't find it.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“worry” = lo.",
+						"“guide” = chỉ đường.",
+						"“around” = xung quanh."
+					],
+					"en": [
+						"“worry” means feel afraid.",
+						"“guide” means show the way.",
+						"“around” means on all sides."
+					]
+				}
+			},
+			"parts": [
+				"Don't ",
+				", I can ",
+				" you. What can you see ",
+				" you?"
+			],
+			"answers": [
+				"worry",
+				"guide",
+				"around"
+			],
+			"blankFeedback": [
+				"“worry” = lo.",
+				"“guide” = chỉ đường.",
+				"“around” = xung quanh."
+			],
+			"speaker": "Emma",
+			"transcript": "Don't worry, I can guide you. What can you see around you?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để bảo Ben về",
+				"Để hủy cuộc hẹn",
+				"Để trấn an và chỉ đường",
+				"Để hỏi giờ"
+			],
+			"answer": "Để trấn an và chỉ đường",
+			"optionFeedback": [
+				"Emma muốn Ben đến.",
+				"Emma vẫn đợi.",
+				"Đúng. `I can guide you`.",
+				"Câu này không hỏi giờ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để bảo Ben về",
+						"en": "To send him home"
+					},
+					{
+						"vi": "Để hủy cuộc hẹn",
+						"en": "To cancel the meeting"
+					},
+					{
+						"vi": "Để trấn an và chỉ đường",
+						"en": "To calm him and guide him"
+					},
+					{
+						"vi": "Để hỏi giờ",
+						"en": "To ask the time"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma muốn Ben đến.",
+						"en": "She wants him to come."
+					},
+					{
+						"vi": "Emma vẫn đợi.",
+						"en": "She is still waiting."
+					},
+					{
+						"vi": "Đúng. `I can guide you`.",
+						"en": "Correct. She offers to guide him."
+					},
+					{
+						"vi": "Câu này không hỏi giờ.",
+						"en": "This is not about time."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Don't worry, I can guide you. What can you see around you?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“standing” = đang đứng.",
+						"“bank” = ngân hàng.",
+						"“across” = bên kia."
+					],
+					"en": [
+						"“standing” means on your feet.",
+						"“bank” keeps money.",
+						"“across” means on the other side."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" outside a bookshop, and there's a ",
+				" ",
+				" the street."
+			],
+			"answers": [
+				"standing",
+				"bank",
+				"across"
+			],
+			"blankFeedback": [
+				"“standing” = đang đứng.",
+				"“bank” = ngân hàng.",
+				"“across” = bên kia."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm standing outside a bookshop, and there's a bank across the street.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“walked” = đã đi.",
+						"“when” = khi.",
+						"“corner” = góc đường."
+					],
+					"en": [
+						"“walked” is the past of walk.",
+						"“when” tells the time.",
+						"“corner” is where streets meet."
+					]
+				}
+			},
+			"parts": [
+				"You ",
+				" too far ",
+				" you passed the second ",
+				"."
+			],
+			"answers": [
+				"walked",
+				"when",
+				"corner"
+			],
+			"blankFeedback": [
+				"“walked” = đã đi.",
+				"“when” = khi.",
+				"“corner” = góc đường."
+			],
+			"speaker": "Emma",
+			"transcript": "You walked too far when you passed the second corner.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben đã đi sai thế nào?",
+			"options": [
+				"Đi quá quán",
+				"Lên nhầm xe",
+				"Vào nhầm quán",
+				"Đến sai giờ"
+			],
+			"answer": "Đi quá quán",
+			"optionFeedback": [
+				"Đúng. `You walked too far`.",
+				"Ben đi bộ.",
+				"Ben chưa vào đâu cả.",
+				"Không ai nói giờ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben đã đi sai thế nào?",
+					"en": "What did Ben do wrong?"
+				},
+				"options": [
+					{
+						"vi": "Đi quá quán",
+						"en": "He walked too far"
+					},
+					{
+						"vi": "Lên nhầm xe",
+						"en": "He took the wrong bus"
+					},
+					{
+						"vi": "Vào nhầm quán",
+						"en": "He went into the wrong café"
+					},
+					{
+						"vi": "Đến sai giờ",
+						"en": "He came at the wrong time"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `You walked too far`.",
+						"en": "Correct. He walked too far."
+					},
+					{
+						"vi": "Ben đi bộ.",
+						"en": "He is walking."
+					},
+					{
+						"vi": "Ben chưa vào đâu cả.",
+						"en": "He has not gone in."
+					},
+					{
+						"vi": "Không ai nói giờ.",
+						"en": "Nobody mentions time."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "You walked too far when you passed the second corner.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Cross” = băng qua.",
+						"“because” = vì.",
+						"“follow” = đi theo."
+					],
+					"en": [
+						"“Cross” means go to the other side.",
+						"“because” gives a reason.",
+						"“follow” means go along."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" the street, ",
+				" the other side is easier to ",
+				"."
+			],
+			"answers": [
+				"Cross",
+				"because",
+				"follow"
+			],
+			"blankFeedback": [
+				"“Cross” = băng qua.",
+				"“because” = vì.",
+				"“follow” = đi theo."
+			],
+			"speaker": "Emma",
+			"transcript": "Cross the street, because the other side is easier to follow.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“than” = hơn (so với).",
+						"“thought” là quá khứ của think.",
+						"“signs” = biển hiệu."
+					],
+					"en": [
+						"“than” is used to compare.",
+						"“thought” is the past of think.",
+						"“signs” show names."
+					]
+				}
+			},
+			"parts": [
+				"It's darker ",
+				" I ",
+				", so the ",
+				" are hard to read."
+			],
+			"answers": [
+				"than",
+				"thought",
+				"signs"
+			],
+			"blankFeedback": [
+				"“than” = hơn (so với).",
+				"“thought” là quá khứ của think.",
+				"“signs” = biển hiệu."
+			],
+			"speaker": "Ben",
+			"transcript": "It's darker than I thought, so the signs are hard to read.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `It's ___ than I thought.`",
+			"options": [
+				"`more dark`",
+				"`darkest`",
+				"`dark`",
+				"`darker`"
+			],
+			"answer": "`darker`",
+			"optionFeedback": [
+				"Từ ngắn như dark không dùng `more`.",
+				"`darkest` là “tối nhất”.",
+				"Có `than` thì phải dùng `darker`.",
+				"Đúng. `dark` thêm `-er` = tối hơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `It's ___ than I thought.`",
+					"en": "Choose the correct word: `It's ___ than I thought.`"
+				},
+				"options": [
+					{
+						"vi": "`more dark`",
+						"en": "`more dark`"
+					},
+					{
+						"vi": "`darkest`",
+						"en": "`darkest`"
+					},
+					{
+						"vi": "`dark`",
+						"en": "`dark`"
+					},
+					{
+						"vi": "`darker`",
+						"en": "`darker`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Từ ngắn như dark không dùng `more`.",
+						"en": "A short word like dark does not use `more`."
+					},
+					{
+						"vi": "`darkest` là “tối nhất”.",
+						"en": "`darkest` is for more than two."
+					},
+					{
+						"vi": "Có `than` thì phải dùng `darker`.",
+						"en": "With `than`, use `darker`."
+					},
+					{
+						"vi": "Đúng. `dark` thêm `-er` = tối hơn.",
+						"en": "Correct. `dark` adds `-er`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "It's darker than I thought, so the signs are hard to read.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“will” = sẽ.",
+						"“warm” = ấm.",
+						"“lights” = đèn."
+					],
+					"en": [
+						"“will” talks about the future.",
+						"“warm” is a soft yellow feeling.",
+						"“lights” help you see."
+					]
+				}
+			},
+			"parts": [
+				"You ",
+				" see a red roof with ",
+				" ",
+				" under it."
+			],
+			"answers": [
+				"will",
+				"warm",
+				"lights"
+			],
+			"blankFeedback": [
+				"“will” = sẽ.",
+				"“warm” = ấm.",
+				"“lights” = đèn."
+			],
+			"speaker": "Emma",
+			"transcript": "You will see a red roof with warm lights under it.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“think” = nghĩ.",
+						"“one” = cái (đó).",
+						"“beside” = bên cạnh."
+					],
+					"en": [
+						"“think” shows you are not sure.",
+						"“one” replaces a noun.",
+						"“beside” means next to."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" I see it. Is it the ",
+				" ",
+				" the bakery?"
+			],
+			"answers": [
+				"think",
+				"one",
+				"beside"
+			],
+			"blankFeedback": [
+				"“think” = nghĩ.",
+				"“one” = cái (đó).",
+				"“beside” = bên cạnh."
+			],
+			"speaker": "Ben",
+			"transcript": "I think I see it. Is it the one beside the bakery?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`come in` = vào đi.",
+						"“before” = trước khi.",
+						"“cold” = nguội."
+					],
+					"en": [
+						"`come in` means enter.",
+						"“before” means earlier than.",
+						"“cold” means not hot."
+					]
+				}
+			},
+			"parts": [
+				"Yes, and you should ",
+				" in quickly ",
+				" your coffee gets ",
+				"."
+			],
+			"answers": [
+				"come",
+				"before",
+				"cold"
+			],
+			"blankFeedback": [
+				"`come in` = vào đi.",
+				"“before” = trước khi.",
+				"“cold” = nguội."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, and you should come in quickly before your coffee gets cold.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ come in quickly.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`should coming`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không thêm `to`.",
+				"Đúng. `should + động từ` = nên làm.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ come in quickly.`",
+					"en": "Choose the correct word: `You ___ come in quickly.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should coming`",
+						"en": "`should coming`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should + động từ` = nên làm.",
+						"en": "Correct. `should + verb` gives advice."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc.",
+						"en": "Use the base verb after `should`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Yes, and you should come in quickly before your coffee gets cold.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“ordered” = đã gọi món.",
+						"“already” = rồi, sẵn.",
+						"“kind” = tốt bụng."
+					],
+					"en": [
+						"“ordered” is the past of order.",
+						"“already” means before now.",
+						"“kind” means nice to others."
+					]
+				}
+			},
+			"parts": [
+				"You ",
+				" for me ",
+				"? That's really ",
+				" of you."
+			],
+			"answers": [
+				"ordered",
+				"already",
+				"kind"
+			],
+			"blankFeedback": [
+				"“ordered” = đã gọi món.",
+				"“already” = rồi, sẵn.",
+				"“kind” = tốt bụng."
+			],
+			"speaker": "Ben",
+			"transcript": "You ordered for me already? That's really kind of you.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Yes, and you should come in quickly before your coffee gets cold.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I walked for ten minutes.",
+				"Should I go back?",
+				"You ordered for me already? That's really kind of you.",
+				"The signs are hard to read."
+			],
+			"answer": "You ordered for me already? That's really kind of you.",
+			"optionFeedback": [
+				"Đây là câu mở đầu.",
+				"Ben đã thấy quán rồi.",
+				"Đúng. Ben ngạc nhiên và cảm ơn.",
+				"Không đáp lời Emma."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Yes, and you should come in quickly before your coffee gets cold.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `Yes, and you should come in quickly before your coffee gets cold.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I walked for ten minutes.",
+						"en": "I walked for ten minutes."
+					},
+					{
+						"vi": "Should I go back?",
+						"en": "Should I go back?"
+					},
+					{
+						"vi": "You ordered for me already? That's really kind of you.",
+						"en": "You ordered for me already? That's really kind of you."
+					},
+					{
+						"vi": "The signs are hard to read.",
+						"en": "The signs are hard to read."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là câu mở đầu.",
+						"en": "This is the opening line."
+					},
+					{
+						"vi": "Ben đã thấy quán rồi.",
+						"en": "He has found it."
+					},
+					{
+						"vi": "Đúng. Ben ngạc nhiên và cảm ơn.",
+						"en": "Correct. Ben is surprised and thankful."
+					},
+					{
+						"vi": "Không đáp lời Emma.",
+						"en": "This does not answer her."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "You ordered for me already? That's really kind of you.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-06.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để đòi Ben trả tiền",
+				"Để hỏi Ben uống gì",
+				"Để chê món đó",
+				"Để giải thích vì sao gọi sẵn"
+			],
+			"answer": "Để giải thích vì sao gọi sẵn",
+			"optionFeedback": [
+				"Emma không đòi tiền.",
+				"Emma đã biết rồi.",
+				"Emma không chê.",
+				"Đúng. Ben lúc nào cũng uống món đó."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để đòi Ben trả tiền",
+						"en": "To ask him to pay"
+					},
+					{
+						"vi": "Để hỏi Ben uống gì",
+						"en": "To ask what he wants"
+					},
+					{
+						"vi": "Để chê món đó",
+						"en": "To criticise the drink"
+					},
+					{
+						"vi": "Để giải thích vì sao gọi sẵn",
+						"en": "To explain why she ordered"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không đòi tiền.",
+						"en": "She does not ask for money."
+					},
+					{
+						"vi": "Emma đã biết rồi.",
+						"en": "She already knows."
+					},
+					{
+						"vi": "Emma không chê.",
+						"en": "She does not criticise."
+					},
+					{
+						"vi": "Đúng. Ben lúc nào cũng uống món đó.",
+						"en": "Correct. He always has the same drink."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Of course, because I know you always choose the same drink.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“wave” = vẫy tay.",
+						"“when” = khi.",
+						"“window” = cửa sổ."
+					],
+					"en": [
+						"“wave” means move your hand.",
+						"“when” tells the time.",
+						"“window” lets you see inside."
+					]
+				}
+			},
+			"parts": [
+				"Great. Can you ",
+				" ",
+				" I walk past the ",
+				"?"
+			],
+			"answers": [
+				"wave",
+				"when",
+				"window"
+			],
+			"blankFeedback": [
+				"“wave” = vẫy tay.",
+				"“when” = khi.",
+				"“window” = cửa sổ."
+			],
+			"speaker": "Ben",
+			"transcript": "Great. Can you wave when I walk past the window?",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Great. Can you wave when I walk past the window?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Sure. I'm at the table by the door, so you can't miss me.",
+				"You walked too far.",
+				"Cross the street.",
+				"What can you see?"
+			],
+			"answer": "Sure. I'm at the table by the door, so you can't miss me.",
+			"optionFeedback": [
+				"Đúng. Emma nhận lời và nói chỗ ngồi.",
+				"Câu này nói lúc trước.",
+				"Ben đã tới nơi.",
+				"Emma hỏi rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Great. Can you wave when I walk past the window?` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Great. Can you wave when I walk past the window?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Sure. I'm at the table by the door, so you can't miss me.",
+						"en": "Sure. I'm at the table by the door, so you can't miss me."
+					},
+					{
+						"vi": "You walked too far.",
+						"en": "You walked too far."
+					},
+					{
+						"vi": "Cross the street.",
+						"en": "Cross the street."
+					},
+					{
+						"vi": "What can you see?",
+						"en": "What can you see?"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma nhận lời và nói chỗ ngồi.",
+						"en": "Correct. She agrees and says where she sits."
+					},
+					{
+						"vi": "Câu này nói lúc trước.",
+						"en": "This was said earlier."
+					},
+					{
+						"vi": "Ben đã tới nơi.",
+						"en": "He has arrived."
+					},
+					{
+						"vi": "Emma hỏi rồi.",
+						"en": "She asked already."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Sure. I'm at the table by the door, so you can't miss me.",
+			"scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-07.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Emma, I ",
+						{
+							"id": "1",
+							"blank": "walked"
+						},
+						" for ten minutes, but I still can't find it."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Don't worry, I can ",
+						{
+							"id": "2",
+							"blank": "guide"
+						},
+						" you. What can you see around you?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I'm standing outside a bookshop, and there's a bank across the street."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"You walked too far when you passed the second ",
+						{
+							"id": "3",
+							"blank": "corner"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Should I go back, or is there a quicker way from here?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Cross the street, because the other side is easier to ",
+						{
+							"id": "4",
+							"blank": "follow"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"It's ",
+						{
+							"id": "5",
+							"blank": "darker"
+						},
+						" than I thought, so the signs are hard to read."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"You will see a red ",
+						{
+							"id": "6",
+							"blank": "roof"
+						},
+						" with warm lights under it."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"I think I see it. Is it the one ",
+						{
+							"id": "7",
+							"blank": "beside"
+						},
+						" the bakery?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, and you should come in quickly before your coffee gets ",
+						{
+							"id": "8",
+							"blank": "cold"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"You ordered for me already? That's really kind of you."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Of course, because I know you always choose the ",
+						{
+							"id": "9",
+							"blank": "same"
+						},
+						" drink."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"Great. Can you wave when I walk past the window?"
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"Sure. I'm at the table by the door, so you can't ",
+						{
+							"id": "10",
+							"blank": "miss"
+						},
+						" me."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh với darker than",
+			"explanation": "Với từ ngắn như dark, thêm `-er`: __darker__. Sau __than__ có thể là cả một ý.",
+			"example": "It's darker than I thought, so the signs are hard to read.",
+			"category": "grammar",
+			"extraExample": "The road is longer than I thought.",
+			"localized": {
+				"title": {
+					"vi": "So sánh với darker than",
+					"en": "Comparing with darker than"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như dark, thêm `-er`: __darker__. Sau __than__ có thể là cả một ý.",
+					"en": "With a short word like dark, add `-er`: __darker__. A whole idea can follow __than__."
+				},
+				"extraExample": {
+					"vi": "Đường dài hơn mình nghĩ.",
+					"en": "The road is longer than I thought."
+				}
+			}
+		},
+		{
+			"title": "Khuyên với should",
+			"explanation": "Dùng `should + động từ` để khuyên ai nên làm gì. Thêm __before__ để nói làm trước việc nào.",
+			"example": "Yes, and you should come in quickly before your coffee gets cold.",
+			"category": "grammar",
+			"extraExample": "You should go before it rains.",
+			"localized": {
+				"title": {
+					"vi": "Khuyên với should",
+					"en": "Advice with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ` để khuyên ai nên làm gì. Thêm __before__ để nói làm trước việc nào.",
+					"en": "Use `should + verb` to give advice. Add __before__ to say what comes next."
+				},
+				"extraExample": {
+					"vi": "Cậu nên đi trước khi trời mưa.",
+					"en": "You should go before it rains."
+				}
+			}
+		}
+	]
+}

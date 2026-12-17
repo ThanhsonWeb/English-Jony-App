@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-v6",
+  "dialogueId": "finding-a-cafe",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, đang làm quen đường sá trong thành phố."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, rành đường và chỉ đường cho Ben."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "quán cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-inside": {
+      "word": "inside",
+      "meaning": "ở trong",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "đang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-outside": {
+      "word": "outside",
+      "meaning": "ở ngoài",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bookshop": {
+      "word": "bookshop",
+      "meaning": "hiệu sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-old": {
+      "word": "old",
+      "meaning": "cũ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bank": {
+      "word": "bank",
+      "meaning": "ngân hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-across": {
+      "word": "across",
+      "meaning": "bên kia",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-street": {
+      "word": "street",
+      "meaning": "đường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "so với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-cross": {
+      "word": "cross",
+      "meaning": "băng qua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-straight": {
+      "word": "straight",
+      "meaning": "thẳng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-ahead": {
+      "word": "ahead",
+      "meaning": "về phía trước",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-straight-ahead": {
+      "word": "straight ahead",
+      "meaning": "đi thẳng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "có phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "cạnh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "bên",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-bakery": {
+      "word": "bakery",
+      "meaning": "tiệm bánh",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes-2": {
+      "word": "yes",
+      "meaning": "đúng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-tables": {
+      "word": "tables",
+      "meaning": "bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-outside-2": {
+      "word": "outside",
+      "meaning": "bên ngoài",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "à",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-lights": {
+      "word": "lights",
+      "meaning": "đèn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-waiting": {
+      "word": "waiting",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-front": {
+      "word": "front",
+      "meaning": "trước",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-door": {
+      "word": "door",
+      "meaning": "cửa",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-front-door": {
+      "word": "front door",
+      "meaning": "cửa chính",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "vì",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của cậu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "sự giúp đỡ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-see-2": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề gì",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ordering": {
+      "word": "ordering",
+      "meaning": "gọi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Hi, Emma! I can't find the café.",
+      "translation": "Chào Emma! Mình không tìm thấy quán.",
+      "tokens": [
+        "Hi",
+        "Emma",
+        "I",
+        "can't",
+        "find",
+        "the",
+        "café"
+      ],
+      "words": [
+        "word-hi",
+        "word-emma",
+        "word-i",
+        "word-can't",
+        "word-find",
+        "word-the",
+        "word-café"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Hi, Ben! I'm inside. Where are you?",
+      "translation": "Chào Ben! Mình ở trong rồi. Cậu đang ở đâu?",
+      "tokens": [
+        "Hi",
+        "Ben",
+        "I'm",
+        "inside",
+        "Where",
+        "are",
+        "you"
+      ],
+      "words": [
+        "word-hi",
+        "word-ben",
+        "word-i'm",
+        "word-inside",
+        "word-where",
+        "word-are",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I'm outside a big bookshop now.",
+      "translation": "Giờ mình đang ở ngoài một hiệu sách lớn.",
+      "tokens": [
+        "I'm",
+        "outside",
+        "a",
+        "big",
+        "bookshop",
+        "now"
+      ],
+      "words": [
+        "word-i'm",
+        "word-outside",
+        "word-a",
+        "word-big",
+        "word-bookshop",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Can you see the old bank?",
+      "translation": "Cậu thấy cái ngân hàng cũ không?",
+      "tokens": [
+        "Can",
+        "you",
+        "see",
+        "the",
+        "old",
+        "bank"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-see",
+        "word-the",
+        "word-old",
+        "word-bank"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Yes, it's across the street from me.",
+      "translation": "Thấy, nó ở bên kia đường.",
+      "tokens": [
+        "Yes",
+        "it's",
+        "across",
+        "the",
+        "street",
+        "from",
+        "me"
+      ],
+      "words": [
+        "word-yes",
+        "word-it's",
+        "word-across",
+        "word-the",
+        "word-street",
+        "word-from",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Cross the street and walk straight ahead.",
+      "translation": "Cậu qua đường rồi đi thẳng.",
+      "tokens": [
+        "Cross",
+        "the",
+        "street",
+        "and",
+        "walk",
+        "straight",
+        "ahead"
+      ],
+      "words": [
+        "word-cross",
+        "word-the",
+        "word-street",
+        "word-and",
+        "word-walk",
+        "word-straight",
+        "word-ahead"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "straight ahead",
+          "entry": "phrase-straight-ahead"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Is the café next to a bakery?",
+      "translation": "Quán ở cạnh tiệm bánh phải không?",
+      "tokens": [
+        "Is",
+        "the",
+        "café",
+        "next",
+        "to",
+        "a",
+        "bakery"
+      ],
+      "words": [
+        "word-is",
+        "word-the",
+        "word-café",
+        "word-next",
+        "word-to",
+        "word-a",
+        "word-bakery"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Yes, and it has small tables outside.",
+      "translation": "Đúng, và bên ngoài có mấy bàn nhỏ.",
+      "tokens": [
+        "Yes",
+        "and",
+        "it",
+        "has",
+        "small",
+        "tables",
+        "outside"
+      ],
+      "words": [
+        "word-yes-2",
+        "word-and",
+        "word-it",
+        "word-has",
+        "word-small",
+        "word-tables",
+        "word-outside-2"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Oh, I can see the lights now!",
+      "translation": "À, giờ mình thấy đèn rồi!",
+      "tokens": [
+        "Oh",
+        "I",
+        "can",
+        "see",
+        "the",
+        "lights",
+        "now"
+      ],
+      "words": [
+        "word-oh",
+        "word-i",
+        "word-can-2",
+        "word-see",
+        "word-the",
+        "word-lights",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Great. I'm waiting near the front door.",
+      "translation": "Tuyệt. Mình đang đợi gần cửa chính.",
+      "tokens": [
+        "Great",
+        "I'm",
+        "waiting",
+        "near",
+        "the",
+        "front",
+        "door"
+      ],
+      "words": [
+        "word-great",
+        "word-i'm",
+        "word-waiting",
+        "word-near",
+        "word-the",
+        "word-front",
+        "word-door"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "front door",
+          "entry": "phrase-front-door"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Thanks for your help. See you soon!",
+      "translation": "Cảm ơn cậu giúp. Gặp ngay nha!",
+      "tokens": [
+        "Thanks",
+        "for",
+        "your",
+        "help",
+        "See",
+        "you",
+        "soon"
+      ],
+      "words": [
+        "word-thanks",
+        "word-for",
+        "word-your",
+        "word-help",
+        "word-see-2",
+        "word-you",
+        "word-soon"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "No problem. I'm ordering your coffee now.",
+      "translation": "Không có gì. Mình đang gọi cà phê cho cậu đây.",
+      "tokens": [
+        "No",
+        "problem",
+        "I'm",
+        "ordering",
+        "your",
+        "coffee",
+        "now"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-i'm",
+        "word-ordering",
+        "word-your",
+        "word-coffee",
+        "word-now"
+      ],
+      "phrases": []
+    }
+  }
+}

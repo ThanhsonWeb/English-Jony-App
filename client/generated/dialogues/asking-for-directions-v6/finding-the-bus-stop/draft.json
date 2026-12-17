@@ -1,0 +1,1184 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-v6",
+		"dialogueId": "finding-the-bus-stop",
+		"title": "Tìm trạm xe buýt",
+		"level": "a1",
+		"situation": "Ben mới đến thành phố và cần tìm trạm xe buýt. Emma chỉ đường cho Ben.",
+		"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-the-bus-stop.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Tìm trạm xe buýt",
+				"en": "Finding the Bus Stop"
+			},
+			"description": {
+				"vi": "Ben mới đến thành phố và cần tìm trạm xe buýt. Emma chỉ đường cho Ben.",
+				"en": "Ben is new in the city and needs the bus stop. Emma shows him the way."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Excuse me. Can you help me?",
+			"translation": "Xin lỗi. Bạn giúp mình được không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Of course. Where are you going?",
+			"translation": "Được chứ. Bạn đang đi đâu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I'm looking for the bus stop.",
+			"translation": "Mình đang tìm trạm xe buýt.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "Do you see the bank over there?",
+			"translation": "Bạn có thấy ngân hàng đằng kia không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Yes, I can see it now.",
+			"translation": "Có, giờ mình thấy rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Turn left next to the bank.",
+			"translation": "Rẽ trái ở cạnh ngân hàng nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Is it far from this street?",
+			"translation": "Nó có xa con đường này không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "No, it takes two minutes on foot.",
+			"translation": "Không, đi bộ mất hai phút thôi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Which bus goes to the town center?",
+			"translation": "Xe nào đi vào trung tâm vậy?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "The number four bus goes there.",
+			"translation": "Xe buýt số bốn đi đến đó.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "You're very helpful. Thank you so much.",
+			"translation": "Bạn nhiệt tình quá. Cảm ơn bạn nhiều.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "No problem. Have a nice day!",
+			"translation": "Không có gì. Chúc bạn một ngày vui!",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "Excuse me",
+			"pronunciation": "/ɪkˈskjuːz miː/",
+			"meaning": "xin lỗi (để hỏi)",
+			"example": "Excuse me. Can you help me?",
+			"exampleVietnamese": "Xin lỗi. Bạn giúp mình được không?"
+		},
+		{
+			"word": "bus stop",
+			"pronunciation": "/ˈbʌs stɑːp/",
+			"meaning": "trạm xe buýt",
+			"example": "I'm looking for the bus stop.",
+			"exampleVietnamese": "Mình đang tìm trạm xe buýt."
+		},
+		{
+			"word": "bank",
+			"pronunciation": "/bæŋk/",
+			"meaning": "ngân hàng",
+			"example": "Do you see the bank over there?",
+			"exampleVietnamese": "Bạn có thấy ngân hàng đằng kia không?"
+		},
+		{
+			"word": "far",
+			"pronunciation": "/fɑːr/",
+			"meaning": "xa",
+			"example": "Is it far from this street?",
+			"exampleVietnamese": "Nó có xa con đường này không?"
+		},
+		{
+			"word": "on foot",
+			"pronunciation": "/ɑːn fʊt/",
+			"meaning": "đi bộ",
+			"example": "No, it takes two minutes on foot.",
+			"exampleVietnamese": "Không, đi bộ mất hai phút thôi."
+		},
+		{
+			"word": "town center",
+			"pronunciation": "/taʊn ˈsentər/",
+			"meaning": "trung tâm thị trấn",
+			"example": "Which bus goes to the town center?",
+			"exampleVietnamese": "Xe nào đi vào trung tâm vậy?"
+		},
+		{
+			"word": "helpful",
+			"pronunciation": "/ˈhelpfəl/",
+			"meaning": "nhiệt tình giúp đỡ",
+			"example": "You're very helpful. Thank you so much.",
+			"exampleVietnamese": "Bạn nhiệt tình quá. Cảm ơn bạn nhiều."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Excuse me` = xin lỗi (để hỏi).",
+						"“help” = giúp."
+					],
+					"en": [
+						"`Excuse me` gets attention politely.",
+						"“help” means give support."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" me. Can you ",
+				" me?"
+			],
+			"answers": [
+				"Excuse",
+				"help"
+			],
+			"blankFeedback": [
+				"`Excuse me` = xin lỗi (để hỏi).",
+				"“help” = giúp."
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me. Can you help me?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Of course.` đứng đầu, rồi câu hỏi `Where are you going?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Of course.` đứng đầu, rồi câu hỏi `Where are you going?`",
+					"en": "`Of course.` comes first, then `Where are you going?`"
+				}
+			},
+			"words": [
+				"Where",
+				"Of",
+				"you",
+				"course.",
+				"going?",
+				"are"
+			],
+			"answer": "Of course. Where are you going?",
+			"speaker": "Emma",
+			"transcript": "Of course. Where are you going?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`looking for` = đang tìm.",
+						"`bus stop` = trạm xe buýt."
+					],
+					"en": [
+						"`looking for` means trying to find.",
+						"`bus stop` is where buses stop."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" for the bus ",
+				"."
+			],
+			"answers": [
+				"looking",
+				"stop"
+			],
+			"blankFeedback": [
+				"`looking for` = đang tìm.",
+				"`bus stop` = trạm xe buýt."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm looking for the bus stop.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để chỉ đường cho Emma",
+				"Để nói mình đang tìm gì",
+				"Để rủ Emma đi chơi",
+				"Để chào tạm biệt"
+			],
+			"answer": "Để nói mình đang tìm gì",
+			"optionFeedback": [
+				"Ben mới là người cần giúp.",
+				"Đúng. `I'm looking for` là đang tìm.",
+				"Ben không rủ.",
+				"Hai bạn mới bắt đầu nói."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để chỉ đường cho Emma",
+						"en": "To give Emma directions"
+					},
+					{
+						"vi": "Để nói mình đang tìm gì",
+						"en": "To say what he is looking for"
+					},
+					{
+						"vi": "Để rủ Emma đi chơi",
+						"en": "To invite Emma out"
+					},
+					{
+						"vi": "Để chào tạm biệt",
+						"en": "To say goodbye"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben mới là người cần giúp.",
+						"en": "Ben needs the help."
+					},
+					{
+						"vi": "Đúng. `I'm looking for` là đang tìm.",
+						"en": "Correct. He says what he wants to find."
+					},
+					{
+						"vi": "Ben không rủ.",
+						"en": "Ben does not invite her."
+					},
+					{
+						"vi": "Hai bạn mới bắt đầu nói.",
+						"en": "They have just started."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'm looking for the bus stop.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“see” = thấy.",
+						"“bank” = ngân hàng."
+					],
+					"en": [
+						"“see” means notice with your eyes.",
+						"“bank” keeps money."
+					]
+				}
+			},
+			"parts": [
+				"Do you ",
+				" the ",
+				" over there?"
+			],
+			"answers": [
+				"see",
+				"bank"
+			],
+			"blankFeedback": [
+				"“see” = thấy.",
+				"“bank” = ngân hàng."
+			],
+			"speaker": "Emma",
+			"transcript": "Do you see the bank over there?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Do",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you see the bank over there?`",
+			"options": [
+				"`Are`",
+				"`Is`",
+				"`Do`",
+				"`Does`"
+			],
+			"answer": "`Do`",
+			"optionFeedback": [
+				"`Are you see` là sai.",
+				"`Is` không đi với `you`.",
+				"Đúng. Hỏi với `you` và động từ thường thì dùng `Do`.",
+				"`Does` dùng cho he, she, it."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you see the bank over there?`",
+					"en": "Choose the correct word: `___ you see the bank over there?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Do`",
+						"en": "`Do`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are you see` là sai.",
+						"en": "`Are you see` is wrong."
+					},
+					{
+						"vi": "`Is` không đi với `you`.",
+						"en": "`Is` does not go with `you`."
+					},
+					{
+						"vi": "Đúng. Hỏi với `you` và động từ thường thì dùng `Do`.",
+						"en": "Correct. Use `Do` with `you` and an action verb."
+					},
+					{
+						"vi": "`Does` dùng cho he, she, it.",
+						"en": "`Does` is for he, she, it."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Do you see the bank over there?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“can” = có thể.",
+						"“now” = giờ, bây giờ."
+					],
+					"en": [
+						"“can” means able to.",
+						"“now” means at this moment."
+					]
+				}
+			},
+			"parts": [
+				"Yes, I ",
+				" see it ",
+				"."
+			],
+			"answers": [
+				"can",
+				"now"
+			],
+			"blankFeedback": [
+				"“can” = có thể.",
+				"“now” = giờ, bây giờ."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, I can see it now.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Turn left` đứng trước, rồi vị trí `next to the bank`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Turn left` đứng trước, rồi vị trí `next to the bank`.",
+					"en": "`Turn left` comes first, then the place `next to the bank`."
+				}
+			},
+			"words": [
+				"next",
+				"the",
+				"Turn",
+				"bank.",
+				"left",
+				"to"
+			],
+			"answer": "Turn left next to the bank.",
+			"speaker": "Emma",
+			"transcript": "Turn left next to the bank.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ở ngân hàng thì Ben rẽ hướng nào?",
+			"options": [
+				"Rẽ trái",
+				"Rẽ phải",
+				"Đi thẳng",
+				"Quay lại"
+			],
+			"answer": "Rẽ trái",
+			"optionFeedback": [
+				"Đúng. `Turn left`.",
+				"Emma nói `left`.",
+				"Emma bảo rẽ.",
+				"Không cần quay lại."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ở ngân hàng thì Ben rẽ hướng nào?",
+					"en": "Which way does Ben turn at the bank?"
+				},
+				"options": [
+					{
+						"vi": "Rẽ trái",
+						"en": "Left"
+					},
+					{
+						"vi": "Rẽ phải",
+						"en": "Right"
+					},
+					{
+						"vi": "Đi thẳng",
+						"en": "Straight"
+					},
+					{
+						"vi": "Quay lại",
+						"en": "Back"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `Turn left`.",
+						"en": "Correct. Turn left."
+					},
+					{
+						"vi": "Emma nói `left`.",
+						"en": "Emma says `left`."
+					},
+					{
+						"vi": "Emma bảo rẽ.",
+						"en": "Emma says to turn."
+					},
+					{
+						"vi": "Không cần quay lại.",
+						"en": "No need to go back."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Turn left next to the bank.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“far” = xa.",
+						"“street” = con đường."
+					],
+					"en": [
+						"“far” means a long way.",
+						"“street” is a road in a city."
+					]
+				}
+			},
+			"parts": [
+				"Is it ",
+				" from this ",
+				"?"
+			],
+			"answers": [
+				"far",
+				"street"
+			],
+			"blankFeedback": [
+				"“far” = xa.",
+				"“street” = con đường."
+			],
+			"speaker": "Ben",
+			"transcript": "Is it far from this street?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`No,` đứng đầu, rồi `it takes two minutes` và `on foot`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`No,` đứng đầu, rồi `it takes two minutes` và `on foot`.",
+					"en": "`No,` comes first, then `it takes two minutes` and `on foot`."
+				}
+			},
+			"words": [
+				"two",
+				"No,",
+				"on",
+				"takes",
+				"foot.",
+				"it",
+				"minutes"
+			],
+			"answer": "No, it takes two minutes on foot.",
+			"speaker": "Emma",
+			"transcript": "No, it takes two minutes on foot.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Đi bộ đến trạm mất bao lâu?",
+			"options": [
+				"Mười phút",
+				"Bốn phút",
+				"Một giờ",
+				"Hai phút"
+			],
+			"answer": "Hai phút",
+			"optionFeedback": [
+				"Emma nói `two`.",
+				"`four` là số xe buýt.",
+				"Trạm rất gần.",
+				"Đúng. `two minutes on foot`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Đi bộ đến trạm mất bao lâu?",
+					"en": "How long is the walk?"
+				},
+				"options": [
+					{
+						"vi": "Mười phút",
+						"en": "Ten minutes"
+					},
+					{
+						"vi": "Bốn phút",
+						"en": "Four minutes"
+					},
+					{
+						"vi": "Một giờ",
+						"en": "One hour"
+					},
+					{
+						"vi": "Hai phút",
+						"en": "Two minutes"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói `two`.",
+						"en": "Emma says `two`."
+					},
+					{
+						"vi": "`four` là số xe buýt.",
+						"en": "`four` is the bus number."
+					},
+					{
+						"vi": "Trạm rất gần.",
+						"en": "The stop is close."
+					},
+					{
+						"vi": "Đúng. `two minutes on foot`.",
+						"en": "Correct. Two minutes."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "No, it takes two minutes on foot.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Which” = cái nào.",
+						"`town center` = trung tâm thị trấn."
+					],
+					"en": [
+						"“Which” asks you to choose.",
+						"`town center` is the middle of town."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" bus goes to the town ",
+				"?"
+			],
+			"answers": [
+				"Which",
+				"center"
+			],
+			"blankFeedback": [
+				"“Which” = cái nào.",
+				"`town center` = trung tâm thị trấn."
+			],
+			"speaker": "Ben",
+			"transcript": "Which bus goes to the town center?",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“four” = bốn.",
+						"“there” = đến đó."
+					],
+					"en": [
+						"“four” is a number.",
+						"“there” means that place."
+					]
+				}
+			},
+			"parts": [
+				"The number ",
+				" bus goes ",
+				"."
+			],
+			"answers": [
+				"four",
+				"there"
+			],
+			"blankFeedback": [
+				"“four” = bốn.",
+				"“there” = đến đó."
+			],
+			"speaker": "Emma",
+			"transcript": "The number four bus goes there.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`You're very helpful.` là một câu, rồi `Thank you so much.`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`You're very helpful.` là một câu, rồi `Thank you so much.`",
+					"en": "`You're very helpful.` is one sentence, then `Thank you so much.`"
+				}
+			},
+			"words": [
+				"helpful.",
+				"you",
+				"You're",
+				"so",
+				"very",
+				"much.",
+				"Thank"
+			],
+			"answer": "You're very helpful. Thank you so much.",
+			"speaker": "Ben",
+			"transcript": "You're very helpful. Thank you so much.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "day",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `You're very helpful. Thank you so much.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Excuse me. Can you help me?",
+				"No problem. Have a nice day!",
+				"Where are you going?",
+				"Yes, I can see it."
+			],
+			"answer": "No problem. Have a nice day!",
+			"optionFeedback": [
+				"Đây là lời nhờ lúc đầu.",
+				"Đúng. Emma đáp lời cảm ơn và chúc vui.",
+				"Ben đã nói rồi.",
+				"Câu này nói về ngân hàng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `You're very helpful. Thank you so much.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `You're very helpful. Thank you so much.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Excuse me. Can you help me?",
+						"en": "Excuse me. Can you help me?"
+					},
+					{
+						"vi": "No problem. Have a nice day!",
+						"en": "No problem. Have a nice day!"
+					},
+					{
+						"vi": "Where are you going?",
+						"en": "Where are you going?"
+					},
+					{
+						"vi": "Yes, I can see it.",
+						"en": "Yes, I can see it."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là lời nhờ lúc đầu.",
+						"en": "This is the first request."
+					},
+					{
+						"vi": "Đúng. Emma đáp lời cảm ơn và chúc vui.",
+						"en": "Correct. Emma answers the thanks."
+					},
+					{
+						"vi": "Ben đã nói rồi.",
+						"en": "Ben already said."
+					},
+					{
+						"vi": "Câu này nói về ngân hàng.",
+						"en": "This is about the bank."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "No problem. Have a nice day!",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me. Can you ",
+						{
+							"id": "1",
+							"blank": "help"
+						},
+						" me?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Of course. Where are you going?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I'm ",
+						{
+							"id": "2",
+							"blank": "looking"
+						},
+						" for the bus stop."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"Do you see the bank over there?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, I can ",
+						{
+							"id": "3",
+							"blank": "see"
+						},
+						" it now."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Turn left next to the bank."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Is it ",
+						{
+							"id": "4",
+							"blank": "far"
+						},
+						" from this street?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"No, it takes two minutes on foot."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Which bus goes to the town ",
+						{
+							"id": "5",
+							"blank": "center"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"The number four bus goes there."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"You're very ",
+						{
+							"id": "6",
+							"blank": "helpful"
+						},
+						". Thank you so much."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"No problem. Have a nice day!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi với Do you see",
+			"explanation": "Dùng `Do you see…?` để hỏi người khác có thấy một nơi không. Đặt tên nơi đó sau __see__.",
+			"example": "Do you see the bank over there?",
+			"category": "grammar",
+			"extraExample": "Do you see the park?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi với Do you see",
+					"en": "Asking with Do you see"
+				},
+				"explanation": {
+					"vi": "Dùng `Do you see…?` để hỏi người khác có thấy một nơi không. Đặt tên nơi đó sau __see__.",
+					"en": "Use `Do you see…?` to check that someone can spot a place. Put the place after __see__."
+				},
+				"extraExample": {
+					"vi": "Bạn có thấy công viên không?",
+					"en": "Do you see the park?"
+				}
+			}
+		},
+		{
+			"title": "Nhờ giúp với Can you",
+			"explanation": "Dùng `Can you help me?` để nhờ người lạ giúp. Nói __Excuse me__ trước để lịch sự.",
+			"example": "Excuse me. Can you help me?",
+			"category": "grammar",
+			"extraExample": "Can you show me the way?",
+			"localized": {
+				"title": {
+					"vi": "Nhờ giúp với Can you",
+					"en": "Asking for help with Can you"
+				},
+				"explanation": {
+					"vi": "Dùng `Can you help me?` để nhờ người lạ giúp. Nói __Excuse me__ trước để lịch sự.",
+					"en": "Use `Can you help me?` to ask a stranger for help. Say __Excuse me__ first to be polite."
+				},
+				"extraExample": {
+					"vi": "Bạn chỉ đường giúp mình được không?",
+					"en": "Can you show me the way?"
+				}
+			}
+		}
+	]
+}

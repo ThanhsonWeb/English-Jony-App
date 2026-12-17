@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — dialogue: asking-for-directions-a2-v4/finding-a-cafe
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=asking-for-directions-a2-v4, dialogueId=finding-a-cafe, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- asking-for-directions-a2-v4 finding-a-cafe
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "asking-for-directions-a2-v4",
+    "dialogueId": "finding-a-cafe",
+    "title": "Tìm quán cà phê",
+    "level": "a2",
+    "situation": "Trời tối, Ben đi quá quán cà phê và gọi cho Emma. Emma chỉ đường quay lại và đã gọi sẵn đồ uống.",
+    "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+    "thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-a-cafe.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Hỏi đường (thử v4)",
+        "en": "Asking for Directions (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: hỏi và chỉ đường.",
+        "en": "A2 v4 rules test: asking for directions."
+      },
+      "title": {
+        "vi": "Tìm quán cà phê",
+        "en": "Finding a Café"
+      },
+      "description": {
+        "vi": "Trời tối, Ben đi quá quán cà phê và gọi cho Emma. Emma chỉ đường quay lại và đã gọi sẵn đồ uống.",
+        "en": "It is dark and Ben walks past the café. Emma guides him back by phone and has already ordered his drink."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Emma, I walked for ten minutes, but I still can't find it.",
+      "translation": "Emma, mình đi bộ mười phút rồi mà vẫn chưa thấy quán.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Don't worry, I can guide you. What can you see around you?",
+      "translation": "Đừng lo, mình chỉ cho. Xung quanh cậu có gì?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I'm standing outside a bookshop, and there's a bank across the street.",
+      "translation": "Mình đang đứng ngoài hiệu sách, bên kia đường có ngân hàng.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "You walked too far when you passed the second corner.",
+      "translation": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Should I go back, or is there a quicker way from here?",
+      "translation": "Mình nên quay lại, hay từ đây có đường nào nhanh hơn?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "Cross the street, because the other side is easier to follow.",
+      "translation": "Cậu qua đường đi, vì bên kia dễ đi theo hơn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "It's darker than I thought, so the signs are hard to read.",
+      "translation": "Trời tối hơn mình tưởng, nên biển hiệu khó đọc.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "You will see a red roof with warm lights under it.",
+      "translation": "Cậu sẽ thấy mái hiên đỏ có đèn vàng bên dưới.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "I think I see it. Is it the one beside the bakery?",
+      "translation": "Hình như mình thấy rồi. Cái cạnh tiệm bánh đúng không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Yes, and you should come in quickly before your coffee gets cold.",
+      "translation": "Đúng, cậu vào nhanh đi kẻo cà phê nguội.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "You ordered for me already? That's really kind of you.",
+      "translation": "Cậu gọi sẵn cho mình rồi à? Tốt quá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Of course, because I know you always choose the same drink.",
+      "translation": "Tất nhiên, vì mình biết cậu lúc nào cũng uống món đó.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Ben",
+      "text": "Great. Can you wave when I walk past the window?",
+      "translation": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-ben.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/ben-07.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Emma",
+      "text": "Sure. I'm at the table by the door, so you can't miss me.",
+      "translation": "Được. Mình ngồi bàn cạnh cửa, cậu không thể không thấy.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-a-cafe/bg-emma.webp",
+      "audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-a-cafe/audio/emma-07.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "guide",
+      "pronunciation": "/ɡaɪd/",
+      "meaning": "chỉ đường",
+      "example": "Don't worry, I can guide you. What can you see around you?",
+      "exampleVietnamese": "Đừng lo, mình chỉ cho. Xung quanh cậu có gì?"
+    },
+    {
+      "word": "corner",
+      "pronunciation": "/ˈkɔːrnər/",
+      "meaning": "góc đường",
+      "example": "You walked too far when you passed the second corner.",
+      "exampleVietnamese": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai."
+    },
+    {
+      "word": "roof",
+      "pronunciation": "/ruːf/",
+      "meaning": "mái",
+      "example": "You will see a red roof with warm lights under it.",
+      "exampleVietnamese": "Cậu sẽ thấy mái hiên đỏ có đèn vàng bên dưới."
+    },
+    {
+      "word": "beside",
+      "pronunciation": "/bɪˈsaɪd/",
+      "meaning": "bên cạnh",
+      "example": "I think I see it. Is it the one beside the bakery?",
+      "exampleVietnamese": "Hình như mình thấy rồi. Cái cạnh tiệm bánh đúng không?"
+    },
+    {
+      "word": "already",
+      "pronunciation": "/ɔːlˈredi/",
+      "meaning": "rồi, sẵn",
+      "example": "You ordered for me already? That's really kind of you.",
+      "exampleVietnamese": "Cậu gọi sẵn cho mình rồi à? Tốt quá."
+    },
+    {
+      "word": "wave",
+      "pronunciation": "/weɪv/",
+      "meaning": "vẫy tay",
+      "example": "Great. Can you wave when I walk past the window?",
+      "exampleVietnamese": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?"
+    },
+    {
+      "word": "too far",
+      "pronunciation": "/tuː fɑːr/",
+      "meaning": "quá xa",
+      "example": "You walked too far when you passed the second corner.",
+      "exampleVietnamese": "Cậu đi quá rồi, từ lúc qua góc đường thứ hai."
+    },
+    {
+      "word": "go back",
+      "pronunciation": "/ɡoʊ bæk/",
+      "meaning": "quay lại",
+      "example": "Should I go back, or is there a quicker way from here?",
+      "exampleVietnamese": "Mình nên quay lại, hay từ đây có đường nào nhanh hơn?"
+    },
+    {
+      "word": "Of course",
+      "pronunciation": "/əv kɔːrs/",
+      "meaning": "tất nhiên",
+      "example": "Of course, because I know you always choose the same drink.",
+      "exampleVietnamese": "Tất nhiên, vì mình biết cậu lúc nào cũng uống món đó."
+    },
+    {
+      "word": "walk past",
+      "pronunciation": "/wɔːk pæst/",
+      "meaning": "đi ngang qua",
+      "example": "Great. Can you wave when I walk past the window?",
+      "exampleVietnamese": "Tuyệt. Mình đi ngang cửa sổ thì cậu vẫy tay nha?"
+    }
+  ]
+}

@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-v6",
+  "dialogueId": "going-to-the-supermarket",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, đang làm quen đường sá trong thành phố."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, rành đường và chỉ đường cho Ben."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lần nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "vẫn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-learning": {
+      "word": "learning",
+      "meaning": "làm quen",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-city": {
+      "word": "city",
+      "meaning": "thành phố",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-supermarket": {
+      "word": "supermarket",
+      "meaning": "siêu thị",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-traffic": {
+      "word": "traffic",
+      "meaning": "giao thông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-lights": {
+      "word": "lights",
+      "meaning": "đèn",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-traffic-lights": {
+      "word": "traffic lights",
+      "meaning": "đèn giao thông",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-corner": {
+      "word": "corner",
+      "meaning": "góc đường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-past": {
+      "word": "past",
+      "meaning": "qua",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "rẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "phải",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-shop": {
+      "word": "shop",
+      "meaning": "cửa hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "như",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-look-like": {
+      "word": "look like",
+      "meaning": "trông giống",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-green": {
+      "word": "green",
+      "meaning": "xanh lá",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-sign": {
+      "word": "sign",
+      "meaning": "biển hiệu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are-2": {
+      "word": "are",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-shopping": {
+      "word": "shopping",
+      "meaning": "mua hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-carts": {
+      "word": "carts",
+      "meaning": "xe đẩy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-outside": {
+      "word": "outside",
+      "meaning": "bên ngoài",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-shopping-carts": {
+      "word": "shopping carts",
+      "meaning": "xe đẩy mua hàng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-flowers": {
+      "word": "flowers",
+      "meaning": "hoa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "mua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "đồ ăn",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-luck": {
+      "word": "luck",
+      "meaning": "may mắn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "tận hưởng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bạn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-shopping-2": {
+      "word": "shopping",
+      "meaning": "buổi mua sắm",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-good-luck": {
+      "word": "good luck",
+      "meaning": "chúc may mắn",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Hi again! I'm still learning this city.",
+      "translation": "Chào bạn lần nữa! Mình vẫn đang làm quen thành phố.",
+      "tokens": [
+        "Hi",
+        "again",
+        "I'm",
+        "still",
+        "learning",
+        "this",
+        "city"
+      ],
+      "words": [
+        "word-hi",
+        "word-again",
+        "word-i'm",
+        "word-still",
+        "word-learning",
+        "word-this",
+        "word-city"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Hi! Where do you want to go?",
+      "translation": "Chào! Bạn muốn đi đâu?",
+      "tokens": [
+        "Hi",
+        "Where",
+        "do",
+        "you",
+        "want",
+        "to",
+        "go"
+      ],
+      "words": [
+        "word-hi",
+        "word-where",
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-to",
+        "word-go"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I want to find the supermarket.",
+      "translation": "Mình muốn tìm siêu thị.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "find",
+        "the",
+        "supermarket"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-find",
+        "word-the",
+        "word-supermarket"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Can you see the traffic lights?",
+      "translation": "Bạn thấy đèn giao thông không?",
+      "tokens": [
+        "Can",
+        "you",
+        "see",
+        "the",
+        "traffic",
+        "lights"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-see",
+        "word-the",
+        "word-traffic",
+        "word-lights"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "traffic lights",
+          "entry": "phrase-traffic-lights"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Yes, they are near the corner.",
+      "translation": "Có, đèn ở gần góc đường.",
+      "tokens": [
+        "Yes",
+        "they",
+        "are",
+        "near",
+        "the",
+        "corner"
+      ],
+      "words": [
+        "word-yes",
+        "word-they",
+        "word-are",
+        "word-near",
+        "word-the",
+        "word-corner"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Walk past them and turn right.",
+      "translation": "Đi qua đèn rồi rẽ phải.",
+      "tokens": [
+        "Walk",
+        "past",
+        "them",
+        "and",
+        "turn",
+        "right"
+      ],
+      "words": [
+        "word-walk",
+        "word-past",
+        "word-them",
+        "word-and",
+        "word-turn",
+        "word-right"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "What does the shop look like?",
+      "translation": "Cửa hàng trông như thế nào?",
+      "tokens": [
+        "What",
+        "does",
+        "the",
+        "shop",
+        "look",
+        "like"
+      ],
+      "words": [
+        "word-what",
+        "word-does",
+        "word-the",
+        "word-shop",
+        "word-look",
+        "word-like"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "look like",
+          "entry": "phrase-look-like"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "It has a big green sign.",
+      "translation": "Nó có tấm biển lớn màu xanh lá.",
+      "tokens": [
+        "It",
+        "has",
+        "a",
+        "big",
+        "green",
+        "sign"
+      ],
+      "words": [
+        "word-it",
+        "word-has",
+        "word-a",
+        "word-big",
+        "word-green",
+        "word-sign"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Are there many shopping carts outside?",
+      "translation": "Bên ngoài có nhiều xe đẩy không?",
+      "tokens": [
+        "Are",
+        "there",
+        "many",
+        "shopping",
+        "carts",
+        "outside"
+      ],
+      "words": [
+        "word-are-2",
+        "word-there",
+        "word-many",
+        "word-shopping",
+        "word-carts",
+        "word-outside"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "shopping carts",
+          "entry": "phrase-shopping-carts"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Yes, and there are flowers, too.",
+      "translation": "Có, mà còn có cả hoa nữa.",
+      "tokens": [
+        "Yes",
+        "and",
+        "there",
+        "are",
+        "flowers",
+        "too"
+      ],
+      "words": [
+        "word-yes",
+        "word-and",
+        "word-there",
+        "word-are-2",
+        "word-flowers",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Great. I'm going to buy some food.",
+      "translation": "Tuyệt. Mình sẽ đi mua ít đồ ăn.",
+      "tokens": [
+        "Great",
+        "I'm",
+        "going",
+        "to",
+        "buy",
+        "some",
+        "food"
+      ],
+      "words": [
+        "word-great",
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-buy",
+        "word-some",
+        "word-food"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Good luck! Enjoy your shopping.",
+      "translation": "Chúc may mắn! Mua sắm vui nha.",
+      "tokens": [
+        "Good",
+        "luck",
+        "Enjoy",
+        "your",
+        "shopping"
+      ],
+      "words": [
+        "word-good",
+        "word-luck",
+        "word-enjoy",
+        "word-your",
+        "word-shopping-2"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Good luck",
+          "entry": "phrase-good-luck"
+        }
+      ]
+    }
+  }
+}

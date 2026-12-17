@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: asking-for-directions-v6/finding-the-bus-stop
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=asking-for-directions-v6, dialogueId=finding-the-bus-stop, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- asking-for-directions-v6 finding-the-bus-stop
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "asking-for-directions-v6",
+    "dialogueId": "finding-the-bus-stop",
+    "title": "Tìm trạm xe buýt",
+    "level": "a1",
+    "situation": "Ben mới đến thành phố và cần tìm trạm xe buýt. Emma chỉ đường cho Ben.",
+    "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+    "thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-the-bus-stop.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Hỏi đường (thử v6)",
+        "en": "Asking for Directions (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: hỏi và chỉ đường.",
+        "en": "A1 v6 rules test: asking for directions."
+      },
+      "title": {
+        "vi": "Tìm trạm xe buýt",
+        "en": "Finding the Bus Stop"
+      },
+      "description": {
+        "vi": "Ben mới đến thành phố và cần tìm trạm xe buýt. Emma chỉ đường cho Ben.",
+        "en": "Ben is new in the city and needs the bus stop. Emma shows him the way."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Excuse me. Can you help me?",
+      "translation": "Xin lỗi. Bạn giúp mình được không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Of course. Where are you going?",
+      "translation": "Được chứ. Bạn đang đi đâu?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I'm looking for the bus stop.",
+      "translation": "Mình đang tìm trạm xe buýt.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Do you see the bank over there?",
+      "translation": "Bạn có thấy ngân hàng đằng kia không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Yes, I can see it now.",
+      "translation": "Có, giờ mình thấy rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "Turn left next to the bank.",
+      "translation": "Rẽ trái ở cạnh ngân hàng nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Is it far from this street?",
+      "translation": "Nó có xa con đường này không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "No, it takes two minutes on foot.",
+      "translation": "Không, đi bộ mất hai phút thôi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Which bus goes to the town center?",
+      "translation": "Xe nào đi vào trung tâm vậy?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "The number four bus goes there.",
+      "translation": "Xe buýt số bốn đi đến đó.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "You're very helpful. Thank you so much.",
+      "translation": "Bạn nhiệt tình quá. Cảm ơn bạn nhiều.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "No problem. Have a nice day!",
+      "translation": "Không có gì. Chúc bạn một ngày vui!",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/finding-the-bus-stop/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "Excuse me",
+      "pronunciation": "/ɪkˈskjuːz miː/",
+      "meaning": "xin lỗi (để hỏi)",
+      "example": "Excuse me. Can you help me?",
+      "exampleVietnamese": "Xin lỗi. Bạn giúp mình được không?"
+    },
+    {
+      "word": "bus stop",
+      "pronunciation": "/ˈbʌs stɑːp/",
+      "meaning": "trạm xe buýt",
+      "example": "I'm looking for the bus stop.",
+      "exampleVietnamese": "Mình đang tìm trạm xe buýt."
+    },
+    {
+      "word": "bank",
+      "pronunciation": "/bæŋk/",
+      "meaning": "ngân hàng",
+      "example": "Do you see the bank over there?",
+      "exampleVietnamese": "Bạn có thấy ngân hàng đằng kia không?"
+    },
+    {
+      "word": "far",
+      "pronunciation": "/fɑːr/",
+      "meaning": "xa",
+      "example": "Is it far from this street?",
+      "exampleVietnamese": "Nó có xa con đường này không?"
+    },
+    {
+      "word": "on foot",
+      "pronunciation": "/ɑːn fʊt/",
+      "meaning": "đi bộ",
+      "example": "No, it takes two minutes on foot.",
+      "exampleVietnamese": "Không, đi bộ mất hai phút thôi."
+    },
+    {
+      "word": "town center",
+      "pronunciation": "/taʊn ˈsentər/",
+      "meaning": "trung tâm thị trấn",
+      "example": "Which bus goes to the town center?",
+      "exampleVietnamese": "Xe nào đi vào trung tâm vậy?"
+    },
+    {
+      "word": "helpful",
+      "pronunciation": "/ˈhelpfəl/",
+      "meaning": "nhiệt tình giúp đỡ",
+      "example": "You're very helpful. Thank you so much.",
+      "exampleVietnamese": "Bạn nhiệt tình quá. Cảm ơn bạn nhiều."
+    }
+  ]
+}

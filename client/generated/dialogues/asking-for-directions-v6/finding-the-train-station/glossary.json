@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-v6",
+  "dialogueId": "finding-the-train-station",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, đang làm quen đường sá trong thành phố."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, rành đường và chỉ đường cho Ben."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-train": {
+      "word": "train",
+      "meaning": "tàu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ticket": {
+      "word": "ticket",
+      "meaning": "vé",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-lakeside": {
+      "word": "lakeside",
+      "meaning": "Lakeside (tên nơi)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "buổi sáng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-machine": {
+      "word": "machine",
+      "meaning": "máy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-ticket-machine": {
+      "word": "ticket machine",
+      "meaning": "máy bán vé",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "bao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiêu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-how-much": {
+      "word": "how much",
+      "meaning": "bao nhiêu tiền",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "giá là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "năm",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "đô la",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-way": {
+      "word": "way",
+      "meaning": "chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-one-way": {
+      "word": "one way",
+      "meaning": "một chiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "nào",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-platform": {
+      "word": "platform",
+      "meaning": "sân ga",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "ra",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-four": {
+      "word": "four",
+      "meaning": "số bốn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "đằng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "kia",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-over-there": {
+      "word": "over there",
+      "meaning": "đằng kia",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "mấy",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "giờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-leave": {
+      "word": "leave",
+      "meaning": "chạy",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-what-time": {
+      "word": "what time",
+      "meaning": "mấy giờ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-leaves": {
+      "word": "leaves",
+      "meaning": "chạy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-hurry": {
+      "word": "hurry",
+      "meaning": "nhanh",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-up": {
+      "word": "up",
+      "meaning": "lên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-hurry-up": {
+      "word": "hurry up",
+      "meaning": "nhanh lên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-going-2": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-run": {
+      "word": "run",
+      "meaning": "chạy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "chúc có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "vui vẻ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-trip": {
+      "word": "trip",
+      "meaning": "chuyến đi",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Hi, Emma! I need a train ticket.",
+      "translation": "Chào Emma! Mình cần một vé tàu.",
+      "tokens": [
+        "Hi",
+        "Emma",
+        "I",
+        "need",
+        "a",
+        "train",
+        "ticket"
+      ],
+      "words": [
+        "word-hi",
+        "word-emma",
+        "word-i",
+        "word-need",
+        "word-a",
+        "word-train",
+        "word-ticket"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Hi, Ben! Where are you going today?",
+      "translation": "Chào Ben! Hôm nay cậu đi đâu?",
+      "tokens": [
+        "Hi",
+        "Ben",
+        "Where",
+        "are",
+        "you",
+        "going",
+        "today"
+      ],
+      "words": [
+        "word-hi",
+        "word-ben",
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-going",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I'm going to Lakeside this morning.",
+      "translation": "Sáng nay mình đi Lakeside.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "Lakeside",
+        "this",
+        "morning"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-lakeside",
+        "word-this",
+        "word-morning"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "You can use the ticket machine here.",
+      "translation": "Cậu dùng máy bán vé ở đây được.",
+      "tokens": [
+        "You",
+        "can",
+        "use",
+        "the",
+        "ticket",
+        "machine",
+        "here"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-use",
+        "word-the",
+        "word-ticket",
+        "word-machine",
+        "word-here"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "ticket machine",
+          "entry": "phrase-ticket-machine"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "How much is a ticket to Lakeside?",
+      "translation": "Vé đi Lakeside giá bao nhiêu?",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "a",
+        "ticket",
+        "to",
+        "Lakeside"
+      ],
+      "words": [
+        "word-how",
+        "word-much",
+        "word-is",
+        "word-a",
+        "word-ticket",
+        "word-to",
+        "word-lakeside"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "How much",
+          "entry": "phrase-how-much"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "It's five dollars for one way.",
+      "translation": "Một chiều là năm đô.",
+      "tokens": [
+        "It's",
+        "five",
+        "dollars",
+        "for",
+        "one",
+        "way"
+      ],
+      "words": [
+        "word-it's",
+        "word-five",
+        "word-dollars",
+        "word-for",
+        "word-one",
+        "word-way"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "one way",
+          "entry": "phrase-one-way"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Which platform do I need to take?",
+      "translation": "Mình cần ra sân ga số mấy?",
+      "tokens": [
+        "Which",
+        "platform",
+        "do",
+        "I",
+        "need",
+        "to",
+        "take"
+      ],
+      "words": [
+        "word-which",
+        "word-platform",
+        "word-do",
+        "word-i",
+        "word-need",
+        "word-to-2",
+        "word-take"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "You need platform four, over there.",
+      "translation": "Cậu cần sân ga số bốn, đằng kia.",
+      "tokens": [
+        "You",
+        "need",
+        "platform",
+        "four",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-you",
+        "word-need",
+        "word-platform",
+        "word-four",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "over there",
+          "entry": "phrase-over-there"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "What time does the train leave?",
+      "translation": "Mấy giờ tàu chạy?",
+      "tokens": [
+        "What",
+        "time",
+        "does",
+        "the",
+        "train",
+        "leave"
+      ],
+      "words": [
+        "word-what",
+        "word-time",
+        "word-does",
+        "word-the",
+        "word-train",
+        "word-leave"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "What time",
+          "entry": "phrase-what-time"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "It leaves in ten minutes. Hurry up!",
+      "translation": "Mười phút nữa chạy. Nhanh lên!",
+      "tokens": [
+        "It",
+        "leaves",
+        "in",
+        "ten",
+        "minutes",
+        "Hurry",
+        "up"
+      ],
+      "words": [
+        "word-it",
+        "word-leaves",
+        "word-in",
+        "word-ten",
+        "word-minutes",
+        "word-hurry",
+        "word-up"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "Hurry up",
+          "entry": "phrase-hurry-up"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Thanks. I'm going to run now.",
+      "translation": "Cảm ơn. Mình chạy ngay đây.",
+      "tokens": [
+        "Thanks",
+        "I'm",
+        "going",
+        "to",
+        "run",
+        "now"
+      ],
+      "words": [
+        "word-thanks",
+        "word-i'm",
+        "word-going-2",
+        "word-to-2",
+        "word-run",
+        "word-now"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Okay. Have a good trip, Ben!",
+      "translation": "Được. Đi vui nha Ben!",
+      "tokens": [
+        "Okay",
+        "Have",
+        "a",
+        "good",
+        "trip",
+        "Ben"
+      ],
+      "words": [
+        "word-okay",
+        "word-have",
+        "word-a",
+        "word-good",
+        "word-trip",
+        "word-ben"
+      ],
+      "phrases": []
+    }
+  }
+}

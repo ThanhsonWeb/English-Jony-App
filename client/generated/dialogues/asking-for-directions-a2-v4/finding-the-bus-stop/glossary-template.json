@@ -1,0 +1,976 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-a2-v4",
+  "dialogueId": "finding-the-bus-stop",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-completely": {
+      "word": "completely",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lost": {
+      "word": "lost",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-town": {
+      "word": "town",
+      "meaning": "",
+      "pos": []
+    },
+    "word-center": {
+      "word": "center",
+      "meaning": "",
+      "pos": []
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "",
+      "pos": []
+    },
+    "word-starts": {
+      "word": "starts",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "",
+      "pos": []
+    },
+    "word-number": {
+      "word": "number",
+      "meaning": "",
+      "pos": []
+    },
+    "word-four": {
+      "word": "four",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bus": {
+      "word": "bus",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "",
+      "pos": []
+    },
+    "word-waited": {
+      "word": "waited",
+      "meaning": "",
+      "pos": []
+    },
+    "word-across": {
+      "word": "across",
+      "meaning": "",
+      "pos": []
+    },
+    "word-street": {
+      "word": "street",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-stopped": {
+      "word": "stopped",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "",
+      "pos": []
+    },
+    "word-closed": {
+      "word": "closed",
+      "meaning": "",
+      "pos": []
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "",
+      "pos": []
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fixing": {
+      "word": "fixing",
+      "meaning": "",
+      "pos": []
+    },
+    "word-road": {
+      "word": "road",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-faster": {
+      "word": "faster",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walking": {
+      "word": "walking",
+      "meaning": "",
+      "pos": []
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "",
+      "pos": []
+    },
+    "word-just": {
+      "word": "just",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-takes": {
+      "word": "takes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "",
+      "pos": []
+    },
+    "word-forty": {
+      "word": "forty",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-often": {
+      "word": "often",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-comes": {
+      "word": "comes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-afternoon": {
+      "word": "afternoon",
+      "meaning": "",
+      "pos": []
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "",
+      "pos": []
+    },
+    "word-map": {
+      "word": "map",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wall": {
+      "word": "wall",
+      "meaning": "",
+      "pos": []
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-says": {
+      "word": "says",
+      "meaning": "",
+      "pos": []
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-miss": {
+      "word": "miss",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wave": {
+      "word": "wave",
+      "meaning": "",
+      "pos": []
+    },
+    "word-won't": {
+      "word": "won't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-off": {
+      "word": "off",
+      "meaning": "",
+      "pos": []
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-arrive": {
+      "word": "arrive",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-library": {
+      "word": "library",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you'll": {
+      "word": "you'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me, could you help me? I think I'm completely lost.",
+      "translation": "Xin lỗi, bạn giúp mình được không? Mình nghĩ mình lạc hẳn rồi.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "could",
+        "you",
+        "help",
+        "me",
+        "I",
+        "think",
+        "I'm",
+        "completely",
+        "lost"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-could",
+        "word-you",
+        "word-help",
+        "word-me",
+        "word-i",
+        "word-think",
+        "word-i'm",
+        "word-completely",
+        "word-lost"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Sure, I can try. Where do you need to go today?",
+      "translation": "Được, để mình thử. Hôm nay bạn cần đi đâu?",
+      "tokens": [
+        "Sure",
+        "I",
+        "can",
+        "try",
+        "Where",
+        "do",
+        "you",
+        "need",
+        "to",
+        "go",
+        "today"
+      ],
+      "words": [
+        "word-sure",
+        "word-i",
+        "word-can",
+        "word-try",
+        "word-where",
+        "word-do",
+        "word-you",
+        "word-need",
+        "word-to",
+        "word-go",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I have to get to the town center before my class starts.",
+      "translation": "Mình phải đến trung tâm trước khi vào học.",
+      "tokens": [
+        "I",
+        "have",
+        "to",
+        "get",
+        "to",
+        "the",
+        "town",
+        "center",
+        "before",
+        "my",
+        "class",
+        "starts"
+      ],
+      "words": [
+        "word-i",
+        "word-have",
+        "word-to",
+        "word-get",
+        "word-to",
+        "word-the",
+        "word-town",
+        "word-center",
+        "word-before",
+        "word-my",
+        "word-class",
+        "word-starts"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Then you should take the number four bus from this stop.",
+      "translation": "Vậy bạn nên bắt xe số bốn ở trạm này.",
+      "tokens": [
+        "Then",
+        "you",
+        "should",
+        "take",
+        "the",
+        "number",
+        "four",
+        "bus",
+        "from",
+        "this",
+        "stop"
+      ],
+      "words": [
+        "word-then",
+        "word-you",
+        "word-should",
+        "word-take",
+        "word-the",
+        "word-number",
+        "word-four",
+        "word-bus",
+        "word-from",
+        "word-this",
+        "word-stop"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "I waited across the street, but no bus stopped there.",
+      "translation": "Mình đợi bên kia đường mà chẳng xe nào dừng.",
+      "tokens": [
+        "I",
+        "waited",
+        "across",
+        "the",
+        "street",
+        "but",
+        "no",
+        "bus",
+        "stopped",
+        "there"
+      ],
+      "words": [
+        "word-i",
+        "word-waited",
+        "word-across",
+        "word-the",
+        "word-street",
+        "word-but",
+        "word-no",
+        "word-bus",
+        "word-stopped",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "That stop was closed last week because they are fixing the road.",
+      "translation": "Trạm đó đóng từ tuần trước vì người ta đang sửa đường.",
+      "tokens": [
+        "That",
+        "stop",
+        "was",
+        "closed",
+        "last",
+        "week",
+        "because",
+        "they",
+        "are",
+        "fixing",
+        "the",
+        "road"
+      ],
+      "words": [
+        "word-that",
+        "word-stop",
+        "word-was",
+        "word-closed",
+        "word-last",
+        "word-week",
+        "word-because",
+        "word-they",
+        "word-are",
+        "word-fixing",
+        "word-the",
+        "word-road"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Is the bus faster than walking, or should I just walk?",
+      "translation": "Đi xe buýt nhanh hơn đi bộ không, hay mình cứ đi bộ?",
+      "tokens": [
+        "Is",
+        "the",
+        "bus",
+        "faster",
+        "than",
+        "walking",
+        "or",
+        "should",
+        "I",
+        "just",
+        "walk"
+      ],
+      "words": [
+        "word-is",
+        "word-the",
+        "word-bus",
+        "word-faster",
+        "word-than",
+        "word-walking",
+        "word-or",
+        "word-should",
+        "word-i",
+        "word-just",
+        "word-walk"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "The bus is much faster, because walking takes about forty minutes.",
+      "translation": "Xe buýt nhanh hơn nhiều, vì đi bộ mất chừng bốn mươi phút.",
+      "tokens": [
+        "The",
+        "bus",
+        "is",
+        "much",
+        "faster",
+        "because",
+        "walking",
+        "takes",
+        "about",
+        "forty",
+        "minutes"
+      ],
+      "words": [
+        "word-the",
+        "word-bus",
+        "word-is",
+        "word-much",
+        "word-faster",
+        "word-because",
+        "word-walking",
+        "word-takes",
+        "word-about",
+        "word-forty",
+        "word-minutes"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Do you know how often it comes in the afternoon?",
+      "translation": "Bạn biết buổi chiều bao lâu có một chuyến không?",
+      "tokens": [
+        "Do",
+        "you",
+        "know",
+        "how",
+        "often",
+        "it",
+        "comes",
+        "in",
+        "the",
+        "afternoon"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-know",
+        "word-how",
+        "word-often",
+        "word-it",
+        "word-comes",
+        "word-in",
+        "word-the",
+        "word-afternoon"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "You could check the map on the wall if you're not sure.",
+      "translation": "Nếu chưa chắc, bạn xem bản đồ trên tường cũng được.",
+      "tokens": [
+        "You",
+        "could",
+        "check",
+        "the",
+        "map",
+        "on",
+        "the",
+        "wall",
+        "if",
+        "you're",
+        "not",
+        "sure"
+      ],
+      "words": [
+        "word-you",
+        "word-could",
+        "word-check",
+        "word-the",
+        "word-map",
+        "word-on",
+        "word-the",
+        "word-wall",
+        "word-if",
+        "word-you're",
+        "word-not",
+        "word-sure"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "It says every ten minutes, so I didn't miss much.",
+      "translation": "Ghi là mười phút một chuyến, vậy mình chưa lỡ gì nhiều.",
+      "tokens": [
+        "It",
+        "says",
+        "every",
+        "ten",
+        "minutes",
+        "so",
+        "I",
+        "didn't",
+        "miss",
+        "much"
+      ],
+      "words": [
+        "word-it",
+        "word-says",
+        "word-every",
+        "word-ten",
+        "word-minutes",
+        "word-so",
+        "word-i",
+        "word-didn't",
+        "word-miss",
+        "word-much"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Look, here it comes. You should wave, or it won't stop.",
+      "translation": "Kìa, xe tới rồi. Bạn vẫy tay đi, không là xe không dừng.",
+      "tokens": [
+        "Look",
+        "here",
+        "it",
+        "comes",
+        "You",
+        "should",
+        "wave",
+        "or",
+        "it",
+        "won't",
+        "stop"
+      ],
+      "words": [
+        "word-look",
+        "word-here",
+        "word-it",
+        "word-comes",
+        "word-you",
+        "word-should",
+        "word-wave",
+        "word-or",
+        "word-it",
+        "word-won't",
+        "word-stop"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Thank you so much. Where should I get off when we arrive?",
+      "translation": "Cảm ơn bạn nhiều. Đến nơi thì mình nên xuống ở đâu?",
+      "tokens": [
+        "Thank",
+        "you",
+        "so",
+        "much",
+        "Where",
+        "should",
+        "I",
+        "get",
+        "off",
+        "when",
+        "we",
+        "arrive"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-so",
+        "word-much",
+        "word-where",
+        "word-should",
+        "word-i",
+        "word-get",
+        "word-off",
+        "word-when",
+        "word-we",
+        "word-arrive"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Get off at the library, and you'll see the center right there.",
+      "translation": "Xuống ở thư viện, bạn sẽ thấy trung tâm ngay đó.",
+      "tokens": [
+        "Get",
+        "off",
+        "at",
+        "the",
+        "library",
+        "and",
+        "you'll",
+        "see",
+        "the",
+        "center",
+        "right",
+        "there"
+      ],
+      "words": [
+        "word-get",
+        "word-off",
+        "word-at",
+        "word-the",
+        "word-library",
+        "word-and",
+        "word-you'll",
+        "word-see",
+        "word-the",
+        "word-center",
+        "word-right",
+        "word-there"
+      ],
+      "phrases": []
+    }
+  }
+}

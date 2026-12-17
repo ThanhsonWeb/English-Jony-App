@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "asking-for-directions-v6",
+  "dialogueId": "finding-the-bus-stop",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looking": {
+      "word": "looking",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bus": {
+      "word": "bus",
+      "meaning": "",
+      "pos": []
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bank": {
+      "word": "bank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "",
+      "pos": []
+    },
+    "word-left": {
+      "word": "left",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-far": {
+      "word": "far",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-street": {
+      "word": "street",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-takes": {
+      "word": "takes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-foot": {
+      "word": "foot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "",
+      "pos": []
+    },
+    "word-goes": {
+      "word": "goes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-town": {
+      "word": "town",
+      "meaning": "",
+      "pos": []
+    },
+    "word-center": {
+      "word": "center",
+      "meaning": "",
+      "pos": []
+    },
+    "word-number": {
+      "word": "number",
+      "meaning": "",
+      "pos": []
+    },
+    "word-four": {
+      "word": "four",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-helpful": {
+      "word": "helpful",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me. Can you help me?",
+      "translation": "Xin lỗi. Bạn giúp mình được không?",
+      "tokens": [
+        "Excuse",
+        "me",
+        "Can",
+        "you",
+        "help",
+        "me"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-can",
+        "word-you",
+        "word-help",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Of course. Where are you going?",
+      "translation": "Được chứ. Bạn đang đi đâu?",
+      "tokens": [
+        "Of",
+        "course",
+        "Where",
+        "are",
+        "you",
+        "going"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-where",
+        "word-are",
+        "word-you",
+        "word-going"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I'm looking for the bus stop.",
+      "translation": "Mình đang tìm trạm xe buýt.",
+      "tokens": [
+        "I'm",
+        "looking",
+        "for",
+        "the",
+        "bus",
+        "stop"
+      ],
+      "words": [
+        "word-i'm",
+        "word-looking",
+        "word-for",
+        "word-the",
+        "word-bus",
+        "word-stop"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Do you see the bank over there?",
+      "translation": "Bạn có thấy ngân hàng đằng kia không?",
+      "tokens": [
+        "Do",
+        "you",
+        "see",
+        "the",
+        "bank",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-see",
+        "word-the",
+        "word-bank",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Yes, I can see it now.",
+      "translation": "Có, giờ mình thấy rồi.",
+      "tokens": [
+        "Yes",
+        "I",
+        "can",
+        "see",
+        "it",
+        "now"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-can",
+        "word-see",
+        "word-it",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Turn left next to the bank.",
+      "translation": "Rẽ trái ở cạnh ngân hàng nhé.",
+      "tokens": [
+        "Turn",
+        "left",
+        "next",
+        "to",
+        "the",
+        "bank"
+      ],
+      "words": [
+        "word-turn",
+        "word-left",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-bank"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Is it far from this street?",
+      "translation": "Nó có xa con đường này không?",
+      "tokens": [
+        "Is",
+        "it",
+        "far",
+        "from",
+        "this",
+        "street"
+      ],
+      "words": [
+        "word-is",
+        "word-it",
+        "word-far",
+        "word-from",
+        "word-this",
+        "word-street"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "No, it takes two minutes on foot.",
+      "translation": "Không, đi bộ mất hai phút thôi.",
+      "tokens": [
+        "No",
+        "it",
+        "takes",
+        "two",
+        "minutes",
+        "on",
+        "foot"
+      ],
+      "words": [
+        "word-no",
+        "word-it",
+        "word-takes",
+        "word-two",
+        "word-minutes",
+        "word-on",
+        "word-foot"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Which bus goes to the town center?",
+      "translation": "Xe nào đi vào trung tâm vậy?",
+      "tokens": [
+        "Which",
+        "bus",
+        "goes",
+        "to",
+        "the",
+        "town",
+        "center"
+      ],
+      "words": [
+        "word-which",
+        "word-bus",
+        "word-goes",
+        "word-to",
+        "word-the",
+        "word-town",
+        "word-center"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "The number four bus goes there.",
+      "translation": "Xe buýt số bốn đi đến đó.",
+      "tokens": [
+        "The",
+        "number",
+        "four",
+        "bus",
+        "goes",
+        "there"
+      ],
+      "words": [
+        "word-the",
+        "word-number",
+        "word-four",
+        "word-bus",
+        "word-goes",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "You're very helpful. Thank you so much.",
+      "translation": "Bạn nhiệt tình quá. Cảm ơn bạn nhiều.",
+      "tokens": [
+        "You're",
+        "very",
+        "helpful",
+        "Thank",
+        "you",
+        "so",
+        "much"
+      ],
+      "words": [
+        "word-you're",
+        "word-very",
+        "word-helpful",
+        "word-thank",
+        "word-you",
+        "word-so",
+        "word-much"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "No problem. Have a nice day!",
+      "translation": "Không có gì. Chúc bạn một ngày vui!",
+      "tokens": [
+        "No",
+        "problem",
+        "Have",
+        "a",
+        "nice",
+        "day"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-have",
+        "word-a",
+        "word-nice",
+        "word-day"
+      ],
+      "phrases": []
+    }
+  }
+}

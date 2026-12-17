@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: asking-for-directions-v6/going-to-the-supermarket
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=asking-for-directions-v6, dialogueId=going-to-the-supermarket, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- asking-for-directions-v6 going-to-the-supermarket
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "asking-for-directions-v6",
+    "dialogueId": "going-to-the-supermarket",
+    "title": "Đi đến siêu thị",
+    "level": "a1",
+    "situation": "Ben gặp lại Emma và hỏi đường đến siêu thị có biển xanh.",
+    "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+    "thumbnail": "/dialogue/asking-for-directions/thumbnails/going-to-the-supermarket.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Hỏi đường (thử v6)",
+        "en": "Asking for Directions (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: hỏi và chỉ đường.",
+        "en": "A1 v6 rules test: asking for directions."
+      },
+      "title": {
+        "vi": "Đi đến siêu thị",
+        "en": "Going to the Supermarket"
+      },
+      "description": {
+        "vi": "Ben gặp lại Emma và hỏi đường đến siêu thị có biển xanh.",
+        "en": "Ben meets Emma again and asks the way to the supermarket with the green sign."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Hi again! I'm still learning this city.",
+      "translation": "Chào bạn lần nữa! Mình vẫn đang làm quen thành phố.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Hi! Where do you want to go?",
+      "translation": "Chào! Bạn muốn đi đâu?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I want to find the supermarket.",
+      "translation": "Mình muốn tìm siêu thị.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Can you see the traffic lights?",
+      "translation": "Bạn thấy đèn giao thông không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Yes, they are near the corner.",
+      "translation": "Có, đèn ở gần góc đường.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "Walk past them and turn right.",
+      "translation": "Đi qua đèn rồi rẽ phải.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "What does the shop look like?",
+      "translation": "Cửa hàng trông như thế nào?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "It has a big green sign.",
+      "translation": "Nó có tấm biển lớn màu xanh lá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Are there many shopping carts outside?",
+      "translation": "Bên ngoài có nhiều xe đẩy không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Yes, and there are flowers, too.",
+      "translation": "Có, mà còn có cả hoa nữa.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Great. I'm going to buy some food.",
+      "translation": "Tuyệt. Mình sẽ đi mua ít đồ ăn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Good luck! Enjoy your shopping.",
+      "translation": "Chúc may mắn! Mua sắm vui nha.",
+      "practicePriority": "important",
+      "scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+      "audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "city",
+      "pronunciation": "/ˈsɪti/",
+      "meaning": "thành phố",
+      "example": "Hi again! I'm still learning this city.",
+      "exampleVietnamese": "Chào bạn lần nữa! Mình vẫn đang làm quen thành phố."
+    },
+    {
+      "word": "supermarket",
+      "pronunciation": "/ˈsuːpərmɑːrkɪt/",
+      "meaning": "siêu thị",
+      "example": "I want to find the supermarket.",
+      "exampleVietnamese": "Mình muốn tìm siêu thị."
+    },
+    {
+      "word": "traffic lights",
+      "pronunciation": "/ˈtræfɪk laɪts/",
+      "meaning": "đèn giao thông",
+      "example": "Can you see the traffic lights?",
+      "exampleVietnamese": "Bạn thấy đèn giao thông không?"
+    },
+    {
+      "word": "corner",
+      "pronunciation": "/ˈkɔːrnər/",
+      "meaning": "góc đường",
+      "example": "Yes, they are near the corner.",
+      "exampleVietnamese": "Có, đèn ở gần góc đường."
+    },
+    {
+      "word": "sign",
+      "pronunciation": "/saɪn/",
+      "meaning": "biển hiệu",
+      "example": "It has a big green sign.",
+      "exampleVietnamese": "Nó có tấm biển lớn màu xanh lá."
+    },
+    {
+      "word": "shopping carts",
+      "pronunciation": "/ˈʃɑːpɪŋ kɑːrts/",
+      "meaning": "xe đẩy mua hàng",
+      "example": "Are there many shopping carts outside?",
+      "exampleVietnamese": "Bên ngoài có nhiều xe đẩy không?"
+    },
+    {
+      "word": "flowers",
+      "pronunciation": "/ˈflaʊərz/",
+      "meaning": "hoa",
+      "example": "Yes, and there are flowers, too.",
+      "exampleVietnamese": "Có, mà còn có cả hoa nữa."
+    }
+  ]
+}

@@ -1,0 +1,1184 @@
+{
+	"metadata": {
+		"courseId": "asking-for-directions-v6",
+		"dialogueId": "going-to-the-supermarket",
+		"title": "Đi đến siêu thị",
+		"level": "a1",
+		"situation": "Ben gặp lại Emma và hỏi đường đến siêu thị có biển xanh.",
+		"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+		"thumbnail": "/dialogue/asking-for-directions/thumbnails/going-to-the-supermarket.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Hỏi đường",
+				"en": "Asking for Directions"
+			},
+			"courseDescription": {
+				"vi": "Học cách hỏi và chỉ đường qua những tình huống thực tế.",
+				"en": "Learn to ask for and give directions in everyday situations."
+			},
+			"title": {
+				"vi": "Đi đến siêu thị",
+				"en": "Going to the Supermarket"
+			},
+			"description": {
+				"vi": "Ben gặp lại Emma và hỏi đường đến siêu thị có biển xanh.",
+				"en": "Ben meets Emma again and asks the way to the supermarket with the green sign."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Hi again! I'm still learning this city.",
+			"translation": "Chào bạn lần nữa! Mình vẫn đang làm quen thành phố.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Hi! Where do you want to go?",
+			"translation": "Chào! Bạn muốn đi đâu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I want to find the supermarket.",
+			"translation": "Mình muốn tìm siêu thị.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "Can you see the traffic lights?",
+			"translation": "Bạn thấy đèn giao thông không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Yes, they are near the corner.",
+			"translation": "Có, đèn ở gần góc đường.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Walk past them and turn right.",
+			"translation": "Đi qua đèn rồi rẽ phải.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "What does the shop look like?",
+			"translation": "Cửa hàng trông như thế nào?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "It has a big green sign.",
+			"translation": "Nó có tấm biển lớn màu xanh lá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Are there many shopping carts outside?",
+			"translation": "Bên ngoài có nhiều xe đẩy không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Yes, and there are flowers, too.",
+			"translation": "Có, mà còn có cả hoa nữa.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Great. I'm going to buy some food.",
+			"translation": "Tuyệt. Mình sẽ đi mua ít đồ ăn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Good luck! Enjoy your shopping.",
+			"translation": "Chúc may mắn! Mua sắm vui nha.",
+			"practicePriority": "important",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "city",
+			"pronunciation": "/ˈsɪti/",
+			"meaning": "thành phố",
+			"example": "Hi again! I'm still learning this city.",
+			"exampleVietnamese": "Chào bạn lần nữa! Mình vẫn đang làm quen thành phố."
+		},
+		{
+			"word": "supermarket",
+			"pronunciation": "/ˈsuːpərmɑːrkɪt/",
+			"meaning": "siêu thị",
+			"example": "I want to find the supermarket.",
+			"exampleVietnamese": "Mình muốn tìm siêu thị."
+		},
+		{
+			"word": "traffic lights",
+			"pronunciation": "/ˈtræfɪk laɪts/",
+			"meaning": "đèn giao thông",
+			"example": "Can you see the traffic lights?",
+			"exampleVietnamese": "Bạn thấy đèn giao thông không?"
+		},
+		{
+			"word": "corner",
+			"pronunciation": "/ˈkɔːrnər/",
+			"meaning": "góc đường",
+			"example": "Yes, they are near the corner.",
+			"exampleVietnamese": "Có, đèn ở gần góc đường."
+		},
+		{
+			"word": "sign",
+			"pronunciation": "/saɪn/",
+			"meaning": "biển hiệu",
+			"example": "It has a big green sign.",
+			"exampleVietnamese": "Nó có tấm biển lớn màu xanh lá."
+		},
+		{
+			"word": "shopping carts",
+			"pronunciation": "/ˈʃɑːpɪŋ kɑːrts/",
+			"meaning": "xe đẩy mua hàng",
+			"example": "Are there many shopping carts outside?",
+			"exampleVietnamese": "Bên ngoài có nhiều xe đẩy không?"
+		},
+		{
+			"word": "flowers",
+			"pronunciation": "/ˈflaʊərz/",
+			"meaning": "hoa",
+			"example": "Yes, and there are flowers, too.",
+			"exampleVietnamese": "Có, mà còn có cả hoa nữa."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“still” = vẫn.",
+						"“city” = thành phố."
+					],
+					"en": [
+						"“still” means even now.",
+						"“city” is a big town."
+					]
+				}
+			},
+			"parts": [
+				"Hi again! I'm ",
+				" learning this ",
+				"."
+			],
+			"answers": [
+				"still",
+				"city"
+			],
+			"blankFeedback": [
+				"“still” = vẫn.",
+				"“city” = thành phố."
+			],
+			"speaker": "Ben",
+			"transcript": "Hi again! I'm still learning this city.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Hi!` đứng đầu, rồi câu hỏi `Where do you want to go?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Hi!` đứng đầu, rồi câu hỏi `Where do you want to go?`",
+					"en": "`Hi!` comes first, then `Where do you want to go?`"
+				}
+			},
+			"words": [
+				"do",
+				"Hi!",
+				"want",
+				"Where",
+				"go?",
+				"you",
+				"to"
+			],
+			"answer": "Hi! Where do you want to go?",
+			"speaker": "Emma",
+			"transcript": "Hi! Where do you want to go?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“want” = muốn.",
+						"“supermarket” = siêu thị."
+					],
+					"en": [
+						"“want” means would like.",
+						"“supermarket” is a big food shop."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" to find the ",
+				"."
+			],
+			"answers": [
+				"want",
+				"supermarket"
+			],
+			"blankFeedback": [
+				"“want” = muốn.",
+				"“supermarket” = siêu thị."
+			],
+			"speaker": "Ben",
+			"transcript": "I want to find the supermarket.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để chê siêu thị",
+				"Để mời Emma đi cùng",
+				"Để nói nơi mình muốn đến",
+				"Để hỏi giá đồ ăn"
+			],
+			"answer": "Để nói nơi mình muốn đến",
+			"optionFeedback": [
+				"Ben chưa đến đó.",
+				"Ben không mời.",
+				"Đúng. Ben muốn tìm siêu thị.",
+				"Ben không hỏi giá."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để chê siêu thị",
+						"en": "To complain about the shop"
+					},
+					{
+						"vi": "Để mời Emma đi cùng",
+						"en": "To invite Emma"
+					},
+					{
+						"vi": "Để nói nơi mình muốn đến",
+						"en": "To say where he wants to go"
+					},
+					{
+						"vi": "Để hỏi giá đồ ăn",
+						"en": "To ask food prices"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben chưa đến đó.",
+						"en": "He has not been there."
+					},
+					{
+						"vi": "Ben không mời.",
+						"en": "Ben does not invite her."
+					},
+					{
+						"vi": "Đúng. Ben muốn tìm siêu thị.",
+						"en": "Correct. He wants the supermarket."
+					},
+					{
+						"vi": "Ben không hỏi giá.",
+						"en": "He does not ask prices."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I want to find the supermarket.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“see” = thấy.",
+						"`traffic lights` = đèn giao thông."
+					],
+					"en": [
+						"“see” means notice with your eyes.",
+						"`traffic lights` control the road."
+					]
+				}
+			},
+			"parts": [
+				"Can you ",
+				" the traffic ",
+				"?"
+			],
+			"answers": [
+				"see",
+				"lights"
+			],
+			"blankFeedback": [
+				"“see” = thấy.",
+				"`traffic lights` = đèn giao thông."
+			],
+			"speaker": "Emma",
+			"transcript": "Can you see the traffic lights?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you see the traffic lights?`",
+			"options": [
+				"`Are`",
+				"`Can`",
+				"`Is`",
+				"`Am`"
+			],
+			"answer": "`Can`",
+			"optionFeedback": [
+				"`Are you see` là sai.",
+				"Đúng. `Can you see…?` hỏi có thấy không.",
+				"`Is` không đi với `you`.",
+				"`Am` chỉ đi với `I`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you see the traffic lights?`",
+					"en": "Choose the correct word: `___ you see the traffic lights?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Can`",
+						"en": "`Can`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Am`",
+						"en": "`Am`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are you see` là sai.",
+						"en": "`Are you see` is wrong."
+					},
+					{
+						"vi": "Đúng. `Can you see…?` hỏi có thấy không.",
+						"en": "Correct. `Can you see…?`"
+					},
+					{
+						"vi": "`Is` không đi với `you`.",
+						"en": "`Is` does not go with `you`."
+					},
+					{
+						"vi": "`Am` chỉ đi với `I`.",
+						"en": "`Am` only goes with `I`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Can you see the traffic lights?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“near” = gần.",
+						"“corner” = góc đường."
+					],
+					"en": [
+						"“near” means not far.",
+						"“corner” is where streets meet."
+					]
+				}
+			},
+			"parts": [
+				"Yes, they are ",
+				" the ",
+				"."
+			],
+			"answers": [
+				"near",
+				"corner"
+			],
+			"blankFeedback": [
+				"“near” = gần.",
+				"“corner” = góc đường."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, they are near the corner.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Walk past them` đứng trước, rồi `and turn right`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Walk past them` đứng trước, rồi `and turn right`.",
+					"en": "`Walk past them` comes first, then `and turn right`."
+				}
+			},
+			"words": [
+				"them",
+				"turn",
+				"Walk",
+				"right.",
+				"past",
+				"and"
+			],
+			"answer": "Walk past them and turn right.",
+			"speaker": "Emma",
+			"transcript": "Walk past them and turn right.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Qua đèn giao thông thì rẽ hướng nào?",
+			"options": [
+				"Rẽ phải",
+				"Rẽ trái",
+				"Đi thẳng mãi",
+				"Quay lại"
+			],
+			"answer": "Rẽ phải",
+			"optionFeedback": [
+				"Đúng. `turn right`.",
+				"Emma nói `right`.",
+				"Emma bảo rẽ.",
+				"Không cần quay lại."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Qua đèn giao thông thì rẽ hướng nào?",
+					"en": "Which way after the lights?"
+				},
+				"options": [
+					{
+						"vi": "Rẽ phải",
+						"en": "Right"
+					},
+					{
+						"vi": "Rẽ trái",
+						"en": "Left"
+					},
+					{
+						"vi": "Đi thẳng mãi",
+						"en": "Keep going straight"
+					},
+					{
+						"vi": "Quay lại",
+						"en": "Go back"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `turn right`.",
+						"en": "Correct. Turn right."
+					},
+					{
+						"vi": "Emma nói `right`.",
+						"en": "Emma says `right`."
+					},
+					{
+						"vi": "Emma bảo rẽ.",
+						"en": "Emma says to turn."
+					},
+					{
+						"vi": "Không cần quay lại.",
+						"en": "No need to go back."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Walk past them and turn right.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`What … look like?` = trông thế nào?",
+						"“like” đi với look để hỏi hình dáng."
+					],
+					"en": [
+						"“What” asks about a thing.",
+						"`look like` asks how it looks."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" does the shop look ",
+				"?"
+			],
+			"answers": [
+				"What",
+				"like"
+			],
+			"blankFeedback": [
+				"`What … look like?` = trông thế nào?",
+				"“like” đi với look để hỏi hình dáng."
+			],
+			"speaker": "Ben",
+			"transcript": "What does the shop look like?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`It has` đứng đầu, rồi `a big green sign`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`It has` đứng đầu, rồi `a big green sign`.",
+					"en": "`It has` comes first, then `a big green sign`."
+				}
+			},
+			"words": [
+				"a",
+				"green",
+				"It",
+				"sign.",
+				"has",
+				"big"
+			],
+			"answer": "It has a big green sign.",
+			"speaker": "Emma",
+			"transcript": "It has a big green sign.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Siêu thị có biển màu gì?",
+			"options": [
+				"Màu đỏ",
+				"Màu xanh dương",
+				"Màu vàng",
+				"Màu xanh lá"
+			],
+			"answer": "Màu xanh lá",
+			"optionFeedback": [
+				"Emma nói `green`.",
+				"`blue` không có trong bài.",
+				"Emma nói `green`.",
+				"Đúng. `a big green sign`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Siêu thị có biển màu gì?",
+					"en": "What colour is the sign?"
+				},
+				"options": [
+					{
+						"vi": "Màu đỏ",
+						"en": "Red"
+					},
+					{
+						"vi": "Màu xanh dương",
+						"en": "Blue"
+					},
+					{
+						"vi": "Màu vàng",
+						"en": "Yellow"
+					},
+					{
+						"vi": "Màu xanh lá",
+						"en": "Green"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói `green`.",
+						"en": "Emma says `green`."
+					},
+					{
+						"vi": "`blue` không có trong bài.",
+						"en": "Blue is not mentioned."
+					},
+					{
+						"vi": "Emma nói `green`.",
+						"en": "Emma says `green`."
+					},
+					{
+						"vi": "Đúng. `a big green sign`.",
+						"en": "Correct. Green."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It has a big green sign.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“many” = nhiều.",
+						"“outside” = bên ngoài."
+					],
+					"en": [
+						"“many” means a large number.",
+						"“outside” means not inside."
+					]
+				}
+			},
+			"parts": [
+				"Are there ",
+				" shopping carts ",
+				"?"
+			],
+			"answers": [
+				"many",
+				"outside"
+			],
+			"blankFeedback": [
+				"“many” = nhiều.",
+				"“outside” = bên ngoài."
+			],
+			"speaker": "Ben",
+			"transcript": "Are there many shopping carts outside?",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`there are` = có.",
+						"“flowers” = hoa."
+					],
+					"en": [
+						"`there are` says things exist.",
+						"“flowers” grow in gardens."
+					]
+				}
+			},
+			"parts": [
+				"Yes, and ",
+				" are ",
+				", too."
+			],
+			"answers": [
+				"there",
+				"flowers"
+			],
+			"blankFeedback": [
+				"`there are` = có.",
+				"“flowers” = hoa."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, and there are flowers, too.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Great.` đứng đầu, rồi `I'm going to` và `buy some food`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Great.` đứng đầu, rồi `I'm going to` và `buy some food`.",
+					"en": "`Great.` comes first, then `I'm going to` and `buy some food`."
+				}
+			},
+			"words": [
+				"to",
+				"Great.",
+				"some",
+				"going",
+				"food.",
+				"I'm",
+				"buy"
+			],
+			"answer": "Great. I'm going to buy some food.",
+			"speaker": "Ben",
+			"transcript": "Great. I'm going to buy some food.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "shopping",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Great. I'm going to buy some food.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"It has a green sign.",
+				"Good luck! Enjoy your shopping.",
+				"Where do you want to go?",
+				"Yes, there are flowers."
+			],
+			"answer": "Good luck! Enjoy your shopping.",
+			"optionFeedback": [
+				"Emma nói câu này rồi.",
+				"Đúng. Emma chúc Ben mua sắm vui.",
+				"Ben đã nói rồi.",
+				"Câu này nói về hoa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Great. I'm going to buy some food.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Great. I'm going to buy some food.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "It has a green sign.",
+						"en": "It has a green sign."
+					},
+					{
+						"vi": "Good luck! Enjoy your shopping.",
+						"en": "Good luck! Enjoy your shopping."
+					},
+					{
+						"vi": "Where do you want to go?",
+						"en": "Where do you want to go?"
+					},
+					{
+						"vi": "Yes, there are flowers.",
+						"en": "Yes, there are flowers."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói câu này rồi.",
+						"en": "Emma said this."
+					},
+					{
+						"vi": "Đúng. Emma chúc Ben mua sắm vui.",
+						"en": "Correct. Emma wishes him well."
+					},
+					{
+						"vi": "Ben đã nói rồi.",
+						"en": "Ben already said."
+					},
+					{
+						"vi": "Câu này nói về hoa.",
+						"en": "This is about flowers."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Good luck! Enjoy your shopping.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-v6/going-to-the-supermarket/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Hi again! I'm still learning this ",
+						{
+							"id": "1",
+							"blank": "city"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Hi! Where do you want to go?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I want to find the supermarket."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"Can you see the traffic ",
+						{
+							"id": "2",
+							"blank": "lights"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, they are near the ",
+						{
+							"id": "3",
+							"blank": "corner"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Walk past them and turn right."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"What does the shop look like?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"It has a big green ",
+						{
+							"id": "4",
+							"blank": "sign"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Are there many shopping carts outside?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, and there are ",
+						{
+							"id": "5",
+							"blank": "flowers"
+						},
+						", too."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Great. I'm going to buy some food."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Good luck! Enjoy your ",
+						{
+							"id": "6",
+							"blank": "shopping"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi có thấy không với Can you see",
+			"explanation": "Dùng `Can you see…?` để hỏi người khác có nhìn thấy gì không. Sau __Can you__ là động từ gốc.",
+			"example": "Can you see the traffic lights?",
+			"category": "grammar",
+			"extraExample": "Can you see the sign?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi có thấy không với Can you see",
+					"en": "Asking with Can you see"
+				},
+				"explanation": {
+					"vi": "Dùng `Can you see…?` để hỏi người khác có nhìn thấy gì không. Sau __Can you__ là động từ gốc.",
+					"en": "Use `Can you see…?` to ask if someone can spot something. A base verb follows __Can you__."
+				},
+				"extraExample": {
+					"vi": "Bạn thấy biển hiệu không?",
+					"en": "Can you see the sign?"
+				}
+			}
+		},
+		{
+			"title": "Dự định với going to",
+			"explanation": "Dùng `going to + động từ` cho việc sắp làm. Với __I__ ta nói `I'm going to buy`.",
+			"example": "Great. I'm going to buy some food.",
+			"category": "grammar",
+			"extraExample": "I'm going to buy some water.",
+			"localized": {
+				"title": {
+					"vi": "Dự định với going to",
+					"en": "Plans with going to"
+				},
+				"explanation": {
+					"vi": "Dùng `going to + động từ` cho việc sắp làm. Với __I__ ta nói `I'm going to buy`.",
+					"en": "Use `going to + verb` for a plan. With __I__ we say `I'm going to buy`."
+				},
+				"extraExample": {
+					"vi": "Mình sẽ mua nước.",
+					"en": "I'm going to buy some water."
+				}
+			}
+		}
+	]
+}
