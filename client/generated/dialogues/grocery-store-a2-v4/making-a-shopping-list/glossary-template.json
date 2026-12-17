@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-a2-v4",
+  "dialogueId": "making-a-shopping-list",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-before": {
+      "word": "before",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "",
+      "pos": []
+    },
+    "word-shopping": {
+      "word": "shopping",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-write": {
+      "word": "write",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-list": {
+      "word": "list",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-forgot": {
+      "word": "forgot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-butter": {
+      "word": "butter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-onions": {
+      "word": "onions",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looked": {
+      "word": "looked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cupboard": {
+      "word": "cupboard",
+      "meaning": "",
+      "pos": []
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-plenty": {
+      "word": "plenty",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-rice": {
+      "word": "rice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "",
+      "pos": []
+    },
+    "word-soup": {
+      "word": "soup",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    },
+    "word-friends": {
+      "word": "friends",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-saturday": {
+      "word": "saturday",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "",
+      "pos": []
+    },
+    "word-recipe": {
+      "word": "recipe",
+      "meaning": "",
+      "pos": []
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "",
+      "pos": []
+    },
+    "word-chicken": {
+      "word": "chicken",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-carrots": {
+      "word": "carrots",
+      "meaning": "",
+      "pos": []
+    },
+    "word-few": {
+      "word": "few",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fresh": {
+      "word": "fresh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-herbs": {
+      "word": "herbs",
+      "meaning": "",
+      "pos": []
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-always": {
+      "word": "always",
+      "meaning": "",
+      "pos": []
+    },
+    "word-forget": {
+      "word": "forget",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-things": {
+      "word": "things",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-six": {
+      "word": "six",
+      "meaning": "",
+      "pos": []
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "",
+      "pos": []
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-enough": {
+      "word": "enough",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bags": {
+      "word": "bags",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cheaper": {
+      "word": "cheaper",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "",
+      "pos": []
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lunch": {
+      "word": "lunch",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-milk": {
+      "word": "milk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fridge": {
+      "word": "fridge",
+      "meaning": "",
+      "pos": []
+    },
+    "word-checked": {
+      "word": "checked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-earlier": {
+      "word": "earlier",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "",
+      "pos": []
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "",
+      "pos": []
+    },
+    "word-left": {
+      "word": "left",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bottles": {
+      "word": "bottles",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-add": {
+      "word": "add",
+      "meaning": "",
+      "pos": []
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-gets": {
+      "word": "gets",
+      "meaning": "",
+      "pos": []
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Before we go shopping, we should write a list.",
+      "translation": "Trước khi đi mua sắm, mình nên viết một danh sách.",
+      "tokens": [
+        "Before",
+        "we",
+        "go",
+        "shopping",
+        "we",
+        "should",
+        "write",
+        "a",
+        "list"
+      ],
+      "words": [
+        "word-before",
+        "word-we",
+        "word-go",
+        "word-shopping",
+        "word-we",
+        "word-should",
+        "word-write",
+        "word-a",
+        "word-list"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Good idea. Last time we forgot the butter and the onions.",
+      "translation": "Ý hay đó. Lần trước mình quên mua bơ và hành tây.",
+      "tokens": [
+        "Good",
+        "idea",
+        "Last",
+        "time",
+        "we",
+        "forgot",
+        "the",
+        "butter",
+        "and",
+        "the",
+        "onions"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-last",
+        "word-time",
+        "word-we",
+        "word-forgot",
+        "word-the",
+        "word-butter",
+        "word-and",
+        "word-the",
+        "word-onions"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "I looked in the cupboard, and we still have plenty of rice.",
+      "translation": "Mình xem trong tủ bếp rồi, nhà vẫn còn nhiều gạo.",
+      "tokens": [
+        "I",
+        "looked",
+        "in",
+        "the",
+        "cupboard",
+        "and",
+        "we",
+        "still",
+        "have",
+        "plenty",
+        "of",
+        "rice"
+      ],
+      "words": [
+        "word-i",
+        "word-looked",
+        "word-in",
+        "word-the",
+        "word-cupboard",
+        "word-and",
+        "word-we",
+        "word-still",
+        "word-have",
+        "word-plenty",
+        "word-of",
+        "word-rice"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Great. Are we going to make soup for our friends on Saturday?",
+      "translation": "Tuyệt. Thứ Bảy mình định nấu súp cho bạn bè đúng không?",
+      "tokens": [
+        "Great",
+        "Are",
+        "we",
+        "going",
+        "to",
+        "make",
+        "soup",
+        "for",
+        "our",
+        "friends",
+        "on",
+        "Saturday"
+      ],
+      "words": [
+        "word-great",
+        "word-are",
+        "word-we",
+        "word-going",
+        "word-to",
+        "word-make",
+        "word-soup",
+        "word-for",
+        "word-our",
+        "word-friends",
+        "word-on",
+        "word-saturday"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, and I want to try a new recipe with chicken.",
+      "translation": "Đúng vậy, và mình muốn thử một công thức mới với thịt gà.",
+      "tokens": [
+        "Yes",
+        "and",
+        "I",
+        "want",
+        "to",
+        "try",
+        "a",
+        "new",
+        "recipe",
+        "with",
+        "chicken"
+      ],
+      "words": [
+        "word-yes",
+        "word-and",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-try",
+        "word-a",
+        "word-new",
+        "word-recipe",
+        "word-with",
+        "word-chicken"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Then we need chicken, carrots, and a few fresh herbs.",
+      "translation": "Vậy mình cần thịt gà, cà rốt và một ít rau thơm tươi.",
+      "tokens": [
+        "Then",
+        "we",
+        "need",
+        "chicken",
+        "carrots",
+        "and",
+        "a",
+        "few",
+        "fresh",
+        "herbs"
+      ],
+      "words": [
+        "word-then",
+        "word-we",
+        "word-need",
+        "word-chicken",
+        "word-carrots",
+        "word-and",
+        "word-a",
+        "word-few",
+        "word-fresh",
+        "word-herbs"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Write the herbs first, because we always forget small things.",
+      "translation": "Mình ghi rau thơm trước nhé, vì mình hay quên mấy món nhỏ.",
+      "tokens": [
+        "Write",
+        "the",
+        "herbs",
+        "first",
+        "because",
+        "we",
+        "always",
+        "forget",
+        "small",
+        "things"
+      ],
+      "words": [
+        "word-write",
+        "word-the",
+        "word-herbs",
+        "word-first",
+        "word-because",
+        "word-we",
+        "word-always",
+        "word-forget",
+        "word-small",
+        "word-things"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Okay. How many carrots do we need for six people?",
+      "translation": "Được rồi. Cho sáu người thì mình cần bao nhiêu củ cà rốt?",
+      "tokens": [
+        "Okay",
+        "How",
+        "many",
+        "carrots",
+        "do",
+        "we",
+        "need",
+        "for",
+        "six",
+        "people"
+      ],
+      "words": [
+        "word-okay",
+        "word-how",
+        "word-many",
+        "word-carrots",
+        "word-do",
+        "word-we",
+        "word-need",
+        "word-for",
+        "word-six",
+        "word-people"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "I think one bag is enough, but two bags are cheaper.",
+      "translation": "Mình nghĩ một túi là đủ, nhưng hai túi thì rẻ hơn.",
+      "tokens": [
+        "I",
+        "think",
+        "one",
+        "bag",
+        "is",
+        "enough",
+        "but",
+        "two",
+        "bags",
+        "are",
+        "cheaper"
+      ],
+      "words": [
+        "word-i",
+        "word-think",
+        "word-one",
+        "word-bag",
+        "word-is",
+        "word-enough",
+        "word-but",
+        "word-two",
+        "word-bags",
+        "word-are",
+        "word-cheaper"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Then let's buy two bags. We can use them for lunch too.",
+      "translation": "Vậy mình mua hai túi nhé. Mình cũng có thể dùng cho bữa trưa.",
+      "tokens": [
+        "Then",
+        "let's",
+        "buy",
+        "two",
+        "bags",
+        "We",
+        "can",
+        "use",
+        "them",
+        "for",
+        "lunch",
+        "too"
+      ],
+      "words": [
+        "word-then",
+        "word-let's",
+        "word-buy",
+        "word-two",
+        "word-bags",
+        "word-we",
+        "word-can",
+        "word-use",
+        "word-them",
+        "word-for",
+        "word-lunch",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Do we have enough milk for the soup? Please check the fridge.",
+      "translation": "Mình có đủ sữa nấu súp không? Làm ơn xem tủ lạnh giúp mình.",
+      "tokens": [
+        "Do",
+        "we",
+        "have",
+        "enough",
+        "milk",
+        "for",
+        "the",
+        "soup",
+        "Please",
+        "check",
+        "the",
+        "fridge"
+      ],
+      "words": [
+        "word-do",
+        "word-we",
+        "word-have",
+        "word-enough",
+        "word-milk",
+        "word-for",
+        "word-the",
+        "word-soup",
+        "word-please",
+        "word-check",
+        "word-the",
+        "word-fridge"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "I checked it earlier, and there is only a little left.",
+      "translation": "Mình xem lúc nãy rồi, chỉ còn lại một ít thôi.",
+      "tokens": [
+        "I",
+        "checked",
+        "it",
+        "earlier",
+        "and",
+        "there",
+        "is",
+        "only",
+        "a",
+        "little",
+        "left"
+      ],
+      "words": [
+        "word-i",
+        "word-checked",
+        "word-it",
+        "word-earlier",
+        "word-and",
+        "word-there",
+        "word-is",
+        "word-only",
+        "word-a",
+        "word-little",
+        "word-left"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Emma",
+      "text": "Then we should buy two bottles. I'll add them to the list.",
+      "translation": "Vậy mình nên mua hai chai. Mình sẽ thêm vào danh sách.",
+      "tokens": [
+        "Then",
+        "we",
+        "should",
+        "buy",
+        "two",
+        "bottles",
+        "I'll",
+        "add",
+        "them",
+        "to",
+        "the",
+        "list"
+      ],
+      "words": [
+        "word-then",
+        "word-we",
+        "word-should",
+        "word-buy",
+        "word-two",
+        "word-bottles",
+        "word-i'll",
+        "word-add",
+        "word-them",
+        "word-to",
+        "word-the",
+        "word-list"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Ben",
+      "text": "Perfect. The list is ready, so let's go before it gets busy.",
+      "translation": "Tuyệt. Danh sách xong rồi, nên mình đi trước khi đông người nhé.",
+      "tokens": [
+        "Perfect",
+        "The",
+        "list",
+        "is",
+        "ready",
+        "so",
+        "let's",
+        "go",
+        "before",
+        "it",
+        "gets",
+        "busy"
+      ],
+      "words": [
+        "word-perfect",
+        "word-the",
+        "word-list",
+        "word-is",
+        "word-ready",
+        "word-so",
+        "word-let's",
+        "word-go",
+        "word-before",
+        "word-it",
+        "word-gets",
+        "word-busy"
+      ],
+      "phrases": []
+    }
+  }
+}

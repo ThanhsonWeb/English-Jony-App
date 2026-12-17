@@ -489,7 +489,7 @@ AUDIO
 USEFUL WORDS
 ==================================================
 
-- Include around ${structureRules.usefulWords.min}–${structureRules.usefulWords.max} useful words or phrases, depending on the dialogue.
+${isA2V4 ? `- Include exactly ${structureRules.a2V4UsefulWordsRange.max} useful items: about 6 single words and at least ${structureRules.a2V4MinUsefulPhrases} short phrases of two or more words (for example a phrasal verb or a chunk like "in case" or "How long").` : `- Include around ${structureRules.usefulWords.min}–${structureRules.usefulWords.max} useful words or phrases, depending on the dialogue.`}
 - Do not add low-value vocabulary just to reach a number.
 - Every useful word or phrase must actually appear in the dialogue.
 - Prefer useful conversational chunks over low-value isolated vocabulary.

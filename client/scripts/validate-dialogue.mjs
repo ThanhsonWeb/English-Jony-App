@@ -684,13 +684,19 @@ const dialogueById = new Map();
 	if (!Array.isArray(data?.usefulWords)) {
 		errors.push("usefulWords must be an array.");
 	} else {
+		const effectiveUsefulRange = strictA2V4Rules ? structureRules.a2V4UsefulWordsRange : usefulWordsRange;
 		if (
-			data.usefulWords.length < usefulWordsRange.min ||
-			data.usefulWords.length > usefulWordsRange.max
+			data.usefulWords.length < effectiveUsefulRange.min ||
+			data.usefulWords.length > effectiveUsefulRange.max
 		) {
 			errors.push(
-				`usefulWords must contain ${usefulWordsRange.min}-${usefulWordsRange.max} items, found ${data.usefulWords.length}.`,
+				`usefulWords must contain ${effectiveUsefulRange.min}-${effectiveUsefulRange.max} items, found ${data.usefulWords.length}.`,
 			);
+		}
+		if (strictA2V4Rules) {
+			// A2 v4 mixes single words with short phrases (two or more words) so learners also save chunks.
+			const phraseCount = data.usefulWords.filter((item) => /\s/u.test(String(item?.word || "").trim())).length;
+			if (phraseCount < structureRules.a2V4MinUsefulPhrases) errors.push(`A2 v4 needs at least ${structureRules.a2V4MinUsefulPhrases} useful phrases (two or more words); found ${phraseCount}.`);
 		}
 
 		const dialogueText = normalizeText(

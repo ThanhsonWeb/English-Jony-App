@@ -66,6 +66,8 @@ export const structureRules = Object.freeze({
 	a2V4ArrangeWordsLineWords: { min: 4, max: 8 },
 	a2V4AverageWordsRange: { min: 9, max: 12 },
 	a2V4ClozeBlankRange: { min: 8, max: 10 },
+	a2V4UsefulWordsRange: { min: 10, max: 10 },
+	a2V4MinUsefulPhrases: 3,
 	a2V4MinConnectorLines: 3,
 	a2V4Connectors: ["because", "so", "when", "but", "if"],
 	a2V4MinGrammarForms: 2,

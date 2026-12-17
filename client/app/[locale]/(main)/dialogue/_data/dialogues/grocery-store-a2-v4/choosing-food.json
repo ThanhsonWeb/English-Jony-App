@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-a2-v4",
+		"dialogueId": "choosing-food",
+		"title": "Chọn đồ ăn",
+		"level": "a2",
+		"situation": "Ben và Emma so sánh hai loại phô mai, đọc nhãn rồi chọn cà chua. Emma đi hỏi về bánh mì tươi trong lúc Ben chờ với giỏ hàng.",
+		"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/choosing-food.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v4)",
+				"en": "Grocery Store (v4 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A2 v4: mua sắm trong siêu thị.",
+				"en": "A2 v4 rules test: shopping in a grocery store."
+			},
+			"title": {
+				"vi": "Chọn đồ ăn",
+				"en": "Choosing Food"
+			},
+			"description": {
+				"vi": "Ben và Emma so sánh hai loại phô mai, đọc nhãn rồi chọn cà chua. Emma đi hỏi về bánh mì tươi trong lúc Ben chờ với giỏ hàng.",
+				"en": "Ben and Emma compare two cheeses, read the label, and pick tomatoes. Emma asks about fresh bread while Ben waits with the basket."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Emma",
+			"text": "These two cheeses look good, but I can't decide which one to buy.",
+			"translation": "Hai loại phô mai này trông ngon, nhưng mình không biết nên mua loại nào.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "The big one is more expensive, but it has a stronger taste.",
+			"translation": "Loại to đắt hơn, nhưng vị của nó đậm hơn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Emma",
+			"text": "Let me read the label first. It says the small one is fresher.",
+			"translation": "Để mình đọc nhãn trước đã. Nhãn ghi loại nhỏ tươi hơn.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Then we should take the small one, because we only need a little.",
+			"translation": "Vậy mình nên lấy loại nhỏ, vì mình chỉ cần một ít.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Good point. Last week we bought too much and threw some away.",
+			"translation": "Ý hay đó. Tuần trước mình mua quá nhiều và phải bỏ đi một ít.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "Right. Now let's look at the tomatoes. Are they ripe enough?",
+			"translation": "Đúng rồi. Giờ mình xem cà chua nhé. Chúng đã đủ chín chưa?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "These ones are still hard, but the red ones look softer.",
+			"translation": "Mấy quả này còn cứng, nhưng mấy quả đỏ trông mềm hơn.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Ben",
+			"text": "I'll take six red ones, so we can make a salad tonight.",
+			"translation": "Mình sẽ lấy sáu quả đỏ, để tối nay mình làm salad.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Emma",
+			"text": "That sounds nice. Do we need any lettuce or cucumbers as well?",
+			"translation": "Nghe hay đó. Mình có cần thêm xà lách hay dưa leo không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ben",
+			"text": "We had some yesterday, so I think we have enough at home.",
+			"translation": "Hôm qua mình có một ít rồi, nên mình nghĩ ở nhà đủ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Emma",
+			"text": "Okay. Then I'll ask the worker if the bread is fresh today.",
+			"translation": "Được. Vậy mình sẽ hỏi nhân viên xem bánh mì hôm nay có tươi không.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Ben",
+			"text": "Good idea. I'll wait here with the basket because it is heavy.",
+			"translation": "Ý hay đó. Mình đợi ở đây với cái giỏ vì nó nặng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Emma",
+			"text": "The worker said the bread came out of the oven an hour ago.",
+			"translation": "Nhân viên nói bánh mì mới ra lò cách đây một giờ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-07.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Ben",
+			"text": "Wonderful. Let's take two loaves and go to the checkout.",
+			"translation": "Tuyệt vời. Mình lấy hai ổ rồi ra quầy thanh toán nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "decide",
+			"pronunciation": "/dɪˈsaɪd/",
+			"meaning": "quyết định, chọn",
+			"example": "These two cheeses look good, but I can't decide which one to buy.",
+			"exampleVietnamese": "Hai loại phô mai này trông ngon, nhưng mình không biết nên mua loại nào."
+		},
+		{
+			"word": "stronger",
+			"pronunciation": "/ˈstrɔːŋɡər/",
+			"meaning": "đậm hơn",
+			"example": "The big one is more expensive, but it has a stronger taste.",
+			"exampleVietnamese": "Loại to đắt hơn, nhưng vị của nó đậm hơn."
+		},
+		{
+			"word": "label",
+			"pronunciation": "/ˈleɪbəl/",
+			"meaning": "nhãn",
+			"example": "Let me read the label first. It says the small one is fresher.",
+			"exampleVietnamese": "Để mình đọc nhãn trước đã. Nhãn ghi loại nhỏ tươi hơn."
+		},
+		{
+			"word": "ripe",
+			"pronunciation": "/raɪp/",
+			"meaning": "chín",
+			"example": "Right. Now let's look at the tomatoes. Are they ripe enough?",
+			"exampleVietnamese": "Đúng rồi. Giờ mình xem cà chua nhé. Chúng đã đủ chín chưa?"
+		},
+		{
+			"word": "softer",
+			"pronunciation": "/ˈsɔːftər/",
+			"meaning": "mềm hơn",
+			"example": "These ones are still hard, but the red ones look softer.",
+			"exampleVietnamese": "Mấy quả này còn cứng, nhưng mấy quả đỏ trông mềm hơn."
+		},
+		{
+			"word": "heavy",
+			"pronunciation": "/ˈhevi/",
+			"meaning": "nặng",
+			"example": "Good idea. I'll wait here with the basket because it is heavy.",
+			"exampleVietnamese": "Ý hay đó. Mình đợi ở đây với cái giỏ vì nó nặng."
+		},
+		{
+			"word": "too much",
+			"pronunciation": "/tuː mʌtʃ/",
+			"meaning": "quá nhiều",
+			"example": "Last week we bought too much and threw some away.",
+			"exampleVietnamese": "Tuần trước mình mua quá nhiều và phải bỏ đi một ít."
+		},
+		{
+			"word": "as well",
+			"pronunciation": "/æz wel/",
+			"meaning": "cũng, nữa",
+			"example": "Do we need any lettuce or cucumbers as well?",
+			"exampleVietnamese": "Mình có cần thêm xà lách hay dưa leo không?"
+		},
+		{
+			"word": "an hour ago",
+			"pronunciation": "/æn ˈaʊər əˈɡoʊ/",
+			"meaning": "một giờ trước",
+			"example": "The worker said the bread came out of the oven an hour ago.",
+			"exampleVietnamese": "Nhân viên nói bánh mì mới ra lò cách đây một giờ."
+		},
+		{
+			"word": "I think",
+			"pronunciation": "/aɪ θɪŋk/",
+			"meaning": "mình nghĩ",
+			"example": "We had some yesterday, so I think we have enough at home.",
+			"exampleVietnamese": "Hôm qua mình có một ít rồi, nên mình nghĩ ở nhà đủ."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“but” = nhưng. Nối hai ý: trông ngon nhưng chưa chọn được.",
+						"“decide” = quyết định, chọn. `can't decide` = chưa chọn được.",
+						"“buy” = mua. `which one to buy` = nên mua loại nào."
+					],
+					"en": [
+						"“but” joins two ideas: they look good, but she cannot choose.",
+						"“decide” means to choose.",
+						"“buy” means to get with money: `which one to buy`."
+					]
+				}
+			},
+			"parts": [
+				"These two cheeses look good, ",
+				" I can't ",
+				" which one to ",
+				"."
+			],
+			"answers": [
+				"but",
+				"decide",
+				"buy"
+			],
+			"blankFeedback": [
+				"“but” = nhưng. Nối hai ý: trông ngon nhưng chưa chọn được.",
+				"“decide” = quyết định, chọn. `can't decide` = chưa chọn được.",
+				"“buy” = mua. `which one to buy` = nên mua loại nào."
+			],
+			"speaker": "Emma",
+			"transcript": "These two cheeses look good, but I can't decide which one to buy.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`more expensive` = đắt hơn. “more” đứng trước từ dài.",
+						"“but” = nhưng. Loại to đắt hơn nhưng có ưu điểm.",
+						"“stronger” = đậm hơn, mạnh hơn. Từ ngắn thêm `-er`."
+					],
+					"en": [
+						"`more expensive` means costs more. “more” goes before a long word.",
+						"“but” shows the good side of the big one.",
+						"“stronger” means has more taste. A short word adds `-er`."
+					]
+				}
+			},
+			"parts": [
+				"The big one is ",
+				" expensive, ",
+				" it has a ",
+				" taste."
+			],
+			"answers": [
+				"more",
+				"but",
+				"stronger"
+			],
+			"blankFeedback": [
+				"`more expensive` = đắt hơn. “more” đứng trước từ dài.",
+				"“but” = nhưng. Loại to đắt hơn nhưng có ưu điểm.",
+				"“stronger” = đậm hơn, mạnh hơn. Từ ngắn thêm `-er`."
+			],
+			"speaker": "Ben",
+			"transcript": "The big one is more expensive, but it has a stronger taste.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để hỏi giá phô mai",
+				"Để từ chối mua phô mai",
+				"Để so sánh hai loại phô mai",
+				"Để nhờ nhân viên giúp"
+			],
+			"answer": "Để so sánh hai loại phô mai",
+			"optionFeedback": [
+				"Ben không hỏi giá. Anh so sánh hai loại.",
+				"Ben không từ chối. Họ vẫn đang chọn.",
+				"Đúng. Ben nói loại to đắt hơn và vị đậm hơn.",
+				"Trong câu này không có nhân viên."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá phô mai",
+						"en": "To ask the price of the cheese"
+					},
+					{
+						"vi": "Để từ chối mua phô mai",
+						"en": "To refuse to buy cheese"
+					},
+					{
+						"vi": "Để so sánh hai loại phô mai",
+						"en": "To compare the two cheeses"
+					},
+					{
+						"vi": "Để nhờ nhân viên giúp",
+						"en": "To ask a worker for help"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không hỏi giá. Anh so sánh hai loại.",
+						"en": "Ben does not ask a price. He compares the two."
+					},
+					{
+						"vi": "Ben không từ chối. Họ vẫn đang chọn.",
+						"en": "Ben does not refuse. They are still choosing."
+					},
+					{
+						"vi": "Đúng. Ben nói loại to đắt hơn và vị đậm hơn.",
+						"en": "Correct. Ben says the big one costs more and tastes stronger."
+					},
+					{
+						"vi": "Trong câu này không có nhân viên.",
+						"en": "There is no worker in this line."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "The big one is more expensive, but it has a stronger taste.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“read” = đọc. `Let me read` = để mình đọc.",
+						"“label” = nhãn trên sản phẩm. Nhãn cho biết thông tin.",
+						"“fresher” = tươi hơn. Từ ngắn thêm `-er`."
+					],
+					"en": [
+						"“read” means to look at words: `Let me read`.",
+						"“label” is the paper on a product with information.",
+						"“fresher” means newer and better to eat."
+					]
+				}
+			},
+			"parts": [
+				"Let me ",
+				" the ",
+				" first. It says the small one is ",
+				"."
+			],
+			"answers": [
+				"read",
+				"label",
+				"fresher"
+			],
+			"blankFeedback": [
+				"“read” = đọc. `Let me read` = để mình đọc.",
+				"“label” = nhãn trên sản phẩm. Nhãn cho biết thông tin.",
+				"“fresher” = tươi hơn. Từ ngắn thêm `-er`."
+			],
+			"speaker": "Emma",
+			"transcript": "Let me read the label first. It says the small one is fresher.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“take” = lấy. `take the small one` = lấy loại nhỏ.",
+						"“because” = vì. Từ này giải thích lý do.",
+						"`a little` = một ít. Dùng cho thứ không đếm được."
+					],
+					"en": [
+						"“take” means to choose and get it.",
+						"“because” gives a reason.",
+						"`a little` means a small amount."
+					]
+				}
+			},
+			"parts": [
+				"Then we should ",
+				" the small one, ",
+				" we only need a ",
+				"."
+			],
+			"answers": [
+				"take",
+				"because",
+				"little"
+			],
+			"blankFeedback": [
+				"“take” = lấy. `take the small one` = lấy loại nhỏ.",
+				"“because” = vì. Từ này giải thích lý do.",
+				"`a little` = một ít. Dùng cho thứ không đếm được."
+			],
+			"speaker": "Ben",
+			"transcript": "Then we should take the small one, because we only need a little.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Then we ___ take the small one.`",
+			"options": [
+				"`should`",
+				"`should to`",
+				"`shoulds`",
+				"`should taking`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
+				"Sau `should` không thêm `to`.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc, không thêm -ing."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Then we ___ take the small one.`",
+					"en": "Choose the correct word: `Then we ___ take the small one.`"
+				},
+				"options": [
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should taking`",
+						"en": "`should taking`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
+						"en": "Correct. `should + verb` makes a friendly suggestion."
+					},
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc, không thêm -ing.",
+						"en": "After `should`, use the base verb without -ing."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Then we should take the small one, because we only need a little.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bought” là quá khứ của buy: tuần trước họ đã mua.",
+						"“much” = nhiều. `too much` = quá nhiều.",
+						"“threw” là quá khứ của throw. `threw away` = bỏ đi."
+					],
+					"en": [
+						"“bought” is the past of buy.",
+						"“much” means a lot: `too much`.",
+						"“threw” is the past of throw. `threw away` means put in the trash."
+					]
+				}
+			},
+			"parts": [
+				"Good point. Last week we ",
+				" too ",
+				" and ",
+				" some away."
+			],
+			"answers": [
+				"bought",
+				"much",
+				"threw"
+			],
+			"blankFeedback": [
+				"“bought” là quá khứ của buy: tuần trước họ đã mua.",
+				"“much” = nhiều. `too much` = quá nhiều.",
+				"“threw” là quá khứ của throw. `threw away` = bỏ đi."
+			],
+			"speaker": "Emma",
+			"transcript": "Good point. Last week we bought too much and threw some away.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao tuần trước họ phải bỏ đồ ăn?",
+			"options": [
+				"Vì đồ ăn bị hỏng",
+				"Vì nhân viên làm rơi",
+				"Vì họ không thích",
+				"Vì họ đã mua quá nhiều"
+			],
+			"answer": "Vì họ đã mua quá nhiều",
+			"optionFeedback": [
+				"Emma không nói đồ ăn bị hỏng.",
+				"Không có nhân viên trong đoạn này.",
+				"Emma không nói về sở thích.",
+				"Đúng. Emma nói `we bought too much`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao tuần trước họ phải bỏ đồ ăn?",
+					"en": "Why did they throw food away last week?"
+				},
+				"options": [
+					{
+						"vi": "Vì đồ ăn bị hỏng",
+						"en": "Because the food was bad"
+					},
+					{
+						"vi": "Vì nhân viên làm rơi",
+						"en": "Because a worker dropped it"
+					},
+					{
+						"vi": "Vì họ không thích",
+						"en": "Because they did not like it"
+					},
+					{
+						"vi": "Vì họ đã mua quá nhiều",
+						"en": "Because they bought too much"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không nói đồ ăn bị hỏng.",
+						"en": "Emma does not say the food was bad."
+					},
+					{
+						"vi": "Không có nhân viên trong đoạn này.",
+						"en": "There is no worker in this part."
+					},
+					{
+						"vi": "Emma không nói về sở thích.",
+						"en": "Emma does not talk about taste."
+					},
+					{
+						"vi": "Đúng. Emma nói `we bought too much`.",
+						"en": "Correct. Emma says `we bought too much`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Good point. Last week we bought too much and threw some away.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“look” = nhìn. `let's look at` = mình cùng xem.",
+						"“ripe” = chín. Dùng cho trái cây và rau chín.",
+						"“enough” = đủ. `ripe enough` = đủ chín."
+					],
+					"en": [
+						"“look” means to use your eyes: `let's look at`.",
+						"“ripe” means ready to eat.",
+						"“enough” means as much as needed: `ripe enough`."
+					]
+				}
+			},
+			"parts": [
+				"Right. Now let's ",
+				" at the tomatoes. Are they ",
+				" ",
+				"?"
+			],
+			"answers": [
+				"look",
+				"ripe",
+				"enough"
+			],
+			"blankFeedback": [
+				"“look” = nhìn. `let's look at` = mình cùng xem.",
+				"“ripe” = chín. Dùng cho trái cây và rau chín.",
+				"“enough” = đủ. `ripe enough` = đủ chín."
+			],
+			"speaker": "Ben",
+			"transcript": "Right. Now let's look at the tomatoes. Are they ripe enough?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“still” = vẫn còn. Mấy quả này vẫn còn cứng.",
+						"“but” = nhưng. Nối hai ý trái ngược.",
+						"“look” = trông có vẻ. `look softer` = trông mềm hơn."
+					],
+					"en": [
+						"“still” means up to now: they are still hard.",
+						"“but” joins two different ideas.",
+						"“look” means seem: `look softer`."
+					]
+				}
+			},
+			"parts": [
+				"These ones are ",
+				" hard, ",
+				" the red ones ",
+				" softer."
+			],
+			"answers": [
+				"still",
+				"but",
+				"look"
+			],
+			"blankFeedback": [
+				"“still” = vẫn còn. Mấy quả này vẫn còn cứng.",
+				"“but” = nhưng. Nối hai ý trái ngược.",
+				"“look” = trông có vẻ. `look softer` = trông mềm hơn."
+			],
+			"speaker": "Emma",
+			"transcript": "These ones are still hard, but the red ones look softer.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `The red ones look ___.`",
+			"options": [
+				"`softer`",
+				"`more soft`",
+				"`softest`",
+				"`most soft`"
+			],
+			"answer": "`more soft`",
+			"optionFeedback": [
+				"Đúng. Từ ngắn như soft thêm `-er` để nói “mềm hơn”.",
+				"Từ ngắn như soft không dùng `more`. Hãy thêm `-er`.",
+				"`softest` là “mềm nhất”. Ở đây chỉ so hai loại.",
+				"Cách nói này không đúng. Dùng `softer`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `The red ones look ___.`",
+					"en": "Choose the correct word: `The red ones look ___.`"
+				},
+				"options": [
+					{
+						"vi": "`softer`",
+						"en": "`softer`"
+					},
+					{
+						"vi": "`more soft`",
+						"en": "`more soft`"
+					},
+					{
+						"vi": "`softest`",
+						"en": "`softest`"
+					},
+					{
+						"vi": "`most soft`",
+						"en": "`most soft`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Từ ngắn như soft thêm `-er` để nói “mềm hơn”.",
+						"en": "Correct. A short word like soft adds `-er` to mean “softer”."
+					},
+					{
+						"vi": "Từ ngắn như soft không dùng `more`. Hãy thêm `-er`.",
+						"en": "A short word like soft does not use `more`. Add `-er`."
+					},
+					{
+						"vi": "`softest` là “mềm nhất”. Ở đây chỉ so hai loại.",
+						"en": "`softest` means the softest of all. Here we compare two kinds."
+					},
+					{
+						"vi": "Cách nói này không đúng. Dùng `softer`.",
+						"en": "This is not correct. Use `softer`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "These ones are still hard, but the red ones look softer.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“take” = lấy. `I'll take` = mình sẽ lấy.",
+						"“so” = nên, để. Nối kết quả: lấy cà chua để làm salad.",
+						"“tonight” = tối nay."
+					],
+					"en": [
+						"“take” means to choose: `I'll take`.",
+						"“so” shows the result or purpose.",
+						"“tonight” means this evening."
+					]
+				}
+			},
+			"parts": [
+				"I'll ",
+				" six red ones, ",
+				" we can make a salad ",
+				"."
+			],
+			"answers": [
+				"take",
+				"so",
+				"tonight"
+			],
+			"blankFeedback": [
+				"“take” = lấy. `I'll take` = mình sẽ lấy.",
+				"“so” = nên, để. Nối kết quả: lấy cà chua để làm salad.",
+				"“tonight” = tối nay."
+			],
+			"speaker": "Ben",
+			"transcript": "I'll take six red ones, so we can make a salad tonight.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `I'll take six red ones, so we can make a salad tonight.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"That sounds nice. Do we need any lettuce or cucumbers as well?",
+				"The bread came out an hour ago.",
+				"I can't decide which one to buy.",
+				"Let me read the label first."
+			],
+			"answer": "That sounds nice. Do we need any lettuce or cucumbers as well?",
+			"optionFeedback": [
+				"Đúng. Emma thấy ý hay và hỏi thêm về rau khác.",
+				"Câu này nói về bánh mì, chưa hợp lúc này.",
+				"Đây là câu về phô mai lúc trước.",
+				"Đây là câu về nhãn phô mai, không đáp lại Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `I'll take six red ones, so we can make a salad tonight.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `I'll take six red ones, so we can make a salad tonight.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "That sounds nice. Do we need any lettuce or cucumbers as well?",
+						"en": "That sounds nice. Do we need any lettuce or cucumbers as well?"
+					},
+					{
+						"vi": "The bread came out an hour ago.",
+						"en": "The bread came out an hour ago."
+					},
+					{
+						"vi": "I can't decide which one to buy.",
+						"en": "I can't decide which one to buy."
+					},
+					{
+						"vi": "Let me read the label first.",
+						"en": "Let me read the label first."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma thấy ý hay và hỏi thêm về rau khác.",
+						"en": "Correct. Emma likes the idea and asks about other vegetables."
+					},
+					{
+						"vi": "Câu này nói về bánh mì, chưa hợp lúc này.",
+						"en": "This is about bread and does not fit yet."
+					},
+					{
+						"vi": "Đây là câu về phô mai lúc trước.",
+						"en": "This is the earlier line about cheese."
+					},
+					{
+						"vi": "Đây là câu về nhãn phô mai, không đáp lại Ben.",
+						"en": "This is about the cheese label, not a reply to Ben."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "That sounds nice. Do we need any lettuce or cucumbers as well?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“yesterday” = hôm qua. Họ đã có rau hôm qua.",
+						"`I think` = mình nghĩ. Ben nói ý kiến của mình.",
+						"“enough” = đủ. Ở nhà vẫn đủ rau."
+					],
+					"en": [
+						"“yesterday” means the day before today.",
+						"`I think` gives an opinion.",
+						"“enough” means as much as needed."
+					]
+				}
+			},
+			"parts": [
+				"We had some ",
+				", so I ",
+				" we have ",
+				" at home."
+			],
+			"answers": [
+				"yesterday",
+				"think",
+				"enough"
+			],
+			"blankFeedback": [
+				"“yesterday” = hôm qua. Họ đã có rau hôm qua.",
+				"`I think` = mình nghĩ. Ben nói ý kiến của mình.",
+				"“enough” = đủ. Ở nhà vẫn đủ rau."
+			],
+			"speaker": "Ben",
+			"transcript": "We had some yesterday, so I think we have enough at home.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben nghĩ họ không cần mua thêm rau?",
+			"options": [
+				"Vì rau quá đắt",
+				"Vì Ben không thích rau",
+				"Vì nhà đã còn ít rau từ hôm qua",
+				"Vì siêu thị hết rau"
+			],
+			"answer": "Vì nhà đã còn ít rau từ hôm qua",
+			"optionFeedback": [
+				"Ben không nói về giá rau.",
+				"Ben không nói về sở thích.",
+				"Đúng. Ben nói `We had some yesterday`.",
+				"Không ai nói siêu thị hết rau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben nghĩ họ không cần mua thêm rau?",
+					"en": "Why does Ben think they do not need more vegetables?"
+				},
+				"options": [
+					{
+						"vi": "Vì rau quá đắt",
+						"en": "Because vegetables are too expensive"
+					},
+					{
+						"vi": "Vì Ben không thích rau",
+						"en": "Because Ben does not like vegetables"
+					},
+					{
+						"vi": "Vì nhà đã còn ít rau từ hôm qua",
+						"en": "Because they still have some from yesterday"
+					},
+					{
+						"vi": "Vì siêu thị hết rau",
+						"en": "Because the store has no vegetables"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói về giá rau.",
+						"en": "Ben does not talk about the price."
+					},
+					{
+						"vi": "Ben không nói về sở thích.",
+						"en": "Ben does not say what he likes."
+					},
+					{
+						"vi": "Đúng. Ben nói `We had some yesterday`.",
+						"en": "Correct. Ben says `We had some yesterday`."
+					},
+					{
+						"vi": "Không ai nói siêu thị hết rau.",
+						"en": "Nobody says the store has none."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "We had some yesterday, so I think we have enough at home.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `I'll ask the worker` để làm gì?",
+			"options": [
+				"Để hỏi giá phô mai",
+				"Để biết bánh mì có tươi không",
+				"Để trả lại cà chua",
+				"Để nhờ nhân viên mang giỏ"
+			],
+			"answer": "Để biết bánh mì có tươi không",
+			"optionFeedback": [
+				"Emma hỏi về bánh mì, không phải phô mai.",
+				"Đúng. Emma sẽ hỏi nhân viên về bánh mì.",
+				"Emma không nói trả lại.",
+				"Emma chỉ hỏi về bánh mì."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `I'll ask the worker` để làm gì?",
+					"en": "Why does Emma say `I'll ask the worker`?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá phô mai",
+						"en": "To ask the price of cheese"
+					},
+					{
+						"vi": "Để biết bánh mì có tươi không",
+						"en": "To find out if the bread is fresh"
+					},
+					{
+						"vi": "Để trả lại cà chua",
+						"en": "To return the tomatoes"
+					},
+					{
+						"vi": "Để nhờ nhân viên mang giỏ",
+						"en": "To ask the worker to carry the basket"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma hỏi về bánh mì, không phải phô mai.",
+						"en": "Emma asks about bread, not cheese."
+					},
+					{
+						"vi": "Đúng. Emma sẽ hỏi nhân viên về bánh mì.",
+						"en": "Correct. Emma will ask a worker about the bread."
+					},
+					{
+						"vi": "Emma không nói trả lại.",
+						"en": "Emma does not talk about returning."
+					},
+					{
+						"vi": "Emma chỉ hỏi về bánh mì.",
+						"en": "Emma only asks about the bread."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Okay. Then I'll ask the worker if the bread is fresh today.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“wait” = đợi. `I'll wait here` = mình đợi ở đây.",
+						"“because” = vì. Từ này giải thích lý do.",
+						"“heavy” = nặng. Cái giỏ nặng."
+					],
+					"en": [
+						"“wait” means to stay in one place.",
+						"“because” gives a reason.",
+						"“heavy” means it weighs a lot."
+					]
+				}
+			},
+			"parts": [
+				"Good idea. I'll ",
+				" here with the basket ",
+				" it is ",
+				"."
+			],
+			"answers": [
+				"wait",
+				"because",
+				"heavy"
+			],
+			"blankFeedback": [
+				"“wait” = đợi. `I'll wait here` = mình đợi ở đây.",
+				"“because” = vì. Từ này giải thích lý do.",
+				"“heavy” = nặng. Cái giỏ nặng."
+			],
+			"speaker": "Ben",
+			"transcript": "Good idea. I'll wait here with the basket because it is heavy.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“said” là quá khứ của say: nhân viên đã nói.",
+						"“came” là quá khứ của come. `came out` = vừa ra khỏi.",
+						"“hour” = một giờ đồng hồ. `an hour ago` = một giờ trước."
+					],
+					"en": [
+						"“said” is the past of say.",
+						"“came” is the past of come: `came out`.",
+						"“hour” is sixty minutes: `an hour ago`."
+					]
+				}
+			},
+			"parts": [
+				"The worker ",
+				" the bread ",
+				" out of the oven an ",
+				" ago."
+			],
+			"answers": [
+				"said",
+				"came",
+				"hour"
+			],
+			"blankFeedback": [
+				"“said” là quá khứ của say: nhân viên đã nói.",
+				"“came” là quá khứ của come. `came out` = vừa ra khỏi.",
+				"“hour” = một giờ đồng hồ. `an hour ago` = một giờ trước."
+			],
+			"speaker": "Emma",
+			"transcript": "The worker said the bread came out of the oven an hour ago.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `The worker said the bread came out of the oven an hour ago.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I'll wait here with the basket.",
+				"We had some yesterday.",
+				"The big one is more expensive.",
+				"Wonderful. Let's take two loaves and go to the checkout."
+			],
+			"answer": "Wonderful. Let's take two loaves and go to the checkout.",
+			"optionFeedback": [
+				"Đây là lời Ben nói trước đó.",
+				"Câu này nói về rau, không đáp lại ý của Emma.",
+				"Đây là câu về phô mai lúc trước.",
+				"Đúng. Bánh mì còn nóng nên Ben muốn lấy hai ổ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `The worker said the bread came out of the oven an hour ago.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `The worker said the bread came out of the oven an hour ago.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I'll wait here with the basket.",
+						"en": "I'll wait here with the basket."
+					},
+					{
+						"vi": "We had some yesterday.",
+						"en": "We had some yesterday."
+					},
+					{
+						"vi": "The big one is more expensive.",
+						"en": "The big one is more expensive."
+					},
+					{
+						"vi": "Wonderful. Let's take two loaves and go to the checkout.",
+						"en": "Wonderful. Let's take two loaves and go to the checkout."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là lời Ben nói trước đó.",
+						"en": "This is what Ben said before."
+					},
+					{
+						"vi": "Câu này nói về rau, không đáp lại ý của Emma.",
+						"en": "This is about vegetables, not a reply to Emma."
+					},
+					{
+						"vi": "Đây là câu về phô mai lúc trước.",
+						"en": "This is the earlier line about cheese."
+					},
+					{
+						"vi": "Đúng. Bánh mì còn nóng nên Ben muốn lấy hai ổ.",
+						"en": "Correct. The bread is fresh, so Ben wants two loaves."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Wonderful. Let's take two loaves and go to the checkout.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-07.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Emma",
+					"parts": [
+						"These two cheeses look good, but I can't ",
+						{
+							"id": "1",
+							"blank": "decide"
+						},
+						" which one to buy."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"The big one is more expensive, but it has a stronger ",
+						{
+							"id": "2",
+							"blank": "taste"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Emma",
+					"parts": [
+						"Let me read the ",
+						{
+							"id": "3",
+							"blank": "label"
+						},
+						" first. It says the small one is fresher."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Then we should take the small one, because we only need a little."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Good point. Last week we bought too much and ",
+						{
+							"id": "4",
+							"blank": "threw"
+						},
+						" some away."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"Right. Now let's look at the tomatoes. Are they ",
+						{
+							"id": "5",
+							"blank": "ripe"
+						},
+						" enough?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"These ones are still hard, but the red ones look ",
+						{
+							"id": "6",
+							"blank": "softer"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Ben",
+					"parts": [
+						"I'll take six red ones, so we can make a salad ",
+						{
+							"id": "7",
+							"blank": "tonight"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Emma",
+					"parts": [
+						"That sounds nice. Do we need any lettuce or cucumbers as well?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ben",
+					"parts": [
+						"We had some yesterday, so I think we have ",
+						{
+							"id": "8",
+							"blank": "enough"
+						},
+						" at home."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Emma",
+					"parts": [
+						"Okay. Then I'll ask the worker if the bread is fresh today."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Ben",
+					"parts": [
+						"Good idea. I'll wait here with the basket because it is ",
+						{
+							"id": "9",
+							"blank": "heavy"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Emma",
+					"parts": [
+						"The worker said the bread came out of the ",
+						{
+							"id": "10",
+							"blank": "oven"
+						},
+						" an hour ago."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Ben",
+					"parts": [
+						"Wonderful. Let's take two loaves and go to the checkout."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh hơn với -er",
+			"explanation": "Với từ ngắn như soft, thêm `-er` để nói “hơn”: __softer__ (mềm hơn). Khi so sánh hai thứ, dùng thêm __than__ nếu cần.",
+			"example": "These ones are still hard, but the red ones look softer.",
+			"category": "grammar",
+			"extraExample": "This one is smaller than that one.",
+			"localized": {
+				"title": {
+					"vi": "So sánh hơn với -er",
+					"en": "Comparatives with -er"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như soft, thêm `-er` để nói “hơn”: __softer__ (mềm hơn). Khi so sánh hai thứ, dùng thêm __than__ nếu cần.",
+					"en": "With a short word like soft, add `-er` to mean “more”: __softer__. When you compare two things, you can also use __than__."
+				},
+				"extraExample": {
+					"vi": "Quả này nhỏ hơn quả kia.",
+					"en": "This one is smaller than that one."
+				}
+			}
+		},
+		{
+			"title": "Đề nghị với should",
+			"explanation": "Dùng `should + động từ` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should take__.",
+			"example": "Then we should take the small one, because we only need a little.",
+			"category": "grammar",
+			"extraExample": "We should leave earlier.",
+			"localized": {
+				"title": {
+					"vi": "Đề nghị với should",
+					"en": "Suggestions with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should take__.",
+					"en": "Use `should + verb` to make a friendly suggestion. Do not add to after should and do not add -s to the verb, as in __should take__."
+				},
+				"extraExample": {
+					"vi": "Mình nên đi sớm hơn.",
+					"en": "We should leave earlier."
+				}
+			}
+		}
+	]
+}

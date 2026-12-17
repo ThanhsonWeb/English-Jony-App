@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-a2-v4",
+  "dialogueId": "checking-out",
+  "characters": {
+    "Lee": {
+      "meaning": "Lee",
+      "role": "Nhân viên siêu thị."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn thân của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn thân của Emma, đến từ Chicago, làm ở một quán cà phê."
+    }
+  },
+  "entries": {
+    "word-hello": {
+      "word": "hello",
+      "meaning": "xin chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-welcome": {
+      "word": "welcome",
+      "meaning": "chào mừng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "quay lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "trợ động từ quá khứ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "mọi thứ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-needed": {
+      "word": "needed",
+      "meaning": "đã cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-welcome-back": {
+      "word": "welcome back",
+      "meaning": "chào mừng quay lại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "bọn mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-looked": {
+      "word": "looked",
+      "meaning": "đã tìm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-olive": {
+      "word": "olive",
+      "meaning": "ô liu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-oil": {
+      "word": "oil",
+      "meaning": "dầu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-couldn't": {
+      "word": "couldn't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-looked-for": {
+      "word": "looked for",
+      "meaning": "đã tìm",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-olive-oil": {
+      "word": "olive oil",
+      "meaning": "dầu ô liu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "chuyện đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-we-2": {
+      "word": "we",
+      "meaning": "chúng em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sold": {
+      "word": "sold",
+      "meaning": "đã bán",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "cuối cùng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bottle": {
+      "word": "bottle",
+      "meaning": "chai",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "sáng",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "nay",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-i'm-sorry": {
+      "word": "i'm sorry",
+      "meaning": "em xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-this-morning": {
+      "word": "this morning",
+      "meaning": "sáng nay",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "không sao",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-fine": {
+      "word": "fine",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-butter": {
+      "word": "butter",
+      "meaning": "bơ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-instead": {
+      "word": "instead",
+      "meaning": "thay vào đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của anh chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-total": {
+      "word": "total",
+      "meaning": "tổng số",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-eighteen": {
+      "word": "eighteen",
+      "meaning": "mười tám",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "đô la",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-fifty": {
+      "word": "fifty",
+      "meaning": "năm mươi",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-cents": {
+      "word": "cents",
+      "meaning": "xu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "trả tiền",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-by": {
+      "word": "by",
+      "meaning": "bằng",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "thẻ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "hay",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "bên em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "nhận",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-cash": {
+      "word": "cash",
+      "meaning": "tiền mặt",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-pay-by-card": {
+      "word": "pay by card",
+      "meaning": "trả bằng thẻ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-either": {
+      "word": "either",
+      "meaning": "cách nào cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-way": {
+      "word": "way",
+      "meaning": "cách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-customers": {
+      "word": "customers",
+      "meaning": "khách hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-their": {
+      "word": "their",
+      "meaning": "của họ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-phones": {
+      "word": "phones",
+      "meaning": "điện thoại",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-either-way": {
+      "word": "either way",
+      "meaning": "cách nào cũng được",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "bằng",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-phone": {
+      "word": "phone",
+      "meaning": "điện thoại",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-faster": {
+      "word": "faster",
+      "meaning": "nhanh hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "so với",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-paper": {
+      "word": "paper",
+      "meaning": "giấy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "túi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-costs": {
+      "word": "costs",
+      "meaning": "có giá",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "num"
+      ]
+    },
+    "phrase-paper-bag": {
+      "word": "paper bag",
+      "meaning": "túi giấy",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-brought": {
+      "word": "brought",
+      "meaning": "đã mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "của bọn mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-own": {
+      "word": "own",
+      "meaning": "riêng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bags": {
+      "word": "bags",
+      "meaning": "túi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-stronger": {
+      "word": "stronger",
+      "meaning": "chắc hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-smart": {
+      "word": "smart",
+      "meaning": "thông minh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-choice": {
+      "word": "choice",
+      "meaning": "lựa chọn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "nên",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-receipt": {
+      "word": "receipt",
+      "meaning": "biên lai",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "phòng khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-case": {
+      "word": "case",
+      "meaning": "trường hợp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-return": {
+      "word": "return",
+      "meaning": "trả hàng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-something": {
+      "word": "something",
+      "meaning": "thứ gì đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-in-case": {
+      "word": "in case",
+      "meaning": "phòng khi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "bao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-long": {
+      "word": "long",
+      "meaning": "lâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we-3": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-return-2": {
+      "word": "return",
+      "meaning": "trả lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-things": {
+      "word": "things",
+      "meaning": "đồ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "mua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-how-long": {
+      "word": "how long",
+      "meaning": "bao lâu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-seven": {
+      "word": "seven",
+      "meaning": "bảy",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-days": {
+      "word": "days",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-must": {
+      "word": "must",
+      "meaning": "phải",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-bring": {
+      "word": "bring",
+      "meaning": "mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with-2": {
+      "word": "with",
+      "meaning": "theo",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-for-2": {
+      "word": "for",
+      "meaning": "vì",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-your-2": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "sự giúp đỡ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "tuần sau",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-week": {
+      "word": "next week",
+      "meaning": "tuần sau",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Lee",
+      "text": "Hello, welcome back. Did you find everything you needed today?",
+      "translation": "Xin chào, chào mừng anh chị quay lại. Hôm nay anh chị tìm đủ đồ chưa ạ?",
+      "tokens": [
+        "Hello",
+        "welcome",
+        "back",
+        "Did",
+        "you",
+        "find",
+        "everything",
+        "you",
+        "needed",
+        "today"
+      ],
+      "words": [
+        "word-hello",
+        "word-welcome",
+        "word-back",
+        "word-did",
+        "word-you",
+        "word-find",
+        "word-everything",
+        "word-you",
+        "word-needed",
+        "word-today"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "welcome back",
+          "entry": "phrase-welcome-back"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Yes, thanks. We looked for olive oil, but we couldn't find it.",
+      "translation": "Rồi, cảm ơn. Bọn mình tìm dầu ô liu nhưng không thấy.",
+      "tokens": [
+        "Yes",
+        "thanks",
+        "We",
+        "looked",
+        "for",
+        "olive",
+        "oil",
+        "but",
+        "we",
+        "couldn't",
+        "find",
+        "it"
+      ],
+      "words": [
+        "word-yes",
+        "word-thanks",
+        "word-we",
+        "word-looked",
+        "word-for",
+        "word-olive",
+        "word-oil",
+        "word-but",
+        "word-we",
+        "word-couldn't",
+        "word-find",
+        "word-it"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "looked for",
+          "entry": "phrase-looked-for"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "text": "olive oil",
+          "entry": "phrase-olive-oil"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Lee",
+      "text": "I'm sorry about that. We sold the last bottle this morning.",
+      "translation": "Em xin lỗi về chuyện đó. Chai cuối cùng đã bán sáng nay rồi ạ.",
+      "tokens": [
+        "I'm",
+        "sorry",
+        "about",
+        "that",
+        "We",
+        "sold",
+        "the",
+        "last",
+        "bottle",
+        "this",
+        "morning"
+      ],
+      "words": [
+        "word-i'm",
+        "word-sorry",
+        "word-about",
+        "word-that",
+        "word-we-2",
+        "word-sold",
+        "word-the",
+        "word-last",
+        "word-bottle",
+        "word-this",
+        "word-morning"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "I'm sorry",
+          "entry": "phrase-i'm-sorry"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "text": "this morning",
+          "entry": "phrase-this-morning"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "That's fine. We can use butter instead, so it isn't a problem.",
+      "translation": "Không sao đâu. Bọn mình dùng bơ thay, nên không thành vấn đề.",
+      "tokens": [
+        "That's",
+        "fine",
+        "We",
+        "can",
+        "use",
+        "butter",
+        "instead",
+        "so",
+        "it",
+        "isn't",
+        "a",
+        "problem"
+      ],
+      "words": [
+        "word-that's",
+        "word-fine",
+        "word-we",
+        "word-can",
+        "word-use",
+        "word-butter",
+        "word-instead",
+        "word-so",
+        "word-it",
+        "word-isn't",
+        "word-a",
+        "word-problem"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Lee",
+      "text": "Great. Your total is eighteen dollars and fifty cents.",
+      "translation": "Tuyệt ạ. Tổng cộng của anh chị là mười tám đô năm mươi xu.",
+      "tokens": [
+        "Great",
+        "Your",
+        "total",
+        "is",
+        "eighteen",
+        "dollars",
+        "and",
+        "fifty",
+        "cents"
+      ],
+      "words": [
+        "word-great",
+        "word-your",
+        "word-total",
+        "word-is",
+        "word-eighteen",
+        "word-dollars",
+        "word-and",
+        "word-fifty",
+        "word-cents"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Can I pay by card, or do you only take cash?",
+      "translation": "Mình trả bằng thẻ được không, hay bên em chỉ nhận tiền mặt?",
+      "tokens": [
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "card",
+        "or",
+        "do",
+        "you",
+        "only",
+        "take",
+        "cash"
+      ],
+      "words": [
+        "word-can",
+        "word-i",
+        "word-pay",
+        "word-by",
+        "word-card",
+        "word-or",
+        "word-do",
+        "word-you-2",
+        "word-only",
+        "word-take",
+        "word-cash"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "pay by card",
+          "entry": "phrase-pay-by-card"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Lee",
+      "text": "You can pay either way. Many customers use their phones now.",
+      "translation": "Cách nào cũng được ạ. Giờ nhiều khách trả bằng điện thoại.",
+      "tokens": [
+        "You",
+        "can",
+        "pay",
+        "either",
+        "way",
+        "Many",
+        "customers",
+        "use",
+        "their",
+        "phones",
+        "now"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-pay",
+        "word-either",
+        "word-way",
+        "word-many",
+        "word-customers",
+        "word-use",
+        "word-their",
+        "word-phones",
+        "word-now"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "either way",
+          "entry": "phrase-either-way"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Then I'll pay with my phone, because it's faster than a card.",
+      "translation": "Vậy mình sẽ trả bằng điện thoại, vì nó nhanh hơn thẻ.",
+      "tokens": [
+        "Then",
+        "I'll",
+        "pay",
+        "with",
+        "my",
+        "phone",
+        "because",
+        "it's",
+        "faster",
+        "than",
+        "a",
+        "card"
+      ],
+      "words": [
+        "word-then",
+        "word-i'll",
+        "word-pay",
+        "word-with",
+        "word-my",
+        "word-phone",
+        "word-because",
+        "word-it's",
+        "word-faster",
+        "word-than",
+        "word-a",
+        "word-card"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Lee",
+      "text": "Perfect. Do you want a paper bag? It costs ten cents.",
+      "translation": "Tuyệt ạ. Anh chị có lấy túi giấy không? Giá mười xu.",
+      "tokens": [
+        "Perfect",
+        "Do",
+        "you",
+        "want",
+        "a",
+        "paper",
+        "bag",
+        "It",
+        "costs",
+        "ten",
+        "cents"
+      ],
+      "words": [
+        "word-perfect",
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-a",
+        "word-paper",
+        "word-bag",
+        "word-it",
+        "word-costs",
+        "word-ten",
+        "word-cents"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "paper bag",
+          "entry": "phrase-paper-bag"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "No, thanks. We brought our own bags because they are stronger.",
+      "translation": "Không cần đâu. Bọn mình mang túi riêng vì chúng chắc hơn.",
+      "tokens": [
+        "No",
+        "thanks",
+        "We",
+        "brought",
+        "our",
+        "own",
+        "bags",
+        "because",
+        "they",
+        "are",
+        "stronger"
+      ],
+      "words": [
+        "word-no",
+        "word-thanks",
+        "word-we",
+        "word-brought",
+        "word-our",
+        "word-own",
+        "word-bags",
+        "word-because",
+        "word-they",
+        "word-are",
+        "word-stronger"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Lee",
+      "text": "Smart choice. You should keep the receipt in case you return something.",
+      "translation": "Lựa chọn thông minh ạ. Anh chị nên giữ biên lai phòng khi cần trả hàng.",
+      "tokens": [
+        "Smart",
+        "choice",
+        "You",
+        "should",
+        "keep",
+        "the",
+        "receipt",
+        "in",
+        "case",
+        "you",
+        "return",
+        "something"
+      ],
+      "words": [
+        "word-smart",
+        "word-choice",
+        "word-you",
+        "word-should",
+        "word-keep",
+        "word-the",
+        "word-receipt",
+        "word-in",
+        "word-case",
+        "word-you",
+        "word-return",
+        "word-something"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 8,
+          "text": "in case",
+          "entry": "phrase-in-case"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Good idea. How long can we return things after we buy them?",
+      "translation": "Ý hay đó. Sau khi mua thì mình được trả hàng trong bao lâu?",
+      "tokens": [
+        "Good",
+        "idea",
+        "How",
+        "long",
+        "can",
+        "we",
+        "return",
+        "things",
+        "after",
+        "we",
+        "buy",
+        "them"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-how",
+        "word-long",
+        "word-can",
+        "word-we-3",
+        "word-return-2",
+        "word-things",
+        "word-after",
+        "word-we-3",
+        "word-buy",
+        "word-them"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "How long",
+          "entry": "phrase-how-long"
+        }
+      ]
+    },
+    "13": {
+      "speaker": "Lee",
+      "text": "You have seven days, but you must bring the receipt with you.",
+      "translation": "Anh chị có bảy ngày, nhưng phải mang theo biên lai ạ.",
+      "tokens": [
+        "You",
+        "have",
+        "seven",
+        "days",
+        "but",
+        "you",
+        "must",
+        "bring",
+        "the",
+        "receipt",
+        "with",
+        "you"
+      ],
+      "words": [
+        "word-you",
+        "word-have",
+        "word-seven",
+        "word-days",
+        "word-but",
+        "word-you",
+        "word-must",
+        "word-bring",
+        "word-the",
+        "word-receipt",
+        "word-with-2",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Ben",
+      "text": "Thanks for your help today. We will see you again next week.",
+      "translation": "Cảm ơn em đã giúp hôm nay. Tuần sau bọn mình sẽ quay lại.",
+      "tokens": [
+        "Thanks",
+        "for",
+        "your",
+        "help",
+        "today",
+        "We",
+        "will",
+        "see",
+        "you",
+        "again",
+        "next",
+        "week"
+      ],
+      "words": [
+        "word-thanks",
+        "word-for-2",
+        "word-your-2",
+        "word-help",
+        "word-today",
+        "word-we",
+        "word-will",
+        "word-see",
+        "word-you-3",
+        "word-again",
+        "word-next",
+        "word-week"
+      ],
+      "phrases": [
+        {
+          "start": 10,
+          "end": 11,
+          "text": "next week",
+          "entry": "phrase-next-week"
+        }
+      ]
+    }
+  }
+}
