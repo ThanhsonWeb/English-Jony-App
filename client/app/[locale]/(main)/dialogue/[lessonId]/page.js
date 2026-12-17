@@ -29,6 +29,7 @@ export default function DialogueLessonPage() {
 		["coffee-shop", "coffee-shop-a2"],
 		["coffee-shop-v6", "coffee-shop-a2-v4"],
 		["walk-in-the-park-v6", "walk-in-the-park-a2-v4"],
+		["ten-minutes-a-day-v6", "ten-minutes-a-day-a2-v4"],
 		["grateful-v6", "grateful-a2-v4"],
 		["asking-for-directions-v6", "asking-for-directions-a2-v4"],
 		["restaurant-v6", "restaurant-a2-v4"],
