@@ -1,0 +1,1185 @@
+{
+	"metadata": {
+		"courseId": "a-small-surprise-v6",
+		"dialogueId": "the-broken-cake",
+		"title": "Chiếc bánh bị hỏng",
+		"level": "a1",
+		"situation": "Noah làm đổ chiếc bánh. Cậu buồn vì sợ hỏng bất ngờ, mẹ an ủi và cùng làm lại.",
+		"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+		"thumbnail": "/stories/a-small-surprise/thumbnails/the-broken-cake.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Một bất ngờ nhỏ",
+				"en": "A Small Surprise"
+			},
+			"courseDescription": {
+				"vi": "Noah chuẩn bị bất ngờ sinh nhật cho bố và hiểu món quà từ tấm lòng là quý nhất.",
+				"en": "Noah plans a birthday surprise for Dad and learns that a gift from the heart is best."
+			},
+			"title": {
+				"vi": "Chiếc bánh bị hỏng",
+				"en": "The Broken Cake"
+			},
+			"description": {
+				"vi": "Noah làm đổ chiếc bánh. Cậu buồn vì sợ hỏng bất ngờ, mẹ an ủi và cùng làm lại.",
+				"en": "Noah drops the cake. He is afraid the surprise is ruined, but Mom comforts him."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Noah",
+			"text": "Oh no! Mom, look at the cake!",
+			"translation": "Ôi không! Mẹ nhìn cái bánh kìa!",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Mom",
+			"text": "Are you okay? Are you hurt?",
+			"translation": "Con có sao không? Có đau không?",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Noah",
+			"text": "I'm okay, but the cake is broken.",
+			"translation": "Con không sao, nhưng bánh hỏng rồi.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Mom",
+			"text": "Don't cry. This is only an accident.",
+			"translation": "Đừng khóc. Chỉ là rủi thôi con.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Noah",
+			"text": "But Dad's birthday is tomorrow, Mom!",
+			"translation": "Nhưng mai sinh nhật bố rồi mẹ ơi!",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Mom",
+			"text": "We still have time to make another.",
+			"translation": "Mình vẫn còn giờ làm cái khác.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Noah",
+			"text": "Do we have enough chocolate for that?",
+			"translation": "Còn đủ sô-cô-la không mẹ?",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Mom",
+			"text": "Yes, there's some chocolate in the cupboard.",
+			"translation": "Còn, trong tủ vẫn còn ít sô-cô-la.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Noah",
+			"text": "I'm really sorry about this mess.",
+			"translation": "Con xin lỗi vì bừa bộn quá.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Mom",
+			"text": "It's okay. You can clean the table.",
+			"translation": "Không sao. Con lau bàn đi.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Noah",
+			"text": "Then can we bake it together again?",
+			"translation": "Rồi mình cùng nướng lại nhé mẹ?",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Mom",
+			"text": "Of course. A small cake is perfect.",
+			"translation": "Được chứ. Bánh nhỏ là đẹp rồi.",
+			"practicePriority": "important",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "broken",
+			"pronunciation": "/ˈbroʊkən/",
+			"meaning": "bị hỏng",
+			"example": "I'm okay, but the cake is broken.",
+			"exampleVietnamese": "Con không sao, nhưng bánh hỏng rồi."
+		},
+		{
+			"word": "accident",
+			"pronunciation": "/ˈæksɪdənt/",
+			"meaning": "rủi ro, tai nạn",
+			"example": "Don't cry. This is only an accident.",
+			"exampleVietnamese": "Đừng khóc. Chỉ là rủi thôi con."
+		},
+		{
+			"word": "another",
+			"pronunciation": "/əˈnʌðər/",
+			"meaning": "cái khác",
+			"example": "We still have time to make another.",
+			"exampleVietnamese": "Mình vẫn còn giờ làm cái khác."
+		},
+		{
+			"word": "enough",
+			"pronunciation": "/ɪˈnʌf/",
+			"meaning": "đủ",
+			"example": "Do we have enough chocolate for that?",
+			"exampleVietnamese": "Còn đủ sô-cô-la không mẹ?"
+		},
+		{
+			"word": "cupboard",
+			"pronunciation": "/ˈkʌbərd/",
+			"meaning": "tủ bếp",
+			"example": "Yes, there's some chocolate in the cupboard.",
+			"exampleVietnamese": "Còn, trong tủ vẫn còn ít sô-cô-la."
+		},
+		{
+			"word": "mess",
+			"pronunciation": "/mes/",
+			"meaning": "sự bừa bộn",
+			"example": "I'm really sorry about this mess.",
+			"exampleVietnamese": "Con xin lỗi vì bừa bộn quá."
+		},
+		{
+			"word": "Of course",
+			"pronunciation": "/əv kɔːrs/",
+			"meaning": "được chứ",
+			"example": "Of course. A small cake is perfect.",
+			"exampleVietnamese": "Được chứ. Bánh nhỏ là đẹp rồi."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“look” = nhìn.",
+						"“cake” = bánh."
+					],
+					"en": [
+						"“look” means use your eyes.",
+						"“cake” is sweet food."
+					]
+				}
+			},
+			"parts": [
+				"Oh no! Mom, ",
+				" at the ",
+				"!"
+			],
+			"answers": [
+				"look",
+				"cake"
+			],
+			"blankFeedback": [
+				"“look” = nhìn.",
+				"“cake” = bánh."
+			],
+			"speaker": "Noah",
+			"transcript": "Oh no! Mom, look at the cake!",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Hai câu hỏi ngắn đều bắt đầu bằng `Are you`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Hai câu hỏi ngắn đều bắt đầu bằng `Are you`.",
+					"en": "Both short questions start with `Are you`."
+				}
+			},
+			"words": [
+				"okay?",
+				"Are",
+				"you",
+				"you",
+				"hurt?",
+				"Are"
+			],
+			"answer": "Are you okay? Are you hurt?",
+			"speaker": "Mom",
+			"transcript": "Are you okay? Are you hurt?",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“okay” = ổn.",
+						"“broken” = bị hỏng."
+					],
+					"en": [
+						"“okay” means fine.",
+						"“broken” means in pieces."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				", but the cake is ",
+				"."
+			],
+			"answers": [
+				"okay",
+				"broken"
+			],
+			"blankFeedback": [
+				"“okay” = ổn.",
+				"“broken” = bị hỏng."
+			],
+			"speaker": "Noah",
+			"transcript": "I'm okay, but the cake is broken.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Noah nói câu này để làm gì?",
+			"options": [
+				"Để xin đi bác sĩ",
+				"Để báo mình ổn nhưng bánh hỏng",
+				"Để khoe bánh đẹp",
+				"Để đổ lỗi cho mẹ"
+			],
+			"answer": "Để báo mình ổn nhưng bánh hỏng",
+			"optionFeedback": [
+				"Cậu nói mình ổn.",
+				"Đúng. `the cake is broken`.",
+				"Bánh đang hỏng.",
+				"Cậu không trách mẹ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah nói câu này để làm gì?",
+					"en": "Why does Noah say this?"
+				},
+				"options": [
+					{
+						"vi": "Để xin đi bác sĩ",
+						"en": "To ask for a doctor"
+					},
+					{
+						"vi": "Để báo mình ổn nhưng bánh hỏng",
+						"en": "To say he is fine but the cake is not"
+					},
+					{
+						"vi": "Để khoe bánh đẹp",
+						"en": "To show off the cake"
+					},
+					{
+						"vi": "Để đổ lỗi cho mẹ",
+						"en": "To blame Mom"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Cậu nói mình ổn.",
+						"en": "He says he is okay."
+					},
+					{
+						"vi": "Đúng. `the cake is broken`.",
+						"en": "Correct. The cake broke."
+					},
+					{
+						"vi": "Bánh đang hỏng.",
+						"en": "The cake is broken."
+					},
+					{
+						"vi": "Cậu không trách mẹ.",
+						"en": "He does not blame her."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "I'm okay, but the cake is broken.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“cry” = khóc.",
+						"“accident” = tai nạn, rủi."
+					],
+					"en": [
+						"“cry” has tears.",
+						"“accident” is not on purpose."
+					]
+				}
+			},
+			"parts": [
+				"Don't ",
+				". This is only an ",
+				"."
+			],
+			"answers": [
+				"cry",
+				"accident"
+			],
+			"blankFeedback": [
+				"“cry” = khóc.",
+				"“accident” = tai nạn, rủi."
+			],
+			"speaker": "Mom",
+			"transcript": "Don't cry. This is only an accident.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Don't",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ cry.`",
+			"options": [
+				"`No`",
+				"`Not`",
+				"`Don't`",
+				"`Doesn't`"
+			],
+			"answer": "`Don't`",
+			"optionFeedback": [
+				"`No cry` là sai.",
+				"`Not cry` thiếu `do`.",
+				"Đúng. Bảo ai đừng làm dùng `Don't`.",
+				"`Doesn't` không dùng để ra lệnh."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ cry.`",
+					"en": "Choose the correct word: `___ cry.`"
+				},
+				"options": [
+					{
+						"vi": "`No`",
+						"en": "`No`"
+					},
+					{
+						"vi": "`Not`",
+						"en": "`Not`"
+					},
+					{
+						"vi": "`Don't`",
+						"en": "`Don't`"
+					},
+					{
+						"vi": "`Doesn't`",
+						"en": "`Doesn't`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`No cry` là sai.",
+						"en": "`No cry` is wrong."
+					},
+					{
+						"vi": "`Not cry` thiếu `do`.",
+						"en": "`Not cry` needs `do`."
+					},
+					{
+						"vi": "Đúng. Bảo ai đừng làm dùng `Don't`.",
+						"en": "Correct. Use `Don't` to stop someone."
+					},
+					{
+						"vi": "`Doesn't` không dùng để ra lệnh.",
+						"en": "`Doesn't` does not give orders."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Don't cry. This is only an accident.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“birthday” = sinh nhật.",
+						"“tomorrow” = ngày mai."
+					],
+					"en": [
+						"“birthday” is the day you were born.",
+						"“tomorrow” is the next day."
+					]
+				}
+			},
+			"parts": [
+				"But Dad's ",
+				" is ",
+				", Mom!"
+			],
+			"answers": [
+				"birthday",
+				"tomorrow"
+			],
+			"blankFeedback": [
+				"“birthday” = sinh nhật.",
+				"“tomorrow” = ngày mai."
+			],
+			"speaker": "Noah",
+			"transcript": "But Dad's birthday is tomorrow, Mom!",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`We still have time` đứng trước, rồi `to make another`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`We still have time` đứng trước, rồi `to make another`.",
+					"en": "`We still have time` comes first, then `to make another`."
+				}
+			},
+			"words": [
+				"have",
+				"to",
+				"We",
+				"another.",
+				"time",
+				"still",
+				"make"
+			],
+			"answer": "We still have time to make another.",
+			"speaker": "Mom",
+			"transcript": "We still have time to make another.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mẹ nói hai mẹ con còn gì?",
+			"options": [
+				"Thời gian làm bánh khác",
+				"Một cái bánh dự phòng",
+				"Tiền mua bánh",
+				"Người giúp việc"
+			],
+			"answer": "Thời gian làm bánh khác",
+			"optionFeedback": [
+				"Đúng. `still have time`.",
+				"Mẹ bảo làm cái mới.",
+				"Không ai nhắc tiền.",
+				"Không có người giúp."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ nói hai mẹ con còn gì?",
+					"en": "What do they still have?"
+				},
+				"options": [
+					{
+						"vi": "Thời gian làm bánh khác",
+						"en": "Time to make another"
+					},
+					{
+						"vi": "Một cái bánh dự phòng",
+						"en": "A spare cake"
+					},
+					{
+						"vi": "Tiền mua bánh",
+						"en": "Money to buy one"
+					},
+					{
+						"vi": "Người giúp việc",
+						"en": "A helper"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `still have time`.",
+						"en": "Correct. There is time."
+					},
+					{
+						"vi": "Mẹ bảo làm cái mới.",
+						"en": "She says make another."
+					},
+					{
+						"vi": "Không ai nhắc tiền.",
+						"en": "Nobody mentions money."
+					},
+					{
+						"vi": "Không có người giúp.",
+						"en": "There is no helper."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "We still have time to make another.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“enough” = đủ.",
+						"“that” = việc đó."
+					],
+					"en": [
+						"“enough” means as much as needed.",
+						"“that” points to something."
+					]
+				}
+			},
+			"parts": [
+				"Do we have ",
+				" chocolate for ",
+				"?"
+			],
+			"answers": [
+				"enough",
+				"that"
+			],
+			"blankFeedback": [
+				"“enough” = đủ.",
+				"“that” = việc đó."
+			],
+			"speaker": "Noah",
+			"transcript": "Do we have enough chocolate for that?",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Yes, there's some chocolate` đứng trước, rồi `in the cupboard`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Yes, there's some chocolate` đứng trước, rồi `in the cupboard`.",
+					"en": "`Yes, there's some chocolate` comes first, then `in the cupboard`."
+				}
+			},
+			"words": [
+				"some",
+				"in",
+				"Yes,",
+				"cupboard.",
+				"chocolate",
+				"there's",
+				"the"
+			],
+			"answer": "Yes, there's some chocolate in the cupboard.",
+			"speaker": "Mom",
+			"transcript": "Yes, there's some chocolate in the cupboard.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sô-cô-la ở đâu?",
+			"options": [
+				"Trên sàn",
+				"Trong cặp",
+				"Ở cửa hàng",
+				"Trong tủ"
+			],
+			"answer": "Trong tủ",
+			"optionFeedback": [
+				"Mẹ nói trong tủ.",
+				"Mẹ nói trong tủ.",
+				"Nhà vẫn còn.",
+				"Đúng. `in the cupboard`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sô-cô-la ở đâu?",
+					"en": "Where is the chocolate?"
+				},
+				"options": [
+					{
+						"vi": "Trên sàn",
+						"en": "On the floor"
+					},
+					{
+						"vi": "Trong cặp",
+						"en": "In a bag"
+					},
+					{
+						"vi": "Ở cửa hàng",
+						"en": "At the store"
+					},
+					{
+						"vi": "Trong tủ",
+						"en": "In the cupboard"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ nói trong tủ.",
+						"en": "She says the cupboard."
+					},
+					{
+						"vi": "Mẹ nói trong tủ.",
+						"en": "She says the cupboard."
+					},
+					{
+						"vi": "Nhà vẫn còn.",
+						"en": "They have some at home."
+					},
+					{
+						"vi": "Đúng. `in the cupboard`.",
+						"en": "Correct. In the cupboard."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Yes, there's some chocolate in the cupboard.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sorry” = xin lỗi.",
+						"“mess” = bừa bộn."
+					],
+					"en": [
+						"“sorry” says you feel bad.",
+						"“mess” is a dirty state."
+					]
+				}
+			},
+			"parts": [
+				"I'm really ",
+				" about this ",
+				"."
+			],
+			"answers": [
+				"sorry",
+				"mess"
+			],
+			"blankFeedback": [
+				"“sorry” = xin lỗi.",
+				"“mess” = bừa bộn."
+			],
+			"speaker": "Noah",
+			"transcript": "I'm really sorry about this mess.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“clean” = lau dọn.",
+						"“table” = cái bàn."
+					],
+					"en": [
+						"“clean” removes dirt.",
+						"“table” has a flat top."
+					]
+				}
+			},
+			"parts": [
+				"It's okay. You can ",
+				" the ",
+				"."
+			],
+			"answers": [
+				"clean",
+				"table"
+			],
+			"blankFeedback": [
+				"“clean” = lau dọn.",
+				"“table” = cái bàn."
+			],
+			"speaker": "Mom",
+			"transcript": "It's okay. You can clean the table.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi bắt đầu bằng `Then can we`, `again` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi bắt đầu bằng `Then can we`, `again` đứng cuối.",
+					"en": "The question starts with `Then can we`, and `again` is last."
+				}
+			},
+			"words": [
+				"we",
+				"it",
+				"Then",
+				"again?",
+				"bake",
+				"can",
+				"together"
+			],
+			"answer": "Then can we bake it together again?",
+			"speaker": "Noah",
+			"transcript": "Then can we bake it together again?",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/noah-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "perfect",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Noah hỏi `Then can we bake it together again?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Are you hurt?",
+				"Of course. A small cake is perfect.",
+				"The cake is broken.",
+				"I'm really sorry."
+			],
+			"answer": "Of course. A small cake is perfect.",
+			"optionFeedback": [
+				"Câu này hỏi lúc đầu.",
+				"Đúng. Mẹ đồng ý làm lại.",
+				"Đây là lời Noah.",
+				"Đây là lời Noah."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah hỏi `Then can we bake it together again?` Câu đáp nào tự nhiên nhất?",
+					"en": "Noah asks `Then can we bake it together again?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Are you hurt?",
+						"en": "Are you hurt?"
+					},
+					{
+						"vi": "Of course. A small cake is perfect.",
+						"en": "Of course. A small cake is perfect."
+					},
+					{
+						"vi": "The cake is broken.",
+						"en": "The cake is broken."
+					},
+					{
+						"vi": "I'm really sorry.",
+						"en": "I'm really sorry."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này hỏi lúc đầu.",
+						"en": "Asked earlier."
+					},
+					{
+						"vi": "Đúng. Mẹ đồng ý làm lại.",
+						"en": "Correct. Mom agrees."
+					},
+					{
+						"vi": "Đây là lời Noah.",
+						"en": "That is Noah's line."
+					},
+					{
+						"vi": "Đây là lời Noah.",
+						"en": "That is Noah's line."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Of course. A small cake is perfect.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-v6/the-broken-cake/audio/mom-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Noah",
+					"parts": [
+						"Oh no! Mom, look at the cake!"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Mom",
+					"parts": [
+						"Are you okay? Are you hurt?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Noah",
+					"parts": [
+						"I'm okay, but the cake is ",
+						{
+							"id": "1",
+							"blank": "broken"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Mom",
+					"parts": [
+						"Don't cry. This is only an ",
+						{
+							"id": "2",
+							"blank": "accident"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Noah",
+					"parts": [
+						"But Dad's birthday is tomorrow, Mom!"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Mom",
+					"parts": [
+						"We still have time to make another."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Noah",
+					"parts": [
+						"Do we have ",
+						{
+							"id": "3",
+							"blank": "enough"
+						},
+						" chocolate for that?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Mom",
+					"parts": [
+						"Yes, there's some chocolate in the ",
+						{
+							"id": "4",
+							"blank": "cupboard"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Noah",
+					"parts": [
+						"I'm really sorry about this mess."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Mom",
+					"parts": [
+						"It's okay. You can clean the ",
+						{
+							"id": "5",
+							"blank": "table"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Noah",
+					"parts": [
+						"Then can we bake it together again?"
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Mom",
+					"parts": [
+						"Of course. A small cake is ",
+						{
+							"id": "6",
+							"blank": "perfect"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Bảo đừng làm với Don't",
+			"explanation": "`Don't` + động từ để bảo ai đừng làm gì. Thêm một câu an ủi như __only an accident__.",
+			"example": "Don't cry. This is only an accident.",
+			"category": "grammar",
+			"extraExample": "Don't worry. It's okay.",
+			"localized": {
+				"title": {
+					"vi": "Bảo đừng làm với Don't",
+					"en": "Stopping with Don't"
+				},
+				"explanation": {
+					"vi": "`Don't` + động từ để bảo ai đừng làm gì. Thêm một câu an ủi như __only an accident__.",
+					"en": "`Don't` plus a verb tells someone not to act. Add comfort such as __only an accident__."
+				},
+				"extraExample": {
+					"vi": "Đừng lo. Không sao đâu.",
+					"en": "Don't worry. It's okay."
+				}
+			}
+		},
+		{
+			"title": "Gợi việc làm với You can",
+			"explanation": "`You can` + động từ để giao việc nhẹ nhàng. Ở đây là __clean__ the table.",
+			"example": "It's okay. You can clean the table.",
+			"category": "grammar",
+			"extraExample": "You can wash the bowl.",
+			"localized": {
+				"title": {
+					"vi": "Gợi việc làm với You can",
+					"en": "Jobs with You can"
+				},
+				"explanation": {
+					"vi": "`You can` + động từ để giao việc nhẹ nhàng. Ở đây là __clean__ the table.",
+					"en": "`You can` plus a verb gives a job in a soft way. Here it is __clean__ the table."
+				},
+				"extraExample": {
+					"vi": "Con có thể rửa bát.",
+					"en": "You can wash the bowl."
+				}
+			}
+		}
+	]
+}

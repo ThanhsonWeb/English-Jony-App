@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: a-small-surprise-a2-v4/the-best-gift
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=a-small-surprise-a2-v4, dialogueId=the-best-gift, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- a-small-surprise-a2-v4 the-best-gift
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "a-small-surprise-a2-v4",
+    "dialogueId": "the-best-gift",
+    "title": "Món quà tuyệt vời nhất",
+    "level": "a2",
+    "situation": "Bố về, cả nhà tổ chức sinh nhật. Noah kể chuyện làm rớt bánh, bố ôm con vào lòng.",
+    "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+    "thumbnail": "/stories/a-small-surprise/thumbnails/the-best-gift.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Một bất ngờ nhỏ",
+        "en": "A Small Surprise"
+      },
+      "courseDescription": {
+        "vi": "Noah học được rằng món quà từ tấm lòng quan trọng hơn che giấu.",
+        "en": "Noah learns that telling the truth matters more than hiding a mistake."
+      },
+      "title": {
+        "vi": "Món quà tuyệt vời nhất",
+        "en": "The Best Gift"
+      },
+      "description": {
+        "vi": "Bố về, cả nhà tổ chức sinh nhật. Noah kể chuyện làm rớt bánh, bố ôm con vào lòng.",
+        "en": "Dad comes home to a party. Noah tells him about the dropped cake, and Dad gives him a hug."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Mom",
+      "text": "Happy birthday! Close your eyes before you come into the room.",
+      "translation": "Chúc mừng sinh nhật! Nhắm mắt lại rồi mới vào.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/mom-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Dad",
+      "text": "All right, but I hope you haven't spent too much money.",
+      "translation": "Được, mà mong hai mẹ con đừng tốn kém.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Noah",
+      "text": "You can look now, Dad. We made these little cakes for you.",
+      "translation": "Bố nhìn được rồi. Mẹ con làm bánh nhỏ cho bố.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-01.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Dad",
+      "text": "Wow! They look delicious. This is such a lovely surprise.",
+      "translation": "Ồ! Nhìn ngon quá. Bất ngờ dễ thương thật.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Noah",
+      "text": "We made a bigger cake first, but I dropped it.",
+      "translation": "Lúc đầu làm bánh to hơn, mà con làm rớt.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Dad",
+      "text": "Oh, Noah. I'm glad you weren't hurt when it fell.",
+      "translation": "Ôi Noah. Bố mừng vì con không bị gì.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Noah",
+      "text": "I thought you would be disappointed because these are so small.",
+      "translation": "Con tưởng bố thất vọng vì bánh nhỏ xíu.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-03.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Dad",
+      "text": "Why would I be upset when you tried so hard?",
+      "translation": "Con cố vậy rồi, sao bố buồn được?",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Mom",
+      "text": "He also made something that he wants to show you.",
+      "translation": "Con còn làm một thứ muốn cho bố xem.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/mom-02.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Dad",
+      "text": "You should read it to me while I sit beside you.",
+      "translation": "Con đọc cho bố nghe đi, bố ngồi cạnh.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Noah",
+      "text": "Dear Dad, you always help me when things are difficult.",
+      "translation": "Bố yêu, lúc khó khăn bố luôn giúp con.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-04.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Dad",
+      "text": "That is the nicest message anyone has ever given me.",
+      "translation": "Đó là lời chúc hay nhất bố từng nhận.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Noah",
+      "text": "So you like it more than an expensive present?",
+      "translation": "Vậy bố thích hơn quà mắc tiền hả?",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-05.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Dad",
+      "text": "Much more. Spending today with you is the best gift.",
+      "translation": "Hơn nhiều. Được ở bên con là quà quý nhất.",
+      "practicePriority": "important",
+      "scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+      "audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-07.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "delicious",
+      "pronunciation": "/dɪˈlɪʃəs/",
+      "meaning": "ngon",
+      "example": "Wow! They look delicious. This is such a lovely surprise.",
+      "exampleVietnamese": "Ồ! Nhìn ngon quá. Bất ngờ dễ thương thật."
+    },
+    {
+      "word": "disappointed",
+      "pronunciation": "/ˌdɪsəˈpɔɪntɪd/",
+      "meaning": "thất vọng",
+      "example": "I thought you would be disappointed because these are so small.",
+      "exampleVietnamese": "Con tưởng bố thất vọng vì bánh nhỏ xíu."
+    },
+    {
+      "word": "beside",
+      "pronunciation": "/bɪˈsaɪd/",
+      "meaning": "bên cạnh",
+      "example": "You should read it to me while I sit beside you.",
+      "exampleVietnamese": "Con đọc cho bố nghe đi, bố ngồi cạnh."
+    },
+    {
+      "word": "difficult",
+      "pronunciation": "/ˈdɪfɪkəlt/",
+      "meaning": "khó khăn",
+      "example": "Dear Dad, you always help me when things are difficult.",
+      "exampleVietnamese": "Bố yêu, lúc khó khăn bố luôn giúp con."
+    },
+    {
+      "word": "message",
+      "pronunciation": "/ˈmesɪdʒ/",
+      "meaning": "lời nhắn",
+      "example": "That is the nicest message anyone has ever given me.",
+      "exampleVietnamese": "Đó là lời chúc hay nhất bố từng nhận."
+    },
+    {
+      "word": "expensive",
+      "pronunciation": "/ɪkˈspensɪv/",
+      "meaning": "mắc",
+      "example": "So you like it more than an expensive present?",
+      "exampleVietnamese": "Vậy bố thích hơn quà mắc tiền hả?"
+    },
+    {
+      "word": "too much",
+      "pronunciation": "/tuː mʌtʃ/",
+      "meaning": "quá nhiều",
+      "example": "All right, but I hope you haven't spent too much money.",
+      "exampleVietnamese": "Được, mà mong hai mẹ con đừng tốn kém."
+    },
+    {
+      "word": "tried so hard",
+      "pronunciation": "/traɪd soʊ hɑːrd/",
+      "meaning": "cố gắng hết sức",
+      "example": "Why would I be upset when you tried so hard?",
+      "exampleVietnamese": "Con cố vậy rồi, sao bố buồn được?"
+    },
+    {
+      "word": "such a",
+      "pronunciation": "/sʌtʃ ə/",
+      "meaning": "một... thật là",
+      "example": "Wow! They look delicious. This is such a lovely surprise.",
+      "exampleVietnamese": "Ồ! Nhìn ngon quá. Bất ngờ dễ thương thật."
+    },
+    {
+      "word": "more than",
+      "pronunciation": "/mɔːr ðæn/",
+      "meaning": "hơn",
+      "example": "So you like it more than an expensive present?",
+      "exampleVietnamese": "Vậy bố thích hơn quà mắc tiền hả?"
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-small-surprise-v6",
+  "dialogueId": "the-broken-cake",
+  "characters": {
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé muốn tạo bất ngờ sinh nhật cho bố."
+    },
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    }
+  },
+  "entries": {
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-cake": {
+      "word": "cake",
+      "meaning": "cái bánh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-hurt": {
+      "word": "hurt",
+      "meaning": "bị đau",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "bị",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-broken": {
+      "word": "broken",
+      "meaning": "hỏng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-cry": {
+      "word": "cry",
+      "meaning": "khóc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "đây",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-accident": {
+      "word": "accident",
+      "meaning": "rủi ro",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-dad's": {
+      "word": "dad's",
+      "meaning": "của bố",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-birthday": {
+      "word": "birthday",
+      "meaning": "sinh nhật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-tomorrow": {
+      "word": "tomorrow",
+      "meaning": "ngày mai",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "vẫn còn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-another": {
+      "word": "another",
+      "meaning": "cái khác",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-enough": {
+      "word": "enough",
+      "meaning": "đủ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-chocolate": {
+      "word": "chocolate",
+      "meaning": "sô-cô-la",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "việc đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "còn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-cupboard": {
+      "word": "cupboard",
+      "meaning": "tủ bếp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-this-2": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-mess": {
+      "word": "mess",
+      "meaning": "sự bừa bộn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "không sao",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-clean": {
+      "word": "clean",
+      "meaning": "lau",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "cái bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-bake": {
+      "word": "bake",
+      "meaning": "nướng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "trong cụm Of course",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "hoàn hảo",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "được chứ",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Noah",
+      "text": "Oh no! Mom, look at the cake!",
+      "translation": "Ôi không! Mẹ nhìn cái bánh kìa!",
+      "tokens": [
+        "Oh",
+        "no",
+        "Mom",
+        "look",
+        "at",
+        "the",
+        "cake"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-mom",
+        "word-look",
+        "word-at",
+        "word-the",
+        "word-cake"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Mom",
+      "text": "Are you okay? Are you hurt?",
+      "translation": "Con có sao không? Có đau không?",
+      "tokens": [
+        "Are",
+        "you",
+        "okay",
+        "Are",
+        "you",
+        "hurt"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-okay",
+        "word-are",
+        "word-you",
+        "word-hurt"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Noah",
+      "text": "I'm okay, but the cake is broken.",
+      "translation": "Con không sao, nhưng bánh hỏng rồi.",
+      "tokens": [
+        "I'm",
+        "okay",
+        "but",
+        "the",
+        "cake",
+        "is",
+        "broken"
+      ],
+      "words": [
+        "word-i'm",
+        "word-okay",
+        "word-but",
+        "word-the",
+        "word-cake",
+        "word-is",
+        "word-broken"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Mom",
+      "text": "Don't cry. This is only an accident.",
+      "translation": "Đừng khóc. Chỉ là rủi thôi con.",
+      "tokens": [
+        "Don't",
+        "cry",
+        "This",
+        "is",
+        "only",
+        "an",
+        "accident"
+      ],
+      "words": [
+        "word-don't",
+        "word-cry",
+        "word-this",
+        "word-is-2",
+        "word-only",
+        "word-an",
+        "word-accident"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Noah",
+      "text": "But Dad's birthday is tomorrow, Mom!",
+      "translation": "Nhưng mai sinh nhật bố rồi mẹ ơi!",
+      "tokens": [
+        "But",
+        "Dad's",
+        "birthday",
+        "is",
+        "tomorrow",
+        "Mom"
+      ],
+      "words": [
+        "word-but",
+        "word-dad's",
+        "word-birthday",
+        "word-is-2",
+        "word-tomorrow",
+        "word-mom"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Mom",
+      "text": "We still have time to make another.",
+      "translation": "Mình vẫn còn giờ làm cái khác.",
+      "tokens": [
+        "We",
+        "still",
+        "have",
+        "time",
+        "to",
+        "make",
+        "another"
+      ],
+      "words": [
+        "word-we",
+        "word-still",
+        "word-have",
+        "word-time",
+        "word-to",
+        "word-make",
+        "word-another"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Noah",
+      "text": "Do we have enough chocolate for that?",
+      "translation": "Còn đủ sô-cô-la không mẹ?",
+      "tokens": [
+        "Do",
+        "we",
+        "have",
+        "enough",
+        "chocolate",
+        "for",
+        "that"
+      ],
+      "words": [
+        "word-do",
+        "word-we",
+        "word-have",
+        "word-enough",
+        "word-chocolate",
+        "word-for",
+        "word-that"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Mom",
+      "text": "Yes, there's some chocolate in the cupboard.",
+      "translation": "Còn, trong tủ vẫn còn ít sô-cô-la.",
+      "tokens": [
+        "Yes",
+        "there's",
+        "some",
+        "chocolate",
+        "in",
+        "the",
+        "cupboard"
+      ],
+      "words": [
+        "word-yes",
+        "word-there's",
+        "word-some",
+        "word-chocolate",
+        "word-in",
+        "word-the",
+        "word-cupboard"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Noah",
+      "text": "I'm really sorry about this mess.",
+      "translation": "Con xin lỗi vì bừa bộn quá.",
+      "tokens": [
+        "I'm",
+        "really",
+        "sorry",
+        "about",
+        "this",
+        "mess"
+      ],
+      "words": [
+        "word-i'm",
+        "word-really",
+        "word-sorry",
+        "word-about",
+        "word-this-2",
+        "word-mess"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mom",
+      "text": "It's okay. You can clean the table.",
+      "translation": "Không sao. Con lau bàn đi.",
+      "tokens": [
+        "It's",
+        "okay",
+        "You",
+        "can",
+        "clean",
+        "the",
+        "table"
+      ],
+      "words": [
+        "word-it's",
+        "word-okay",
+        "word-you",
+        "word-can",
+        "word-clean",
+        "word-the",
+        "word-table"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Noah",
+      "text": "Then can we bake it together again?",
+      "translation": "Rồi mình cùng nướng lại nhé mẹ?",
+      "tokens": [
+        "Then",
+        "can",
+        "we",
+        "bake",
+        "it",
+        "together",
+        "again"
+      ],
+      "words": [
+        "word-then",
+        "word-can-2",
+        "word-we",
+        "word-bake",
+        "word-it",
+        "word-together",
+        "word-again"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "Of course. A small cake is perfect.",
+      "translation": "Được chứ. Bánh nhỏ là đẹp rồi.",
+      "tokens": [
+        "Of",
+        "course",
+        "A",
+        "small",
+        "cake",
+        "is",
+        "perfect"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-a",
+        "word-small",
+        "word-cake",
+        "word-is-2",
+        "word-perfect"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    }
+  }
+}

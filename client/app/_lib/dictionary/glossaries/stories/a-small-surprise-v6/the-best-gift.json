@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-small-surprise-v6",
+  "dialogueId": "the-best-gift",
+  "characters": {
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    },
+    "Dad": {
+      "meaning": "Dad",
+      "role": "Bố của Noah, người có sinh nhật."
+    },
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé muốn tạo bất ngờ sinh nhật cho bố."
+    }
+  },
+  "entries": {
+    "word-happy": {
+      "word": "happy",
+      "meaning": "vui vẻ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-birthday": {
+      "word": "birthday",
+      "meaning": "sinh nhật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "mẹ con mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-surprise": {
+      "word": "surprise",
+      "meaning": "bất ngờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-wow": {
+      "word": "wow",
+      "meaning": "ồ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-chocolate": {
+      "word": "chocolate",
+      "meaning": "sô-cô-la",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-cake": {
+      "word": "cake",
+      "meaning": "bánh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "dạ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-dad": {
+      "word": "dad",
+      "meaning": "bố",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-wonderful": {
+      "word": "wonderful",
+      "meaning": "tuyệt vời",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "đầu tiên",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-cake-2": {
+      "word": "cake",
+      "meaning": "cái bánh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "bị",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-broken": {
+      "word": "broken",
+      "meaning": "hỏng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "điều đó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "không sao",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "bố",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "cái",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-this-one": {
+      "word": "this one",
+      "meaning": "cái này",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "to",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "tấm thiệp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "bố",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-noah": {
+      "word": "noah",
+      "meaning": "Noah",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-happy-2": {
+      "word": "happy",
+      "meaning": "chúc mừng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "yêu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "bố",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-love-2": {
+      "word": "love",
+      "meaning": "tình yêu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-3": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-best": {
+      "word": "best",
+      "meaning": "quý nhất",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-gift": {
+      "word": "gift",
+      "meaning": "món quà",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mom",
+      "text": "Happy birthday! We have a surprise.",
+      "translation": "Chúc mừng sinh nhật! Có bất ngờ nè.",
+      "tokens": [
+        "Happy",
+        "birthday",
+        "We",
+        "have",
+        "a",
+        "surprise"
+      ],
+      "words": [
+        "word-happy",
+        "word-birthday",
+        "word-we",
+        "word-have",
+        "word-a",
+        "word-surprise"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Dad",
+      "text": "Wow, is that a chocolate cake?",
+      "translation": "Ồ, bánh sô-cô-la hả?",
+      "tokens": [
+        "Wow",
+        "is",
+        "that",
+        "a",
+        "chocolate",
+        "cake"
+      ],
+      "words": [
+        "word-wow",
+        "word-is",
+        "word-that",
+        "word-a",
+        "word-chocolate",
+        "word-cake"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Noah",
+      "text": "Yes, Dad. It's from Mom and me.",
+      "translation": "Dạ bố. Của mẹ và con làm.",
+      "tokens": [
+        "Yes",
+        "Dad",
+        "It's",
+        "from",
+        "Mom",
+        "and",
+        "me"
+      ],
+      "words": [
+        "word-yes",
+        "word-dad",
+        "word-it's",
+        "word-from",
+        "word-mom",
+        "word-and",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Dad",
+      "text": "It looks really wonderful, you two.",
+      "translation": "Trông tuyệt thật đấy hai mẹ con.",
+      "tokens": [
+        "It",
+        "looks",
+        "really",
+        "wonderful",
+        "you",
+        "two"
+      ],
+      "words": [
+        "word-it",
+        "word-looks",
+        "word-really",
+        "word-wonderful",
+        "word-you",
+        "word-two"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Noah",
+      "text": "The first cake is broken, Dad.",
+      "translation": "Cái bánh đầu tiên bị hỏng rồi bố.",
+      "tokens": [
+        "The",
+        "first",
+        "cake",
+        "is",
+        "broken",
+        "Dad"
+      ],
+      "words": [
+        "word-the",
+        "word-first",
+        "word-cake-2",
+        "word-is-2",
+        "word-broken",
+        "word-dad"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Dad",
+      "text": "That's okay. I like this one.",
+      "translation": "Không sao. Bố thích cái này.",
+      "tokens": [
+        "That's",
+        "okay",
+        "I",
+        "like",
+        "this",
+        "one"
+      ],
+      "words": [
+        "word-that's",
+        "word-okay",
+        "word-i",
+        "word-like",
+        "word-this",
+        "word-one"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "this one",
+          "entry": "phrase-this-one"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Noah",
+      "text": "It's very small, and I'm sorry.",
+      "translation": "Nó nhỏ xíu, con xin lỗi.",
+      "tokens": [
+        "It's",
+        "very",
+        "small",
+        "and",
+        "I'm",
+        "sorry"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-very",
+        "word-small",
+        "word-and",
+        "word-i'm",
+        "word-sorry"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Dad",
+      "text": "I don't need a big cake.",
+      "translation": "Bố đâu cần bánh to.",
+      "tokens": [
+        "I",
+        "don't",
+        "need",
+        "a",
+        "big",
+        "cake"
+      ],
+      "words": [
+        "word-i",
+        "word-don't",
+        "word-need",
+        "word-a",
+        "word-big",
+        "word-cake-2"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Noah",
+      "text": "I have a birthday card, too.",
+      "translation": "Con còn có thiệp sinh nhật nữa.",
+      "tokens": [
+        "I",
+        "have",
+        "a",
+        "birthday",
+        "card",
+        "too"
+      ],
+      "words": [
+        "word-i-2",
+        "word-have",
+        "word-a",
+        "word-birthday",
+        "word-card",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Dad",
+      "text": "Can you read it to me, Noah?",
+      "translation": "Con đọc cho bố nghe được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "read",
+        "it",
+        "to",
+        "me",
+        "Noah"
+      ],
+      "words": [
+        "word-can",
+        "word-you-2",
+        "word-read",
+        "word-it",
+        "word-to",
+        "word-me-2",
+        "word-noah"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Noah",
+      "text": "Happy birthday, Dad. I love you.",
+      "translation": "Chúc mừng sinh nhật bố. Con yêu bố.",
+      "tokens": [
+        "Happy",
+        "birthday",
+        "Dad",
+        "I",
+        "love",
+        "you"
+      ],
+      "words": [
+        "word-happy-2",
+        "word-birthday",
+        "word-dad",
+        "word-i-2",
+        "word-love",
+        "word-you-3"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Dad",
+      "text": "Your love is the best gift.",
+      "translation": "Tình yêu của con là món quà quý nhất.",
+      "tokens": [
+        "Your",
+        "love",
+        "is",
+        "the",
+        "best",
+        "gift"
+      ],
+      "words": [
+        "word-your",
+        "word-love-2",
+        "word-is-3",
+        "word-the",
+        "word-best",
+        "word-gift"
+      ],
+      "phrases": []
+    }
+  }
+}
