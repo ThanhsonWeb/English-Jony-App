@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-a2-v4",
+  "dialogueId": "asking-about-the-wifi",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-send": {
+      "word": "send",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-homework": {
+      "word": "homework",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-phone": {
+      "word": "phone",
+      "meaning": "",
+      "pos": []
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-signal": {
+      "word": "signal",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "",
+      "pos": []
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wi-fi": {
+      "word": "wi-fi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "",
+      "pos": []
+    },
+    "word-data": {
+      "word": "data",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looked": {
+      "word": "looked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-password": {
+      "word": "password",
+      "meaning": "",
+      "pos": []
+    },
+    "word-couldn't": {
+      "word": "couldn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cash": {
+      "word": "cash",
+      "meaning": "",
+      "pos": []
+    },
+    "word-register": {
+      "word": "register",
+      "meaning": "",
+      "pos": []
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-network": {
+      "word": "network",
+      "meaning": "",
+      "pos": []
+    },
+    "word-guests": {
+      "word": "guests",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-other": {
+      "word": "other",
+      "meaning": "",
+      "pos": []
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "",
+      "pos": []
+    },
+    "word-staff": {
+      "word": "staff",
+      "meaning": "",
+      "pos": []
+    },
+    "word-connection": {
+      "word": "connection",
+      "meaning": "",
+      "pos": []
+    },
+    "word-slower": {
+      "word": "slower",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-expected": {
+      "word": "expected",
+      "meaning": "",
+      "pos": []
+    },
+    "word-always": {
+      "word": "always",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-gets": {
+      "word": "gets",
+      "meaning": "",
+      "pos": []
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-afternoon": {
+      "word": "afternoon",
+      "meaning": "",
+      "pos": []
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "",
+      "pos": []
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "",
+      "pos": []
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "",
+      "pos": []
+    },
+    "word-study": {
+      "word": "study",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "",
+      "pos": []
+    },
+    "word-closer": {
+      "word": "closer",
+      "meaning": "",
+      "pos": []
+    },
+    "word-counter": {
+      "word": "counter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-better": {
+      "word": "better",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "",
+      "pos": []
+    },
+    "word-also": {
+      "word": "also",
+      "meaning": "",
+      "pos": []
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-off": {
+      "word": "off",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tried": {
+      "word": "tried",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-faster": {
+      "word": "faster",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tip": {
+      "word": "tip",
+      "meaning": "",
+      "pos": []
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "",
+      "pos": []
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "",
+      "pos": []
+    },
+    "word-save": {
+      "word": "save",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yet": {
+      "word": "yet",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-leave": {
+      "word": "leave",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "",
+      "pos": []
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-relax": {
+      "word": "relax",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I need to send my homework, but my phone has no signal.",
+      "translation": "Mình cần gửi bài tập, nhưng điện thoại không có sóng.",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "send",
+        "my",
+        "homework",
+        "but",
+        "my",
+        "phone",
+        "has",
+        "no",
+        "signal"
+      ],
+      "words": [
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-send",
+        "word-my",
+        "word-homework",
+        "word-but",
+        "word-my",
+        "word-phone",
+        "word-has",
+        "word-no",
+        "word-signal"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "This café has free Wi-Fi, so you don't have to use data.",
+      "translation": "Quán này có Wi-Fi miễn phí, nên cậu không cần dùng 4G.",
+      "tokens": [
+        "This",
+        "café",
+        "has",
+        "free",
+        "Wi-Fi",
+        "so",
+        "you",
+        "don't",
+        "have",
+        "to",
+        "use",
+        "data"
+      ],
+      "words": [
+        "word-this",
+        "word-café",
+        "word-has",
+        "word-free",
+        "word-wi-fi",
+        "word-so",
+        "word-you",
+        "word-don't",
+        "word-have",
+        "word-to",
+        "word-use",
+        "word-data"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "That's great. I looked for a password, but I couldn't see one.",
+      "translation": "Tuyệt. Mình tìm mật khẩu mà không thấy đâu.",
+      "tokens": [
+        "That's",
+        "great",
+        "I",
+        "looked",
+        "for",
+        "a",
+        "password",
+        "but",
+        "I",
+        "couldn't",
+        "see",
+        "one"
+      ],
+      "words": [
+        "word-that's",
+        "word-great",
+        "word-i",
+        "word-looked",
+        "word-for",
+        "word-a",
+        "word-password",
+        "word-but",
+        "word-i",
+        "word-couldn't",
+        "word-see",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "It was on a small card next to the cash register.",
+      "translation": "Nó ở trên tấm thẻ nhỏ cạnh máy tính tiền.",
+      "tokens": [
+        "It",
+        "was",
+        "on",
+        "a",
+        "small",
+        "card",
+        "next",
+        "to",
+        "the",
+        "cash",
+        "register"
+      ],
+      "words": [
+        "word-it",
+        "word-was",
+        "word-on",
+        "word-a",
+        "word-small",
+        "word-card",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-cash",
+        "word-register"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Oh, there it is. Is this the network for guests?",
+      "translation": "À, nó đây rồi. Đây có phải mạng cho khách không?",
+      "tokens": [
+        "Oh",
+        "there",
+        "it",
+        "is",
+        "Is",
+        "this",
+        "the",
+        "network",
+        "for",
+        "guests"
+      ],
+      "words": [
+        "word-oh",
+        "word-there",
+        "word-it",
+        "word-is",
+        "word-is",
+        "word-this",
+        "word-the",
+        "word-network",
+        "word-for",
+        "word-guests"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Yes, it is. The other one is only for the staff.",
+      "translation": "Đúng rồi. Mạng còn lại chỉ dành cho nhân viên.",
+      "tokens": [
+        "Yes",
+        "it",
+        "is",
+        "The",
+        "other",
+        "one",
+        "is",
+        "only",
+        "for",
+        "the",
+        "staff"
+      ],
+      "words": [
+        "word-yes",
+        "word-it",
+        "word-is",
+        "word-the",
+        "word-other",
+        "word-one",
+        "word-is",
+        "word-only",
+        "word-for",
+        "word-the",
+        "word-staff"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "The connection is slower than I expected. Is it always like this?",
+      "translation": "Mạng chậm hơn mình tưởng. Lúc nào cũng vậy à?",
+      "tokens": [
+        "The",
+        "connection",
+        "is",
+        "slower",
+        "than",
+        "I",
+        "expected",
+        "Is",
+        "it",
+        "always",
+        "like",
+        "this"
+      ],
+      "words": [
+        "word-the",
+        "word-connection",
+        "word-is",
+        "word-slower",
+        "word-than",
+        "word-i",
+        "word-expected",
+        "word-is",
+        "word-it",
+        "word-always",
+        "word-like",
+        "word-this"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "It gets busy in the afternoon, when many students study here.",
+      "translation": "Buổi chiều đông lắm, lúc nhiều sinh viên ngồi học ở đây.",
+      "tokens": [
+        "It",
+        "gets",
+        "busy",
+        "in",
+        "the",
+        "afternoon",
+        "when",
+        "many",
+        "students",
+        "study",
+        "here"
+      ],
+      "words": [
+        "word-it",
+        "word-gets",
+        "word-busy",
+        "word-in",
+        "word-the",
+        "word-afternoon",
+        "word-when",
+        "word-many",
+        "word-students",
+        "word-study",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Then I should sit closer to the counter for a better signal.",
+      "translation": "Vậy mình nên ngồi gần quầy hơn để sóng tốt hơn.",
+      "tokens": [
+        "Then",
+        "I",
+        "should",
+        "sit",
+        "closer",
+        "to",
+        "the",
+        "counter",
+        "for",
+        "a",
+        "better",
+        "signal"
+      ],
+      "words": [
+        "word-then",
+        "word-i",
+        "word-should",
+        "word-sit",
+        "word-closer",
+        "word-to",
+        "word-the",
+        "word-counter",
+        "word-for",
+        "word-a",
+        "word-better",
+        "word-signal"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Good idea. You could also turn your Wi-Fi off and on again.",
+      "translation": "Ý hay đó. Cậu cũng có thể tắt Wi-Fi rồi bật lại.",
+      "tokens": [
+        "Good",
+        "idea",
+        "You",
+        "could",
+        "also",
+        "turn",
+        "your",
+        "Wi-Fi",
+        "off",
+        "and",
+        "on",
+        "again"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-you",
+        "word-could",
+        "word-also",
+        "word-turn",
+        "word-your",
+        "word-wi-fi",
+        "word-off",
+        "word-and",
+        "word-on",
+        "word-again"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "I tried that, and now it's much faster. Thanks for the tip.",
+      "translation": "Mình thử rồi, giờ nhanh hơn nhiều. Cảm ơn mẹo của cậu.",
+      "tokens": [
+        "I",
+        "tried",
+        "that",
+        "and",
+        "now",
+        "it's",
+        "much",
+        "faster",
+        "Thanks",
+        "for",
+        "the",
+        "tip"
+      ],
+      "words": [
+        "word-i",
+        "word-tried",
+        "word-that",
+        "word-and",
+        "word-now",
+        "word-it's",
+        "word-much",
+        "word-faster",
+        "word-thanks",
+        "word-for",
+        "word-the",
+        "word-tip"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "No problem. Did you save the password for next time?",
+      "translation": "Không có gì. Cậu đã lưu mật khẩu cho lần sau chưa?",
+      "tokens": [
+        "No",
+        "problem",
+        "Did",
+        "you",
+        "save",
+        "the",
+        "password",
+        "for",
+        "next",
+        "time"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-did",
+        "word-you",
+        "word-save",
+        "word-the",
+        "word-password",
+        "word-for",
+        "word-next",
+        "word-time"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Not yet, but I'll save it before we leave today.",
+      "translation": "Chưa, nhưng mình sẽ lưu trước khi về.",
+      "tokens": [
+        "Not",
+        "yet",
+        "but",
+        "I'll",
+        "save",
+        "it",
+        "before",
+        "we",
+        "leave",
+        "today"
+      ],
+      "words": [
+        "word-not",
+        "word-yet",
+        "word-but",
+        "word-i'll",
+        "word-save",
+        "word-it",
+        "word-before",
+        "word-we",
+        "word-leave",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Perfect. Send your homework first, and then we can relax.",
+      "translation": "Tuyệt. Cậu gửi bài trước đi, rồi mình nghỉ ngơi.",
+      "tokens": [
+        "Perfect",
+        "Send",
+        "your",
+        "homework",
+        "first",
+        "and",
+        "then",
+        "we",
+        "can",
+        "relax"
+      ],
+      "words": [
+        "word-perfect",
+        "word-send",
+        "word-your",
+        "word-homework",
+        "word-first",
+        "word-and",
+        "word-then",
+        "word-we",
+        "word-can",
+        "word-relax"
+      ],
+      "phrases": []
+    }
+  }
+}

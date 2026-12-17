@@ -22,5 +22,29 @@ export default {
 			situation:
 				"Ben và Emma gọi đồ uống buổi sáng. Emma muốn thử món mới nên hỏi Alex về trà đá và nước chanh, còn Ben trả tiền vì lần trước Emma đã trả.",
 		},
+		{
+			dialogueId: "choosing-a-snack",
+			title: "Chọn đồ ăn nhẹ",
+			thumbnail: "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp",
+			scene: "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+			situation:
+				"Ben ăn trưa ít nên đói. Ben và Emma so sánh các loại bánh, hỏi về bánh không có hạt rồi chọn bánh quy.",
+		},
+		{
+			dialogueId: "asking-about-the-wifi",
+			title: "Hỏi mật khẩu Wi-Fi",
+			thumbnail: "/dialogue/coffee-shop/thumbnails/asking-about-the-wifi.webp",
+			scene: "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			situation:
+				"Ben cần gửi bài tập nhưng điện thoại không có sóng. Emma chỉ Wi-Fi của quán, rồi giúp Ben khi mạng chậm.",
+		},
+		{
+			dialogueId: "fixing-an-order",
+			title: "Sửa món đã gọi",
+			thumbnail: "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp",
+			scene: "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+			situation:
+				"Ben gọi latte nóng nhưng nhận ly đá và có đường. Alex xin lỗi, giải thích và làm lại ly mới.",
+		},
 	],
 };

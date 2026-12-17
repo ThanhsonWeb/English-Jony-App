@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-a2-v4",
+  "dialogueId": "choosing-a-snack",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lunch": {
+      "word": "lunch",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "",
+      "pos": []
+    },
+    "word-share": {
+      "word": "share",
+      "meaning": "",
+      "pos": []
+    },
+    "word-something": {
+      "word": "something",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sweet": {
+      "word": "sweet",
+      "meaning": "",
+      "pos": []
+    },
+    "word-while": {
+      "word": "while",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    },
+    "word-drinks": {
+      "word": "drinks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "",
+      "pos": []
+    },
+    "word-baked": {
+      "word": "baked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-these": {
+      "word": "these",
+      "meaning": "",
+      "pos": []
+    },
+    "word-muffins": {
+      "word": "muffins",
+      "meaning": "",
+      "pos": []
+    },
+    "word-early": {
+      "word": "early",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-chocolate": {
+      "word": "chocolate",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bigger": {
+      "word": "bigger",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-banana": {
+      "word": "banana",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-also": {
+      "word": "also",
+      "meaning": "",
+      "pos": []
+    },
+    "word-costs": {
+      "word": "costs",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "",
+      "pos": []
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "",
+      "pos": []
+    },
+    "word-money": {
+      "word": "money",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tried": {
+      "word": "tried",
+      "meaning": "",
+      "pos": []
+    },
+    "word-muffin": {
+      "word": "muffin",
+      "meaning": "",
+      "pos": []
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "",
+      "pos": []
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "",
+      "pos": []
+    },
+    "word-delicious": {
+      "word": "delicious",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-change": {
+      "word": "change",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-anything": {
+      "word": "anything",
+      "meaning": "",
+      "pos": []
+    },
+    "word-without": {
+      "word": "without",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nuts": {
+      "word": "nuts",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "",
+      "pos": []
+    },
+    "word-asked": {
+      "word": "asked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-man": {
+      "word": "man",
+      "meaning": "",
+      "pos": []
+    },
+    "word-counter": {
+      "word": "counter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cookies": {
+      "word": "cookies",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-safe": {
+      "word": "safe",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they're": {
+      "word": "they're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cheap": {
+      "word": "cheap",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-save": {
+      "word": "save",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-home": {
+      "word": "home",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-plan": {
+      "word": "plan",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "",
+      "pos": []
+    },
+    "word-napkins": {
+      "word": "napkins",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dropped": {
+      "word": "dropped",
+      "meaning": "",
+      "pos": []
+    },
+    "word-crumbs": {
+      "word": "crumbs",
+      "meaning": "",
+      "pos": []
+    },
+    "word-all": {
+      "word": "all",
+      "meaning": "",
+      "pos": []
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "",
+      "pos": []
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-grab": {
+      "word": "grab",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I didn't eat much at lunch, so I'm really hungry now.",
+      "translation": "Trưa nay mình ăn ít quá, nên giờ đói lắm.",
+      "tokens": [
+        "I",
+        "didn't",
+        "eat",
+        "much",
+        "at",
+        "lunch",
+        "so",
+        "I'm",
+        "really",
+        "hungry",
+        "now"
+      ],
+      "words": [
+        "word-i",
+        "word-didn't",
+        "word-eat",
+        "word-much",
+        "word-at",
+        "word-lunch",
+        "word-so",
+        "word-i'm",
+        "word-really",
+        "word-hungry",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "We could share something sweet while we wait for our drinks.",
+      "translation": "Trong lúc chờ đồ uống, mình ăn chung món gì ngọt đi.",
+      "tokens": [
+        "We",
+        "could",
+        "share",
+        "something",
+        "sweet",
+        "while",
+        "we",
+        "wait",
+        "for",
+        "our",
+        "drinks"
+      ],
+      "words": [
+        "word-we",
+        "word-could",
+        "word-share",
+        "word-something",
+        "word-sweet",
+        "word-while",
+        "word-we",
+        "word-wait",
+        "word-for",
+        "word-our",
+        "word-drinks"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Good idea. They baked these muffins early this morning.",
+      "translation": "Ý hay đó. Mấy bánh muffin này được nướng từ sáng sớm.",
+      "tokens": [
+        "Good",
+        "idea",
+        "They",
+        "baked",
+        "these",
+        "muffins",
+        "early",
+        "this",
+        "morning"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-they",
+        "word-baked",
+        "word-these",
+        "word-muffins",
+        "word-early",
+        "word-this",
+        "word-morning"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "The chocolate one looks bigger than the banana one.",
+      "translation": "Cái sô-cô-la trông to hơn cái vị chuối.",
+      "tokens": [
+        "The",
+        "chocolate",
+        "one",
+        "looks",
+        "bigger",
+        "than",
+        "the",
+        "banana",
+        "one"
+      ],
+      "words": [
+        "word-the",
+        "word-chocolate",
+        "word-one",
+        "word-looks",
+        "word-bigger",
+        "word-than",
+        "word-the",
+        "word-banana",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "It does, but it also costs a little more money.",
+      "translation": "Đúng vậy, nhưng giá cũng đắt hơn một chút.",
+      "tokens": [
+        "It",
+        "does",
+        "but",
+        "it",
+        "also",
+        "costs",
+        "a",
+        "little",
+        "more",
+        "money"
+      ],
+      "words": [
+        "word-it",
+        "word-does",
+        "word-but",
+        "word-it",
+        "word-also",
+        "word-costs",
+        "word-a",
+        "word-little",
+        "word-more",
+        "word-money"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I tried the banana muffin last week, and it was delicious.",
+      "translation": "Tuần trước mình ăn thử bánh chuối rồi, ngon lắm.",
+      "tokens": [
+        "I",
+        "tried",
+        "the",
+        "banana",
+        "muffin",
+        "last",
+        "week",
+        "and",
+        "it",
+        "was",
+        "delicious"
+      ],
+      "words": [
+        "word-i",
+        "word-tried",
+        "word-the",
+        "word-banana",
+        "word-muffin",
+        "word-last",
+        "word-week",
+        "word-and",
+        "word-it",
+        "word-was",
+        "word-delicious"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Then we should try the chocolate one for a change.",
+      "translation": "Vậy mình nên thử cái sô-cô-la cho khác đi.",
+      "tokens": [
+        "Then",
+        "we",
+        "should",
+        "try",
+        "the",
+        "chocolate",
+        "one",
+        "for",
+        "a",
+        "change"
+      ],
+      "words": [
+        "word-then",
+        "word-we",
+        "word-should",
+        "word-try",
+        "word-the",
+        "word-chocolate",
+        "word-one",
+        "word-for",
+        "word-a",
+        "word-change"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Sure. Do they have anything without nuts? I can't eat them.",
+      "translation": "Được. Có món nào không có hạt không? Mình không ăn được hạt.",
+      "tokens": [
+        "Sure",
+        "Do",
+        "they",
+        "have",
+        "anything",
+        "without",
+        "nuts",
+        "I",
+        "can't",
+        "eat",
+        "them"
+      ],
+      "words": [
+        "word-sure",
+        "word-do",
+        "word-they",
+        "word-have",
+        "word-anything",
+        "word-without",
+        "word-nuts",
+        "word-i",
+        "word-can't",
+        "word-eat",
+        "word-them"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "I asked the man at the counter, and these cookies are safe.",
+      "translation": "Mình hỏi anh ở quầy rồi, bánh quy này ăn được.",
+      "tokens": [
+        "I",
+        "asked",
+        "the",
+        "man",
+        "at",
+        "the",
+        "counter",
+        "and",
+        "these",
+        "cookies",
+        "are",
+        "safe"
+      ],
+      "words": [
+        "word-i",
+        "word-asked",
+        "word-the",
+        "word-man",
+        "word-at",
+        "word-the",
+        "word-counter",
+        "word-and",
+        "word-these",
+        "word-cookies",
+        "word-are",
+        "word-safe"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Great. I'll take two cookies, because they're small and cheap.",
+      "translation": "Tuyệt. Mình lấy hai cái, vì chúng nhỏ và rẻ.",
+      "tokens": [
+        "Great",
+        "I'll",
+        "take",
+        "two",
+        "cookies",
+        "because",
+        "they're",
+        "small",
+        "and",
+        "cheap"
+      ],
+      "words": [
+        "word-great",
+        "word-i'll",
+        "word-take",
+        "word-two",
+        "word-cookies",
+        "word-because",
+        "word-they're",
+        "word-small",
+        "word-and",
+        "word-cheap"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "You're right. We can save one for the walk home.",
+      "translation": "Cậu nói đúng. Mình để dành một cái ăn trên đường về.",
+      "tokens": [
+        "You're",
+        "right",
+        "We",
+        "can",
+        "save",
+        "one",
+        "for",
+        "the",
+        "walk",
+        "home"
+      ],
+      "words": [
+        "word-you're",
+        "word-right",
+        "word-we",
+        "word-can",
+        "word-save",
+        "word-one",
+        "word-for",
+        "word-the",
+        "word-walk",
+        "word-home"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "That's a good plan. Should we get some napkins too?",
+      "translation": "Kế hoạch hay đó. Mình có nên lấy thêm khăn giấy không?",
+      "tokens": [
+        "That's",
+        "a",
+        "good",
+        "plan",
+        "Should",
+        "we",
+        "get",
+        "some",
+        "napkins",
+        "too"
+      ],
+      "words": [
+        "word-that's",
+        "word-a",
+        "word-good",
+        "word-plan",
+        "word-should",
+        "word-we",
+        "word-get",
+        "word-some",
+        "word-napkins",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Yes, please. Last time I dropped crumbs all over the table.",
+      "translation": "Có chứ. Lần trước mình làm vụn bánh rơi khắp bàn.",
+      "tokens": [
+        "Yes",
+        "please",
+        "Last",
+        "time",
+        "I",
+        "dropped",
+        "crumbs",
+        "all",
+        "over",
+        "the",
+        "table"
+      ],
+      "words": [
+        "word-yes",
+        "word-please",
+        "word-last",
+        "word-time",
+        "word-i",
+        "word-dropped",
+        "word-crumbs",
+        "word-all",
+        "word-over",
+        "word-the",
+        "word-table"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Okay. I'll grab some while you pay for the food.",
+      "translation": "Được. Mình đi lấy trong lúc cậu trả tiền nhé.",
+      "tokens": [
+        "Okay",
+        "I'll",
+        "grab",
+        "some",
+        "while",
+        "you",
+        "pay",
+        "for",
+        "the",
+        "food"
+      ],
+      "words": [
+        "word-okay",
+        "word-i'll",
+        "word-grab",
+        "word-some",
+        "word-while",
+        "word-you",
+        "word-pay",
+        "word-for",
+        "word-the",
+        "word-food"
+      ],
+      "phrases": []
+    }
+  }
+}

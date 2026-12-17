@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-v6",
+  "dialogueId": "fixing-an-order",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "",
+      "pos": []
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hot": {
+      "word": "hot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-large": {
+      "word": "large",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cold": {
+      "word": "cold",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cappuccino": {
+      "word": "cappuccino",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-number": {
+      "word": "number",
+      "meaning": "",
+      "pos": []
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-mine": {
+      "word": "mine",
+      "meaning": "",
+      "pos": []
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "",
+      "pos": []
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "",
+      "pos": []
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-takes": {
+      "word": "takes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me, this isn't my drink.",
+      "translation": "Xin lỗi, đây không phải đồ uống của mình.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "this",
+        "isn't",
+        "my",
+        "drink"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-this",
+        "word-isn't",
+        "word-my",
+        "word-drink"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Alex",
+      "text": "Oh, I'm sorry. What do you need?",
+      "translation": "Ôi, em xin lỗi. Anh cần gì ạ?",
+      "tokens": [
+        "Oh",
+        "I'm",
+        "sorry",
+        "What",
+        "do",
+        "you",
+        "need"
+      ],
+      "words": [
+        "word-oh",
+        "word-i'm",
+        "word-sorry",
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-need"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I want a small hot latte, please.",
+      "translation": "Mình muốn một ly latte nóng nhỏ.",
+      "tokens": [
+        "I",
+        "want",
+        "a",
+        "small",
+        "hot",
+        "latte",
+        "please"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-a",
+        "word-small",
+        "word-hot",
+        "word-latte",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Alex",
+      "text": "What do you have right now?",
+      "translation": "Anh đang cầm món gì ạ?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "have",
+        "right",
+        "now"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-have",
+        "word-right",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "It's a large cold cappuccino.",
+      "translation": "Là một ly cappuccino lạnh cỡ lớn.",
+      "tokens": [
+        "It's",
+        "a",
+        "large",
+        "cold",
+        "cappuccino"
+      ],
+      "words": [
+        "word-it's",
+        "word-a",
+        "word-large",
+        "word-cold",
+        "word-cappuccino"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "You're right. That's not your order.",
+      "translation": "Anh nói đúng. Đó không phải món anh gọi.",
+      "tokens": [
+        "You're",
+        "right",
+        "That's",
+        "not",
+        "your",
+        "order"
+      ],
+      "words": [
+        "word-you're",
+        "word-right",
+        "word-that's",
+        "word-not",
+        "word-your",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Can you check my order, please?",
+      "translation": "Em kiểm tra đơn giúp mình được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "check",
+        "my",
+        "order",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-check",
+        "word-my",
+        "word-order",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "Of course. Your order is number five.",
+      "translation": "Được ạ. Đơn của anh là số năm.",
+      "tokens": [
+        "Of",
+        "course",
+        "Your",
+        "order",
+        "is",
+        "number",
+        "five"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-your",
+        "word-order",
+        "word-is",
+        "word-number",
+        "word-five"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Yes, that's right. Number five is mine.",
+      "translation": "Đúng rồi. Số năm là của mình.",
+      "tokens": [
+        "Yes",
+        "that's",
+        "right",
+        "Number",
+        "five",
+        "is",
+        "mine"
+      ],
+      "words": [
+        "word-yes",
+        "word-that's",
+        "word-right",
+        "word-number",
+        "word-five",
+        "word-is",
+        "word-mine"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "I can make a new latte now.",
+      "translation": "Em có thể làm ly latte mới ngay.",
+      "tokens": [
+        "I",
+        "can",
+        "make",
+        "a",
+        "new",
+        "latte",
+        "now"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-make",
+        "word-a",
+        "word-new",
+        "word-latte",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Thank you. I can wait over there.",
+      "translation": "Cảm ơn. Mình đợi ở đằng kia nhé.",
+      "tokens": [
+        "Thank",
+        "you",
+        "I",
+        "can",
+        "wait",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-i",
+        "word-can",
+        "word-wait",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Alex",
+      "text": "No problem. It takes only two minutes.",
+      "translation": "Không sao ạ. Chỉ mất hai phút thôi.",
+      "tokens": [
+        "No",
+        "problem",
+        "It",
+        "takes",
+        "only",
+        "two",
+        "minutes"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-it",
+        "word-takes",
+        "word-only",
+        "word-two",
+        "word-minutes"
+      ],
+      "phrases": []
+    }
+  }
+}

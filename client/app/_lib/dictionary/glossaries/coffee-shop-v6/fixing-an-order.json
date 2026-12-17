@@ -1,0 +1,778 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-v6",
+  "dialogueId": "fixing-an-order",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn thân của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": "Nhân viên quán cà phê."
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "xin lỗi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-excuse-me": {
+      "word": "excuse me",
+      "meaning": "xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "cái gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-hot": {
+      "word": "hot",
+      "meaning": "nóng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-latte": {
+      "word": "latte",
+      "meaning": "cà phê latte",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "đang có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "ngay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-right-now": {
+      "word": "right now",
+      "meaning": "ngay lúc này",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-large": {
+      "word": "large",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-cold": {
+      "word": "cold",
+      "meaning": "lạnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-cappuccino": {
+      "word": "cappuccino",
+      "meaning": "cà phê cappuccino",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-right-2": {
+      "word": "right",
+      "meaning": "đúng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó không phải",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "món của anh",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "món đã gọi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "kiểm tra",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-order-2": {
+      "word": "order",
+      "meaning": "đơn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "tất nhiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-your-2": {
+      "word": "your",
+      "meaning": "của anh",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-number": {
+      "word": "number",
+      "meaning": "số",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "năm",
+      "pos": [
+        "num"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-that's-2": {
+      "word": "that's",
+      "meaning": "điều đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-mine": {
+      "word": "mine",
+      "meaning": "của mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "pha",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-now-2": {
+      "word": "now",
+      "meaning": "ngay bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "ở",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "đằng kia",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-over-there": {
+      "word": "over there",
+      "meaning": "ở đằng kia",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề gì",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-takes": {
+      "word": "takes",
+      "meaning": "mất",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me, this isn't my drink.",
+      "translation": "Xin lỗi, đây không phải đồ uống của mình.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "this",
+        "isn't",
+        "my",
+        "drink"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-this",
+        "word-isn't",
+        "word-my",
+        "word-drink"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Excuse me",
+          "entry": "phrase-excuse-me"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Alex",
+      "text": "Oh, I'm sorry. What do you need?",
+      "translation": "Ôi, em xin lỗi. Anh cần gì ạ?",
+      "tokens": [
+        "Oh",
+        "I'm",
+        "sorry",
+        "What",
+        "do",
+        "you",
+        "need"
+      ],
+      "words": [
+        "word-oh",
+        "word-i'm",
+        "word-sorry",
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-need"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I want a small hot latte, please.",
+      "translation": "Mình muốn một ly latte nóng nhỏ.",
+      "tokens": [
+        "I",
+        "want",
+        "a",
+        "small",
+        "hot",
+        "latte",
+        "please"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-a",
+        "word-small",
+        "word-hot",
+        "word-latte",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Alex",
+      "text": "What do you have right now?",
+      "translation": "Anh đang cầm món gì ạ?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "have",
+        "right",
+        "now"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-have",
+        "word-right",
+        "word-now"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "right now",
+          "entry": "phrase-right-now"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "It's a large cold cappuccino.",
+      "translation": "Là một ly cappuccino lạnh cỡ lớn.",
+      "tokens": [
+        "It's",
+        "a",
+        "large",
+        "cold",
+        "cappuccino"
+      ],
+      "words": [
+        "word-it's",
+        "word-a",
+        "word-large",
+        "word-cold",
+        "word-cappuccino"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "You're right. That's not your order.",
+      "translation": "Anh nói đúng. Đó không phải món anh gọi.",
+      "tokens": [
+        "You're",
+        "right",
+        "That's",
+        "not",
+        "your",
+        "order"
+      ],
+      "words": [
+        "word-you're",
+        "word-right-2",
+        "word-that's",
+        "word-not",
+        "word-your",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Can you check my order, please?",
+      "translation": "Em kiểm tra đơn giúp mình được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "check",
+        "my",
+        "order",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-you-2",
+        "word-check",
+        "word-my",
+        "word-order-2",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "Of course. Your order is number five.",
+      "translation": "Được ạ. Đơn của anh là số năm.",
+      "tokens": [
+        "Of",
+        "course",
+        "Your",
+        "order",
+        "is",
+        "number",
+        "five"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-your-2",
+        "word-order-2",
+        "word-is",
+        "word-number",
+        "word-five"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Yes, that's right. Number five is mine.",
+      "translation": "Đúng rồi. Số năm là của mình.",
+      "tokens": [
+        "Yes",
+        "that's",
+        "right",
+        "Number",
+        "five",
+        "is",
+        "mine"
+      ],
+      "words": [
+        "word-yes",
+        "word-that's-2",
+        "word-right-2",
+        "word-number",
+        "word-five",
+        "word-is",
+        "word-mine"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "I can make a new latte now.",
+      "translation": "Em có thể làm ly latte mới ngay.",
+      "tokens": [
+        "I",
+        "can",
+        "make",
+        "a",
+        "new",
+        "latte",
+        "now"
+      ],
+      "words": [
+        "word-i-2",
+        "word-can",
+        "word-make",
+        "word-a",
+        "word-new",
+        "word-latte",
+        "word-now-2"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Thank you. I can wait over there.",
+      "translation": "Cảm ơn. Mình đợi ở đằng kia nhé.",
+      "tokens": [
+        "Thank",
+        "you",
+        "I",
+        "can",
+        "wait",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-thank",
+        "word-you-2",
+        "word-i",
+        "word-can",
+        "word-wait",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "over there",
+          "entry": "phrase-over-there"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Alex",
+      "text": "No problem. It takes only two minutes.",
+      "translation": "Không sao ạ. Chỉ mất hai phút thôi.",
+      "tokens": [
+        "No",
+        "problem",
+        "It",
+        "takes",
+        "only",
+        "two",
+        "minutes"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-it",
+        "word-takes",
+        "word-only",
+        "word-two",
+        "word-minutes"
+      ],
+      "phrases": []
+    }
+  }
+}

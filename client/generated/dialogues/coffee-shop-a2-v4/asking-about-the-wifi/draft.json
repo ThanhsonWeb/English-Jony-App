@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "coffee-shop-a2-v4",
+		"dialogueId": "asking-about-the-wifi",
+		"title": "Hỏi mật khẩu Wi-Fi",
+		"level": "a2",
+		"situation": "Ben cần gửi bài tập nhưng điện thoại không có sóng. Emma chỉ Wi-Fi của quán, rồi giúp Ben khi mạng chậm.",
+		"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+		"thumbnail": "/dialogue/coffee-shop/thumbnails/asking-about-the-wifi.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Quán cà phê (thử v4)",
+				"en": "Coffee Shop (v4 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A2 v4: gọi đồ uống ở quán cà phê.",
+				"en": "A2 v4 rules test: ordering drinks at a café."
+			},
+			"title": {
+				"vi": "Hỏi mật khẩu Wi-Fi",
+				"en": "Asking About the Wi-Fi"
+			},
+			"description": {
+				"vi": "Ben cần gửi bài tập nhưng điện thoại không có sóng. Emma chỉ Wi-Fi của quán, rồi giúp Ben khi mạng chậm.",
+				"en": "Ben needs to send homework but has no signal. Emma shows him the café Wi-Fi and helps when the connection is slow."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "I need to send my homework, but my phone has no signal.",
+			"translation": "Mình cần gửi bài tập, nhưng điện thoại không có sóng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "This café has free Wi-Fi, so you don't have to use data.",
+			"translation": "Quán này có Wi-Fi miễn phí, nên cậu không cần dùng 4G.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "That's great. I looked for a password, but I couldn't see one.",
+			"translation": "Tuyệt. Mình tìm mật khẩu mà không thấy đâu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "It was on a small card next to the cash register.",
+			"translation": "Nó ở trên tấm thẻ nhỏ cạnh máy tính tiền.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Oh, there it is. Is this the network for guests?",
+			"translation": "À, nó đây rồi. Đây có phải mạng cho khách không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Yes, it is. The other one is only for the staff.",
+			"translation": "Đúng rồi. Mạng còn lại chỉ dành cho nhân viên.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "The connection is slower than I expected. Is it always like this?",
+			"translation": "Mạng chậm hơn mình tưởng. Lúc nào cũng vậy à?",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "It gets busy in the afternoon, when many students study here.",
+			"translation": "Buổi chiều đông lắm, lúc nhiều sinh viên ngồi học ở đây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Then I should sit closer to the counter for a better signal.",
+			"translation": "Vậy mình nên ngồi gần quầy hơn để sóng tốt hơn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Good idea. You could also turn your Wi-Fi off and on again.",
+			"translation": "Ý hay đó. Cậu cũng có thể tắt Wi-Fi rồi bật lại.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "I tried that, and now it's much faster. Thanks for the tip.",
+			"translation": "Mình thử rồi, giờ nhanh hơn nhiều. Cảm ơn mẹo của cậu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "No problem. Did you save the password for next time?",
+			"translation": "Không có gì. Cậu đã lưu mật khẩu cho lần sau chưa?",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "Not yet, but I'll save it before we leave today.",
+			"translation": "Chưa, nhưng mình sẽ lưu trước khi về.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-07.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "Perfect. Send your homework first, and then we can relax.",
+			"translation": "Tuyệt. Cậu gửi bài trước đi, rồi mình nghỉ ngơi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "signal",
+			"pronunciation": "/ˈsɪɡnəl/",
+			"meaning": "sóng",
+			"example": "I need to send my homework, but my phone has no signal.",
+			"exampleVietnamese": "Mình cần gửi bài tập, nhưng điện thoại không có sóng."
+		},
+		{
+			"word": "password",
+			"pronunciation": "/ˈpæswɜːrd/",
+			"meaning": "mật khẩu",
+			"example": "That's great. I looked for a password, but I couldn't see one.",
+			"exampleVietnamese": "Tuyệt. Mình tìm mật khẩu mà không thấy đâu."
+		},
+		{
+			"word": "register",
+			"pronunciation": "/ˈredʒɪstər/",
+			"meaning": "máy tính tiền",
+			"example": "It was on a small card next to the cash register.",
+			"exampleVietnamese": "Nó ở trên tấm thẻ nhỏ cạnh máy tính tiền."
+		},
+		{
+			"word": "connection",
+			"pronunciation": "/kəˈnekʃən/",
+			"meaning": "đường truyền mạng",
+			"example": "The connection is slower than I expected. Is it always like this?",
+			"exampleVietnamese": "Mạng chậm hơn mình tưởng. Lúc nào cũng vậy à?"
+		},
+		{
+			"word": "expected",
+			"pronunciation": "/ɪkˈspektɪd/",
+			"meaning": "đã nghĩ, đã mong",
+			"example": "The connection is slower than I expected. Is it always like this?",
+			"exampleVietnamese": "Mạng chậm hơn mình tưởng. Lúc nào cũng vậy à?"
+		},
+		{
+			"word": "relax",
+			"pronunciation": "/rɪˈlæks/",
+			"meaning": "nghỉ ngơi",
+			"example": "Perfect. Send your homework first, and then we can relax.",
+			"exampleVietnamese": "Tuyệt. Cậu gửi bài trước đi, rồi mình nghỉ ngơi."
+		},
+		{
+			"word": "next to",
+			"pronunciation": "/nekst tuː/",
+			"meaning": "bên cạnh",
+			"example": "It was on a small card next to the cash register.",
+			"exampleVietnamese": "Nó ở trên tấm thẻ nhỏ cạnh máy tính tiền."
+		},
+		{
+			"word": "off and on",
+			"pronunciation": "/ɔːf ænd ɑːn/",
+			"meaning": "tắt rồi bật",
+			"example": "Good idea. You could also turn your Wi-Fi off and on again.",
+			"exampleVietnamese": "Ý hay đó. Cậu cũng có thể tắt Wi-Fi rồi bật lại."
+		},
+		{
+			"word": "next time",
+			"pronunciation": "/nekst taɪm/",
+			"meaning": "lần sau",
+			"example": "No problem. Did you save the password for next time?",
+			"exampleVietnamese": "Không có gì. Cậu đã lưu mật khẩu cho lần sau chưa?"
+		},
+		{
+			"word": "Not yet",
+			"pronunciation": "/nɑːt jet/",
+			"meaning": "chưa",
+			"example": "Not yet, but I'll save it before we leave today.",
+			"exampleVietnamese": "Chưa, nhưng mình sẽ lưu trước khi về."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“send” = gửi.",
+						"“but” = nhưng.",
+						"“signal” = sóng điện thoại."
+					],
+					"en": [
+						"“send” means share to someone.",
+						"“but” joins two different ideas.",
+						"“signal” lets your phone connect."
+					]
+				}
+			},
+			"parts": [
+				"I need to ",
+				" my homework, ",
+				" my phone has no ",
+				"."
+			],
+			"answers": [
+				"send",
+				"but",
+				"signal"
+			],
+			"blankFeedback": [
+				"“send” = gửi.",
+				"“but” = nhưng.",
+				"“signal” = sóng điện thoại."
+			],
+			"speaker": "Ben",
+			"transcript": "I need to send my homework, but my phone has no signal.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben gặp chuyện gì?",
+			"options": [
+				"Điện thoại hết pin",
+				"Điện thoại không có sóng",
+				"Quên làm bài tập",
+				"Quên mang điện thoại"
+			],
+			"answer": "Điện thoại không có sóng",
+			"optionFeedback": [
+				"Ben không nói hết pin.",
+				"Đúng. Ben nói `my phone has no signal`.",
+				"Ben muốn gửi bài, không phải quên.",
+				"Ben có mang điện thoại."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben gặp chuyện gì?",
+					"en": "What is Ben's problem?"
+				},
+				"options": [
+					{
+						"vi": "Điện thoại hết pin",
+						"en": "His phone has no battery"
+					},
+					{
+						"vi": "Điện thoại không có sóng",
+						"en": "His phone has no signal"
+					},
+					{
+						"vi": "Quên làm bài tập",
+						"en": "He forgot his homework"
+					},
+					{
+						"vi": "Quên mang điện thoại",
+						"en": "He forgot his phone"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói hết pin.",
+						"en": "Ben does not mention the battery."
+					},
+					{
+						"vi": "Đúng. Ben nói `my phone has no signal`.",
+						"en": "Correct. His phone has no signal."
+					},
+					{
+						"vi": "Ben muốn gửi bài, không phải quên.",
+						"en": "He wants to send it."
+					},
+					{
+						"vi": "Ben có mang điện thoại.",
+						"en": "He has his phone."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I need to send my homework, but my phone has no signal.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“free” = miễn phí.",
+						"`don't have to` = không cần phải. “have” đi trước `to`.",
+						"“use” = dùng."
+					],
+					"en": [
+						"“free” means no money.",
+						"`don't have to` means it is not necessary.",
+						"“use” means make something work for you."
+					]
+				}
+			},
+			"parts": [
+				"This café has ",
+				" Wi-Fi, so you don't ",
+				" to ",
+				" data."
+			],
+			"answers": [
+				"free",
+				"have",
+				"use"
+			],
+			"blankFeedback": [
+				"“free” = miễn phí.",
+				"`don't have to` = không cần phải. “have” đi trước `to`.",
+				"“use” = dùng."
+			],
+			"speaker": "Emma",
+			"transcript": "This café has free Wi-Fi, so you don't have to use data.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để rủ Ben về nhà",
+				"Để hỏi mượn điện thoại",
+				"Để gợi ý dùng Wi-Fi của quán",
+				"Để nói quán sắp đóng"
+			],
+			"answer": "Để gợi ý dùng Wi-Fi của quán",
+			"optionFeedback": [
+				"Emma không rủ về.",
+				"Emma không mượn gì.",
+				"Đúng. Emma nói quán có Wi-Fi miễn phí.",
+				"Không ai nói quán đóng cửa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để rủ Ben về nhà",
+						"en": "To ask Ben to go home"
+					},
+					{
+						"vi": "Để hỏi mượn điện thoại",
+						"en": "To borrow his phone"
+					},
+					{
+						"vi": "Để gợi ý dùng Wi-Fi của quán",
+						"en": "To suggest the café Wi-Fi"
+					},
+					{
+						"vi": "Để nói quán sắp đóng",
+						"en": "To say the café is closing"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không rủ về.",
+						"en": "Emma does not ask to leave."
+					},
+					{
+						"vi": "Emma không mượn gì.",
+						"en": "Emma does not borrow anything."
+					},
+					{
+						"vi": "Đúng. Emma nói quán có Wi-Fi miễn phí.",
+						"en": "Correct. The café has free Wi-Fi."
+					},
+					{
+						"vi": "Không ai nói quán đóng cửa.",
+						"en": "Nobody says that."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "This café has free Wi-Fi, so you don't have to use data.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“looked” là quá khứ của look: `looked for` = đã tìm.",
+						"“password” = mật khẩu.",
+						"“see” = thấy."
+					],
+					"en": [
+						"“looked” is the past of look: `looked for`.",
+						"“password” is the secret word to get in.",
+						"“see” means notice with your eyes."
+					]
+				}
+			},
+			"parts": [
+				"That's great. I ",
+				" for a ",
+				", but I couldn't ",
+				" one."
+			],
+			"answers": [
+				"looked",
+				"password",
+				"see"
+			],
+			"blankFeedback": [
+				"“looked” là quá khứ của look: `looked for` = đã tìm.",
+				"“password” = mật khẩu.",
+				"“see” = thấy."
+			],
+			"speaker": "Ben",
+			"transcript": "That's great. I looked for a password, but I couldn't see one.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“small” = nhỏ.",
+						"`next to` = bên cạnh.",
+						"`cash register` = máy tính tiền."
+					],
+					"en": [
+						"“small” means not big.",
+						"`next to` means beside.",
+						"`cash register` holds the money."
+					]
+				}
+			},
+			"parts": [
+				"It was on a ",
+				" card ",
+				" to the cash ",
+				"."
+			],
+			"answers": [
+				"small",
+				"next",
+				"register"
+			],
+			"blankFeedback": [
+				"“small” = nhỏ.",
+				"`next to` = bên cạnh.",
+				"`cash register` = máy tính tiền."
+			],
+			"speaker": "Emma",
+			"transcript": "It was on a small card next to the cash register.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mật khẩu ở đâu?",
+			"options": [
+				"Trên tấm thẻ cạnh máy tính tiền",
+				"Trên tường gần cửa",
+				"Trên hóa đơn",
+				"Trên ly đồ uống"
+			],
+			"answer": "Trên tấm thẻ cạnh máy tính tiền",
+			"optionFeedback": [
+				"Đúng. `next to the cash register`.",
+				"Emma không nói vậy.",
+				"Không ai nhắc đến hóa đơn.",
+				"Mật khẩu ở trên thẻ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mật khẩu ở đâu?",
+					"en": "Where is the password?"
+				},
+				"options": [
+					{
+						"vi": "Trên tấm thẻ cạnh máy tính tiền",
+						"en": "On a card next to the cash register"
+					},
+					{
+						"vi": "Trên tường gần cửa",
+						"en": "On the wall by the door"
+					},
+					{
+						"vi": "Trên hóa đơn",
+						"en": "On the receipt"
+					},
+					{
+						"vi": "Trên ly đồ uống",
+						"en": "On the cup"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `next to the cash register`.",
+						"en": "Correct. It is next to the cash register."
+					},
+					{
+						"vi": "Emma không nói vậy.",
+						"en": "Emma does not say that."
+					},
+					{
+						"vi": "Không ai nhắc đến hóa đơn.",
+						"en": "Nobody mentions a receipt."
+					},
+					{
+						"vi": "Mật khẩu ở trên thẻ.",
+						"en": "It is on a card."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It was on a small card next to the cash register.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“other” = cái còn lại.",
+						"“only” = chỉ.",
+						"“staff” = nhân viên."
+					],
+					"en": [
+						"“other” means the second one.",
+						"“only” means just that.",
+						"“staff” are the workers."
+					]
+				}
+			},
+			"parts": [
+				"Yes, it is. The ",
+				" one is ",
+				" for the ",
+				"."
+			],
+			"answers": [
+				"other",
+				"only",
+				"staff"
+			],
+			"blankFeedback": [
+				"“other” = cái còn lại.",
+				"“only” = chỉ.",
+				"“staff” = nhân viên."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, it is. The other one is only for the staff.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“connection” = đường truyền mạng.",
+						"“expected” là quá khứ của expect: đã nghĩ, đã mong.",
+						"“always” = luôn luôn."
+					],
+					"en": [
+						"“connection” is the link to the internet.",
+						"“expected” is the past of expect.",
+						"“always” means every time."
+					]
+				}
+			},
+			"parts": [
+				"The ",
+				" is slower than I ",
+				". Is it ",
+				" like this?"
+			],
+			"answers": [
+				"connection",
+				"expected",
+				"always"
+			],
+			"blankFeedback": [
+				"“connection” = đường truyền mạng.",
+				"“expected” là quá khứ của expect: đã nghĩ, đã mong.",
+				"“always” = luôn luôn."
+			],
+			"speaker": "Ben",
+			"transcript": "The connection is slower than I expected. Is it always like this?",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `The connection is ___ than I expected.`",
+			"options": [
+				"`more slow`",
+				"`slowest`",
+				"`slow`",
+				"`slower`"
+			],
+			"answer": "`slower`",
+			"optionFeedback": [
+				"Từ ngắn như slow không dùng `more`.",
+				"`slowest` là “chậm nhất”.",
+				"Có `than` thì phải dùng `slower`.",
+				"Đúng. Từ ngắn như slow thêm `-er` để nói “chậm hơn”."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `The connection is ___ than I expected.`",
+					"en": "Choose the correct word: `The connection is ___ than I expected.`"
+				},
+				"options": [
+					{
+						"vi": "`more slow`",
+						"en": "`more slow`"
+					},
+					{
+						"vi": "`slowest`",
+						"en": "`slowest`"
+					},
+					{
+						"vi": "`slow`",
+						"en": "`slow`"
+					},
+					{
+						"vi": "`slower`",
+						"en": "`slower`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Từ ngắn như slow không dùng `more`.",
+						"en": "A short word like slow does not use `more`."
+					},
+					{
+						"vi": "`slowest` là “chậm nhất”.",
+						"en": "`slowest` is for more than two."
+					},
+					{
+						"vi": "Có `than` thì phải dùng `slower`.",
+						"en": "With `than`, use `slower`."
+					},
+					{
+						"vi": "Đúng. Từ ngắn như slow thêm `-er` để nói “chậm hơn”.",
+						"en": "Correct. A short word like slow adds `-er`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "The connection is slower than I expected. Is it always like this?",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“busy” = đông người.",
+						"“when” = khi, lúc.",
+						"“study” = học bài."
+					],
+					"en": [
+						"“busy” means full of people.",
+						"“when” tells the time.",
+						"“study” means learn."
+					]
+				}
+			},
+			"parts": [
+				"It gets ",
+				" in the afternoon, ",
+				" many students ",
+				" here."
+			],
+			"answers": [
+				"busy",
+				"when",
+				"study"
+			],
+			"blankFeedback": [
+				"“busy” = đông người.",
+				"“when” = khi, lúc.",
+				"“study” = học bài."
+			],
+			"speaker": "Emma",
+			"transcript": "It gets busy in the afternoon, when many students study here.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“should” = nên.",
+						"“counter” = quầy.",
+						"“better” = tốt hơn."
+					],
+					"en": [
+						"“should” gives advice.",
+						"“counter” is where you order.",
+						"“better” means more good."
+					]
+				}
+			},
+			"parts": [
+				"Then I ",
+				" sit closer to the ",
+				" for a ",
+				" signal."
+			],
+			"answers": [
+				"should",
+				"counter",
+				"better"
+			],
+			"blankFeedback": [
+				"“should” = nên.",
+				"“counter” = quầy.",
+				"“better” = tốt hơn."
+			],
+			"speaker": "Ben",
+			"transcript": "Then I should sit closer to the counter for a better signal.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“idea” = ý kiến. `Good idea` = ý hay.",
+						"“turn” = bật hoặc tắt. `turn off and on` = tắt rồi bật.",
+						"“again” = lại, lần nữa."
+					],
+					"en": [
+						"“idea” is a thought or plan.",
+						"“turn” is used in `turn off and on`.",
+						"“again” means one more time."
+					]
+				}
+			},
+			"parts": [
+				"Good ",
+				". You could also ",
+				" your Wi-Fi off and on ",
+				"."
+			],
+			"answers": [
+				"idea",
+				"turn",
+				"again"
+			],
+			"blankFeedback": [
+				"“idea” = ý kiến. `Good idea` = ý hay.",
+				"“turn” = bật hoặc tắt. `turn off and on` = tắt rồi bật.",
+				"“again” = lại, lần nữa."
+			],
+			"speaker": "Emma",
+			"transcript": "Good idea. You could also turn your Wi-Fi off and on again.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ also turn your Wi-Fi off and on.`",
+			"options": [
+				"`could to`",
+				"`could`",
+				"`coulds`",
+				"`could turning`"
+			],
+			"answer": "`could`",
+			"optionFeedback": [
+				"Sau `could` không thêm `to`.",
+				"Đúng. `could + động từ` dùng để gợi ý một cách.",
+				"`could` không thêm -s.",
+				"Sau `could` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ also turn your Wi-Fi off and on.`",
+					"en": "Choose the correct word: `You ___ also turn your Wi-Fi off and on.`"
+				},
+				"options": [
+					{
+						"vi": "`could to`",
+						"en": "`could to`"
+					},
+					{
+						"vi": "`could`",
+						"en": "`could`"
+					},
+					{
+						"vi": "`coulds`",
+						"en": "`coulds`"
+					},
+					{
+						"vi": "`could turning`",
+						"en": "`could turning`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `could` không thêm `to`.",
+						"en": "Do not add `to` after `could`."
+					},
+					{
+						"vi": "Đúng. `could + động từ` dùng để gợi ý một cách.",
+						"en": "Correct. `could + verb` suggests a way."
+					},
+					{
+						"vi": "`could` không thêm -s.",
+						"en": "`could` never takes -s."
+					},
+					{
+						"vi": "Sau `could` dùng động từ gốc.",
+						"en": "Use the base verb after `could`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Good idea. You could also turn your Wi-Fi off and on again.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“tried” là quá khứ của try: đã thử.",
+						"“faster” = nhanh hơn.",
+						"“tip” = mẹo."
+					],
+					"en": [
+						"“tried” is the past of try.",
+						"“faster” means more quick.",
+						"“tip” is a helpful idea."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" that, and now it's much ",
+				". Thanks for the ",
+				"."
+			],
+			"answers": [
+				"tried",
+				"faster",
+				"tip"
+			],
+			"blankFeedback": [
+				"“tried” là quá khứ của try: đã thử.",
+				"“faster” = nhanh hơn.",
+				"“tip” = mẹo."
+			],
+			"speaker": "Ben",
+			"transcript": "I tried that, and now it's much faster. Thanks for the tip.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `You could also turn your Wi-Fi off and on again.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I need to send my homework.",
+				"Is this the network for guests?",
+				"I tried that, and now it's much faster. Thanks for the tip.",
+				"The other one is for the staff."
+			],
+			"answer": "I tried that, and now it's much faster. Thanks for the tip.",
+			"optionFeedback": [
+				"Đây là câu mở đầu.",
+				"Đây là câu hỏi lúc trước.",
+				"Đúng. Ben đã làm thử và cảm ơn Emma.",
+				"Câu này nói về mạng nhân viên."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `You could also turn your Wi-Fi off and on again.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `You could also turn your Wi-Fi off and on again.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I need to send my homework.",
+						"en": "I need to send my homework."
+					},
+					{
+						"vi": "Is this the network for guests?",
+						"en": "Is this the network for guests?"
+					},
+					{
+						"vi": "I tried that, and now it's much faster. Thanks for the tip.",
+						"en": "I tried that, and now it's much faster. Thanks for the tip."
+					},
+					{
+						"vi": "The other one is for the staff.",
+						"en": "The other one is for the staff."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là câu mở đầu.",
+						"en": "This is the opening line."
+					},
+					{
+						"vi": "Đây là câu hỏi lúc trước.",
+						"en": "This is an earlier question."
+					},
+					{
+						"vi": "Đúng. Ben đã làm thử và cảm ơn Emma.",
+						"en": "Correct. Ben tried it and thanks Emma."
+					},
+					{
+						"vi": "Câu này nói về mạng nhân viên.",
+						"en": "This is about the staff network."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I tried that, and now it's much faster. Thanks for the tip.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-06.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi câu này để làm gì?",
+			"options": [
+				"Để hỏi lại mật khẩu",
+				"Để rủ lần sau đến",
+				"Để đổi mật khẩu",
+				"Để nhắc Ben lưu mật khẩu"
+			],
+			"answer": "Để nhắc Ben lưu mật khẩu",
+			"optionFeedback": [
+				"Emma đã biết mật khẩu ở đâu.",
+				"Câu này hỏi về việc lưu.",
+				"Không ai đổi mật khẩu.",
+				"Đúng. Lần sau Ben khỏi phải tìm lại."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi câu này để làm gì?",
+					"en": "Why does Emma ask this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi lại mật khẩu",
+						"en": "To ask for the password"
+					},
+					{
+						"vi": "Để rủ lần sau đến",
+						"en": "To invite him next time"
+					},
+					{
+						"vi": "Để đổi mật khẩu",
+						"en": "To change the password"
+					},
+					{
+						"vi": "Để nhắc Ben lưu mật khẩu",
+						"en": "To remind Ben to save the password"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma đã biết mật khẩu ở đâu.",
+						"en": "Emma already knows where it is."
+					},
+					{
+						"vi": "Câu này hỏi về việc lưu.",
+						"en": "This asks about saving."
+					},
+					{
+						"vi": "Không ai đổi mật khẩu.",
+						"en": "Nobody changes it."
+					},
+					{
+						"vi": "Đúng. Lần sau Ben khỏi phải tìm lại.",
+						"en": "Correct. Then he will not need to look again."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "No problem. Did you save the password for next time?",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Not yet` = chưa.",
+						"“save” = lưu lại.",
+						"“leave” = rời đi, về."
+					],
+					"en": [
+						"`Not yet` means not until now.",
+						"“save” means keep it.",
+						"“leave” means go away."
+					]
+				}
+			},
+			"parts": [
+				"Not ",
+				", but I'll ",
+				" it before we ",
+				" today."
+			],
+			"answers": [
+				"yet",
+				"save",
+				"leave"
+			],
+			"blankFeedback": [
+				"`Not yet` = chưa.",
+				"“save” = lưu lại.",
+				"“leave” = rời đi, về."
+			],
+			"speaker": "Ben",
+			"transcript": "Not yet, but I'll save it before we leave today.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/ben-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Not yet, but I'll save it before we leave today.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Perfect. Send your homework first, and then we can relax.",
+				"It was on a small card.",
+				"It gets busy in the afternoon.",
+				"That's great."
+			],
+			"answer": "Perfect. Send your homework first, and then we can relax.",
+			"optionFeedback": [
+				"Đúng. Emma thấy ổn và nhắc gửi bài trước.",
+				"Câu này trả lời về mật khẩu.",
+				"Câu này nói về giờ đông.",
+				"Câu này quá chung, không tiếp được ý Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Not yet, but I'll save it before we leave today.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Not yet, but I'll save it before we leave today.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Perfect. Send your homework first, and then we can relax.",
+						"en": "Perfect. Send your homework first, and then we can relax."
+					},
+					{
+						"vi": "It was on a small card.",
+						"en": "It was on a small card."
+					},
+					{
+						"vi": "It gets busy in the afternoon.",
+						"en": "It gets busy in the afternoon."
+					},
+					{
+						"vi": "That's great.",
+						"en": "That's great."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma thấy ổn và nhắc gửi bài trước.",
+						"en": "Correct. Emma agrees and says send it first."
+					},
+					{
+						"vi": "Câu này trả lời về mật khẩu.",
+						"en": "This answers about the password."
+					},
+					{
+						"vi": "Câu này nói về giờ đông.",
+						"en": "This is about busy hours."
+					},
+					{
+						"vi": "Câu này quá chung, không tiếp được ý Ben.",
+						"en": "This is too general."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Perfect. Send your homework first, and then we can relax.",
+			"scene": "/dialogue/coffee-shop/asking-about-the-wifi/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/asking-about-the-wifi/audio/emma-07.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"I need to send my homework, but my phone has no ",
+						{
+							"id": "1",
+							"blank": "signal"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"This café has ",
+						{
+							"id": "2",
+							"blank": "free"
+						},
+						" Wi-Fi, so you don't have to use data."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"That's great. I looked for a ",
+						{
+							"id": "3",
+							"blank": "password"
+						},
+						", but I couldn't see one."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"It was on a small card next to the cash ",
+						{
+							"id": "4",
+							"blank": "register"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Oh, there it is. Is this the network for guests?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, it is. The other one is only for the ",
+						{
+							"id": "5",
+							"blank": "staff"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"The connection is ",
+						{
+							"id": "6",
+							"blank": "slower"
+						},
+						" than I expected. Is it always like this?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"It gets busy in the afternoon, when many ",
+						{
+							"id": "7",
+							"blank": "students"
+						},
+						" study here."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Then I should sit ",
+						{
+							"id": "8",
+							"blank": "closer"
+						},
+						" to the counter for a better signal."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Good idea. You could also turn your Wi-Fi off and on again."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"I tried that, and now it's much ",
+						{
+							"id": "9",
+							"blank": "faster"
+						},
+						". Thanks for the tip."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"No problem. Did you save the password for next time?"
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"Not yet, but I'll save it before we leave today."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"Perfect. Send your homework first, and then we can ",
+						{
+							"id": "10",
+							"blank": "relax"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh hơn với -er",
+			"explanation": "Với từ ngắn như slow, thêm `-er` để nói “hơn”: __slower__. Khi so sánh với một điều khác, dùng thêm __than__.",
+			"example": "The connection is slower than I expected. Is it always like this?",
+			"category": "grammar",
+			"extraExample": "Today is colder than yesterday.",
+			"localized": {
+				"title": {
+					"vi": "So sánh hơn với -er",
+					"en": "Comparatives with -er"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như slow, thêm `-er` để nói “hơn”: __slower__. Khi so sánh với một điều khác, dùng thêm __than__.",
+					"en": "With a short word like slow, add `-er`: __slower__. When you compare with something else, also use __than__."
+				},
+				"extraExample": {
+					"vi": "Hôm nay lạnh hơn hôm qua.",
+					"en": "Today is colder than yesterday."
+				}
+			}
+		},
+		{
+			"title": "Gợi ý với could",
+			"explanation": "Dùng `could + động từ` để gợi ý một cách làm. Nó nhẹ hơn should, ví dụ __could also turn__.",
+			"example": "Good idea. You could also turn your Wi-Fi off and on again.",
+			"category": "grammar",
+			"extraExample": "You could ask the staff.",
+			"localized": {
+				"title": {
+					"vi": "Gợi ý với could",
+					"en": "Suggestions with could"
+				},
+				"explanation": {
+					"vi": "Dùng `could + động từ` để gợi ý một cách làm. Nó nhẹ hơn should, ví dụ __could also turn__.",
+					"en": "Use `could + verb` to suggest an option. It is softer than should, as in __could also turn__."
+				},
+				"extraExample": {
+					"vi": "Cậu có thể hỏi nhân viên.",
+					"en": "You could ask the staff."
+				}
+			}
+		}
+	]
+}

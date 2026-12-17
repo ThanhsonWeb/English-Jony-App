@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "coffee-shop-v6",
+  "dialogueId": "asking-about-the-wifi",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wi-fi": {
+      "word": "wi-fi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-phone": {
+      "word": "phone",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "",
+      "pos": []
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "",
+      "pos": []
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what's": {
+      "word": "what's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-network": {
+      "word": "network",
+      "meaning": "",
+      "pos": []
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "",
+      "pos": []
+    },
+    "word-house": {
+      "word": "house",
+      "meaning": "",
+      "pos": []
+    },
+    "word-guest": {
+      "word": "guest",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "",
+      "pos": []
+    },
+    "word-password": {
+      "word": "password",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-three": {
+      "word": "three",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-online": {
+      "word": "online",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-send": {
+      "word": "send",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-photo": {
+      "word": "photo",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I need Wi-Fi for my phone.",
+      "translation": "Mình cần Wi-Fi cho điện thoại.",
+      "tokens": [
+        "I",
+        "need",
+        "Wi-Fi",
+        "for",
+        "my",
+        "phone"
+      ],
+      "words": [
+        "word-i",
+        "word-need",
+        "word-wi-fi",
+        "word-for",
+        "word-my",
+        "word-phone"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "This café has free Wi-Fi today.",
+      "translation": "Hôm nay quán này có Wi-Fi miễn phí.",
+      "tokens": [
+        "This",
+        "café",
+        "has",
+        "free",
+        "Wi-Fi",
+        "today"
+      ],
+      "words": [
+        "word-this",
+        "word-café",
+        "word-has",
+        "word-free",
+        "word-wi-fi",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Great. What's the network name?",
+      "translation": "Tuyệt. Tên mạng là gì?",
+      "tokens": [
+        "Great",
+        "What's",
+        "the",
+        "network",
+        "name"
+      ],
+      "words": [
+        "word-great",
+        "word-what's",
+        "word-the",
+        "word-network",
+        "word-name"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "It's Coffee House Guest. Look here.",
+      "translation": "Là Coffee House Guest. Nhìn đây này.",
+      "tokens": [
+        "It's",
+        "Coffee",
+        "House",
+        "Guest",
+        "Look",
+        "here"
+      ],
+      "words": [
+        "word-it's",
+        "word-coffee",
+        "word-house",
+        "word-guest",
+        "word-look",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "I see it. Do you know the password?",
+      "translation": "Mình thấy rồi. Cậu biết mật khẩu không?",
+      "tokens": [
+        "I",
+        "see",
+        "it",
+        "Do",
+        "you",
+        "know",
+        "the",
+        "password"
+      ],
+      "words": [
+        "word-i",
+        "word-see",
+        "word-it",
+        "word-do",
+        "word-you",
+        "word-know",
+        "word-the",
+        "word-password"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Yes, it's on the small card.",
+      "translation": "Có, nó ở trên tấm thẻ nhỏ.",
+      "tokens": [
+        "Yes",
+        "it's",
+        "on",
+        "the",
+        "small",
+        "card"
+      ],
+      "words": [
+        "word-yes",
+        "word-it's",
+        "word-on",
+        "word-the",
+        "word-small",
+        "word-card"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Can you read it to me, please?",
+      "translation": "Cậu đọc giúp mình được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "read",
+        "it",
+        "to",
+        "me",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-read",
+        "word-it",
+        "word-to",
+        "word-me",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Sure. It's coffee one two three.",
+      "translation": "Được. Là coffee một hai ba.",
+      "tokens": [
+        "Sure",
+        "It's",
+        "coffee",
+        "one",
+        "two",
+        "three"
+      ],
+      "words": [
+        "word-sure",
+        "word-it's",
+        "word-coffee",
+        "word-one",
+        "word-two",
+        "word-three"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Thank you. My phone is online now.",
+      "translation": "Cảm ơn. Điện thoại mình có mạng rồi.",
+      "tokens": [
+        "Thank",
+        "you",
+        "My",
+        "phone",
+        "is",
+        "online",
+        "now"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-my",
+        "word-phone",
+        "word-is",
+        "word-online",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Good. Can you send me a photo?",
+      "translation": "Tốt. Cậu gửi mình một tấm ảnh được không?",
+      "tokens": [
+        "Good",
+        "Can",
+        "you",
+        "send",
+        "me",
+        "a",
+        "photo"
+      ],
+      "words": [
+        "word-good",
+        "word-can",
+        "word-you",
+        "word-send",
+        "word-me",
+        "word-a",
+        "word-photo"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Yes, I can send it right now.",
+      "translation": "Được, mình gửi ngay đây.",
+      "tokens": [
+        "Yes",
+        "I",
+        "can",
+        "send",
+        "it",
+        "right",
+        "now"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-can",
+        "word-send",
+        "word-it",
+        "word-right",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thanks! Now let's enjoy our coffee.",
+      "translation": "Cảm ơn! Giờ mình thưởng thức cà phê thôi.",
+      "tokens": [
+        "Thanks",
+        "Now",
+        "let's",
+        "enjoy",
+        "our",
+        "coffee"
+      ],
+      "words": [
+        "word-thanks",
+        "word-now",
+        "word-let's",
+        "word-enjoy",
+        "word-our",
+        "word-coffee"
+      ],
+      "phrases": []
+    }
+  }
+}
