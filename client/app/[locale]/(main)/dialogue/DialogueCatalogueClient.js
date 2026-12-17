@@ -35,6 +35,7 @@ const courseImages = {
 	"asking-for-directions-v6": "/dialogue/asking-for-directions/thumbnails/asking-for-direction.webp",
 	"grateful-v6": "/stories/grateful/thumbnails/grateful.webp",
 	"ten-minutes-a-day-v6": "/stories/ten-minutes-a-day/thumbnails/ten-minutes-a-day.webp",
+	"a-little-lie-v6": "/stories/a-little-lie/thumbnails/the-broken-window.png",
 	"walk-in-the-park-v6": "/dialogue/walk-in-the-park/thumbnails/walk-in-the-park.webp",
 	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"grocery-store-v6": "/dialogue/grocery-store/thumbnails/grocery-store.webp",
@@ -64,6 +65,7 @@ const combinedCourses = {
 	// Pairs built on the A1 v6 / A2 v4 rules.
 	"coffee-shop-v6": "coffee-shop-a2-v4",
 	"walk-in-the-park-v6": "walk-in-the-park-a2-v4",
+	"a-little-lie-v6": "a-little-lie-a2-v4",
 	"ten-minutes-a-day-v6": "ten-minutes-a-day-a2-v4",
 	"grateful-v6": "grateful-a2-v4",
 	"asking-for-directions-v6": "asking-for-directions-a2-v4",
