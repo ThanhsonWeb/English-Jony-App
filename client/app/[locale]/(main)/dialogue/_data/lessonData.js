@@ -26,6 +26,8 @@ import lieV6Course from "./courses/a-little-lie-v6";
 import lieA2V4Course from "./courses/a-little-lie-a2-v4";
 import surpriseV6Course from "./courses/a-small-surprise-v6";
 import surpriseA2V4Course from "./courses/a-small-surprise-a2-v4";
+import conanV4Course from "./courses/conan-season-1-a2-v4";
+import narutoV4Course from "./courses/naruto-season-1-a2-v4";
 import parkV6Course from "./courses/walk-in-the-park-v6";
 import parkA2V4Course from "./courses/walk-in-the-park-a2-v4";
 import directionsV6Course from "./courses/asking-for-directions-v6";
@@ -51,9 +53,9 @@ export const lessonData = {
    [tenV6Course.id]: withDialogueLocalization(tenV6Course),
    [gratefulV6Course.id]: withDialogueLocalization(gratefulV6Course),
    [surpriseV6Course.id]: withDialogueLocalization(surpriseV6Course),
-   [narutoSeason1Course.id]: withDialogueLocalization(narutoSeason1Course),
+   [narutoV4Course.id]: withDialogueLocalization(narutoV4Course),
    [lieV6Course.id]: withDialogueLocalization(lieV6Course),
-   [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
+   [conanV4Course.id]: withDialogueLocalization(conanV4Course),
    [everydayPlansCourse.id]: withDialogueLocalization(everydayPlansCourse),
    [greetingsV6Course.id]: withDialogueLocalization(greetingsV6Course),
    [greetingsA2V4Course.id]: withDialogueLocalization(greetingsA2V4Course),
@@ -79,7 +81,9 @@ export const lessonData = {
    [tenMinutesADayCourse.id]: withDialogueLocalization(tenMinutesADayCourse),
    [aLittleLieCourse.id]: withDialogueLocalization(aLittleLieCourse),
    [aSmallSurpriseCourse.id]: withDialogueLocalization(aSmallSurpriseCourse),
+   [narutoSeason1Course.id]: withDialogueLocalization(narutoSeason1Course),
+   [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
 };
 
 // Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
-export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id, restaurantCourse.id, askingForDirectionsCourse.id, walkInTheParkCourse.id, gratefulCourse.id, tenMinutesADayCourse.id, aLittleLieCourse.id, aSmallSurpriseCourse.id];
+export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id, restaurantCourse.id, askingForDirectionsCourse.id, walkInTheParkCourse.id, gratefulCourse.id, tenMinutesADayCourse.id, aLittleLieCourse.id, aSmallSurpriseCourse.id, narutoSeason1Course.id, conanSeason1Course.id];
