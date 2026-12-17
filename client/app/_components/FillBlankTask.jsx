@@ -63,6 +63,7 @@ function FillBlankTask({
 		expectedAnswers.map(() => ""),
 	);
 	const [result, setResult] = useState(null);
+	const [hadWrong, setHadWrong] = useState(false);
 	const [blankResults, setBlankResults] = useState(() => expectedAnswers.map(() => null));
 	const firstWrongBlankIndex = blankResults.findIndex((value) => value === "wrong");
 	const firstWrongFeedback = Array.isArray(blankFeedback) ? blankFeedback[firstWrongBlankIndex] : undefined;
@@ -127,6 +128,7 @@ function FillBlankTask({
 		);
 
 		setResult(isCorrect ? "correct" : "wrong");
+		if (!isCorrect) setHadWrong(true);
 		setBlankResults(expectedAnswers.map((expectedAnswer, index) =>
 			fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer) ? "correct" : "wrong",
 		));
@@ -138,6 +140,8 @@ function FillBlankTask({
 			const input = inputRefs.current[firstWrongIndex];
 			input?.setSelectionRange(input.value.length, input.value.length);
 		}
+		// A correct answer is final, so drop the text cursor from the blank.
+		if (isCorrect && inputRefs.current.includes(document.activeElement)) document.activeElement.blur();
 		if (isCorrect) autoAdvance.complete({ answers: answerValues });
 		else autoAdvance.incorrect();
 	}
@@ -165,8 +169,11 @@ function FillBlankTask({
 		event.preventDefault();
 		event.stopPropagation();
 
-		if (index < expectedAnswers.length - 1) {
-			inputRefs.current[index + 1]?.focus();
+		// After a check, skip blanks already marked correct so fixing the last wrong one checks right away.
+		let nextIndex = index + 1;
+		while (nextIndex < expectedAnswers.length && blankResults[nextIndex] === "correct") nextIndex += 1;
+		if (nextIndex < expectedAnswers.length) {
+			inputRefs.current[nextIndex]?.focus();
 			return;
 		}
 
@@ -315,7 +322,7 @@ function FillBlankTask({
 							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
-							{(result === "correct" || review) && <GrammarNote grammar={task.grammar} compact />}
+							{(result || review) && <GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} />}
 							<div className="ml-auto shrink-0">
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false}
@@ -329,7 +336,7 @@ function FillBlankTask({
 									type="button"
 									onClick={() => autoAdvance.continue()}
 									disabled={!autoAdvance.canContinue}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="sj-next-ready rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("continue")}
 								</button>

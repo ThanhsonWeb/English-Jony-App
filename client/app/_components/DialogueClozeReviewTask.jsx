@@ -392,7 +392,7 @@ function DialogueClozeReviewTask({
 				<div className="mt-4 flex flex-wrap items-center justify-between gap-3 max-sm:mt-2">
 				<button type="button" disabled={isComplete} onClick={resetAnswers} className="min-h-11 cursor-pointer rounded-lg px-2 text-sm font-semibold text-primary hover:bg-surface-muted disabled:opacity-40 sm:hidden">{t("resetCloze")}</button>
 				<div className="text-sm" role="status" aria-live="polite">
-					{isComplete && <p className="font-semibold text-emerald-400">{t("clozeCorrect")}</p>}
+					{isComplete && <p className="font-semibold text-emerald-400">{t(nextTask ? "clozeCorrect" : "clozeCorrectFinish")}</p>}
 					{blankResults.includes("wrong") && (
 						<p className="font-medium text-red-400">
 							✕ {t("clozeWrong")}
@@ -407,7 +407,7 @@ function DialogueClozeReviewTask({
 							type="button"
 							onClick={() => autoAdvance.continue()}
 							disabled={!autoAdvance.canContinue}
-							className="rounded-xl bg-primary px-6 py-3 font-semibold text-white hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+							className="sj-next-ready rounded-xl bg-primary px-6 py-3 font-semibold text-white hover:bg-primary-hover disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 						>
 							{nextTask ? t("continue") : t("completeDialogue")}
 						</button>

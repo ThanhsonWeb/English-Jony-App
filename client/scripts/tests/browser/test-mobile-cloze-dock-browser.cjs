@@ -32,7 +32,7 @@ async function check(browser, course, width, locale) {
 		assert.equal(await inputs.nth(1).isDisabled(), true);
 		await inputs.first().fill(answers[0]);
 		await page.getByRole('button', { name: messages.check, exact: true }).click();
-		await page.getByText(messages.clozeCorrect, { exact: false }).waitFor();
+		await page.getByText(messages.clozeCorrect, { exact: false }).or(page.getByText(messages.clozeCorrectFinish, { exact: false })).waitFor();
 	} finally { await page.close(); }
 }
 

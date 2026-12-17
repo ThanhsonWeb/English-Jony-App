@@ -652,6 +652,19 @@ html:is([data-theme="dark"], [data-theme="black"]) :where(
 	.sj-blank-pop { animation: none; }
 }
 
+/* Soft glow that shows the learner the Continue button is ready after a correct answer. */
+@keyframes sj-next-ready {
+	0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--sj-primary, #14b8a6) 0%, transparent); }
+	50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--sj-primary, #14b8a6) 35%, transparent), 0 6px 22px color-mix(in srgb, var(--sj-primary, #14b8a6) 45%, transparent); }
+}
+
+.sj-next-ready:not(:disabled) { animation: sj-next-ready 1.6s ease-in-out infinite; }
+.sj-next-ready:hover, .sj-next-ready:focus-visible { animation: none; }
+
+@media (prefers-reduced-motion: reduce) {
+	.sj-next-ready:not(:disabled) { animation: none; }
+}
+
 @keyframes mini-dictionary-enter {
 	from {
 		opacity: 0;

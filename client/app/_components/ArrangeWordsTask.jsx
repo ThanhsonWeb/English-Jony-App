@@ -89,6 +89,7 @@ function ArrangeWordsTask({
 	const dragRef = useRef(null);
 	const suppressClickRef = useRef(false);
 	const [result, setResult] = useState(null);
+	const [hadWrong, setHadWrong] = useState(false);
 	const autoAdvance = useDialogueAutoAdvance({
 		onComplete,
 		href: nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`,
@@ -158,6 +159,7 @@ function ArrangeWordsTask({
 			normalizeAnswer(selectedWords.map((tile) => tile.word)) === normalizeAnswer(task.answer);
 
 		setResult(isCorrect ? "correct" : "wrong");
+		if (!isCorrect) setHadWrong(true);
 		if (isCorrect) autoAdvance.complete({ answers: [selectedWords.map((tile) => tile.word).join(" ")] });
 		else autoAdvance.incorrect();
 	}
@@ -223,7 +225,7 @@ function ArrangeWordsTask({
 
 	return (
 		<div className="px-4 py-3 text-white sm:px-8">
-			<div ref={rootRef} className="mx-auto max-w-6xl">
+			<div ref={rootRef} className="mx-auto max-w-7xl">
 				<h1 className="sr-only">{task.title}</h1>
 				{drag && (
 					<div
@@ -258,7 +260,7 @@ function ArrangeWordsTask({
 							{task.instruction || t("arrangeWordsFallback")}
 						</p>
 
-						<div className={`mt-5 min-h-[4.5rem] rounded-lg border-2 ${result === "correct" ? "border-green-500" : "border-slate-600"} bg-slate-900/60 p-4`}>
+						<div className={`mt-4 min-h-[4.5rem] rounded-lg border-2 sm:mt-6 ${result === "correct" ? "border-green-500" : "border-slate-600"} bg-slate-900/60 p-4 sm:p-6`}>
 							{selectedWords.length === 0 ? (
 								<p className="text-sm text-slate-500">{t("chooseWordsPrompt")}</p>
 							) : (
@@ -278,7 +280,7 @@ function ArrangeWordsTask({
 											onPointerCancel={endDrag}
 											data-arrow-keys
 											onKeyDown={(event) => moveWithKeyboard(event, index)}
-											className={`touch-none select-none rounded-xl border border-primary/60 bg-primary/15 px-4 py-2 font-medium text-main transition duration-150 hover:bg-primary/25 ${result === "correct" ? "" : "hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 motion-reduce:transform-none"} ${result === "correct" ? "" : "cursor-grab active:cursor-grabbing"} ${drag?.id === tile.id ? "opacity-30" : ""}`}
+											className={`touch-none select-none rounded-xl border border-primary/60 bg-primary/15 px-4 py-2 text-lg font-medium text-main transition duration-150 hover:bg-primary/25 ${result === "correct" ? "" : "hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 motion-reduce:transform-none"} ${result === "correct" ? "" : "cursor-grab active:cursor-grabbing"} ${drag?.id === tile.id ? "opacity-30" : ""}`}
 										>
 											{tile.word}
 										</button>
@@ -299,7 +301,7 @@ function ArrangeWordsTask({
 									type="button"
 									disabled={result === "correct"}
 									onClick={() => selectWord(tile, index)}
-									className="cursor-pointer rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-slate-200 transition duration-150 hover:-translate-y-0.5 hover:border-blue-500 hover:text-white hover:shadow-lg hover:shadow-black/25 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
+									className="cursor-pointer rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 text-lg text-slate-200 transition duration-150 hover:-translate-y-0.5 hover:border-blue-500 hover:text-white hover:shadow-lg hover:shadow-black/25 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
 								>
 									{tile.word}
 								</button>
@@ -328,7 +330,7 @@ function ArrangeWordsTask({
 									<RotateCcw size={14} aria-hidden="true" />{t("tryAgain")}
 								</button>
 								)}
-								{result && <GrammarNote grammar={task.grammar} />}
+								{result && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
 							</div>
 
 							<div className="ml-auto shrink-0">

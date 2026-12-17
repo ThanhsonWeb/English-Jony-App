@@ -17,17 +17,28 @@ export function renderKeywords(text) {
 	);
 }
 
-function GrammarNote({ grammar, compact = false }) {
-	const [isOpen, setIsOpen] = useState(false);
+// The first sentence of the explanation, shown as a short tip while the note is closed.
+function getShortTip(explanation) {
+	const plain = String(explanation || "").replace(/\s+/g, " ").trim();
+	const firstSentence = plain.match(/^.+?[.!?](?=\s|$)/)?.[0] || plain;
+	return firstSentence.length > 160 ? "" : firstSentence;
+}
+
+// autoOpen opens the note by itself (after a wrong answer); the learner can still close it.
+function GrammarNote({ grammar, compact = false, autoOpen = false }) {
+	const [manualOpen, setManualOpen] = useState(null);
+	const isOpen = manualOpen ?? autoOpen;
 	const locale = useLocale();
 	const t = useTranslations("DialogueFeature");
 
 	if (!grammar) return null;
+	const explanation = grammar.localized?.explanation ? getLocalizedDialogueValue(grammar, "explanation", locale) : locale === "vi" ? grammar.explanation : t("grammarExampleInstruction");
+	const shortTip = getShortTip(explanation);
 	return (
 		<div className={compact ? "contents" : undefined}>
 			<button
 				type="button"
-				onClick={() => setIsOpen((current) => !current)}
+				onClick={() => setManualOpen(!isOpen)}
 				aria-expanded={isOpen}
 				className="inline-flex items-center gap-2 rounded-lg border border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary transition hover:border-primary/40 hover:bg-primary/10"
 			>
@@ -38,10 +49,16 @@ function GrammarNote({ grammar, compact = false }) {
 				/>
 			</button>
 
+			{!isOpen && shortTip && (
+				<p className={`${compact ? "order-3 w-full" : "max-w-xl"} mt-3 text-sm leading-relaxed text-muted-foreground`}>
+					💡 {renderKeywords(shortTip)}
+				</p>
+			)}
+
 			{isOpen && (
 				<div className={`${compact ? "order-3 max-h-72 w-full overflow-y-auto" : "max-w-xl"} mt-3 border-t border-slate-200/70 pt-3 text-card-foreground dark:border-white/10`}>
 					<p className="text-sm leading-relaxed">
-						{renderKeywords(grammar.localized?.explanation ? getLocalizedDialogueValue(grammar, "explanation", locale) : locale === "vi" ? grammar.explanation : t("grammarExampleInstruction"))}
+						{renderKeywords(explanation)}
 					</p>
 					{grammar.extraExample && <div className="mt-3 space-y-1 border-l-2 border-teal-500/60 pl-3 text-sm leading-relaxed">
 						<p className="font-semibold">{locale === "vi" ? "Ví dụ thực tế:" : "Real-life example:"}</p>

@@ -15,11 +15,11 @@ test("cloze retains all-answer grading and its completion destination", () => {
 
 test("success is visible and Continue uses the guarded action and Enter shortcut", () => {
 	assert.match(source, /onEnter: \(\) => actionRef\.current\?\.click\(\)/);
-	assert.match(source, /role="status" aria-live="polite"[\s\S]*?isComplete && <p[^>]*>\{t\("clozeCorrect"\)\}/);
+	assert.match(source, /role="status" aria-live="polite"[\s\S]*?isComplete && <p[^>]*>\{t\(nextTask \? "clozeCorrect" : "clozeCorrectFinish"\)\}/);
 	assert.match(source, /isComplete \? \([\s\S]*?ref=\{actionRef\}[\s\S]*?onClick=\{\(\) => autoAdvance\.continue\(\)\}[\s\S]*?disabled=\{!autoAdvance\.canContinue\}[\s\S]*?t\("continue"\)/);
 	for (const locale of ["en", "vi"]) {
 		const messages = JSON.parse(readFileSync(new URL(`../../../messages/${locale}.json`, import.meta.url), "utf8")).DialogueFeature;
-		assert.ok(messages.clozeCorrect && messages.continue);
+		assert.ok(messages.clozeCorrect && messages.clozeCorrectFinish && messages.continue);
 	}
 });
 

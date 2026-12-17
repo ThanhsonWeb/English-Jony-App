@@ -24,6 +24,7 @@ function MultipleChoiceTask({
 	const locale = useLocale();
 	const [selected, setSelected] = useState("");
 	const [result, setResult] = useState(null);
+	const [hadWrong, setHadWrong] = useState(false);
 	const [started, setStarted] = useState(false);
 	const review = confirmedCompleted && !started && !result;
 	const autoAdvance = useDialogueAutoAdvance({
@@ -49,6 +50,7 @@ function MultipleChoiceTask({
 		const isCorrect = selected === task.answer;
 
 		setResult(isCorrect ? "correct" : "wrong");
+		if (!isCorrect) setHadWrong(true);
 		if (isCorrect) autoAdvance.complete({ optionIndex: task.options.indexOf(selected) });
 		else autoAdvance.incorrect();
 	}
@@ -169,7 +171,7 @@ function MultipleChoiceTask({
 							})}
 						</div>
 						<div className="mt-4 flex items-start justify-between gap-4">
-							{(result || review) && <GrammarNote grammar={task.grammar} />}
+							{(result || review) && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
 							<div className="ml-auto shrink-0">
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
@@ -179,7 +181,7 @@ function MultipleChoiceTask({
 										type="button"
 										onClick={() => autoAdvance.continue()}
 										disabled={!autoAdvance.canContinue}
-										className="rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+										className="sj-next-ready rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 									>
 										{t("continue")}
 									</button>
