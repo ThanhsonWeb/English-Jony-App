@@ -23,6 +23,8 @@ import walkInThePark from "./dialogues/walk-in-the-park.mjs";
 import weekendCamping from "./dialogues/weekend-camping.mjs";
 import tenMinutesADay from "./stories/ten-minutes-a-day.mjs";
 import grateful from "./stories/grateful.mjs";
+import gratefulA2V4 from "./stories/grateful-a2-v4.mjs";
+import gratefulV6 from "./stories/grateful-v6.mjs";
 import aSmallSurprise from "./stories/a-small-surprise.mjs";
 import theBoyWhoWasAfraidToFall from "./stories/the-boy-who-was-afraid-to-fall.mjs";
 import aLittleLie from "./stories/a-little-lie.mjs";
@@ -56,6 +58,8 @@ export const dialogueCourseConfigs = [
 ];
 
 export const storyCourseConfigs = [
+	gratefulA2V4,
+	gratefulV6,
 	tenMinutesADay,
 	grateful,
 	aSmallSurprise,

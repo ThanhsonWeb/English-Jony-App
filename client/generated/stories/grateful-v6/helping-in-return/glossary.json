@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grateful-v6",
+  "dialogueId": "helping-in-return",
+  "characters": {
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Lily và Sam."
+    },
+    "Lily": {
+      "meaning": "Lily",
+      "role": "Con gái lớn trong nhà, học cách nói lời cảm ơn."
+    },
+    "Sam": {
+      "meaning": "Sam",
+      "role": "Em trai của Lily."
+    }
+  },
+  "entries": {
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đã",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-almost": {
+      "word": "almost",
+      "meaning": "gần",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "giờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-wash": {
+      "word": "wash",
+      "meaning": "rửa",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-these": {
+      "word": "these",
+      "meaning": "những",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-vegetables": {
+      "word": "vegetables",
+      "meaning": "rau củ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "nhé",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "(đương)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "nhiên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "dĩ nhiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-soup": {
+      "word": "soup",
+      "meaning": "canh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-smells": {
+      "word": "smells",
+      "meaning": "có mùi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "thơm",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-set": {
+      "word": "set",
+      "meaning": "dọn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-set-the-table": {
+      "word": "set the table",
+      "meaning": "dọn bàn ăn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-help-2": {
+      "word": "help",
+      "meaning": "sự giúp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-homework": {
+      "word": "homework",
+      "meaning": "bài tập",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i-3": {
+      "word": "i",
+      "meaning": "chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật hả",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-makes": {
+      "word": "makes",
+      "meaning": "làm cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-happy": {
+      "word": "happy",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-share": {
+      "word": "share",
+      "meaning": "chia sẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-lunch": {
+      "word": "lunch",
+      "meaning": "bữa trưa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-now-2": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "đến",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-my-2": {
+      "word": "my",
+      "meaning": "lượt của chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "lượt",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-my-turn": {
+      "word": "my turn",
+      "meaning": "đến lượt chị",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mẹ đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-proud": {
+      "word": "proud",
+      "meaning": "tự hào",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-of-2": {
+      "word": "of",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you-4": {
+      "word": "you",
+      "meaning": "hai",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-both": {
+      "word": "both",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mom",
+      "text": "It's almost time for dinner now.",
+      "translation": "Sắp đến giờ ăn tối rồi.",
+      "tokens": [
+        "It's",
+        "almost",
+        "time",
+        "for",
+        "dinner",
+        "now"
+      ],
+      "words": [
+        "word-it's",
+        "word-almost",
+        "word-time",
+        "word-for",
+        "word-dinner",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Lily",
+      "text": "I can help you, Mom.",
+      "translation": "Con giúp mẹ được nè.",
+      "tokens": [
+        "I",
+        "can",
+        "help",
+        "you",
+        "Mom"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-help",
+        "word-you",
+        "word-mom"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Mom",
+      "text": "Can you wash these vegetables, please?",
+      "translation": "Con rửa mớ rau này giúp mẹ nha?",
+      "tokens": [
+        "Can",
+        "you",
+        "wash",
+        "these",
+        "vegetables",
+        "please"
+      ],
+      "words": [
+        "word-can-2",
+        "word-you-2",
+        "word-wash",
+        "word-these",
+        "word-vegetables",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Lily",
+      "text": "Of course. I'm going to help.",
+      "translation": "Dạ được. Con làm ngay đây.",
+      "tokens": [
+        "Of",
+        "course",
+        "I'm",
+        "going",
+        "to",
+        "help"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-help"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Sam",
+      "text": "The soup smells good. Can I help?",
+      "translation": "Canh thơm quá. Con phụ được không?",
+      "tokens": [
+        "The",
+        "soup",
+        "smells",
+        "good",
+        "Can",
+        "I",
+        "help"
+      ],
+      "words": [
+        "word-the",
+        "word-soup",
+        "word-smells",
+        "word-good",
+        "word-can-2",
+        "word-i",
+        "word-help"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Lily",
+      "text": "Yes, you can set the table.",
+      "translation": "Được, em dọn bàn đi.",
+      "tokens": [
+        "Yes",
+        "you",
+        "can",
+        "set",
+        "the",
+        "table"
+      ],
+      "words": [
+        "word-yes",
+        "word-you-3",
+        "word-can",
+        "word-set",
+        "word-the",
+        "word-table"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "set the table",
+          "entry": "phrase-set-the-table"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Sam",
+      "text": "I need help with my homework.",
+      "translation": "Em cần giúp làm bài tập.",
+      "tokens": [
+        "I",
+        "need",
+        "help",
+        "with",
+        "my",
+        "homework"
+      ],
+      "words": [
+        "word-i-2",
+        "word-need",
+        "word-help-2",
+        "word-with",
+        "word-my",
+        "word-homework"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Lily",
+      "text": "I can help you after dinner.",
+      "translation": "Ăn tối xong chị giúp em.",
+      "tokens": [
+        "I",
+        "can",
+        "help",
+        "you",
+        "after",
+        "dinner"
+      ],
+      "words": [
+        "word-i-3",
+        "word-can",
+        "word-help",
+        "word-you-3",
+        "word-after",
+        "word-dinner"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Sam",
+      "text": "Really? That makes me very happy.",
+      "translation": "Thật hả? Em vui quá.",
+      "tokens": [
+        "Really",
+        "That",
+        "makes",
+        "me",
+        "very",
+        "happy"
+      ],
+      "words": [
+        "word-really",
+        "word-that",
+        "word-makes",
+        "word-me",
+        "word-very",
+        "word-happy"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Lily",
+      "text": "You share your lunch with me.",
+      "translation": "Em chia bữa trưa cho chị mà.",
+      "tokens": [
+        "You",
+        "share",
+        "your",
+        "lunch",
+        "with",
+        "me"
+      ],
+      "words": [
+        "word-you-3",
+        "word-share",
+        "word-your",
+        "word-lunch",
+        "word-with",
+        "word-me-2"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Lily",
+      "text": "Now it's my turn to help.",
+      "translation": "Giờ đến lượt chị giúp em.",
+      "tokens": [
+        "Now",
+        "it's",
+        "my",
+        "turn",
+        "to",
+        "help"
+      ],
+      "words": [
+        "word-now-2",
+        "word-it's-2",
+        "word-my-2",
+        "word-turn",
+        "word-to",
+        "word-help"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "my turn",
+          "entry": "phrase-my-turn"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "I'm so proud of you both.",
+      "translation": "Mẹ tự hào về cả hai con.",
+      "tokens": [
+        "I'm",
+        "so",
+        "proud",
+        "of",
+        "you",
+        "both"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-so",
+        "word-proud",
+        "word-of-2",
+        "word-you-4",
+        "word-both"
+      ],
+      "phrases": []
+    }
+  }
+}

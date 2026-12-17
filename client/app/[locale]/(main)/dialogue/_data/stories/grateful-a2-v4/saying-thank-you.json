@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "grateful-a2-v4",
+		"dialogueId": "saying-thank-you",
+		"title": "Nói lời cảm ơn",
+		"level": "a2",
+		"situation": "Về đến nhà, Lily kể chuyện ở trường, xin lỗi và cảm ơn mẹ.",
+		"scene": "/stories/grateful/saying-thank-you/bg.webp",
+		"thumbnail": "/stories/grateful/thumbnails/saying-thank-you.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Biết ơn",
+				"en": "Being Grateful"
+			},
+			"courseDescription": {
+				"vi": "Lily học cách nói lời cảm ơn với những người giúp mình.",
+				"en": "Lily learns to thank the people who help her."
+			},
+			"title": {
+				"vi": "Nói lời cảm ơn",
+				"en": "Saying Thank You"
+			},
+			"description": {
+				"vi": "Về đến nhà, Lily kể chuyện ở trường, xin lỗi và cảm ơn mẹ.",
+				"en": "Back home, Lily talks about her day, says sorry and thanks Mom."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Sam",
+			"text": "We're finally home. Did you feel better after you ate lunch?",
+			"translation": "Cuối cùng cũng về. Ăn trưa xong chị khỏe hơn chưa?",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Lily",
+			"text": "Without your sandwich, I couldn't think in class, so thank you.",
+			"translation": "Không có bánh của em chắc chị học không nổi, cảm ơn nha.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Sam",
+			"text": "You're welcome. I was glad to share because you're my sister.",
+			"translation": "Không có gì. Chị là chị của em, em chia là vui mà.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Mom",
+			"text": "Welcome home, you two. How was school today?",
+			"translation": "Hai đứa về rồi. Hôm nay đi học sao rồi?",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Lily",
+			"text": "It was good, but I forgot my lunch on the kitchen table.",
+			"translation": "Dạ ổn, mà con để quên cơm trưa trên bàn bếp.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Mom",
+			"text": "Oh no! What did you do when you found out?",
+			"translation": "Trời ơi! Lúc phát hiện con làm sao?",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Lily",
+			"text": "Sam was kinder than I expected and gave me his sandwich.",
+			"translation": "Sam tốt hơn con tưởng, em ấy đưa bánh cho con.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Mom",
+			"text": "That was nice of him. I'm proud of you, Sam.",
+			"translation": "Con ngoan lắm. Mẹ tự hào về con, Sam.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Lily",
+			"text": "Mom, I'm sorry that I left without saying anything this morning.",
+			"translation": "Mẹ ơi, con xin lỗi vì sáng nay đi mà không nói gì.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Lily",
+			"text": "I should thank you for breakfast and for finding my bag.",
+			"translation": "Con phải cảm ơn mẹ vì bữa sáng và vụ cái cặp.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Mom",
+			"text": "It's okay, dear. I was a little sad, but now I'm happy.",
+			"translation": "Không sao con. Mẹ hơi buồn, mà giờ vui rồi.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-04.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Lily",
+			"text": "I will try to say thank you when someone helps me.",
+			"translation": "Con sẽ cố nói cảm ơn khi có ai giúp con.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Mom",
+			"text": "That's a lovely idea, because small words can mean a lot.",
+			"translation": "Ý hay đó, lời nhỏ mà ý nghĩa lắm con.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-05.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Sam",
+			"text": "Then you can start with me, because I carried your bag home.",
+			"translation": "Vậy bắt đầu với em đi, em xách cặp về cho chị đó.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-03.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "finally",
+			"pronunciation": "/ˈfaɪnəli/",
+			"meaning": "cuối cùng",
+			"example": "We're finally home. Did you feel better after you ate lunch?",
+			"exampleVietnamese": "Cuối cùng cũng về. Ăn trưa xong chị khỏe hơn chưa?"
+		},
+		{
+			"word": "sister",
+			"pronunciation": "/ˈsɪstər/",
+			"meaning": "chị gái",
+			"example": "You're welcome. I was glad to share because you're my sister.",
+			"exampleVietnamese": "Không có gì. Chị là chị của em, em chia là vui mà."
+		},
+		{
+			"word": "expected",
+			"pronunciation": "/ɪkˈspektɪd/",
+			"meaning": "đã nghĩ, ngờ",
+			"example": "Sam was kinder than I expected and gave me his sandwich.",
+			"exampleVietnamese": "Sam tốt hơn con tưởng, em ấy đưa bánh cho con."
+		},
+		{
+			"word": "lovely",
+			"pronunciation": "/ˈlʌvli/",
+			"meaning": "hay, dễ thương",
+			"example": "That's a lovely idea, because small words can mean a lot.",
+			"exampleVietnamese": "Ý hay đó, lời nhỏ mà ý nghĩa lắm con."
+		},
+		{
+			"word": "someone",
+			"pronunciation": "/ˈsʌmwʌn/",
+			"meaning": "ai đó",
+			"example": "I will try to say thank you when someone helps me.",
+			"exampleVietnamese": "Con sẽ cố nói cảm ơn khi có ai giúp con."
+		},
+		{
+			"word": "carried",
+			"pronunciation": "/ˈkærid/",
+			"meaning": "đã xách",
+			"example": "Then you can start with me, because I carried your bag home.",
+			"exampleVietnamese": "Vậy bắt đầu với em đi, em xách cặp về cho chị đó."
+		},
+		{
+			"word": "found out",
+			"pronunciation": "/faʊnd aʊt/",
+			"meaning": "phát hiện ra",
+			"example": "Oh no! What did you do when you found out?",
+			"exampleVietnamese": "Trời ơi! Lúc phát hiện con làm sao?"
+		},
+		{
+			"word": "proud of",
+			"pronunciation": "/praʊd əv/",
+			"meaning": "tự hào về",
+			"example": "That was nice of him. I'm proud of you, Sam.",
+			"exampleVietnamese": "Con ngoan lắm. Mẹ tự hào về con, Sam."
+		},
+		{
+			"word": "a little",
+			"pronunciation": "/ə ˈlɪtəl/",
+			"meaning": "hơi, một chút",
+			"example": "It's okay, dear. I was a little sad, but now I'm happy.",
+			"exampleVietnamese": "Không sao con. Mẹ hơi buồn, mà giờ vui rồi."
+		},
+		{
+			"word": "mean a lot",
+			"pronunciation": "/miːn ə lɑːt/",
+			"meaning": "rất có ý nghĩa",
+			"example": "That's a lovely idea, because small words can mean a lot.",
+			"exampleVietnamese": "Ý hay đó, lời nhỏ mà ý nghĩa lắm con."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“finally” = cuối cùng.",
+						"“better” = khỏe hơn.",
+						"“after” = sau khi."
+					],
+					"en": [
+						"“finally” means at last.",
+						"“better” means more well.",
+						"“after” means later than."
+					]
+				}
+			},
+			"parts": [
+				"We're ",
+				" home. Did you feel ",
+				" ",
+				" you ate lunch?"
+			],
+			"answers": [
+				"finally",
+				"better",
+				"after"
+			],
+			"blankFeedback": [
+				"“finally” = cuối cùng.",
+				"“better” = khỏe hơn.",
+				"“after” = sau khi."
+			],
+			"speaker": "Sam",
+			"transcript": "We're finally home. Did you feel better after you ate lunch?",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sam hỏi Lily điều gì?",
+			"options": [
+				"Có đói không",
+				"Ăn trưa xong có khỏe hơn không",
+				"Có bài tập không",
+				"Có thích trường không"
+			],
+			"answer": "Ăn trưa xong có khỏe hơn không",
+			"optionFeedback": [
+				"Sam hỏi về lúc sau bữa trưa.",
+				"Đúng. `Did you feel better…?`",
+				"Không ai nhắc bài tập.",
+				"Sam hỏi về sức khỏe."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sam hỏi Lily điều gì?",
+					"en": "What does Sam ask Lily?"
+				},
+				"options": [
+					{
+						"vi": "Có đói không",
+						"en": "If she is hungry now"
+					},
+					{
+						"vi": "Ăn trưa xong có khỏe hơn không",
+						"en": "If she felt better after lunch"
+					},
+					{
+						"vi": "Có bài tập không",
+						"en": "If she has homework"
+					},
+					{
+						"vi": "Có thích trường không",
+						"en": "If she likes school"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sam hỏi về lúc sau bữa trưa.",
+						"en": "He asks about after lunch."
+					},
+					{
+						"vi": "Đúng. `Did you feel better…?`",
+						"en": "Correct. If she felt better."
+					},
+					{
+						"vi": "Không ai nhắc bài tập.",
+						"en": "Nobody mentions homework."
+					},
+					{
+						"vi": "Sam hỏi về sức khỏe.",
+						"en": "He asks how she felt."
+					}
+				]
+			},
+			"speaker": "Sam",
+			"transcript": "We're finally home. Did you feel better after you ate lunch?",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Without” = không có.",
+						"“think” = suy nghĩ.",
+						"“so” = nên."
+					],
+					"en": [
+						"“Without” means not having.",
+						"“think” is using your mind.",
+						"“so” shows a result."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" your sandwich, I couldn't ",
+				" in class, ",
+				" thank you."
+			],
+			"answers": [
+				"Without",
+				"think",
+				"so"
+			],
+			"blankFeedback": [
+				"“Without” = không có.",
+				"“think” = suy nghĩ.",
+				"“so” = nên."
+			],
+			"speaker": "Lily",
+			"transcript": "Without your sandwich, I couldn't think in class, so thank you.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lily nói câu này để làm gì?",
+			"options": [
+				"Để chê bánh",
+				"Để xin thêm bánh",
+				"Để cảm ơn Sam",
+				"Để kể điểm số"
+			],
+			"answer": "Để cảm ơn Sam",
+			"optionFeedback": [
+				"Lily đang cảm ơn.",
+				"Lily không xin.",
+				"Đúng. `so thank you`.",
+				"Không ai nhắc điểm."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily nói câu này để làm gì?",
+					"en": "Why does Lily say this?"
+				},
+				"options": [
+					{
+						"vi": "Để chê bánh",
+						"en": "To complain"
+					},
+					{
+						"vi": "Để xin thêm bánh",
+						"en": "To ask for more"
+					},
+					{
+						"vi": "Để cảm ơn Sam",
+						"en": "To thank Sam"
+					},
+					{
+						"vi": "Để kể điểm số",
+						"en": "To report a mark"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Lily đang cảm ơn.",
+						"en": "She is thankful."
+					},
+					{
+						"vi": "Lily không xin.",
+						"en": "She does not ask."
+					},
+					{
+						"vi": "Đúng. `so thank you`.",
+						"en": "Correct. She thanks him."
+					},
+					{
+						"vi": "Không ai nhắc điểm.",
+						"en": "Nobody mentions marks."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "Without your sandwich, I couldn't think in class, so thank you.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“glad” = vui.",
+						"“share” = chia sẻ.",
+						"“because” = vì."
+					],
+					"en": [
+						"“glad” means happy.",
+						"“share” means give part.",
+						"“because” gives a reason."
+					]
+				}
+			},
+			"parts": [
+				"You're welcome. I was ",
+				" to ",
+				" ",
+				" you're my sister."
+			],
+			"answers": [
+				"glad",
+				"share",
+				"because"
+			],
+			"blankFeedback": [
+				"“glad” = vui.",
+				"“share” = chia sẻ.",
+				"“because” = vì."
+			],
+			"speaker": "Sam",
+			"transcript": "You're welcome. I was glad to share because you're my sister.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Welcome” = chào mừng.",
+						"“school” = trường.",
+						"“today” = hôm nay."
+					],
+					"en": [
+						"“Welcome” greets someone.",
+						"“school” is where you learn.",
+						"“today” means this day."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" home, you two. How was ",
+				" ",
+				"?"
+			],
+			"answers": [
+				"Welcome",
+				"school",
+				"today"
+			],
+			"blankFeedback": [
+				"“Welcome” = chào mừng.",
+				"“school” = trường.",
+				"“today” = hôm nay."
+			],
+			"speaker": "Mom",
+			"transcript": "Welcome home, you two. How was school today?",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-01.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mẹ muốn biết gì?",
+			"options": [
+				"Hôm nay ở trường thế nào",
+				"Bữa tối ăn gì",
+				"Cặp ở đâu",
+				"Mấy giờ rồi"
+			],
+			"answer": "Hôm nay ở trường thế nào",
+			"optionFeedback": [
+				"Đúng. `How was school today?`",
+				"Mẹ hỏi về trường.",
+				"Mẹ không hỏi cặp.",
+				"Câu này không hỏi giờ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ muốn biết gì?",
+					"en": "What does Mom want to know?"
+				},
+				"options": [
+					{
+						"vi": "Hôm nay ở trường thế nào",
+						"en": "How school was"
+					},
+					{
+						"vi": "Bữa tối ăn gì",
+						"en": "What to eat tonight"
+					},
+					{
+						"vi": "Cặp ở đâu",
+						"en": "Where the bag is"
+					},
+					{
+						"vi": "Mấy giờ rồi",
+						"en": "The time"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `How was school today?`",
+						"en": "Correct. How school was."
+					},
+					{
+						"vi": "Mẹ hỏi về trường.",
+						"en": "She asks about school."
+					},
+					{
+						"vi": "Mẹ không hỏi cặp.",
+						"en": "She does not ask that."
+					},
+					{
+						"vi": "Câu này không hỏi giờ.",
+						"en": "This is not about time."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Welcome home, you two. How was school today?",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-01.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“What” = gì.",
+						"“when” = khi.",
+						"`found out` = phát hiện."
+					],
+					"en": [
+						"“What” asks about a thing.",
+						"“when” tells the time.",
+						"`found out` means learned."
+					]
+				}
+			},
+			"parts": [
+				"Oh no! ",
+				" did you do ",
+				" you ",
+				" out?"
+			],
+			"answers": [
+				"What",
+				"when",
+				"found"
+			],
+			"blankFeedback": [
+				"“What” = gì.",
+				"“when” = khi.",
+				"`found out` = phát hiện."
+			],
+			"speaker": "Mom",
+			"transcript": "Oh no! What did you do when you found out?",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“than” = hơn (so với).",
+						"“expected” = đã nghĩ, ngờ.",
+						"“gave” là quá khứ của give."
+					],
+					"en": [
+						"“than” is used to compare.",
+						"“expected” means thought before.",
+						"“gave” is the past of give."
+					]
+				}
+			},
+			"parts": [
+				"Sam was kinder ",
+				" I ",
+				" and ",
+				" me his sandwich."
+			],
+			"answers": [
+				"than",
+				"expected",
+				"gave"
+			],
+			"blankFeedback": [
+				"“than” = hơn (so với).",
+				"“expected” = đã nghĩ, ngờ.",
+				"“gave” là quá khứ của give."
+			],
+			"speaker": "Lily",
+			"transcript": "Sam was kinder than I expected and gave me his sandwich.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Sam was ___ than I expected.`",
+			"options": [
+				"`more kind than`",
+				"`kindest`",
+				"`kind`",
+				"`kinder`"
+			],
+			"answer": "`kinder`",
+			"optionFeedback": [
+				"Thừa chữ `than`.",
+				"`kindest` là “tốt nhất”.",
+				"Có `than` thì phải dùng `kinder`.",
+				"Đúng. `kind` thêm `-er`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Sam was ___ than I expected.`",
+					"en": "Choose the correct word: `Sam was ___ than I expected.`"
+				},
+				"options": [
+					{
+						"vi": "`more kind than`",
+						"en": "`more kind than`"
+					},
+					{
+						"vi": "`kindest`",
+						"en": "`kindest`"
+					},
+					{
+						"vi": "`kind`",
+						"en": "`kind`"
+					},
+					{
+						"vi": "`kinder`",
+						"en": "`kinder`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Thừa chữ `than`.",
+						"en": "There is an extra `than`."
+					},
+					{
+						"vi": "`kindest` là “tốt nhất”.",
+						"en": "`kindest` is for more than two."
+					},
+					{
+						"vi": "Có `than` thì phải dùng `kinder`.",
+						"en": "With `than`, use `kinder`."
+					},
+					{
+						"vi": "Đúng. `kind` thêm `-er`.",
+						"en": "Correct. `kind` adds `-er`."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "Sam was kinder than I expected and gave me his sandwich.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“nice” = tốt.",
+						"“proud” = tự hào.",
+						"“you” = con."
+					],
+					"en": [
+						"“nice” means kind.",
+						"“proud” means very pleased.",
+						"“you” is the listener."
+					]
+				}
+			},
+			"parts": [
+				"That was ",
+				" of him. I'm ",
+				" of ",
+				", Sam."
+			],
+			"answers": [
+				"nice",
+				"proud",
+				"you"
+			],
+			"blankFeedback": [
+				"“nice” = tốt.",
+				"“proud” = tự hào.",
+				"“you” = con."
+			],
+			"speaker": "Mom",
+			"transcript": "That was nice of him. I'm proud of you, Sam.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sorry” = xin lỗi.",
+						"“without” = mà không.",
+						"“morning” = buổi sáng."
+					],
+					"en": [
+						"“sorry” says you feel bad.",
+						"“without” means not doing.",
+						"“morning” is the early day."
+					]
+				}
+			},
+			"parts": [
+				"Mom, I'm ",
+				" that I left ",
+				" saying anything this ",
+				"."
+			],
+			"answers": [
+				"sorry",
+				"without",
+				"morning"
+			],
+			"blankFeedback": [
+				"“sorry” = xin lỗi.",
+				"“without” = mà không.",
+				"“morning” = buổi sáng."
+			],
+			"speaker": "Lily",
+			"transcript": "Mom, I'm sorry that I left without saying anything this morning.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“thank” = cảm ơn.",
+						"“breakfast” = bữa sáng.",
+						"“finding” = việc tìm."
+					],
+					"en": [
+						"“thank” shows you are grateful.",
+						"“breakfast” is the first meal.",
+						"“finding” follows `for`."
+					]
+				}
+			},
+			"parts": [
+				"I should ",
+				" you for ",
+				" and for ",
+				" my bag."
+			],
+			"answers": [
+				"thank",
+				"breakfast",
+				"finding"
+			],
+			"blankFeedback": [
+				"“thank” = cảm ơn.",
+				"“breakfast” = bữa sáng.",
+				"“finding” = việc tìm."
+			],
+			"speaker": "Lily",
+			"transcript": "I should thank you for breakfast and for finding my bag.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `I ___ thank you for breakfast.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`should thanking`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không thêm `to`.",
+				"Đúng. `should` + động từ = nên làm.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `I ___ thank you for breakfast.`",
+					"en": "Choose the correct word: `I ___ thank you for breakfast.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should thanking`",
+						"en": "`should thanking`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should` + động từ = nên làm.",
+						"en": "Correct. `should` plus a verb shows what is right."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc.",
+						"en": "Use the base verb after `should`."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "I should thank you for breakfast and for finding my bag.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`a little` = hơi.",
+						"“but” = nhưng.",
+						"“happy” = vui."
+					],
+					"en": [
+						"`a little` means not much.",
+						"“but” adds a different idea.",
+						"“happy” means glad."
+					]
+				}
+			},
+			"parts": [
+				"It's okay, dear. I was a ",
+				" sad, ",
+				" now I'm ",
+				"."
+			],
+			"answers": [
+				"little",
+				"but",
+				"happy"
+			],
+			"blankFeedback": [
+				"`a little` = hơi.",
+				"“but” = nhưng.",
+				"“happy” = vui."
+			],
+			"speaker": "Mom",
+			"transcript": "It's okay, dear. I was a little sad, but now I'm happy.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-04.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lily nói `I should thank you for breakfast and for finding my bag.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"How was school today?",
+				"I was glad to share.",
+				"It's okay, dear. I was a little sad, but now I'm happy.",
+				"What did you do?"
+			],
+			"answer": "It's okay, dear. I was a little sad, but now I'm happy.",
+			"optionFeedback": [
+				"Mẹ hỏi câu này rồi.",
+				"Đây là lời Sam.",
+				"Đúng. Mẹ tha lỗi và thấy vui.",
+				"Câu này hỏi về cơm trưa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily nói `I should thank you for breakfast and for finding my bag.` Câu đáp nào tự nhiên nhất?",
+					"en": "Lily says `I should thank you for breakfast and for finding my bag.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "How was school today?",
+						"en": "How was school today?"
+					},
+					{
+						"vi": "I was glad to share.",
+						"en": "I was glad to share."
+					},
+					{
+						"vi": "It's okay, dear. I was a little sad, but now I'm happy.",
+						"en": "It's okay, dear. I was a little sad, but now I'm happy."
+					},
+					{
+						"vi": "What did you do?",
+						"en": "What did you do?"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ hỏi câu này rồi.",
+						"en": "Mom already asked."
+					},
+					{
+						"vi": "Đây là lời Sam.",
+						"en": "That is Sam's line."
+					},
+					{
+						"vi": "Đúng. Mẹ tha lỗi và thấy vui.",
+						"en": "Correct. Mom forgives her."
+					},
+					{
+						"vi": "Câu này hỏi về cơm trưa.",
+						"en": "This is about lunch."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "It's okay, dear. I was a little sad, but now I'm happy.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-04.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lily nói câu này để làm gì?",
+			"options": [
+				"Để nhờ mẹ giúp",
+				"Để trách Sam",
+				"Để xin đi chơi",
+				"Để hứa sẽ biết cảm ơn hơn"
+			],
+			"answer": "Để hứa sẽ biết cảm ơn hơn",
+			"optionFeedback": [
+				"Lily không nhờ gì.",
+				"Lily không trách ai.",
+				"Không ai nhắc đi chơi.",
+				"Đúng. `I will try`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily nói câu này để làm gì?",
+					"en": "Why does Lily say this?"
+				},
+				"options": [
+					{
+						"vi": "Để nhờ mẹ giúp",
+						"en": "To ask for help"
+					},
+					{
+						"vi": "Để trách Sam",
+						"en": "To blame Sam"
+					},
+					{
+						"vi": "Để xin đi chơi",
+						"en": "To ask to go out"
+					},
+					{
+						"vi": "Để hứa sẽ biết cảm ơn hơn",
+						"en": "To promise to say thanks"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Lily không nhờ gì.",
+						"en": "She asks for nothing."
+					},
+					{
+						"vi": "Lily không trách ai.",
+						"en": "She blames nobody."
+					},
+					{
+						"vi": "Không ai nhắc đi chơi.",
+						"en": "Nobody mentions going out."
+					},
+					{
+						"vi": "Đúng. `I will try`.",
+						"en": "Correct. She promises to try."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "I will try to say thank you when someone helps me.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/lily-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“idea” = ý.",
+						"“because” = vì.",
+						"“mean” = có ý nghĩa."
+					],
+					"en": [
+						"“idea” is a thought.",
+						"“because” gives a reason.",
+						"“mean” shows importance."
+					]
+				}
+			},
+			"parts": [
+				"That's a lovely ",
+				", ",
+				" small words can ",
+				" a lot."
+			],
+			"answers": [
+				"idea",
+				"because",
+				"mean"
+			],
+			"blankFeedback": [
+				"“idea” = ý.",
+				"“because” = vì.",
+				"“mean” = có ý nghĩa."
+			],
+			"speaker": "Mom",
+			"transcript": "That's a lovely idea, because small words can mean a lot.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/mom-05.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mẹ nói `That's a lovely idea, because small words can mean a lot.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Then you can start with me, because I carried your bag home.",
+				"We're finally home.",
+				"I forgot my lunch.",
+				"I'm proud of you, Sam."
+			],
+			"answer": "Then you can start with me, because I carried your bag home.",
+			"optionFeedback": [
+				"Đúng. Sam đùa để được cảm ơn.",
+				"Đây là câu đầu bài.",
+				"Chuyện này kể rồi.",
+				"Đây là lời mẹ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ nói `That's a lovely idea, because small words can mean a lot.` Câu đáp nào tự nhiên nhất?",
+					"en": "Mom says `That's a lovely idea, because small words can mean a lot.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Then you can start with me, because I carried your bag home.",
+						"en": "Then you can start with me, because I carried your bag home."
+					},
+					{
+						"vi": "We're finally home.",
+						"en": "We're finally home."
+					},
+					{
+						"vi": "I forgot my lunch.",
+						"en": "I forgot my lunch."
+					},
+					{
+						"vi": "I'm proud of you, Sam.",
+						"en": "I'm proud of you, Sam."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Sam đùa để được cảm ơn.",
+						"en": "Correct. Sam jokes that she can start with him."
+					},
+					{
+						"vi": "Đây là câu đầu bài.",
+						"en": "This is the first line."
+					},
+					{
+						"vi": "Chuyện này kể rồi.",
+						"en": "This was already told."
+					},
+					{
+						"vi": "Đây là lời mẹ.",
+						"en": "That is Mom's line."
+					}
+				]
+			},
+			"speaker": "Sam",
+			"transcript": "Then you can start with me, because I carried your bag home.",
+			"scene": "/stories/grateful/saying-thank-you/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/saying-thank-you/audio/sam-03.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Sam",
+					"parts": [
+						"We're ",
+						{
+							"id": "1",
+							"blank": "finally"
+						},
+						" home. Did you feel better after you ate lunch?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Lily",
+					"parts": [
+						"Without your sandwich, I couldn't think in ",
+						{
+							"id": "2",
+							"blank": "class"
+						},
+						", so thank you."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Sam",
+					"parts": [
+						"You're welcome. I was glad to share because you're my ",
+						{
+							"id": "3",
+							"blank": "sister"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Mom",
+					"parts": [
+						"Welcome home, you two. How was school today?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Lily",
+					"parts": [
+						"It was good, but I forgot my lunch on the ",
+						{
+							"id": "4",
+							"blank": "kitchen"
+						},
+						" table."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Mom",
+					"parts": [
+						"Oh no! What did you do when you found out?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Lily",
+					"parts": [
+						"Sam was kinder than I ",
+						{
+							"id": "5",
+							"blank": "expected"
+						},
+						" and gave me his sandwich."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Mom",
+					"parts": [
+						"That was nice of him. I'm proud of you, Sam."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Lily",
+					"parts": [
+						"Mom, I'm ",
+						{
+							"id": "6",
+							"blank": "sorry"
+						},
+						" that I left without saying anything this morning."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Lily",
+					"parts": [
+						"I should thank you for breakfast and for finding my ",
+						{
+							"id": "7",
+							"blank": "bag"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Mom",
+					"parts": [
+						"It's okay, dear. I was a little sad, but now I'm ",
+						{
+							"id": "8",
+							"blank": "happy"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Lily",
+					"parts": [
+						"I will try to say thank you when someone helps me."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Mom",
+					"parts": [
+						"That's a ",
+						{
+							"id": "9",
+							"blank": "lovely"
+						},
+						" idea, because small words can mean a lot."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Sam",
+					"parts": [
+						"Then you can start with me, because I ",
+						{
+							"id": "10",
+							"blank": "carried"
+						},
+						" your bag home."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh với kinder than",
+			"explanation": "Với từ ngắn như kind, thêm `-er`: __kinder__. Dùng __than__ để so sánh.",
+			"example": "Sam was kinder than I expected and gave me his sandwich.",
+			"category": "grammar",
+			"extraExample": "This lesson is easier than I expected.",
+			"localized": {
+				"title": {
+					"vi": "So sánh với kinder than",
+					"en": "Comparing with kinder than"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như kind, thêm `-er`: __kinder__. Dùng __than__ để so sánh.",
+					"en": "With a short word like kind, add `-er`: __kinder__. Use __than__ to compare."
+				},
+				"extraExample": {
+					"vi": "Bài này dễ hơn mình tưởng.",
+					"en": "This lesson is easier than I expected."
+				}
+			}
+		},
+		{
+			"title": "Nên làm với should",
+			"explanation": "`should` + động từ nói điều mình nên làm. Sau `for` dùng danh từ hoặc động từ thêm __-ing__.",
+			"example": "I should thank you for breakfast and for finding my bag.",
+			"category": "grammar",
+			"extraExample": "I should say sorry to my brother.",
+			"localized": {
+				"title": {
+					"vi": "Nên làm với should",
+					"en": "What is right with should"
+				},
+				"explanation": {
+					"vi": "`should` + động từ nói điều mình nên làm. Sau `for` dùng danh từ hoặc động từ thêm __-ing__.",
+					"en": "`should` plus a verb says what is right. After `for`, use a noun or an __-ing__ verb."
+				},
+				"extraExample": {
+					"vi": "Con nên xin lỗi em.",
+					"en": "I should say sorry to my brother."
+				}
+			}
+		}
+	]
+}

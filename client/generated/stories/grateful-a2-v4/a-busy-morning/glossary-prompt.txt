@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: grateful-a2-v4/a-busy-morning
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=grateful-a2-v4, dialogueId=a-busy-morning, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- grateful-a2-v4 a-busy-morning
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "grateful-a2-v4",
+    "dialogueId": "a-busy-morning",
+    "title": "Một buổi sáng bận rộn",
+    "level": "a2",
+    "situation": "Lily ngủ quên nên cuống cuồng chuẩn bị đi học. Cả nhà giúp, nhưng Lily quên nói cảm ơn.",
+    "scene": "/stories/grateful/a-busy-morning/bg.webp",
+    "thumbnail": "/stories/grateful/thumbnails/a-busy-morning.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Biết ơn (thử v4)",
+        "en": "Being Grateful (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: học cách nói lời cảm ơn.",
+        "en": "A2 v4 rules test: learning to say thank you."
+      },
+      "title": {
+        "vi": "Một buổi sáng bận rộn",
+        "en": "A Busy Morning"
+      },
+      "description": {
+        "vi": "Lily ngủ quên nên cuống cuồng chuẩn bị đi học. Cả nhà giúp, nhưng Lily quên nói cảm ơn.",
+        "en": "Lily wakes up late and rushes to school. Her family helps, but she forgets to say thank you."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Mom",
+      "text": "Lily, wake up, because it is already half past seven!",
+      "translation": "Lily, dậy đi con, bảy giờ rưỡi rồi!",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Lily",
+      "text": "Oh no! I went to bed late, so I'm very tired.",
+      "translation": "Ôi không! Tối qua con ngủ trễ nên mệt quá.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Mom",
+      "text": "I made eggs for you, but they are getting cold now.",
+      "translation": "Mẹ làm trứng cho con, mà sắp nguội rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Lily",
+      "text": "Sorry, I can't eat them because the school bus is almost here.",
+      "translation": "Con xin lỗi, xe trường sắp tới nên con không ăn được.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Lily",
+      "text": "Did you see my school bag? I can't find it anywhere.",
+      "translation": "Mẹ thấy cặp con không? Con tìm mãi không ra.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Mom",
+      "text": "You left it next to the front door when you came home.",
+      "translation": "Hôm qua về con để nó cạnh cửa trước đó.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Sam",
+      "text": "You should check under the bench, because your shoes are there.",
+      "translation": "Chị nên xem dưới ghế, giày chị ở đó.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/sam-01.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Lily",
+      "text": "Great, I found them. Can I take some food with me?",
+      "translation": "Hay quá, thấy rồi. Con mang đồ ăn theo được không?",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Mom",
+      "text": "Take this toast, so you won't be hungry before lunch.",
+      "translation": "Cầm bánh mì nướng này đi, kẻo chưa tới trưa đã đói.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-04.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Lily",
+      "text": "I have to run now, or I will miss the bus.",
+      "translation": "Con phải chạy đây, không là lỡ xe.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Mom",
+      "text": "Have a good day, and remember to listen to your teacher.",
+      "translation": "Đi học vui nha, nhớ nghe lời cô giáo.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-05.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Lily",
+      "text": "I will. Bye, Mom! See you after school, Sam.",
+      "translation": "Dạ. Chào mẹ! Tan học gặp em nha, Sam.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Sam",
+      "text": "She took the toast, but she forgot to say thank you.",
+      "translation": "Chị cầm bánh đi mà quên cảm ơn rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/sam-02.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Mom",
+      "text": "I know. We can talk to her when she gets home.",
+      "translation": "Mẹ biết. Chị về mình nói chuyện với chị.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-busy-morning/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "already",
+      "pronunciation": "/ɔːlˈredi/",
+      "meaning": "đã… rồi",
+      "example": "Lily, wake up, because it is already half past seven!",
+      "exampleVietnamese": "Lily, dậy đi con, bảy giờ rưỡi rồi!"
+    },
+    {
+      "word": "tired",
+      "pronunciation": "/ˈtaɪərd/",
+      "meaning": "mệt",
+      "example": "Oh no! I went to bed late, so I'm very tired.",
+      "exampleVietnamese": "Ôi không! Tối qua con ngủ trễ nên mệt quá."
+    },
+    {
+      "word": "anywhere",
+      "pronunciation": "/ˈeniwer/",
+      "meaning": "bất cứ đâu",
+      "example": "Did you see my school bag? I can't find it anywhere.",
+      "exampleVietnamese": "Mẹ thấy cặp con không? Con tìm mãi không ra."
+    },
+    {
+      "word": "bench",
+      "pronunciation": "/bentʃ/",
+      "meaning": "ghế dài",
+      "example": "You should check under the bench, because your shoes are there.",
+      "exampleVietnamese": "Chị nên xem dưới ghế, giày chị ở đó."
+    },
+    {
+      "word": "remember",
+      "pronunciation": "/rɪˈmembər/",
+      "meaning": "nhớ",
+      "example": "Have a good day, and remember to listen to your teacher.",
+      "exampleVietnamese": "Đi học vui nha, nhớ nghe lời cô giáo."
+    },
+    {
+      "word": "forgot",
+      "pronunciation": "/fərˈɡɑːt/",
+      "meaning": "đã quên",
+      "example": "She took the toast, but she forgot to say thank you.",
+      "exampleVietnamese": "Chị cầm bánh đi mà quên cảm ơn rồi."
+    },
+    {
+      "word": "wake up",
+      "pronunciation": "/weɪk ʌp/",
+      "meaning": "thức dậy",
+      "example": "Lily, wake up, because it is already half past seven!",
+      "exampleVietnamese": "Lily, dậy đi con, bảy giờ rưỡi rồi!"
+    },
+    {
+      "word": "half past seven",
+      "pronunciation": "/hæf pæst ˈsevən/",
+      "meaning": "bảy giờ rưỡi",
+      "example": "Lily, wake up, because it is already half past seven!",
+      "exampleVietnamese": "Lily, dậy đi con, bảy giờ rưỡi rồi!"
+    },
+    {
+      "word": "went to bed",
+      "pronunciation": "/went tuː bed/",
+      "meaning": "đã đi ngủ",
+      "example": "Oh no! I went to bed late, so I'm very tired.",
+      "exampleVietnamese": "Ôi không! Tối qua con ngủ trễ nên mệt quá."
+    },
+    {
+      "word": "miss the bus",
+      "pronunciation": "/mɪs ðə bʌs/",
+      "meaning": "lỡ xe buýt",
+      "example": "I have to run now, or I will miss the bus.",
+      "exampleVietnamese": "Con phải chạy đây, không là lỡ xe."
+    }
+  ]
+}

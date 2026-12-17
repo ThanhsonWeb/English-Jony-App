@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grateful-v6",
+  "dialogueId": "a-busy-morning",
+  "characters": {
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Lily và Sam."
+    },
+    "Lily": {
+      "meaning": "Lily",
+      "role": "Con gái lớn trong nhà, học cách nói lời cảm ơn."
+    },
+    "Sam": {
+      "meaning": "Sam",
+      "role": "Em trai của Lily."
+    }
+  },
+  "entries": {
+    "word-lily": {
+      "word": "lily",
+      "meaning": "Lily",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đến lúc",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "giờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-school": {
+      "word": "school",
+      "meaning": "đi học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-late": {
+      "word": "late",
+      "meaning": "trễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-breakfast": {
+      "word": "breakfast",
+      "meaning": "bữa sáng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "trên",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-time-2": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "cặp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-school-bag": {
+      "word": "school bag",
+      "meaning": "cặp đi học",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "nó ở",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "bên cạnh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-front": {
+      "word": "front",
+      "meaning": "trước",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-door": {
+      "word": "door",
+      "meaning": "cửa",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "ở cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-front-door": {
+      "word": "front door",
+      "meaning": "cửa trước",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-your-2": {
+      "word": "your",
+      "meaning": "của chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-shoes": {
+      "word": "shoes",
+      "meaning": "giày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-toast": {
+      "word": "toast",
+      "meaning": "bánh mì nướng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "theo",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "ngay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-have-2": {
+      "word": "have",
+      "meaning": "chúc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-school-2": {
+      "word": "school",
+      "meaning": "trường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-doesn't": {
+      "word": "doesn't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-say": {
+      "word": "say",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-thank-you": {
+      "word": "thank you",
+      "meaning": "cảm ơn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "nói chuyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-3": {
+      "word": "to",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-her": {
+      "word": "her",
+      "meaning": "chị ấy",
+      "pos": [
+        "pron"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mom",
+      "text": "Lily, it's time for school!",
+      "translation": "Lily ơi, đến giờ đi học rồi!",
+      "tokens": [
+        "Lily",
+        "it's",
+        "time",
+        "for",
+        "school"
+      ],
+      "words": [
+        "word-lily",
+        "word-it's",
+        "word-time",
+        "word-for",
+        "word-school"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Lily",
+      "text": "Oh no! I'm very late today!",
+      "translation": "Ôi không! Hôm nay con trễ quá!",
+      "tokens": [
+        "Oh",
+        "no",
+        "I'm",
+        "very",
+        "late",
+        "today"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-i'm",
+        "word-very",
+        "word-late",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Mom",
+      "text": "Your breakfast is ready on the table.",
+      "translation": "Bữa sáng của con để sẵn trên bàn.",
+      "tokens": [
+        "Your",
+        "breakfast",
+        "is",
+        "ready",
+        "on",
+        "the",
+        "table"
+      ],
+      "words": [
+        "word-your",
+        "word-breakfast",
+        "word-is",
+        "word-ready",
+        "word-on",
+        "word-the",
+        "word-table"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Lily",
+      "text": "I don't have time to eat.",
+      "translation": "Con không có giờ ăn đâu.",
+      "tokens": [
+        "I",
+        "don't",
+        "have",
+        "time",
+        "to",
+        "eat"
+      ],
+      "words": [
+        "word-i",
+        "word-don't",
+        "word-have",
+        "word-time-2",
+        "word-to",
+        "word-eat"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Lily",
+      "text": "Where is my school bag, Mom?",
+      "translation": "Mẹ ơi, cặp của con đâu?",
+      "tokens": [
+        "Where",
+        "is",
+        "my",
+        "school",
+        "bag",
+        "Mom"
+      ],
+      "words": [
+        "word-where",
+        "word-is",
+        "word-my",
+        "word-school",
+        "word-bag",
+        "word-mom"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "school bag",
+          "entry": "phrase-school-bag"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Mom",
+      "text": "It's next to the front door.",
+      "translation": "Nó ở cạnh cửa trước đó con.",
+      "tokens": [
+        "It's",
+        "next",
+        "to",
+        "the",
+        "front",
+        "door"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-next",
+        "word-to-2",
+        "word-the",
+        "word-front",
+        "word-door"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "text": "front door",
+          "entry": "phrase-front-door"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Sam",
+      "text": "Your shoes are there, too.",
+      "translation": "Giày của chị cũng ở đó.",
+      "tokens": [
+        "Your",
+        "shoes",
+        "are",
+        "there",
+        "too"
+      ],
+      "words": [
+        "word-your-2",
+        "word-shoes",
+        "word-are",
+        "word-there",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Mom",
+      "text": "You can take some toast with you.",
+      "translation": "Con mang theo ít bánh mì nướng được đó.",
+      "tokens": [
+        "You",
+        "can",
+        "take",
+        "some",
+        "toast",
+        "with",
+        "you"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-take",
+        "word-some",
+        "word-toast",
+        "word-with",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Lily",
+      "text": "Great! I need to go now.",
+      "translation": "Hay quá! Con phải đi ngay đây.",
+      "tokens": [
+        "Great",
+        "I",
+        "need",
+        "to",
+        "go",
+        "now"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-go",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mom",
+      "text": "Have a good day at school!",
+      "translation": "Đi học vui nha con!",
+      "tokens": [
+        "Have",
+        "a",
+        "good",
+        "day",
+        "at",
+        "school"
+      ],
+      "words": [
+        "word-have-2",
+        "word-a",
+        "word-good",
+        "word-day",
+        "word-at",
+        "word-school-2"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Sam",
+      "text": "Mom, Lily doesn't say thank you.",
+      "translation": "Mẹ ơi, chị Lily không cảm ơn mẹ.",
+      "tokens": [
+        "Mom",
+        "Lily",
+        "doesn't",
+        "say",
+        "thank",
+        "you"
+      ],
+      "words": [
+        "word-mom",
+        "word-lily",
+        "word-doesn't",
+        "word-say",
+        "word-thank",
+        "word-you-2"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "thank you",
+          "entry": "phrase-thank-you"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "I know. We can talk to her.",
+      "translation": "Mẹ biết. Mình sẽ nói chuyện với chị.",
+      "tokens": [
+        "I",
+        "know",
+        "We",
+        "can",
+        "talk",
+        "to",
+        "her"
+      ],
+      "words": [
+        "word-i-2",
+        "word-know",
+        "word-we",
+        "word-can",
+        "word-talk",
+        "word-to-3",
+        "word-her"
+      ],
+      "phrases": []
+    }
+  }
+}

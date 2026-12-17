@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: grateful-a2-v4/a-small-act-of-kindness
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=grateful-a2-v4, dialogueId=a-small-act-of-kindness, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- grateful-a2-v4 a-small-act-of-kindness
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "grateful-a2-v4",
+    "dialogueId": "a-small-act-of-kindness",
+    "title": "Một việc tốt nhỏ",
+    "level": "a2",
+    "situation": "Lily để quên bữa trưa. Sam chia sandwich cho chị, và Lily nhận ra mình chưa cảm ơn mẹ.",
+    "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+    "thumbnail": "/stories/grateful/thumbnails/a-small-act-of-kindness.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Biết ơn (thử v4)",
+        "en": "Being Grateful (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: học cách nói lời cảm ơn.",
+        "en": "A2 v4 rules test: learning to say thank you."
+      },
+      "title": {
+        "vi": "Một việc tốt nhỏ",
+        "en": "A Small Act of Kindness"
+      },
+      "description": {
+        "vi": "Lily để quên bữa trưa. Sam chia sandwich cho chị, và Lily nhận ra mình chưa cảm ơn mẹ.",
+        "en": "Lily forgets her lunch. Sam shares his sandwiches, and Lily realises she did not thank Mom."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Sam",
+      "text": "Lily, you look sad. Why aren't you eating your lunch?",
+      "translation": "Chị Lily, trông chị buồn. Sao chị không ăn trưa?",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Lily",
+      "text": "I forgot it at home because I left in a hurry.",
+      "translation": "Chị đi vội quá nên để quên ở nhà.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Sam",
+      "text": "Did you eat the toast that Mom gave you this morning?",
+      "translation": "Chị ăn bánh mì mẹ đưa hồi sáng chưa?",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Lily",
+      "text": "Yes, but I ate it on the bus, so I'm hungry again.",
+      "translation": "Rồi, nhưng ăn trên xe nên giờ đói lại.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Lily",
+      "text": "I didn't bring any money, so I can't buy food.",
+      "translation": "Chị không mang tiền nên không mua gì được.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Sam",
+      "text": "Don't worry. I have two sandwiches, and one is for you.",
+      "translation": "Chị đừng lo. Em có hai cái, một cái cho chị.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Lily",
+      "text": "Are you sure? You will be hungrier than me after football.",
+      "translation": "Chắc không? Đá bóng xong em còn đói hơn chị đó.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Sam",
+      "text": "I'm sure. If you don't eat, you will feel tired in class.",
+      "translation": "Chắc mà. Chị không ăn là vô lớp mệt lắm.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Lily",
+      "text": "Thank you, Sam. This sandwich tastes really good when I'm hungry.",
+      "translation": "Cảm ơn Sam. Lúc đói ăn cái này ngon ghê.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Sam",
+      "text": "You should thank Mom, because she made them for us.",
+      "translation": "Chị nên cảm ơn mẹ, mẹ làm cho tụi mình đó.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Lily",
+      "text": "You're right. She did a lot for me, but I didn't thank her.",
+      "translation": "Em nói đúng. Mẹ lo cho chị nhiều mà chị chưa cảm ơn.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Sam",
+      "text": "There is still time. You can tell her when we get home.",
+      "translation": "Vẫn còn kịp. Về nhà chị nói với mẹ.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Lily",
+      "text": "I will. I want her to know that I'm really grateful.",
+      "translation": "Chị sẽ nói. Chị muốn mẹ biết chị biết ơn lắm.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-07.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Sam",
+      "text": "She will be happy, so don't forget this time.",
+      "translation": "Mẹ sẽ vui đó, lần này đừng quên nha.",
+      "practicePriority": "important",
+      "scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+      "audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-07.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "money",
+      "pronunciation": "/ˈmʌni/",
+      "meaning": "tiền",
+      "example": "I didn't bring any money, so I can't buy food.",
+      "exampleVietnamese": "Chị không mang tiền nên không mua gì được."
+    },
+    {
+      "word": "worry",
+      "pronunciation": "/ˈwɜːri/",
+      "meaning": "lo lắng",
+      "example": "Don't worry. I have two sandwiches, and one is for you.",
+      "exampleVietnamese": "Chị đừng lo. Em có hai cái, một cái cho chị."
+    },
+    {
+      "word": "football",
+      "pronunciation": "/ˈfʊtbɔːl/",
+      "meaning": "bóng đá",
+      "example": "Are you sure? You will be hungrier than me after football.",
+      "exampleVietnamese": "Chắc không? Đá bóng xong em còn đói hơn chị đó."
+    },
+    {
+      "word": "class",
+      "pronunciation": "/klæs/",
+      "meaning": "lớp học",
+      "example": "I'm sure. If you don't eat, you will feel tired in class.",
+      "exampleVietnamese": "Chắc mà. Chị không ăn là vô lớp mệt lắm."
+    },
+    {
+      "word": "tastes",
+      "pronunciation": "/teɪsts/",
+      "meaning": "có vị",
+      "example": "Thank you, Sam. This sandwich tastes really good when I'm hungry.",
+      "exampleVietnamese": "Cảm ơn Sam. Lúc đói ăn cái này ngon ghê."
+    },
+    {
+      "word": "grateful",
+      "pronunciation": "/ˈɡreɪtfəl/",
+      "meaning": "biết ơn",
+      "example": "I will. I want her to know that I'm really grateful.",
+      "exampleVietnamese": "Chị sẽ nói. Chị muốn mẹ biết chị biết ơn lắm."
+    },
+    {
+      "word": "in a hurry",
+      "pronunciation": "/ɪn ə ˈhɜːri/",
+      "meaning": "vội vàng",
+      "example": "I forgot it at home because I left in a hurry.",
+      "exampleVietnamese": "Chị đi vội quá nên để quên ở nhà."
+    },
+    {
+      "word": "a lot",
+      "pronunciation": "/ə lɑːt/",
+      "meaning": "nhiều",
+      "example": "You're right. She did a lot for me, but I didn't thank her.",
+      "exampleVietnamese": "Em nói đúng. Mẹ lo cho chị nhiều mà chị chưa cảm ơn."
+    },
+    {
+      "word": "still time",
+      "pronunciation": "/stɪl taɪm/",
+      "meaning": "vẫn còn kịp",
+      "example": "There is still time. You can tell her when we get home.",
+      "exampleVietnamese": "Vẫn còn kịp. Về nhà chị nói với mẹ."
+    },
+    {
+      "word": "this time",
+      "pronunciation": "/ðɪs taɪm/",
+      "meaning": "lần này",
+      "example": "She will be happy, so don't forget this time.",
+      "exampleVietnamese": "Mẹ sẽ vui đó, lần này đừng quên nha."
+    }
+  ]
+}

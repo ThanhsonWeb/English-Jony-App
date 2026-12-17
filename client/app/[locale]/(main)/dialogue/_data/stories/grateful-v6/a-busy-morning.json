@@ -1,0 +1,1183 @@
+{
+	"metadata": {
+		"courseId": "grateful-v6",
+		"dialogueId": "a-busy-morning",
+		"title": "Một buổi sáng bận rộn",
+		"level": "a1",
+		"situation": "Lily sắp muộn học. Mẹ lo bữa sáng và chỉ chỗ cặp sách, nhưng Lily vội đi mà không cảm ơn.",
+		"scene": "/stories/grateful/a-busy-morning/bg.webp",
+		"thumbnail": "/stories/grateful/thumbnails/a-busy-morning.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Biết ơn",
+				"en": "Being Grateful"
+			},
+			"courseDescription": {
+				"vi": "Lily học cách nói lời cảm ơn với những người giúp mình.",
+				"en": "Lily learns to thank the people who help her."
+			},
+			"title": {
+				"vi": "Một buổi sáng bận rộn",
+				"en": "A Busy Morning"
+			},
+			"description": {
+				"vi": "Lily sắp muộn học. Mẹ lo bữa sáng và chỉ chỗ cặp sách, nhưng Lily vội đi mà không cảm ơn.",
+				"en": "Lily is late for school. Mom makes breakfast and finds her bag, but Lily leaves without saying thank you."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Mom",
+			"text": "Lily, it's time for school!",
+			"translation": "Lily ơi, đến giờ đi học rồi!",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Lily",
+			"text": "Oh no! I'm very late today!",
+			"translation": "Ôi không! Hôm nay con trễ quá!",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Mom",
+			"text": "Your breakfast is ready on the table.",
+			"translation": "Bữa sáng của con để sẵn trên bàn.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Lily",
+			"text": "I don't have time to eat.",
+			"translation": "Con không có giờ ăn đâu.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Lily",
+			"text": "Where is my school bag, Mom?",
+			"translation": "Mẹ ơi, cặp của con đâu?",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Mom",
+			"text": "It's next to the front door.",
+			"translation": "Nó ở cạnh cửa trước đó con.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Sam",
+			"text": "Your shoes are there, too.",
+			"translation": "Giày của chị cũng ở đó.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/sam-01.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Mom",
+			"text": "You can take some toast with you.",
+			"translation": "Con mang theo ít bánh mì nướng được đó.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Lily",
+			"text": "Great! I need to go now.",
+			"translation": "Hay quá! Con phải đi ngay đây.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Mom",
+			"text": "Have a good day at school!",
+			"translation": "Đi học vui nha con!",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Sam",
+			"text": "Mom, Lily doesn't say thank you.",
+			"translation": "Mẹ ơi, chị Lily không cảm ơn mẹ.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/sam-02.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Mom",
+			"text": "I know. We can talk to her.",
+			"translation": "Mẹ biết. Mình sẽ nói chuyện với chị.",
+			"practicePriority": "important",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "breakfast",
+			"pronunciation": "/ˈbrekfəst/",
+			"meaning": "bữa sáng",
+			"example": "Your breakfast is ready on the table.",
+			"exampleVietnamese": "Bữa sáng của con để sẵn trên bàn."
+		},
+		{
+			"word": "ready",
+			"pronunciation": "/ˈredi/",
+			"meaning": "sẵn sàng",
+			"example": "Your breakfast is ready on the table.",
+			"exampleVietnamese": "Bữa sáng của con để sẵn trên bàn."
+		},
+		{
+			"word": "school bag",
+			"pronunciation": "/skuːl bæɡ/",
+			"meaning": "cặp sách",
+			"example": "Where is my school bag, Mom?",
+			"exampleVietnamese": "Mẹ ơi, cặp của con đâu?"
+		},
+		{
+			"word": "front door",
+			"pronunciation": "/frʌnt dɔːr/",
+			"meaning": "cửa trước",
+			"example": "It's next to the front door.",
+			"exampleVietnamese": "Nó ở cạnh cửa trước đó con."
+		},
+		{
+			"word": "shoes",
+			"pronunciation": "/ʃuːz/",
+			"meaning": "giày",
+			"example": "Your shoes are there, too.",
+			"exampleVietnamese": "Giày của chị cũng ở đó."
+		},
+		{
+			"word": "toast",
+			"pronunciation": "/toʊst/",
+			"meaning": "bánh mì nướng",
+			"example": "You can take some toast with you.",
+			"exampleVietnamese": "Con mang theo ít bánh mì nướng được đó."
+		},
+		{
+			"word": "thank you",
+			"pronunciation": "/θæŋk juː/",
+			"meaning": "cảm ơn",
+			"example": "Mom, Lily doesn't say thank you.",
+			"exampleVietnamese": "Mẹ ơi, chị Lily không cảm ơn mẹ."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“time” = giờ.",
+						"“school” = trường học."
+					],
+					"en": [
+						"“time” is the hour.",
+						"“school” is where you learn."
+					]
+				}
+			},
+			"parts": [
+				"Lily, it's ",
+				" for ",
+				"!"
+			],
+			"answers": [
+				"time",
+				"school"
+			],
+			"blankFeedback": [
+				"“time” = giờ.",
+				"“school” = trường học."
+			],
+			"speaker": "Mom",
+			"transcript": "Lily, it's time for school!",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Oh no!` đứng đầu, rồi `I'm very late` và `today`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Oh no!` đứng đầu, rồi `I'm very late` và `today`.",
+					"en": "`Oh no!` comes first, then `I'm very late` and `today`."
+				}
+			},
+			"words": [
+				"I'm",
+				"Oh",
+				"late",
+				"no!",
+				"today!",
+				"very"
+			],
+			"answer": "Oh no! I'm very late today!",
+			"speaker": "Lily",
+			"transcript": "Oh no! I'm very late today!",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“breakfast” = bữa sáng.",
+						"“table” = cái bàn."
+					],
+					"en": [
+						"“breakfast” is the morning meal.",
+						"“table” holds food."
+					]
+				}
+			},
+			"parts": [
+				"Your ",
+				" is ready on the ",
+				"."
+			],
+			"answers": [
+				"breakfast",
+				"table"
+			],
+			"blankFeedback": [
+				"“breakfast” = bữa sáng.",
+				"“table” = cái bàn."
+			],
+			"speaker": "Mom",
+			"transcript": "Your breakfast is ready on the table.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mẹ nói câu này để làm gì?",
+			"options": [
+				"Để nhờ Lily nấu ăn",
+				"Để gọi Lily ăn sáng",
+				"Để bảo Lily đi ngủ",
+				"Để hỏi về trường"
+			],
+			"answer": "Để gọi Lily ăn sáng",
+			"optionFeedback": [
+				"Mẹ đã làm xong rồi.",
+				"Đúng. Bữa sáng đã sẵn.",
+				"Đây là buổi sáng.",
+				"Mẹ nói về bữa sáng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ nói câu này để làm gì?",
+					"en": "Why does Mom say this?"
+				},
+				"options": [
+					{
+						"vi": "Để nhờ Lily nấu ăn",
+						"en": "To ask Lily to cook"
+					},
+					{
+						"vi": "Để gọi Lily ăn sáng",
+						"en": "To tell Lily to eat breakfast"
+					},
+					{
+						"vi": "Để bảo Lily đi ngủ",
+						"en": "To send Lily to bed"
+					},
+					{
+						"vi": "Để hỏi về trường",
+						"en": "To ask about school"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ đã làm xong rồi.",
+						"en": "Mom already made it."
+					},
+					{
+						"vi": "Đúng. Bữa sáng đã sẵn.",
+						"en": "Correct. Breakfast is ready."
+					},
+					{
+						"vi": "Đây là buổi sáng.",
+						"en": "It is morning."
+					},
+					{
+						"vi": "Mẹ nói về bữa sáng.",
+						"en": "She talks about breakfast."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Your breakfast is ready on the table.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“have” = có.",
+						"“eat” = ăn."
+					],
+					"en": [
+						"“have” means own or get.",
+						"“eat” is for food."
+					]
+				}
+			},
+			"parts": [
+				"I don't ",
+				" time to ",
+				"."
+			],
+			"answers": [
+				"have",
+				"eat"
+			],
+			"blankFeedback": [
+				"“have” = có.",
+				"“eat” = ăn."
+			],
+			"speaker": "Lily",
+			"transcript": "I don't have time to eat.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "don't",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `I ___ have time to eat.`",
+			"options": [
+				"`doesn't`",
+				"`isn't`",
+				"`don't`",
+				"`no`"
+			],
+			"answer": "`don't`",
+			"optionFeedback": [
+				"`doesn't` dùng cho he, she, it.",
+				"`isn't have` là sai.",
+				"Đúng. Với `I` phủ định dùng `don't`.",
+				"`I no have` là sai."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `I ___ have time to eat.`",
+					"en": "Choose the correct word: `I ___ have time to eat.`"
+				},
+				"options": [
+					{
+						"vi": "`doesn't`",
+						"en": "`doesn't`"
+					},
+					{
+						"vi": "`isn't`",
+						"en": "`isn't`"
+					},
+					{
+						"vi": "`don't`",
+						"en": "`don't`"
+					},
+					{
+						"vi": "`no`",
+						"en": "`no`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`doesn't` dùng cho he, she, it.",
+						"en": "`doesn't` is for he, she, it."
+					},
+					{
+						"vi": "`isn't have` là sai.",
+						"en": "`isn't have` is wrong."
+					},
+					{
+						"vi": "Đúng. Với `I` phủ định dùng `don't`.",
+						"en": "Correct. Use `don't` with `I`."
+					},
+					{
+						"vi": "`I no have` là sai.",
+						"en": "`I no have` is wrong."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "I don't have time to eat.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Where” = ở đâu.",
+						"“bag” = cặp, túi."
+					],
+					"en": [
+						"“Where” asks about a place.",
+						"“bag” carries things."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" is my school ",
+				", Mom?"
+			],
+			"answers": [
+				"Where",
+				"bag"
+			],
+			"blankFeedback": [
+				"“Where” = ở đâu.",
+				"“bag” = cặp, túi."
+			],
+			"speaker": "Lily",
+			"transcript": "Where is my school bag, Mom?",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`It's next to` đứng trước, rồi `the front door`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`It's next to` đứng trước, rồi `the front door`.",
+					"en": "`It's next to` comes first, then `the front door`."
+				}
+			},
+			"words": [
+				"to",
+				"front",
+				"It's",
+				"door.",
+				"next",
+				"the"
+			],
+			"answer": "It's next to the front door.",
+			"speaker": "Mom",
+			"transcript": "It's next to the front door.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cặp của Lily ở đâu?",
+			"options": [
+				"Cạnh cửa trước",
+				"Trên bàn",
+				"Trong phòng ngủ",
+				"Dưới ghế"
+			],
+			"answer": "Cạnh cửa trước",
+			"optionFeedback": [
+				"Đúng. `next to the front door`.",
+				"Trên bàn là bữa sáng.",
+				"Không ai nhắc phòng ngủ.",
+				"Mẹ nói cạnh cửa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cặp của Lily ở đâu?",
+					"en": "Where is Lily's bag?"
+				},
+				"options": [
+					{
+						"vi": "Cạnh cửa trước",
+						"en": "Next to the front door"
+					},
+					{
+						"vi": "Trên bàn",
+						"en": "On the table"
+					},
+					{
+						"vi": "Trong phòng ngủ",
+						"en": "In the bedroom"
+					},
+					{
+						"vi": "Dưới ghế",
+						"en": "Under a chair"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `next to the front door`.",
+						"en": "Correct. By the front door."
+					},
+					{
+						"vi": "Trên bàn là bữa sáng.",
+						"en": "Breakfast is on the table."
+					},
+					{
+						"vi": "Không ai nhắc phòng ngủ.",
+						"en": "Nobody mentions a bedroom."
+					},
+					{
+						"vi": "Mẹ nói cạnh cửa.",
+						"en": "Mom says by the door."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "It's next to the front door.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“shoes” = giày.",
+						"“there” = ở đó."
+					],
+					"en": [
+						"“shoes” go on your feet.",
+						"“there” means that place."
+					]
+				}
+			},
+			"parts": [
+				"Your ",
+				" are ",
+				", too."
+			],
+			"answers": [
+				"shoes",
+				"there"
+			],
+			"blankFeedback": [
+				"“shoes” = giày.",
+				"“there” = ở đó."
+			],
+			"speaker": "Sam",
+			"transcript": "Your shoes are there, too.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/sam-01.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`You can take` đứng trước, `with you` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`You can take` đứng trước, `with you` đứng cuối.",
+					"en": "`You can take` comes first, and `with you` is last."
+				}
+			},
+			"words": [
+				"take",
+				"toast",
+				"You",
+				"you.",
+				"some",
+				"can",
+				"with"
+			],
+			"answer": "You can take some toast with you.",
+			"speaker": "Mom",
+			"transcript": "You can take some toast with you.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lily có thể mang theo gì?",
+			"options": [
+				"Trứng",
+				"Sữa",
+				"Trái cây",
+				"Bánh mì nướng"
+			],
+			"answer": "Bánh mì nướng",
+			"optionFeedback": [
+				"Mẹ nói `toast`.",
+				"Không ai nhắc sữa.",
+				"Mẹ nói `toast`.",
+				"Đúng. `some toast`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily có thể mang theo gì?",
+					"en": "What can Lily take?"
+				},
+				"options": [
+					{
+						"vi": "Trứng",
+						"en": "Eggs"
+					},
+					{
+						"vi": "Sữa",
+						"en": "Milk"
+					},
+					{
+						"vi": "Trái cây",
+						"en": "Fruit"
+					},
+					{
+						"vi": "Bánh mì nướng",
+						"en": "Some toast"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ nói `toast`.",
+						"en": "Mom says `toast`."
+					},
+					{
+						"vi": "Không ai nhắc sữa.",
+						"en": "Nobody mentions milk."
+					},
+					{
+						"vi": "Mẹ nói `toast`.",
+						"en": "Mom says `toast`."
+					},
+					{
+						"vi": "Đúng. `some toast`.",
+						"en": "Correct. Toast."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "You can take some toast with you.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“need” = cần, phải.",
+						"“now” = ngay bây giờ."
+					],
+					"en": [
+						"“need” means must.",
+						"“now” means at this moment."
+					]
+				}
+			},
+			"parts": [
+				"Great! I ",
+				" to go ",
+				"."
+			],
+			"answers": [
+				"need",
+				"now"
+			],
+			"blankFeedback": [
+				"“need” = cần, phải.",
+				"“now” = ngay bây giờ."
+			],
+			"speaker": "Lily",
+			"transcript": "Great! I need to go now.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/lily-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“good” = tốt, vui.",
+						"“school” = trường học."
+					],
+					"en": [
+						"“good” means nice.",
+						"“school” is where you learn."
+					]
+				}
+			},
+			"parts": [
+				"Have a ",
+				" day at ",
+				"!"
+			],
+			"answers": [
+				"good",
+				"school"
+			],
+			"blankFeedback": [
+				"“good” = tốt, vui.",
+				"“school” = trường học."
+			],
+			"speaker": "Mom",
+			"transcript": "Have a good day at school!",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Mom,` đứng đầu, rồi `Lily doesn't say thank you.`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Mom,` đứng đầu, rồi `Lily doesn't say thank you.`",
+					"en": "`Mom,` comes first, then `Lily doesn't say thank you.`"
+				}
+			},
+			"words": [
+				"doesn't",
+				"thank",
+				"Mom,",
+				"you.",
+				"Lily",
+				"say"
+			],
+			"answer": "Mom, Lily doesn't say thank you.",
+			"speaker": "Sam",
+			"transcript": "Mom, Lily doesn't say thank you.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/sam-02.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "talk",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sam nói `Mom, Lily doesn't say thank you.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Your shoes are there.",
+				"I know. We can talk to her.",
+				"It's time for school!",
+				"I need to go now."
+			],
+			"answer": "I know. We can talk to her.",
+			"optionFeedback": [
+				"Câu này nói về giày.",
+				"Đúng. Mẹ định nói chuyện với Lily.",
+				"Đây là câu mở đầu.",
+				"Đây là lời Lily."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sam nói `Mom, Lily doesn't say thank you.` Câu đáp nào tự nhiên nhất?",
+					"en": "Sam says `Mom, Lily doesn't say thank you.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Your shoes are there.",
+						"en": "Your shoes are there."
+					},
+					{
+						"vi": "I know. We can talk to her.",
+						"en": "I know. We can talk to her."
+					},
+					{
+						"vi": "It's time for school!",
+						"en": "It's time for school!"
+					},
+					{
+						"vi": "I need to go now.",
+						"en": "I need to go now."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về giày.",
+						"en": "This is about shoes."
+					},
+					{
+						"vi": "Đúng. Mẹ định nói chuyện với Lily.",
+						"en": "Correct. Mom will talk to her."
+					},
+					{
+						"vi": "Đây là câu mở đầu.",
+						"en": "This is the opening line."
+					},
+					{
+						"vi": "Đây là lời Lily.",
+						"en": "That is Lily's line."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "I know. We can talk to her.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-v6/a-busy-morning/audio/mom-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Mom",
+					"parts": [
+						"Lily, it's ",
+						{
+							"id": "1",
+							"blank": "time"
+						},
+						" for school!"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Lily",
+					"parts": [
+						"Oh no! I'm very late today!"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Mom",
+					"parts": [
+						"Your breakfast is ",
+						{
+							"id": "2",
+							"blank": "ready"
+						},
+						" on the table."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Lily",
+					"parts": [
+						"I don't have time to eat."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Lily",
+					"parts": [
+						"Where is my school ",
+						{
+							"id": "3",
+							"blank": "bag"
+						},
+						", Mom?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Mom",
+					"parts": [
+						"It's next to the front door."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Sam",
+					"parts": [
+						"Your ",
+						{
+							"id": "4",
+							"blank": "shoes"
+						},
+						" are there, too."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Mom",
+					"parts": [
+						"You can take some ",
+						{
+							"id": "5",
+							"blank": "toast"
+						},
+						" with you."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Lily",
+					"parts": [
+						"Great! I need to ",
+						{
+							"id": "6",
+							"blank": "go"
+						},
+						" now."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Mom",
+					"parts": [
+						"Have a good day at school!"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Sam",
+					"parts": [
+						"Mom, Lily doesn't say thank you."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Mom",
+					"parts": [
+						"I know. We can talk to her."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Phủ định với don't",
+			"explanation": "Với `I`, `you`, `we` ta dùng __don't__ + động từ để nói không. Với he, she thì dùng doesn't.",
+			"example": "I don't have time to eat.",
+			"category": "grammar",
+			"extraExample": "I don't like milk.",
+			"localized": {
+				"title": {
+					"vi": "Phủ định với don't",
+					"en": "Negatives with don't"
+				},
+				"explanation": {
+					"vi": "Với `I`, `you`, `we` ta dùng __don't__ + động từ để nói không. Với he, she thì dùng doesn't.",
+					"en": "With `I`, `you`, `we` use __don't__ plus a verb. With he or she use doesn't."
+				},
+				"extraExample": {
+					"vi": "Mình không thích sữa.",
+					"en": "I don't like milk."
+				}
+			}
+		},
+		{
+			"title": "Cho phép với can",
+			"explanation": "`You can` + động từ dùng để nói ai đó được phép làm gì. Sau __can__ là động từ gốc.",
+			"example": "You can take some toast with you.",
+			"category": "grammar",
+			"extraExample": "You can sit here.",
+			"localized": {
+				"title": {
+					"vi": "Cho phép với can",
+					"en": "Permission with can"
+				},
+				"explanation": {
+					"vi": "`You can` + động từ dùng để nói ai đó được phép làm gì. Sau __can__ là động từ gốc.",
+					"en": "`You can` plus a verb says someone may do it. A base verb follows __can__."
+				},
+				"extraExample": {
+					"vi": "Con ngồi đây được.",
+					"en": "You can sit here."
+				}
+			}
+		}
+	]
+}
