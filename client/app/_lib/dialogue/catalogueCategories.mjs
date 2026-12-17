@@ -2,7 +2,7 @@
 const legacyDialogueCategories = {
 	office: ["office-introduction"],
 	travel: ["at-a-hotel", "asking-for-directions", "weekend-camping"],
-	food: ["coffee-shop", "grocery-store", "restaurant"],
+	food: ["coffee-shop", "grocery-store", "restaurant", "coffee-shop-v6", "coffee-shop-a2-v4", "grocery-store-v6", "grocery-store-a2-v4", "restaurant-v6", "restaurant-a2-v4"],
 };
 
 export function getCourseCategory(course) {
