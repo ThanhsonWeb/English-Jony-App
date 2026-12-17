@@ -18,6 +18,8 @@ import everydayPlansCourse from "./courses/everyday-plans";
 import greetingsAndIntroductionsCourse from "./courses/greetings-and-introductions";
 import greetingsAndIntroductionsA2Course from "./courses/greetings-and-introductions-a2";
 import coffeeShopA2Course from "./courses/coffee-shop-a2";
+import greetingsV6Course from "./courses/greetings-and-introductions-v6";
+import greetingsA2V4Course from "./courses/greetings-and-introductions-a2-v4";
 import coffeeShopV6Course from "./courses/coffee-shop-v6";
 import coffeeShopA2V4Course from "./courses/coffee-shop-a2-v4";
 import groceryStoreV6Course from "./courses/grocery-store-v6";
@@ -39,15 +41,17 @@ export const lessonData = {
    [aLittleLieCourse.id]: withDialogueLocalization(aLittleLieCourse),
    [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
    [everydayPlansCourse.id]: withDialogueLocalization(everydayPlansCourse),
-   [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
-   [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
+   [greetingsV6Course.id]: withDialogueLocalization(greetingsV6Course),
+   [greetingsA2V4Course.id]: withDialogueLocalization(greetingsA2V4Course),
    [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
    [groceryStoreA2V4Course.id]: withDialogueLocalization(groceryStoreA2V4Course),
-   // Replaced by the v6/v4 grocery and coffee courses above. Kept so old links and saved progress still open.
+   // Replaced by the v6/v4 courses above. Kept so old links and saved progress still open.
    [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
    [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
    [groceryStoreCourse.id]: withDialogueLocalization(groceryStoreCourse),
+   [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
+   [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
 };
 
 // Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
-export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id];
+export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id];

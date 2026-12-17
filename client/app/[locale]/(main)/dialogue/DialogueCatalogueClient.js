@@ -30,6 +30,7 @@ import heroStyles from "./dialogue-hero.module.css";
 const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
+	"greetings-and-introductions-v6": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
 	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"grocery-store-v6": "/dialogue/grocery-store/thumbnails/grocery-store.webp",
 	"greetings-and-introductions": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
@@ -51,12 +52,13 @@ const courseImages = {
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 };
 // Shown first to new learners under "Start here"; falls back to the easiest A1 course if it is missing.
-const STARTER_COURSE_ID = "greetings-and-introductions";
+const STARTER_COURSE_ID = "greetings-and-introductions-v6";
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",
 	// Pairs built on the A1 v6 / A2 v4 rules.
 	"coffee-shop-v6": "coffee-shop-a2-v4",
+	"greetings-and-introductions-v6": "greetings-and-introductions-a2-v4",
 	"grocery-store-v6": "grocery-store-a2-v4",
 };
 
