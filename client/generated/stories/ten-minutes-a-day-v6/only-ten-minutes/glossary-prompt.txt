@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — story: ten-minutes-a-day-v6/only-ten-minutes
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=ten-minutes-a-day-v6, dialogueId=only-ten-minutes, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- ten-minutes-a-day-v6 only-ten-minutes
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "ten-minutes-a-day-v6",
+    "dialogueId": "only-ten-minutes",
+    "title": "Chỉ mười phút",
+    "level": "a1",
+    "situation": "Buổi tối, Ryan thấy chán và muốn bỏ cuốn sách. Leo rủ bạn đọc chung đúng mười phút.",
+    "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+    "thumbnail": "/stories/ten-minutes-a-day/thumbnails/only-ten-minutes.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Mười phút mỗi ngày (thử v6)",
+        "en": "Ten Minutes a Day (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: thói quen đọc sách mỗi ngày.",
+        "en": "A1 v6 rules test: a daily reading habit."
+      },
+      "title": {
+        "vi": "Chỉ mười phút",
+        "en": "Only Ten Minutes"
+      },
+      "description": {
+        "vi": "Buổi tối, Ryan thấy chán và muốn bỏ cuốn sách. Leo rủ bạn đọc chung đúng mười phút.",
+        "en": "In the evening, Ryan wants to give up, so Leo invites him to read for just ten minutes."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ryan",
+      "text": "This book is really hard for me.",
+      "translation": "Cuốn sách này khó với tớ quá.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Leo",
+      "text": "You look tired. Are you okay?",
+      "translation": "Trông cậu mệt đó. Ổn không?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ryan",
+      "text": "I'm bored. I want to stop now.",
+      "translation": "Tớ chán quá. Tớ muốn nghỉ luôn.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Leo",
+      "text": "You don't need to read a lot.",
+      "translation": "Cậu không cần đọc nhiều đâu.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Leo",
+      "text": "Just read with me for ten minutes.",
+      "translation": "Đọc với tớ mười phút thôi.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ryan",
+      "text": "What do you do when you're bored?",
+      "translation": "Lúc chán thì cậu làm gì?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Leo",
+      "text": "I read one more page. Then I stop.",
+      "translation": "Tớ đọc thêm một trang rồi nghỉ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ryan",
+      "text": "That sounds easy. Can we try it?",
+      "translation": "Nghe dễ đó. Mình thử được không?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Leo",
+      "text": "Sure. Let's set a timer for ten minutes.",
+      "translation": "Được. Mình hẹn giờ mười phút đi.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ryan",
+      "text": "Okay. I'm going to read page one.",
+      "translation": "Ừ. Tớ đọc trang một đây.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Leo",
+      "text": "Great. You can ask me about new words.",
+      "translation": "Tốt. Từ nào mới cứ hỏi tớ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ryan",
+      "text": "Thanks, Leo. Reading with you is fun.",
+      "translation": "Cảm ơn Leo. Đọc chung với cậu vui ghê.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "hard",
+      "pronunciation": "/hɑːrd/",
+      "meaning": "khó",
+      "example": "This book is really hard for me.",
+      "exampleVietnamese": "Cuốn sách này khó với tớ quá."
+    },
+    {
+      "word": "tired",
+      "pronunciation": "/ˈtaɪərd/",
+      "meaning": "mệt",
+      "example": "You look tired. Are you okay?",
+      "exampleVietnamese": "Trông cậu mệt đó. Ổn không?"
+    },
+    {
+      "word": "a lot",
+      "pronunciation": "/ə lɑːt/",
+      "meaning": "nhiều",
+      "example": "You don't need to read a lot.",
+      "exampleVietnamese": "Cậu không cần đọc nhiều đâu."
+    },
+    {
+      "word": "one more",
+      "pronunciation": "/wʌn mɔːr/",
+      "meaning": "thêm một",
+      "example": "I read one more page. Then I stop.",
+      "exampleVietnamese": "Tớ đọc thêm một trang rồi nghỉ."
+    },
+    {
+      "word": "page",
+      "pronunciation": "/peɪdʒ/",
+      "meaning": "trang",
+      "example": "I read one more page. Then I stop.",
+      "exampleVietnamese": "Tớ đọc thêm một trang rồi nghỉ."
+    },
+    {
+      "word": "timer",
+      "pronunciation": "/ˈtaɪmər/",
+      "meaning": "đồng hồ hẹn giờ",
+      "example": "Sure. Let's set a timer for ten minutes.",
+      "exampleVietnamese": "Được. Mình hẹn giờ mười phút đi."
+    },
+    {
+      "word": "new words",
+      "pronunciation": "/nuː wɜːrdz/",
+      "meaning": "từ mới",
+      "example": "Great. You can ask me about new words.",
+      "exampleVietnamese": "Tốt. Từ nào mới cứ hỏi tớ."
+    }
+  ]
+}

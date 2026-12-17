@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: ten-minutes-a-day-a2-v4/the-real-treasure
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=ten-minutes-a-day-a2-v4, dialogueId=the-real-treasure, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- ten-minutes-a-day-a2-v4 the-real-treasure
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "ten-minutes-a-day-a2-v4",
+    "dialogueId": "the-real-treasure",
+    "title": "Kho báu thật sự",
+    "level": "a2",
+    "situation": "Sau buổi thuyết trình, ba thầy trò nói chuyện trong thư viện về điều quý giá nhất.",
+    "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+    "thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-real-treasure.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Mười phút mỗi ngày (thử v4)",
+        "en": "Ten Minutes a Day (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: thói quen đọc sách mỗi ngày.",
+        "en": "A2 v4 rules test: a daily reading habit."
+      },
+      "title": {
+        "vi": "Kho báu thật sự",
+        "en": "The Real Treasure"
+      },
+      "description": {
+        "vi": "Sau buổi thuyết trình, ba thầy trò nói chuyện trong thư viện về điều quý giá nhất.",
+        "en": "After the presentation, they talk in the library about what was truly valuable."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Mr. Daniel",
+      "text": "Your presentation was great. What did you learn from this experience?",
+      "translation": "Bài nói hay lắm. Các em rút ra được gì?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ryan",
+      "text": "At first, I thought the old book was magic or very special.",
+      "translation": "Lúc đầu em tưởng cuốn sách có phép hay gì đó.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Leo",
+      "text": "I thought so too, because it looked like a treasure from a castle.",
+      "translation": "Em cũng vậy, vì nó giống báu vật trong lâu đài.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/leo-01.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ryan",
+      "text": "But the book didn't change me until I opened it every day.",
+      "translation": "Nhưng phải mở nó mỗi ngày thì em mới thay đổi.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Mr. Daniel",
+      "text": "Then what do you think the real treasure was?",
+      "translation": "Vậy em nghĩ kho báu thật sự là gì?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ryan",
+      "text": "It was the habit of reading for ten minutes, even on busy days.",
+      "translation": "Là thói quen đọc mười phút, kể cả ngày bận.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Leo",
+      "text": "The habit was more important than the number of pages we read.",
+      "translation": "Thói quen quan trọng hơn số trang bọn em đọc.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/leo-02.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Mr. Daniel",
+      "text": "Why do you think such a small habit worked so well?",
+      "translation": "Sao thói quen nhỏ vậy mà hiệu quả thế nhỉ?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ryan",
+      "text": "I could finish it easily, so I didn't feel afraid to start.",
+      "translation": "Vì dễ làm xong nên em không ngại bắt đầu.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-04.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ryan",
+      "text": "Now I'm going to use the same idea when I study math.",
+      "translation": "Giờ em sẽ dùng cách này khi học toán.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Mr. Daniel",
+      "text": "That's smart. Will you still read after you return the book?",
+      "translation": "Hay đó. Trả sách rồi các em còn đọc không?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-04.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Leo",
+      "text": "We will, because we have already chosen another one from the library.",
+      "translation": "Còn ạ, bọn em chọn sẵn cuốn khác ở thư viện rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/leo-03.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Mr. Daniel",
+      "text": "Excellent. Keep going, and you will be surprised by your progress.",
+      "translation": "Tuyệt. Cứ tiếp tục, các em sẽ bất ngờ với tiến bộ của mình.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-05.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Ryan",
+      "text": "Thanks, Mr. Daniel. Ten minutes a day really changed a lot.",
+      "translation": "Cảm ơn thầy. Mười phút mỗi ngày thay đổi nhiều thật.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "experience",
+      "pronunciation": "/ɪkˈspɪriəns/",
+      "meaning": "trải nghiệm",
+      "example": "Your presentation was great. What did you learn from this experience?",
+      "exampleVietnamese": "Bài nói hay lắm. Các em rút ra được gì?"
+    },
+    {
+      "word": "magic",
+      "pronunciation": "/ˈmædʒɪk/",
+      "meaning": "phép màu",
+      "example": "At first, I thought the old book was magic or very special.",
+      "exampleVietnamese": "Lúc đầu em tưởng cuốn sách có phép hay gì đó."
+    },
+    {
+      "word": "castle",
+      "pronunciation": "/ˈkæsəl/",
+      "meaning": "lâu đài",
+      "example": "I thought so too, because it looked like a treasure from a castle.",
+      "exampleVietnamese": "Em cũng vậy, vì nó giống báu vật trong lâu đài."
+    },
+    {
+      "word": "return",
+      "pronunciation": "/rɪˈtɜːrn/",
+      "meaning": "trả lại",
+      "example": "That's smart. Will you still read after you return the book?",
+      "exampleVietnamese": "Hay đó. Trả sách rồi các em còn đọc không?"
+    },
+    {
+      "word": "library",
+      "pronunciation": "/ˈlaɪbreri/",
+      "meaning": "thư viện",
+      "example": "We will, because we have already chosen another one from the library.",
+      "exampleVietnamese": "Còn ạ, bọn em chọn sẵn cuốn khác ở thư viện rồi."
+    },
+    {
+      "word": "progress",
+      "pronunciation": "/ˈprɑːɡres/",
+      "meaning": "sự tiến bộ",
+      "example": "Excellent. Keep going, and you will be surprised by your progress.",
+      "exampleVietnamese": "Tuyệt. Cứ tiếp tục, các em sẽ bất ngờ với tiến bộ của mình."
+    },
+    {
+      "word": "at first",
+      "pronunciation": "/æt fɜːrst/",
+      "meaning": "lúc đầu",
+      "example": "At first, I thought the old book was magic or very special.",
+      "exampleVietnamese": "Lúc đầu em tưởng cuốn sách có phép hay gì đó."
+    },
+    {
+      "word": "even on",
+      "pronunciation": "/ˈiːvən ɑːn/",
+      "meaning": "kể cả vào",
+      "example": "It was the habit of reading for ten minutes, even on busy days.",
+      "exampleVietnamese": "Là thói quen đọc mười phút, kể cả ngày bận."
+    },
+    {
+      "word": "number of",
+      "pronunciation": "/ˈnʌmbər əv/",
+      "meaning": "số lượng",
+      "example": "The habit was more important than the number of pages we read.",
+      "exampleVietnamese": "Thói quen quan trọng hơn số trang bọn em đọc."
+    },
+    {
+      "word": "keep going",
+      "pronunciation": "/kiːp ˈɡoʊɪŋ/",
+      "meaning": "tiếp tục",
+      "example": "Excellent. Keep going, and you will be surprised by your progress.",
+      "exampleVietnamese": "Tuyệt. Cứ tiếp tục, các em sẽ bất ngờ với tiến bộ của mình."
+    }
+  ]
+}

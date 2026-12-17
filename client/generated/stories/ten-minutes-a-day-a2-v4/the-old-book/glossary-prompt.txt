@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: ten-minutes-a-day-a2-v4/the-old-book
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=ten-minutes-a-day-a2-v4, dialogueId=the-old-book, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- ten-minutes-a-day-a2-v4 the-old-book
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "ten-minutes-a-day-a2-v4",
+    "dialogueId": "the-old-book",
+    "title": "Cuốn sách cũ",
+    "level": "a2",
+    "situation": "Thầy Daniel giao cho Leo và Ryan một cuốn sách cũ. Ryan nghi ngờ, còn Leo muốn cùng thử.",
+    "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+    "thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-old-book.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Mười phút mỗi ngày (thử v4)",
+        "en": "Ten Minutes a Day (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: thói quen đọc sách mỗi ngày.",
+        "en": "A2 v4 rules test: a daily reading habit."
+      },
+      "title": {
+        "vi": "Cuốn sách cũ",
+        "en": "The Old Book"
+      },
+      "description": {
+        "vi": "Thầy Daniel giao cho Leo và Ryan một cuốn sách cũ. Ryan nghi ngờ, còn Leo muốn cùng thử.",
+        "en": "Mr. Daniel gives the boys an old book. Ryan has doubts, but Leo wants to try it together."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Mr. Daniel",
+      "text": "Before you go home, I want to give you this old book.",
+      "translation": "Trước khi về, thầy muốn đưa các em cuốn sách cũ này.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ryan",
+      "text": "Is it an English book? It looks older than my grandfather.",
+      "translation": "Sách tiếng Anh ạ? Trông còn già hơn ông em.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Leo",
+      "text": "It's heavy too. What should we do with it, Mr. Daniel?",
+      "translation": "Nặng nữa. Bọn em làm gì với nó ạ thầy?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-01.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Mr. Daniel",
+      "text": "Read it for ten minutes every day, and write down new words.",
+      "translation": "Mỗi ngày đọc mười phút và ghi lại từ mới.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ryan",
+      "text": "Only ten minutes? I thought you wanted us to read for hours.",
+      "translation": "Mười phút thôi ạ? Em tưởng thầy bắt đọc cả tiếng.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Mr. Daniel",
+      "text": "If you read a little every day, you will learn more.",
+      "translation": "Mỗi ngày đọc một ít thì các em sẽ học được nhiều hơn.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Mr. Daniel",
+      "text": "A short habit is easier to keep than a long one.",
+      "translation": "Thói quen ngắn dễ giữ hơn thói quen dài.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Leo",
+      "text": "I can do it after dinner, when my house is quiet.",
+      "translation": "Ăn tối xong nhà yên, em đọc được.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-02.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ryan",
+      "text": "I usually get bored when I read, so I'm not sure.",
+      "translation": "Em đọc là hay chán, nên em không chắc.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-03.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Mr. Daniel",
+      "text": "You should not worry about reading fast or finishing quickly.",
+      "translation": "Em đừng lo chuyện đọc nhanh hay đọc xong sớm.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ryan",
+      "text": "What if I forget, or I'm too tired one night?",
+      "translation": "Lỡ em quên, hay tối đó mệt quá thì sao ạ?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-04.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Mr. Daniel",
+      "text": "Then start again the next day, because the important thing is to continue.",
+      "translation": "Thì hôm sau đọc tiếp, quan trọng là đừng bỏ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Leo",
+      "text": "Let's try it together, Ryan. We can talk about the story tomorrow.",
+      "translation": "Mình thử chung đi Ryan. Mai mình kể truyện cho nhau.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-03.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Ryan",
+      "text": "Okay, but you have to remind me when it's time to read.",
+      "translation": "Ừ, nhưng tới giờ đọc cậu phải nhắc tớ đó.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "grandfather",
+      "pronunciation": "/ˈɡrænfɑːðər/",
+      "meaning": "ông",
+      "example": "Is it an English book? It looks older than my grandfather.",
+      "exampleVietnamese": "Sách tiếng Anh ạ? Trông còn già hơn ông em."
+    },
+    {
+      "word": "heavy",
+      "pronunciation": "/ˈhevi/",
+      "meaning": "nặng",
+      "example": "It's heavy too. What should we do with it, Mr. Daniel?",
+      "exampleVietnamese": "Nặng nữa. Bọn em làm gì với nó ạ thầy?"
+    },
+    {
+      "word": "quiet",
+      "pronunciation": "/ˈkwaɪət/",
+      "meaning": "yên tĩnh",
+      "example": "I can do it after dinner, when my house is quiet.",
+      "exampleVietnamese": "Ăn tối xong nhà yên, em đọc được."
+    },
+    {
+      "word": "quickly",
+      "pronunciation": "/ˈkwɪkli/",
+      "meaning": "một cách nhanh",
+      "example": "You should not worry about reading fast or finishing quickly.",
+      "exampleVietnamese": "Em đừng lo chuyện đọc nhanh hay đọc xong sớm."
+    },
+    {
+      "word": "continue",
+      "pronunciation": "/kənˈtɪnjuː/",
+      "meaning": "tiếp tục",
+      "example": "Then start again the next day, because the important thing is to continue.",
+      "exampleVietnamese": "Thì hôm sau đọc tiếp, quan trọng là đừng bỏ."
+    },
+    {
+      "word": "remind",
+      "pronunciation": "/rɪˈmaɪnd/",
+      "meaning": "nhắc",
+      "example": "Okay, but you have to remind me when it's time to read.",
+      "exampleVietnamese": "Ừ, nhưng tới giờ đọc cậu phải nhắc tớ đó."
+    },
+    {
+      "word": "write down",
+      "pronunciation": "/raɪt daʊn/",
+      "meaning": "ghi lại",
+      "example": "Read it for ten minutes every day, and write down new words.",
+      "exampleVietnamese": "Mỗi ngày đọc mười phút và ghi lại từ mới."
+    },
+    {
+      "word": "for hours",
+      "pronunciation": "/fər ˈaʊərz/",
+      "meaning": "hàng tiếng đồng hồ",
+      "example": "Only ten minutes? I thought you wanted us to read for hours.",
+      "exampleVietnamese": "Mười phút thôi ạ? Em tưởng thầy bắt đọc cả tiếng."
+    },
+    {
+      "word": "what if",
+      "pronunciation": "/wʌt ɪf/",
+      "meaning": "lỡ như",
+      "example": "What if I forget, or I'm too tired one night?",
+      "exampleVietnamese": "Lỡ em quên, hay tối đó mệt quá thì sao ạ?"
+    },
+    {
+      "word": "have to",
+      "pronunciation": "/hæv tuː/",
+      "meaning": "phải",
+      "example": "Okay, but you have to remind me when it's time to read.",
+      "exampleVietnamese": "Ừ, nhưng tới giờ đọc cậu phải nhắc tớ đó."
+    }
+  ]
+}

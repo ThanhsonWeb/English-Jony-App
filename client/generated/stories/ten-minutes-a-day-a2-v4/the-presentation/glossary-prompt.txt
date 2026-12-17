@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: ten-minutes-a-day-a2-v4/the-presentation
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=ten-minutes-a-day-a2-v4, dialogueId=the-presentation, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- ten-minutes-a-day-a2-v4 the-presentation
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "ten-minutes-a-day-a2-v4",
+    "dialogueId": "the-presentation",
+    "title": "Buổi thuyết trình",
+    "level": "a2",
+    "situation": "Vài tháng sau, Leo và Ryan kể trước lớp hành trình tập đọc sách của mình.",
+    "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+    "thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-presentation.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Mười phút mỗi ngày (thử v4)",
+        "en": "Ten Minutes a Day (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: thói quen đọc sách mỗi ngày.",
+        "en": "A2 v4 rules test: a daily reading habit."
+      },
+      "title": {
+        "vi": "Buổi thuyết trình",
+        "en": "The Presentation"
+      },
+      "description": {
+        "vi": "Vài tháng sau, Leo và Ryan kể trước lớp hành trình tập đọc sách của mình.",
+        "en": "A few months later, Leo and Ryan tell the class how their reading habit grew."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Mr. Daniel",
+      "text": "Today, Leo and Ryan are going to tell us about their new habit.",
+      "translation": "Hôm nay Leo và Ryan sẽ kể về thói quen mới.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Leo",
+      "text": "Good morning. We want to talk about reading for ten minutes a day.",
+      "translation": "Chào cả lớp. Bọn mình nói về việc đọc mười phút mỗi ngày.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ryan",
+      "text": "A few months ago, I didn't like books because they made me sleepy.",
+      "translation": "Vài tháng trước, mình ghét sách vì đọc là buồn ngủ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-01.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Leo",
+      "text": "Our teacher gave us an old book and asked us to try.",
+      "translation": "Thầy đưa bọn mình một cuốn sách cũ và bảo thử.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ryan",
+      "text": "I gave up after one night, but Leo didn't laugh at me.",
+      "translation": "Mình bỏ ngay tối đầu, nhưng Leo không cười mình.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Leo",
+      "text": "We read together after dinner, so it was easier to continue.",
+      "translation": "Ăn tối xong bọn mình đọc chung nên dễ theo hơn.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ryan",
+      "text": "Ten minutes was easier than I expected, although some words were hard.",
+      "translation": "Mười phút dễ hơn mình tưởng, dù có từ khó.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-03.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Leo",
+      "text": "When we didn't know a word, we wrote it in our notebooks.",
+      "translation": "Gặp từ không biết, bọn mình ghi vào sổ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Mr. Daniel",
+      "text": "How do you feel about reading now, Ryan?",
+      "translation": "Giờ em thấy việc đọc sao rồi Ryan?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-02.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ryan",
+      "text": "I think you should start small if you want to enjoy it.",
+      "translation": "Em nghĩ muốn thích thì nên bắt đầu từ nhỏ.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-04.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Mr. Daniel",
+      "text": "That's good advice. Did anything else change after you started?",
+      "translation": "Lời khuyên hay. Còn gì thay đổi nữa không?",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-03.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ryan",
+      "text": "Yes. My English is better, and I finally finished the whole book.",
+      "translation": "Có ạ. Tiếng Anh em khá hơn, và em đọc hết cuốn rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-05.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Leo",
+      "text": "A small habit can help you do something that looks very difficult.",
+      "translation": "Thói quen nhỏ giúp mình làm được việc tưởng rất khó.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-05.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Mr. Daniel",
+      "text": "Thank you both. Your story was clear, honest and easy to understand.",
+      "translation": "Cảm ơn hai em. Câu chuyện rõ ràng, chân thật, dễ hiểu.",
+      "practicePriority": "important",
+      "scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+      "audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-04.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "sleepy",
+      "pronunciation": "/ˈsliːpi/",
+      "meaning": "buồn ngủ",
+      "example": "A few months ago, I didn't like books because they made me sleepy.",
+      "exampleVietnamese": "Vài tháng trước, mình ghét sách vì đọc là buồn ngủ."
+    },
+    {
+      "word": "expected",
+      "pronunciation": "/ɪkˈspektɪd/",
+      "meaning": "đã nghĩ, ngờ",
+      "example": "Ten minutes was easier than I expected, although some words were hard.",
+      "exampleVietnamese": "Mười phút dễ hơn mình tưởng, dù có từ khó."
+    },
+    {
+      "word": "advice",
+      "pronunciation": "/ədˈvaɪs/",
+      "meaning": "lời khuyên",
+      "example": "That's good advice. Did anything else change after you started?",
+      "exampleVietnamese": "Lời khuyên hay. Còn gì thay đổi nữa không?"
+    },
+    {
+      "word": "finally",
+      "pronunciation": "/ˈfaɪnəli/",
+      "meaning": "cuối cùng",
+      "example": "Yes. My English is better, and I finally finished the whole book.",
+      "exampleVietnamese": "Có ạ. Tiếng Anh em khá hơn, và em đọc hết cuốn rồi."
+    },
+    {
+      "word": "whole",
+      "pronunciation": "/hoʊl/",
+      "meaning": "toàn bộ",
+      "example": "Yes. My English is better, and I finally finished the whole book.",
+      "exampleVietnamese": "Có ạ. Tiếng Anh em khá hơn, và em đọc hết cuốn rồi."
+    },
+    {
+      "word": "honest",
+      "pronunciation": "/ˈɑːnɪst/",
+      "meaning": "chân thật",
+      "example": "Thank you both. Your story was clear, honest and easy to understand.",
+      "exampleVietnamese": "Cảm ơn hai em. Câu chuyện rõ ràng, chân thật, dễ hiểu."
+    },
+    {
+      "word": "a few months ago",
+      "pronunciation": "/ə fjuː mʌnθs əˈɡoʊ/",
+      "meaning": "vài tháng trước",
+      "example": "A few months ago, I didn't like books because they made me sleepy.",
+      "exampleVietnamese": "Vài tháng trước, mình ghét sách vì đọc là buồn ngủ."
+    },
+    {
+      "word": "gave up",
+      "pronunciation": "/ɡeɪv ʌp/",
+      "meaning": "đã bỏ cuộc",
+      "example": "I gave up after one night, but Leo didn't laugh at me.",
+      "exampleVietnamese": "Mình bỏ ngay tối đầu, nhưng Leo không cười mình."
+    },
+    {
+      "word": "laugh at",
+      "pronunciation": "/læf æt/",
+      "meaning": "cười nhạo",
+      "example": "I gave up after one night, but Leo didn't laugh at me.",
+      "exampleVietnamese": "Mình bỏ ngay tối đầu, nhưng Leo không cười mình."
+    },
+    {
+      "word": "start small",
+      "pronunciation": "/stɑːrt smɔːl/",
+      "meaning": "bắt đầu từ nhỏ",
+      "example": "I think you should start small if you want to enjoy it.",
+      "exampleVietnamese": "Em nghĩ muốn thích thì nên bắt đầu từ nhỏ."
+    }
+  ]
+}

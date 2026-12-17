@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "ten-minutes-a-day-v6",
+  "dialogueId": "the-presentation",
+  "characters": {
+    "Mr. Daniel": {
+      "meaning": "Mr. Daniel",
+      "role": "Thầy giáo của Leo và Ryan."
+    },
+    "Leo": {
+      "meaning": "Leo",
+      "role": "Cậu học sinh kiên trì, đọc sách mỗi ngày."
+    },
+    "Ryan": {
+      "meaning": "Ryan",
+      "role": "Bạn của Leo, ban đầu hay chán đọc sách."
+    }
+  },
+  "entries": {
+    "word-leo": {
+      "word": "leo",
+      "meaning": "Leo",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-ryan": {
+      "word": "ryan",
+      "meaning": "Ryan",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đến",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "lượt của các em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "lượt",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-your-turn": {
+      "word": "your turn",
+      "meaning": "đến lượt các em",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "của bọn em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-topic": {
+      "word": "topic",
+      "meaning": "đề tài",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-reading": {
+      "word": "reading",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "học sinh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-reading-2": {
+      "word": "reading",
+      "meaning": "việc đọc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-boring": {
+      "word": "boring",
+      "meaning": "chán",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "bọn em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-short": {
+      "word": "short",
+      "meaning": "ngắn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-reads": {
+      "word": "reads",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-single": {
+      "word": "single",
+      "meaning": "một",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-night": {
+      "word": "night",
+      "meaning": "tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-enjoy": {
+      "word": "enjoy",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-book": {
+      "word": "book",
+      "meaning": "cuốn sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "hơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-other": {
+      "word": "other",
+      "meaning": "khác",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-learn": {
+      "word": "learn",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "các em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-habits": {
+      "word": "habits",
+      "meaning": "thói quen",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-lot": {
+      "word": "lot",
+      "meaning": "nhiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-a-lot": {
+      "word": "a lot",
+      "meaning": "rất nhiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much-2": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "phrase-too-much": {
+      "word": "too much",
+      "meaning": "quá nhiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-start": {
+      "word": "start",
+      "meaning": "bắt đầu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-small-2": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "cố",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "dừng",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-start-small": {
+      "word": "start small",
+      "meaning": "bắt đầu từ nhỏ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "thế thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-clear": {
+      "word": "clear",
+      "meaning": "rõ ràng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-useful": {
+      "word": "useful",
+      "meaning": "hữu ích",
+      "pos": [
+        "adj"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mr. Daniel",
+      "text": "Leo and Ryan, it's your turn.",
+      "translation": "Leo, Ryan, đến lượt hai em.",
+      "tokens": [
+        "Leo",
+        "and",
+        "Ryan",
+        "it's",
+        "your",
+        "turn"
+      ],
+      "words": [
+        "word-leo",
+        "word-and",
+        "word-ryan",
+        "word-it's",
+        "word-your",
+        "word-turn"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "your turn",
+          "entry": "phrase-your-turn"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Leo",
+      "text": "Our topic is reading every day.",
+      "translation": "Đề tài của bọn em là đọc sách mỗi ngày.",
+      "tokens": [
+        "Our",
+        "topic",
+        "is",
+        "reading",
+        "every",
+        "day"
+      ],
+      "words": [
+        "word-our",
+        "word-topic",
+        "word-is",
+        "word-reading",
+        "word-every",
+        "word-day"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ryan",
+      "text": "Many students think reading is boring.",
+      "translation": "Nhiều bạn nghĩ đọc sách chán lắm.",
+      "tokens": [
+        "Many",
+        "students",
+        "think",
+        "reading",
+        "is",
+        "boring"
+      ],
+      "words": [
+        "word-many",
+        "word-students",
+        "word-think",
+        "word-reading-2",
+        "word-is-2",
+        "word-boring"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Leo",
+      "text": "We read for ten minutes after dinner.",
+      "translation": "Bọn em đọc mười phút sau bữa tối.",
+      "tokens": [
+        "We",
+        "read",
+        "for",
+        "ten",
+        "minutes",
+        "after",
+        "dinner"
+      ],
+      "words": [
+        "word-we",
+        "word-read",
+        "word-for",
+        "word-ten",
+        "word-minutes",
+        "word-after",
+        "word-dinner"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ryan",
+      "text": "It's short, so I can do it.",
+      "translation": "Ngắn thôi nên em làm được.",
+      "tokens": [
+        "It's",
+        "short",
+        "so",
+        "I",
+        "can",
+        "do",
+        "it"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-short",
+        "word-so",
+        "word-i",
+        "word-can",
+        "word-do",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Leo",
+      "text": "Now Ryan reads every single night.",
+      "translation": "Giờ tối nào Ryan cũng đọc.",
+      "tokens": [
+        "Now",
+        "Ryan",
+        "reads",
+        "every",
+        "single",
+        "night"
+      ],
+      "words": [
+        "word-now",
+        "word-ryan",
+        "word-reads",
+        "word-every",
+        "word-single",
+        "word-night"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ryan",
+      "text": "I enjoy my book much more now.",
+      "translation": "Giờ em thích cuốn sách hơn nhiều.",
+      "tokens": [
+        "I",
+        "enjoy",
+        "my",
+        "book",
+        "much",
+        "more",
+        "now"
+      ],
+      "words": [
+        "word-i",
+        "word-enjoy",
+        "word-my",
+        "word-book",
+        "word-much",
+        "word-more",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Mr. Daniel",
+      "text": "What can other students learn from you?",
+      "translation": "Các bạn khác học được gì từ hai em?",
+      "tokens": [
+        "What",
+        "can",
+        "other",
+        "students",
+        "learn",
+        "from",
+        "you"
+      ],
+      "words": [
+        "word-what",
+        "word-can",
+        "word-other",
+        "word-students",
+        "word-learn",
+        "word-from",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Leo",
+      "text": "Small habits can help us a lot.",
+      "translation": "Thói quen nhỏ giúp mình rất nhiều.",
+      "tokens": [
+        "Small",
+        "habits",
+        "can",
+        "help",
+        "us",
+        "a",
+        "lot"
+      ],
+      "words": [
+        "word-small",
+        "word-habits",
+        "word-can",
+        "word-help",
+        "word-us",
+        "word-a",
+        "word-lot"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "a lot",
+          "entry": "phrase-a-lot"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ryan",
+      "text": "You don't need to do too much.",
+      "translation": "Không cần làm quá nhiều đâu ạ.",
+      "tokens": [
+        "You",
+        "don't",
+        "need",
+        "to",
+        "do",
+        "too",
+        "much"
+      ],
+      "words": [
+        "word-you-2",
+        "word-don't",
+        "word-need",
+        "word-to",
+        "word-do",
+        "word-too",
+        "word-much-2"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "too much",
+          "entry": "phrase-too-much"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ryan",
+      "text": "Start small and try not to stop.",
+      "translation": "Cứ bắt đầu nhỏ và cố đừng bỏ.",
+      "tokens": [
+        "Start",
+        "small",
+        "and",
+        "try",
+        "not",
+        "to",
+        "stop"
+      ],
+      "words": [
+        "word-start",
+        "word-small-2",
+        "word-and",
+        "word-try",
+        "word-not",
+        "word-to",
+        "word-stop"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Start small",
+          "entry": "phrase-start-small"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mr. Daniel",
+      "text": "Thank you. That's very clear and useful.",
+      "translation": "Cảm ơn em. Rất rõ ràng và hữu ích.",
+      "tokens": [
+        "Thank",
+        "you",
+        "That's",
+        "very",
+        "clear",
+        "and",
+        "useful"
+      ],
+      "words": [
+        "word-thank",
+        "word-you-3",
+        "word-that's",
+        "word-very",
+        "word-clear",
+        "word-and",
+        "word-useful"
+      ],
+      "phrases": []
+    }
+  }
+}

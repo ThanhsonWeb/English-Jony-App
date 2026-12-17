@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "ten-minutes-a-day-v6",
+  "dialogueId": "the-real-treasure",
+  "characters": {
+    "Mr. Daniel": {
+      "meaning": "Mr. Daniel",
+      "role": "Thầy giáo của Leo và Ryan."
+    },
+    "Ryan": {
+      "meaning": "Ryan",
+      "role": "Bạn của Leo, ban đầu hay chán đọc sách."
+    },
+    "Leo": {
+      "meaning": "Leo",
+      "role": "Cậu học sinh kiên trì, đọc sách mỗi ngày."
+    }
+  },
+  "entries": {
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "các em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-book": {
+      "word": "book",
+      "meaning": "cuốn sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-special": {
+      "word": "special",
+      "meaning": "đặc biệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-habit": {
+      "word": "habit",
+      "meaning": "thói quen",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-better": {
+      "word": "better",
+      "meaning": "tốt hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "dạ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "hiểu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-real": {
+      "word": "real",
+      "meaning": "thật sự",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-treasure": {
+      "word": "treasure",
+      "meaning": "kho báu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không phải là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-old": {
+      "word": "old",
+      "meaning": "cũ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "vậy",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-what's": {
+      "word": "what's",
+      "meaning": "cái gì là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-reading": {
+      "word": "reading",
+      "meaning": "việc đọc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-steps": {
+      "word": "steps",
+      "meaning": "bước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "làm cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-easier": {
+      "word": "easier",
+      "meaning": "dễ hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý tưởng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-math": {
+      "word": "math",
+      "meaning": "môn toán",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-lesson": {
+      "word": "lesson",
+      "meaning": "bài học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tốt lắm",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ryan": {
+      "word": "ryan",
+      "meaning": "Ryan",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mr. Daniel",
+      "text": "What do you think about this book?",
+      "translation": "Các em nghĩ gì về cuốn sách này?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "think",
+        "about",
+        "this",
+        "book"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-think",
+        "word-about",
+        "word-this",
+        "word-book"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ryan",
+      "text": "I think it's a special book.",
+      "translation": "Em thấy nó là một cuốn đặc biệt.",
+      "tokens": [
+        "I",
+        "think",
+        "it's",
+        "a",
+        "special",
+        "book"
+      ],
+      "words": [
+        "word-i",
+        "word-think",
+        "word-it's",
+        "word-a",
+        "word-special",
+        "word-book"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Leo",
+      "text": "It's good, but the habit is better.",
+      "translation": "Sách hay, nhưng thói quen còn hay hơn.",
+      "tokens": [
+        "It's",
+        "good",
+        "but",
+        "the",
+        "habit",
+        "is",
+        "better"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-good",
+        "word-but",
+        "word-the",
+        "word-habit",
+        "word-is",
+        "word-better"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ryan",
+      "text": "Yes, I can see that now.",
+      "translation": "Dạ, giờ em hiểu rồi.",
+      "tokens": [
+        "Yes",
+        "I",
+        "can",
+        "see",
+        "that",
+        "now"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-can",
+        "word-see",
+        "word-that",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ryan",
+      "text": "The real treasure isn't this old book.",
+      "translation": "Kho báu thật sự không phải cuốn sách cũ này.",
+      "tokens": [
+        "The",
+        "real",
+        "treasure",
+        "isn't",
+        "this",
+        "old",
+        "book"
+      ],
+      "words": [
+        "word-the",
+        "word-real",
+        "word-treasure",
+        "word-isn't",
+        "word-this",
+        "word-old",
+        "word-book"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Mr. Daniel",
+      "text": "So what's your real treasure?",
+      "translation": "Vậy kho báu thật sự của em là gì?",
+      "tokens": [
+        "So",
+        "what's",
+        "your",
+        "real",
+        "treasure"
+      ],
+      "words": [
+        "word-so",
+        "word-what's",
+        "word-your",
+        "word-real",
+        "word-treasure"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ryan",
+      "text": "It's my ten minutes of reading.",
+      "translation": "Là mười phút đọc sách của em.",
+      "tokens": [
+        "It's",
+        "my",
+        "ten",
+        "minutes",
+        "of",
+        "reading"
+      ],
+      "words": [
+        "word-it's",
+        "word-my",
+        "word-ten",
+        "word-minutes",
+        "word-of",
+        "word-reading"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Leo",
+      "text": "Small steps make reading much easier.",
+      "translation": "Đi từng bước nhỏ thì đọc dễ hơn nhiều.",
+      "tokens": [
+        "Small",
+        "steps",
+        "make",
+        "reading",
+        "much",
+        "easier"
+      ],
+      "words": [
+        "word-small",
+        "word-steps",
+        "word-make",
+        "word-reading",
+        "word-much",
+        "word-easier"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ryan",
+      "text": "I can use this idea for math.",
+      "translation": "Em áp dụng cách này cho môn toán được.",
+      "tokens": [
+        "I",
+        "can",
+        "use",
+        "this",
+        "idea",
+        "for",
+        "math"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-use",
+        "word-this",
+        "word-idea",
+        "word-for",
+        "word-math"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mr. Daniel",
+      "text": "That's a good lesson for everyone.",
+      "translation": "Đó là bài học hay cho mọi người.",
+      "tokens": [
+        "That's",
+        "a",
+        "good",
+        "lesson",
+        "for",
+        "everyone"
+      ],
+      "words": [
+        "word-that's",
+        "word-a",
+        "word-good",
+        "word-lesson",
+        "word-for",
+        "word-everyone"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ryan",
+      "text": "I'm going to read again tonight.",
+      "translation": "Tối nay em sẽ đọc tiếp.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "read",
+        "again",
+        "tonight"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-read",
+        "word-again",
+        "word-tonight"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mr. Daniel",
+      "text": "Great. Keep your small habit, Ryan.",
+      "translation": "Tốt lắm. Giữ thói quen nhỏ đó nhé Ryan.",
+      "tokens": [
+        "Great",
+        "Keep",
+        "your",
+        "small",
+        "habit",
+        "Ryan"
+      ],
+      "words": [
+        "word-great",
+        "word-keep",
+        "word-your",
+        "word-small",
+        "word-habit",
+        "word-ryan"
+      ],
+      "phrases": []
+    }
+  }
+}

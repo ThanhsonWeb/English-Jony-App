@@ -1,0 +1,1186 @@
+{
+	"metadata": {
+		"courseId": "ten-minutes-a-day-v6",
+		"dialogueId": "only-ten-minutes",
+		"title": "Chỉ mười phút",
+		"level": "a1",
+		"situation": "Buổi tối, Ryan thấy chán và muốn bỏ cuốn sách. Leo rủ bạn đọc chung đúng mười phút.",
+		"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+		"thumbnail": "/stories/ten-minutes-a-day/thumbnails/only-ten-minutes.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Mười phút mỗi ngày",
+				"en": "Ten Minutes a Day"
+			},
+			"courseDescription": {
+				"vi": "Leo và Ryan tập thói quen đọc sách tiếng Anh mười phút mỗi ngày.",
+				"en": "Leo and Ryan build a habit of reading English for ten minutes a day."
+			},
+			"title": {
+				"vi": "Chỉ mười phút",
+				"en": "Only Ten Minutes"
+			},
+			"description": {
+				"vi": "Buổi tối, Ryan thấy chán và muốn bỏ cuốn sách. Leo rủ bạn đọc chung đúng mười phút.",
+				"en": "In the evening, Ryan wants to give up, so Leo invites him to read for just ten minutes."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ryan",
+			"text": "This book is really hard for me.",
+			"translation": "Cuốn sách này khó với tớ quá.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Leo",
+			"text": "You look tired. Are you okay?",
+			"translation": "Trông cậu mệt đó. Ổn không?",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ryan",
+			"text": "I'm bored. I want to stop now.",
+			"translation": "Tớ chán quá. Tớ muốn nghỉ luôn.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Leo",
+			"text": "You don't need to read a lot.",
+			"translation": "Cậu không cần đọc nhiều đâu.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Leo",
+			"text": "Just read with me for ten minutes.",
+			"translation": "Đọc với tớ mười phút thôi.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ryan",
+			"text": "What do you do when you're bored?",
+			"translation": "Lúc chán thì cậu làm gì?",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Leo",
+			"text": "I read one more page. Then I stop.",
+			"translation": "Tớ đọc thêm một trang rồi nghỉ.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Ryan",
+			"text": "That sounds easy. Can we try it?",
+			"translation": "Nghe dễ đó. Mình thử được không?",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Leo",
+			"text": "Sure. Let's set a timer for ten minutes.",
+			"translation": "Được. Mình hẹn giờ mười phút đi.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ryan",
+			"text": "Okay. I'm going to read page one.",
+			"translation": "Ừ. Tớ đọc trang một đây.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Leo",
+			"text": "Great. You can ask me about new words.",
+			"translation": "Tốt. Từ nào mới cứ hỏi tớ.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Ryan",
+			"text": "Thanks, Leo. Reading with you is fun.",
+			"translation": "Cảm ơn Leo. Đọc chung với cậu vui ghê.",
+			"practicePriority": "important",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "hard",
+			"pronunciation": "/hɑːrd/",
+			"meaning": "khó",
+			"example": "This book is really hard for me.",
+			"exampleVietnamese": "Cuốn sách này khó với tớ quá."
+		},
+		{
+			"word": "tired",
+			"pronunciation": "/ˈtaɪərd/",
+			"meaning": "mệt",
+			"example": "You look tired. Are you okay?",
+			"exampleVietnamese": "Trông cậu mệt đó. Ổn không?"
+		},
+		{
+			"word": "a lot",
+			"pronunciation": "/ə lɑːt/",
+			"meaning": "nhiều",
+			"example": "You don't need to read a lot.",
+			"exampleVietnamese": "Cậu không cần đọc nhiều đâu."
+		},
+		{
+			"word": "one more",
+			"pronunciation": "/wʌn mɔːr/",
+			"meaning": "thêm một",
+			"example": "I read one more page. Then I stop.",
+			"exampleVietnamese": "Tớ đọc thêm một trang rồi nghỉ."
+		},
+		{
+			"word": "page",
+			"pronunciation": "/peɪdʒ/",
+			"meaning": "trang",
+			"example": "I read one more page. Then I stop.",
+			"exampleVietnamese": "Tớ đọc thêm một trang rồi nghỉ."
+		},
+		{
+			"word": "timer",
+			"pronunciation": "/ˈtaɪmər/",
+			"meaning": "đồng hồ hẹn giờ",
+			"example": "Sure. Let's set a timer for ten minutes.",
+			"exampleVietnamese": "Được. Mình hẹn giờ mười phút đi."
+		},
+		{
+			"word": "new words",
+			"pronunciation": "/nuː wɜːrdz/",
+			"meaning": "từ mới",
+			"example": "Great. You can ask me about new words.",
+			"exampleVietnamese": "Tốt. Từ nào mới cứ hỏi tớ."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“book” = sách.",
+						"“hard” = khó."
+					],
+					"en": [
+						"“book” is for reading.",
+						"“hard” means difficult."
+					]
+				}
+			},
+			"parts": [
+				"This ",
+				" is really ",
+				" for me."
+			],
+			"answers": [
+				"book",
+				"hard"
+			],
+			"blankFeedback": [
+				"“book” = sách.",
+				"“hard” = khó."
+			],
+			"speaker": "Ryan",
+			"transcript": "This book is really hard for me.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`You look tired.` đứng trước, rồi `Are you okay?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`You look tired.` đứng trước, rồi `Are you okay?`",
+					"en": "`You look tired.` comes first, then `Are you okay?`"
+				}
+			},
+			"words": [
+				"tired.",
+				"You",
+				"you",
+				"look",
+				"okay?",
+				"Are"
+			],
+			"answer": "You look tired. Are you okay?",
+			"speaker": "Leo",
+			"transcript": "You look tired. Are you okay?",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bored” = chán.",
+						"“stop” = dừng."
+					],
+					"en": [
+						"“bored” means not interested.",
+						"“stop” means not go on."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				". I want to ",
+				" now."
+			],
+			"answers": [
+				"bored",
+				"stop"
+			],
+			"blankFeedback": [
+				"“bored” = chán.",
+				"“stop” = dừng."
+			],
+			"speaker": "Ryan",
+			"transcript": "I'm bored. I want to stop now.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan nói câu này để làm gì?",
+			"options": [
+				"Để rủ Leo đi chơi",
+				"Để khoe đọc xong",
+				"Để nói mình chán và muốn nghỉ",
+				"Để xin mượn sách"
+			],
+			"answer": "Để nói mình chán và muốn nghỉ",
+			"optionFeedback": [
+				"Ryan không rủ đi chơi.",
+				"Ryan chưa đọc xong.",
+				"Đúng. `I want to stop now`.",
+				"Ryan đang có sách."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan nói câu này để làm gì?",
+					"en": "Why does Ryan say this?"
+				},
+				"options": [
+					{
+						"vi": "Để rủ Leo đi chơi",
+						"en": "To invite Leo out"
+					},
+					{
+						"vi": "Để khoe đọc xong",
+						"en": "To say he has finished"
+					},
+					{
+						"vi": "Để nói mình chán và muốn nghỉ",
+						"en": "To say he wants to stop"
+					},
+					{
+						"vi": "Để xin mượn sách",
+						"en": "To borrow a book"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan không rủ đi chơi.",
+						"en": "He does not invite him."
+					},
+					{
+						"vi": "Ryan chưa đọc xong.",
+						"en": "He has not finished."
+					},
+					{
+						"vi": "Đúng. `I want to stop now`.",
+						"en": "Correct. He wants to stop."
+					},
+					{
+						"vi": "Ryan đang có sách.",
+						"en": "He already has it."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "I'm bored. I want to stop now.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“need” = cần.",
+						"`a lot` = nhiều."
+					],
+					"en": [
+						"“need” means must have.",
+						"`a lot` means much."
+					]
+				}
+			},
+			"parts": [
+				"You don't ",
+				" to read a ",
+				"."
+			],
+			"answers": [
+				"need",
+				"lot"
+			],
+			"blankFeedback": [
+				"“need” = cần.",
+				"`a lot` = nhiều."
+			],
+			"speaker": "Leo",
+			"transcript": "You don't need to read a lot.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "don't",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ need to read a lot.`",
+			"options": [
+				"`doesn't`",
+				"`don't`",
+				"`aren't`",
+				"`no`"
+			],
+			"answer": "`don't`",
+			"optionFeedback": [
+				"`doesn't` dùng cho he, she, it.",
+				"Đúng. Phủ định với `you` dùng `don't`.",
+				"`aren't need` là sai.",
+				"`You no need` là sai ở đây."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ need to read a lot.`",
+					"en": "Choose the correct word: `You ___ need to read a lot.`"
+				},
+				"options": [
+					{
+						"vi": "`doesn't`",
+						"en": "`doesn't`"
+					},
+					{
+						"vi": "`don't`",
+						"en": "`don't`"
+					},
+					{
+						"vi": "`aren't`",
+						"en": "`aren't`"
+					},
+					{
+						"vi": "`no`",
+						"en": "`no`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`doesn't` dùng cho he, she, it.",
+						"en": "`doesn't` is for he, she, it."
+					},
+					{
+						"vi": "Đúng. Phủ định với `you` dùng `don't`.",
+						"en": "Correct. Use `don't` with `you`."
+					},
+					{
+						"vi": "`aren't need` là sai.",
+						"en": "`aren't need` is wrong."
+					},
+					{
+						"vi": "`You no need` là sai ở đây.",
+						"en": "`You no need` is wrong."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "You don't need to read a lot.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“read” = đọc.",
+						"“minutes” = phút."
+					],
+					"en": [
+						"“read” means look at words.",
+						"“minutes” measure time."
+					]
+				}
+			},
+			"parts": [
+				"Just ",
+				" with me for ten ",
+				"."
+			],
+			"answers": [
+				"read",
+				"minutes"
+			],
+			"blankFeedback": [
+				"“read” = đọc.",
+				"“minutes” = phút."
+			],
+			"speaker": "Leo",
+			"transcript": "Just read with me for ten minutes.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi bắt đầu bằng `What do you do`, rồi `when you're bored`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi bắt đầu bằng `What do you do`, rồi `when you're bored`.",
+					"en": "The question starts with `What do you do`, then `when you're bored`."
+				}
+			},
+			"words": [
+				"you",
+				"when",
+				"What",
+				"bored?",
+				"do",
+				"do",
+				"you're"
+			],
+			"answer": "What do you do when you're bored?",
+			"speaker": "Ryan",
+			"transcript": "What do you do when you're bored?",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan hỏi Leo điều gì?",
+			"options": [
+				"Lúc chán Leo làm gì",
+				"Leo thích sách nào",
+				"Mấy giờ rồi",
+				"Leo mệt không"
+			],
+			"answer": "Lúc chán Leo làm gì",
+			"optionFeedback": [
+				"Đúng. `when you're bored`.",
+				"Ryan hỏi về lúc chán.",
+				"Câu này không hỏi giờ.",
+				"Leo mới là người hỏi mệt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan hỏi Leo điều gì?",
+					"en": "What does Ryan ask?"
+				},
+				"options": [
+					{
+						"vi": "Lúc chán Leo làm gì",
+						"en": "What Leo does when bored"
+					},
+					{
+						"vi": "Leo thích sách nào",
+						"en": "Which book Leo likes"
+					},
+					{
+						"vi": "Mấy giờ rồi",
+						"en": "The time"
+					},
+					{
+						"vi": "Leo mệt không",
+						"en": "If Leo is tired"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `when you're bored`.",
+						"en": "Correct. When he is bored."
+					},
+					{
+						"vi": "Ryan hỏi về lúc chán.",
+						"en": "He asks about being bored."
+					},
+					{
+						"vi": "Câu này không hỏi giờ.",
+						"en": "This is not about time."
+					},
+					{
+						"vi": "Leo mới là người hỏi mệt.",
+						"en": "Leo asked that."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "What do you do when you're bored?",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“page” = trang.",
+						"“stop” = dừng."
+					],
+					"en": [
+						"“page” is one side of paper.",
+						"“stop” means not go on."
+					]
+				}
+			},
+			"parts": [
+				"I read one more ",
+				". Then I ",
+				"."
+			],
+			"answers": [
+				"page",
+				"stop"
+			],
+			"blankFeedback": [
+				"“page” = trang.",
+				"“stop” = dừng."
+			],
+			"speaker": "Leo",
+			"transcript": "I read one more page. Then I stop.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`That sounds easy.` đứng trước, rồi `Can we try it?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`That sounds easy.` đứng trước, rồi `Can we try it?`",
+					"en": "`That sounds easy.` comes first, then `Can we try it?`"
+				}
+			},
+			"words": [
+				"easy.",
+				"we",
+				"That",
+				"it?",
+				"Can",
+				"sounds",
+				"try"
+			],
+			"answer": "That sounds easy. Can we try it?",
+			"speaker": "Ryan",
+			"transcript": "That sounds easy. Can we try it?",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan thấy cách của Leo thế nào?",
+			"options": [
+				"Khó quá",
+				"Chán lắm",
+				"Không hiểu",
+				"Nghe dễ, muốn thử"
+			],
+			"answer": "Nghe dễ, muốn thử",
+			"optionFeedback": [
+				"Ryan nói `easy`.",
+				"Ryan muốn thử.",
+				"Ryan hiểu và muốn thử.",
+				"Đúng. `That sounds easy`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan thấy cách của Leo thế nào?",
+					"en": "What does Ryan think of the idea?"
+				},
+				"options": [
+					{
+						"vi": "Khó quá",
+						"en": "Too hard"
+					},
+					{
+						"vi": "Chán lắm",
+						"en": "Very boring"
+					},
+					{
+						"vi": "Không hiểu",
+						"en": "He does not understand"
+					},
+					{
+						"vi": "Nghe dễ, muốn thử",
+						"en": "Easy, and he wants to try"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan nói `easy`.",
+						"en": "He says `easy`."
+					},
+					{
+						"vi": "Ryan muốn thử.",
+						"en": "He wants to try."
+					},
+					{
+						"vi": "Ryan hiểu và muốn thử.",
+						"en": "He understands it."
+					},
+					{
+						"vi": "Đúng. `That sounds easy`.",
+						"en": "Correct. It sounds easy."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "That sounds easy. Can we try it?",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“set” = cài, đặt.",
+						"“timer” = đồng hồ hẹn giờ."
+					],
+					"en": [
+						"“set” means prepare.",
+						"“timer” counts time."
+					]
+				}
+			},
+			"parts": [
+				"Sure. Let's ",
+				" a ",
+				" for ten minutes."
+			],
+			"answers": [
+				"set",
+				"timer"
+			],
+			"blankFeedback": [
+				"“set” = cài, đặt.",
+				"“timer” = đồng hồ hẹn giờ."
+			],
+			"speaker": "Leo",
+			"transcript": "Sure. Let's set a timer for ten minutes.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`going to` = sắp, sẽ.",
+						"“page” = trang."
+					],
+					"en": [
+						"`going to` shows a plan.",
+						"“page” is one side of paper."
+					]
+				}
+			},
+			"parts": [
+				"Okay. I'm ",
+				" to read ",
+				" one."
+			],
+			"answers": [
+				"going",
+				"page"
+			],
+			"blankFeedback": [
+				"`going to` = sắp, sẽ.",
+				"“page” = trang."
+			],
+			"speaker": "Ryan",
+			"transcript": "Okay. I'm going to read page one.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Great.` đứng đầu, rồi `You can ask me` và `about new words`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Great.` đứng đầu, rồi `You can ask me` và `about new words`.",
+					"en": "`Great.` comes first, then `You can ask me` and `about new words`."
+				}
+			},
+			"words": [
+				"can",
+				"me",
+				"Great.",
+				"new",
+				"ask",
+				"You",
+				"words.",
+				"about"
+			],
+			"answer": "Great. You can ask me about new words.",
+			"speaker": "Leo",
+			"transcript": "Great. You can ask me about new words.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/leo-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "fun",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Leo nói `You can ask me about new words.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I want to stop now.",
+				"Thanks, Leo. Reading with you is fun.",
+				"You look tired.",
+				"This book is hard."
+			],
+			"answer": "Thanks, Leo. Reading with you is fun.",
+			"optionFeedback": [
+				"Câu này nói lúc đầu.",
+				"Đúng. Ryan cảm ơn bạn.",
+				"Đây là lời Leo.",
+				"Không đáp lời đề nghị."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Leo nói `You can ask me about new words.` Câu đáp nào tự nhiên nhất?",
+					"en": "Leo says `You can ask me about new words.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I want to stop now.",
+						"en": "I want to stop now."
+					},
+					{
+						"vi": "Thanks, Leo. Reading with you is fun.",
+						"en": "Thanks, Leo. Reading with you is fun."
+					},
+					{
+						"vi": "You look tired.",
+						"en": "You look tired."
+					},
+					{
+						"vi": "This book is hard.",
+						"en": "This book is hard."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói lúc đầu.",
+						"en": "This was said earlier."
+					},
+					{
+						"vi": "Đúng. Ryan cảm ơn bạn.",
+						"en": "Correct. He thanks his friend."
+					},
+					{
+						"vi": "Đây là lời Leo.",
+						"en": "That is Leo's line."
+					},
+					{
+						"vi": "Không đáp lời đề nghị.",
+						"en": "This does not answer."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "Thanks, Leo. Reading with you is fun.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-v6/only-ten-minutes/audio/ryan-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ryan",
+					"parts": [
+						"This book is really ",
+						{
+							"id": "1",
+							"blank": "hard"
+						},
+						" for me."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Leo",
+					"parts": [
+						"You look tired. Are you okay?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ryan",
+					"parts": [
+						"I'm ",
+						{
+							"id": "2",
+							"blank": "bored"
+						},
+						". I want to stop now."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Leo",
+					"parts": [
+						"You don't need to read a lot."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Leo",
+					"parts": [
+						"Just ",
+						{
+							"id": "3",
+							"blank": "read"
+						},
+						" with me for ten minutes."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ryan",
+					"parts": [
+						"What do you do when you're bored?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Leo",
+					"parts": [
+						"I read one more ",
+						{
+							"id": "4",
+							"blank": "page"
+						},
+						". Then I stop."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Ryan",
+					"parts": [
+						"That sounds easy. Can we try it?"
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Leo",
+					"parts": [
+						"Sure. Let's set a ",
+						{
+							"id": "5",
+							"blank": "timer"
+						},
+						" for ten minutes."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ryan",
+					"parts": [
+						"Okay. I'm going to read page one."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Leo",
+					"parts": [
+						"Great. You can ask me about new ",
+						{
+							"id": "6",
+							"blank": "words"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Ryan",
+					"parts": [
+						"Thanks, Leo. Reading with you is fun."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Không cần với don't need to",
+			"explanation": "`You don't need to` + động từ nghĩa là không cần làm. Sau __to__ là động từ gốc.",
+			"example": "You don't need to read a lot.",
+			"category": "grammar",
+			"extraExample": "You don't need to wait.",
+			"localized": {
+				"title": {
+					"vi": "Không cần với don't need to",
+					"en": "No need with don't need to"
+				},
+				"explanation": {
+					"vi": "`You don't need to` + động từ nghĩa là không cần làm. Sau __to__ là động từ gốc.",
+					"en": "`You don't need to` plus a verb means there is no need. A base verb follows __to__."
+				},
+				"extraExample": {
+					"vi": "Bạn không cần chờ.",
+					"en": "You don't need to wait."
+				}
+			}
+		},
+		{
+			"title": "Rủ cùng làm với Let's",
+			"explanation": "`Let's` + động từ dùng để rủ cùng làm. __Sure__ đặt trước để đồng ý.",
+			"example": "Sure. Let's set a timer for ten minutes.",
+			"category": "grammar",
+			"extraExample": "Let's start now.",
+			"localized": {
+				"title": {
+					"vi": "Rủ cùng làm với Let's",
+					"en": "Suggesting with Let's"
+				},
+				"explanation": {
+					"vi": "`Let's` + động từ dùng để rủ cùng làm. __Sure__ đặt trước để đồng ý.",
+					"en": "`Let's` plus a verb suggests doing something together. __Sure__ before it shows agreement."
+				},
+				"extraExample": {
+					"vi": "Mình bắt đầu thôi.",
+					"en": "Let's start now."
+				}
+			}
+		}
+	]
+}
