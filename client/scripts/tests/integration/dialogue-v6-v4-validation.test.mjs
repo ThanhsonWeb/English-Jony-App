@@ -19,6 +19,28 @@ test("v6/v4 test lessons pass", () => {
 	assert.deepEqual(validateDialogue(a2(), { requireLocalization: true }).errors, []);
 });
 
+test("v6/v4 useful words carry a Vietnamese translation of the example", () => {
+	for (const draft of [a1(), a2()]) {
+		delete draft.usefulWords[0].exampleVietnamese;
+		assert.match(errorsOf(draft), /Useful word 1: A[12] v[64] needs exampleVietnamese/);
+	}
+	const copied = a1();
+	copied.usefulWords[0].exampleVietnamese = copied.usefulWords[0].example;
+	assert.match(errorsOf(copied), /needs exampleVietnamese/);
+	assert.match(buildDialoguePrompt({ ...a1Config, ...a1Config.dialogues[0] }), /"exampleVietnamese": ""/);
+});
+
+test("v6/v4 useful word examples come from the dialogue and contain the word", () => {
+	for (const draft of [a1(), a2()]) {
+		draft.usefulWords[0].example = "A sentence that is nowhere in this dialogue.";
+		assert.match(errorsOf(draft), /Useful word 1: A[12] v[64] example must come from the dialogue/);
+	}
+	const missingWord = a1();
+	missingWord.usefulWords[0].word = "lemonade";
+	missingWord.usefulWords[0].example = missingWord.dialogue[0].text;
+	assert.match(errorsOf(missingWord), /example must contain "lemonade"/);
+});
+
 test("arrangeWords stays rejected before v6/v4", () => {
 	const draft = a1();
 	draft.metadata.a1ContentRulesVersion = 5;

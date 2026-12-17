@@ -705,6 +705,16 @@ const dialogueById = new Map();
 					errors.push(`${label}: missing ${field}.`);
 				}
 			}
+			// v6/v4: learners save the example with its Vietnamese translation to the Notebook.
+			if (v6V4Rules && (!isPresent(item.exampleVietnamese) || normalizeText(item.exampleVietnamese) === normalizeText(item.example))) {
+				errors.push(`${label}: ${versionLabel} needs exampleVietnamese, a Vietnamese translation of the example.`);
+			}
+			// v6/v4: the example is a line, or a short part of a line, from this dialogue and contains the word.
+			if (v6V4Rules && isPresent(item.example)) {
+				const example = normalizeText(item.example);
+				if (!dialogueText.includes(example)) errors.push(`${label}: ${versionLabel} example must come from the dialogue: "${item.example}".`);
+				if (isPresent(item.word) && !example.includes(normalizeText(item.word))) errors.push(`${label}: ${versionLabel} example must contain "${item.word}".`);
+			}
 
 			if (
 				isPresent(item.word) &&

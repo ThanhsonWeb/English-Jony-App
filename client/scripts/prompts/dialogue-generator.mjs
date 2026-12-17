@@ -493,7 +493,7 @@ USEFUL WORDS
 - Prefer useful conversational chunks over low-value isolated vocabulary.
 - Include pronunciation.
 - Include Vietnamese meaning.
-- Include one simple beginner-friendly example.
+- Include one simple beginner-friendly example.${isV6V4 ? "\n- Take the example from the dialogue, word for word: use the line, or the short sentence or clause inside it, that contains the word or phrase. Keep it to about 12 words or fewer and cut at a full stop, comma or linking word (because, but, so) only if the cut part is still a complete, natural sentence.\n- Add exampleVietnamese: a natural Vietnamese translation of exactly that example, matching the tone of the dialogue translation." : ""}
 
 ==================================================
 GRAMMAR
@@ -599,7 +599,7 @@ Use this structure:
 			"word": "",
 			"pronunciation": "",
 			"meaning": "",
-			"example": ""
+			"example": ""${isV6V4 ? ",\n\t\t\t\"exampleVietnamese\": \"\"" : ""}
 		}
 	],
 
