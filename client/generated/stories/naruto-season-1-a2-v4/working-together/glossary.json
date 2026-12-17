@@ -1,0 +1,1185 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-a2-v4",
+  "dialogueId": "working-together",
+  "characters": {
+    "Kakashi": {
+      "meaning": "Kakashi",
+      "role": "Thầy của Đội Bảy."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    },
+    "Sakura": {
+      "meaning": "Sakura",
+      "role": "Đồng đội thông minh của Naruto."
+    },
+    "Sasuke": {
+      "meaning": "Sasuke",
+      "role": "Đồng đội ít nói của Naruto."
+    }
+  },
+  "entries": {
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-lunch": {
+      "word": "lunch",
+      "meaning": "bữa trưa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "giờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-stay": {
+      "word": "stay",
+      "meaning": "ở lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-tied": {
+      "word": "tied",
+      "meaning": "bị trói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái kia",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-post": {
+      "word": "post",
+      "meaning": "cái cột",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-tied-to": {
+      "word": "tied to",
+      "meaning": "bị trói vào",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "cái gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "đói",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "đã không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-breakfast": {
+      "word": "breakfast",
+      "meaning": "bữa sáng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-tried": {
+      "word": "tried",
+      "meaning": "đã cố",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-early": {
+      "word": "early",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-so-2": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "nhận",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-nothing": {
+      "word": "nothing",
+      "meaning": "không gì cả",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "các em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-must": {
+      "word": "must",
+      "meaning": "phải",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-give": {
+      "word": "give",
+      "meaning": "cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-him": {
+      "word": "him",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-any": {
+      "word": "any",
+      "meaning": "chút nào",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "cậu ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-weak": {
+      "word": "weak",
+      "meaning": "yếu",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-won't": {
+      "word": "won't",
+      "meaning": "sẽ không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "trở nên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-able": {
+      "word": "able",
+      "meaning": "có khả năng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-fight": {
+      "word": "fight",
+      "meaning": "chiến đấu",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-be-able-to": {
+      "word": "be able to",
+      "meaning": "có thể",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-that-2": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của thầy",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-rule": {
+      "word": "rule",
+      "meaning": "luật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "quay",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-come-back": {
+      "word": "come back",
+      "meaning": "quay lại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "tớ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i-3": {
+      "word": "i",
+      "meaning": "tớ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-until": {
+      "word": "until",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my-2": {
+      "word": "my",
+      "meaning": "của tôi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-strong": {
+      "word": "strong",
+      "meaning": "khỏe",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "nếu",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-he-2": {
+      "word": "he",
+      "meaning": "thầy ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sees": {
+      "word": "sees",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-fail": {
+      "word": "fail",
+      "meaning": "trượt",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-test": {
+      "word": "test",
+      "meaning": "bài kiểm tra",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-mine": {
+      "word": "mine",
+      "meaning": "phần của tớ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-team": {
+      "word": "team",
+      "meaning": "đội",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-saw": {
+      "word": "saw",
+      "meaning": "đã thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that-3": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-broke": {
+      "word": "broke",
+      "meaning": "đã phá",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-we-2": {
+      "word": "we",
+      "meaning": "bọn em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "đã làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-friend": {
+      "word": "friend",
+      "meaning": "bạn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "hơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-important": {
+      "word": "important",
+      "meaning": "quan trọng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "so với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-answer": {
+      "word": "answer",
+      "meaning": "câu trả lời",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that-4": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-case": {
+      "word": "case",
+      "meaning": "trường hợp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-all": {
+      "word": "all",
+      "meaning": "tất cả",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-pass": {
+      "word": "pass",
+      "meaning": "đậu",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-in-that-case": {
+      "word": "in that case",
+      "meaning": "vậy thì",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-passed": {
+      "word": "passed",
+      "meaning": "đã đậu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-believe": {
+      "word": "believe",
+      "meaning": "tin",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Kakashi",
+      "text": "It's lunch time. Naruto will stay tied to that post.",
+      "translation": "Giờ ăn trưa. Naruto bị trói ở cái cột đó.",
+      "tokens": [
+        "It's",
+        "lunch",
+        "time",
+        "Naruto",
+        "will",
+        "stay",
+        "tied",
+        "to",
+        "that",
+        "post"
+      ],
+      "words": [
+        "word-it's",
+        "word-lunch",
+        "word-time",
+        "word-naruto",
+        "word-will",
+        "word-stay",
+        "word-tied",
+        "word-to",
+        "word-that",
+        "word-post"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "tied to",
+          "entry": "phrase-tied-to"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Naruto",
+      "text": "What? I'm so hungry because I didn't have breakfast.",
+      "translation": "Sao? Em đói lắm vì chưa ăn sáng.",
+      "tokens": [
+        "What",
+        "I'm",
+        "so",
+        "hungry",
+        "because",
+        "I",
+        "didn't",
+        "have",
+        "breakfast"
+      ],
+      "words": [
+        "word-what",
+        "word-i'm",
+        "word-so",
+        "word-hungry",
+        "word-because",
+        "word-i",
+        "word-didn't",
+        "word-have",
+        "word-breakfast"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Kakashi",
+      "text": "You tried to eat early, so you get nothing.",
+      "translation": "Em định ăn vụng sớm nên không có phần.",
+      "tokens": [
+        "You",
+        "tried",
+        "to",
+        "eat",
+        "early",
+        "so",
+        "you",
+        "get",
+        "nothing"
+      ],
+      "words": [
+        "word-you",
+        "word-tried",
+        "word-to-2",
+        "word-eat",
+        "word-early",
+        "word-so-2",
+        "word-you",
+        "word-get",
+        "word-nothing"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Kakashi",
+      "text": "You two can eat, but you must not give him any.",
+      "translation": "Hai em được ăn, nhưng không được cho nó.",
+      "tokens": [
+        "You",
+        "two",
+        "can",
+        "eat",
+        "but",
+        "you",
+        "must",
+        "not",
+        "give",
+        "him",
+        "any"
+      ],
+      "words": [
+        "word-you-2",
+        "word-two",
+        "word-can",
+        "word-eat",
+        "word-but",
+        "word-you-2",
+        "word-must",
+        "word-not",
+        "word-give",
+        "word-him",
+        "word-any"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Sakura",
+      "text": "He looks really weak. He won't be able to fight.",
+      "translation": "Cậu ấy yếu quá. Sao đánh nổi.",
+      "tokens": [
+        "He",
+        "looks",
+        "really",
+        "weak",
+        "He",
+        "won't",
+        "be",
+        "able",
+        "to",
+        "fight"
+      ],
+      "words": [
+        "word-he",
+        "word-looks",
+        "word-really",
+        "word-weak",
+        "word-he",
+        "word-won't",
+        "word-be",
+        "word-able",
+        "word-to-2",
+        "word-fight"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 8,
+          "text": "be able to",
+          "entry": "phrase-be-able-to"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Kakashi",
+      "text": "That is my rule. I will come back soon.",
+      "translation": "Luật của thầy. Thầy quay lại ngay.",
+      "tokens": [
+        "That",
+        "is",
+        "my",
+        "rule",
+        "I",
+        "will",
+        "come",
+        "back",
+        "soon"
+      ],
+      "words": [
+        "word-that-2",
+        "word-is",
+        "word-my",
+        "word-rule",
+        "word-i-2",
+        "word-will",
+        "word-come",
+        "word-back",
+        "word-soon"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "come back",
+          "entry": "phrase-come-back"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Naruto",
+      "text": "Don't worry about me. I can wait until dinner.",
+      "translation": "Đừng lo cho tớ. Tớ nhịn tới tối được.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "about",
+        "me",
+        "I",
+        "can",
+        "wait",
+        "until",
+        "dinner"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-about",
+        "word-me",
+        "word-i-3",
+        "word-can",
+        "word-wait",
+        "word-until",
+        "word-dinner"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Sasuke",
+      "text": "Here, take my lunch. We need you to be strong.",
+      "translation": "Đây, ăn phần của tôi. Đội cần cậu khỏe.",
+      "tokens": [
+        "Here",
+        "take",
+        "my",
+        "lunch",
+        "We",
+        "need",
+        "you",
+        "to",
+        "be",
+        "strong"
+      ],
+      "words": [
+        "word-here",
+        "word-take",
+        "word-my-2",
+        "word-lunch",
+        "word-we",
+        "word-need",
+        "word-you-3",
+        "word-to-2",
+        "word-be",
+        "word-strong"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Naruto",
+      "text": "But if he sees you, you will fail the test.",
+      "translation": "Nhưng thầy thấy thì cậu trượt đó.",
+      "tokens": [
+        "But",
+        "if",
+        "he",
+        "sees",
+        "you",
+        "you",
+        "will",
+        "fail",
+        "the",
+        "test"
+      ],
+      "words": [
+        "word-but",
+        "word-if",
+        "word-he-2",
+        "word-sees",
+        "word-you-3",
+        "word-you-3",
+        "word-will",
+        "word-fail",
+        "word-the",
+        "word-test"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Sakura",
+      "text": "You can have mine too, because we are a team.",
+      "translation": "Ăn cả phần tớ nữa, vì mình là một đội.",
+      "tokens": [
+        "You",
+        "can",
+        "have",
+        "mine",
+        "too",
+        "because",
+        "we",
+        "are",
+        "a",
+        "team"
+      ],
+      "words": [
+        "word-you-3",
+        "word-can",
+        "word-have",
+        "word-mine",
+        "word-too",
+        "word-because",
+        "word-we",
+        "word-are",
+        "word-a",
+        "word-team"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Kakashi",
+      "text": "I saw that! You broke my rule.",
+      "translation": "Thầy thấy rồi! Các em phạm luật.",
+      "tokens": [
+        "I",
+        "saw",
+        "that",
+        "You",
+        "broke",
+        "my",
+        "rule"
+      ],
+      "words": [
+        "word-i-2",
+        "word-saw",
+        "word-that-3",
+        "word-you-2",
+        "word-broke",
+        "word-my",
+        "word-rule"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Sasuke",
+      "text": "We did it because a friend is more important than a rule.",
+      "translation": "Tụi em làm vậy vì bạn quan trọng hơn luật.",
+      "tokens": [
+        "We",
+        "did",
+        "it",
+        "because",
+        "a",
+        "friend",
+        "is",
+        "more",
+        "important",
+        "than",
+        "a",
+        "rule"
+      ],
+      "words": [
+        "word-we-2",
+        "word-did",
+        "word-it",
+        "word-because",
+        "word-a",
+        "word-friend",
+        "word-is-2",
+        "word-more",
+        "word-important",
+        "word-than",
+        "word-a",
+        "word-rule"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Kakashi",
+      "text": "Good answer. In that case, all of you pass.",
+      "translation": "Trả lời hay. Vậy thì cả ba đều đậu.",
+      "tokens": [
+        "Good",
+        "answer",
+        "In",
+        "that",
+        "case",
+        "all",
+        "of",
+        "you",
+        "pass"
+      ],
+      "words": [
+        "word-good",
+        "word-answer",
+        "word-in",
+        "word-that-4",
+        "word-case",
+        "word-all",
+        "word-of",
+        "word-you-2",
+        "word-pass"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "In that case",
+          "entry": "phrase-in-that-case"
+        }
+      ]
+    },
+    "14": {
+      "speaker": "Naruto",
+      "text": "We passed? I can't believe it!",
+      "translation": "Đậu rồi ạ? Không tin nổi!",
+      "tokens": [
+        "We",
+        "passed",
+        "I",
+        "can't",
+        "believe",
+        "it"
+      ],
+      "words": [
+        "word-we-2",
+        "word-passed",
+        "word-i",
+        "word-can't",
+        "word-believe",
+        "word-it"
+      ],
+      "phrases": []
+    }
+  }
+}

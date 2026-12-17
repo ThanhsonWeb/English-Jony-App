@@ -34,6 +34,8 @@ import theBoyWhoWasAfraidToFall from "./stories/the-boy-who-was-afraid-to-fall.m
 import aLittleLie from "./stories/a-little-lie.mjs";
 import lieA2V4 from "./stories/a-little-lie-a2-v4.mjs";
 import lieV6 from "./stories/a-little-lie-v6.mjs";
+import conanV4 from "./anime/conan-season-1-a2-v4.mjs";
+import narutoV4 from "./anime/naruto-season-1-a2-v4.mjs";
 import narutoSeason1 from "./anime/naruto-season-1.mjs";
 import conanSeason1 from "./anime/conan-season-1.mjs";
 
@@ -64,6 +66,8 @@ export const dialogueCourseConfigs = [
 ];
 
 export const storyCourseConfigs = [
+	narutoV4,
+	conanV4,
 	surpriseA2V4,
 	surpriseV6,
 	lieA2V4,
