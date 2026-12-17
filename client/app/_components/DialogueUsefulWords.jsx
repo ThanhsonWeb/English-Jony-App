@@ -88,6 +88,9 @@ export default function DialogueUsefulWords({
 		</Link>
 	);
 
+	// New words come first; words already in the notebook sink to the bottom under their own heading.
+	const orderedWords = [...words.filter((item) => !savedWords.has(normalizeWord(item.word))), ...words.filter((item) => savedWords.has(normalizeWord(item.word)))];
+	const firstSavedIndex = orderedWords.findIndex((item) => savedWords.has(normalizeWord(item.word)));
 	const selectableWords = words.filter(
 		(item) => !savedWords.has(normalizeWord(item.word)),
 	);
@@ -268,13 +271,16 @@ export default function DialogueUsefulWords({
 						style={{ scrollbarWidth: "thin", scrollbarColor: "color-mix(in srgb, var(--sj-primary) 55%, transparent) transparent" }}
 						className="h-[min(34vh,300px)] min-h-[220px] space-y-1.5 overflow-y-auto overscroll-contain pr-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 max-sm:h-auto max-sm:min-h-0 max-sm:overflow-visible max-sm:pr-0 sm:h-auto sm:min-h-0 sm:flex-1 sm:pr-2"
 					>
-						{words.map((item) => {
+						{orderedWords.map((item, index) => {
 							const key = normalizeWord(item.word);
 							const isSaved = savedWords.has(key);
 							const isSelected = selectedWords.has(key);
 
 							return (
-								<div key={key} className="relative">
+								<div key={key} className={`relative ${isSaved ? "opacity-70" : ""}`}>
+								{index === firstSavedIndex && index > 0 && (
+									<p className="mb-1.5 mt-3 px-1 text-xs font-semibold uppercase tracking-wide text-secondary">{t("alreadyInNotebook")}</p>
+								)}
 								<button
 									type="button"
 									onClick={() => toggleWord(item)}
