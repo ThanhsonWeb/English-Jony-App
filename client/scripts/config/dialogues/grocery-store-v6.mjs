@@ -1,15 +1,15 @@
-// Test course for the A1 v6 content rules. Reuses the Grocery Store images;
-// audio lives in its own folder. Shown only in development (see lessonData.js).
+// A1 v6 grocery course. Reuses the Grocery Store images;
+// audio lives in its own folder.
 export default {
 	courseId: "grocery-store-v6",
 	contentType: "dialogue",
 	level: "a1",
 	a1ContentRulesVersion: 6,
-	description: "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+	description: "Học cách lập danh sách mua sắm và giao tiếp trong những tình huống quen thuộc tại siêu thị.",
 	localized: {
 		description: {
-			vi: "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
-			en: "A1 v6 rules test: finding items in a grocery store.",
+			vi: "Học cách lập danh sách mua sắm và giao tiếp trong những tình huống quen thuộc tại siêu thị.",
+			en: "Learn to make a shopping list and talk through everyday supermarket situations.",
 		},
 	},
 	characters: ["Ben", "Emma", "Lee"],

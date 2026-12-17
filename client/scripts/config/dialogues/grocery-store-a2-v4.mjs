@@ -1,15 +1,15 @@
-// Test course for the A2 v4 content rules. Reuses the Grocery Store images;
-// audio lives in its own folder. Shown only in development (see lessonData.js).
+// A2 v4 grocery course. Reuses the Grocery Store images;
+// audio lives in its own folder.
 export default {
 	courseId: "grocery-store-a2-v4",
 	contentType: "dialogue",
 	level: "a2",
 	a2ContentRulesVersion: 4,
-	description: "Bài thử nghiệm luật A2 v4: mua sắm trong siêu thị.",
+	description: "Học cách lập danh sách mua sắm và giao tiếp trong những tình huống quen thuộc tại siêu thị.",
 	localized: {
 		description: {
-			vi: "Bài thử nghiệm luật A2 v4: mua sắm trong siêu thị.",
-			en: "A2 v4 rules test: shopping in a grocery store.",
+			vi: "Học cách lập danh sách mua sắm và giao tiếp trong những tình huống quen thuộc tại siêu thị.",
+			en: "Learn to make a shopping list and talk through everyday supermarket situations.",
 		},
 	},
 	characters: ["Ben", "Emma", "Lee"],

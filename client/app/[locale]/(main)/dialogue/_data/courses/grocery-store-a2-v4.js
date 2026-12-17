@@ -1,4 +1,4 @@
-// Test course for the A2 v4 rules; registered only in development.
+// Grocery Store course built on the A2 v4 rules.
 import makingAShoppingList from "../dialogues/grocery-store-a2-v4/making-a-shopping-list.json";
 import choosingFood from "../dialogues/grocery-store-a2-v4/choosing-food.json";
 import checkingOut from "../dialogues/grocery-store-a2-v4/checking-out.json";

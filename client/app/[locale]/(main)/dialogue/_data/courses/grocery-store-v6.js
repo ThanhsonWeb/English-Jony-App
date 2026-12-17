@@ -1,4 +1,4 @@
-// Test course for the A1 v6 rules; registered only in development.
+// Grocery Store course built on the A1 v6 rules.
 import makingAShoppingList from "../dialogues/grocery-store-v6/making-a-shopping-list.json";
 import choosingFood from "../dialogues/grocery-store-v6/choosing-food.json";
 import checkingOut from "../dialogues/grocery-store-v6/checking-out.json";
