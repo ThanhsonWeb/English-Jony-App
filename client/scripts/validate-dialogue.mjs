@@ -912,9 +912,12 @@ const finalTask = tasks.at(-1);
 				if (strictA1V4Rules || strictA2V2Rules) {
 					const blanks = (Array.isArray(task.lines) ? task.lines : []).flatMap(line => Array.isArray(line?.parts) ? line.parts.filter(part => part && typeof part === "object") : []);
 					const range = strictA1V5Rules ? structureRules.a1V5ClozeBlankRange : strictA1V4Rules ? structureRules.a1V4ClozeBlankRange : structureRules.a2V2ClozeBlankRange;
-					if (!strictA2V3Rules && (blanks.length < range.min || blanks.length > range.max)) errors.push(`${taskLabel}: requires ${range.min}-${range.max} cloze blanks; found ${blanks.length}.`);
+					if (strictA2V4Rules && (blanks.length < structureRules.a2V4ClozeBlankRange.min || blanks.length > structureRules.a2V4ClozeBlankRange.max)) errors.push(`${taskLabel}: A2 v4 requires ${structureRules.a2V4ClozeBlankRange.min}-${structureRules.a2V4ClozeBlankRange.max} cloze blanks; found ${blanks.length}.`);
+					if (!strictA2V3Rules && !strictA2V4Rules && (blanks.length < range.min || blanks.length > range.max)) errors.push(`${taskLabel}: requires ${range.min}-${range.max} cloze blanks; found ${blanks.length}.`);
 					if (strictA1V4Rules && Object.hasOwn(task, "distractors")) errors.push(`${taskLabel}: A1 v4 must not include distractors.`);
-					if (strictA2V2Rules) {
+					if (strictA2V4Rules) {
+						if (Object.hasOwn(task, "distractors")) errors.push(`${taskLabel}: A2 v4 must not include distractors.`);
+					} else if (strictA2V2Rules) {
 						const distractors = task.distractors;
 						if (!Array.isArray(distractors) || distractors.length < 1 || distractors.length > 2 || distractors.some(word => typeof word !== "string" || !/^[A-Za-z]+(?:['’-][A-Za-z]+)*$/u.test(word))) errors.push(`${taskLabel}: A2 v2 requires 1-2 single-word distractors.`);
 						else if (new Set([...distractors.map(normalizeText), ...blanks.map(part => normalizeText(part.blank))]).size !== new Set(blanks.map(part => normalizeText(part.blank))).size + distractors.length) errors.push(`${taskLabel}: distractors must be distinct and differ from answers.`);

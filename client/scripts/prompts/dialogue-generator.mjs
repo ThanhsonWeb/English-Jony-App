@@ -156,12 +156,14 @@ ${teachesContractions.length ? `- This lesson explicitly teaches: ${teachesContr
 		normalizedLevel === "a1" ? `\n\t\t\t"mcCategory": "comprehension",` : "";
 
 	const v6V4Range = (key) => structureRules[(isA1V6 ? "a1V6" : "a2V4") + key];
-	const v6V4ExerciseRules = isV6V4 ? `- Create ${v6V4Range("TaskCountRange").min}-${v6V4Range("TaskCountRange").max} total tasks: ${v6V4Range("FillBlankTaskRange").min}-${v6V4Range("FillBlankTaskRange").max} fillBlank, ${v6V4Range("ArrangeWordsRange").min}-${v6V4Range("ArrangeWordsRange").max} arrangeWords, ${v6V4Range("MultipleChoiceRange").min}-${v6V4Range("MultipleChoiceRange").max} multipleChoice and exactly one final dialogueCloze. Include ${isA1V6 ? "2-3" : "at least 2"} grammarNotes with bilingual detailed explanations and extraExample.
+	const v6V4ExerciseRules = isV6V4 ? `- Create ${v6V4Range("TaskCountRange").min}-${v6V4Range("TaskCountRange").max} total tasks: ${v6V4Range("FillBlankTaskRange").min}-${v6V4Range("FillBlankTaskRange").max} fillBlank, ${isA1V6 ? `${v6V4Range("ArrangeWordsRange").min}-${v6V4Range("ArrangeWordsRange").max} arrangeWords` : "no arrangeWords"}, ${v6V4Range("MultipleChoiceRange").min}-${v6V4Range("MultipleChoiceRange").max} multipleChoice and exactly one final dialogueCloze. Include ${isA1V6 ? "2-3" : "at least 2"} grammarNotes with bilingual detailed explanations and extraExample.
 - Multiple Choice quizType counts: ${isA1V6 ? "1-2 comprehension, 1 intent, 1 grammar and 1 response" : "2-3 comprehension, 1-2 intent, 1-2 grammar and 1-2 response"}. Mark grammar questions showGrammarBeforeQuestion: true and link each to a matching grammarNotes example.
-- arrangeWords: choose short dialogue lines of 4-8 words (also at A2) so the word tiles fit a phone screen. Never put arrangeWords on a line that already has a fillBlank. Put the shuffled tiles in words (one tile per word, keep punctuation attached to its word), the full line in answer, and never give the tiles in the correct order.
-- Every arrangeWords task needs instruction (equal to localized.instruction.vi) and explanation (equal to localized.explanation.vi) with vi and en; the explanation names the word-order point of that sentence, such as the question word first or the adjective before the noun.
-- Use at most one fillBlank per dialogueLineId. Never blank words with an apostrophe (I'll, let's, that's, don't...): contractions stay visible because learners mistype apostrophes on phones.
-- Spread the task types so learners do not meet the same type many times in a row. For each line, order fillBlank, then arrangeWords, then multipleChoice; keep lines in dialogue order and put the dialogueCloze last.
+${isA1V6 ? `- arrangeWords: choose short dialogue lines of 4-8 words so the word tiles fit a phone screen. Never put arrangeWords on a line that already has a fillBlank. Put the shuffled tiles in words (one tile per word, keep punctuation attached to its word), the full line in answer, and never give the tiles in the correct order.
+- Every arrangeWords task needs instruction (equal to localized.instruction.vi) and explanation (equal to localized.explanation.vi) with vi and en; the explanation names the word-order point of that sentence, such as the question word first or the adjective before the noun.`: "- A2 v4 has no arrangeWords tasks: practise sentences with more fillBlank and multipleChoice instead."}
+- Write grammarNotes and feedback in plain words a beginner understands. In Vietnamese avoid terms such as tính từ, âm tiết, động từ nguyên mẫu and so sánh nhất; show the pattern with short example words instead (sweet → sweeter, expensive → more expensive).
+${isA1V6 ? "" : `- The final dialogueCloze hides ${structureRules.a2V4ClozeBlankRange.min}-${structureRules.a2V4ClozeBlankRange.max} blanks (at most one per line) and has no distractors, so A2 learners review more words.
+`}- Use at most one fillBlank per dialogueLineId. Never blank words with an apostrophe (I'll, let's, that's, don't...): contractions stay visible because learners mistype apostrophes on phones.
+- Spread the task types so learners do not meet the same type many times in a row. For each line, order fillBlank, ${isA1V6 ? "then arrangeWords, " : ""}then multipleChoice; keep lines in dialogue order and put the dialogueCloze last.
 - Feedback must explain the specific word or choice. Never write generic feedback such as "dùng để diễn đạt ... trong câu này" or "This fits the situation".
 - Give every task a unique sequential numeric id; linked tasks must preserve their line's speaker, transcript, scene and audioUrl.` : "";
 
@@ -459,7 +461,7 @@ Final review:
 - Include every dialogue line in the original order.
 - Preserve every speaker exactly.
 - The completed cloze must reconstruct every original transcript exactly.
-- ${normalizedLevel === "a1" ? isA1V5 ? "Include 5-6 blanks spread throughout the dialogue and no distractors; lines without blanks must remain present." : "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? isA2V3 ? "Include at least one meaningful blank in every dialogue line and 1-2 distinct single-word distractors in task.distractors." : "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
+- ${normalizedLevel === "a1" ? isA1V5 ? "Include 5-6 blanks spread throughout the dialogue and no distractors; lines without blanks must remain present." : "Include 3-4 blanks in total and no distractors; lines without blanks must remain present." : normalizedLevel === "a2" ? isA2V4 ? "Include 8-10 blanks (at most one per line) and no distractors; lines without blanks must remain present." : isA2V3 ? "Include at least one meaningful blank in every dialogue line and 1-2 distinct single-word distractors in task.distractors." : "Include 5-7 blanks in total and 1-2 distinct single-word distractors in task.distractors; lines without blanks must remain present." : "Include useful blanks."}
 - Replace useful words or phrases with blanks.
 - Never blank character names or other proper names such as people, cities, countries, or languages; only hide meaningful English vocabulary or grammar words.
 - Keep every proper name visible in its original position.
@@ -672,7 +674,7 @@ ${isV6V4 ? `
 		{
 			"id": 3,
 			"type": "dialogueCloze",
-			${normalizedLevel === "a2" ? '"distractors": [""],' : ""}
+			${normalizedLevel === "a2" && !isA2V4 ? '"distractors": [""],' : ""}
 			"localized": {
 				"title": { "vi": "", "en": "" },
 				"instruction": { "vi": "", "en": "" }

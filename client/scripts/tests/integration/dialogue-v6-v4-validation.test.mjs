@@ -66,9 +66,10 @@ test("v6 enforces task counts per type", () => {
 });
 
 test("arrangeWords must use a short line, shuffled tiles and no fillBlank line", () => {
-	const draft = a2();
+	const draft = a1();
 	const task = draft.tasks.find((item) => item.type === "arrangeWords");
 	const fillBlankLine = draft.dialogue[0];
+	fillBlankLine.text = "It's so hot today. Let's get a cold drink right now.";
 	Object.assign(task, { dialogueLineId: 1, speaker: fillBlankLine.speaker, transcript: fillBlankLine.text, audioUrl: fillBlankLine.audioUrl, answer: fillBlankLine.text, words: fillBlankLine.text.split(" ") });
 	const errors = errorsOf(draft);
 	assert.match(errors, /4-8 words for mobile; found 11/);
@@ -121,23 +122,42 @@ test("A1 v6 allows I'll and warns about stiff full forms", () => {
 	assert.doesNotMatch(result.errors.join("\n"), /harder A1 contraction/);
 });
 
-test("v6/v4 prompts include the character bible and arrangeWords rules", () => {
+test("v6/v4 prompts include the character bible; only A1 v6 has arrangeWords rules", () => {
 	for (const config of [a1Config, a2Config]) {
 		const prompt = buildDialoguePrompt({ ...config, ...config.dialogues[0] });
 		assert.match(prompt, /CHARACTER BIBLE/);
 		assert.match(prompt, /Đà Nẵng/);
-		assert.match(prompt, /arrangeWords: choose short dialogue lines of 4-8 words/);
+		if (config === a1Config) assert.match(prompt, /arrangeWords: choose short dialogue lines of 4-8 words/);
+		else assert.match(prompt, /A2 v4 has no arrangeWords tasks/);
 		assert.doesNotMatch(prompt, /Chưa thống nhất/);
 	}
 });
 
 test("tasks on one line run fillBlank, arrangeWords, then multipleChoice", () => {
-	const draft = a2();
-	const line = draft.dialogue[11];
+	const draft = a1();
+	const line = draft.dialogue[7];
 	const order = buildGeneratedDialogueTasks(draft, {}).filter((task) => task.audioUrl === line.audioUrl).map((task) => task.type);
 	assert.deepEqual(order, ["arrangeWords", "multipleChoice"]);
 	const mixed = structuredClone(draft);
 	mixed.tasks.reverse();
 	const types = buildGeneratedDialogueTasks(mixed, {}).filter((task) => task.audioUrl === line.audioUrl).map((task) => task.type);
 	assert.deepEqual(types, ["arrangeWords", "multipleChoice"]);
+});
+
+test("A2 v4 has no arrangeWords: it asks for more fillBlank and multipleChoice", () => {
+	const draft = a2();
+	assert.equal(draft.tasks.some((task) => task.type === "arrangeWords"), false);
+	draft.tasks.splice(1, 0, { ...structuredClone(draft.tasks.find((task) => task.type === "fillBlank")), type: "arrangeWords" });
+	renumber(draft);
+	assert.match(errorsOf(draft), /A2 v4 requires 0-0 arrangeWords tasks/);
+});
+
+test("A2 v4 final review hides 8-10 words and has no distractors", () => {
+	const draft = a2();
+	const cloze = draft.tasks.at(-1);
+	const blanks = cloze.lines.flatMap((line) => line.parts.filter((part) => part && typeof part === "object"));
+	assert.ok(blanks.length >= 8 && blanks.length <= 10);
+	assert.equal(Object.hasOwn(cloze, "distractors"), false);
+	cloze.distractors = ["yesterday"];
+	assert.match(errorsOf(draft), /A2 v4 must not include distractors/);
 });
