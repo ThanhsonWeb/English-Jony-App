@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-little-lie-v6",
+  "dialogueId": "a-little-lie",
+  "characters": {
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    },
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé lỡ làm vỡ cửa sổ."
+    }
+  },
+  "entries": {
+    "word-noah": {
+      "word": "noah",
+      "meaning": "Noah",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn này",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "bị",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-broken": {
+      "word": "broken",
+      "meaning": "vỡ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-anything": {
+      "word": "anything",
+      "meaning": "điều gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-this-2": {
+      "word": "this",
+      "meaning": "chuyện này",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-anything-2": {
+      "word": "anything",
+      "meaning": "gì cả",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-look-2": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-worried": {
+      "word": "worried",
+      "meaning": "lo lắng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-honey": {
+      "word": "honey",
+      "meaning": "con yêu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-thinking": {
+      "word": "thinking",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-game": {
+      "word": "game",
+      "meaning": "trò chơi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-ball": {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "cạnh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trong cụm next to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-glass": {
+      "word": "glass",
+      "meaning": "mảnh kính",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-children": {
+      "word": "children",
+      "meaning": "trẻ em",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "giống",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "thế",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-telling": {
+      "word": "telling",
+      "meaning": "đang nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-truth": {
+      "word": "truth",
+      "meaning": "sự thật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "dạ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "chắc chắn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-always": {
+      "word": "always",
+      "meaning": "lúc nào cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "nói chuyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-just": {
+      "word": "just",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-tired": {
+      "word": "tired",
+      "meaning": "mệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được rồi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-after-dinner": {
+      "word": "after dinner",
+      "meaning": "sau bữa tối",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mom",
+      "text": "Noah, look. This window is broken.",
+      "translation": "Noah, nhìn này. Cửa sổ bị vỡ.",
+      "tokens": [
+        "Noah",
+        "look",
+        "This",
+        "window",
+        "is",
+        "broken"
+      ],
+      "words": [
+        "word-noah",
+        "word-look",
+        "word-this",
+        "word-window",
+        "word-is",
+        "word-broken"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Mom",
+      "text": "Do you know anything about this?",
+      "translation": "Con có biết gì về chuyện này không?",
+      "tokens": [
+        "Do",
+        "you",
+        "know",
+        "anything",
+        "about",
+        "this"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-know",
+        "word-anything",
+        "word-about",
+        "word-this-2"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Noah",
+      "text": "No, Mom. I don't know anything.",
+      "translation": "Dạ không mẹ. Con không biết gì hết.",
+      "tokens": [
+        "No",
+        "Mom",
+        "I",
+        "don't",
+        "know",
+        "anything"
+      ],
+      "words": [
+        "word-no",
+        "word-mom",
+        "word-i",
+        "word-don't",
+        "word-know",
+        "word-anything-2"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Mom",
+      "text": "But you look very worried, honey.",
+      "translation": "Nhưng trông con lo lắm, con yêu.",
+      "tokens": [
+        "But",
+        "you",
+        "look",
+        "very",
+        "worried",
+        "honey"
+      ],
+      "words": [
+        "word-but",
+        "word-you",
+        "word-look-2",
+        "word-very",
+        "word-worried",
+        "word-honey"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Noah",
+      "text": "I'm thinking about my new game.",
+      "translation": "Con đang nghĩ về trò chơi mới.",
+      "tokens": [
+        "I'm",
+        "thinking",
+        "about",
+        "my",
+        "new",
+        "game"
+      ],
+      "words": [
+        "word-i'm",
+        "word-thinking",
+        "word-about",
+        "word-my",
+        "word-new",
+        "word-game"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Mom",
+      "text": "There's a ball next to the glass.",
+      "translation": "Có quả bóng nằm cạnh mảnh kính kìa.",
+      "tokens": [
+        "There's",
+        "a",
+        "ball",
+        "next",
+        "to",
+        "the",
+        "glass"
+      ],
+      "words": [
+        "word-there's",
+        "word-a",
+        "word-ball",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-glass"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Noah",
+      "text": "Many children have a ball like that.",
+      "translation": "Nhiều bạn cũng có bóng giống vậy mà.",
+      "tokens": [
+        "Many",
+        "children",
+        "have",
+        "a",
+        "ball",
+        "like",
+        "that"
+      ],
+      "words": [
+        "word-many",
+        "word-children",
+        "word-have",
+        "word-a",
+        "word-ball",
+        "word-like",
+        "word-that"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Mom",
+      "text": "Are you telling me the truth?",
+      "translation": "Con đang nói thật với mẹ chứ?",
+      "tokens": [
+        "Are",
+        "you",
+        "telling",
+        "me",
+        "the",
+        "truth"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-telling",
+        "word-me",
+        "word-the",
+        "word-truth"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Noah",
+      "text": "Yes, Mom. I'm very sure.",
+      "translation": "Dạ thật mẹ. Con chắc chắn mà.",
+      "tokens": [
+        "Yes",
+        "Mom",
+        "I'm",
+        "very",
+        "sure"
+      ],
+      "words": [
+        "word-yes",
+        "word-mom",
+        "word-i'm-2",
+        "word-very",
+        "word-sure"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mom",
+      "text": "You can always talk to me.",
+      "translation": "Con lúc nào cũng nói với mẹ được.",
+      "tokens": [
+        "You",
+        "can",
+        "always",
+        "talk",
+        "to",
+        "me"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-always",
+        "word-talk",
+        "word-to-2",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Noah",
+      "text": "I know, Mom. I'm just tired.",
+      "translation": "Con biết mẹ. Con chỉ mệt thôi.",
+      "tokens": [
+        "I",
+        "know",
+        "Mom",
+        "I'm",
+        "just",
+        "tired"
+      ],
+      "words": [
+        "word-i",
+        "word-know",
+        "word-mom",
+        "word-i'm-2",
+        "word-just",
+        "word-tired"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "Okay. We can talk after dinner.",
+      "translation": "Ừ. Ăn tối xong mình nói chuyện.",
+      "tokens": [
+        "Okay",
+        "We",
+        "can",
+        "talk",
+        "after",
+        "dinner"
+      ],
+      "words": [
+        "word-okay",
+        "word-we",
+        "word-can",
+        "word-talk",
+        "word-after",
+        "word-dinner"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "after dinner",
+          "entry": "phrase-after-dinner"
+        }
+      ]
+    }
+  }
+}

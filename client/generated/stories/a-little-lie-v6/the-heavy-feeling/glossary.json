@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-little-lie-v6",
+  "dialogueId": "the-heavy-feeling",
+  "characters": {
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    },
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé lỡ làm vỡ cửa sổ."
+    }
+  },
+  "entries": {
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-aren't": {
+      "word": "aren't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-eating": {
+      "word": "eating",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "lắm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "đói",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-fix": {
+      "word": "fix",
+      "meaning": "sửa",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái kia",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-worried": {
+      "word": "worried",
+      "meaning": "lo lắng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "chuyện đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "ừ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "chuyện gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-happens": {
+      "word": "happens",
+      "meaning": "xảy ra",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-feel": {
+      "word": "feel",
+      "meaning": "cảm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-bad": {
+      "word": "bad",
+      "meaning": "áy náy",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "phrase-feel-bad": {
+      "word": "feel bad",
+      "meaning": "áy náy",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-answer": {
+      "word": "answer",
+      "meaning": "câu trả lời",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không phải là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-truth": {
+      "word": "truth",
+      "meaning": "sự thật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "không sao",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "cứ dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-noah": {
+      "word": "noah",
+      "meaning": "Noah",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-take-your-time": {
+      "word": "take your time",
+      "meaning": "cứ từ từ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-scared": {
+      "word": "scared",
+      "meaning": "sợ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "mắc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-mistakes": {
+      "word": "mistakes",
+      "meaning": "lỗi lầm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-sometimes": {
+      "word": "sometimes",
+      "meaning": "đôi khi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "kể",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "mọi chuyện",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mom",
+      "text": "Why aren't you eating your dinner?",
+      "translation": "Sao con không ăn cơm tối?",
+      "tokens": [
+        "Why",
+        "aren't",
+        "you",
+        "eating",
+        "your",
+        "dinner"
+      ],
+      "words": [
+        "word-why",
+        "word-aren't",
+        "word-you",
+        "word-eating",
+        "word-your",
+        "word-dinner"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Noah",
+      "text": "I'm not very hungry tonight, Mom.",
+      "translation": "Tối nay con không đói lắm mẹ.",
+      "tokens": [
+        "I'm",
+        "not",
+        "very",
+        "hungry",
+        "tonight",
+        "Mom"
+      ],
+      "words": [
+        "word-i'm",
+        "word-not",
+        "word-very",
+        "word-hungry",
+        "word-tonight",
+        "word-mom"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Mom",
+      "text": "I need to fix that window soon.",
+      "translation": "Mẹ cần sửa cái cửa sổ sớm.",
+      "tokens": [
+        "I",
+        "need",
+        "to",
+        "fix",
+        "that",
+        "window",
+        "soon"
+      ],
+      "words": [
+        "word-i",
+        "word-need",
+        "word-to",
+        "word-fix",
+        "word-that",
+        "word-window",
+        "word-soon"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Noah",
+      "text": "You look really worried about it.",
+      "translation": "Trông mẹ lo chuyện đó quá.",
+      "tokens": [
+        "You",
+        "look",
+        "really",
+        "worried",
+        "about",
+        "it"
+      ],
+      "words": [
+        "word-you-2",
+        "word-look",
+        "word-really",
+        "word-worried",
+        "word-about",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Mom",
+      "text": "Yes, and I don't know what happens there.",
+      "translation": "Ừ, mà mẹ chẳng hiểu chuyện gì xảy ra.",
+      "tokens": [
+        "Yes",
+        "and",
+        "I",
+        "don't",
+        "know",
+        "what",
+        "happens",
+        "there"
+      ],
+      "words": [
+        "word-yes",
+        "word-and",
+        "word-i",
+        "word-don't",
+        "word-know",
+        "word-what",
+        "word-happens",
+        "word-there"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Noah",
+      "text": "I feel bad about the window.",
+      "translation": "Con thấy áy náy chuyện cửa sổ.",
+      "tokens": [
+        "I",
+        "feel",
+        "bad",
+        "about",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-i-2",
+        "word-feel",
+        "word-bad",
+        "word-about",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "feel bad",
+          "entry": "phrase-feel-bad"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Mom",
+      "text": "Why do you feel bad about it?",
+      "translation": "Sao con lại áy náy?",
+      "tokens": [
+        "Why",
+        "do",
+        "you",
+        "feel",
+        "bad",
+        "about",
+        "it"
+      ],
+      "words": [
+        "word-why",
+        "word-do",
+        "word-you",
+        "word-feel",
+        "word-bad",
+        "word-about",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Noah",
+      "text": "My answer today isn't the truth.",
+      "translation": "Câu con trả lời hôm nay không thật.",
+      "tokens": [
+        "My",
+        "answer",
+        "today",
+        "isn't",
+        "the",
+        "truth"
+      ],
+      "words": [
+        "word-my",
+        "word-answer",
+        "word-today",
+        "word-isn't",
+        "word-the",
+        "word-truth"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Mom",
+      "text": "It's okay. Take your time, Noah.",
+      "translation": "Không sao. Con cứ từ từ.",
+      "tokens": [
+        "It's",
+        "okay",
+        "Take",
+        "your",
+        "time",
+        "Noah"
+      ],
+      "words": [
+        "word-it's",
+        "word-okay",
+        "word-take",
+        "word-your",
+        "word-time",
+        "word-noah"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "Take your time",
+          "entry": "phrase-take-your-time"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Noah",
+      "text": "I'm scared, but I want to talk.",
+      "translation": "Con sợ, nhưng con muốn nói.",
+      "tokens": [
+        "I'm",
+        "scared",
+        "but",
+        "I",
+        "want",
+        "to",
+        "talk"
+      ],
+      "words": [
+        "word-i'm",
+        "word-scared",
+        "word-but",
+        "word-i-2",
+        "word-want",
+        "word-to",
+        "word-talk"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Mom",
+      "text": "Everyone can make mistakes sometimes.",
+      "translation": "Ai cũng có lúc mắc lỗi mà.",
+      "tokens": [
+        "Everyone",
+        "can",
+        "make",
+        "mistakes",
+        "sometimes"
+      ],
+      "words": [
+        "word-everyone",
+        "word-can",
+        "word-make",
+        "word-mistakes",
+        "word-sometimes"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Noah",
+      "text": "Can I tell you everything now?",
+      "translation": "Giờ con kể hết cho mẹ được không?",
+      "tokens": [
+        "Can",
+        "I",
+        "tell",
+        "you",
+        "everything",
+        "now"
+      ],
+      "words": [
+        "word-can-2",
+        "word-i-2",
+        "word-tell",
+        "word-you-2",
+        "word-everything",
+        "word-now"
+      ],
+      "phrases": []
+    }
+  }
+}

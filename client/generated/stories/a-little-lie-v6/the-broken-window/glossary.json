@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-little-lie-v6",
+  "dialogueId": "the-broken-window",
+  "characters": {
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé lỡ làm vỡ cửa sổ."
+    },
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    }
+  },
+  "entries": {
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-ball": {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-inside": {
+      "word": "inside",
+      "meaning": "ở trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the-2": {
+      "word": "the",
+      "meaning": "ngôi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-house": {
+      "word": "house",
+      "meaning": "nhà",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-angry": {
+      "word": "angry",
+      "meaning": "giận",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sắp, sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-noah": {
+      "word": "noah",
+      "meaning": "Noah",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "trợ động từ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-noise": {
+      "word": "noise",
+      "meaning": "tiếng động",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-just": {
+      "word": "just",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-playing": {
+      "word": "playing",
+      "meaning": "chơi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the-3": {
+      "word": "the",
+      "meaning": "mảnh",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-garden": {
+      "word": "garden",
+      "meaning": "vườn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp đỡ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bit": {
+      "word": "bit",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-scared": {
+      "word": "scared",
+      "meaning": "sợ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-a-bit": {
+      "word": "a bit",
+      "meaning": "một chút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-what's": {
+      "word": "what's",
+      "meaning": "chuyện gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-wrong": {
+      "word": "wrong",
+      "meaning": "không ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-be-2": {
+      "word": "be",
+      "meaning": "trở nên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-sad": {
+      "word": "sad",
+      "meaning": "buồn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-truth": {
+      "word": "truth",
+      "meaning": "sự thật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-minute": {
+      "word": "minute",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-a-minute": {
+      "word": "a minute",
+      "meaning": "một chút thời gian",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "trong cụm Of course",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm-3": {
+      "word": "i'm",
+      "meaning": "mẹ đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-waiting": {
+      "word": "waiting",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-inside-2": {
+      "word": "inside",
+      "meaning": "ở trong",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên rồi",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Noah",
+      "text": "Oh no! Look at the window.",
+      "translation": "Ôi không! Nhìn cái cửa sổ kìa.",
+      "tokens": [
+        "Oh",
+        "no",
+        "Look",
+        "at",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-look",
+        "word-at",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Noah",
+      "text": "My ball is inside the house now.",
+      "translation": "Giờ quả bóng của mình ở trong nhà rồi.",
+      "tokens": [
+        "My",
+        "ball",
+        "is",
+        "inside",
+        "the",
+        "house",
+        "now"
+      ],
+      "words": [
+        "word-my",
+        "word-ball",
+        "word-is",
+        "word-inside",
+        "word-the-2",
+        "word-house",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Noah",
+      "text": "Mom is going to be very angry.",
+      "translation": "Mẹ sẽ giận lắm cho coi.",
+      "tokens": [
+        "Mom",
+        "is",
+        "going",
+        "to",
+        "be",
+        "very",
+        "angry"
+      ],
+      "words": [
+        "word-mom",
+        "word-is-2",
+        "word-going",
+        "word-to",
+        "word-be",
+        "word-very",
+        "word-angry"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Mom",
+      "text": "Noah, where does that noise come from?",
+      "translation": "Noah, tiếng động đó ở đâu ra vậy?",
+      "tokens": [
+        "Noah",
+        "where",
+        "does",
+        "that",
+        "noise",
+        "come",
+        "from"
+      ],
+      "words": [
+        "word-noah",
+        "word-where",
+        "word-does",
+        "word-that",
+        "word-noise",
+        "word-come",
+        "word-from"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Noah",
+      "text": "I'm just playing in the garden, Mom.",
+      "translation": "Con chỉ đang chơi ngoài vườn thôi mẹ.",
+      "tokens": [
+        "I'm",
+        "just",
+        "playing",
+        "in",
+        "the",
+        "garden",
+        "Mom"
+      ],
+      "words": [
+        "word-i'm",
+        "word-just",
+        "word-playing",
+        "word-in",
+        "word-the-3",
+        "word-garden",
+        "word-mom"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Mom",
+      "text": "Are you okay? Do you need help?",
+      "translation": "Con ổn không? Có cần mẹ giúp không?",
+      "tokens": [
+        "Are",
+        "you",
+        "okay",
+        "Do",
+        "you",
+        "need",
+        "help"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-okay",
+        "word-do",
+        "word-you",
+        "word-need",
+        "word-help"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Noah",
+      "text": "I'm okay, but I'm a bit scared.",
+      "translation": "Con không sao, nhưng con hơi sợ.",
+      "tokens": [
+        "I'm",
+        "okay",
+        "but",
+        "I'm",
+        "a",
+        "bit",
+        "scared"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-okay",
+        "word-but",
+        "word-i'm-2",
+        "word-a",
+        "word-bit",
+        "word-scared"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "a bit",
+          "entry": "phrase-a-bit"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Mom",
+      "text": "You can tell me what's wrong.",
+      "translation": "Có chuyện gì con cứ nói với mẹ.",
+      "tokens": [
+        "You",
+        "can",
+        "tell",
+        "me",
+        "what's",
+        "wrong"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-tell",
+        "word-me",
+        "word-what's",
+        "word-wrong"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Noah",
+      "text": "I don't want you to be sad.",
+      "translation": "Con không muốn mẹ buồn.",
+      "tokens": [
+        "I",
+        "don't",
+        "want",
+        "you",
+        "to",
+        "be",
+        "sad"
+      ],
+      "words": [
+        "word-i",
+        "word-don't",
+        "word-want",
+        "word-you-2",
+        "word-to",
+        "word-be-2",
+        "word-sad"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mom",
+      "text": "Please tell me the truth, Noah.",
+      "translation": "Noah, nói thật cho mẹ nghe đi.",
+      "tokens": [
+        "Please",
+        "tell",
+        "me",
+        "the",
+        "truth",
+        "Noah"
+      ],
+      "words": [
+        "word-please",
+        "word-tell",
+        "word-me",
+        "word-the",
+        "word-truth",
+        "word-noah"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Noah",
+      "text": "Can I have a minute, Mom?",
+      "translation": "Mẹ cho con một chút được không?",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "a",
+        "minute",
+        "Mom"
+      ],
+      "words": [
+        "word-can-2",
+        "word-i",
+        "word-have",
+        "word-a",
+        "word-minute",
+        "word-mom"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "a minute",
+          "entry": "phrase-a-minute"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "Of course. I'm waiting inside.",
+      "translation": "Được con. Mẹ đợi trong nhà.",
+      "tokens": [
+        "Of",
+        "course",
+        "I'm",
+        "waiting",
+        "inside"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-i'm-3",
+        "word-waiting",
+        "word-inside-2"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "a-little-lie-v6",
+  "dialogueId": "telling-the-truth",
+  "characters": {
+    "Noah": {
+      "meaning": "Noah",
+      "role": "Cậu bé lỡ làm vỡ cửa sổ."
+    },
+    "Mom": {
+      "meaning": "Mom",
+      "role": "Mẹ của Noah."
+    }
+  },
+  "entries": {
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-broken": {
+      "word": "broken",
+      "meaning": "bị vỡ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của con",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-mistake": {
+      "word": "mistake",
+      "meaning": "lỗi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ball": {
+      "word": "ball",
+      "meaning": "quả bóng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "con thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-lie": {
+      "word": "lie",
+      "meaning": "lời nói dối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "vì",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-telling": {
+      "word": "telling",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-truth": {
+      "word": "truth",
+      "meaning": "sự thật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mẹ thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-little-2": {
+      "word": "little",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-sad": {
+      "word": "sad",
+      "meaning": "buồn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-a-little": {
+      "word": "a little",
+      "meaning": "hơi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "mẹ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "vẫn còn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-angry": {
+      "word": "angry",
+      "meaning": "giận",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-telling-2": {
+      "word": "telling",
+      "meaning": "việc nói",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-important": {
+      "word": "important",
+      "meaning": "quan trọng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "con",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-fix": {
+      "word": "fix",
+      "meaning": "sửa",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-fix-it-together": {
+      "word": "fix it together",
+      "meaning": "cùng nhau sửa",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm-3": {
+      "word": "i'm",
+      "meaning": "con đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "trở nên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-honest": {
+      "word": "honest",
+      "meaning": "trung thực",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "lần",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-every-time": {
+      "word": "every time",
+      "meaning": "lần nào cũng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-proud": {
+      "word": "proud",
+      "meaning": "tự hào",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-noah": {
+      "word": "noah",
+      "meaning": "Noah",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-proud-of": {
+      "word": "proud of",
+      "meaning": "tự hào về",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Noah",
+      "text": "Mom, the broken window is my mistake.",
+      "translation": "Mẹ ơi, cửa sổ vỡ là lỗi của con.",
+      "tokens": [
+        "Mom",
+        "the",
+        "broken",
+        "window",
+        "is",
+        "my",
+        "mistake"
+      ],
+      "words": [
+        "word-mom",
+        "word-the",
+        "word-broken",
+        "word-window",
+        "word-is",
+        "word-my",
+        "word-mistake"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Noah",
+      "text": "My ball is the problem. I'm sorry.",
+      "translation": "Là tại quả bóng của con. Con xin lỗi.",
+      "tokens": [
+        "My",
+        "ball",
+        "is",
+        "the",
+        "problem",
+        "I'm",
+        "sorry"
+      ],
+      "words": [
+        "word-my",
+        "word-ball",
+        "word-is",
+        "word-the",
+        "word-problem",
+        "word-i'm",
+        "word-sorry"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Noah",
+      "text": "I'm really sorry about my little lie.",
+      "translation": "Con xin lỗi vì đã nói dối mẹ.",
+      "tokens": [
+        "I'm",
+        "really",
+        "sorry",
+        "about",
+        "my",
+        "little",
+        "lie"
+      ],
+      "words": [
+        "word-i'm",
+        "word-really",
+        "word-sorry",
+        "word-about",
+        "word-my",
+        "word-little",
+        "word-lie"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Mom",
+      "text": "Thank you for telling me the truth.",
+      "translation": "Cảm ơn con đã nói thật với mẹ.",
+      "tokens": [
+        "Thank",
+        "you",
+        "for",
+        "telling",
+        "me",
+        "the",
+        "truth"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-for",
+        "word-telling",
+        "word-me",
+        "word-the",
+        "word-truth"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Mom",
+      "text": "I'm a little sad about the lie.",
+      "translation": "Mẹ hơi buồn vì con nói dối.",
+      "tokens": [
+        "I'm",
+        "a",
+        "little",
+        "sad",
+        "about",
+        "the",
+        "lie"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-a",
+        "word-little-2",
+        "word-sad",
+        "word-about",
+        "word-the",
+        "word-lie"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "a little",
+          "entry": "phrase-a-little"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Noah",
+      "text": "Are you still angry with me?",
+      "translation": "Mẹ còn giận con không?",
+      "tokens": [
+        "Are",
+        "you",
+        "still",
+        "angry",
+        "with",
+        "me"
+      ],
+      "words": [
+        "word-are",
+        "word-you-2",
+        "word-still",
+        "word-angry",
+        "word-with",
+        "word-me-2"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Mom",
+      "text": "No, I'm not angry with you.",
+      "translation": "Không, mẹ không giận con.",
+      "tokens": [
+        "No",
+        "I'm",
+        "not",
+        "angry",
+        "with",
+        "you"
+      ],
+      "words": [
+        "word-no",
+        "word-i'm-2",
+        "word-not",
+        "word-angry",
+        "word-with",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Mom",
+      "text": "Telling the truth is very important.",
+      "translation": "Nói thật là rất quan trọng.",
+      "tokens": [
+        "Telling",
+        "the",
+        "truth",
+        "is",
+        "very",
+        "important"
+      ],
+      "words": [
+        "word-telling-2",
+        "word-the",
+        "word-truth",
+        "word-is-2",
+        "word-very",
+        "word-important"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Noah",
+      "text": "Can I help you with the window?",
+      "translation": "Con phụ mẹ sửa cửa sổ được không?",
+      "tokens": [
+        "Can",
+        "I",
+        "help",
+        "you",
+        "with",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-can",
+        "word-i",
+        "word-help",
+        "word-you-2",
+        "word-with",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mom",
+      "text": "Yes, we can fix it together.",
+      "translation": "Được, mình cùng sửa.",
+      "tokens": [
+        "Yes",
+        "we",
+        "can",
+        "fix",
+        "it",
+        "together"
+      ],
+      "words": [
+        "word-yes",
+        "word-we",
+        "word-can-2",
+        "word-fix",
+        "word-it",
+        "word-together"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "fix it together",
+          "entry": "phrase-fix-it-together"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Noah",
+      "text": "I'm going to be honest every time.",
+      "translation": "Lần nào con cũng sẽ nói thật.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "be",
+        "honest",
+        "every",
+        "time"
+      ],
+      "words": [
+        "word-i'm-3",
+        "word-going",
+        "word-to",
+        "word-be",
+        "word-honest",
+        "word-every",
+        "word-time"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "text": "every time",
+          "entry": "phrase-every-time"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Mom",
+      "text": "I'm very proud of you, Noah.",
+      "translation": "Mẹ tự hào về con lắm, Noah.",
+      "tokens": [
+        "I'm",
+        "very",
+        "proud",
+        "of",
+        "you",
+        "Noah"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-very",
+        "word-proud",
+        "word-of",
+        "word-you",
+        "word-noah"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "proud of",
+          "entry": "phrase-proud-of"
+        }
+      ]
+    }
+  }
+}

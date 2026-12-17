@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — story: a-little-lie-v6/the-broken-window
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=a-little-lie-v6, dialogueId=the-broken-window, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- a-little-lie-v6 the-broken-window
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "a-little-lie-v6",
+    "dialogueId": "the-broken-window",
+    "title": "Ô cửa sổ bị vỡ",
+    "level": "a1",
+    "situation": "Noah đá bóng làm vỡ cửa sổ. Mẹ chạy ra hỏi, còn Noah sợ không dám nói.",
+    "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+    "thumbnail": "/stories/a-little-lie/thumbnails/the-broken-window.png",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Lời nói dối nhỏ (thử v6)",
+        "en": "A Little Lie (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: nói thật và nhận lỗi.",
+        "en": "A1 v6 rules test: telling the truth."
+      },
+      "title": {
+        "vi": "Ô cửa sổ bị vỡ",
+        "en": "The Broken Window"
+      },
+      "description": {
+        "vi": "Noah đá bóng làm vỡ cửa sổ. Mẹ chạy ra hỏi, còn Noah sợ không dám nói.",
+        "en": "Noah's ball breaks a window. Mom comes to check, but Noah is too scared to explain."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Noah",
+      "text": "Oh no! Look at the window.",
+      "translation": "Ôi không! Nhìn cái cửa sổ kìa.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Noah",
+      "text": "My ball is inside the house now.",
+      "translation": "Giờ quả bóng của mình ở trong nhà rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-02.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Noah",
+      "text": "Mom is going to be very angry.",
+      "translation": "Mẹ sẽ giận lắm cho coi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-03.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Mom",
+      "text": "Noah, where does that noise come from?",
+      "translation": "Noah, tiếng động đó ở đâu ra vậy?",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/mom-01.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Noah",
+      "text": "I'm just playing in the garden, Mom.",
+      "translation": "Con chỉ đang chơi ngoài vườn thôi mẹ.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-04.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Mom",
+      "text": "Are you okay? Do you need help?",
+      "translation": "Con ổn không? Có cần mẹ giúp không?",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/mom-02.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Noah",
+      "text": "I'm okay, but I'm a bit scared.",
+      "translation": "Con không sao, nhưng con hơi sợ.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-05.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Mom",
+      "text": "You can tell me what's wrong.",
+      "translation": "Có chuyện gì con cứ nói với mẹ.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/mom-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Noah",
+      "text": "I don't want you to be sad.",
+      "translation": "Con không muốn mẹ buồn.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-06.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Mom",
+      "text": "Please tell me the truth, Noah.",
+      "translation": "Noah, nói thật cho mẹ nghe đi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/mom-04.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Noah",
+      "text": "Can I have a minute, Mom?",
+      "translation": "Mẹ cho con một chút được không?",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/noah-07.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Mom",
+      "text": "Of course. I'm waiting inside.",
+      "translation": "Được con. Mẹ đợi trong nhà.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-v6/the-broken-window/audio/mom-05.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "window",
+      "pronunciation": "/ˈwɪndoʊ/",
+      "meaning": "cửa sổ",
+      "example": "Oh no! Look at the window.",
+      "exampleVietnamese": "Ôi không! Nhìn cái cửa sổ kìa."
+    },
+    {
+      "word": "angry",
+      "pronunciation": "/ˈæŋɡri/",
+      "meaning": "giận",
+      "example": "Mom is going to be very angry.",
+      "exampleVietnamese": "Mẹ sẽ giận lắm cho coi."
+    },
+    {
+      "word": "noise",
+      "pronunciation": "/nɔɪz/",
+      "meaning": "tiếng động",
+      "example": "Noah, where does that noise come from?",
+      "exampleVietnamese": "Noah, tiếng động đó ở đâu ra vậy?"
+    },
+    {
+      "word": "garden",
+      "pronunciation": "/ˈɡɑːrdən/",
+      "meaning": "vườn",
+      "example": "I'm just playing in the garden, Mom.",
+      "exampleVietnamese": "Con chỉ đang chơi ngoài vườn thôi mẹ."
+    },
+    {
+      "word": "scared",
+      "pronunciation": "/skerd/",
+      "meaning": "sợ",
+      "example": "I'm okay, but I'm a bit scared.",
+      "exampleVietnamese": "Con không sao, nhưng con hơi sợ."
+    },
+    {
+      "word": "truth",
+      "pronunciation": "/truːθ/",
+      "meaning": "sự thật",
+      "example": "Please tell me the truth, Noah.",
+      "exampleVietnamese": "Noah, nói thật cho mẹ nghe đi."
+    },
+    {
+      "word": "a minute",
+      "pronunciation": "/ə ˈmɪnɪt/",
+      "meaning": "một chút thời gian",
+      "example": "Can I have a minute, Mom?",
+      "exampleVietnamese": "Mẹ cho con một chút được không?"
+    }
+  ]
+}

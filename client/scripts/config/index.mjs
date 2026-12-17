@@ -30,6 +30,8 @@ import gratefulV6 from "./stories/grateful-v6.mjs";
 import aSmallSurprise from "./stories/a-small-surprise.mjs";
 import theBoyWhoWasAfraidToFall from "./stories/the-boy-who-was-afraid-to-fall.mjs";
 import aLittleLie from "./stories/a-little-lie.mjs";
+import lieA2V4 from "./stories/a-little-lie-a2-v4.mjs";
+import lieV6 from "./stories/a-little-lie-v6.mjs";
 import narutoSeason1 from "./anime/naruto-season-1.mjs";
 import conanSeason1 from "./anime/conan-season-1.mjs";
 
@@ -60,6 +62,8 @@ export const dialogueCourseConfigs = [
 ];
 
 export const storyCourseConfigs = [
+	lieA2V4,
+	lieV6,
 	tenA2V4,
 	tenV6,
 	gratefulA2V4,

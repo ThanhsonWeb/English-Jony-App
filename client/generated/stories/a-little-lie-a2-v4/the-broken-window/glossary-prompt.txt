@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — story: a-little-lie-a2-v4/the-broken-window
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=a-little-lie-a2-v4, dialogueId=the-broken-window, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- a-little-lie-a2-v4 the-broken-window
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "a-little-lie-a2-v4",
+    "dialogueId": "the-broken-window",
+    "title": "Ô cửa sổ bị vỡ",
+    "level": "a2",
+    "situation": "Noah đá bóng quá mạnh làm vỡ cửa sổ. Mẹ nghe tiếng động và hỏi, nhưng cậu chưa dám nói.",
+    "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+    "thumbnail": "/stories/a-little-lie/thumbnails/the-broken-window.png",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Lời nói dối nhỏ (thử v4)",
+        "en": "A Little Lie (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: nói thật và nhận lỗi.",
+        "en": "A2 v4 rules test: telling the truth."
+      },
+      "title": {
+        "vi": "Ô cửa sổ bị vỡ",
+        "en": "The Broken Window"
+      },
+      "description": {
+        "vi": "Noah đá bóng quá mạnh làm vỡ cửa sổ. Mẹ nghe tiếng động và hỏi, nhưng cậu chưa dám nói.",
+        "en": "Noah kicks the ball too hard and breaks a window. Mom hears it, but he is not ready to tell."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Noah",
+      "text": "Oh no! I kicked the ball too hard, and the window broke.",
+      "translation": "Ôi không! Mình đá mạnh quá, vỡ cửa sổ rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Noah",
+      "text": "Mom told me not to play so close to the house.",
+      "translation": "Mẹ đã dặn đừng chơi sát nhà rồi mà.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-02.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Noah",
+      "text": "If she sees this, she will be really upset with me.",
+      "translation": "Mẹ mà thấy là buồn mình lắm.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-03.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Mom",
+      "text": "Noah, I heard a loud noise while I was cooking. What happened?",
+      "translation": "Noah, mẹ đang nấu ăn thì nghe tiếng to. Chuyện gì vậy?",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-01.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Noah",
+      "text": "Nothing serious, Mom. I was just playing in the garden.",
+      "translation": "Không có gì đâu mẹ. Con chơi ngoài vườn thôi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-04.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Mom",
+      "text": "Are you sure? You sound more nervous than usual.",
+      "translation": "Chắc không? Nghe con lo hơn mọi khi đó.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-02.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Noah",
+      "text": "I'm fine, but I fell when I was running after the ball.",
+      "translation": "Con không sao, chạy theo bóng nên bị ngã.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-05.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Mom",
+      "text": "Did you hurt yourself? Show me your knee so I can check.",
+      "translation": "Con có đau không? Đưa đầu gối mẹ xem.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Noah",
+      "text": "No, it doesn't hurt. I just feel a bit shaky.",
+      "translation": "Dạ không đau. Con chỉ hơi run thôi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-06.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Mom",
+      "text": "You should come inside and drink some water.",
+      "translation": "Con nên vào nhà uống chút nước đi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-04.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Noah",
+      "text": "Can I stay here for a minute before I come in?",
+      "translation": "Con ở đây một chút rồi vào được không?",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-07.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Mom",
+      "text": "Okay, but don't be long, because lunch is almost ready.",
+      "translation": "Được, mà đừng lâu, sắp ăn trưa rồi.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-05.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Noah",
+      "text": "I promise. I'll be there in a few minutes.",
+      "translation": "Con hứa. Vài phút nữa con vào.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-08.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Mom",
+      "text": "Good. We can talk if something is bothering you.",
+      "translation": "Ngoan. Có gì khó chịu thì mình nói chuyện.",
+      "practicePriority": "important",
+      "scene": "/stories/a-little-lie/the-broken-window/bg.png",
+      "audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "upset",
+      "pronunciation": "/ˌʌpˈset/",
+      "meaning": "buồn, bực",
+      "example": "If she sees this, she will be really upset with me.",
+      "exampleVietnamese": "Mẹ mà thấy là buồn mình lắm."
+    },
+    {
+      "word": "nervous",
+      "pronunciation": "/ˈnɜːrvəs/",
+      "meaning": "lo lắng, hồi hộp",
+      "example": "Are you sure? You sound more nervous than usual.",
+      "exampleVietnamese": "Chắc không? Nghe con lo hơn mọi khi đó."
+    },
+    {
+      "word": "knee",
+      "pronunciation": "/niː/",
+      "meaning": "đầu gối",
+      "example": "Did you hurt yourself? Show me your knee so I can check.",
+      "exampleVietnamese": "Con có đau không? Đưa đầu gối mẹ xem."
+    },
+    {
+      "word": "shaky",
+      "pronunciation": "/ˈʃeɪki/",
+      "meaning": "run",
+      "example": "No, it doesn't hurt. I just feel a bit shaky.",
+      "exampleVietnamese": "Dạ không đau. Con chỉ hơi run thôi."
+    },
+    {
+      "word": "bothering",
+      "pronunciation": "/ˈbɑːðərɪŋ/",
+      "meaning": "làm khó chịu",
+      "example": "Good. We can talk if something is bothering you.",
+      "exampleVietnamese": "Ngoan. Có gì khó chịu thì mình nói chuyện."
+    },
+    {
+      "word": "serious",
+      "pronunciation": "/ˈsɪriəs/",
+      "meaning": "nghiêm trọng",
+      "example": "Nothing serious, Mom. I was just playing in the garden.",
+      "exampleVietnamese": "Không có gì đâu mẹ. Con chơi ngoài vườn thôi."
+    },
+    {
+      "word": "close to",
+      "pronunciation": "/kloʊs tuː/",
+      "meaning": "gần, sát",
+      "example": "Mom told me not to play so close to the house.",
+      "exampleVietnamese": "Mẹ đã dặn đừng chơi sát nhà rồi mà."
+    },
+    {
+      "word": "a loud noise",
+      "pronunciation": "/ə laʊd nɔɪz/",
+      "meaning": "tiếng động lớn",
+      "example": "Noah, I heard a loud noise while I was cooking. What happened?",
+      "exampleVietnamese": "Noah, mẹ đang nấu ăn thì nghe tiếng to. Chuyện gì vậy?"
+    },
+    {
+      "word": "come inside",
+      "pronunciation": "/kʌm ˌɪnˈsaɪd/",
+      "meaning": "vào nhà",
+      "example": "You should come inside and drink some water.",
+      "exampleVietnamese": "Con nên vào nhà uống chút nước đi."
+    },
+    {
+      "word": "a few minutes",
+      "pronunciation": "/ə fjuː ˈmɪnɪts/",
+      "meaning": "vài phút",
+      "example": "I promise. I'll be there in a few minutes.",
+      "exampleVietnamese": "Con hứa. Vài phút nữa con vào."
+    }
+  ]
+}
