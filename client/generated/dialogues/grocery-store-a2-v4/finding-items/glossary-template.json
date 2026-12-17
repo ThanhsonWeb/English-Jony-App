@@ -1,0 +1,885 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-a2-v4",
+  "dialogueId": "finding-items",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Lee": {
+      "meaning": "Lee",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-checked": {
+      "word": "checked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fridge": {
+      "word": "fridge",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ran": {
+      "word": "ran",
+      "meaning": "",
+      "pos": []
+    },
+    "word-out": {
+      "word": "out",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-milk": {
+      "word": "milk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-eggs": {
+      "word": "eggs",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tomorrow": {
+      "word": "tomorrow",
+      "meaning": "",
+      "pos": []
+    },
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fresh": {
+      "word": "fresh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bread": {
+      "word": "bread",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bakery": {
+      "word": "bakery",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fruit": {
+      "word": "fruit",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    },
+    "word-strawberries": {
+      "word": "strawberries",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-popular": {
+      "word": "popular",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "",
+      "pos": []
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bananas": {
+      "word": "bananas",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-these": {
+      "word": "these",
+      "meaning": "",
+      "pos": []
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "",
+      "pos": []
+    },
+    "word-expensive": {
+      "word": "expensive",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-apples": {
+      "word": "apples",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-local": {
+      "word": "local",
+      "meaning": "",
+      "pos": []
+    },
+    "word-farm": {
+      "word": "farm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-instead": {
+      "word": "instead",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fresher": {
+      "word": "fresher",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-choice": {
+      "word": "choice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-twelve": {
+      "word": "twelve",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-brought": {
+      "word": "brought",
+      "meaning": "",
+      "pos": []
+    },
+    "word-own": {
+      "word": "own",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bags": {
+      "word": "bags",
+      "meaning": "",
+      "pos": []
+    },
+    "word-home": {
+      "word": "home",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-put": {
+      "word": "put",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-top": {
+      "word": "top",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cook": {
+      "word": "cook",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pasta": {
+      "word": "pasta",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "",
+      "pos": []
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "",
+      "pos": []
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "",
+      "pos": []
+    },
+    "word-seven": {
+      "word": "seven",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "I checked the fridge, but we ran out of milk.",
+      "translation": "Mình kiểm tra tủ lạnh rồi, nhưng nhà hết sữa mất rồi.",
+      "tokens": [
+        "I",
+        "checked",
+        "the",
+        "fridge",
+        "but",
+        "we",
+        "ran",
+        "out",
+        "of",
+        "milk"
+      ],
+      "words": [
+        "word-i",
+        "word-checked",
+        "word-the",
+        "word-fridge",
+        "word-but",
+        "word-we",
+        "word-ran",
+        "word-out",
+        "word-of",
+        "word-milk"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Let's get eggs too. We need them tomorrow.",
+      "translation": "Mình mua thêm trứng nữa nhé. Ngày mai mình cần dùng.",
+      "tokens": [
+        "Let's",
+        "get",
+        "eggs",
+        "too",
+        "We",
+        "need",
+        "them",
+        "tomorrow"
+      ],
+      "words": [
+        "word-let's",
+        "word-get",
+        "word-eggs",
+        "word-too",
+        "word-we",
+        "word-need",
+        "word-them",
+        "word-tomorrow"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Excuse me, where is the fresh bread? I can't find it.",
+      "translation": "Xin lỗi, cho mình hỏi bánh mì tươi ở đâu ạ? Mình tìm mãi không thấy.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "where",
+        "is",
+        "the",
+        "fresh",
+        "bread",
+        "I",
+        "can't",
+        "find",
+        "it"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-where",
+        "word-is",
+        "word-the",
+        "word-fresh",
+        "word-bread",
+        "word-i",
+        "word-can't",
+        "word-find",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Lee",
+      "text": "The bakery is at the back, next to the fruit.",
+      "translation": "Quầy bánh ở phía sau, bên cạnh chỗ trái cây ạ.",
+      "tokens": [
+        "The",
+        "bakery",
+        "is",
+        "at",
+        "the",
+        "back",
+        "next",
+        "to",
+        "the",
+        "fruit"
+      ],
+      "words": [
+        "word-the",
+        "word-bakery",
+        "word-is",
+        "word-at",
+        "word-the",
+        "word-back",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-fruit"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Lee",
+      "text": "And try our strawberries. They are very popular today.",
+      "translation": "Anh chị thử dâu tây của siêu thị nhé. Hôm nay dâu được nhiều người mua lắm ạ.",
+      "tokens": [
+        "And",
+        "try",
+        "our",
+        "strawberries",
+        "They",
+        "are",
+        "very",
+        "popular",
+        "today"
+      ],
+      "words": [
+        "word-and",
+        "word-try",
+        "word-our",
+        "word-strawberries",
+        "word-they",
+        "word-are",
+        "word-very",
+        "word-popular",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I usually buy bananas, but I want to try strawberries today.",
+      "translation": "Mình hay mua chuối, nhưng hôm nay mình muốn thử dâu tây.",
+      "tokens": [
+        "I",
+        "usually",
+        "buy",
+        "bananas",
+        "but",
+        "I",
+        "want",
+        "to",
+        "try",
+        "strawberries",
+        "today"
+      ],
+      "words": [
+        "word-i",
+        "word-usually",
+        "word-buy",
+        "word-bananas",
+        "word-but",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-try",
+        "word-strawberries",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Sorry, are these strawberries more expensive than the apples?",
+      "translation": "Xin lỗi, dâu tây này có đắt hơn táo không ạ?",
+      "tokens": [
+        "Sorry",
+        "are",
+        "these",
+        "strawberries",
+        "more",
+        "expensive",
+        "than",
+        "the",
+        "apples"
+      ],
+      "words": [
+        "word-sorry",
+        "word-are",
+        "word-these",
+        "word-strawberries",
+        "word-more",
+        "word-expensive",
+        "word-than",
+        "word-the",
+        "word-apples"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Lee",
+      "text": "Yes, a little, because they come from a local farm.",
+      "translation": "Dạ có đắt hơn một chút, vì dâu về từ một nông trại địa phương ạ.",
+      "tokens": [
+        "Yes",
+        "a",
+        "little",
+        "because",
+        "they",
+        "come",
+        "from",
+        "a",
+        "local",
+        "farm"
+      ],
+      "words": [
+        "word-yes",
+        "word-a",
+        "word-little",
+        "word-because",
+        "word-they",
+        "word-come",
+        "word-from",
+        "word-a",
+        "word-local",
+        "word-farm"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Then I'll buy the apples instead. They look much fresher.",
+      "translation": "Vậy mình mua táo thay cho dâu. Nhìn chúng tươi hơn nhiều.",
+      "tokens": [
+        "Then",
+        "I'll",
+        "buy",
+        "the",
+        "apples",
+        "instead",
+        "They",
+        "look",
+        "much",
+        "fresher"
+      ],
+      "words": [
+        "word-then",
+        "word-i'll",
+        "word-buy",
+        "word-the",
+        "word-apples",
+        "word-instead",
+        "word-they",
+        "word-look",
+        "word-much",
+        "word-fresher"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Lee",
+      "text": "Great choice. That's twelve dollars. Do you need a bag?",
+      "translation": "Chọn hay lắm ạ. Của anh chị hết mười hai đô. Anh chị có cần túi không ạ?",
+      "tokens": [
+        "Great",
+        "choice",
+        "That's",
+        "twelve",
+        "dollars",
+        "Do",
+        "you",
+        "need",
+        "a",
+        "bag"
+      ],
+      "words": [
+        "word-great",
+        "word-choice",
+        "word-that's",
+        "word-twelve",
+        "word-dollars",
+        "word-do",
+        "word-you",
+        "word-need",
+        "word-a",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "No, thanks. We brought our own bags from home today.",
+      "translation": "Không cần đâu, cảm ơn. Hôm nay bọn mình mang túi riêng từ nhà.",
+      "tokens": [
+        "No",
+        "thanks",
+        "We",
+        "brought",
+        "our",
+        "own",
+        "bags",
+        "from",
+        "home",
+        "today"
+      ],
+      "words": [
+        "word-no",
+        "word-thanks",
+        "word-we",
+        "word-brought",
+        "word-our",
+        "word-own",
+        "word-bags",
+        "word-from",
+        "word-home",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "We should put the eggs on top.",
+      "translation": "Mình nên để trứng ở trên cùng.",
+      "tokens": [
+        "We",
+        "should",
+        "put",
+        "the",
+        "eggs",
+        "on",
+        "top"
+      ],
+      "words": [
+        "word-we",
+        "word-should",
+        "word-put",
+        "word-the",
+        "word-eggs",
+        "word-on",
+        "word-top"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Ben",
+      "text": "Good idea. We can cook pasta at home tonight.",
+      "translation": "Ý hay đó. Tối nay mình có thể nấu mì ý ở nhà.",
+      "tokens": [
+        "Good",
+        "idea",
+        "We",
+        "can",
+        "cook",
+        "pasta",
+        "at",
+        "home",
+        "tonight"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-we",
+        "word-can",
+        "word-cook",
+        "word-pasta",
+        "word-at",
+        "word-home",
+        "word-tonight"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Perfect. Let's cook together at seven, then.",
+      "translation": "Tuyệt. Vậy bảy giờ mình cùng nấu nhé.",
+      "tokens": [
+        "Perfect",
+        "Let's",
+        "cook",
+        "together",
+        "at",
+        "seven",
+        "then"
+      ],
+      "words": [
+        "word-perfect",
+        "word-let's",
+        "word-cook",
+        "word-together",
+        "word-at",
+        "word-seven",
+        "word-then"
+      ],
+      "phrases": []
+    }
+  }
+}

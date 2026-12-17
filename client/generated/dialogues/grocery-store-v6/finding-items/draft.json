@@ -1,0 +1,1186 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-v6",
+		"dialogueId": "finding-items",
+		"title": "Tìm đồ trong siêu thị",
+		"level": "a1",
+		"situation": "Ben và Emma đi siêu thị với một danh sách mua sắm. Họ hỏi nhân viên Lee chỗ để sữa và bánh mì, rồi chọn thêm trái cây và ra quầy thanh toán.",
+		"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/finding-items.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v6)",
+				"en": "Grocery Store (v6 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+				"en": "A1 v6 rules test: finding items in a grocery store."
+			},
+			"title": {
+				"vi": "Tìm đồ trong siêu thị",
+				"en": "Finding Items"
+			},
+			"description": {
+				"vi": "Ben và Emma đi siêu thị với một danh sách mua sắm. Họ hỏi nhân viên Lee chỗ để sữa và bánh mì, rồi chọn thêm trái cây và ra quầy thanh toán.",
+				"en": "Ben and Emma shop with a list. They ask Lee where the milk and bread are, pick some fruit, and go to the checkout."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Here is our list. Milk and eggs.",
+			"translation": "Đây là danh sách của mình. Sữa và trứng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Okay. Let's look in aisle two.",
+			"translation": "Được rồi. Mình tìm ở dãy số hai nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "Excuse me. Where is the milk, please?",
+			"translation": "Xin lỗi. Làm ơn cho hỏi sữa ở đâu ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Lee",
+			"text": "It's in aisle three, next to the eggs.",
+			"translation": "Ở dãy số ba, bên cạnh trứng ạ.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/lee-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Thank you. We also need some bread.",
+			"translation": "Cảm ơn anh. Bọn em cũng cần ít bánh mì.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "Where can we find the bread, please?",
+			"translation": "Làm ơn cho hỏi tìm bánh mì ở đâu ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Lee",
+			"text": "The bread is over there, near the fruit.",
+			"translation": "Bánh mì ở đằng kia, gần chỗ trái cây ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/lee-02.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "Great. I see apples and bananas too.",
+			"translation": "Tuyệt. Mình cũng thấy táo và chuối nữa.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Good. I like apples. Do you want bananas?",
+			"translation": "Tốt. Mình thích táo. Cậu có muốn chuối không?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Yes, please. They look fresh today.",
+			"translation": "Có nhé. Hôm nay chúng trông tươi quá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "We have everything. Let's go to the checkout.",
+			"translation": "Mình có đủ hết rồi. Mình ra quầy thanh toán nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-05.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Good idea. I'm tired and hungry!",
+			"translation": "Ý hay đó. Mình vừa mệt vừa đói rồi!",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-05.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "list",
+			"pronunciation": "/lɪst/",
+			"meaning": "danh sách",
+			"example": "Here is our list.",
+			"exampleVietnamese": "Đây là danh sách của mình."
+		},
+		{
+			"word": "need",
+			"pronunciation": "/niːd/",
+			"meaning": "cần",
+			"example": "We also need some bread.",
+			"exampleVietnamese": "Bọn em cũng cần ít bánh mì."
+		},
+		{
+			"word": "aisle",
+			"pronunciation": "/aɪl/",
+			"meaning": "dãy kệ",
+			"example": "It's in aisle three, next to the eggs.",
+			"exampleVietnamese": "Ở dãy số ba, bên cạnh trứng ạ."
+		},
+		{
+			"word": "bread",
+			"pronunciation": "/bred/",
+			"meaning": "bánh mì",
+			"example": "We also need some bread.",
+			"exampleVietnamese": "Bọn em cũng cần ít bánh mì."
+		},
+		{
+			"word": "near",
+			"pronunciation": "/nɪr/",
+			"meaning": "gần",
+			"example": "The bread is over there, near the fruit.",
+			"exampleVietnamese": "Bánh mì ở đằng kia, gần chỗ trái cây ạ."
+		},
+		{
+			"word": "apples",
+			"pronunciation": "/ˈæpəlz/",
+			"meaning": "những quả táo",
+			"example": "I see apples and bananas too.",
+			"exampleVietnamese": "Mình cũng thấy táo và chuối nữa."
+		},
+		{
+			"word": "fresh",
+			"pronunciation": "/freʃ/",
+			"meaning": "tươi",
+			"example": "They look fresh today.",
+			"exampleVietnamese": "Hôm nay chúng trông tươi quá."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“list” = danh sách. `shopping list` là danh sách đồ cần mua.",
+						"“eggs” là số nhiều của egg, đứng sau `Milk and`: `Milk and eggs`."
+					],
+					"en": [
+						"“list” is the paper with the things to buy.",
+						"“eggs” is plural and comes after `Milk and`: `Milk and eggs`."
+					]
+				}
+			},
+			"parts": [
+				"Here is our ",
+				". Milk and ",
+				"."
+			],
+			"answers": [
+				"list",
+				"eggs"
+			],
+			"blankFeedback": [
+				"“list” = danh sách. `shopping list` là danh sách đồ cần mua.",
+				"“eggs” là số nhiều của egg, đứng sau `Milk and`: `Milk and eggs`."
+			],
+			"speaker": "Ben",
+			"transcript": "Here is our list. Milk and eggs.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Okay.` là câu đáp riêng ở đầu. Câu rủ theo thứ tự `Let's` + động từ `look` + nơi chốn `in aisle two`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Okay.` là câu đáp riêng ở đầu. Câu rủ theo thứ tự `Let's` + động từ `look` + nơi chốn `in aisle two`.",
+					"en": "`Okay.` is a short reply on its own. Then `Let's` + the verb `look` + the place `in aisle two`."
+				}
+			},
+			"words": [
+				"Let's",
+				"aisle",
+				"Okay.",
+				"in",
+				"two.",
+				"look"
+			],
+			"answer": "Okay. Let's look in aisle two.",
+			"speaker": "Emma",
+			"transcript": "Okay. Let's look in aisle two.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Excuse me` là cách lịch sự để gọi ai đó chú ý trước khi hỏi.",
+						"`Where` dùng để hỏi vị trí: `Where is the milk?`"
+					],
+					"en": [
+						"`Excuse me` is a polite way to get someone's attention before you ask.",
+						"`Where` asks about a place: `Where is the milk?`"
+					]
+				}
+			},
+			"parts": [
+				"",
+				" me. ",
+				" is the milk, please?"
+			],
+			"answers": [
+				"Excuse",
+				"Where"
+			],
+			"blankFeedback": [
+				"`Excuse me` là cách lịch sự để gọi ai đó chú ý trước khi hỏi.",
+				"`Where` dùng để hỏi vị trí: `Where is the milk?`"
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me. Where is the milk, please?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để nói mình không cần sữa",
+				"Để hỏi nhân viên sữa ở đâu",
+				"Để hỏi giá sữa",
+				"Để mời Lee đi cùng"
+			],
+			"answer": "Để hỏi nhân viên sữa ở đâu",
+			"optionFeedback": [
+				"Ben cần sữa. Anh đang hỏi sữa ở đâu.",
+				"Đúng. `Where is the milk?` là câu hỏi vị trí.",
+				"Ben không hỏi giá. Anh hỏi vị trí.",
+				"Câu này không phải lời mời. Ben cần tìm sữa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để nói mình không cần sữa",
+						"en": "To say he does not need milk"
+					},
+					{
+						"vi": "Để hỏi nhân viên sữa ở đâu",
+						"en": "To ask the worker where the milk is"
+					},
+					{
+						"vi": "Để hỏi giá sữa",
+						"en": "To ask the price of milk"
+					},
+					{
+						"vi": "Để mời Lee đi cùng",
+						"en": "To invite Lee to come along"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben cần sữa. Anh đang hỏi sữa ở đâu.",
+						"en": "Ben needs milk. He is asking where it is."
+					},
+					{
+						"vi": "Đúng. `Where is the milk?` là câu hỏi vị trí.",
+						"en": "Correct. `Where is the milk?` asks about a place."
+					},
+					{
+						"vi": "Ben không hỏi giá. Anh hỏi vị trí.",
+						"en": "Ben does not ask the price. He asks the place."
+					},
+					{
+						"vi": "Câu này không phải lời mời. Ben cần tìm sữa.",
+						"en": "This is not an invitation. Ben wants to find the milk."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Excuse me. Where is the milk, please?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“aisle” = dãy kệ trong siêu thị. `aisle three` là dãy số ba.",
+						"`next to` = bên cạnh. Chữ “next” đứng trước `to`."
+					],
+					"en": [
+						"“aisle” is a row of shelves in the store: `aisle three`.",
+						"`next to` means beside. “next” comes before `to`."
+					]
+				}
+			},
+			"parts": [
+				"It's in ",
+				" three, ",
+				" to the eggs."
+			],
+			"answers": [
+				"aisle",
+				"next"
+			],
+			"blankFeedback": [
+				"“aisle” = dãy kệ trong siêu thị. `aisle three` là dãy số ba.",
+				"`next to` = bên cạnh. Chữ “next” đứng trước `to`."
+			],
+			"speaker": "Lee",
+			"transcript": "It's in aisle three, next to the eggs.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/lee-01.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“also” = cũng. Emma nói mình cần thêm một món nữa.",
+						"“bread” = bánh mì, món mới trong danh sách."
+					],
+					"en": [
+						"“also” means too. Emma adds one more thing.",
+						"“bread” is the new thing on the list."
+					]
+				}
+			},
+			"parts": [
+				"Thank you. We ",
+				" need some ",
+				"."
+			],
+			"answers": [
+				"also",
+				"bread"
+			],
+			"blankFeedback": [
+				"“also” = cũng. Emma nói mình cần thêm một món nữa.",
+				"“bread” = bánh mì, món mới trong danh sách."
+			],
+			"speaker": "Emma",
+			"transcript": "Thank you. We also need some bread.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben và Emma còn cần mua gì nữa?",
+			"options": [
+				"Sữa",
+				"Trứng",
+				"Bánh mì",
+				"Táo"
+			],
+			"answer": "Bánh mì",
+			"optionFeedback": [
+				"Họ vừa hỏi chỗ để sữa rồi. Món mới là món khác.",
+				"Trứng đã có trong danh sách đầu. Emma nói thêm một món mới.",
+				"Đúng. Emma nói `We also need some bread`.",
+				"Táo chưa được nhắc đến ở câu này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben và Emma còn cần mua gì nữa?",
+					"en": "What else do Ben and Emma need?"
+				},
+				"options": [
+					{
+						"vi": "Sữa",
+						"en": "Milk"
+					},
+					{
+						"vi": "Trứng",
+						"en": "Eggs"
+					},
+					{
+						"vi": "Bánh mì",
+						"en": "Bread"
+					},
+					{
+						"vi": "Táo",
+						"en": "Apples"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Họ vừa hỏi chỗ để sữa rồi. Món mới là món khác.",
+						"en": "They just asked about the milk. The new item is something else."
+					},
+					{
+						"vi": "Trứng đã có trong danh sách đầu. Emma nói thêm một món mới.",
+						"en": "Eggs were on the first list. Emma adds a new item."
+					},
+					{
+						"vi": "Đúng. Emma nói `We also need some bread`.",
+						"en": "Correct. Emma says `We also need some bread`."
+					},
+					{
+						"vi": "Táo chưa được nhắc đến ở câu này.",
+						"en": "Apples are not mentioned in this line."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thank you. We also need some bread.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi bắt đầu bằng `Where can we find`, sau đó đến món đồ `the bread`. `please` đứng cuối cho lịch sự.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi bắt đầu bằng `Where can we find`, sau đó đến món đồ `the bread`. `please` đứng cuối cho lịch sự.",
+					"en": "The question starts with `Where can we find`, then the item `the bread`. `please` goes last to be polite."
+				}
+			},
+			"words": [
+				"we",
+				"Where",
+				"the",
+				"can",
+				"please?",
+				"find",
+				"bread,"
+			],
+			"answer": "Where can we find the bread, please?",
+			"speaker": "Ben",
+			"transcript": "Where can we find the bread, please?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`over there` = ở đằng kia, dùng để chỉ một chỗ xa hơn.",
+						"“near” = gần. `near the fruit` = gần chỗ trái cây."
+					],
+					"en": [
+						"`over there` means in that place, a little far away.",
+						"“near” means close to: `near the fruit`."
+					]
+				}
+			},
+			"parts": [
+				"The bread is ",
+				" there, ",
+				" the fruit."
+			],
+			"answers": [
+				"over",
+				"near"
+			],
+			"blankFeedback": [
+				"`over there` = ở đằng kia, dùng để chỉ một chỗ xa hơn.",
+				"“near” = gần. `near the fruit` = gần chỗ trái cây."
+			],
+			"speaker": "Lee",
+			"transcript": "The bread is over there, near the fruit.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/lee-02.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Great.` là câu cảm thán riêng ở đầu. Câu sau theo thứ tự `I see` + `apples and bananas` + `too`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Great.` là câu cảm thán riêng ở đầu. Câu sau theo thứ tự `I see` + `apples and bananas` + `too`.",
+					"en": "`Great.` is a short reaction at the start. Then `I see` + `apples and bananas` + `too`."
+				}
+			},
+			"words": [
+				"apples",
+				"I",
+				"too.",
+				"Great.",
+				"bananas",
+				"see",
+				"and"
+			],
+			"answer": "Great. I see apples and bananas too.",
+			"speaker": "Emma",
+			"transcript": "Great. I see apples and bananas too.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nhìn thấy trái cây gì?",
+			"options": [
+				"Táo và chuối",
+				"Cam và nho",
+				"Sữa và trứng",
+				"Chỉ có bánh mì"
+			],
+			"answer": "Táo và chuối",
+			"optionFeedback": [
+				"Đúng. Emma nói `I see apples and bananas`.",
+				"Câu thoại không nhắc đến cam hay nho.",
+				"Sữa và trứng không phải trái cây.",
+				"Bánh mì không phải trái cây."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nhìn thấy trái cây gì?",
+					"en": "What fruit does Emma see?"
+				},
+				"options": [
+					{
+						"vi": "Táo và chuối",
+						"en": "Apples and bananas"
+					},
+					{
+						"vi": "Cam và nho",
+						"en": "Oranges and grapes"
+					},
+					{
+						"vi": "Sữa và trứng",
+						"en": "Milk and eggs"
+					},
+					{
+						"vi": "Chỉ có bánh mì",
+						"en": "Only bread"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma nói `I see apples and bananas`.",
+						"en": "Correct. Emma says `I see apples and bananas`."
+					},
+					{
+						"vi": "Câu thoại không nhắc đến cam hay nho.",
+						"en": "The dialogue does not mention oranges or grapes."
+					},
+					{
+						"vi": "Sữa và trứng không phải trái cây.",
+						"en": "Milk and eggs are not fruit."
+					},
+					{
+						"vi": "Bánh mì không phải trái cây.",
+						"en": "Bread is not fruit."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Great. I see apples and bananas too.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“like” = thích. `I like apples` nói món Ben thích.",
+						"“want” = muốn. `Do you want bananas?` hỏi bạn có muốn chuối không."
+					],
+					"en": [
+						"“like” shows what Ben enjoys: `I like apples`.",
+						"“want” asks about a wish: `Do you want bananas?`"
+					]
+				}
+			},
+			"parts": [
+				"Good. I ",
+				" apples. Do you ",
+				" bananas?"
+			],
+			"answers": [
+				"like",
+				"want"
+			],
+			"blankFeedback": [
+				"“like” = thích. `I like apples` nói món Ben thích.",
+				"“want” = muốn. `Do you want bananas?` hỏi bạn có muốn chuối không."
+			],
+			"speaker": "Ben",
+			"transcript": "Good. I like apples. Do you want bananas?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Do",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you want bananas?`",
+			"options": [
+				"`Do`",
+				"`Does`",
+				"`Are`",
+				"`Is`"
+			],
+			"answer": "`Do`",
+			"optionFeedback": [
+				"Đúng. Với `you`, câu hỏi dùng `Do` + động từ nguyên mẫu.",
+				"`Does` dùng với he, she, it, không dùng với `you`.",
+				"`Are` đi với tính từ hoặc danh từ, không đi với động từ `want`.",
+				"`Is` đi với he, she, it và không hợp với `you want`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you want bananas?`",
+					"en": "Choose the correct word: `___ you want bananas?`"
+				},
+				"options": [
+					{
+						"vi": "`Do`",
+						"en": "`Do`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					},
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Với `you`, câu hỏi dùng `Do` + động từ nguyên mẫu.",
+						"en": "Correct. With `you`, questions use `Do` + base verb."
+					},
+					{
+						"vi": "`Does` dùng với he, she, it, không dùng với `you`.",
+						"en": "`Does` goes with he, she, it, not with `you`."
+					},
+					{
+						"vi": "`Are` đi với tính từ hoặc danh từ, không đi với động từ `want`.",
+						"en": "`Are` goes with adjectives or nouns, not with the verb `want`."
+					},
+					{
+						"vi": "`Is` đi với he, she, it và không hợp với `you want`.",
+						"en": "`Is` goes with he, she, it and does not fit `you want`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Good. I like apples. Do you want bananas?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“please” trong `Yes, please` là cách nhận lời lịch sự.",
+						"“fresh” = tươi. `They look fresh` nói trái cây còn mới."
+					],
+					"en": [
+						"“please” in `Yes, please` is a polite way to accept.",
+						"“fresh” means new and good to eat: `They look fresh`."
+					]
+				}
+			},
+			"parts": [
+				"Yes, ",
+				". They look ",
+				" today."
+			],
+			"answers": [
+				"please",
+				"fresh"
+			],
+			"blankFeedback": [
+				"“please” trong `Yes, please` là cách nhận lời lịch sự.",
+				"“fresh” = tươi. `They look fresh` nói trái cây còn mới."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, please. They look fresh today.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-04.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu đầu: `We have everything.` Câu rủ: `Let's go to the checkout`, nơi chốn `the checkout` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu đầu: `We have everything.` Câu rủ: `Let's go to the checkout`, nơi chốn `the checkout` đứng cuối.",
+					"en": "First `We have everything.` Then the suggestion `Let's go to the checkout`, with the place last."
+				}
+			},
+			"words": [
+				"Let's",
+				"go",
+				"We",
+				"to",
+				"everything.",
+				"checkout.",
+				"have",
+				"the"
+			],
+			"answer": "We have everything. Let's go to the checkout.",
+			"speaker": "Ben",
+			"transcript": "We have everything. Let's go to the checkout.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/ben-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "hungry",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Let's go to the checkout.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"It's in aisle three.",
+				"Yes, please. They look fresh.",
+				"Excuse me. Where is the milk?",
+				"Good idea. I'm tired and hungry!"
+			],
+			"answer": "Good idea. I'm tired and hungry!",
+			"optionFeedback": [
+				"Đây là câu của Lee chỉ chỗ để sữa, không trả lời lời rủ.",
+				"Câu này là lời nhận chuối của Emma lúc trước.",
+				"Họ đã tìm được sữa rồi, nên câu này không hợp.",
+				"Đúng. Emma đồng ý và nói lý do muốn đi thanh toán."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Let's go to the checkout.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Let's go to the checkout.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "It's in aisle three.",
+						"en": "It's in aisle three."
+					},
+					{
+						"vi": "Yes, please. They look fresh.",
+						"en": "Yes, please. They look fresh."
+					},
+					{
+						"vi": "Excuse me. Where is the milk?",
+						"en": "Excuse me. Where is the milk?"
+					},
+					{
+						"vi": "Good idea. I'm tired and hungry!",
+						"en": "Good idea. I'm tired and hungry!"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là câu của Lee chỉ chỗ để sữa, không trả lời lời rủ.",
+						"en": "This is Lee's answer about the milk, not a reply to the suggestion."
+					},
+					{
+						"vi": "Câu này là lời nhận chuối của Emma lúc trước.",
+						"en": "This is Emma's earlier answer about the bananas."
+					},
+					{
+						"vi": "Họ đã tìm được sữa rồi, nên câu này không hợp.",
+						"en": "They already found the milk, so this does not fit."
+					},
+					{
+						"vi": "Đúng. Emma đồng ý và nói lý do muốn đi thanh toán.",
+						"en": "Correct. Emma agrees and says why she wants to go."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Good idea. I'm tired and hungry!",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/finding-items/audio/emma-05.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Here is our list. Milk and eggs."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Okay. Let's ",
+						{
+							"id": "1",
+							"blank": "look"
+						},
+						" in aisle two."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me. Where is the milk, please?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Lee",
+					"parts": [
+						"It's in ",
+						{
+							"id": "2",
+							"blank": "aisle"
+						},
+						" three, next to the eggs."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you. We also need some bread."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"Where can we find the ",
+						{
+							"id": "3",
+							"blank": "bread"
+						},
+						", please?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Lee",
+					"parts": [
+						"The bread is over there, near the fruit."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"Great. I see apples and ",
+						{
+							"id": "4",
+							"blank": "bananas"
+						},
+						" too."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Good. I like apples. Do you want bananas?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, please. They look fresh today."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"We have everything. Let's go to the ",
+						{
+							"id": "5",
+							"blank": "checkout"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Good idea. I'm tired and ",
+						{
+							"id": "6",
+							"blank": "hungry"
+						},
+						"!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Rủ bạn với Let's",
+			"explanation": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Động từ sau `Let's` giữ nguyên dạng, ví dụ __Let's look__ chứ không nói Let's looks.",
+			"example": "Okay. Let's look in aisle two.",
+			"category": "grammar",
+			"extraExample": "Let's buy some fruit.",
+			"localized": {
+				"title": {
+					"vi": "Rủ bạn với Let's",
+					"en": "Suggestions with Let's"
+				},
+				"explanation": {
+					"vi": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Động từ sau `Let's` giữ nguyên dạng, ví dụ __Let's look__ chứ không nói Let's looks.",
+					"en": "Use `Let's + verb` to suggest doing something together. The verb after `Let's` stays in its base form, so say __Let's look__, not Let's looks."
+				},
+				"extraExample": {
+					"vi": "Mình đi mua trái cây nhé.",
+					"en": "Let's buy some fruit."
+				}
+			}
+		},
+		{
+			"title": "Hỏi bạn muốn gì với Do you want",
+			"explanation": "`Do you want + danh từ?` dùng để hỏi ai đó có muốn món gì không. Sau `Do you` là động từ nguyên mẫu __want__, không thêm -s.",
+			"example": "Good. I like apples. Do you want bananas?",
+			"category": "grammar",
+			"extraExample": "Do you want some water?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi bạn muốn gì với Do you want",
+					"en": "Asking with Do you want"
+				},
+				"explanation": {
+					"vi": "`Do you want + danh từ?` dùng để hỏi ai đó có muốn món gì không. Sau `Do you` là động từ nguyên mẫu __want__, không thêm -s.",
+					"en": "`Do you want + noun?` asks if someone would like something. After `Do you` comes the base verb __want__, with no -s."
+				},
+				"extraExample": {
+					"vi": "Cậu có muốn uống nước không?",
+					"en": "Do you want some water?"
+				}
+			}
+		}
+	]
+}

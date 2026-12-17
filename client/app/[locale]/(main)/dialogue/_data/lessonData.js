@@ -20,6 +20,8 @@ import greetingsAndIntroductionsA2Course from "./courses/greetings-and-introduct
 import coffeeShopA2Course from "./courses/coffee-shop-a2";
 import coffeeShopV6Course from "./courses/coffee-shop-v6";
 import coffeeShopA2V4Course from "./courses/coffee-shop-a2-v4";
+import groceryStoreV6Course from "./courses/grocery-store-v6";
+import groceryStoreA2V4Course from "./courses/grocery-store-a2-v4";
 
 export const lessonData = {
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
@@ -44,5 +46,7 @@ export const lessonData = {
    ...(process.env.NODE_ENV !== "production" ? {
       [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
       [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
+      [groceryStoreV6Course.id]: withDialogueLocalization(groceryStoreV6Course),
+      [groceryStoreA2V4Course.id]: withDialogueLocalization(groceryStoreA2V4Course),
    } : {}),
 };

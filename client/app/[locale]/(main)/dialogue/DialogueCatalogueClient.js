@@ -31,6 +31,7 @@ const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
+	"grocery-store-v6": "/dialogue/grocery-store/thumbnails/grocery-store.webp",
 	"greetings-and-introductions": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
 	"office-introduction":
 		"/dialogue/office-introduction/thumbnails/office-introduction.webp",
@@ -56,6 +57,7 @@ const combinedCourses = {
 	"coffee-shop": "coffee-shop-a2",
 	// Development-only test pair for the A1 v6 / A2 v4 rules.
 	"coffee-shop-v6": "coffee-shop-a2-v4",
+	"grocery-store-v6": "grocery-store-a2-v4",
 };
 
 function getCourseImage(courseId) {

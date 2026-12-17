@@ -1,0 +1,1412 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-a2-v4",
+		"dialogueId": "finding-items",
+		"title": "Tìm đồ trong siêu thị",
+		"level": "a2",
+		"situation": "Ben và Emma mua đồ cho bữa tối. Họ hỏi Lee về bánh mì, so sánh dâu tây với táo rồi ra quầy thanh toán và hẹn nấu ăn cùng nhau.",
+		"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/finding-items.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v4)",
+				"en": "Grocery Store (v4 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A2 v4: mua sắm trong siêu thị.",
+				"en": "A2 v4 rules test: shopping in a grocery store."
+			},
+			"title": {
+				"vi": "Tìm đồ trong siêu thị",
+				"en": "Finding Items"
+			},
+			"description": {
+				"vi": "Ben và Emma mua đồ cho bữa tối. Họ hỏi Lee về bánh mì, so sánh dâu tây với táo rồi ra quầy thanh toán và hẹn nấu ăn cùng nhau.",
+				"en": "Ben and Emma shop for dinner. They ask Lee about bread, compare strawberries with apples, pay, and plan to cook together."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "I checked the fridge, but we ran out of milk.",
+			"translation": "Mình kiểm tra tủ lạnh rồi, nhưng nhà hết sữa mất rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Let's get eggs too. We need them tomorrow.",
+			"translation": "Mình mua thêm trứng nữa nhé. Ngày mai mình cần dùng.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "Excuse me, where is the fresh bread? I can't find it.",
+			"translation": "Xin lỗi, cho mình hỏi bánh mì tươi ở đâu ạ? Mình tìm mãi không thấy.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Lee",
+			"text": "The bakery is at the back, next to the fruit.",
+			"translation": "Quầy bánh ở phía sau, bên cạnh chỗ trái cây ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Lee",
+			"text": "And try our strawberries. They are very popular today.",
+			"translation": "Anh chị thử dâu tây của siêu thị nhé. Hôm nay dâu được nhiều người mua lắm ạ.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "I usually buy bananas, but I want to try strawberries today.",
+			"translation": "Mình hay mua chuối, nhưng hôm nay mình muốn thử dâu tây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "Sorry, are these strawberries more expensive than the apples?",
+			"translation": "Xin lỗi, dâu tây này có đắt hơn táo không ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Lee",
+			"text": "Yes, a little, because they come from a local farm.",
+			"translation": "Dạ có đắt hơn một chút, vì dâu về từ một nông trại địa phương ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Emma",
+			"text": "Then I'll buy the apples instead. They look much fresher.",
+			"translation": "Vậy mình mua táo thay cho dâu. Nhìn chúng tươi hơn nhiều.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Lee",
+			"text": "Great choice. That's twelve dollars. Do you need a bag?",
+			"translation": "Chọn hay lắm ạ. Của anh chị hết mười hai đô. Anh chị có cần túi không ạ?",
+			"practicePriority": "simple",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "No, thanks. We brought our own bags from home today.",
+			"translation": "Không cần đâu, cảm ơn. Hôm nay bọn mình mang túi riêng từ nhà.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-03.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "We should put the eggs on top.",
+			"translation": "Mình nên để trứng ở trên cùng.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-05.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "Good idea. We can cook pasta at home tonight.",
+			"translation": "Ý hay đó. Tối nay mình có thể nấu mì ý ở nhà.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-04.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "Perfect. Let's cook together at seven, then.",
+			"translation": "Tuyệt. Vậy bảy giờ mình cùng nấu nhé.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "fridge",
+			"pronunciation": "/frɪdʒ/",
+			"meaning": "tủ lạnh",
+			"example": "I checked the fridge, but we ran out of milk.",
+			"exampleVietnamese": "Mình kiểm tra tủ lạnh rồi, nhưng nhà hết sữa mất rồi."
+		},
+		{
+			"word": "bakery",
+			"pronunciation": "/ˈbeɪkəri/",
+			"meaning": "quầy bánh, tiệm bánh",
+			"example": "The bakery is at the back, next to the fruit.",
+			"exampleVietnamese": "Quầy bánh ở phía sau, bên cạnh chỗ trái cây ạ."
+		},
+		{
+			"word": "popular",
+			"pronunciation": "/ˈpɑːpjələr/",
+			"meaning": "được nhiều người thích",
+			"example": "They are very popular today.",
+			"exampleVietnamese": "Hôm nay dâu được nhiều người mua lắm ạ."
+		},
+		{
+			"word": "expensive",
+			"pronunciation": "/ɪkˈspensɪv/",
+			"meaning": "đắt",
+			"example": "Sorry, are these strawberries more expensive than the apples?",
+			"exampleVietnamese": "Xin lỗi, dâu tây này có đắt hơn táo không ạ?"
+		},
+		{
+			"word": "local",
+			"pronunciation": "/ˈloʊkəl/",
+			"meaning": "ở địa phương",
+			"example": "Yes, a little, because they come from a local farm.",
+			"exampleVietnamese": "Dạ có đắt hơn một chút, vì dâu về từ một nông trại địa phương ạ."
+		},
+		{
+			"word": "fresher",
+			"pronunciation": "/ˈfreʃər/",
+			"meaning": "tươi hơn",
+			"example": "They look much fresher.",
+			"exampleVietnamese": "Nhìn chúng tươi hơn nhiều."
+		},
+		{
+			"word": "bags",
+			"pronunciation": "/bægz/",
+			"meaning": "những chiếc túi",
+			"example": "We brought our own bags from home today.",
+			"exampleVietnamese": "Hôm nay bọn mình mang túi riêng từ nhà."
+		},
+		{
+			"word": "pasta",
+			"pronunciation": "/ˈpɑːstə/",
+			"meaning": "mì ý",
+			"example": "We can cook pasta at home tonight.",
+			"exampleVietnamese": "Tối nay mình có thể nấu mì ý ở nhà."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“checked” là quá khứ của check: Ben đã kiểm tra tủ lạnh.",
+						"“but” nối hai ý: đã kiểm tra nhưng hết sữa.",
+						"`ran out of` = hết sạch. “out” đứng trước `of`."
+					],
+					"en": [
+						"“checked” is the past of check: Ben looked in the fridge.",
+						"“but” joins two ideas: he checked, but there is no milk.",
+						"`ran out of` means no more is left. “out” comes before `of`."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" the fridge, ",
+				" we ran ",
+				" of milk."
+			],
+			"answers": [
+				"checked",
+				"but",
+				"out"
+			],
+			"blankFeedback": [
+				"“checked” là quá khứ của check: Ben đã kiểm tra tủ lạnh.",
+				"“but” nối hai ý: đã kiểm tra nhưng hết sữa.",
+				"`ran out of` = hết sạch. “out” đứng trước `of`."
+			],
+			"speaker": "Ben",
+			"transcript": "I checked the fridge, but we ran out of milk.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben và Emma cần mua sữa?",
+			"options": [
+				"Vì sữa đang giảm giá",
+				"Vì nhà đã hết sữa",
+				"Vì Emma thích uống sữa",
+				"Vì Ben làm đổ sữa"
+			],
+			"answer": "Vì nhà đã hết sữa",
+			"optionFeedback": [
+				"Không ai nhắc đến giảm giá ở câu này.",
+				"Đúng. `we ran out of milk` nghĩa là sữa đã hết.",
+				"Câu này không nói về sở thích của Emma.",
+				"Ben không nói mình làm đổ. Anh nói sữa đã hết."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben và Emma cần mua sữa?",
+					"en": "Why do Ben and Emma need to buy milk?"
+				},
+				"options": [
+					{
+						"vi": "Vì sữa đang giảm giá",
+						"en": "Because milk is on sale"
+					},
+					{
+						"vi": "Vì nhà đã hết sữa",
+						"en": "Because they ran out of milk"
+					},
+					{
+						"vi": "Vì Emma thích uống sữa",
+						"en": "Because Emma likes milk"
+					},
+					{
+						"vi": "Vì Ben làm đổ sữa",
+						"en": "Because Ben spilled the milk"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Không ai nhắc đến giảm giá ở câu này.",
+						"en": "Nobody mentions a sale in this line."
+					},
+					{
+						"vi": "Đúng. `we ran out of milk` nghĩa là sữa đã hết.",
+						"en": "Correct. `we ran out of milk` means there is none left."
+					},
+					{
+						"vi": "Câu này không nói về sở thích của Emma.",
+						"en": "This line is not about what Emma likes."
+					},
+					{
+						"vi": "Ben không nói mình làm đổ. Anh nói sữa đã hết.",
+						"en": "Ben does not say he spilled it. He says it is finished."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I checked the fridge, but we ran out of milk.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Let's` + động từ `get` để rủ cùng mua. Câu sau `We need them tomorrow.` nói lý do: ngày mai cần dùng.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Let's` + động từ `get` để rủ cùng mua. Câu sau `We need them tomorrow.` nói lý do: ngày mai cần dùng.",
+					"en": "`Let's` + the verb `get` suggests buying together. The next sentence `We need them tomorrow.` gives the reason."
+				}
+			},
+			"words": [
+				"We",
+				"need",
+				"Let's",
+				"them",
+				"eggs",
+				"tomorrow.",
+				"get",
+				"too."
+			],
+			"answer": "Let's get eggs too. We need them tomorrow.",
+			"speaker": "Emma",
+			"transcript": "Let's get eggs too. We need them tomorrow.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Excuse me` là cách lịch sự để gọi ai đó chú ý trước khi hỏi.",
+						"`where` hỏi vị trí: `where is the bread?`",
+						"“fresh” = tươi, đứng trước danh từ `bread`."
+					],
+					"en": [
+						"`Excuse me` is a polite way to get someone's attention before you ask.",
+						"`where` asks about a place: `where is the bread?`",
+						"“fresh” means newly made and comes before the noun `bread`."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" me, ",
+				" is the ",
+				" bread? I can't find it."
+			],
+			"answers": [
+				"Excuse",
+				"where",
+				"fresh"
+			],
+			"blankFeedback": [
+				"`Excuse me` là cách lịch sự để gọi ai đó chú ý trước khi hỏi.",
+				"`where` hỏi vị trí: `where is the bread?`",
+				"“fresh” = tươi, đứng trước danh từ `bread`."
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me, where is the fresh bread? I can't find it.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bakery” = quầy hoặc tiệm bánh mì.",
+						"`next to` = bên cạnh. “next” đứng trước `to`."
+					],
+					"en": [
+						"“bakery” is the place that sells bread.",
+						"`next to` means beside. “next” comes before `to`."
+					]
+				}
+			},
+			"parts": [
+				"The ",
+				" is at the back, ",
+				" to the fruit."
+			],
+			"answers": [
+				"bakery",
+				"next"
+			],
+			"blankFeedback": [
+				"“bakery” = quầy hoặc tiệm bánh mì.",
+				"`next to` = bên cạnh. “next” đứng trước `to`."
+			],
+			"speaker": "Lee",
+			"transcript": "The bakery is at the back, next to the fruit.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-01.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lee nói `try our strawberries` để làm gì?",
+			"options": [
+				"Để gợi ý một loại trái cây",
+				"Để báo siêu thị hết dâu",
+				"Để hỏi giá dâu",
+				"Để chỉ đường đến quầy bánh"
+			],
+			"answer": "Để gợi ý một loại trái cây",
+			"optionFeedback": [
+				"Đúng. Lee giới thiệu món được nhiều người mua để khách tham khảo.",
+				"Lee nói dâu rất được ưa chuộng, không nói là hết.",
+				"Nhân viên không hỏi giá của khách. Lee đang gợi ý.",
+				"Lee đã chỉ quầy bánh ở câu trước."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lee nói `try our strawberries` để làm gì?",
+					"en": "Why does Lee say `try our strawberries`?"
+				},
+				"options": [
+					{
+						"vi": "Để gợi ý một loại trái cây",
+						"en": "To suggest a fruit"
+					},
+					{
+						"vi": "Để báo siêu thị hết dâu",
+						"en": "To say the store has no strawberries"
+					},
+					{
+						"vi": "Để hỏi giá dâu",
+						"en": "To ask the price of strawberries"
+					},
+					{
+						"vi": "Để chỉ đường đến quầy bánh",
+						"en": "To show the way to the bakery"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Lee giới thiệu món được nhiều người mua để khách tham khảo.",
+						"en": "Correct. Lee mentions a popular fruit to help the customers choose."
+					},
+					{
+						"vi": "Lee nói dâu rất được ưa chuộng, không nói là hết.",
+						"en": "Lee says they are popular, not that they are sold out."
+					},
+					{
+						"vi": "Nhân viên không hỏi giá của khách. Lee đang gợi ý.",
+						"en": "Staff do not ask customers about the price. Lee is suggesting."
+					},
+					{
+						"vi": "Lee đã chỉ quầy bánh ở câu trước.",
+						"en": "Lee already pointed to the bakery in the line before."
+					}
+				]
+			},
+			"speaker": "Lee",
+			"transcript": "And try our strawberries. They are very popular today.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“usually” = thường. Trạng từ tần suất đứng trước động từ `buy`.",
+						"“but” nối hai ý trái ngược: thường mua chuối nhưng hôm nay muốn đổi.",
+						"`want to try` = muốn thử. “try” đứng sau `to`."
+					],
+					"en": [
+						"“usually” is a frequency word and comes before the verb `buy`.",
+						"“but” joins two opposite ideas: her usual fruit and today's change.",
+						"`want to try` means wants to taste something new. “try” follows `to`."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" buy bananas, ",
+				" I want to ",
+				" strawberries today."
+			],
+			"answers": [
+				"usually",
+				"but",
+				"try"
+			],
+			"blankFeedback": [
+				"“usually” = thường. Trạng từ tần suất đứng trước động từ `buy`.",
+				"“but” nối hai ý trái ngược: thường mua chuối nhưng hôm nay muốn đổi.",
+				"`want to try` = muốn thử. “try” đứng sau `to`."
+			],
+			"speaker": "Emma",
+			"transcript": "I usually buy bananas, but I want to try strawberries today.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`these` chỉ những thứ ở gần và là số nhiều: `these strawberries`.",
+						"“apples” là món Emma đem ra so sánh với dâu tây."
+					],
+					"en": [
+						"`these` points to plural things that are close: `these strawberries`.",
+						"“apples” is the fruit Emma compares with the strawberries."
+					]
+				}
+			},
+			"parts": [
+				"Sorry, are ",
+				" strawberries more expensive than the ",
+				"?"
+			],
+			"answers": [
+				"these",
+				"apples"
+			],
+			"blankFeedback": [
+				"`these` chỉ những thứ ở gần và là số nhiều: `these strawberries`.",
+				"“apples” là món Emma đem ra so sánh với dâu tây."
+			],
+			"speaker": "Emma",
+			"transcript": "Sorry, are these strawberries more expensive than the apples?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Sorry, are these strawberries ___ than the apples?`",
+			"options": [
+				"`expensiver`",
+				"`most expensive`",
+				"`more expensive`",
+				"`expensive`"
+			],
+			"answer": "`more expensive`",
+			"optionFeedback": [
+				"Tính từ dài như `expensive` không thêm `-er`.",
+				"`most` là so sánh nhất, không đi với `than`.",
+				"Đúng. Tính từ dài dùng `more` + tính từ + `than`.",
+				"So sánh hai thứ với `than` cần `more` đứng trước."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Sorry, are these strawberries ___ than the apples?`",
+					"en": "Choose the correct word: `Sorry, are these strawberries ___ than the apples?`"
+				},
+				"options": [
+					{
+						"vi": "`expensiver`",
+						"en": "`expensiver`"
+					},
+					{
+						"vi": "`most expensive`",
+						"en": "`most expensive`"
+					},
+					{
+						"vi": "`more expensive`",
+						"en": "`more expensive`"
+					},
+					{
+						"vi": "`expensive`",
+						"en": "`expensive`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Tính từ dài như `expensive` không thêm `-er`.",
+						"en": "Long adjectives like `expensive` do not take `-er`."
+					},
+					{
+						"vi": "`most` là so sánh nhất, không đi với `than`.",
+						"en": "`most` is the superlative and does not go with `than`."
+					},
+					{
+						"vi": "Đúng. Tính từ dài dùng `more` + tính từ + `than`.",
+						"en": "Correct. Long adjectives use `more` + adjective + `than`."
+					},
+					{
+						"vi": "So sánh hai thứ với `than` cần `more` đứng trước.",
+						"en": "Comparing two things with `than` needs `more` before it."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Sorry, are these strawberries more expensive than the apples?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`a little` = một chút. Lee trả lời có, nhưng chỉ đắt hơn một chút.",
+						"“because” nêu lý do dâu đắt hơn.",
+						"“local” = ở địa phương. `a local farm` là nông trại gần đây."
+					],
+					"en": [
+						"`a little` means a small amount. Lee says yes, but only a bit more.",
+						"“because” gives the reason the strawberries cost more.",
+						"“local” means from the area nearby: `a local farm`."
+					]
+				}
+			},
+			"parts": [
+				"Yes, a ",
+				", ",
+				" they come from a ",
+				" farm."
+			],
+			"answers": [
+				"little",
+				"because",
+				"local"
+			],
+			"blankFeedback": [
+				"`a little` = một chút. Lee trả lời có, nhưng chỉ đắt hơn một chút.",
+				"“because” nêu lý do dâu đắt hơn.",
+				"“local” = ở địa phương. `a local farm` là nông trại gần đây."
+			],
+			"speaker": "Lee",
+			"transcript": "Yes, a little, because they come from a local farm.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cuối cùng Emma chọn mua gì?",
+			"options": [
+				"Dâu tây",
+				"Chuối",
+				"Táo",
+				"Bánh mì"
+			],
+			"answer": "Táo",
+			"optionFeedback": [
+				"Emma hỏi về dâu tây nhưng không mua chúng.",
+				"Emma thường mua chuối, nhưng hôm nay không nói mua chuối.",
+				"Đúng. Emma nói `I'll buy the apples`.",
+				"Bánh mì là món Ben hỏi lúc trước, không phải trái cây Emma chọn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cuối cùng Emma chọn mua gì?",
+					"en": "What does Emma choose to buy in the end?"
+				},
+				"options": [
+					{
+						"vi": "Dâu tây",
+						"en": "Strawberries"
+					},
+					{
+						"vi": "Chuối",
+						"en": "Bananas"
+					},
+					{
+						"vi": "Táo",
+						"en": "Apples"
+					},
+					{
+						"vi": "Bánh mì",
+						"en": "Bread"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma hỏi về dâu tây nhưng không mua chúng.",
+						"en": "Emma asks about the strawberries but does not buy them."
+					},
+					{
+						"vi": "Emma thường mua chuối, nhưng hôm nay không nói mua chuối.",
+						"en": "Emma usually buys bananas, but she does not choose them today."
+					},
+					{
+						"vi": "Đúng. Emma nói `I'll buy the apples`.",
+						"en": "Correct. Emma says `I'll buy the apples`."
+					},
+					{
+						"vi": "Bánh mì là món Ben hỏi lúc trước, không phải trái cây Emma chọn.",
+						"en": "Bread is what Ben asked about earlier, not Emma's fruit choice."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Then I'll buy the apples instead. They look much fresher.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
+						"“twelve” là số 12. Hãy nghe kỹ số tiền.",
+						"“bag” = túi. `Do you need a bag?` hỏi khách có cần túi không."
+					],
+					"en": [
+						"`Great choice` is how staff praise a pick.",
+						"“twelve” is the number 12. Listen carefully for the price.",
+						"“bag” holds the shopping. `Do you need a bag?` asks if they want one."
+					]
+				}
+			},
+			"parts": [
+				"Great ",
+				". That's ",
+				" dollars. Do you need a ",
+				"?"
+			],
+			"answers": [
+				"choice",
+				"twelve",
+				"bag"
+			],
+			"blankFeedback": [
+				"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
+				"“twelve” là số 12. Hãy nghe kỹ số tiền.",
+				"“bag” = túi. `Do you need a bag?` hỏi khách có cần túi không."
+			],
+			"speaker": "Lee",
+			"transcript": "Great choice. That's twelve dollars. Do you need a bag?",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“brought” là quá khứ của bring: bọn mình đã mang theo.",
+						"`our own` = của riêng chúng ta. `our own bags` là túi mang từ nhà."
+					],
+					"en": [
+						"“brought” is the past of bring: they carried the bags with them.",
+						"`our own` means belonging to us. `our own bags` are bags from home."
+					]
+				}
+			},
+			"parts": [
+				"No, thanks. We ",
+				" our ",
+				" bags from home today."
+			],
+			"answers": [
+				"brought",
+				"own"
+			],
+			"blankFeedback": [
+				"“brought” là quá khứ của bring: bọn mình đã mang theo.",
+				"`our own` = của riêng chúng ta. `our own bags` là túi mang từ nhà."
+			],
+			"speaker": "Ben",
+			"transcript": "No, thanks. We brought our own bags from home today.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben không cần túi của siêu thị?",
+			"options": [
+				"Vì túi siêu thị quá đắt",
+				"Vì họ đã mang túi riêng",
+				"Vì họ chỉ mua một món",
+				"Vì Lee không có túi"
+			],
+			"answer": "Vì họ đã mang túi riêng",
+			"optionFeedback": [
+				"Ben không nhắc đến giá túi.",
+				"Đúng. `We brought our own bags` là lý do.",
+				"Họ mua nhiều món, như táo, sữa và trứng.",
+				"Lee hỏi họ có cần túi không, nên siêu thị có túi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben không cần túi của siêu thị?",
+					"en": "Why does Ben not need a bag from the store?"
+				},
+				"options": [
+					{
+						"vi": "Vì túi siêu thị quá đắt",
+						"en": "Because the store bags are too expensive"
+					},
+					{
+						"vi": "Vì họ đã mang túi riêng",
+						"en": "Because they brought their own bags"
+					},
+					{
+						"vi": "Vì họ chỉ mua một món",
+						"en": "Because they only buy one thing"
+					},
+					{
+						"vi": "Vì Lee không có túi",
+						"en": "Because Lee has no bags"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nhắc đến giá túi.",
+						"en": "Ben does not mention the price of bags."
+					},
+					{
+						"vi": "Đúng. `We brought our own bags` là lý do.",
+						"en": "Correct. `We brought our own bags` is the reason."
+					},
+					{
+						"vi": "Họ mua nhiều món, như táo, sữa và trứng.",
+						"en": "They buy many things, such as apples, milk and eggs."
+					},
+					{
+						"vi": "Lee hỏi họ có cần túi không, nên siêu thị có túi.",
+						"en": "Lee asks if they need a bag, so the store has bags."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "No, thanks. We brought our own bags from home today.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-03.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 12,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`should` + động từ nguyên mẫu `put` để đề nghị làm gì. Tân ngữ `the eggs` đứng sau động từ, nơi chốn `on top` ở cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`should` + động từ nguyên mẫu `put` để đề nghị làm gì. Tân ngữ `the eggs` đứng sau động từ, nơi chốn `on top` ở cuối.",
+					"en": "`should` + the base verb `put` gives a suggestion. The object `the eggs` follows the verb, and the place `on top` goes last."
+				}
+			},
+			"words": [
+				"should",
+				"eggs",
+				"We",
+				"top.",
+				"put",
+				"on",
+				"the"
+			],
+			"answer": "We should put the eggs on top.",
+			"speaker": "Emma",
+			"transcript": "We should put the eggs on top.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `We ___ put the eggs on top.`",
+			"options": [
+				"`should putting`",
+				"`should`",
+				"`shoulds`",
+				"`should to`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` dùng động từ nguyên mẫu, không thêm `-ing`.",
+				"Đúng. `should` + động từ nguyên mẫu dùng để đề nghị.",
+				"`should` không bao giờ thêm `-s`.",
+				"Sau `should` không có `to`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `We ___ put the eggs on top.`",
+					"en": "Choose the correct word: `We ___ put the eggs on top.`"
+				},
+				"options": [
+					{
+						"vi": "`should putting`",
+						"en": "`should putting`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` dùng động từ nguyên mẫu, không thêm `-ing`.",
+						"en": "After `should` use the base verb, not `-ing`."
+					},
+					{
+						"vi": "Đúng. `should` + động từ nguyên mẫu dùng để đề nghị.",
+						"en": "Correct. `should` + base verb gives a suggestion."
+					},
+					{
+						"vi": "`should` không bao giờ thêm `-s`.",
+						"en": "`should` never takes `-s`."
+					},
+					{
+						"vi": "Sau `should` không có `to`.",
+						"en": "There is no `to` after `should`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "We should put the eggs on top.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-05.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 14,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Perfect.` là câu đáp riêng. Câu rủ theo thứ tự `Let's cook` + `together`, rồi giờ `at seven`, `then` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Perfect.` là câu đáp riêng. Câu rủ theo thứ tự `Let's cook` + `together`, rồi giờ `at seven`, `then` đứng cuối.",
+					"en": "`Perfect.` is a short reply. Then `Let's cook` + `together`, then the time `at seven`, with `then` at the end."
+				}
+			},
+			"words": [
+				"Let's",
+				"together",
+				"Perfect.",
+				"seven,",
+				"cook",
+				"then.",
+				"at"
+			],
+			"answer": "Perfect. Let's cook together at seven, then.",
+			"speaker": "Emma",
+			"transcript": "Perfect. Let's cook together at seven, then.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `We can cook pasta at home tonight.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"No, thanks. We brought our own bags.",
+				"Yes, a little, because it is local.",
+				"The bakery is at the back.",
+				"Perfect. Let's cook together at seven, then."
+			],
+			"answer": "Perfect. Let's cook together at seven, then.",
+			"optionFeedback": [
+				"Câu này là lời từ chối túi của Ben, không đáp lại kế hoạch nấu ăn.",
+				"Đây là câu của Lee nói về giá, không hợp với Emma.",
+				"Đây là câu chỉ đường của Lee, không đáp lại Ben.",
+				"Đúng. Emma đồng ý và chốt giờ nấu."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `We can cook pasta at home tonight.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `We can cook pasta at home tonight.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "No, thanks. We brought our own bags.",
+						"en": "No, thanks. We brought our own bags."
+					},
+					{
+						"vi": "Yes, a little, because it is local.",
+						"en": "Yes, a little, because it is local."
+					},
+					{
+						"vi": "The bakery is at the back.",
+						"en": "The bakery is at the back."
+					},
+					{
+						"vi": "Perfect. Let's cook together at seven, then.",
+						"en": "Perfect. Let's cook together at seven, then."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này là lời từ chối túi của Ben, không đáp lại kế hoạch nấu ăn.",
+						"en": "This is Ben's answer about bags, not a reply to the cooking plan."
+					},
+					{
+						"vi": "Đây là câu của Lee nói về giá, không hợp với Emma.",
+						"en": "This is Lee's line about the price and does not fit Emma."
+					},
+					{
+						"vi": "Đây là câu chỉ đường của Lee, không đáp lại Ben.",
+						"en": "This is Lee giving directions, not a reply to Ben."
+					},
+					{
+						"vi": "Đúng. Emma đồng ý và chốt giờ nấu.",
+						"en": "Correct. Emma agrees and sets the time."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Perfect. Let's cook together at seven, then.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-06.mp3"
+		},
+		{
+			"id": 19,
+			"type": "dialogueCloze",
+			"distractors": [
+				"cheap",
+				"yesterday"
+			],
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"I checked the fridge, but we ran out of milk."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Let's get eggs too. We need them ",
+						{
+							"id": "1",
+							"blank": "tomorrow"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me, where is the fresh bread? I can't find it."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Lee",
+					"parts": [
+						"The bakery is at the back, next to the fruit."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Lee",
+					"parts": [
+						"And try our strawberries. They are very ",
+						{
+							"id": "2",
+							"blank": "popular"
+						},
+						" today."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"I usually buy bananas, but I want to try strawberries today."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"Sorry, are these strawberries more expensive than the apples?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Lee",
+					"parts": [
+						"Yes, a little, because they come from a local farm."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Emma",
+					"parts": [
+						"Then I'll buy the apples instead. They look much ",
+						{
+							"id": "3",
+							"blank": "fresher"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Lee",
+					"parts": [
+						"Great choice. That's twelve dollars. Do you need a bag?"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"No, thanks. We brought our own bags from home today."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"We should put the eggs on ",
+						{
+							"id": "4",
+							"blank": "top"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"Good idea. We can cook ",
+						{
+							"id": "5",
+							"blank": "pasta"
+						},
+						" at home tonight."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"Perfect. Let's cook together at ",
+						{
+							"id": "6",
+							"blank": "seven"
+						},
+						", then."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh hơn với more than",
+			"explanation": "Với tính từ dài như expensive, dùng `more + tính từ + than` để so sánh hai thứ: __more expensive than__. Không thêm -er vào tính từ dài.",
+			"example": "Sorry, are these strawberries more expensive than the apples?",
+			"category": "grammar",
+			"extraExample": "This fruit is more delicious than that one.",
+			"localized": {
+				"title": {
+					"vi": "So sánh hơn với more than",
+					"en": "Comparatives with more than"
+				},
+				"explanation": {
+					"vi": "Với tính từ dài như expensive, dùng `more + tính từ + than` để so sánh hai thứ: __more expensive than__. Không thêm -er vào tính từ dài.",
+					"en": "With long adjectives like expensive, use `more + adjective + than` to compare two things: __more expensive than__. Do not add -er to long adjectives."
+				},
+				"extraExample": {
+					"vi": "Quả này ngọt hơn quả kia.",
+					"en": "This fruit is more delicious than that one."
+				}
+			}
+		},
+		{
+			"title": "Đề nghị với should",
+			"explanation": "Dùng `should + động từ nguyên mẫu` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
+			"example": "We should put the eggs on top.",
+			"category": "grammar",
+			"extraExample": "We should leave earlier.",
+			"localized": {
+				"title": {
+					"vi": "Đề nghị với should",
+					"en": "Suggestions with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ nguyên mẫu` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
+					"en": "Use `should + base verb` to make a friendly suggestion. Do not add to after should and do not add -s to the verb, as in __should put__."
+				},
+				"extraExample": {
+					"vi": "Mình nên đi sớm hơn.",
+					"en": "We should leave earlier."
+				}
+			}
+		}
+	]
+}

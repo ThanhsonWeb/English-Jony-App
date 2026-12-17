@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-v6",
+  "dialogueId": "finding-items",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn thân của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn thân của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Lee": {
+      "meaning": "Lee",
+      "role": "Nhân viên siêu thị."
+    }
+  },
+  "entries": {
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-our": {
+      "word": "our",
+      "meaning": "của chúng ta",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-list": {
+      "word": "list",
+      "meaning": "danh sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-milk": {
+      "word": "milk",
+      "meaning": "sữa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-eggs": {
+      "word": "eggs",
+      "meaning": "trứng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-here-is": {
+      "word": "here is",
+      "meaning": "đây là",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được rồi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "mình cùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn, tìm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-aisle": {
+      "word": "aisle",
+      "meaning": "dãy kệ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "num"
+      ]
+    },
+    "phrase-let's-look": {
+      "word": "let's look",
+      "meaning": "mình cùng tìm",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "xin lỗi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "tôi, mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì ở",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-excuse-me": {
+      "word": "excuse me",
+      "meaning": "xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó ở",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-in-2": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-three": {
+      "word": "three",
+      "meaning": "ba",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "bên cạnh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "tới",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "bọn em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-also": {
+      "word": "also",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bread": {
+      "word": "bread",
+      "meaning": "bánh mì",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-thank-you": {
+      "word": "thank you",
+      "meaning": "cảm ơn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-we-2": {
+      "word": "we",
+      "meaning": "chúng em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "đằng kia",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-fruit": {
+      "word": "fruit",
+      "meaning": "trái cây",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-over-there": {
+      "word": "over there",
+      "meaning": "ở đằng kia",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-apples": {
+      "word": "apples",
+      "meaning": "táo",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-bananas": {
+      "word": "bananas",
+      "meaning": "chuối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-do-you-want": {
+      "word": "do you want",
+      "meaning": "cậu có muốn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-look-2": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-fresh": {
+      "word": "fresh",
+      "meaning": "tươi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we-3": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "mọi thứ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-let's-2": {
+      "word": "let's",
+      "meaning": "mình cùng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-checkout": {
+      "word": "checkout",
+      "meaning": "quầy thanh toán",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-go-to": {
+      "word": "go to",
+      "meaning": "đi tới",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good-2": {
+      "word": "good",
+      "meaning": "tốt, hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-tired": {
+      "word": "tired",
+      "meaning": "mệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "đói",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-good-idea": {
+      "word": "good idea",
+      "meaning": "ý hay đó",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Here is our list. Milk and eggs.",
+      "translation": "Đây là danh sách của mình. Sữa và trứng.",
+      "tokens": [
+        "Here",
+        "is",
+        "our",
+        "list",
+        "Milk",
+        "and",
+        "eggs"
+      ],
+      "words": [
+        "word-here",
+        "word-is",
+        "word-our",
+        "word-list",
+        "word-milk",
+        "word-and",
+        "word-eggs"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Here is",
+          "entry": "phrase-here-is"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Okay. Let's look in aisle two.",
+      "translation": "Được rồi. Mình tìm ở dãy số hai nhé.",
+      "tokens": [
+        "Okay",
+        "Let's",
+        "look",
+        "in",
+        "aisle",
+        "two"
+      ],
+      "words": [
+        "word-okay",
+        "word-let's",
+        "word-look",
+        "word-in",
+        "word-aisle",
+        "word-two"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "Let's look",
+          "entry": "phrase-let's-look"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Excuse me. Where is the milk, please?",
+      "translation": "Xin lỗi. Làm ơn cho hỏi sữa ở đâu ạ?",
+      "tokens": [
+        "Excuse",
+        "me",
+        "Where",
+        "is",
+        "the",
+        "milk",
+        "please"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-where",
+        "word-is-2",
+        "word-the",
+        "word-milk",
+        "word-please"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Excuse me",
+          "entry": "phrase-excuse-me"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Lee",
+      "text": "It's in aisle three, next to the eggs.",
+      "translation": "Ở dãy số ba, bên cạnh trứng ạ.",
+      "tokens": [
+        "It's",
+        "in",
+        "aisle",
+        "three",
+        "next",
+        "to",
+        "the",
+        "eggs"
+      ],
+      "words": [
+        "word-it's",
+        "word-in-2",
+        "word-aisle",
+        "word-three",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-eggs"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Thank you. We also need some bread.",
+      "translation": "Cảm ơn anh. Bọn em cũng cần ít bánh mì.",
+      "tokens": [
+        "Thank",
+        "you",
+        "We",
+        "also",
+        "need",
+        "some",
+        "bread"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-we",
+        "word-also",
+        "word-need",
+        "word-some",
+        "word-bread"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Thank you",
+          "entry": "phrase-thank-you"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Where can we find the bread, please?",
+      "translation": "Làm ơn cho hỏi tìm bánh mì ở đâu ạ?",
+      "tokens": [
+        "Where",
+        "can",
+        "we",
+        "find",
+        "the",
+        "bread",
+        "please"
+      ],
+      "words": [
+        "word-where",
+        "word-can",
+        "word-we-2",
+        "word-find",
+        "word-the",
+        "word-bread",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Lee",
+      "text": "The bread is over there, near the fruit.",
+      "translation": "Bánh mì ở đằng kia, gần chỗ trái cây ạ.",
+      "tokens": [
+        "The",
+        "bread",
+        "is",
+        "over",
+        "there",
+        "near",
+        "the",
+        "fruit"
+      ],
+      "words": [
+        "word-the",
+        "word-bread",
+        "word-is-2",
+        "word-over",
+        "word-there",
+        "word-near",
+        "word-the",
+        "word-fruit"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "over there",
+          "entry": "phrase-over-there"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Great. I see apples and bananas too.",
+      "translation": "Tuyệt. Mình cũng thấy táo và chuối nữa.",
+      "tokens": [
+        "Great",
+        "I",
+        "see",
+        "apples",
+        "and",
+        "bananas",
+        "too"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-see",
+        "word-apples",
+        "word-and",
+        "word-bananas",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Good. I like apples. Do you want bananas?",
+      "translation": "Tốt. Mình thích táo. Cậu có muốn chuối không?",
+      "tokens": [
+        "Good",
+        "I",
+        "like",
+        "apples",
+        "Do",
+        "you",
+        "want",
+        "bananas"
+      ],
+      "words": [
+        "word-good",
+        "word-i",
+        "word-like",
+        "word-apples",
+        "word-do",
+        "word-you-2",
+        "word-want",
+        "word-bananas"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "Do you want",
+          "entry": "phrase-do-you-want"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Yes, please. They look fresh today.",
+      "translation": "Có nhé. Hôm nay chúng trông tươi quá.",
+      "tokens": [
+        "Yes",
+        "please",
+        "They",
+        "look",
+        "fresh",
+        "today"
+      ],
+      "words": [
+        "word-yes",
+        "word-please",
+        "word-they",
+        "word-look-2",
+        "word-fresh",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "We have everything. Let's go to the checkout.",
+      "translation": "Mình có đủ hết rồi. Mình ra quầy thanh toán nhé.",
+      "tokens": [
+        "We",
+        "have",
+        "everything",
+        "Let's",
+        "go",
+        "to",
+        "the",
+        "checkout"
+      ],
+      "words": [
+        "word-we-3",
+        "word-have",
+        "word-everything",
+        "word-let's-2",
+        "word-go",
+        "word-to",
+        "word-the",
+        "word-checkout"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "go to",
+          "entry": "phrase-go-to"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Good idea. I'm tired and hungry!",
+      "translation": "Ý hay đó. Mình vừa mệt vừa đói rồi!",
+      "tokens": [
+        "Good",
+        "idea",
+        "I'm",
+        "tired",
+        "and",
+        "hungry"
+      ],
+      "words": [
+        "word-good-2",
+        "word-idea",
+        "word-i'm",
+        "word-tired",
+        "word-and",
+        "word-hungry"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Good idea",
+          "entry": "phrase-good-idea"
+        }
+      ]
+    }
+  }
+}
