@@ -1,0 +1,1180 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-v6",
+		"dialogueId": "choosing-food",
+		"title": "Chọn đồ ăn",
+		"level": "a1",
+		"situation": "Ben và Emma đứng trước hai loại phô mai trong siêu thị. Họ hỏi giá, chọn loại nhỏ, rồi chọn thêm cà chua tươi và chuẩn bị trả tiền.",
+		"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/choosing-food.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v6)",
+				"en": "Grocery Store (v6 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+				"en": "A1 v6 rules test: finding items in a grocery store."
+			},
+			"title": {
+				"vi": "Chọn đồ ăn",
+				"en": "Choosing Food"
+			},
+			"description": {
+				"vi": "Ben và Emma đứng trước hai loại phô mai trong siêu thị. Họ hỏi giá, chọn loại nhỏ, rồi chọn thêm cà chua tươi và chuẩn bị trả tiền.",
+				"en": "Ben and Emma stand in front of two cheeses. They ask the price, pick the small one, then choose fresh tomatoes and get ready to pay."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "These two cheeses look good.",
+			"translation": "Hai loại phô mai này trông ngon đấy.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Which one do you like?",
+			"translation": "Cậu thích loại nào?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I like this one. It's three dollars.",
+			"translation": "Mình thích loại này. Giá ba đô.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "How much is the big one?",
+			"translation": "Loại to giá bao nhiêu?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "The big one is five dollars.",
+			"translation": "Loại to giá năm đô.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "We only need a small one.",
+			"translation": "Mình chỉ cần loại nhỏ thôi.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Okay. Let's take the small one.",
+			"translation": "Được. Mình lấy loại nhỏ nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "We need four red tomatoes.",
+			"translation": "Mình cần bốn quả cà chua đỏ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "These tomatoes look fresh. Let's buy them.",
+			"translation": "Cà chua này trông tươi. Mình mua nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Good. Do we need anything else?",
+			"translation": "Tốt. Mình còn cần gì nữa không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "No. Let's pay for them now.",
+			"translation": "Không. Mình trả tiền ngay thôi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Sure. I have my card here.",
+			"translation": "Ừ. Mình có thẻ ở đây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "cheeses",
+			"pronunciation": "/ˈtʃiːzɪz/",
+			"meaning": "các loại phô mai",
+			"example": "These two cheeses look good.",
+			"exampleVietnamese": "Hai loại phô mai này trông ngon đấy."
+		},
+		{
+			"word": "dollars",
+			"pronunciation": "/ˈdɑːlərz/",
+			"meaning": "đô la",
+			"example": "It's three dollars.",
+			"exampleVietnamese": "Giá ba đô."
+		},
+		{
+			"word": "big",
+			"pronunciation": "/bɪɡ/",
+			"meaning": "to, lớn",
+			"example": "The big one is five dollars.",
+			"exampleVietnamese": "Loại to giá năm đô."
+		},
+		{
+			"word": "small",
+			"pronunciation": "/smɔːl/",
+			"meaning": "nhỏ",
+			"example": "We only need a small one.",
+			"exampleVietnamese": "Mình chỉ cần loại nhỏ thôi."
+		},
+		{
+			"word": "tomatoes",
+			"pronunciation": "/təˈmeɪtoʊz/",
+			"meaning": "những quả cà chua",
+			"example": "We need four red tomatoes.",
+			"exampleVietnamese": "Mình cần bốn quả cà chua đỏ."
+		},
+		{
+			"word": "fresh",
+			"pronunciation": "/freʃ/",
+			"meaning": "tươi",
+			"example": "These tomatoes look fresh.",
+			"exampleVietnamese": "Cà chua này trông tươi."
+		},
+		{
+			"word": "else",
+			"pronunciation": "/els/",
+			"meaning": "khác nữa",
+			"example": "Do we need anything else?",
+			"exampleVietnamese": "Mình còn cần gì nữa không?"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“cheeses” = các loại phô mai. Đây là số nhiều của cheese.",
+						"“good” = ngon, tốt. `look good` nghĩa là trông ngon."
+					],
+					"en": [
+						"“cheeses” is the plural of cheese.",
+						"“good” means nice. `look good` means looks nice to eat."
+					]
+				}
+			},
+			"parts": [
+				"These two ",
+				" look ",
+				"."
+			],
+			"answers": [
+				"cheeses",
+				"good"
+			],
+			"blankFeedback": [
+				"“cheeses” = các loại phô mai. Đây là số nhiều của cheese.",
+				"“good” = ngon, tốt. `look good` nghĩa là trông ngon."
+			],
+			"speaker": "Ben",
+			"transcript": "These two cheeses look good.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Từ để hỏi `Which one` đứng đầu, sau đó là `do you like`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Từ để hỏi `Which one` đứng đầu, sau đó là `do you like`.",
+					"en": "The question words `Which one` come first, then `do you like`."
+				}
+			},
+			"words": [
+				"do",
+				"like?",
+				"Which",
+				"you",
+				"one"
+			],
+			"answer": "Which one do you like?",
+			"speaker": "Emma",
+			"transcript": "Which one do you like?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“like” = thích. `I like this one` nghĩa là mình thích loại này.",
+						"“three” là số 3. Hãy nghe kỹ giá: `three dollars`."
+					],
+					"en": [
+						"“like” shows what Ben prefers: `I like this one`.",
+						"“three” is the number 3. Listen for the price: `three dollars`."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				" this one. It's ",
+				" dollars."
+			],
+			"answers": [
+				"like",
+				"three"
+			],
+			"blankFeedback": [
+				"“like” = thích. `I like this one` nghĩa là mình thích loại này.",
+				"“three” là số 3. Hãy nghe kỹ giá: `three dollars`."
+			],
+			"speaker": "Ben",
+			"transcript": "I like this one. It's three dollars.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để từ chối mua phô mai",
+				"Để chọn một loại và nói giá",
+				"Để hỏi giá loại to",
+				"Để nhờ nhân viên giúp"
+			],
+			"answer": "Để chọn một loại và nói giá",
+			"optionFeedback": [
+				"Ben thích loại này và muốn mua nó.",
+				"Đúng. Ben nói mình thích loại nào và nó giá bao nhiêu.",
+				"Người hỏi giá loại to là Emma ở câu sau.",
+				"Trong đoạn này chỉ có Ben và Emma nói chuyện."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để từ chối mua phô mai",
+						"en": "To refuse to buy cheese"
+					},
+					{
+						"vi": "Để chọn một loại và nói giá",
+						"en": "To pick one cheese and say its price"
+					},
+					{
+						"vi": "Để hỏi giá loại to",
+						"en": "To ask the price of the big one"
+					},
+					{
+						"vi": "Để nhờ nhân viên giúp",
+						"en": "To ask a worker for help"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben thích loại này và muốn mua nó.",
+						"en": "Ben likes this one and wants to buy it."
+					},
+					{
+						"vi": "Đúng. Ben nói mình thích loại nào và nó giá bao nhiêu.",
+						"en": "Correct. Ben says which one he likes and what it costs."
+					},
+					{
+						"vi": "Người hỏi giá loại to là Emma ở câu sau.",
+						"en": "Emma asks about the big one in the next line."
+					},
+					{
+						"vi": "Trong đoạn này chỉ có Ben và Emma nói chuyện.",
+						"en": "Only Ben and Emma talk in this dialogue."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I like this one. It's three dollars.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“much” đi sau `How`: `How much` dùng để hỏi giá.",
+						"“one” thay cho món đã nhắc: `the big one` = loại to đó."
+					],
+					"en": [
+						"“much” follows `How`: `How much` asks about a price.",
+						"“one” stands for the item already mentioned: `the big one`."
+					]
+				}
+			},
+			"parts": [
+				"How ",
+				" is the big ",
+				"?"
+			],
+			"answers": [
+				"much",
+				"one"
+			],
+			"blankFeedback": [
+				"“much” đi sau `How`: `How much` dùng để hỏi giá.",
+				"“one” thay cho món đã nhắc: `the big one` = loại to đó."
+			],
+			"speaker": "Emma",
+			"transcript": "How much is the big one?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "How",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ much is the big one?`",
+			"options": [
+				"`What`",
+				"`How`",
+				"`Which`",
+				"`Where`"
+			],
+			"answer": "`How`",
+			"optionFeedback": [
+				"`What much` không có trong tiếng Anh. Hỏi giá dùng `How much`.",
+				"Đúng. `How much` dùng để hỏi giá.",
+				"`Which` dùng để chọn trong vài món, ví dụ `Which one?`. Nó không hỏi giá.",
+				"`Where` hỏi nơi chốn, không hỏi giá."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ much is the big one?`",
+					"en": "Choose the correct word: `___ much is the big one?`"
+				},
+				"options": [
+					{
+						"vi": "`What`",
+						"en": "`What`"
+					},
+					{
+						"vi": "`How`",
+						"en": "`How`"
+					},
+					{
+						"vi": "`Which`",
+						"en": "`Which`"
+					},
+					{
+						"vi": "`Where`",
+						"en": "`Where`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`What much` không có trong tiếng Anh. Hỏi giá dùng `How much`.",
+						"en": "`What much` is not used. To ask a price, use `How much`."
+					},
+					{
+						"vi": "Đúng. `How much` dùng để hỏi giá.",
+						"en": "Correct. `How much` asks about a price."
+					},
+					{
+						"vi": "`Which` dùng để chọn trong vài món, ví dụ `Which one?`. Nó không hỏi giá.",
+						"en": "`Which` chooses between a few things, like `Which one?`. It does not ask a price."
+					},
+					{
+						"vi": "`Where` hỏi nơi chốn, không hỏi giá.",
+						"en": "`Where` asks about a place, not a price."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "How much is the big one?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“big” = to, lớn. Ben trả lời về loại to mà Emma vừa hỏi.",
+						"“five” là số 5. Hãy nghe kỹ giá: `five dollars`."
+					],
+					"en": [
+						"“big” means large. Ben answers about the big one Emma asked about.",
+						"“five” is the number 5. Listen for the price: `five dollars`."
+					]
+				}
+			},
+			"parts": [
+				"The ",
+				" one is ",
+				" dollars."
+			],
+			"answers": [
+				"big",
+				"five"
+			],
+			"blankFeedback": [
+				"“big” = to, lớn. Ben trả lời về loại to mà Emma vừa hỏi.",
+				"“five” là số 5. Hãy nghe kỹ giá: `five dollars`."
+			],
+			"speaker": "Ben",
+			"transcript": "The big one is five dollars.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`We only need` đứng trước: chủ ngữ, từ `only`, rồi động từ `need`. Sau đó là `a small one`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`We only need` đứng trước: chủ ngữ, từ `only`, rồi động từ `need`. Sau đó là `a small one`.",
+					"en": "`We only need` comes first: subject, the word `only`, then the verb `need`. After that comes `a small one`."
+				}
+			},
+			"words": [
+				"a",
+				"only",
+				"one.",
+				"We",
+				"small",
+				"need"
+			],
+			"answer": "We only need a small one.",
+			"speaker": "Emma",
+			"transcript": "We only need a small one.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Let's take` = mình lấy nhé. “take” ở đây nghĩa là chọn lấy.",
+						"“small” = nhỏ. Từ này đứng trước `one`."
+					],
+					"en": [
+						"`Let's take` means let's choose it. “take” means pick here.",
+						"“small” means not big. It comes before `one`."
+					]
+				}
+			},
+			"parts": [
+				"Okay. Let's ",
+				" the ",
+				" one."
+			],
+			"answers": [
+				"take",
+				"small"
+			],
+			"blankFeedback": [
+				"`Let's take` = mình lấy nhé. “take” ở đây nghĩa là chọn lấy.",
+				"“small” = nhỏ. Từ này đứng trước `one`."
+			],
+			"speaker": "Ben",
+			"transcript": "Okay. Let's take the small one.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`We need` + số lượng `four` + màu `red` + món `tomatoes`. Số lượng và màu đứng trước tên món.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`We need` + số lượng `four` + màu `red` + món `tomatoes`. Số lượng và màu đứng trước tên món.",
+					"en": "`We need` + the number `four` + the color `red` + the item `tomatoes`. Number and color come before the item."
+				}
+			},
+			"words": [
+				"four",
+				"tomatoes.",
+				"We",
+				"red",
+				"need"
+			],
+			"answer": "We need four red tomatoes.",
+			"speaker": "Emma",
+			"transcript": "We need four red tomatoes.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma cần mua bao nhiêu quả cà chua?",
+			"options": [
+				"Hai quả",
+				"Sáu quả",
+				"Bốn quả",
+				"Mười quả"
+			],
+			"answer": "Bốn quả",
+			"optionFeedback": [
+				"Hai không được nhắc đến trong câu này.",
+				"Sáu không được nhắc đến trong câu này.",
+				"Đúng. Emma nói `four red tomatoes`.",
+				"Mười không được nhắc đến trong câu này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma cần mua bao nhiêu quả cà chua?",
+					"en": "How many tomatoes does Emma need?"
+				},
+				"options": [
+					{
+						"vi": "Hai quả",
+						"en": "Two"
+					},
+					{
+						"vi": "Sáu quả",
+						"en": "Six"
+					},
+					{
+						"vi": "Bốn quả",
+						"en": "Four"
+					},
+					{
+						"vi": "Mười quả",
+						"en": "Ten"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Hai không được nhắc đến trong câu này.",
+						"en": "Two is not mentioned in this line."
+					},
+					{
+						"vi": "Sáu không được nhắc đến trong câu này.",
+						"en": "Six is not mentioned in this line."
+					},
+					{
+						"vi": "Đúng. Emma nói `four red tomatoes`.",
+						"en": "Correct. Emma says `four red tomatoes`."
+					},
+					{
+						"vi": "Mười không được nhắc đến trong câu này.",
+						"en": "Ten is not mentioned in this line."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "We need four red tomatoes.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“fresh” = tươi. `look fresh` nghĩa là trông còn tươi.",
+						"`Let's buy` = mình mua nhé. “buy” = mua."
+					],
+					"en": [
+						"“fresh” means new and good to eat: `look fresh`.",
+						"`Let's buy` means let's purchase. “buy” means purchase."
+					]
+				}
+			},
+			"parts": [
+				"These tomatoes look ",
+				". Let's ",
+				" them."
+			],
+			"answers": [
+				"fresh",
+				"buy"
+			],
+			"blankFeedback": [
+				"“fresh” = tươi. `look fresh` nghĩa là trông còn tươi.",
+				"`Let's buy` = mình mua nhé. “buy” = mua."
+			],
+			"speaker": "Ben",
+			"transcript": "These tomatoes look fresh. Let's buy them.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben muốn mua cà chua?",
+			"options": [
+				"Vì cà chua đang giảm giá",
+				"Vì nhà hết cà chua",
+				"Vì cà chua trông tươi",
+				"Vì Emma thích cà chua nhất"
+			],
+			"answer": "Vì cà chua trông tươi",
+			"optionFeedback": [
+				"Ben không nhắc đến giảm giá.",
+				"Không có câu nào nói nhà hết cà chua.",
+				"Đúng. Ben nói `These tomatoes look fresh`.",
+				"Ben không nói về sở thích của Emma."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben muốn mua cà chua?",
+					"en": "Why does Ben want to buy the tomatoes?"
+				},
+				"options": [
+					{
+						"vi": "Vì cà chua đang giảm giá",
+						"en": "Because the tomatoes are on sale"
+					},
+					{
+						"vi": "Vì nhà hết cà chua",
+						"en": "Because they have no tomatoes at home"
+					},
+					{
+						"vi": "Vì cà chua trông tươi",
+						"en": "Because the tomatoes look fresh"
+					},
+					{
+						"vi": "Vì Emma thích cà chua nhất",
+						"en": "Because Emma likes tomatoes best"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nhắc đến giảm giá.",
+						"en": "Ben does not mention a sale."
+					},
+					{
+						"vi": "Không có câu nào nói nhà hết cà chua.",
+						"en": "No line says they have no tomatoes at home."
+					},
+					{
+						"vi": "Đúng. Ben nói `These tomatoes look fresh`.",
+						"en": "Correct. Ben says `These tomatoes look fresh`."
+					},
+					{
+						"vi": "Ben không nói về sở thích của Emma.",
+						"en": "Ben does not talk about what Emma likes."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "These tomatoes look fresh. Let's buy them.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“need” = cần. `Do we need…?` hỏi mình có cần món nào không.",
+						"“else” = khác nữa. `anything else` nghĩa là còn gì nữa không."
+					],
+					"en": [
+						"“need” means must have. `Do we need…?` asks if they must get something.",
+						"“else” means more. `anything else` means any other thing."
+					]
+				}
+			},
+			"parts": [
+				"Good. Do we ",
+				" anything ",
+				"?"
+			],
+			"answers": [
+				"need",
+				"else"
+			],
+			"blankFeedback": [
+				"“need” = cần. `Do we need…?` hỏi mình có cần món nào không.",
+				"“else” = khác nữa. `anything else` nghĩa là còn gì nữa không."
+			],
+			"speaker": "Emma",
+			"transcript": "Good. Do we need anything else?",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`No.` là câu đáp riêng ở đầu. Câu rủ: `Let's pay for them`, từ chỉ thời gian `now` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`No.` là câu đáp riêng ở đầu. Câu rủ: `Let's pay for them`, từ chỉ thời gian `now` đứng cuối.",
+					"en": "`No.` is a short reply at the start. Then the suggestion `Let's pay for them`, with the time word `now` last."
+				}
+			},
+			"words": [
+				"Let's",
+				"for",
+				"No.",
+				"now.",
+				"pay",
+				"them"
+			],
+			"answer": "No. Let's pay for them now.",
+			"speaker": "Ben",
+			"transcript": "No. Let's pay for them now.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "card",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Let's pay for them now.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Okay. Let's take the small one.",
+				"How much is the big one?",
+				"We need four red tomatoes.",
+				"Sure. I have my card here."
+			],
+			"answer": "Sure. I have my card here.",
+			"optionFeedback": [
+				"Đây là lời Ben nói lúc chọn phô mai, không đáp lại lời rủ trả tiền.",
+				"Đây là câu hỏi giá lúc trước, không hợp ở đây.",
+				"Đây là câu nói về cà chua lúc trước.",
+				"Đúng. Emma đồng ý và nói mình có thẻ để trả tiền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Let's pay for them now.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Let's pay for them now.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Okay. Let's take the small one.",
+						"en": "Okay. Let's take the small one."
+					},
+					{
+						"vi": "How much is the big one?",
+						"en": "How much is the big one?"
+					},
+					{
+						"vi": "We need four red tomatoes.",
+						"en": "We need four red tomatoes."
+					},
+					{
+						"vi": "Sure. I have my card here.",
+						"en": "Sure. I have my card here."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là lời Ben nói lúc chọn phô mai, không đáp lại lời rủ trả tiền.",
+						"en": "This is Ben's line about the cheese, not a reply to paying."
+					},
+					{
+						"vi": "Đây là câu hỏi giá lúc trước, không hợp ở đây.",
+						"en": "This is the earlier price question and does not fit here."
+					},
+					{
+						"vi": "Đây là câu nói về cà chua lúc trước.",
+						"en": "This is the earlier line about tomatoes."
+					},
+					{
+						"vi": "Đúng. Emma đồng ý và nói mình có thẻ để trả tiền.",
+						"en": "Correct. Emma agrees and says she has a card to pay."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Sure. I have my card here.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/choosing-food/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"These two ",
+						{
+							"id": "1",
+							"blank": "cheeses"
+						},
+						" look good."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Which one do you like?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I like this one. It's ",
+						{
+							"id": "2",
+							"blank": "three"
+						},
+						" dollars."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"How much is the big one?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"The big one is five dollars."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"We only need a ",
+						{
+							"id": "3",
+							"blank": "small"
+						},
+						" one."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Okay. Let's take the small one."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"We need four red ",
+						{
+							"id": "4",
+							"blank": "tomatoes"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"These tomatoes look fresh. Let's buy them."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Good. Do we need ",
+						{
+							"id": "5",
+							"blank": "anything"
+						},
+						" else?"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"No. Let's pay for them now."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Sure. I have my ",
+						{
+							"id": "6",
+							"blank": "card"
+						},
+						" here."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi giá với How much",
+			"explanation": "Dùng `How much is…?` để hỏi giá. Câu trả lời bắt đầu bằng __It's__ rồi đến số tiền, ví dụ __It's five dollars__.",
+			"example": "How much is the big one?",
+			"category": "grammar",
+			"extraExample": "How much is this bag?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi giá với How much",
+					"en": "Asking prices with How much"
+				},
+				"explanation": {
+					"vi": "Dùng `How much is…?` để hỏi giá. Câu trả lời bắt đầu bằng __It's__ rồi đến số tiền, ví dụ __It's five dollars__.",
+					"en": "Use `How much is…?` to ask a price. The answer starts with __It's__ and then the amount, like __It's five dollars__."
+				},
+				"extraExample": {
+					"vi": "Cái túi này giá bao nhiêu?",
+					"en": "How much is this bag?"
+				}
+			}
+		},
+		{
+			"title": "Hỏi chọn món với Which one",
+			"explanation": "Dùng `Which one…?` để hỏi người khác chọn cái nào trong vài cái. Từ __one__ thay cho món đã nhắc, nên không cần nói lại tên món.",
+			"example": "Which one do you like?",
+			"category": "grammar",
+			"extraExample": "Which one do you want?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi chọn món với Which one",
+					"en": "Choosing with Which one"
+				},
+				"explanation": {
+					"vi": "Dùng `Which one…?` để hỏi người khác chọn cái nào trong vài cái. Từ __one__ thay cho món đã nhắc, nên không cần nói lại tên món.",
+					"en": "Use `Which one…?` to ask someone to pick from a few things. The word __one__ stands for the item already mentioned, so you do not repeat its name."
+				},
+				"extraExample": {
+					"vi": "Cậu muốn cái nào?",
+					"en": "Which one do you want?"
+				}
+			}
+		}
+	]
+}

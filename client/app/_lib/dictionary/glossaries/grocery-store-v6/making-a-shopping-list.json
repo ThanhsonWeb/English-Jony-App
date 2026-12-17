@@ -1,0 +1,849 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-v6",
+  "dialogueId": "making-a-shopping-list",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn thân của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn thân của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    }
+  },
+  "entries": {
+    "word-let's": {
+      "word": "let's",
+      "meaning": "mình cùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "kiểm tra",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-fridge": {
+      "word": "fridge",
+      "meaning": "tủ lạnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "trước tiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-let's-check": {
+      "word": "let's check",
+      "meaning": "mình cùng xem",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt, hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-pen": {
+      "word": "pen",
+      "meaning": "cây bút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-rice": {
+      "word": "rice",
+      "meaning": "gạo",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không có",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-eggs": {
+      "word": "eggs",
+      "meaning": "trứng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-no-eggs": {
+      "word": "no eggs",
+      "meaning": "không có trứng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được rồi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-write": {
+      "word": "write",
+      "meaning": "hãy ghi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-list": {
+      "word": "list",
+      "meaning": "danh sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-on-the-list": {
+      "word": "on the list",
+      "meaning": "trong danh sách",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-any": {
+      "word": "any",
+      "meaning": "chút nào",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-milk": {
+      "word": "milk",
+      "meaning": "sữa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-home": {
+      "word": "home",
+      "meaning": "nhà",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-do-we-have": {
+      "word": "do we have",
+      "meaning": "nhà mình có… không",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-at-home": {
+      "word": "at home",
+      "meaning": "ở nhà",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-no-2": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không có",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "mua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-bottles": {
+      "word": "bottles",
+      "meaning": "chai",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-let's-buy": {
+      "word": "let's buy",
+      "meaning": "mình mua nhé",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-also": {
+      "word": "also",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-bread": {
+      "word": "bread",
+      "meaning": "bánh mì",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-fruit": {
+      "word": "fruit",
+      "meaning": "trái cây",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-bananas": {
+      "word": "bananas",
+      "meaning": "chuối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-six": {
+      "word": "six",
+      "meaning": "sáu",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "mua",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-orange": {
+      "word": "orange",
+      "meaning": "cam",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-juice": {
+      "word": "juice",
+      "meaning": "nước ép",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-breakfast": {
+      "word": "breakfast",
+      "meaning": "bữa sáng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-orange-juice": {
+      "word": "orange juice",
+      "meaning": "nước cam",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-for-breakfast": {
+      "word": "for breakfast",
+      "meaning": "cho bữa sáng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good-2": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-is-ready": {
+      "word": "is ready",
+      "meaning": "đã xong",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "tới",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-store": {
+      "word": "store",
+      "meaning": "cửa hàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-to-the-store": {
+      "word": "to the store",
+      "meaning": "ra cửa hàng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "chắc chắn rồi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-excited": {
+      "word": "excited",
+      "meaning": "háo hức",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "part"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-shopping": {
+      "word": "shopping",
+      "meaning": "mua sắm",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-go-shopping": {
+      "word": "go shopping",
+      "meaning": "đi mua sắm",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Let's check the fridge first.",
+      "translation": "Mình xem tủ lạnh trước nhé.",
+      "tokens": [
+        "Let's",
+        "check",
+        "the",
+        "fridge",
+        "first"
+      ],
+      "words": [
+        "word-let's",
+        "word-check",
+        "word-the",
+        "word-fridge",
+        "word-first"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Let's check",
+          "entry": "phrase-let's-check"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Good idea. I have a pen.",
+      "translation": "Ý hay đó. Mình có cây bút.",
+      "tokens": [
+        "Good",
+        "idea",
+        "I",
+        "have",
+        "a",
+        "pen"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-i",
+        "word-have",
+        "word-a",
+        "word-pen"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "We have some rice, but no eggs.",
+      "translation": "Mình còn ít gạo, nhưng hết trứng rồi.",
+      "tokens": [
+        "We",
+        "have",
+        "some",
+        "rice",
+        "but",
+        "no",
+        "eggs"
+      ],
+      "words": [
+        "word-we",
+        "word-have",
+        "word-some",
+        "word-rice",
+        "word-but",
+        "word-no",
+        "word-eggs"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "no eggs",
+          "entry": "phrase-no-eggs"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Okay. Write eggs on the list.",
+      "translation": "Được. Ghi trứng vào danh sách nhé.",
+      "tokens": [
+        "Okay",
+        "Write",
+        "eggs",
+        "on",
+        "the",
+        "list"
+      ],
+      "words": [
+        "word-okay",
+        "word-write",
+        "word-eggs",
+        "word-on",
+        "word-the",
+        "word-list"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "on the list",
+          "entry": "phrase-on-the-list"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Do we have any milk at home?",
+      "translation": "Nhà mình còn sữa không?",
+      "tokens": [
+        "Do",
+        "we",
+        "have",
+        "any",
+        "milk",
+        "at",
+        "home"
+      ],
+      "words": [
+        "word-do",
+        "word-we",
+        "word-have",
+        "word-any",
+        "word-milk",
+        "word-at",
+        "word-home"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "Do we have",
+          "entry": "phrase-do-we-have"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "text": "at home",
+          "entry": "phrase-at-home"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "No, we don't. Let's buy two bottles.",
+      "translation": "Không, hết rồi. Mình mua hai chai nhé.",
+      "tokens": [
+        "No",
+        "we",
+        "don't",
+        "Let's",
+        "buy",
+        "two",
+        "bottles"
+      ],
+      "words": [
+        "word-no-2",
+        "word-we",
+        "word-don't",
+        "word-let's",
+        "word-buy",
+        "word-two",
+        "word-bottles"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "Let's buy",
+          "entry": "phrase-let's-buy"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "We also need bread and some fruit.",
+      "translation": "Mình cũng cần bánh mì và ít trái cây.",
+      "tokens": [
+        "We",
+        "also",
+        "need",
+        "bread",
+        "and",
+        "some",
+        "fruit"
+      ],
+      "words": [
+        "word-we",
+        "word-also",
+        "word-need",
+        "word-bread",
+        "word-and",
+        "word-some",
+        "word-fruit"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "I like bananas. Let's buy six.",
+      "translation": "Mình thích chuối. Mua sáu quả nhé.",
+      "tokens": [
+        "I",
+        "like",
+        "bananas",
+        "Let's",
+        "buy",
+        "six"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-bananas",
+        "word-let's",
+        "word-buy",
+        "word-six"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "Let's buy",
+          "entry": "phrase-let's-buy"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Let's get orange juice for breakfast.",
+      "translation": "Mình mua nước cam cho bữa sáng nhé.",
+      "tokens": [
+        "Let's",
+        "get",
+        "orange",
+        "juice",
+        "for",
+        "breakfast"
+      ],
+      "words": [
+        "word-let's",
+        "word-get",
+        "word-orange",
+        "word-juice",
+        "word-for",
+        "word-breakfast"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "orange juice",
+          "entry": "phrase-orange-juice"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "text": "for breakfast",
+          "entry": "phrase-for-breakfast"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Good. Now the list is ready.",
+      "translation": "Tốt. Giờ danh sách đã xong rồi.",
+      "tokens": [
+        "Good",
+        "Now",
+        "the",
+        "list",
+        "is",
+        "ready"
+      ],
+      "words": [
+        "word-good-2",
+        "word-now",
+        "word-the",
+        "word-list",
+        "word-is",
+        "word-ready"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "is ready",
+          "entry": "phrase-is-ready"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Let's take the list to the store.",
+      "translation": "Mình mang danh sách ra cửa hàng nhé.",
+      "tokens": [
+        "Let's",
+        "take",
+        "the",
+        "list",
+        "to",
+        "the",
+        "store"
+      ],
+      "words": [
+        "word-let's",
+        "word-take",
+        "word-the",
+        "word-list",
+        "word-to",
+        "word-the",
+        "word-store"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "to the store",
+          "entry": "phrase-to-the-store"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Sure. I'm excited to go shopping!",
+      "translation": "Ừ. Mình háo hức đi mua sắm quá!",
+      "tokens": [
+        "Sure",
+        "I'm",
+        "excited",
+        "to",
+        "go",
+        "shopping"
+      ],
+      "words": [
+        "word-sure",
+        "word-i'm",
+        "word-excited",
+        "word-to-2",
+        "word-go",
+        "word-shopping"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "go shopping",
+          "entry": "phrase-go-shopping"
+        }
+      ]
+    }
+  }
+}

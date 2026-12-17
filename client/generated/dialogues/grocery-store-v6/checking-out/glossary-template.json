@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-v6",
+  "dialogueId": "checking-out",
+  "characters": {
+    "Lee": {
+      "meaning": "Lee",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-all": {
+      "word": "all",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-twelve": {
+      "word": "twelve",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fifty": {
+      "word": "fifty",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cents": {
+      "word": "cents",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-by": {
+      "word": "by",
+      "meaning": "",
+      "pos": []
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-put": {
+      "word": "put",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-enough": {
+      "word": "enough",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fine": {
+      "word": "fine",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-receipt": {
+      "word": "receipt",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-welcome": {
+      "word": "welcome",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Lee",
+      "text": "Hi. Is that everything today?",
+      "translation": "Chào. Hai người mua hết chưa?",
+      "tokens": [
+        "Hi",
+        "Is",
+        "that",
+        "everything",
+        "today"
+      ],
+      "words": [
+        "word-hi",
+        "word-is",
+        "word-that",
+        "word-everything",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Yes, that's all. Thank you.",
+      "translation": "Vâng, hết rồi. Cảm ơn.",
+      "tokens": [
+        "Yes",
+        "that's",
+        "all",
+        "Thank",
+        "you"
+      ],
+      "words": [
+        "word-yes",
+        "word-that's",
+        "word-all",
+        "word-thank",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Lee",
+      "text": "That's twelve dollars and fifty cents.",
+      "translation": "Tổng cộng mười hai đô năm mươi xu.",
+      "tokens": [
+        "That's",
+        "twelve",
+        "dollars",
+        "and",
+        "fifty",
+        "cents"
+      ],
+      "words": [
+        "word-that's",
+        "word-twelve",
+        "word-dollars",
+        "word-and",
+        "word-fifty",
+        "word-cents"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Can I pay by card?",
+      "translation": "Mình trả bằng thẻ được không?",
+      "tokens": [
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "card"
+      ],
+      "words": [
+        "word-can",
+        "word-i",
+        "word-pay",
+        "word-by",
+        "word-card"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Lee",
+      "text": "Yes. Please put your card here.",
+      "translation": "Được. Mời đưa thẻ vào đây.",
+      "tokens": [
+        "Yes",
+        "Please",
+        "put",
+        "your",
+        "card",
+        "here"
+      ],
+      "words": [
+        "word-yes",
+        "word-please",
+        "word-put",
+        "word-your",
+        "word-card",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Do we need a bag?",
+      "translation": "Mình có cần túi không?",
+      "tokens": [
+        "Do",
+        "we",
+        "need",
+        "a",
+        "bag"
+      ],
+      "words": [
+        "word-do",
+        "word-we",
+        "word-need",
+        "word-a",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Yes. One bag is enough.",
+      "translation": "Có. Một cái túi là đủ.",
+      "tokens": [
+        "Yes",
+        "One",
+        "bag",
+        "is",
+        "enough"
+      ],
+      "words": [
+        "word-yes",
+        "word-one",
+        "word-bag",
+        "word-is",
+        "word-enough"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Lee",
+      "text": "Okay. The bag is ten cents.",
+      "translation": "Được. Cái túi giá mười xu.",
+      "tokens": [
+        "Okay",
+        "The",
+        "bag",
+        "is",
+        "ten",
+        "cents"
+      ],
+      "words": [
+        "word-okay",
+        "word-the",
+        "word-bag",
+        "word-is",
+        "word-ten",
+        "word-cents"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "That's fine. Here is my card.",
+      "translation": "Được thôi. Thẻ của mình đây.",
+      "tokens": [
+        "That's",
+        "fine",
+        "Here",
+        "is",
+        "my",
+        "card"
+      ],
+      "words": [
+        "word-that's",
+        "word-fine",
+        "word-here",
+        "word-is",
+        "word-my",
+        "word-card"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Lee",
+      "text": "Thank you. Here is your receipt.",
+      "translation": "Cảm ơn. Biên lai của hai người đây.",
+      "tokens": [
+        "Thank",
+        "you",
+        "Here",
+        "is",
+        "your",
+        "receipt"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-here",
+        "word-is",
+        "word-your",
+        "word-receipt"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Thanks for your help today.",
+      "translation": "Cảm ơn đã giúp hôm nay.",
+      "tokens": [
+        "Thanks",
+        "for",
+        "your",
+        "help",
+        "today"
+      ],
+      "words": [
+        "word-thanks",
+        "word-for",
+        "word-your",
+        "word-help",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Lee",
+      "text": "You're welcome. Have a nice day.",
+      "translation": "Không có gì. Chúc một ngày tốt lành.",
+      "tokens": [
+        "You're",
+        "welcome",
+        "Have",
+        "a",
+        "nice",
+        "day"
+      ],
+      "words": [
+        "word-you're",
+        "word-welcome",
+        "word-have",
+        "word-a",
+        "word-nice",
+        "word-day"
+      ],
+      "phrases": []
+    }
+  }
+}

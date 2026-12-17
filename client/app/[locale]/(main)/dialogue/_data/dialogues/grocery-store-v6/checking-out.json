@@ -1,0 +1,1179 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-v6",
+		"dialogueId": "checking-out",
+		"title": "Thanh toán",
+		"level": "a1",
+		"situation": "Ben và Emma mang đồ đến quầy thanh toán. Lee cho biết tổng tiền, Ben trả bằng thẻ và họ lấy một cái túi.",
+		"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/checking-out.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v6)",
+				"en": "Grocery Store (v6 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+				"en": "A1 v6 rules test: finding items in a grocery store."
+			},
+			"title": {
+				"vi": "Thanh toán",
+				"en": "Checking Out"
+			},
+			"description": {
+				"vi": "Ben và Emma mang đồ đến quầy thanh toán. Lee cho biết tổng tiền, Ben trả bằng thẻ và họ lấy một cái túi.",
+				"en": "Ben and Emma bring their things to the checkout. Lee tells them the total, Ben pays by card and they take one bag."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Lee",
+			"text": "Hi. Is that everything today?",
+			"translation": "Chào. Hai người mua hết chưa?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Yes, that's all. Thank you.",
+			"translation": "Vâng, hết rồi. Cảm ơn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Lee",
+			"text": "That's twelve dollars and fifty cents.",
+			"translation": "Tổng cộng mười hai đô năm mươi xu.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Can I pay by card?",
+			"translation": "Mình trả bằng thẻ được không?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Lee",
+			"text": "Yes. Please put your card here.",
+			"translation": "Được. Mời đưa thẻ vào đây.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Do we need a bag?",
+			"translation": "Mình có cần túi không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Yes. One bag is enough.",
+			"translation": "Có. Một cái túi là đủ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-02.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Lee",
+			"text": "Okay. The bag is ten cents.",
+			"translation": "Được. Cái túi giá mười xu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "That's fine. Here is my card.",
+			"translation": "Được thôi. Thẻ của mình đây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-03.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Lee",
+			"text": "Thank you. Here is your receipt.",
+			"translation": "Cảm ơn. Biên lai của hai người đây.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Emma",
+			"text": "Thanks for your help today.",
+			"translation": "Cảm ơn đã giúp hôm nay.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-03.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Lee",
+			"text": "You're welcome. Have a nice day.",
+			"translation": "Không có gì. Chúc một ngày tốt lành.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "everything",
+			"pronunciation": "/ˈevriθɪŋ/",
+			"meaning": "mọi thứ",
+			"example": "Is that everything today?",
+			"exampleVietnamese": "Hai người mua hết chưa?"
+		},
+		{
+			"word": "cents",
+			"pronunciation": "/sents/",
+			"meaning": "xu",
+			"example": "That's twelve dollars and fifty cents.",
+			"exampleVietnamese": "Tổng cộng mười hai đô năm mươi xu."
+		},
+		{
+			"word": "pay",
+			"pronunciation": "/peɪ/",
+			"meaning": "trả tiền",
+			"example": "Can I pay by card?",
+			"exampleVietnamese": "Mình trả bằng thẻ được không?"
+		},
+		{
+			"word": "card",
+			"pronunciation": "/kɑːrd/",
+			"meaning": "thẻ",
+			"example": "Here is my card.",
+			"exampleVietnamese": "Thẻ của mình đây."
+		},
+		{
+			"word": "bag",
+			"pronunciation": "/bæɡ/",
+			"meaning": "cái túi",
+			"example": "Do we need a bag?",
+			"exampleVietnamese": "Mình có cần túi không?"
+		},
+		{
+			"word": "enough",
+			"pronunciation": "/ɪˈnʌf/",
+			"meaning": "đủ",
+			"example": "One bag is enough.",
+			"exampleVietnamese": "Một cái túi là đủ."
+		},
+		{
+			"word": "receipt",
+			"pronunciation": "/rɪˈsiːt/",
+			"meaning": "biên lai",
+			"example": "Here is your receipt.",
+			"exampleVietnamese": "Biên lai của hai người đây."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“that” = đó. `Is that everything?` hỏi đó có phải là tất cả không.",
+						"“today” = hôm nay."
+					],
+					"en": [
+						"“that” points to the things on the counter: `Is that everything?`.",
+						"“today” means this day."
+					]
+				}
+			},
+			"parts": [
+				"Hi. Is ",
+				" everything ",
+				"?"
+			],
+			"answers": [
+				"that",
+				"today"
+			],
+			"blankFeedback": [
+				"“that” = đó. `Is that everything?` hỏi đó có phải là tất cả không.",
+				"“today” = hôm nay."
+			],
+			"speaker": "Lee",
+			"transcript": "Hi. Is that everything today?",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu trả lời ngắn `Yes, that's all.` đứng trước, rồi đến lời cảm ơn `Thank you.`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu trả lời ngắn `Yes, that's all.` đứng trước, rồi đến lời cảm ơn `Thank you.`",
+					"en": "The short answer `Yes, that's all.` comes first, then the thanks `Thank you.`"
+				}
+			},
+			"words": [
+				"Thank",
+				"that's",
+				"you.",
+				"Yes,",
+				"all."
+			],
+			"answer": "Yes, that's all. Thank you.",
+			"speaker": "Emma",
+			"transcript": "Yes, that's all. Thank you.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“twelve” là số 12. Hãy nghe kỹ tổng tiền.",
+						"“cents” = xu. Một đô la có một trăm xu."
+					],
+					"en": [
+						"“twelve” is the number 12. Listen for the total.",
+						"“cents” are small coins. One dollar is one hundred cents."
+					]
+				}
+			},
+			"parts": [
+				"That's ",
+				" dollars and fifty ",
+				"."
+			],
+			"answers": [
+				"twelve",
+				"cents"
+			],
+			"blankFeedback": [
+				"“twelve” là số 12. Hãy nghe kỹ tổng tiền.",
+				"“cents” = xu. Một đô la có một trăm xu."
+			],
+			"speaker": "Lee",
+			"transcript": "That's twelve dollars and fifty cents.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lee nói câu này để làm gì?",
+			"options": [
+				"Để hỏi khách có cần túi không",
+				"Để nói tổng số tiền phải trả",
+				"Để chào khách",
+				"Để nói tạm biệt"
+			],
+			"answer": "Để nói tổng số tiền phải trả",
+			"optionFeedback": [
+				"Người hỏi về túi là Emma ở câu sau.",
+				"Đúng. Lee cho khách biết tổng tiền.",
+				"Lee đã chào khách ở câu đầu.",
+				"Lee chỉ chào tạm biệt ở cuối bài."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lee nói câu này để làm gì?",
+					"en": "Why does Lee say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi khách có cần túi không",
+						"en": "To ask if they need a bag"
+					},
+					{
+						"vi": "Để nói tổng số tiền phải trả",
+						"en": "To say the total to pay"
+					},
+					{
+						"vi": "Để chào khách",
+						"en": "To greet the customers"
+					},
+					{
+						"vi": "Để nói tạm biệt",
+						"en": "To say goodbye"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Người hỏi về túi là Emma ở câu sau.",
+						"en": "Emma asks about the bag later."
+					},
+					{
+						"vi": "Đúng. Lee cho khách biết tổng tiền.",
+						"en": "Correct. Lee tells the customers the total."
+					},
+					{
+						"vi": "Lee đã chào khách ở câu đầu.",
+						"en": "Lee already greeted them in the first line."
+					},
+					{
+						"vi": "Lee chỉ chào tạm biệt ở cuối bài.",
+						"en": "Lee says goodbye only at the end."
+					}
+				]
+			},
+			"speaker": "Lee",
+			"transcript": "That's twelve dollars and fifty cents.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“pay” = trả tiền. `Can I pay…?` hỏi mình có thể trả không.",
+						"“card” = thẻ. `by card` = bằng thẻ."
+					],
+					"en": [
+						"“pay” means give money: `Can I pay…?`.",
+						"“card” is what you pay with: `by card`."
+					]
+				}
+			},
+			"parts": [
+				"Can I ",
+				" by ",
+				"?"
+			],
+			"answers": [
+				"pay",
+				"card"
+			],
+			"blankFeedback": [
+				"“pay” = trả tiền. `Can I pay…?` hỏi mình có thể trả không.",
+				"“card” = thẻ. `by card` = bằng thẻ."
+			],
+			"speaker": "Ben",
+			"transcript": "Can I pay by card?",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-01.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ I pay by card?`",
+			"options": [
+				"`Are`",
+				"`Is`",
+				"`Can`",
+				"`Does`"
+			],
+			"answer": "`Can`",
+			"optionFeedback": [
+				"`Are I` không đúng. Hỏi xin phép dùng `Can I`.",
+				"`Is I` không đúng. Hỏi xin phép dùng `Can I`.",
+				"Đúng. `Can I…?` dùng để hỏi xin phép làm gì.",
+				"`Does I` không đúng. Hỏi xin phép dùng `Can I`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ I pay by card?`",
+					"en": "Choose the correct word: `___ I pay by card?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Can`",
+						"en": "`Can`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are I` không đúng. Hỏi xin phép dùng `Can I`.",
+						"en": "`Are I` is not correct. To ask permission, use `Can I`."
+					},
+					{
+						"vi": "`Is I` không đúng. Hỏi xin phép dùng `Can I`.",
+						"en": "`Is I` is not correct. To ask permission, use `Can I`."
+					},
+					{
+						"vi": "Đúng. `Can I…?` dùng để hỏi xin phép làm gì.",
+						"en": "Correct. `Can I…?` asks if you are allowed to do something."
+					},
+					{
+						"vi": "`Does I` không đúng. Hỏi xin phép dùng `Can I`.",
+						"en": "`Does I` is not correct. To ask permission, use `Can I`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Can I pay by card?",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-01.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“put” = để, đặt. `Please put…` là lời nhờ lịch sự.",
+						"“here” = ở đây. Lee chỉ chỗ đưa thẻ."
+					],
+					"en": [
+						"“put” means to place. `Please put…` is a polite request.",
+						"“here” means in this place. Lee shows where to put the card."
+					]
+				}
+			},
+			"parts": [
+				"Yes. Please ",
+				" your card ",
+				"."
+			],
+			"answers": [
+				"put",
+				"here"
+			],
+			"blankFeedback": [
+				"“put” = để, đặt. `Please put…` là lời nhờ lịch sự.",
+				"“here” = ở đây. Lee chỉ chỗ đưa thẻ."
+			],
+			"speaker": "Lee",
+			"transcript": "Yes. Please put your card here.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi `Do we need` đứng trước, rồi đến `a bag`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi `Do we need` đứng trước, rồi đến `a bag`.",
+					"en": "The question `Do we need` comes first, then `a bag`."
+				}
+			},
+			"words": [
+				"a",
+				"Do",
+				"bag?",
+				"need",
+				"we"
+			],
+			"answer": "Do we need a bag?",
+			"speaker": "Emma",
+			"transcript": "Do we need a bag?",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bag” = cái túi. Ben chỉ cần một cái.",
+						"“enough” = đủ. `One bag is enough` nghĩa là một túi là đủ."
+					],
+					"en": [
+						"“bag” is what you carry food in. Ben needs only one.",
+						"“enough” means as much as needed: `One bag is enough`."
+					]
+				}
+			},
+			"parts": [
+				"Yes. One ",
+				" is ",
+				"."
+			],
+			"answers": [
+				"bag",
+				"enough"
+			],
+			"blankFeedback": [
+				"“bag” = cái túi. Ben chỉ cần một cái.",
+				"“enough” = đủ. `One bag is enough` nghĩa là một túi là đủ."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes. One bag is enough.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-02.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben muốn lấy mấy cái túi?",
+			"options": [
+				"Một cái",
+				"Hai cái",
+				"Ba cái",
+				"Không lấy túi"
+			],
+			"answer": "Một cái",
+			"optionFeedback": [
+				"Đúng. Ben nói `One bag is enough`.",
+				"Hai không được nhắc đến trong câu này.",
+				"Ba không được nhắc đến trong câu này.",
+				"Ben trả lời `Yes`, nghĩa là có lấy túi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben muốn lấy mấy cái túi?",
+					"en": "How many bags does Ben want?"
+				},
+				"options": [
+					{
+						"vi": "Một cái",
+						"en": "One"
+					},
+					{
+						"vi": "Hai cái",
+						"en": "Two"
+					},
+					{
+						"vi": "Ba cái",
+						"en": "Three"
+					},
+					{
+						"vi": "Không lấy túi",
+						"en": "None"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `One bag is enough`.",
+						"en": "Correct. Ben says `One bag is enough`."
+					},
+					{
+						"vi": "Hai không được nhắc đến trong câu này.",
+						"en": "Two is not mentioned in this line."
+					},
+					{
+						"vi": "Ba không được nhắc đến trong câu này.",
+						"en": "Three is not mentioned in this line."
+					},
+					{
+						"vi": "Ben trả lời `Yes`, nghĩa là có lấy túi.",
+						"en": "Ben says `Yes`, so he wants a bag."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Yes. One bag is enough.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-02.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Okay.` đứng đầu, rồi đến `The bag is`, sau cùng là giá `ten cents`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Okay.` đứng đầu, rồi đến `The bag is`, sau cùng là giá `ten cents`.",
+					"en": "`Okay.` comes first, then `The bag is`, and the price `ten cents` comes last."
+				}
+			},
+			"words": [
+				"The",
+				"ten",
+				"Okay.",
+				"is",
+				"cents.",
+				"bag"
+			],
+			"answer": "Okay. The bag is ten cents.",
+			"speaker": "Lee",
+			"transcript": "Okay. The bag is ten cents.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cái túi giá bao nhiêu?",
+			"options": [
+				"Mười đô",
+				"Năm xu",
+				"Miễn phí",
+				"Mười xu"
+			],
+			"answer": "Mười xu",
+			"optionFeedback": [
+				"Lee nói mười xu, không phải mười đô.",
+				"Năm xu không được nhắc đến.",
+				"Lee nói túi có giá mười xu.",
+				"Đúng. Lee nói `The bag is ten cents`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cái túi giá bao nhiêu?",
+					"en": "How much is the bag?"
+				},
+				"options": [
+					{
+						"vi": "Mười đô",
+						"en": "Ten dollars"
+					},
+					{
+						"vi": "Năm xu",
+						"en": "Five cents"
+					},
+					{
+						"vi": "Miễn phí",
+						"en": "Free"
+					},
+					{
+						"vi": "Mười xu",
+						"en": "Ten cents"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Lee nói mười xu, không phải mười đô.",
+						"en": "Lee says ten cents, not ten dollars."
+					},
+					{
+						"vi": "Năm xu không được nhắc đến.",
+						"en": "Five cents is not mentioned."
+					},
+					{
+						"vi": "Lee nói túi có giá mười xu.",
+						"en": "Lee says the bag costs ten cents."
+					},
+					{
+						"vi": "Đúng. Lee nói `The bag is ten cents`.",
+						"en": "Correct. Lee says `The bag is ten cents`."
+					}
+				]
+			},
+			"speaker": "Lee",
+			"transcript": "Okay. The bag is ten cents.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“fine” = ổn, được. `That's fine` nghĩa là được thôi.",
+						"“card” = thẻ. Ben đưa thẻ để trả tiền."
+					],
+					"en": [
+						"“fine” means okay: `That's fine`.",
+						"“card” is what Ben uses to pay."
+					]
+				}
+			},
+			"parts": [
+				"That's ",
+				". Here is my ",
+				"."
+			],
+			"answers": [
+				"fine",
+				"card"
+			],
+			"blankFeedback": [
+				"“fine” = ổn, được. `That's fine` nghĩa là được thôi.",
+				"“card” = thẻ. Ben đưa thẻ để trả tiền."
+			],
+			"speaker": "Ben",
+			"transcript": "That's fine. Here is my card.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/ben-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Thank” = cảm ơn. `Thank you` là lời cảm ơn.",
+						"“receipt” = biên lai, tờ hóa đơn sau khi mua."
+					],
+					"en": [
+						"“Thank” starts the thanks: `Thank you`.",
+						"“receipt” is the paper you get after you pay."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" you. Here is your ",
+				"."
+			],
+			"answers": [
+				"Thank",
+				"receipt"
+			],
+			"blankFeedback": [
+				"“Thank” = cảm ơn. `Thank you` là lời cảm ơn.",
+				"“receipt” = biên lai, tờ hóa đơn sau khi mua."
+			],
+			"speaker": "Lee",
+			"transcript": "Thank you. Here is your receipt.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Thanks for` đứng đầu, rồi đến `your help`, và `today` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Thanks for` đứng đầu, rồi đến `your help`, và `today` đứng cuối.",
+					"en": "`Thanks for` comes first, then `your help`, and `today` comes last."
+				}
+			},
+			"words": [
+				"help",
+				"Thanks",
+				"today.",
+				"your",
+				"for"
+			],
+			"answer": "Thanks for your help today.",
+			"speaker": "Emma",
+			"transcript": "Thanks for your help today.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/emma-03.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "welcome",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Thanks for your help today.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Can I pay by card?",
+				"Do we need a bag?",
+				"You're welcome. Have a nice day.",
+				"Here is my card."
+			],
+			"answer": "You're welcome. Have a nice day.",
+			"optionFeedback": [
+				"Đây là câu hỏi cách trả tiền, không đáp lại lời cảm ơn.",
+				"Đây là câu hỏi về túi, không hợp để đáp lời cảm ơn.",
+				"Đúng. `You're welcome` là cách đáp lại lời cảm ơn.",
+				"Đây là câu đưa thẻ, không đáp lại lời cảm ơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Thanks for your help today.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `Thanks for your help today.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Can I pay by card?",
+						"en": "Can I pay by card?"
+					},
+					{
+						"vi": "Do we need a bag?",
+						"en": "Do we need a bag?"
+					},
+					{
+						"vi": "You're welcome. Have a nice day.",
+						"en": "You're welcome. Have a nice day."
+					},
+					{
+						"vi": "Here is my card.",
+						"en": "Here is my card."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là câu hỏi cách trả tiền, không đáp lại lời cảm ơn.",
+						"en": "This asks how to pay. It does not reply to thanks."
+					},
+					{
+						"vi": "Đây là câu hỏi về túi, không hợp để đáp lời cảm ơn.",
+						"en": "This is about a bag and does not fit as a reply to thanks."
+					},
+					{
+						"vi": "Đúng. `You're welcome` là cách đáp lại lời cảm ơn.",
+						"en": "Correct. `You're welcome` is how you answer thanks."
+					},
+					{
+						"vi": "Đây là câu đưa thẻ, không đáp lại lời cảm ơn.",
+						"en": "This is about handing over a card, not a reply to thanks."
+					}
+				]
+			},
+			"speaker": "Lee",
+			"transcript": "You're welcome. Have a nice day.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/checking-out/audio/lee-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Lee",
+					"parts": [
+						"Hi. Is that ",
+						{
+							"id": "1",
+							"blank": "everything"
+						},
+						" today?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, that's all. Thank you."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Lee",
+					"parts": [
+						"That's ",
+						{
+							"id": "2",
+							"blank": "twelve"
+						},
+						" dollars and fifty cents."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Can I pay by card?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Lee",
+					"parts": [
+						"Yes. Please ",
+						{
+							"id": "3",
+							"blank": "put"
+						},
+						" your card here."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Do we need a bag?"
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Yes. One bag is ",
+						{
+							"id": "4",
+							"blank": "enough"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Lee",
+					"parts": [
+						"Okay. The bag is ten cents."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"That's fine. Here is my card."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Lee",
+					"parts": [
+						"Thank you. Here is your ",
+						{
+							"id": "5",
+							"blank": "receipt"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Emma",
+					"parts": [
+						"Thanks for your help today."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Lee",
+					"parts": [
+						"You're ",
+						{
+							"id": "6",
+							"blank": "welcome"
+						},
+						". Have a nice day."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi xin phép với Can I",
+			"explanation": "Dùng `Can I…?` để hỏi mình có được làm gì không. Sau __Can I__ là một động từ, ví dụ __Can I pay by card?__",
+			"example": "Can I pay by card?",
+			"category": "grammar",
+			"extraExample": "Can I sit here?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi xin phép với Can I",
+					"en": "Asking permission with Can I"
+				},
+				"explanation": {
+					"vi": "Dùng `Can I…?` để hỏi mình có được làm gì không. Sau __Can I__ là một động từ, ví dụ __Can I pay by card?__",
+					"en": "Use `Can I…?` to ask if you are allowed to do something. A verb follows __Can I__, like __Can I pay by card?__"
+				},
+				"extraExample": {
+					"vi": "Mình ngồi đây được không?",
+					"en": "Can I sit here?"
+				}
+			}
+		},
+		{
+			"title": "Nhờ lịch sự với Please",
+			"explanation": "Thêm `Please` vào đầu câu để nhờ ai đó làm gì một cách lịch sự. Sau __Please__ là động từ, ví dụ __Please put your card here__.",
+			"example": "Please put your card here.",
+			"category": "grammar",
+			"extraExample": "Please wait here.",
+			"localized": {
+				"title": {
+					"vi": "Nhờ lịch sự với Please",
+					"en": "Polite requests with Please"
+				},
+				"explanation": {
+					"vi": "Thêm `Please` vào đầu câu để nhờ ai đó làm gì một cách lịch sự. Sau __Please__ là động từ, ví dụ __Please put your card here__.",
+					"en": "Add `Please` at the start to ask politely. A verb follows __Please__, like __Please put your card here__."
+				},
+				"extraExample": {
+					"vi": "Xin hãy đợi ở đây.",
+					"en": "Please wait here."
+				}
+			}
+		}
+	]
+}

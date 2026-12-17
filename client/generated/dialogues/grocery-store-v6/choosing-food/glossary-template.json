@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "grocery-store-v6",
+  "dialogueId": "choosing-food",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-these": {
+      "word": "these",
+      "meaning": "",
+      "pos": []
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cheeses": {
+      "word": "cheeses",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-three": {
+      "word": "three",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "",
+      "pos": []
+    },
+    "word-five": {
+      "word": "five",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "",
+      "pos": []
+    },
+    "word-four": {
+      "word": "four",
+      "meaning": "",
+      "pos": []
+    },
+    "word-red": {
+      "word": "red",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tomatoes": {
+      "word": "tomatoes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fresh": {
+      "word": "fresh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-buy": {
+      "word": "buy",
+      "meaning": "",
+      "pos": []
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "",
+      "pos": []
+    },
+    "word-anything": {
+      "word": "anything",
+      "meaning": "",
+      "pos": []
+    },
+    "word-else": {
+      "word": "else",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pay": {
+      "word": "pay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-card": {
+      "word": "card",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "These two cheeses look good.",
+      "translation": "Hai loại phô mai này trông ngon đấy.",
+      "tokens": [
+        "These",
+        "two",
+        "cheeses",
+        "look",
+        "good"
+      ],
+      "words": [
+        "word-these",
+        "word-two",
+        "word-cheeses",
+        "word-look",
+        "word-good"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Which one do you like?",
+      "translation": "Cậu thích loại nào?",
+      "tokens": [
+        "Which",
+        "one",
+        "do",
+        "you",
+        "like"
+      ],
+      "words": [
+        "word-which",
+        "word-one",
+        "word-do",
+        "word-you",
+        "word-like"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "I like this one. It's three dollars.",
+      "translation": "Mình thích loại này. Giá ba đô.",
+      "tokens": [
+        "I",
+        "like",
+        "this",
+        "one",
+        "It's",
+        "three",
+        "dollars"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-this",
+        "word-one",
+        "word-it's",
+        "word-three",
+        "word-dollars"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "How much is the big one?",
+      "translation": "Loại to giá bao nhiêu?",
+      "tokens": [
+        "How",
+        "much",
+        "is",
+        "the",
+        "big",
+        "one"
+      ],
+      "words": [
+        "word-how",
+        "word-much",
+        "word-is",
+        "word-the",
+        "word-big",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "The big one is five dollars.",
+      "translation": "Loại to giá năm đô.",
+      "tokens": [
+        "The",
+        "big",
+        "one",
+        "is",
+        "five",
+        "dollars"
+      ],
+      "words": [
+        "word-the",
+        "word-big",
+        "word-one",
+        "word-is",
+        "word-five",
+        "word-dollars"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "We only need a small one.",
+      "translation": "Mình chỉ cần loại nhỏ thôi.",
+      "tokens": [
+        "We",
+        "only",
+        "need",
+        "a",
+        "small",
+        "one"
+      ],
+      "words": [
+        "word-we",
+        "word-only",
+        "word-need",
+        "word-a",
+        "word-small",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Okay. Let's take the small one.",
+      "translation": "Được. Mình lấy loại nhỏ nhé.",
+      "tokens": [
+        "Okay",
+        "Let's",
+        "take",
+        "the",
+        "small",
+        "one"
+      ],
+      "words": [
+        "word-okay",
+        "word-let's",
+        "word-take",
+        "word-the",
+        "word-small",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "We need four red tomatoes.",
+      "translation": "Mình cần bốn quả cà chua đỏ.",
+      "tokens": [
+        "We",
+        "need",
+        "four",
+        "red",
+        "tomatoes"
+      ],
+      "words": [
+        "word-we",
+        "word-need",
+        "word-four",
+        "word-red",
+        "word-tomatoes"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "These tomatoes look fresh. Let's buy them.",
+      "translation": "Cà chua này trông tươi. Mình mua nhé.",
+      "tokens": [
+        "These",
+        "tomatoes",
+        "look",
+        "fresh",
+        "Let's",
+        "buy",
+        "them"
+      ],
+      "words": [
+        "word-these",
+        "word-tomatoes",
+        "word-look",
+        "word-fresh",
+        "word-let's",
+        "word-buy",
+        "word-them"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Good. Do we need anything else?",
+      "translation": "Tốt. Mình còn cần gì nữa không?",
+      "tokens": [
+        "Good",
+        "Do",
+        "we",
+        "need",
+        "anything",
+        "else"
+      ],
+      "words": [
+        "word-good",
+        "word-do",
+        "word-we",
+        "word-need",
+        "word-anything",
+        "word-else"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "No. Let's pay for them now.",
+      "translation": "Không. Mình trả tiền ngay thôi.",
+      "tokens": [
+        "No",
+        "Let's",
+        "pay",
+        "for",
+        "them",
+        "now"
+      ],
+      "words": [
+        "word-no",
+        "word-let's",
+        "word-pay",
+        "word-for",
+        "word-them",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Sure. I have my card here.",
+      "translation": "Ừ. Mình có thẻ ở đây.",
+      "tokens": [
+        "Sure",
+        "I",
+        "have",
+        "my",
+        "card",
+        "here"
+      ],
+      "words": [
+        "word-sure",
+        "word-i",
+        "word-have",
+        "word-my",
+        "word-card",
+        "word-here"
+      ],
+      "phrases": []
+    }
+  }
+}

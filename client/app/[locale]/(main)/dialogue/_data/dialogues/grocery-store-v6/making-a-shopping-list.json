@@ -1,0 +1,1184 @@
+{
+	"metadata": {
+		"courseId": "grocery-store-v6",
+		"dialogueId": "making-a-shopping-list",
+		"title": "Lập danh sách mua sắm",
+		"level": "a1",
+		"situation": "Ben và Emma kiểm tra tủ lạnh trước khi đi siêu thị. Họ xem nhà còn gì, ghi những món cần mua vào danh sách rồi chuẩn bị ra cửa hàng.",
+		"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+		"thumbnail": "/dialogue/grocery-store/thumbnails/making-a-shopping-list.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi siêu thị (thử v6)",
+				"en": "Grocery Store (v6 test)"
+			},
+			"courseDescription": {
+				"vi": "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+				"en": "A1 v6 rules test: finding items in a grocery store."
+			},
+			"title": {
+				"vi": "Lập danh sách mua sắm",
+				"en": "Making a Shopping List"
+			},
+			"description": {
+				"vi": "Ben và Emma kiểm tra tủ lạnh trước khi đi siêu thị. Họ xem nhà còn gì, ghi những món cần mua vào danh sách rồi chuẩn bị ra cửa hàng.",
+				"en": "Ben and Emma check the fridge before they shop. They see what is missing, write a list and get ready to go to the store."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Let's check the fridge first.",
+			"translation": "Mình xem tủ lạnh trước nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Good idea. I have a pen.",
+			"translation": "Ý hay đó. Mình có cây bút.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "We have some rice, but no eggs.",
+			"translation": "Mình còn ít gạo, nhưng hết trứng rồi.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "Okay. Write eggs on the list.",
+			"translation": "Được. Ghi trứng vào danh sách nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Do we have any milk at home?",
+			"translation": "Nhà mình còn sữa không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "No, we don't. Let's buy two bottles.",
+			"translation": "Không, hết rồi. Mình mua hai chai nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "We also need bread and some fruit.",
+			"translation": "Mình cũng cần bánh mì và ít trái cây.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "I like bananas. Let's buy six.",
+			"translation": "Mình thích chuối. Mua sáu quả nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Let's get orange juice for breakfast.",
+			"translation": "Mình mua nước cam cho bữa sáng nhé.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Good. Now the list is ready.",
+			"translation": "Tốt. Giờ danh sách đã xong rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Let's take the list to the store.",
+			"translation": "Mình mang danh sách ra cửa hàng nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Sure. I'm excited to go shopping!",
+			"translation": "Ừ. Mình háo hức đi mua sắm quá!",
+			"practicePriority": "important",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "fridge",
+			"pronunciation": "/frɪdʒ/",
+			"meaning": "tủ lạnh",
+			"example": "Let's check the fridge first.",
+			"exampleVietnamese": "Mình xem tủ lạnh trước nhé."
+		},
+		{
+			"word": "rice",
+			"pronunciation": "/raɪs/",
+			"meaning": "gạo, cơm",
+			"example": "We have some rice, but no eggs.",
+			"exampleVietnamese": "Mình còn ít gạo, nhưng hết trứng rồi."
+		},
+		{
+			"word": "list",
+			"pronunciation": "/lɪst/",
+			"meaning": "danh sách",
+			"example": "Write eggs on the list.",
+			"exampleVietnamese": "Ghi trứng vào danh sách nhé."
+		},
+		{
+			"word": "bottles",
+			"pronunciation": "/ˈbɑːtəlz/",
+			"meaning": "những cái chai",
+			"example": "Let's buy two bottles.",
+			"exampleVietnamese": "Mình mua hai chai nhé."
+		},
+		{
+			"word": "bananas",
+			"pronunciation": "/bəˈnænəz/",
+			"meaning": "những quả chuối",
+			"example": "I like bananas.",
+			"exampleVietnamese": "Mình thích chuối."
+		},
+		{
+			"word": "breakfast",
+			"pronunciation": "/ˈbrekfəst/",
+			"meaning": "bữa sáng",
+			"example": "Let's get orange juice for breakfast.",
+			"exampleVietnamese": "Mình mua nước cam cho bữa sáng nhé."
+		},
+		{
+			"word": "ready",
+			"pronunciation": "/ˈredi/",
+			"meaning": "sẵn sàng, đã xong",
+			"example": "Now the list is ready.",
+			"exampleVietnamese": "Giờ danh sách đã xong rồi."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“check” = kiểm tra, xem thử. `Let's check` nghĩa là mình cùng xem nhé.",
+						"“fridge” = tủ lạnh, nơi để đồ ăn mát."
+					],
+					"en": [
+						"“check” means to look and see. `Let's check` means let's look together.",
+						"“fridge” is the cold box where food is kept."
+					]
+				}
+			},
+			"parts": [
+				"Let's ",
+				" the ",
+				" first."
+			],
+			"answers": [
+				"check",
+				"fridge"
+			],
+			"blankFeedback": [
+				"“check” = kiểm tra, xem thử. `Let's check` nghĩa là mình cùng xem nhé.",
+				"“fridge” = tủ lạnh, nơi để đồ ăn mát."
+			],
+			"speaker": "Ben",
+			"transcript": "Let's check the fridge first.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Good idea.` là câu đáp riêng ở đầu. Câu sau theo thứ tự `I have` + `a pen`: ai, có, cái gì.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Good idea.` là câu đáp riêng ở đầu. Câu sau theo thứ tự `I have` + `a pen`: ai, có, cái gì.",
+					"en": "`Good idea.` is a short reply on its own. Then `I have` + `a pen`: who, have, what."
+				}
+			},
+			"words": [
+				"idea.",
+				"a",
+				"Good",
+				"have",
+				"pen.",
+				"I"
+			],
+			"answer": "Good idea. I have a pen.",
+			"speaker": "Emma",
+			"transcript": "Good idea. I have a pen.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“rice” = gạo hoặc cơm, món nhà vẫn còn.",
+						"“eggs” là số nhiều của egg. `no eggs` nghĩa là không có quả trứng nào."
+					],
+					"en": [
+						"“rice” is the food they still have.",
+						"“eggs” is plural. `no eggs` means there are none."
+					]
+				}
+			},
+			"parts": [
+				"We have some ",
+				", but no ",
+				"."
+			],
+			"answers": [
+				"rice",
+				"eggs"
+			],
+			"blankFeedback": [
+				"“rice” = gạo hoặc cơm, món nhà vẫn còn.",
+				"“eggs” là số nhiều của egg. `no eggs` nghĩa là không có quả trứng nào."
+			],
+			"speaker": "Ben",
+			"transcript": "We have some rice, but no eggs.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để hỏi giá gạo",
+				"Để báo nhà đã hết trứng",
+				"Để rủ Emma đi ăn",
+				"Để nhờ Emma nấu cơm"
+			],
+			"answer": "Để báo nhà đã hết trứng",
+			"optionFeedback": [
+				"Ben không hỏi giá. Anh kể nhà có gì và thiếu gì.",
+				"Đúng. `no eggs` nghĩa là nhà không còn trứng.",
+				"Câu này không nói về việc đi ăn.",
+				"Ben không nhờ ai nấu ăn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá gạo",
+						"en": "To ask the price of rice"
+					},
+					{
+						"vi": "Để báo nhà đã hết trứng",
+						"en": "To say the house has no eggs left"
+					},
+					{
+						"vi": "Để rủ Emma đi ăn",
+						"en": "To invite Emma to eat out"
+					},
+					{
+						"vi": "Để nhờ Emma nấu cơm",
+						"en": "To ask Emma to cook rice"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không hỏi giá. Anh kể nhà có gì và thiếu gì.",
+						"en": "Ben does not ask the price. He says what they have and what is missing."
+					},
+					{
+						"vi": "Đúng. `no eggs` nghĩa là nhà không còn trứng.",
+						"en": "Correct. `no eggs` means there are no eggs left."
+					},
+					{
+						"vi": "Câu này không nói về việc đi ăn.",
+						"en": "This line is not about eating out."
+					},
+					{
+						"vi": "Ben không nhờ ai nấu ăn.",
+						"en": "Ben does not ask anyone to cook."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "We have some rice, but no eggs.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Write” = viết, ghi lại. Emma nhờ ghi trứng vào giấy.",
+						"“list” = danh sách. `on the list` nghĩa là trong danh sách."
+					],
+					"en": [
+						"“Write” asks Ben to put eggs on paper.",
+						"“list” is the paper with the things to buy: `on the list`."
+					]
+				}
+			},
+			"parts": [
+				"Okay. ",
+				" eggs on the ",
+				"."
+			],
+			"answers": [
+				"Write",
+				"list"
+			],
+			"blankFeedback": [
+				"“Write” = viết, ghi lại. Emma nhờ ghi trứng vào giấy.",
+				"“list” = danh sách. `on the list` nghĩa là trong danh sách."
+			],
+			"speaker": "Emma",
+			"transcript": "Okay. Write eggs on the list.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Do we have…?` hỏi nhà mình có món đó không. “have” = có.",
+						"“milk” = sữa, món Ben muốn biết còn hay hết."
+					],
+					"en": [
+						"`Do we have…?` asks if they own something. “have” means to own.",
+						"“milk” is the drink Ben wants to check."
+					]
+				}
+			},
+			"parts": [
+				"Do we ",
+				" any ",
+				" at home?"
+			],
+			"answers": [
+				"have",
+				"milk"
+			],
+			"blankFeedback": [
+				"`Do we have…?` hỏi nhà mình có món đó không. “have” = có.",
+				"“milk” = sữa, món Ben muốn biết còn hay hết."
+			],
+			"speaker": "Ben",
+			"transcript": "Do we have any milk at home?",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "any",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Do we have ___ milk at home?`",
+			"options": [
+				"`any`",
+				"`a`",
+				"`an`",
+				"`many`"
+			],
+			"answer": "`any`",
+			"optionFeedback": [
+				"Đúng. Trong câu hỏi, dùng `any`: `Do we have any milk?`",
+				"`a` chỉ một cái. Với milk (sữa) không dùng `a`.",
+				"`an` cũng chỉ một cái, và đứng trước chữ cái a, e, i, o, u.",
+				"`many` nghĩa là nhiều cái, không đi với milk."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Do we have ___ milk at home?`",
+					"en": "Choose the correct word: `Do we have ___ milk at home?`"
+				},
+				"options": [
+					{
+						"vi": "`any`",
+						"en": "`any`"
+					},
+					{
+						"vi": "`a`",
+						"en": "`a`"
+					},
+					{
+						"vi": "`an`",
+						"en": "`an`"
+					},
+					{
+						"vi": "`many`",
+						"en": "`many`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Trong câu hỏi, dùng `any`: `Do we have any milk?`",
+						"en": "Correct. In a question, use `any`: `Do we have any milk?`"
+					},
+					{
+						"vi": "`a` chỉ một cái. Với milk (sữa) không dùng `a`.",
+						"en": "`a` means one thing. It does not go with milk."
+					},
+					{
+						"vi": "`an` cũng chỉ một cái, và đứng trước chữ cái a, e, i, o, u.",
+						"en": "`an` also means one thing and goes before the letters a, e, i, o, u."
+					},
+					{
+						"vi": "`many` nghĩa là nhiều cái, không đi với milk.",
+						"en": "`many` means a large number of things and does not go with milk."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Do we have any milk at home?",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu trả lời ngắn `No, we don't.` đứng đầu. Câu rủ theo sau: `Let's buy` + số lượng `two bottles`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu trả lời ngắn `No, we don't.` đứng đầu. Câu rủ theo sau: `Let's buy` + số lượng `two bottles`.",
+					"en": "The short answer `No, we don't.` comes first. Then the suggestion: `Let's buy` + the amount `two bottles`."
+				}
+			},
+			"words": [
+				"Let's",
+				"No,",
+				"two",
+				"don't.",
+				"bottles.",
+				"we",
+				"buy"
+			],
+			"answer": "No, we don't. Let's buy two bottles.",
+			"speaker": "Emma",
+			"transcript": "No, we don't. Let's buy two bottles.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bread” = bánh mì, đứng sau `need`.",
+						"“fruit” = trái cây, đứng sau `some`."
+					],
+					"en": [
+						"“bread” comes after `need`.",
+						"“fruit” comes after `some`."
+					]
+				}
+			},
+			"parts": [
+				"We also need ",
+				" and some ",
+				"."
+			],
+			"answers": [
+				"bread",
+				"fruit"
+			],
+			"blankFeedback": [
+				"“bread” = bánh mì, đứng sau `need`.",
+				"“fruit” = trái cây, đứng sau `some`."
+			],
+			"speaker": "Ben",
+			"transcript": "We also need bread and some fruit.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu đầu: `I like bananas.` Câu rủ: `Let's buy` + số lượng `six`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu đầu: `I like bananas.` Câu rủ: `Let's buy` + số lượng `six`.",
+					"en": "First `I like bananas.` Then the suggestion `Let's buy` + the amount `six`."
+				}
+			},
+			"words": [
+				"Let's",
+				"six.",
+				"I",
+				"buy",
+				"bananas.",
+				"like"
+			],
+			"answer": "I like bananas. Let's buy six.",
+			"speaker": "Emma",
+			"transcript": "I like bananas. Let's buy six.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma muốn mua bao nhiêu quả chuối?",
+			"options": [
+				"Hai quả",
+				"Sáu quả",
+				"Mười quả",
+				"Ba quả"
+			],
+			"answer": "Sáu quả",
+			"optionFeedback": [
+				"Hai là số chai sữa ở câu trước, không phải số chuối.",
+				"Đúng. Emma nói `Let's buy six`.",
+				"Không có câu nào nhắc đến mười quả.",
+				"Ba không được nhắc đến trong bài."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma muốn mua bao nhiêu quả chuối?",
+					"en": "How many bananas does Emma want to buy?"
+				},
+				"options": [
+					{
+						"vi": "Hai quả",
+						"en": "Two"
+					},
+					{
+						"vi": "Sáu quả",
+						"en": "Six"
+					},
+					{
+						"vi": "Mười quả",
+						"en": "Ten"
+					},
+					{
+						"vi": "Ba quả",
+						"en": "Three"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Hai là số chai sữa ở câu trước, không phải số chuối.",
+						"en": "Two is the number of milk bottles in the line before."
+					},
+					{
+						"vi": "Đúng. Emma nói `Let's buy six`.",
+						"en": "Correct. Emma says `Let's buy six`."
+					},
+					{
+						"vi": "Không có câu nào nhắc đến mười quả.",
+						"en": "No line mentions ten."
+					},
+					{
+						"vi": "Ba không được nhắc đến trong bài.",
+						"en": "Three is not mentioned in the dialogue."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "I like bananas. Let's buy six.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Let's get` = mình mua nhé. “get” ở đây nghĩa là mua.",
+						"“breakfast” = bữa sáng. `for breakfast` nghĩa là cho bữa sáng."
+					],
+					"en": [
+						"`Let's get` means let's buy. “get” means buy here.",
+						"“breakfast” is the morning meal. `for breakfast` means as the morning meal."
+					]
+				}
+			},
+			"parts": [
+				"Let's ",
+				" orange juice for ",
+				"."
+			],
+			"answers": [
+				"get",
+				"breakfast"
+			],
+			"blankFeedback": [
+				"`Let's get` = mình mua nhé. “get” ở đây nghĩa là mua.",
+				"“breakfast” = bữa sáng. `for breakfast` nghĩa là cho bữa sáng."
+			],
+			"speaker": "Ben",
+			"transcript": "Let's get orange juice for breakfast.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben muốn mua nước cam cho bữa nào?",
+			"options": [
+				"Bữa tối",
+				"Bữa sáng",
+				"Bữa trưa",
+				"Một bữa tiệc"
+			],
+			"answer": "Bữa sáng",
+			"optionFeedback": [
+				"Ben nói `breakfast`, không phải bữa tối.",
+				"Đúng. Ben nói `for breakfast`.",
+				"Bữa trưa không được nhắc đến.",
+				"Không có bữa tiệc nào trong bài."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben muốn mua nước cam cho bữa nào?",
+					"en": "Which meal is the orange juice for?"
+				},
+				"options": [
+					{
+						"vi": "Bữa tối",
+						"en": "Dinner"
+					},
+					{
+						"vi": "Bữa sáng",
+						"en": "Breakfast"
+					},
+					{
+						"vi": "Bữa trưa",
+						"en": "Lunch"
+					},
+					{
+						"vi": "Một bữa tiệc",
+						"en": "A party"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben nói `breakfast`, không phải bữa tối.",
+						"en": "Ben says `breakfast`, not dinner."
+					},
+					{
+						"vi": "Đúng. Ben nói `for breakfast`.",
+						"en": "Correct. Ben says `for breakfast`."
+					},
+					{
+						"vi": "Bữa trưa không được nhắc đến.",
+						"en": "Lunch is not mentioned."
+					},
+					{
+						"vi": "Không có bữa tiệc nào trong bài.",
+						"en": "There is no party in the dialogue."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Let's get orange juice for breakfast.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Now” = bây giờ, mở đầu câu báo tin.",
+						"“ready” = sẵn sàng, đã xong. `is ready` nghĩa là đã xong."
+					],
+					"en": [
+						"“Now” means at this moment and starts the news.",
+						"“ready” means finished and prepared: `is ready`."
+					]
+				}
+			},
+			"parts": [
+				"Good. ",
+				" the list is ",
+				"."
+			],
+			"answers": [
+				"Now",
+				"ready"
+			],
+			"blankFeedback": [
+				"“Now” = bây giờ, mở đầu câu báo tin.",
+				"“ready” = sẵn sàng, đã xong. `is ready` nghĩa là đã xong."
+			],
+			"speaker": "Emma",
+			"transcript": "Good. Now the list is ready.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Let's take` + thứ mang theo `the list`, rồi nơi đến `to the store`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Let's take` + thứ mang theo `the list`, rồi nơi đến `to the store`.",
+					"en": "`Let's take` + the thing to carry `the list`, then the place `to the store`."
+				}
+			},
+			"words": [
+				"list",
+				"the",
+				"Let's",
+				"the",
+				"to",
+				"take",
+				"store."
+			],
+			"answer": "Let's take the list to the store.",
+			"speaker": "Ben",
+			"transcript": "Let's take the list to the store.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "excited",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `Let's take the list to the store.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Okay. Write eggs on the list.",
+				"Do we have any milk at home?",
+				"No, we don't. Let's buy two bottles.",
+				"Sure. I'm excited to go shopping!"
+			],
+			"answer": "Sure. I'm excited to go shopping!",
+			"optionFeedback": [
+				"Đây là lời Emma nói lúc ghi trứng, không đáp lại lời rủ ra cửa hàng.",
+				"Đây là câu hỏi về sữa lúc trước.",
+				"Đây là câu trả lời về sữa, không hợp ở đây.",
+				"Đúng. Emma đồng ý và nói mình háo hức."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `Let's take the list to the store.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Let's take the list to the store.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Okay. Write eggs on the list.",
+						"en": "Okay. Write eggs on the list."
+					},
+					{
+						"vi": "Do we have any milk at home?",
+						"en": "Do we have any milk at home?"
+					},
+					{
+						"vi": "No, we don't. Let's buy two bottles.",
+						"en": "No, we don't. Let's buy two bottles."
+					},
+					{
+						"vi": "Sure. I'm excited to go shopping!",
+						"en": "Sure. I'm excited to go shopping!"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là lời Emma nói lúc ghi trứng, không đáp lại lời rủ ra cửa hàng.",
+						"en": "This is Emma's earlier line about eggs, not a reply to the suggestion."
+					},
+					{
+						"vi": "Đây là câu hỏi về sữa lúc trước.",
+						"en": "This is the earlier question about milk."
+					},
+					{
+						"vi": "Đây là câu trả lời về sữa, không hợp ở đây.",
+						"en": "This answers the milk question and does not fit here."
+					},
+					{
+						"vi": "Đúng. Emma đồng ý và nói mình háo hức.",
+						"en": "Correct. Emma agrees and says she is excited."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Sure. I'm excited to go shopping!",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Let's check the ",
+						{
+							"id": "1",
+							"blank": "fridge"
+						},
+						" first."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Good idea. I have a pen."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"We have some ",
+						{
+							"id": "2",
+							"blank": "rice"
+						},
+						", but no eggs."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"Okay. Write eggs on the list."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Do we have any milk at home?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"No, we don't. Let's buy two ",
+						{
+							"id": "3",
+							"blank": "bottles"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"We also need bread and some fruit."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"I like ",
+						{
+							"id": "4",
+							"blank": "bananas"
+						},
+						". Let's buy six."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Let's get orange juice for breakfast."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Good. Now the list is ",
+						{
+							"id": "5",
+							"blank": "ready"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Let's take the list to the store."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Sure. I'm ",
+						{
+							"id": "6",
+							"blank": "excited"
+						},
+						" to go shopping!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi nhà còn gì với Do we have any",
+			"explanation": "Dùng `Do we have any + món đồ?` để hỏi nhà còn món đó không. Trong câu hỏi, dùng __any__ thay vì a hay an.",
+			"example": "Do we have any milk at home?",
+			"category": "grammar",
+			"extraExample": "Do we have any sugar?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi nhà còn gì với Do we have any",
+					"en": "Asking with Do we have any"
+				},
+				"explanation": {
+					"vi": "Dùng `Do we have any + món đồ?` để hỏi nhà còn món đó không. Trong câu hỏi, dùng __any__ thay vì a hay an.",
+					"en": "Use `Do we have any + item?` to ask if you still have something. In a question, use __any__ instead of a or an."
+				},
+				"extraExample": {
+					"vi": "Nhà mình còn đường không?",
+					"en": "Do we have any sugar?"
+				}
+			}
+		},
+		{
+			"title": "Rủ bạn với Let's",
+			"explanation": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Sau `Let's` giữ nguyên động từ, ví dụ __Let's check__ chứ không nói Let's checks.",
+			"example": "Let's check the fridge first.",
+			"category": "grammar",
+			"extraExample": "Let's buy some rice.",
+			"localized": {
+				"title": {
+					"vi": "Rủ bạn với Let's",
+					"en": "Suggestions with Let's"
+				},
+				"explanation": {
+					"vi": "Dùng `Let's + động từ` để rủ ai đó cùng làm việc gì. Sau `Let's` giữ nguyên động từ, ví dụ __Let's check__ chứ không nói Let's checks.",
+					"en": "Use `Let's + verb` to suggest doing something together. After `Let's` the verb stays as it is, so say __Let's check__, not Let's checks."
+				},
+				"extraExample": {
+					"vi": "Mình mua ít gạo nhé.",
+					"en": "Let's buy some rice."
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: grocery-store-v6/making-a-shopping-list
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=grocery-store-v6, dialogueId=making-a-shopping-list, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- grocery-store-v6 making-a-shopping-list
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "grocery-store-v6",
+    "dialogueId": "making-a-shopping-list",
+    "title": "Lập danh sách mua sắm",
+    "level": "a1",
+    "situation": "Ben và Emma kiểm tra tủ lạnh trước khi đi siêu thị. Họ xem nhà còn gì, ghi những món cần mua vào danh sách rồi chuẩn bị ra cửa hàng.",
+    "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+    "thumbnail": "/dialogue/grocery-store/thumbnails/making-a-shopping-list.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Đi siêu thị (thử v6)",
+        "en": "Grocery Store (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: tìm đồ trong siêu thị.",
+        "en": "A1 v6 rules test: finding items in a grocery store."
+      },
+      "title": {
+        "vi": "Lập danh sách mua sắm",
+        "en": "Making a Shopping List"
+      },
+      "description": {
+        "vi": "Ben và Emma kiểm tra tủ lạnh trước khi đi siêu thị. Họ xem nhà còn gì, ghi những món cần mua vào danh sách rồi chuẩn bị ra cửa hàng.",
+        "en": "Ben and Emma check the fridge before they shop. They see what is missing, write a list and get ready to go to the store."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Let's check the fridge first.",
+      "translation": "Mình xem tủ lạnh trước nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Good idea. I have a pen.",
+      "translation": "Ý hay đó. Mình có cây bút.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "We have some rice, but no eggs.",
+      "translation": "Mình còn ít gạo, nhưng hết trứng rồi.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Okay. Write eggs on the list.",
+      "translation": "Được. Ghi trứng vào danh sách nhé.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Do we have any milk at home?",
+      "translation": "Nhà mình còn sữa không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "No, we don't. Let's buy two bottles.",
+      "translation": "Không, hết rồi. Mình mua hai chai nhé.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "We also need bread and some fruit.",
+      "translation": "Mình cũng cần bánh mì và ít trái cây.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "I like bananas. Let's buy six.",
+      "translation": "Mình thích chuối. Mua sáu quả nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Let's get orange juice for breakfast.",
+      "translation": "Mình mua nước cam cho bữa sáng nhé.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Good. Now the list is ready.",
+      "translation": "Tốt. Giờ danh sách đã xong rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Let's take the list to the store.",
+      "translation": "Mình mang danh sách ra cửa hàng nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Sure. I'm excited to go shopping!",
+      "translation": "Ừ. Mình háo hức đi mua sắm quá!",
+      "practicePriority": "important",
+      "scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+      "audioUrl": "/dialogue/grocery-store-v6/making-a-shopping-list/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "fridge",
+      "pronunciation": "/frɪdʒ/",
+      "meaning": "tủ lạnh",
+      "example": "Let's check the fridge first.",
+      "exampleVietnamese": "Mình xem tủ lạnh trước nhé."
+    },
+    {
+      "word": "rice",
+      "pronunciation": "/raɪs/",
+      "meaning": "gạo, cơm",
+      "example": "We have some rice, but no eggs.",
+      "exampleVietnamese": "Mình còn ít gạo, nhưng hết trứng rồi."
+    },
+    {
+      "word": "list",
+      "pronunciation": "/lɪst/",
+      "meaning": "danh sách",
+      "example": "Write eggs on the list.",
+      "exampleVietnamese": "Ghi trứng vào danh sách nhé."
+    },
+    {
+      "word": "bottles",
+      "pronunciation": "/ˈbɑːtəlz/",
+      "meaning": "những cái chai",
+      "example": "Let's buy two bottles.",
+      "exampleVietnamese": "Mình mua hai chai nhé."
+    },
+    {
+      "word": "bananas",
+      "pronunciation": "/bəˈnænəz/",
+      "meaning": "những quả chuối",
+      "example": "I like bananas.",
+      "exampleVietnamese": "Mình thích chuối."
+    },
+    {
+      "word": "breakfast",
+      "pronunciation": "/ˈbrekfəst/",
+      "meaning": "bữa sáng",
+      "example": "Let's get orange juice for breakfast.",
+      "exampleVietnamese": "Mình mua nước cam cho bữa sáng nhé."
+    },
+    {
+      "word": "ready",
+      "pronunciation": "/ˈredi/",
+      "meaning": "sẵn sàng, đã xong",
+      "example": "Now the list is ready.",
+      "exampleVietnamese": "Giờ danh sách đã xong rồi."
+    }
+  ]
+}

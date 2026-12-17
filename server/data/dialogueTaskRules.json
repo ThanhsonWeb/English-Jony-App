@@ -10677,6 +10677,404 @@
 	{
 		"ids": [
 			"grocery-store-v6",
+			"checking-out",
+			"1"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"that",
+			"today"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"10"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"11"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Okay. The bag is ten cents."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"fine",
+			"card"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Thank",
+			"receipt"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"15"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Thanks for your help today."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"16"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"17"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"everything",
+			"twelve",
+			"put",
+			"enough",
+			"receipt",
+			"welcome"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"2"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Yes, that's all. Thank you."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"3"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"twelve",
+			"cents"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"4"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"5"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"pay",
+			"card"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"7"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"put",
+			"here"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"8"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Do we need a bag?"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out",
+			"9"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"bag",
+			"enough"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"1"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"cheeses",
+			"good"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"10"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"We need four red tomatoes."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"11"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"12"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"fresh",
+			"buy"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"need",
+			"else"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"15"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"No. Let's pay for them now."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"16"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"17"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"cheeses",
+			"three",
+			"small",
+			"tomatoes",
+			"anything",
+			"card"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"2"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Which one do you like?"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"3"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"like",
+			"three"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"4"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"5"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"much",
+			"one"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"7"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"big",
+			"five"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"8"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"We only need a small one."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food",
+			"9"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"take",
+			"small"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
 			"finding-items",
 			"1"
 		],
@@ -10871,6 +11269,205 @@
 		"answers": [
 			"over",
 			"near"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"1"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"check",
+			"fridge"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"10"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"I like bananas. Let's buy six."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"11"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"12"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"get",
+			"breakfast"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Now",
+			"ready"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"15"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Let's take the list to the store."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"16"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"17"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"fridge",
+			"rice",
+			"bottles",
+			"bananas",
+			"ready",
+			"excited"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"2"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"Good idea. I have a pen."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"3"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"rice",
+			"eggs"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"4"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"5"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Write",
+			"list"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"6"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"have",
+			"milk"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"7"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"8"
+		],
+		"type": "arrangeWords",
+		"answers": [
+			"No, we don't. Let's buy two bottles."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list",
+			"9"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"bread",
+			"fruit"
 		]
 	},
 	{
