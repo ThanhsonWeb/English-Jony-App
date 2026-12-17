@@ -2,12 +2,25 @@ import { CheckCircle2, Circle, XCircle } from "lucide-react";
 import { useRef, useState } from "react";
 import DialogueShortcutHint from "./DialogueShortcutHint";
 import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
-import GrammarNote, { renderKeywords } from "./GrammarNote";
+import GrammarNote, { GrammarExplanation, renderKeywords } from "./GrammarNote";
 import TaskAudioScene from "./TaskAudioScene";
 import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
 import { useLocale, useTranslations } from "next-intl";
 import { DialogueProgressLink } from "./DialogueProgressSave";
+
+function GrammarHint({ grammar, locale }) {
+	return (
+		<div className="mt-3 text-secondary">
+			<GrammarExplanation
+				explanation={grammar.localized?.explanation?.[locale] ?? (locale === "vi" ? grammar.explanation : "")}
+				exampleEn={grammar.localized?.extraExample?.en || grammar.extraExample}
+				exampleVi={locale === "vi" ? grammar.localized?.extraExample?.vi : ""}
+				locale={locale}
+			/>
+		</div>
+	);
+}
 
 function MultipleChoiceTask({
 	task,
@@ -24,6 +37,7 @@ function MultipleChoiceTask({
 	const locale = useLocale();
 	const [selected, setSelected] = useState("");
 	const [result, setResult] = useState(null);
+	const [showHint, setShowHint] = useState(false);
 	const [hadWrong, setHadWrong] = useState(false);
 	const [started, setStarted] = useState(false);
 	const review = confirmedCompleted && !started && !result;
@@ -74,11 +88,6 @@ function MultipleChoiceTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
-						{task.showGrammarBeforeQuestion && task.instructionGrammar && (
-							<p className="mt-2 text-sm leading-relaxed text-secondary">
-								{renderKeywords(task.instructionGrammar.localized?.explanation?.[locale] ?? (locale === "vi" ? task.instructionGrammar.explanation : ""))}
-							</p>
-						)}
 						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-main">
 							{renderKeywords(task.question)}
 						</h2>
@@ -170,7 +179,16 @@ function MultipleChoiceTask({
 								);
 							})}
 						</div>
-						<div className="mt-4 flex items-start justify-between gap-4">
+						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
+							{/* The hint sits by the Check button, closed, so it never pushes the question or choices around. */}
+							{!result && !review && task.showGrammarBeforeQuestion && task.instructionGrammar && (
+								<>
+									<button type="button" onClick={() => setShowHint((current) => !current)} aria-expanded={showHint} className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary transition hover:border-primary/40 hover:bg-primary/10">
+										💡 {t("hint")}
+									</button>
+									{showHint && <div className="order-3 w-full"><GrammarHint grammar={task.instructionGrammar} locale={locale} /></div>}
+								</>
+							)}
 							{(result || review) && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
 							<div className="ml-auto shrink-0">
 								{review ? (

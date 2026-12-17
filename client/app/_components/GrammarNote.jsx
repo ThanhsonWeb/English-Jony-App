@@ -17,6 +17,22 @@ export function renderKeywords(text) {
 	);
 }
 
+// One short sentence per line in a readable size, then the example on a single row.
+export function GrammarExplanation({ explanation, exampleEn, exampleVi, locale }) {
+	return (
+		<div className="space-y-2 text-base leading-relaxed">
+			{String(explanation || "").split(/(?<=[.!?])\s+/).filter(Boolean).map((sentence, index) => <p key={index}>{renderKeywords(sentence)}</p>)}
+			{exampleEn && (
+				<p className="mt-3 border-l-2 border-teal-500/60 pl-3">
+					<span className="font-semibold">{locale === "vi" ? "Ví dụ: " : "Example: "}</span>
+					<span>{renderKeywords(exampleEn)}</span>
+					{exampleVi && <span className="text-muted-foreground"> ({renderKeywords(exampleVi)})</span>}
+				</p>
+			)}
+		</div>
+	);
+}
+
 // The first sentence of the explanation, shown as a short tip while the note is closed.
 function getShortTip(explanation) {
 	const plain = String(explanation || "").replace(/\s+/g, " ").trim();
@@ -57,14 +73,12 @@ function GrammarNote({ grammar, compact = false, autoOpen = false }) {
 
 			{isOpen && (
 				<div className={`${compact ? "order-3 max-h-72 w-full overflow-y-auto" : "max-w-xl"} mt-3 border-t border-slate-200/70 pt-3 text-card-foreground dark:border-white/10`}>
-					<p className="text-sm leading-relaxed">
-						{renderKeywords(explanation)}
-					</p>
-					{grammar.extraExample && <div className="mt-3 space-y-1 border-l-2 border-teal-500/60 pl-3 text-sm leading-relaxed">
-						<p className="font-semibold">{locale === "vi" ? "Ví dụ thực tế:" : "Real-life example:"}</p>
-						<p>{renderKeywords(grammar.localized?.extraExample?.en || grammar.extraExample)}</p>
-						{locale === "vi" && grammar.localized?.extraExample?.vi && <p className="text-muted-foreground">{renderKeywords(grammar.localized.extraExample.vi)}</p>}
-					</div>}
+					<GrammarExplanation
+						explanation={explanation}
+						exampleEn={grammar.localized?.extraExample?.en || grammar.extraExample}
+						exampleVi={locale === "vi" ? grammar.localized?.extraExample?.vi : ""}
+						locale={locale}
+					/>
 				</div>
 			)}
 		</div>
