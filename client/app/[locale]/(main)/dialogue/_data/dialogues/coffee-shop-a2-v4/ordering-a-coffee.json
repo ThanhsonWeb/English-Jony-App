@@ -342,34 +342,41 @@
 		{
 			"id": 3,
 			"dialogueLineId": 2,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`Let's` + động từ `order` để rủ cùng gọi món. Mệnh đề `before it gets busy` đứng sau để nói thời điểm.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`Let's` + động từ `order` để rủ cùng gọi món. Mệnh đề `before it gets busy` đứng sau để nói thời điểm.",
-					"en": "`Let's` + the verb `order` suggests ordering together. The clause `before it gets busy` comes after it to show when."
+				"blankFeedback": {
+					"vi": [
+						"“order” = gọi món. `Let's order` nghĩa là mình cùng gọi món nhé.",
+						"“busy” = đông khách. `gets busy` nghĩa là quán trở nên đông."
+					],
+					"en": [
+						"“order” means to ask for food or drinks: `Let's order`.",
+						"“busy” means full of people. `gets busy` means the café fills up."
+					]
 				}
 			},
-			"words": [
-				"before",
-				"gets",
-				"Me",
-				"order",
-				"busy.",
-				"too.",
-				"it",
-				"Let's"
+			"parts": [
+				"Me too. Let's ",
+				" before it gets ",
+				"."
 			],
-			"answer": "Me too. Let's order before it gets busy.",
+			"answers": [
+				"order",
+				"busy"
+			],
+			"blankFeedback": [
+				"“order” = gọi món. `Let's order` nghĩa là mình cùng gọi món nhé.",
+				"“busy” = đông khách. `gets busy` nghĩa là quán trở nên đông."
+			],
 			"speaker": "Emma",
 			"transcript": "Me too. Let's order before it gets busy.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
@@ -377,6 +384,81 @@
 		},
 		{
 			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Let's order before it gets busy` để làm gì?",
+			"options": [
+				"Để rủ Ben gọi món sớm",
+				"Để báo quán đang đóng cửa",
+				"Để hỏi giá đồ uống",
+				"Để từ chối uống cà phê"
+			],
+			"answer": "Để rủ Ben gọi món sớm",
+			"optionFeedback": [
+				"Đúng. Emma rủ gọi món trước khi quán đông.",
+				"Emma không nói quán đóng cửa. Cô nói quán sắp đông.",
+				"Câu này không nói về giá.",
+				"Emma nói `Me too`, nên cô cũng cần cà phê."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Let's order before it gets busy` để làm gì?",
+					"en": "Why does Emma say `Let's order before it gets busy`?"
+				},
+				"options": [
+					{
+						"vi": "Để rủ Ben gọi món sớm",
+						"en": "To suggest that Ben orders early"
+					},
+					{
+						"vi": "Để báo quán đang đóng cửa",
+						"en": "To say the café is closing"
+					},
+					{
+						"vi": "Để hỏi giá đồ uống",
+						"en": "To ask the price of drinks"
+					},
+					{
+						"vi": "Để từ chối uống cà phê",
+						"en": "To refuse to drink coffee"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma rủ gọi món trước khi quán đông.",
+						"en": "Correct. Emma suggests ordering before the café is full."
+					},
+					{
+						"vi": "Emma không nói quán đóng cửa. Cô nói quán sắp đông.",
+						"en": "Emma does not say the café is closing. She says it will get busy."
+					},
+					{
+						"vi": "Câu này không nói về giá.",
+						"en": "The line is not about prices."
+					},
+					{
+						"vi": "Emma nói `Me too`, nên cô cũng cần cà phê.",
+						"en": "Emma says `Me too`, so she also needs coffee."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Me too. Let's order before it gets busy.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -424,7 +506,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -467,7 +549,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "intent",
@@ -542,7 +624,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -590,7 +672,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -633,7 +715,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
 			"quizType": "grammar",
@@ -647,9 +729,9 @@
 			],
 			"answer": "`sweeter`",
 			"optionFeedback": [
-				"Khi so sánh với `than`, tính từ ngắn cần thêm `-er`.",
-				"`-est` là so sánh nhất, không đi với `than`.",
-				"Tính từ một âm tiết như `sweet` dùng `-er`, không dùng `more`.",
+				"Từ ngắn như `sweet` cần thêm `-er` khi so sánh với `than`: sweeter.",
+				"`-est` nghĩa là “nhất”, không đi với `than`.",
+				"Từ ngắn như `sweet` thêm `-er`, không dùng `more`.",
 				"Đúng. `sweeter than` = ngọt hơn."
 			],
 			"localized": {
@@ -685,16 +767,16 @@
 				],
 				"optionFeedback": [
 					{
-						"vi": "Khi so sánh với `than`, tính từ ngắn cần thêm `-er`.",
-						"en": "With `than`, a short adjective needs `-er`."
+						"vi": "Từ ngắn như `sweet` cần thêm `-er` khi so sánh với `than`: sweeter.",
+						"en": "A short word like `sweet` needs `-er` before `than`: sweeter."
 					},
 					{
-						"vi": "`-est` là so sánh nhất, không đi với `than`.",
-						"en": "`-est` is the superlative and does not go with `than`."
+						"vi": "`-est` nghĩa là “nhất”, không đi với `than`.",
+						"en": "`-est` means “the most”, so it does not go with `than`."
 					},
 					{
-						"vi": "Tính từ một âm tiết như `sweet` dùng `-er`, không dùng `more`.",
-						"en": "One-syllable adjectives like `sweet` use `-er`, not `more`."
+						"vi": "Từ ngắn như `sweet` thêm `-er`, không dùng `more`.",
+						"en": "Short words like `sweet` take `-er`, not `more`."
 					},
 					{
 						"vi": "Đúng. `sweeter than` = ngọt hơn.",
@@ -708,7 +790,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-03.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -756,7 +838,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-03.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
@@ -831,7 +913,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-04.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -879,7 +961,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-04.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -922,7 +1004,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
@@ -997,43 +1079,50 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 12,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`should` + động từ nguyên mẫu `try` để khuyên ai đó. Tân ngữ `their cookies` đứng sau động từ, thời gian `next time` ở cuối.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`should` + động từ nguyên mẫu `try` để khuyên ai đó. Tân ngữ `their cookies` đứng sau động từ, thời gian `next time` ở cuối.",
-					"en": "`should` + the base verb `try` gives advice. The object `their cookies` follows the verb, and `next time` goes at the end."
+				"blankFeedback": {
+					"vi": [
+						"“try” đứng sau `should`, nên giữ nguyên dạng động từ.",
+						"“cookies” = bánh quy, món Emma gợi ý Ben thử."
+					],
+					"en": [
+						"“try” follows `should`, so it stays in the base form.",
+						"“cookies” are the snack Emma suggests Ben tries."
+					]
 				}
 			},
-			"words": [
-				"try",
-				"Thanks!",
-				"cookies",
-				"should",
-				"time.",
-				"You",
-				"their",
-				"next"
+			"parts": [
+				"Thanks! You should ",
+				" their ",
+				" next time."
 			],
-			"answer": "Thanks! You should try their cookies next time.",
+			"answers": [
+				"try",
+				"cookies"
+			],
+			"blankFeedback": [
+				"“try” đứng sau `should`, nên giữ nguyên dạng động từ.",
+				"“cookies” = bánh quy, món Emma gợi ý Ben thử."
+			],
 			"speaker": "Emma",
 			"transcript": "Thanks! You should try their cookies next time.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "grammar",
@@ -1048,7 +1137,7 @@
 			"answer": "`should`",
 			"optionFeedback": [
 				"Sau `should` không có `to`.",
-				"Đúng. `should` + động từ nguyên mẫu dùng để khuyên.",
+				"Đúng. `should` + động từ dùng để khuyên.",
 				"`should` không bao giờ thêm `-s`.",
 				"`must` cũng không đi với `to`, và nghe quá mạnh cho một lời gợi ý."
 			],
@@ -1089,8 +1178,8 @@
 						"en": "There is no `to` after `should`."
 					},
 					{
-						"vi": "Đúng. `should` + động từ nguyên mẫu dùng để khuyên.",
-						"en": "Correct. `should` + base verb gives advice."
+						"vi": "Đúng. `should` + động từ dùng để khuyên.",
+						"en": "Correct. `should` + verb gives advice."
 					},
 					{
 						"vi": "`should` không bao giờ thêm `-s`.",
@@ -1108,42 +1197,50 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"dialogueLineId": 14,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`See you` + nơi chốn `here` + giờ `at five`. Từ `then` đứng cuối để chốt kế hoạch.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`See you` + nơi chốn `here` + giờ `at five`. Từ `then` đứng cuối để chốt kế hoạch.",
-					"en": "`See you` + place `here` + time `at five`. `then` closes the plan at the end."
+				"blankFeedback": {
+					"vi": [
+						"“here” = ở đây, chỉ nơi hẹn gặp.",
+						"“five” là số 5. `at five` = lúc năm giờ."
+					],
+					"en": [
+						"“here” is the meeting place.",
+						"“five” is the number 5. `at five` means at five o'clock."
+					]
 				}
 			},
-			"words": [
-				"at",
-				"Perfect.",
-				"you",
-				"then.",
-				"See",
-				"five,",
-				"here"
+			"parts": [
+				"Perfect. See you ",
+				" at ",
+				", then."
 			],
-			"answer": "Perfect. See you here at five, then.",
+			"answers": [
+				"here",
+				"five"
+			],
+			"blankFeedback": [
+				"“here” = ở đây, chỉ nơi hẹn gặp.",
+				"“five” là số 5. `at five` = lúc năm giờ."
+			],
 			"speaker": "Emma",
 			"transcript": "Perfect. See you here at five, then.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
 		},
 		{
-			"id": 18,
+			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "response",
@@ -1218,12 +1315,8 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
 		},
 		{
-			"id": 19,
+			"id": 20,
 			"type": "dialogueCloze",
-			"distractors": [
-				"sweet",
-				"yesterday"
-			],
 			"localized": {
 				"title": {
 					"vi": "Ôn tập hội thoại",
@@ -1239,7 +1332,12 @@
 					"dialogueLineId": 1,
 					"speaker": "Ben",
 					"parts": [
-						"I didn't sleep well last night, so I really need coffee."
+						"I didn't ",
+						{
+							"id": "1",
+							"blank": "sleep"
+						},
+						" well last night, so I really need coffee."
 					]
 				},
 				{
@@ -1248,7 +1346,7 @@
 					"parts": [
 						"Me too. Let's order before it gets ",
 						{
-							"id": "1",
+							"id": "2",
 							"blank": "busy"
 						},
 						"."
@@ -1265,7 +1363,12 @@
 					"dialogueLineId": 4,
 					"speaker": "Ben",
 					"parts": [
-						"I'll have a large latte with an extra shot, please."
+						"I'll have a ",
+						{
+							"id": "3",
+							"blank": "large"
+						},
+						" latte with an extra shot, please."
 					]
 				},
 				{
@@ -1274,7 +1377,7 @@
 					"parts": [
 						"Sure. And for you? Our iced coffee is very ",
 						{
-							"id": "2",
+							"id": "4",
 							"blank": "popular"
 						},
 						"."
@@ -1291,14 +1394,24 @@
 					"dialogueLineId": 7,
 					"speaker": "Emma",
 					"parts": [
-						"Is your iced tea sweeter than the lemonade?"
+						"Is your iced tea ",
+						{
+							"id": "5",
+							"blank": "sweeter"
+						},
+						" than the lemonade?"
 					]
 				},
 				{
 					"dialogueLineId": 8,
 					"speaker": "Alex",
 					"parts": [
-						"No, the lemonade is sweeter because we add honey to it."
+						"No, the lemonade is sweeter because we add ",
+						{
+							"id": "6",
+							"blank": "honey"
+						},
+						" to it."
 					]
 				},
 				{
@@ -1307,7 +1420,7 @@
 					"parts": [
 						"Then I'll try the iced tea. It sounds more ",
 						{
-							"id": "3",
+							"id": "7",
 							"blank": "refreshing"
 						},
 						"."
@@ -1333,7 +1446,7 @@
 					"parts": [
 						"Thanks! You should try their ",
 						{
-							"id": "4",
+							"id": "8",
 							"blank": "cookies"
 						},
 						" next time."
@@ -1345,7 +1458,7 @@
 					"parts": [
 						"Good idea. We can come back here after work ",
 						{
-							"id": "5",
+							"id": "9",
 							"blank": "tomorrow"
 						},
 						"."
@@ -1357,7 +1470,7 @@
 					"parts": [
 						"Perfect. See you here at ",
 						{
-							"id": "6",
+							"id": "10",
 							"blank": "five"
 						},
 						", then."
@@ -1369,7 +1482,7 @@
 	"grammarNotes": [
 		{
 			"title": "So sánh hơn với -er than",
-			"explanation": "Với tính từ ngắn, thêm `-er` rồi dùng `than` để so sánh hai thứ: __sweeter than__. Không dùng more với tính từ một âm tiết như sweet.",
+			"explanation": "Muốn nói “hơn” với từ ngắn như sweet, thêm `-er` rồi đặt `than` sau nó: __sweeter than__ (ngọt hơn). Đừng nói more sweet.",
 			"example": "Is your iced tea sweeter than the lemonade?",
 			"category": "grammar",
 			"extraExample": "Is tea cheaper than coffee?",
@@ -1379,8 +1492,8 @@
 					"en": "Comparatives with -er than"
 				},
 				"explanation": {
-					"vi": "Với tính từ ngắn, thêm `-er` rồi dùng `than` để so sánh hai thứ: __sweeter than__. Không dùng more với tính từ một âm tiết như sweet.",
-					"en": "With short adjectives, add `-er` and use `than` to compare two things: __sweeter than__. Do not use more with one-syllable adjectives like sweet."
+					"vi": "Muốn nói “hơn” với từ ngắn như sweet, thêm `-er` rồi đặt `than` sau nó: __sweeter than__ (ngọt hơn). Đừng nói more sweet.",
+					"en": "To say “more” with a short word like sweet, add `-er` and put `than` after it: __sweeter than__. Do not say more sweet."
 				},
 				"extraExample": {
 					"vi": "Trà có rẻ hơn cà phê không?",
@@ -1390,7 +1503,7 @@
 		},
 		{
 			"title": "Khuyên với should",
-			"explanation": "Dùng `should + động từ nguyên mẫu` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
+			"explanation": "Dùng `should + động từ` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
 			"example": "Thanks! You should try their cookies next time.",
 			"category": "grammar",
 			"extraExample": "You should go to bed earlier.",
@@ -1400,8 +1513,8 @@
 					"en": "Advice with should"
 				},
 				"explanation": {
-					"vi": "Dùng `should + động từ nguyên mẫu` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
-					"en": "Use `should + base verb` to give friendly advice. Do not add to after should and do not add -s to the verb, as in __should try__."
+					"vi": "Dùng `should + động từ` để khuyên nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should try__.",
+					"en": "Use `should + verb` to give friendly advice. Do not add to after should and do not add -s to the verb, as in __should try__."
 				},
 				"extraExample": {
 					"vi": "Cậu nên đi ngủ sớm hơn.",

@@ -342,34 +342,41 @@
 		{
 			"id": 3,
 			"dialogueLineId": 2,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`Let's` + động từ `get` để rủ cùng mua. Câu sau `We need them tomorrow.` nói lý do: ngày mai cần dùng.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`Let's` + động từ `get` để rủ cùng mua. Câu sau `We need them tomorrow.` nói lý do: ngày mai cần dùng.",
-					"en": "`Let's` + the verb `get` suggests buying together. The next sentence `We need them tomorrow.` gives the reason."
+				"blankFeedback": {
+					"vi": [
+						"“eggs” là số nhiều của egg, đứng sau `get`: `get eggs`.",
+						"“tomorrow” = ngày mai, nói lúc cần dùng trứng."
+					],
+					"en": [
+						"“eggs” is plural and follows `get`: `get eggs`.",
+						"“tomorrow” says when they need the eggs."
+					]
 				}
 			},
-			"words": [
-				"We",
-				"need",
-				"Let's",
-				"them",
-				"eggs",
-				"tomorrow.",
-				"get",
-				"too."
+			"parts": [
+				"Let's get ",
+				" too. We need them ",
+				"."
 			],
-			"answer": "Let's get eggs too. We need them tomorrow.",
+			"answers": [
+				"eggs",
+				"tomorrow"
+			],
+			"blankFeedback": [
+				"“eggs” là số nhiều của egg, đứng sau `get`: `get eggs`.",
+				"“tomorrow” = ngày mai, nói lúc cần dùng trứng."
+			],
 			"speaker": "Emma",
 			"transcript": "Let's get eggs too. We need them tomorrow.",
 			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
@@ -377,6 +384,81 @@
 		},
 		{
 			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `We need them tomorrow` để làm gì?",
+			"options": [
+				"Để giải thích vì sao cần mua trứng",
+				"Để hỏi trứng ở đâu",
+				"Để nói siêu thị sắp đóng cửa",
+				"Để từ chối mua trứng"
+			],
+			"answer": "Để giải thích vì sao cần mua trứng",
+			"optionFeedback": [
+				"Đúng. Câu này cho biết lý do mua thêm trứng.",
+				"Emma không hỏi vị trí. Cô đang nói lý do.",
+				"Không có câu nào nói siêu thị sắp đóng cửa.",
+				"Emma muốn mua trứng, không từ chối."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `We need them tomorrow` để làm gì?",
+					"en": "Why does Emma say `We need them tomorrow`?"
+				},
+				"options": [
+					{
+						"vi": "Để giải thích vì sao cần mua trứng",
+						"en": "To explain why they need to buy eggs"
+					},
+					{
+						"vi": "Để hỏi trứng ở đâu",
+						"en": "To ask where the eggs are"
+					},
+					{
+						"vi": "Để nói siêu thị sắp đóng cửa",
+						"en": "To say the store is closing"
+					},
+					{
+						"vi": "Để từ chối mua trứng",
+						"en": "To refuse to buy eggs"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Câu này cho biết lý do mua thêm trứng.",
+						"en": "Correct. This line gives the reason for buying more eggs."
+					},
+					{
+						"vi": "Emma không hỏi vị trí. Cô đang nói lý do.",
+						"en": "Emma does not ask for a place. She gives a reason."
+					},
+					{
+						"vi": "Không có câu nào nói siêu thị sắp đóng cửa.",
+						"en": "No line says the store is closing."
+					},
+					{
+						"vi": "Emma muốn mua trứng, không từ chối.",
+						"en": "Emma wants to buy eggs, not refuse."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Let's get eggs too. We need them tomorrow.",
+			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -424,7 +506,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -467,7 +549,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-01.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "intent",
@@ -542,7 +624,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -590,7 +672,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -633,7 +715,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
 			"quizType": "grammar",
@@ -647,9 +729,9 @@
 			],
 			"answer": "`more expensive`",
 			"optionFeedback": [
-				"Tính từ dài như `expensive` không thêm `-er`.",
-				"`most` là so sánh nhất, không đi với `than`.",
-				"Đúng. Tính từ dài dùng `more` + tính từ + `than`.",
+				"Từ dài như `expensive` không thêm `-er`, mà dùng `more` đứng trước.",
+				"`most` nghĩa là “nhất”, không đi với `than`.",
+				"Đúng. Từ dài như expensive dùng `more` + từ đó + `than`.",
 				"So sánh hai thứ với `than` cần `more` đứng trước."
 			],
 			"localized": {
@@ -685,16 +767,16 @@
 				],
 				"optionFeedback": [
 					{
-						"vi": "Tính từ dài như `expensive` không thêm `-er`.",
-						"en": "Long adjectives like `expensive` do not take `-er`."
+						"vi": "Từ dài như `expensive` không thêm `-er`, mà dùng `more` đứng trước.",
+						"en": "Long words like `expensive` do not take `-er`."
 					},
 					{
-						"vi": "`most` là so sánh nhất, không đi với `than`.",
-						"en": "`most` is the superlative and does not go with `than`."
+						"vi": "`most` nghĩa là “nhất”, không đi với `than`.",
+						"en": "`most` means “the most”, so it does not go with `than`."
 					},
 					{
-						"vi": "Đúng. Tính từ dài dùng `more` + tính từ + `than`.",
-						"en": "Correct. Long adjectives use `more` + adjective + `than`."
+						"vi": "Đúng. Từ dài như expensive dùng `more` + từ đó + `than`.",
+						"en": "Correct. Long words like expensive use `more` + the word + `than`."
 					},
 					{
 						"vi": "So sánh hai thứ với `than` cần `more` đứng trước.",
@@ -708,7 +790,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-03.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -756,7 +838,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-03.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
@@ -831,7 +913,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-04.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -879,7 +961,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/lee-04.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -922,7 +1004,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
@@ -997,42 +1079,50 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/ben-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 12,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`should` + động từ nguyên mẫu `put` để đề nghị làm gì. Tân ngữ `the eggs` đứng sau động từ, nơi chốn `on top` ở cuối.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`should` + động từ nguyên mẫu `put` để đề nghị làm gì. Tân ngữ `the eggs` đứng sau động từ, nơi chốn `on top` ở cuối.",
-					"en": "`should` + the base verb `put` gives a suggestion. The object `the eggs` follows the verb, and the place `on top` goes last."
+				"blankFeedback": {
+					"vi": [
+						"“put” đứng sau `should`, nên giữ nguyên dạng động từ.",
+						"“top” = phía trên cùng. `on top` nghĩa là ở trên cùng."
+					],
+					"en": [
+						"“put” follows `should`, so it stays in the base form.",
+						"“top” is the highest place. `on top` means at the highest point."
+					]
 				}
 			},
-			"words": [
-				"should",
-				"eggs",
-				"We",
-				"top.",
-				"put",
-				"on",
-				"the"
+			"parts": [
+				"We should ",
+				" the eggs on ",
+				"."
 			],
-			"answer": "We should put the eggs on top.",
+			"answers": [
+				"put",
+				"top"
+			],
+			"blankFeedback": [
+				"“put” đứng sau `should`, nên giữ nguyên dạng động từ.",
+				"“top” = phía trên cùng. `on top` nghĩa là ở trên cùng."
+			],
 			"speaker": "Emma",
 			"transcript": "We should put the eggs on top.",
 			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-05.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "grammar",
@@ -1046,8 +1136,8 @@
 			],
 			"answer": "`should`",
 			"optionFeedback": [
-				"Sau `should` dùng động từ nguyên mẫu, không thêm `-ing`.",
-				"Đúng. `should` + động từ nguyên mẫu dùng để đề nghị.",
+				"Sau `should` chỉ cần động từ đơn giản như `put`, không thêm `-ing`.",
+				"Đúng. `should` + động từ dùng để đề nghị.",
 				"`should` không bao giờ thêm `-s`.",
 				"Sau `should` không có `to`."
 			],
@@ -1084,12 +1174,12 @@
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` dùng động từ nguyên mẫu, không thêm `-ing`.",
-						"en": "After `should` use the base verb, not `-ing`."
+						"vi": "Sau `should` chỉ cần động từ đơn giản như `put`, không thêm `-ing`.",
+						"en": "After `should` use the plain verb, like `put`, not `-ing`."
 					},
 					{
-						"vi": "Đúng. `should` + động từ nguyên mẫu dùng để đề nghị.",
-						"en": "Correct. `should` + base verb gives a suggestion."
+						"vi": "Đúng. `should` + động từ dùng để đề nghị.",
+						"en": "Correct. `should` + verb gives a suggestion."
 					},
 					{
 						"vi": "`should` không bao giờ thêm `-s`.",
@@ -1107,42 +1197,50 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-05.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"dialogueLineId": 14,
-			"type": "arrangeWords",
-			"instruction": "Sắp xếp các từ thành câu đúng.",
-			"explanation": "`Perfect.` là câu đáp riêng. Câu rủ theo thứ tự `Let's cook` + `together`, rồi giờ `at seven`, `then` đứng cuối.",
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
 			"localized": {
 				"title": {
-					"vi": "Sắp xếp câu",
-					"en": "Arrange the words"
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
 				},
 				"instruction": {
-					"vi": "Sắp xếp các từ thành câu đúng.",
-					"en": "Put the words in the correct order."
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
 				},
-				"explanation": {
-					"vi": "`Perfect.` là câu đáp riêng. Câu rủ theo thứ tự `Let's cook` + `together`, rồi giờ `at seven`, `then` đứng cuối.",
-					"en": "`Perfect.` is a short reply. Then `Let's cook` + `together`, then the time `at seven`, with `then` at the end."
+				"blankFeedback": {
+					"vi": [
+						"“together” = cùng nhau. Emma rủ Ben nấu ăn chung.",
+						"“seven” là số 7. `at seven` = lúc bảy giờ."
+					],
+					"en": [
+						"“together” means with each other. Emma invites Ben to cook with her.",
+						"“seven” is the number 7. `at seven` means at seven o'clock."
+					]
 				}
 			},
-			"words": [
-				"Let's",
-				"together",
-				"Perfect.",
-				"seven,",
-				"cook",
-				"then.",
-				"at"
+			"parts": [
+				"Perfect. Let's cook ",
+				" at ",
+				", then."
 			],
-			"answer": "Perfect. Let's cook together at seven, then.",
+			"answers": [
+				"together",
+				"seven"
+			],
+			"blankFeedback": [
+				"“together” = cùng nhau. Emma rủ Ben nấu ăn chung.",
+				"“seven” là số 7. `at seven` = lúc bảy giờ."
+			],
 			"speaker": "Emma",
 			"transcript": "Perfect. Let's cook together at seven, then.",
 			"scene": "/dialogue/grocery-store/finding-items/bg.webp",
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-06.mp3"
 		},
 		{
-			"id": 18,
+			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "response",
@@ -1217,12 +1315,8 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/finding-items/audio/emma-06.mp3"
 		},
 		{
-			"id": 19,
+			"id": 20,
 			"type": "dialogueCloze",
-			"distractors": [
-				"cheap",
-				"yesterday"
-			],
 			"localized": {
 				"title": {
 					"vi": "Ôn tập hội thoại",
@@ -1238,7 +1332,12 @@
 					"dialogueLineId": 1,
 					"speaker": "Ben",
 					"parts": [
-						"I checked the fridge, but we ran out of milk."
+						"I checked the ",
+						{
+							"id": "1",
+							"blank": "fridge"
+						},
+						", but we ran out of milk."
 					]
 				},
 				{
@@ -1247,7 +1346,7 @@
 					"parts": [
 						"Let's get eggs too. We need them ",
 						{
-							"id": "1",
+							"id": "2",
 							"blank": "tomorrow"
 						},
 						"."
@@ -1264,7 +1363,12 @@
 					"dialogueLineId": 4,
 					"speaker": "Lee",
 					"parts": [
-						"The bakery is at the back, next to the fruit."
+						"The ",
+						{
+							"id": "3",
+							"blank": "bakery"
+						},
+						" is at the back, next to the fruit."
 					]
 				},
 				{
@@ -1273,7 +1377,7 @@
 					"parts": [
 						"And try our strawberries. They are very ",
 						{
-							"id": "2",
+							"id": "4",
 							"blank": "popular"
 						},
 						" today."
@@ -1290,14 +1394,24 @@
 					"dialogueLineId": 7,
 					"speaker": "Emma",
 					"parts": [
-						"Sorry, are these strawberries more expensive than the apples?"
+						"Sorry, are these strawberries more ",
+						{
+							"id": "5",
+							"blank": "expensive"
+						},
+						" than the apples?"
 					]
 				},
 				{
 					"dialogueLineId": 8,
 					"speaker": "Lee",
 					"parts": [
-						"Yes, a little, because they come from a local farm."
+						"Yes, a little, because they come from a ",
+						{
+							"id": "6",
+							"blank": "local"
+						},
+						" farm."
 					]
 				},
 				{
@@ -1306,7 +1420,7 @@
 					"parts": [
 						"Then I'll buy the apples instead. They look much ",
 						{
-							"id": "3",
+							"id": "7",
 							"blank": "fresher"
 						},
 						"."
@@ -1323,19 +1437,19 @@
 					"dialogueLineId": 11,
 					"speaker": "Ben",
 					"parts": [
-						"No, thanks. We brought our own bags from home today."
+						"No, thanks. We brought our own ",
+						{
+							"id": "8",
+							"blank": "bags"
+						},
+						" from home today."
 					]
 				},
 				{
 					"dialogueLineId": 12,
 					"speaker": "Emma",
 					"parts": [
-						"We should put the eggs on ",
-						{
-							"id": "4",
-							"blank": "top"
-						},
-						"."
+						"We should put the eggs on top."
 					]
 				},
 				{
@@ -1344,7 +1458,7 @@
 					"parts": [
 						"Good idea. We can cook ",
 						{
-							"id": "5",
+							"id": "9",
 							"blank": "pasta"
 						},
 						" at home tonight."
@@ -1356,7 +1470,7 @@
 					"parts": [
 						"Perfect. Let's cook together at ",
 						{
-							"id": "6",
+							"id": "10",
 							"blank": "seven"
 						},
 						", then."
@@ -1368,7 +1482,7 @@
 	"grammarNotes": [
 		{
 			"title": "So sánh hơn với more than",
-			"explanation": "Với tính từ dài như expensive, dùng `more + tính từ + than` để so sánh hai thứ: __more expensive than__. Không thêm -er vào tính từ dài.",
+			"explanation": "Muốn nói “hơn” với từ dài như expensive, đặt `more` trước từ đó rồi thêm `than`: __more expensive than__ (đắt hơn). Đừng thêm -er.",
 			"example": "Sorry, are these strawberries more expensive than the apples?",
 			"category": "grammar",
 			"extraExample": "This fruit is more delicious than that one.",
@@ -1378,8 +1492,8 @@
 					"en": "Comparatives with more than"
 				},
 				"explanation": {
-					"vi": "Với tính từ dài như expensive, dùng `more + tính từ + than` để so sánh hai thứ: __more expensive than__. Không thêm -er vào tính từ dài.",
-					"en": "With long adjectives like expensive, use `more + adjective + than` to compare two things: __more expensive than__. Do not add -er to long adjectives."
+					"vi": "Muốn nói “hơn” với từ dài như expensive, đặt `more` trước từ đó rồi thêm `than`: __more expensive than__ (đắt hơn). Đừng thêm -er.",
+					"en": "To say “more” with a long word like expensive, put `more` before it and add `than`: __more expensive than__. Do not add -er."
 				},
 				"extraExample": {
 					"vi": "Quả này ngọt hơn quả kia.",
@@ -1389,7 +1503,7 @@
 		},
 		{
 			"title": "Đề nghị với should",
-			"explanation": "Dùng `should + động từ nguyên mẫu` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
+			"explanation": "Dùng `should + động từ` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
 			"example": "We should put the eggs on top.",
 			"category": "grammar",
 			"extraExample": "We should leave earlier.",
@@ -1399,8 +1513,8 @@
 					"en": "Suggestions with should"
 				},
 				"explanation": {
-					"vi": "Dùng `should + động từ nguyên mẫu` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
-					"en": "Use `should + base verb` to make a friendly suggestion. Do not add to after should and do not add -s to the verb, as in __should put__."
+					"vi": "Dùng `should + động từ` để đề nghị nhẹ nhàng. Sau should không thêm to và động từ không thêm -s, ví dụ __should put__.",
+					"en": "Use `should + verb` to make a friendly suggestion. Do not add to after should and do not add -s to the verb, as in __should put__."
 				},
 				"extraExample": {
 					"vi": "Mình nên đi sớm hơn.",

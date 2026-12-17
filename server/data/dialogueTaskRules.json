@@ -3977,6 +3977,17 @@
 			"ordering-a-coffee",
 			"10"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
+			"11"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"because",
@@ -3988,7 +3999,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"11"
+			"12"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -3999,7 +4010,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"12"
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -4012,7 +4023,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -4024,7 +4035,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4035,18 +4046,19 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"15"
+			"16"
 		],
-		"type": "arrangeWords",
+		"type": "fillBlank",
 		"answers": [
-			"Thanks! You should try their cookies next time."
+			"try",
+			"cookies"
 		]
 	},
 	{
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"16"
+			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4057,22 +4069,12 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"17"
-		],
-		"type": "arrangeWords",
-		"answers": [
-			"Perfect. See you here at five, then."
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"ordering-a-coffee",
 			"18"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"here",
+			"five"
 		]
 	},
 	{
@@ -4081,14 +4083,9 @@
 			"ordering-a-coffee",
 			"19"
 		],
-		"type": "dialogueCloze",
+		"type": "multipleChoice",
 		"answers": [
-			"busy",
-			"popular",
-			"refreshing",
-			"cookies",
-			"tomorrow",
-			"five"
+			3
 		]
 	},
 	{
@@ -4106,11 +4103,32 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
+			"20"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"sleep",
+			"busy",
+			"large",
+			"popular",
+			"sweeter",
+			"honey",
+			"refreshing",
+			"cookies",
+			"tomorrow",
+			"five"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
 			"3"
 		],
-		"type": "arrangeWords",
+		"type": "fillBlank",
 		"answers": [
-			"Me too. Let's order before it gets busy."
+			"order",
+			"busy"
 		]
 	},
 	{
@@ -4118,6 +4136,17 @@
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
 			"4"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -4130,7 +4159,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"5"
+			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -4142,7 +4171,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"6"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -4153,7 +4182,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"7"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -4166,23 +4195,12 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"8"
+			"9"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"your",
 			"lemonade"
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"ordering-a-coffee",
-			"9"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
 		]
 	},
 	{
@@ -10430,6 +10448,17 @@
 			"finding-items",
 			"10"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"11"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"little",
@@ -10441,7 +10470,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"11"
+			"12"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -10452,7 +10481,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"12"
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -10465,7 +10494,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -10477,22 +10506,11 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
 			1
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
-			"15"
-		],
-		"type": "arrangeWords",
-		"answers": [
-			"We should put the eggs on top."
 		]
 	},
 	{
@@ -10501,6 +10519,18 @@
 			"finding-items",
 			"16"
 		],
+		"type": "fillBlank",
+		"answers": [
+			"put",
+			"top"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"17"
+		],
 		"type": "multipleChoice",
 		"answers": [
 			1
@@ -10510,22 +10540,12 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"17"
-		],
-		"type": "arrangeWords",
-		"answers": [
-			"Perfect. Let's cook together at seven, then."
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
 			"18"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"together",
+			"seven"
 		]
 	},
 	{
@@ -10534,14 +10554,9 @@
 			"finding-items",
 			"19"
 		],
-		"type": "dialogueCloze",
+		"type": "multipleChoice",
 		"answers": [
-			"tomorrow",
-			"popular",
-			"fresher",
-			"top",
-			"pasta",
-			"seven"
+			3
 		]
 	},
 	{
@@ -10559,11 +10574,32 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
+			"20"
+		],
+		"type": "dialogueCloze",
+		"answers": [
+			"fridge",
+			"tomorrow",
+			"bakery",
+			"popular",
+			"expensive",
+			"local",
+			"fresher",
+			"bags",
+			"pasta",
+			"seven"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
 			"3"
 		],
-		"type": "arrangeWords",
+		"type": "fillBlank",
 		"answers": [
-			"Let's get eggs too. We need them tomorrow."
+			"eggs",
+			"tomorrow"
 		]
 	},
 	{
@@ -10571,6 +10607,17 @@
 			"grocery-store-a2-v4",
 			"finding-items",
 			"4"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -10583,7 +10630,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"5"
+			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -10595,7 +10642,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"6"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -10606,7 +10653,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"7"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -10619,23 +10666,12 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"8"
+			"9"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"these",
 			"apples"
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
-			"9"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
