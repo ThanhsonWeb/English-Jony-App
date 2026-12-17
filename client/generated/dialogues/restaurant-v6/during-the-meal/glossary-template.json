@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-v6",
+  "dialogueId": "during-the-meal",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Alex": {
+      "meaning": "Alex",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-salad": {
+      "word": "salad",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fresh": {
+      "word": "fresh",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tasty": {
+      "word": "tasty",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pasta": {
+      "word": "pasta",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hot": {
+      "word": "hot",
+      "meaning": "",
+      "pos": []
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "",
+      "pos": []
+    },
+    "word-careful": {
+      "word": "careful",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minute": {
+      "word": "minute",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "",
+      "pos": []
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-smells": {
+      "word": "smells",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "",
+      "pos": []
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "",
+      "pos": []
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-meal": {
+      "word": "meal",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-another": {
+      "word": "another",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fork": {
+      "word": "fork",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-getting": {
+      "word": "getting",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "",
+      "pos": []
+    },
+    "word-water": {
+      "word": "water",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bring": {
+      "word": "bring",
+      "meaning": "",
+      "pos": []
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bottle": {
+      "word": "bottle",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "",
+      "pos": []
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "",
+      "pos": []
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "This salad is really fresh and tasty.",
+      "translation": "Salad này tươi và ngon thật.",
+      "tokens": [
+        "This",
+        "salad",
+        "is",
+        "really",
+        "fresh",
+        "and",
+        "tasty"
+      ],
+      "words": [
+        "word-this",
+        "word-salad",
+        "word-is",
+        "word-really",
+        "word-fresh",
+        "word-and",
+        "word-tasty"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "My pasta is very hot right now.",
+      "translation": "Mì của mình đang nóng lắm.",
+      "tokens": [
+        "My",
+        "pasta",
+        "is",
+        "very",
+        "hot",
+        "right",
+        "now"
+      ],
+      "words": [
+        "word-my",
+        "word-pasta",
+        "word-is",
+        "word-very",
+        "word-hot",
+        "word-right",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Be careful. You can wait a minute.",
+      "translation": "Cẩn thận nha. Cậu đợi một chút đi.",
+      "tokens": [
+        "Be",
+        "careful",
+        "You",
+        "can",
+        "wait",
+        "a",
+        "minute"
+      ],
+      "words": [
+        "word-be",
+        "word-careful",
+        "word-you",
+        "word-can",
+        "word-wait",
+        "word-a",
+        "word-minute"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Do you want to try some pasta?",
+      "translation": "Cậu muốn ăn thử mì không?",
+      "tokens": [
+        "Do",
+        "you",
+        "want",
+        "to",
+        "try",
+        "some",
+        "pasta"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-to",
+        "word-try",
+        "word-some",
+        "word-pasta"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, please. It smells so good.",
+      "translation": "Có chứ. Thơm quá.",
+      "tokens": [
+        "Yes",
+        "please",
+        "It",
+        "smells",
+        "so",
+        "good"
+      ],
+      "words": [
+        "word-yes",
+        "word-please",
+        "word-it",
+        "word-smells",
+        "word-so",
+        "word-good"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "Is everything okay with your meal?",
+      "translation": "Món ăn ổn cả chứ ạ?",
+      "tokens": [
+        "Is",
+        "everything",
+        "okay",
+        "with",
+        "your",
+        "meal"
+      ],
+      "words": [
+        "word-is",
+        "word-everything",
+        "word-okay",
+        "word-with",
+        "word-your",
+        "word-meal"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ben",
+      "text": "Yes, but can I have another fork?",
+      "translation": "Ổn ạ, nhưng cho mình thêm cái nĩa được không?",
+      "tokens": [
+        "Yes",
+        "but",
+        "can",
+        "I",
+        "have",
+        "another",
+        "fork"
+      ],
+      "words": [
+        "word-yes",
+        "word-but",
+        "word-can",
+        "word-i",
+        "word-have",
+        "word-another",
+        "word-fork"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "Of course. I'm getting one for you.",
+      "translation": "Được ạ. Mình đi lấy ngay.",
+      "tokens": [
+        "Of",
+        "course",
+        "I'm",
+        "getting",
+        "one",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-i'm",
+        "word-getting",
+        "word-one",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Can we have more water, too?",
+      "translation": "Cho bọn mình thêm nước nữa nhé?",
+      "tokens": [
+        "Can",
+        "we",
+        "have",
+        "more",
+        "water",
+        "too"
+      ],
+      "words": [
+        "word-can",
+        "word-we",
+        "word-have",
+        "word-more",
+        "word-water",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Alex",
+      "text": "Sure. I can bring a big bottle.",
+      "translation": "Vâng. Mình mang ra một chai lớn nhé.",
+      "tokens": [
+        "Sure",
+        "I",
+        "can",
+        "bring",
+        "a",
+        "big",
+        "bottle"
+      ],
+      "words": [
+        "word-sure",
+        "word-i",
+        "word-can",
+        "word-bring",
+        "word-a",
+        "word-big",
+        "word-bottle"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "I really like the food here.",
+      "translation": "Mình thích đồ ăn ở đây ghê.",
+      "tokens": [
+        "I",
+        "really",
+        "like",
+        "the",
+        "food",
+        "here"
+      ],
+      "words": [
+        "word-i",
+        "word-really",
+        "word-like",
+        "word-the",
+        "word-food",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Me too. Let's come here again soon.",
+      "translation": "Mình cũng vậy. Bữa nào mình đến nữa nha.",
+      "tokens": [
+        "Me",
+        "too",
+        "Let's",
+        "come",
+        "here",
+        "again",
+        "soon"
+      ],
+      "words": [
+        "word-me",
+        "word-too",
+        "word-let's",
+        "word-come",
+        "word-here",
+        "word-again",
+        "word-soon"
+      ],
+      "phrases": []
+    }
+  }
+}

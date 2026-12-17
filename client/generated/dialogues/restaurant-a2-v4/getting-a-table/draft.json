@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "restaurant-a2-v4",
+		"dialogueId": "getting-a-table",
+		"title": "Xin bàn tại nhà hàng",
+		"level": "a2",
+		"situation": "Ben và Emma đến nhà hàng mà chưa đặt bàn. Trong lúc chờ, hai bạn được xếp một bàn yên tĩnh và Alex giúp Emma đỡ lạnh.",
+		"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+		"thumbnail": "/dialogue/restaurant/thumbnails/getting-a-table.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Nhà hàng",
+				"en": "Restaurant"
+			},
+			"courseDescription": {
+				"vi": "Học cách xin bàn, xem thực đơn, gọi món và trò chuyện trong bữa ăn ở nhà hàng.",
+				"en": "Learn to get a table, read the menu, order food and chat during a meal."
+			},
+			"title": {
+				"vi": "Xin bàn tại nhà hàng",
+				"en": "Getting a Table"
+			},
+			"description": {
+				"vi": "Ben và Emma đến nhà hàng mà chưa đặt bàn. Trong lúc chờ, hai bạn được xếp một bàn yên tĩnh và Alex giúp Emma đỡ lạnh.",
+				"en": "Ben and Emma walk in without a booking. Alex gives them a quiet table and helps Emma stay warm."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Alex",
+			"text": "Good evening. Do you have a booking, or did you just walk in?",
+			"translation": "Chào buổi tối. Quý khách có đặt bàn hay ghé ngang ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "We just walked in, so we don't have one.",
+			"translation": "Bọn mình ghé ngang, nên chưa đặt bàn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Alex",
+			"text": "That's no problem, but you may have to wait ten minutes.",
+			"translation": "Không sao ạ, nhưng có thể phải chờ mười phút.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "We can wait, because this place looks really nice.",
+			"translation": "Bọn mình chờ được, vì quán trông đẹp lắm.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Did you hear about this place from someone at work?",
+			"translation": "Cậu nghe người ở chỗ làm kể về quán này à?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Yes, my friend said the food was great and not expensive.",
+			"translation": "Ừ, người quen của mình bảo đồ ăn ngon mà không đắt.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Alex",
+			"text": "A table is ready now. It's quieter than the one by the door.",
+			"translation": "Có bàn rồi ạ. Bàn này yên hơn bàn cạnh cửa.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Ben",
+			"text": "Great. Could we sit next to the window if it's free?",
+			"translation": "Tuyệt. Nếu bàn cạnh cửa sổ còn trống, bọn mình ngồi đó được không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Alex",
+			"text": "Sure, follow me. I'll take your coats if you like.",
+			"translation": "Được ạ, mời đi theo mình. Mình cất áo khoác giúp nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Thanks, but I should keep mine because I feel a bit cold.",
+			"translation": "Cảm ơn, nhưng mình nên giữ áo vì hơi lạnh.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-03.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Alex",
+			"text": "I can close the window if the air is too cold for you.",
+			"translation": "Nếu gió lạnh quá mình đóng cửa sổ giúp ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-05.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "That would be lovely. We don't want to catch a cold.",
+			"translation": "Vậy thì tốt quá. Bọn mình không muốn bị cảm.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Alex",
+			"text": "Here are your menus. I'll come back when you're ready.",
+			"translation": "Thực đơn đây ạ. Khi nào chọn xong mình quay lại.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-06.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Ben",
+			"text": "Thank you. We might need a few minutes to decide.",
+			"translation": "Cảm ơn. Chắc bọn mình cần vài phút để chọn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-04.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "booking",
+			"pronunciation": "/ˈbʊkɪŋ/",
+			"meaning": "việc đặt bàn",
+			"example": "Good evening. Do you have a booking, or did you just walk in?",
+			"exampleVietnamese": "Chào buổi tối. Quý khách có đặt bàn hay ghé ngang ạ?"
+		},
+		{
+			"word": "expensive",
+			"pronunciation": "/ɪkˈspensɪv/",
+			"meaning": "đắt",
+			"example": "Yes, my friend said the food was great and not expensive.",
+			"exampleVietnamese": "Ừ, người quen của mình bảo đồ ăn ngon mà không đắt."
+		},
+		{
+			"word": "follow",
+			"pronunciation": "/ˈfɑːloʊ/",
+			"meaning": "đi theo",
+			"example": "Sure, follow me. I'll take your coats if you like.",
+			"exampleVietnamese": "Được ạ, mời đi theo mình. Mình cất áo khoác giúp nhé."
+		},
+		{
+			"word": "coats",
+			"pronunciation": "/koʊts/",
+			"meaning": "áo khoác",
+			"example": "Sure, follow me. I'll take your coats if you like.",
+			"exampleVietnamese": "Được ạ, mời đi theo mình. Mình cất áo khoác giúp nhé."
+		},
+		{
+			"word": "lovely",
+			"pronunciation": "/ˈlʌvli/",
+			"meaning": "tuyệt, dễ thương",
+			"example": "That would be lovely. We don't want to catch a cold.",
+			"exampleVietnamese": "Vậy thì tốt quá. Bọn mình không muốn bị cảm."
+		},
+		{
+			"word": "decide",
+			"pronunciation": "/dɪˈsaɪd/",
+			"meaning": "quyết định, chọn",
+			"example": "Thank you. We might need a few minutes to decide.",
+			"exampleVietnamese": "Cảm ơn. Chắc bọn mình cần vài phút để chọn."
+		},
+		{
+			"word": "walk in",
+			"pronunciation": "/wɔːk ɪn/",
+			"meaning": "ghé vào không hẹn",
+			"example": "Good evening. Do you have a booking, or did you just walk in?",
+			"exampleVietnamese": "Chào buổi tối. Quý khách có đặt bàn hay ghé ngang ạ?"
+		},
+		{
+			"word": "next to",
+			"pronunciation": "/nekst tuː/",
+			"meaning": "bên cạnh",
+			"example": "Great. Could we sit next to the window if it's free?",
+			"exampleVietnamese": "Tuyệt. Nếu bàn cạnh cửa sổ còn trống, bọn mình ngồi đó được không?"
+		},
+		{
+			"word": "catch a cold",
+			"pronunciation": "/kætʃ ə koʊld/",
+			"meaning": "bị cảm",
+			"example": "That would be lovely. We don't want to catch a cold.",
+			"exampleVietnamese": "Vậy thì tốt quá. Bọn mình không muốn bị cảm."
+		},
+		{
+			"word": "a few minutes",
+			"pronunciation": "/ə fjuː ˈmɪnɪts/",
+			"meaning": "vài phút",
+			"example": "Thank you. We might need a few minutes to decide.",
+			"exampleVietnamese": "Cảm ơn. Chắc bọn mình cần vài phút để chọn."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“booking” = việc đặt bàn.",
+						"“did” dùng hỏi chuyện đã xảy ra.",
+						"`walk in` = ghé vào không hẹn."
+					],
+					"en": [
+						"“booking” is a saved table.",
+						"“did” makes a past question.",
+						"`walk in` means arrive without booking."
+					]
+				}
+			},
+			"parts": [
+				"Good evening. Do you have a ",
+				", or ",
+				" you just ",
+				" in?"
+			],
+			"answers": [
+				"booking",
+				"did",
+				"walk"
+			],
+			"blankFeedback": [
+				"“booking” = việc đặt bàn.",
+				"“did” dùng hỏi chuyện đã xảy ra.",
+				"`walk in` = ghé vào không hẹn."
+			],
+			"speaker": "Alex",
+			"transcript": "Good evening. Do you have a booking, or did you just walk in?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex muốn biết điều gì?",
+			"options": [
+				"Khách muốn ăn gì",
+				"Khách có đặt bàn chưa",
+				"Khách đi làm ở đâu",
+				"Khách trả tiền thế nào"
+			],
+			"answer": "Khách có đặt bàn chưa",
+			"optionFeedback": [
+				"Chưa đến lúc gọi món.",
+				"Đúng. `Do you have a booking…?`",
+				"Alex không hỏi vậy.",
+				"Hai bạn mới đến."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex muốn biết điều gì?",
+					"en": "What does Alex want to know?"
+				},
+				"options": [
+					{
+						"vi": "Khách muốn ăn gì",
+						"en": "What they want to eat"
+					},
+					{
+						"vi": "Khách có đặt bàn chưa",
+						"en": "If they have a booking"
+					},
+					{
+						"vi": "Khách đi làm ở đâu",
+						"en": "Where they work"
+					},
+					{
+						"vi": "Khách trả tiền thế nào",
+						"en": "How they will pay"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Chưa đến lúc gọi món.",
+						"en": "It is not time to order."
+					},
+					{
+						"vi": "Đúng. `Do you have a booking…?`",
+						"en": "Correct. Alex asks about a booking."
+					},
+					{
+						"vi": "Alex không hỏi vậy.",
+						"en": "Alex does not ask that."
+					},
+					{
+						"vi": "Hai bạn mới đến.",
+						"en": "They have just arrived."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Good evening. Do you have a booking, or did you just walk in?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“walked” là quá khứ của walk.",
+						"“so” = nên.",
+						"“have” = có."
+					],
+					"en": [
+						"“walked” is the past of walk.",
+						"“so” shows a result.",
+						"“have” means own or get."
+					]
+				}
+			},
+			"parts": [
+				"We just ",
+				" in, ",
+				" we don't ",
+				" one."
+			],
+			"answers": [
+				"walked",
+				"so",
+				"have"
+			],
+			"blankFeedback": [
+				"“walked” là quá khứ của walk.",
+				"“so” = nên.",
+				"“have” = có."
+			],
+			"speaker": "Ben",
+			"transcript": "We just walked in, so we don't have one.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để xin về",
+				"Để phàn nàn phải chờ",
+				"Để giải thích là chưa đặt bàn",
+				"Để gọi món"
+			],
+			"answer": "Để giải thích là chưa đặt bàn",
+			"optionFeedback": [
+				"Ben không định về.",
+				"Ben chưa biết phải chờ.",
+				"Đúng. Ghé ngang nên chưa đặt.",
+				"Câu này nói về đặt bàn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để xin về",
+						"en": "To say they are leaving"
+					},
+					{
+						"vi": "Để phàn nàn phải chờ",
+						"en": "To complain about waiting"
+					},
+					{
+						"vi": "Để giải thích là chưa đặt bàn",
+						"en": "To explain they have no booking"
+					},
+					{
+						"vi": "Để gọi món",
+						"en": "To order food"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không định về.",
+						"en": "Ben does not want to leave."
+					},
+					{
+						"vi": "Ben chưa biết phải chờ.",
+						"en": "Ben does not know yet."
+					},
+					{
+						"vi": "Đúng. Ghé ngang nên chưa đặt.",
+						"en": "Correct. They walked in."
+					},
+					{
+						"vi": "Câu này nói về đặt bàn.",
+						"en": "This is about booking."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "We just walked in, so we don't have one.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`no problem` = không sao.",
+						"“wait” = chờ.",
+						"“minutes” = phút."
+					],
+					"en": [
+						"`no problem` means it is fine.",
+						"“wait” means stay until ready.",
+						"“minutes” measure time."
+					]
+				}
+			},
+			"parts": [
+				"That's no ",
+				", but you may have to ",
+				" ten ",
+				"."
+			],
+			"answers": [
+				"problem",
+				"wait",
+				"minutes"
+			],
+			"blankFeedback": [
+				"`no problem` = không sao.",
+				"“wait” = chờ.",
+				"“minutes” = phút."
+			],
+			"speaker": "Alex",
+			"transcript": "That's no problem, but you may have to wait ten minutes.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“because” = vì.",
+						"“looks” = trông.",
+						"“nice” = đẹp, dễ chịu."
+					],
+					"en": [
+						"“because” gives a reason.",
+						"“looks” is about how it seems.",
+						"“nice” means pleasant."
+					]
+				}
+			},
+			"parts": [
+				"We can wait, ",
+				" this place ",
+				" really ",
+				"."
+			],
+			"answers": [
+				"because",
+				"looks",
+				"nice"
+			],
+			"blankFeedback": [
+				"“because” = vì.",
+				"“looks” = trông.",
+				"“nice” = đẹp, dễ chịu."
+			],
+			"speaker": "Emma",
+			"transcript": "We can wait, because this place looks really nice.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao hai bạn chịu chờ?",
+			"options": [
+				"Vì quán trông đẹp",
+				"Vì không đói",
+				"Vì trời mưa",
+				"Vì được giảm giá"
+			],
+			"answer": "Vì quán trông đẹp",
+			"optionFeedback": [
+				"Đúng. `because this place looks really nice`.",
+				"Emma không nói vậy.",
+				"Không ai nhắc trời mưa.",
+				"Không ai nói giảm giá."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao hai bạn chịu chờ?",
+					"en": "Why are they happy to wait?"
+				},
+				"options": [
+					{
+						"vi": "Vì quán trông đẹp",
+						"en": "Because the place looks nice"
+					},
+					{
+						"vi": "Vì không đói",
+						"en": "Because they are not hungry"
+					},
+					{
+						"vi": "Vì trời mưa",
+						"en": "Because it is raining"
+					},
+					{
+						"vi": "Vì được giảm giá",
+						"en": "Because of a discount"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `because this place looks really nice`.",
+						"en": "Correct. It looks nice."
+					},
+					{
+						"vi": "Emma không nói vậy.",
+						"en": "Emma does not say that."
+					},
+					{
+						"vi": "Không ai nhắc trời mưa.",
+						"en": "Nobody mentions rain."
+					},
+					{
+						"vi": "Không ai nói giảm giá.",
+						"en": "Nobody mentions that."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "We can wait, because this place looks really nice.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“friend” = bạn.",
+						"“said” là quá khứ của say: đã nói.",
+						"“great” = rất ngon, rất tốt."
+					],
+					"en": [
+						"“friend” is someone you like.",
+						"“said” is the past of say.",
+						"“great” means very good."
+					]
+				}
+			},
+			"parts": [
+				"Yes, my ",
+				" ",
+				" the food was ",
+				" and not expensive."
+			],
+			"answers": [
+				"friend",
+				"said",
+				"great"
+			],
+			"blankFeedback": [
+				"“friend” = bạn.",
+				"“said” là quá khứ của say: đã nói.",
+				"“great” = rất ngon, rất tốt."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, my friend said the food was great and not expensive.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“table” = bàn.",
+						"“ready” = sẵn sàng.",
+						"“than” = hơn (so với)."
+					],
+					"en": [
+						"“table” is where you eat.",
+						"“ready” means prepared.",
+						"“than” is used to compare."
+					]
+				}
+			},
+			"parts": [
+				"A ",
+				" is ",
+				" now. It's quieter ",
+				" the one by the door."
+			],
+			"answers": [
+				"table",
+				"ready",
+				"than"
+			],
+			"blankFeedback": [
+				"“table” = bàn.",
+				"“ready” = sẵn sàng.",
+				"“than” = hơn (so với)."
+			],
+			"speaker": "Alex",
+			"transcript": "A table is ready now. It's quieter than the one by the door.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `It's ___ than the one by the door.`",
+			"options": [
+				"`quiet`",
+				"`quietest`",
+				"`most quiet`",
+				"`quieter`"
+			],
+			"answer": "`quieter`",
+			"optionFeedback": [
+				"Có `than` thì phải so sánh hơn.",
+				"`quietest` là “yên nhất”.",
+				"`most` dùng cho so sánh nhất.",
+				"Đúng. `quiet` thêm `-er` rồi đi với `than`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `It's ___ than the one by the door.`",
+					"en": "Choose the correct word: `It's ___ than the one by the door.`"
+				},
+				"options": [
+					{
+						"vi": "`quiet`",
+						"en": "`quiet`"
+					},
+					{
+						"vi": "`quietest`",
+						"en": "`quietest`"
+					},
+					{
+						"vi": "`most quiet`",
+						"en": "`most quiet`"
+					},
+					{
+						"vi": "`quieter`",
+						"en": "`quieter`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Có `than` thì phải so sánh hơn.",
+						"en": "With `than`, compare."
+					},
+					{
+						"vi": "`quietest` là “yên nhất”.",
+						"en": "`quietest` is for more than two."
+					},
+					{
+						"vi": "`most` dùng cho so sánh nhất.",
+						"en": "`most` is for the superlative."
+					},
+					{
+						"vi": "Đúng. `quiet` thêm `-er` rồi đi với `than`.",
+						"en": "Correct. `quiet` adds `-er` before `than`."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "A table is ready now. It's quieter than the one by the door.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Could” dùng để nhờ lịch sự.",
+						"`next to` = bên cạnh.",
+						"“window” = cửa sổ."
+					],
+					"en": [
+						"“Could” asks politely.",
+						"`next to` means beside.",
+						"“window” lets you see outside."
+					]
+				}
+			},
+			"parts": [
+				"Great. ",
+				" we sit ",
+				" to the ",
+				" if it's free?"
+			],
+			"answers": [
+				"Could",
+				"next",
+				"window"
+			],
+			"blankFeedback": [
+				"“Could” dùng để nhờ lịch sự.",
+				"`next to` = bên cạnh.",
+				"“window” = cửa sổ."
+			],
+			"speaker": "Ben",
+			"transcript": "Great. Could we sit next to the window if it's free?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“follow” = đi theo.",
+						"“take” = cầm, cất giúp.",
+						"“coats” = áo khoác."
+					],
+					"en": [
+						"“follow” means go after.",
+						"“take” means receive and keep.",
+						"“coats” are warm clothes."
+					]
+				}
+			},
+			"parts": [
+				"Sure, ",
+				" me. I'll ",
+				" your ",
+				" if you like."
+			],
+			"answers": [
+				"follow",
+				"take",
+				"coats"
+			],
+			"blankFeedback": [
+				"“follow” = đi theo.",
+				"“take” = cầm, cất giúp.",
+				"“coats” = áo khoác."
+			],
+			"speaker": "Alex",
+			"transcript": "Sure, follow me. I'll take your coats if you like.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“but” = nhưng.",
+						"“keep” = giữ lại.",
+						"“because” = vì."
+					],
+					"en": [
+						"“but” adds a different idea.",
+						"“keep” means not give away.",
+						"“because” gives a reason."
+					]
+				}
+			},
+			"parts": [
+				"Thanks, ",
+				" I should ",
+				" mine ",
+				" I feel a bit cold."
+			],
+			"answers": [
+				"but",
+				"keep",
+				"because"
+			],
+			"blankFeedback": [
+				"“but” = nhưng.",
+				"“keep” = giữ lại.",
+				"“because” = vì."
+			],
+			"speaker": "Emma",
+			"transcript": "Thanks, but I should keep mine because I feel a bit cold.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `I ___ keep mine.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`should keeping`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không thêm `to`.",
+				"Đúng. `should + động từ` = nên làm.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `I ___ keep mine.`",
+					"en": "Choose the correct word: `I ___ keep mine.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should keeping`",
+						"en": "`should keeping`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should + động từ` = nên làm.",
+						"en": "Correct. `should + verb` says what is best."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc.",
+						"en": "Use the base verb after `should`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thanks, but I should keep mine because I feel a bit cold.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-03.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“close” = đóng.",
+						"“air” = không khí, gió.",
+						"“cold” = lạnh."
+					],
+					"en": [
+						"“close” means shut.",
+						"“air” is what you breathe.",
+						"“cold” means not warm."
+					]
+				}
+			},
+			"parts": [
+				"I can ",
+				" the window if the ",
+				" is too ",
+				" for you."
+			],
+			"answers": [
+				"close",
+				"air",
+				"cold"
+			],
+			"blankFeedback": [
+				"“close” = đóng.",
+				"“air” = không khí, gió.",
+				"“cold” = lạnh."
+			],
+			"speaker": "Alex",
+			"transcript": "I can close the window if the air is too cold for you.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Thanks, but I should keep mine because I feel a bit cold.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"We just walked in.",
+				"The food was great.",
+				"I can close the window if the air is too cold for you.",
+				"A table is ready now."
+			],
+			"answer": "I can close the window if the air is too cold for you.",
+			"optionFeedback": [
+				"Câu này nói về đặt bàn.",
+				"Câu này nói về đồ ăn.",
+				"Đúng. Alex đề nghị đóng cửa sổ.",
+				"Hai bạn đang ở bàn rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Thanks, but I should keep mine because I feel a bit cold.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `Thanks, but I should keep mine because I feel a bit cold.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "We just walked in.",
+						"en": "We just walked in."
+					},
+					{
+						"vi": "The food was great.",
+						"en": "The food was great."
+					},
+					{
+						"vi": "I can close the window if the air is too cold for you.",
+						"en": "I can close the window if the air is too cold for you."
+					},
+					{
+						"vi": "A table is ready now.",
+						"en": "A table is ready now."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về đặt bàn.",
+						"en": "This is about booking."
+					},
+					{
+						"vi": "Câu này nói về đồ ăn.",
+						"en": "This is about food."
+					},
+					{
+						"vi": "Đúng. Alex đề nghị đóng cửa sổ.",
+						"en": "Correct. Alex offers to close the window."
+					},
+					{
+						"vi": "Hai bạn đang ở bàn rồi.",
+						"en": "They already have a table."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "I can close the window if the air is too cold for you.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-05.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để từ chối",
+				"Để xin thuốc cảm",
+				"Để đổi bàn",
+				"Để nhận lời đóng cửa sổ"
+			],
+			"answer": "Để nhận lời đóng cửa sổ",
+			"optionFeedback": [
+				"Emma đồng ý.",
+				"Emma không xin thuốc.",
+				"Emma không đổi bàn.",
+				"Đúng. `That would be lovely` là đồng ý."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để từ chối",
+						"en": "To refuse"
+					},
+					{
+						"vi": "Để xin thuốc cảm",
+						"en": "To ask for medicine"
+					},
+					{
+						"vi": "Để đổi bàn",
+						"en": "To change tables"
+					},
+					{
+						"vi": "Để nhận lời đóng cửa sổ",
+						"en": "To accept the offer"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma đồng ý.",
+						"en": "Emma agrees."
+					},
+					{
+						"vi": "Emma không xin thuốc.",
+						"en": "Emma does not ask for that."
+					},
+					{
+						"vi": "Emma không đổi bàn.",
+						"en": "Emma does not move."
+					},
+					{
+						"vi": "Đúng. `That would be lovely` là đồng ý.",
+						"en": "Correct. She says yes."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "That would be lovely. We don't want to catch a cold.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/emma-04.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“menus” = thực đơn.",
+						"`come back` = quay lại.",
+						"“ready” = sẵn sàng."
+					],
+					"en": [
+						"“menus” list the food.",
+						"`come back` means return.",
+						"“ready” means prepared."
+					]
+				}
+			},
+			"parts": [
+				"Here are your ",
+				". I'll come ",
+				" when you're ",
+				"."
+			],
+			"answers": [
+				"menus",
+				"back",
+				"ready"
+			],
+			"blankFeedback": [
+				"“menus” = thực đơn.",
+				"`come back` = quay lại.",
+				"“ready” = sẵn sàng."
+			],
+			"speaker": "Alex",
+			"transcript": "Here are your menus. I'll come back when you're ready.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/alex-06.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex nói `Here are your menus. I'll come back when you're ready.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Thank you. We might need a few minutes to decide.",
+				"Did you just walk in?",
+				"I feel a bit cold.",
+				"It's quieter here."
+			],
+			"answer": "Thank you. We might need a few minutes to decide.",
+			"optionFeedback": [
+				"Đúng. Ben cảm ơn và xin thêm chút thời gian.",
+				"Đây là câu Alex hỏi khách.",
+				"Câu này nói về trời lạnh.",
+				"Không đáp lời Alex."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex nói `Here are your menus. I'll come back when you're ready.` Câu đáp nào tự nhiên nhất?",
+					"en": "Alex says `Here are your menus. I'll come back when you're ready.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Thank you. We might need a few minutes to decide.",
+						"en": "Thank you. We might need a few minutes to decide."
+					},
+					{
+						"vi": "Did you just walk in?",
+						"en": "Did you just walk in?"
+					},
+					{
+						"vi": "I feel a bit cold.",
+						"en": "I feel a bit cold."
+					},
+					{
+						"vi": "It's quieter here.",
+						"en": "It's quieter here."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben cảm ơn và xin thêm chút thời gian.",
+						"en": "Correct. Ben asks for a little time."
+					},
+					{
+						"vi": "Đây là câu Alex hỏi khách.",
+						"en": "This is the staff question."
+					},
+					{
+						"vi": "Câu này nói về trời lạnh.",
+						"en": "This is about being cold."
+					},
+					{
+						"vi": "Không đáp lời Alex.",
+						"en": "This does not answer Alex."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Thank you. We might need a few minutes to decide.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/getting-a-table/audio/ben-04.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Alex",
+					"parts": [
+						"Good evening. Do you have a ",
+						{
+							"id": "1",
+							"blank": "booking"
+						},
+						", or did you just walk in?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"We just walked in, so we don't have one."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Alex",
+					"parts": [
+						"That's no problem, but you may have to ",
+						{
+							"id": "2",
+							"blank": "wait"
+						},
+						" ten minutes."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"We can wait, because this place looks really ",
+						{
+							"id": "3",
+							"blank": "nice"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Did you hear about this place from someone at work?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, my friend said the food was great and not ",
+						{
+							"id": "4",
+							"blank": "expensive"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Alex",
+					"parts": [
+						"A table is ready now. It's ",
+						{
+							"id": "5",
+							"blank": "quieter"
+						},
+						" than the one by the door."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Ben",
+					"parts": [
+						"Great. Could we sit next to the ",
+						{
+							"id": "6",
+							"blank": "window"
+						},
+						" if it's free?"
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Alex",
+					"parts": [
+						"Sure, follow me. I'll take your ",
+						{
+							"id": "7",
+							"blank": "coats"
+						},
+						" if you like."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Thanks, but I should keep mine because I feel a bit cold."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Alex",
+					"parts": [
+						"I can close the window if the ",
+						{
+							"id": "8",
+							"blank": "air"
+						},
+						" is too cold for you."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"That would be lovely. We don't want to catch a cold."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Alex",
+					"parts": [
+						"Here are your ",
+						{
+							"id": "9",
+							"blank": "menus"
+						},
+						". I'll come back when you're ready."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Ben",
+					"parts": [
+						"Thank you. We might need a few minutes to ",
+						{
+							"id": "10",
+							"blank": "decide"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh hơn với -er",
+			"explanation": "Với từ ngắn như quiet, thêm `-er` để nói “hơn”: __quieter__. Vật đem so đứng sau __than__.",
+			"example": "A table is ready now. It's quieter than the one by the door.",
+			"category": "grammar",
+			"extraExample": "This table is smaller than that one.",
+			"localized": {
+				"title": {
+					"vi": "So sánh hơn với -er",
+					"en": "Comparatives with -er"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như quiet, thêm `-er` để nói “hơn”: __quieter__. Vật đem so đứng sau __than__.",
+					"en": "With a short word like quiet, add `-er`: __quieter__. The other thing comes after __than__."
+				},
+				"extraExample": {
+					"vi": "Bàn này nhỏ hơn bàn kia.",
+					"en": "This table is smaller than that one."
+				}
+			}
+		},
+		{
+			"title": "Nên làm gì với should",
+			"explanation": "Dùng `should + động từ` để nói điều nên làm. Thêm __because__ để nêu lý do.",
+			"example": "Thanks, but I should keep mine because I feel a bit cold.",
+			"category": "grammar",
+			"extraExample": "I should go because it is late.",
+			"localized": {
+				"title": {
+					"vi": "Nên làm gì với should",
+					"en": "Advice with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ` để nói điều nên làm. Thêm __because__ để nêu lý do.",
+					"en": "Use `should + verb` to say what is best. Add __because__ to give the reason."
+				},
+				"extraExample": {
+					"vi": "Mình nên đi vì muộn rồi.",
+					"en": "I should go because it is late."
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-v6",
+  "dialogueId": "ordering-food",
+  "characters": {
+    "Alex": {
+      "meaning": "Alex",
+      "role": "Nhân viên phục vụ nhà hàng."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lần nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "quý khách",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "gọi món",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "rồi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we're": {
+      "word": "we're",
+      "meaning": "chúng mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-chicken": {
+      "word": "chicken",
+      "meaning": "gà",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-salad": {
+      "word": "salad",
+      "meaning": "salad",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-any": {
+      "word": "any",
+      "meaning": "chút",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-sauce": {
+      "word": "sauce",
+      "meaning": "nước sốt",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "kèm",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-yes-2": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-side": {
+      "word": "side",
+      "meaning": "bên cạnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-on-the-side": {
+      "word": "on the side",
+      "meaning": "để riêng",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-mushroom": {
+      "word": "mushroom",
+      "meaning": "nấm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-pasta": {
+      "word": "pasta",
+      "meaning": "mì Ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "uống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-glasses": {
+      "word": "glasses",
+      "meaning": "ly",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "(của)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-water": {
+      "word": "water",
+      "meaning": "nước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-anything": {
+      "word": "anything",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-else": {
+      "word": "else",
+      "meaning": "thêm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "tất cả",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của quý khách",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "đồ ăn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-coming": {
+      "word": "coming",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sớm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-we're-2": {
+      "word": "we're",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "đang",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-hurry": {
+      "word": "hurry",
+      "meaning": "sự vội",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-in-a-hurry": {
+      "word": "in a hurry",
+      "meaning": "đang vội",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Alex",
+      "text": "Hi again. Are you ready to order?",
+      "translation": "Chào lần nữa. Quý khách gọi món được chưa ạ?",
+      "tokens": [
+        "Hi",
+        "again",
+        "Are",
+        "you",
+        "ready",
+        "to",
+        "order"
+      ],
+      "words": [
+        "word-hi",
+        "word-again",
+        "word-are",
+        "word-you",
+        "word-ready",
+        "word-to",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Yes, we're ready to order.",
+      "translation": "Rồi, bọn mình chọn xong rồi.",
+      "tokens": [
+        "Yes",
+        "we're",
+        "ready",
+        "to",
+        "order"
+      ],
+      "words": [
+        "word-yes",
+        "word-we're",
+        "word-ready",
+        "word-to",
+        "word-order"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Can I have the chicken salad, please?",
+      "translation": "Cho mình món salad gà nhé?",
+      "tokens": [
+        "Can",
+        "I",
+        "have",
+        "the",
+        "chicken",
+        "salad",
+        "please"
+      ],
+      "words": [
+        "word-can",
+        "word-i",
+        "word-have",
+        "word-the",
+        "word-chicken",
+        "word-salad",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Alex",
+      "text": "Do you want any sauce with it?",
+      "translation": "Mình có dùng kèm nước sốt không ạ?",
+      "tokens": [
+        "Do",
+        "you",
+        "want",
+        "any",
+        "sauce",
+        "with",
+        "it"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-any",
+        "word-sauce",
+        "word-with",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, but I want it on the side.",
+      "translation": "Có, nhưng cho mình để riêng nhé.",
+      "tokens": [
+        "Yes",
+        "but",
+        "I",
+        "want",
+        "it",
+        "on",
+        "the",
+        "side"
+      ],
+      "words": [
+        "word-yes-2",
+        "word-but",
+        "word-i",
+        "word-want",
+        "word-it",
+        "word-on",
+        "word-the",
+        "word-side"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "on the side",
+          "entry": "phrase-on-the-side"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "I want the mushroom pasta, please.",
+      "translation": "Mình lấy món mì Ý nấm.",
+      "tokens": [
+        "I",
+        "want",
+        "the",
+        "mushroom",
+        "pasta",
+        "please"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-the",
+        "word-mushroom",
+        "word-pasta",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Alex",
+      "text": "What do you want to drink?",
+      "translation": "Còn đồ uống quý khách dùng gì ạ?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "want",
+        "to",
+        "drink"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-to",
+        "word-drink"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Emma",
+      "text": "Two glasses of water for us, please.",
+      "translation": "Cho bọn mình hai ly nước.",
+      "tokens": [
+        "Two",
+        "glasses",
+        "of",
+        "water",
+        "for",
+        "us",
+        "please"
+      ],
+      "words": [
+        "word-two",
+        "word-glasses",
+        "word-of",
+        "word-water",
+        "word-for",
+        "word-us",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Alex",
+      "text": "Sure. Is there anything else for you?",
+      "translation": "Vâng. Quý khách cần gì nữa không ạ?",
+      "tokens": [
+        "Sure",
+        "Is",
+        "there",
+        "anything",
+        "else",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-sure",
+        "word-is",
+        "word-there",
+        "word-anything",
+        "word-else",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "No, thanks. That's everything for now.",
+      "translation": "Không, cảm ơn. Vậy đủ rồi.",
+      "tokens": [
+        "No",
+        "thanks",
+        "That's",
+        "everything",
+        "for",
+        "now"
+      ],
+      "words": [
+        "word-no",
+        "word-thanks",
+        "word-that's",
+        "word-everything",
+        "word-for",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Alex",
+      "text": "Your food is coming very soon.",
+      "translation": "Món của quý khách sắp ra rồi ạ.",
+      "tokens": [
+        "Your",
+        "food",
+        "is",
+        "coming",
+        "very",
+        "soon"
+      ],
+      "words": [
+        "word-your",
+        "word-food",
+        "word-is-2",
+        "word-coming",
+        "word-very",
+        "word-soon"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thank you. We're not in a hurry.",
+      "translation": "Cảm ơn. Bọn mình không vội đâu.",
+      "tokens": [
+        "Thank",
+        "you",
+        "We're",
+        "not",
+        "in",
+        "a",
+        "hurry"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-we're-2",
+        "word-not",
+        "word-in",
+        "word-a",
+        "word-hurry"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 6,
+          "text": "in a hurry",
+          "entry": "phrase-in-a-hurry"
+        }
+      ]
+    }
+  }
+}

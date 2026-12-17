@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: restaurant-v6/getting-a-table
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=restaurant-v6, dialogueId=getting-a-table, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- restaurant-v6 getting-a-table
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "restaurant-v6",
+    "dialogueId": "getting-a-table",
+    "title": "Xin bàn tại nhà hàng",
+    "level": "a1",
+    "situation": "Buổi tối, Ben và Emma đến nhà hàng mà chưa đặt bàn. Alex tìm cho hai người một bàn cạnh cửa sổ.",
+    "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+    "thumbnail": "/dialogue/restaurant/thumbnails/getting-a-table.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Nhà hàng (thử v6)",
+        "en": "Restaurant (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: ăn tối ở nhà hàng.",
+        "en": "A1 v6 rules test: eating out."
+      },
+      "title": {
+        "vi": "Xin bàn tại nhà hàng",
+        "en": "Getting a Table"
+      },
+      "description": {
+        "vi": "Buổi tối, Ben và Emma đến nhà hàng mà chưa đặt bàn. Alex tìm cho hai người một bàn cạnh cửa sổ.",
+        "en": "Ben and Emma arrive at a restaurant without a booking. Alex finds them a table next to the window."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Alex",
+      "text": "Good evening. Do you have a booking?",
+      "translation": "Chào buổi tối. Quý khách có đặt bàn chưa?",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "No, we don't have a booking.",
+      "translation": "Chưa, bọn mình chưa đặt bàn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Alex",
+      "text": "That's fine. How many people are there?",
+      "translation": "Không sao. Mình đi mấy người ạ?",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "There are two of us tonight.",
+      "translation": "Tối nay bọn mình đi hai người.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "Can we sit near the window?",
+      "translation": "Bọn mình ngồi gần cửa sổ được không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-01.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Alex",
+      "text": "Yes, this table is next to it.",
+      "translation": "Được ạ, bàn này ngay cạnh cửa sổ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "It's very nice and quiet here.",
+      "translation": "Chỗ này dễ chịu và yên tĩnh ghê.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-02.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Alex",
+      "text": "I'm going to bring you two menus.",
+      "translation": "Mình sẽ mang hai quyển thực đơn ra.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Great. Can we have some water, too?",
+      "translation": "Tuyệt. Cho bọn mình xin thêm nước nhé?",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-03.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "I'm really hungry after work today.",
+      "translation": "Hôm nay đi làm về mình đói quá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-03.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Alex",
+      "text": "The soup is very popular here.",
+      "translation": "Món súp ở đây được gọi nhiều lắm ạ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-05.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ben",
+      "text": "That sounds good. We want to try it.",
+      "translation": "Nghe ngon đó. Bọn mình muốn ăn thử.",
+      "practicePriority": "important",
+      "scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+      "audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-04.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "booking",
+      "pronunciation": "/ˈbʊkɪŋ/",
+      "meaning": "việc đặt bàn",
+      "example": "Good evening. Do you have a booking?",
+      "exampleVietnamese": "Chào buổi tối. Quý khách có đặt bàn chưa?"
+    },
+    {
+      "word": "people",
+      "pronunciation": "/ˈpiːpəl/",
+      "meaning": "người",
+      "example": "That's fine. How many people are there?",
+      "exampleVietnamese": "Không sao. Mình đi mấy người ạ?"
+    },
+    {
+      "word": "window",
+      "pronunciation": "/ˈwɪndoʊ/",
+      "meaning": "cửa sổ",
+      "example": "Can we sit near the window?",
+      "exampleVietnamese": "Bọn mình ngồi gần cửa sổ được không?"
+    },
+    {
+      "word": "next to",
+      "pronunciation": "/nekst tuː/",
+      "meaning": "bên cạnh",
+      "example": "Yes, this table is next to it.",
+      "exampleVietnamese": "Được ạ, bàn này ngay cạnh cửa sổ."
+    },
+    {
+      "word": "quiet",
+      "pronunciation": "/ˈkwaɪət/",
+      "meaning": "yên tĩnh",
+      "example": "It's very nice and quiet here.",
+      "exampleVietnamese": "Chỗ này dễ chịu và yên tĩnh ghê."
+    },
+    {
+      "word": "hungry",
+      "pronunciation": "/ˈhʌŋɡri/",
+      "meaning": "đói",
+      "example": "I'm really hungry after work today.",
+      "exampleVietnamese": "Hôm nay đi làm về mình đói quá."
+    },
+    {
+      "word": "popular",
+      "pronunciation": "/ˈpɑːpjələr/",
+      "meaning": "được nhiều người thích",
+      "example": "The soup is very popular here.",
+      "exampleVietnamese": "Món súp ở đây được gọi nhiều lắm ạ."
+    }
+  ]
+}

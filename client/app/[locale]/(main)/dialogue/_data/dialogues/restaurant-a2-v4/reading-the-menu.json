@@ -1,0 +1,1570 @@
+{
+	"metadata": {
+		"courseId": "restaurant-a2-v4",
+		"dialogueId": "reading-the-menu",
+		"title": "Xem thực đơn",
+		"level": "a2",
+		"situation": "Ben đói vì bỏ bữa trưa. Hai bạn so giá các món, còn Emma cần hỏi xem nước sốt có hạt không.",
+		"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+		"thumbnail": "/dialogue/restaurant/thumbnails/reading-the-menu.webp",
+		"a2ContentRulesVersion": 4,
+		"localizationVersion": 1,
+		"localized": {
+			"courseTitle": {
+				"vi": "Nhà hàng",
+				"en": "Restaurant"
+			},
+			"courseDescription": {
+				"vi": "Học cách xin bàn, xem thực đơn, gọi món và trò chuyện trong bữa ăn ở nhà hàng.",
+				"en": "Learn to get a table, read the menu, order food and chat during a meal."
+			},
+			"title": {
+				"vi": "Xem thực đơn",
+				"en": "Reading the Menu"
+			},
+			"description": {
+				"vi": "Ben đói vì bỏ bữa trưa. Hai bạn so giá các món, còn Emma cần hỏi xem nước sốt có hạt không.",
+				"en": "Ben is hungry after skipping lunch. They compare prices, and Emma needs to check the sauce for nuts."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "I'm so hungry because I skipped lunch today. What looks good?",
+			"translation": "Mình đói quá vì trưa nay bỏ bữa. Món nào ngon nhỉ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "The chicken salad looks nice if you want something light.",
+			"translation": "Nếu cậu muốn món nhẹ thì salad gà trông ổn đó.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I need something bigger, so I might choose the mushroom pasta.",
+			"translation": "Mình cần món no hơn, nên chắc chọn mì Ý nấm.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "We could share a starter while we wait for the main dishes.",
+			"translation": "Trong lúc chờ món chính, mình ăn chung một món khai vị đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Good idea. Did you see the price of the seafood plate?",
+			"translation": "Ý hay. Cậu thấy giá đĩa hải sản chưa?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "Yes, it was much higher than I expected, so let's skip it.",
+			"translation": "Thấy rồi, đắt hơn mình tưởng nhiều, nên bỏ qua đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "The pasta is cheaper than the steak, and it sounds tasty.",
+			"translation": "Mì Ý rẻ hơn bít tết mà nghe cũng ngon.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "I can't eat nuts, so I have to ask about the sauce.",
+			"translation": "Mình không ăn được hạt, nên phải hỏi về nước sốt.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "If there are nuts in it, we'll choose a different one.",
+			"translation": "Nếu trong đó có hạt, mình chọn loại khác.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "You should ask the waiter, because the menu doesn't say.",
+			"translation": "Cậu nên hỏi phục vụ đi, vì thực đơn không ghi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Sure, I'll ask about that when Alex comes to our table.",
+			"translation": "Được, lúc Alex đến bàn mình sẽ hỏi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thanks. I had a bad reaction last year, so I'm careful.",
+			"translation": "Cảm ơn. Năm ngoái mình bị dị ứng nặng nên phải cẩn thận.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-06.mp3"
+		},
+		{
+			"id": 13,
+			"speaker": "Ben",
+			"text": "I understand. Your health is more important than a nice sauce.",
+			"translation": "Mình hiểu. Sức khỏe của cậu quan trọng hơn nước sốt ngon.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-07.mp3"
+		},
+		{
+			"id": 14,
+			"speaker": "Emma",
+			"text": "That's kind. Let's close the menus so Alex knows we're ready.",
+			"translation": "Cậu tốt ghê. Mình gấp thực đơn lại để Alex biết đã chọn xong.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "skipped",
+			"pronunciation": "/skɪpt/",
+			"meaning": "đã bỏ (bữa)",
+			"example": "I'm so hungry because I skipped lunch today. What looks good?",
+			"exampleVietnamese": "Mình đói quá vì trưa nay bỏ bữa. Món nào ngon nhỉ?"
+		},
+		{
+			"word": "starter",
+			"pronunciation": "/ˈstɑːrtər/",
+			"meaning": "món khai vị",
+			"example": "We could share a starter while we wait for the main dishes.",
+			"exampleVietnamese": "Trong lúc chờ món chính, mình ăn chung một món khai vị đi."
+		},
+		{
+			"word": "nuts",
+			"pronunciation": "/nʌts/",
+			"meaning": "các loại hạt",
+			"example": "I can't eat nuts, so I have to ask about the sauce.",
+			"exampleVietnamese": "Mình không ăn được hạt, nên phải hỏi về nước sốt."
+		},
+		{
+			"word": "waiter",
+			"pronunciation": "/ˈweɪtər/",
+			"meaning": "nhân viên phục vụ",
+			"example": "You should ask the waiter, because the menu doesn't say.",
+			"exampleVietnamese": "Cậu nên hỏi phục vụ đi, vì thực đơn không ghi."
+		},
+		{
+			"word": "careful",
+			"pronunciation": "/ˈkerfəl/",
+			"meaning": "cẩn thận",
+			"example": "Thanks. I had a bad reaction last year, so I'm careful.",
+			"exampleVietnamese": "Cảm ơn. Năm ngoái mình bị dị ứng nặng nên phải cẩn thận."
+		},
+		{
+			"word": "health",
+			"pronunciation": "/helθ/",
+			"meaning": "sức khỏe",
+			"example": "I understand. Your health is more important than a nice sauce.",
+			"exampleVietnamese": "Mình hiểu. Sức khỏe của cậu quan trọng hơn nước sốt ngon."
+		},
+		{
+			"word": "something light",
+			"pronunciation": "/ˈsʌmθɪŋ laɪt/",
+			"meaning": "món gì nhẹ bụng",
+			"example": "The chicken salad looks nice if you want something light.",
+			"exampleVietnamese": "Nếu cậu muốn món nhẹ thì salad gà trông ổn đó."
+		},
+		{
+			"word": "main dishes",
+			"pronunciation": "/meɪn ˈdɪʃɪz/",
+			"meaning": "món chính",
+			"example": "We could share a starter while we wait for the main dishes.",
+			"exampleVietnamese": "Trong lúc chờ món chính, mình ăn chung một món khai vị đi."
+		},
+		{
+			"word": "bad reaction",
+			"pronunciation": "/bæd riˈækʃən/",
+			"meaning": "phản ứng nặng",
+			"example": "Thanks. I had a bad reaction last year, so I'm careful.",
+			"exampleVietnamese": "Cảm ơn. Năm ngoái mình bị dị ứng nặng nên phải cẩn thận."
+		},
+		{
+			"word": "last year",
+			"pronunciation": "/læst jɪr/",
+			"meaning": "năm ngoái",
+			"example": "Thanks. I had a bad reaction last year, so I'm careful.",
+			"exampleVietnamese": "Cảm ơn. Năm ngoái mình bị dị ứng nặng nên phải cẩn thận."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“hungry” = đói.",
+						"“because” = vì.",
+						"“skipped” = đã bỏ (bữa)."
+					],
+					"en": [
+						"“hungry” means you want food.",
+						"“because” gives a reason.",
+						"“skipped” means did not have."
+					]
+				}
+			},
+			"parts": [
+				"I'm so ",
+				" ",
+				" I ",
+				" lunch today. What looks good?"
+			],
+			"answers": [
+				"hungry",
+				"because",
+				"skipped"
+			],
+			"blankFeedback": [
+				"“hungry” = đói.",
+				"“because” = vì.",
+				"“skipped” = đã bỏ (bữa)."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm so hungry because I skipped lunch today. What looks good?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 1,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Ben đói?",
+			"options": [
+				"Vì đi bộ nhiều",
+				"Vì bỏ bữa trưa",
+				"Vì ăn sáng muộn",
+				"Vì tập thể thao"
+			],
+			"answer": "Vì bỏ bữa trưa",
+			"optionFeedback": [
+				"Ben không nói đi bộ.",
+				"Đúng. `I skipped lunch today`.",
+				"Ben nói về bữa trưa.",
+				"Không ai nhắc thể thao."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben đói?",
+					"en": "Why is Ben hungry?"
+				},
+				"options": [
+					{
+						"vi": "Vì đi bộ nhiều",
+						"en": "Because of a long walk"
+					},
+					{
+						"vi": "Vì bỏ bữa trưa",
+						"en": "Because Ben skipped lunch"
+					},
+					{
+						"vi": "Vì ăn sáng muộn",
+						"en": "Because of a late breakfast"
+					},
+					{
+						"vi": "Vì tập thể thao",
+						"en": "Because of sport"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói đi bộ.",
+						"en": "Ben does not mention walking."
+					},
+					{
+						"vi": "Đúng. `I skipped lunch today`.",
+						"en": "Correct. Ben skipped lunch."
+					},
+					{
+						"vi": "Ben nói về bữa trưa.",
+						"en": "Ben talks about lunch."
+					},
+					{
+						"vi": "Không ai nhắc thể thao.",
+						"en": "Nobody mentions sport."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'm so hungry because I skipped lunch today. What looks good?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“looks” = trông.",
+						"“if” = nếu.",
+						"“light” = nhẹ bụng."
+					],
+					"en": [
+						"“looks” is how it seems.",
+						"“if” sets a condition.",
+						"“light” means not heavy food."
+					]
+				}
+			},
+			"parts": [
+				"The chicken salad ",
+				" nice ",
+				" you want something ",
+				"."
+			],
+			"answers": [
+				"looks",
+				"if",
+				"light"
+			],
+			"blankFeedback": [
+				"“looks” = trông.",
+				"“if” = nếu.",
+				"“light” = nhẹ bụng."
+			],
+			"speaker": "Emma",
+			"transcript": "The chicken salad looks nice if you want something light.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để gọi món cho Ben",
+				"Để chê salad",
+				"Để gợi ý một món nhẹ",
+				"Để hỏi giá"
+			],
+			"answer": "Để gợi ý một món nhẹ",
+			"optionFeedback": [
+				"Emma chỉ gợi ý.",
+				"Emma khen trông ổn.",
+				"Đúng. Emma gợi ý salad gà.",
+				"Câu này không hỏi giá."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để gọi món cho Ben",
+						"en": "To order for Ben"
+					},
+					{
+						"vi": "Để chê salad",
+						"en": "To criticise the salad"
+					},
+					{
+						"vi": "Để gợi ý một món nhẹ",
+						"en": "To suggest a light dish"
+					},
+					{
+						"vi": "Để hỏi giá",
+						"en": "To ask the price"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma chỉ gợi ý.",
+						"en": "Emma only suggests."
+					},
+					{
+						"vi": "Emma khen trông ổn.",
+						"en": "She says it looks nice."
+					},
+					{
+						"vi": "Đúng. Emma gợi ý salad gà.",
+						"en": "Correct. She suggests the salad."
+					},
+					{
+						"vi": "Câu này không hỏi giá.",
+						"en": "This does not ask the price."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "The chicken salad looks nice if you want something light.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“bigger” = nhiều hơn, no hơn.",
+						"“so” = nên.",
+						"“choose” = chọn."
+					],
+					"en": [
+						"“bigger” means more large.",
+						"“so” shows a result.",
+						"“choose” means pick."
+					]
+				}
+			},
+			"parts": [
+				"I need something ",
+				", ",
+				" I might ",
+				" the mushroom pasta."
+			],
+			"answers": [
+				"bigger",
+				"so",
+				"choose"
+			],
+			"blankFeedback": [
+				"“bigger” = nhiều hơn, no hơn.",
+				"“so” = nên.",
+				"“choose” = chọn."
+			],
+			"speaker": "Ben",
+			"transcript": "I need something bigger, so I might choose the mushroom pasta.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“share” = ăn chung.",
+						"“while” = trong lúc.",
+						"“main” = chính."
+					],
+					"en": [
+						"“share” means eat together.",
+						"“while” means at the same time.",
+						"“main” means most important."
+					]
+				}
+			},
+			"parts": [
+				"We could ",
+				" a starter ",
+				" we wait for the ",
+				" dishes."
+			],
+			"answers": [
+				"share",
+				"while",
+				"main"
+			],
+			"blankFeedback": [
+				"“share” = ăn chung.",
+				"“while” = trong lúc.",
+				"“main” = chính."
+			],
+			"speaker": "Emma",
+			"transcript": "We could share a starter while we wait for the main dishes.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Khi nào hai bạn ăn món khai vị?",
+			"options": [
+				"Trong lúc chờ món chính",
+				"Sau món chính",
+				"Ở nhà",
+				"Ngày mai"
+			],
+			"answer": "Trong lúc chờ món chính",
+			"optionFeedback": [
+				"Đúng. `while we wait`.",
+				"Emma nói trong lúc chờ.",
+				"Hai bạn ăn ở quán.",
+				"Không ai nói ngày mai."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Khi nào hai bạn ăn món khai vị?",
+					"en": "When will they have the starter?"
+				},
+				"options": [
+					{
+						"vi": "Trong lúc chờ món chính",
+						"en": "While they wait for the main dishes"
+					},
+					{
+						"vi": "Sau món chính",
+						"en": "After the main dishes"
+					},
+					{
+						"vi": "Ở nhà",
+						"en": "At home"
+					},
+					{
+						"vi": "Ngày mai",
+						"en": "Tomorrow"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `while we wait`.",
+						"en": "Correct. While they wait."
+					},
+					{
+						"vi": "Emma nói trong lúc chờ.",
+						"en": "Emma says while waiting."
+					},
+					{
+						"vi": "Hai bạn ăn ở quán.",
+						"en": "They eat here."
+					},
+					{
+						"vi": "Không ai nói ngày mai.",
+						"en": "Nobody says tomorrow."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "We could share a starter while we wait for the main dishes.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“higher” = cao hơn.",
+						"“than” = hơn (so với).",
+						"“expected” = đã nghĩ."
+					],
+					"en": [
+						"“higher” means more high.",
+						"“than” is used to compare.",
+						"“expected” is the past of expect."
+					]
+				}
+			},
+			"parts": [
+				"Yes, it was much ",
+				" ",
+				" I ",
+				", so let's skip it."
+			],
+			"answers": [
+				"higher",
+				"than",
+				"expected"
+			],
+			"blankFeedback": [
+				"“higher” = cao hơn.",
+				"“than” = hơn (so với).",
+				"“expected” = đã nghĩ."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, it was much higher than I expected, so let's skip it.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“than” = hơn (so với).",
+						"“sounds” = nghe có vẻ.",
+						"“tasty” = ngon."
+					],
+					"en": [
+						"“than” is used to compare.",
+						"“sounds” is how an idea seems.",
+						"“tasty” means good to eat."
+					]
+				}
+			},
+			"parts": [
+				"The pasta is cheaper ",
+				" the steak, and it ",
+				" ",
+				"."
+			],
+			"answers": [
+				"than",
+				"sounds",
+				"tasty"
+			],
+			"blankFeedback": [
+				"“than” = hơn (so với).",
+				"“sounds” = nghe có vẻ.",
+				"“tasty” = ngon."
+			],
+			"speaker": "Ben",
+			"transcript": "The pasta is cheaper than the steak, and it sounds tasty.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `The pasta is ___ than the steak.`",
+			"options": [
+				"`more cheap`",
+				"`cheapest`",
+				"`cheap`",
+				"`cheaper`"
+			],
+			"answer": "`cheaper`",
+			"optionFeedback": [
+				"Từ ngắn như cheap không dùng `more`.",
+				"`cheapest` là “rẻ nhất”.",
+				"Có `than` thì phải dùng `cheaper`.",
+				"Đúng. `cheap` thêm `-er` = rẻ hơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `The pasta is ___ than the steak.`",
+					"en": "Choose the correct word: `The pasta is ___ than the steak.`"
+				},
+				"options": [
+					{
+						"vi": "`more cheap`",
+						"en": "`more cheap`"
+					},
+					{
+						"vi": "`cheapest`",
+						"en": "`cheapest`"
+					},
+					{
+						"vi": "`cheap`",
+						"en": "`cheap`"
+					},
+					{
+						"vi": "`cheaper`",
+						"en": "`cheaper`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Từ ngắn như cheap không dùng `more`.",
+						"en": "A short word like cheap does not use `more`."
+					},
+					{
+						"vi": "`cheapest` là “rẻ nhất”.",
+						"en": "`cheapest` is for more than two."
+					},
+					{
+						"vi": "Có `than` thì phải dùng `cheaper`.",
+						"en": "With `than`, use `cheaper`."
+					},
+					{
+						"vi": "Đúng. `cheap` thêm `-er` = rẻ hơn.",
+						"en": "Correct. `cheap` adds `-er`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "The pasta is cheaper than the steak, and it sounds tasty.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“eat” = ăn.",
+						"`have to` = phải.",
+						"“ask” = hỏi."
+					],
+					"en": [
+						"“eat” is for food.",
+						"`have to` means must.",
+						"“ask” means request information."
+					]
+				}
+			},
+			"parts": [
+				"I can't ",
+				" nuts, so I ",
+				" to ",
+				" about the sauce."
+			],
+			"answers": [
+				"eat",
+				"have",
+				"ask"
+			],
+			"blankFeedback": [
+				"“eat” = ăn.",
+				"`have to` = phải.",
+				"“ask” = hỏi."
+			],
+			"speaker": "Emma",
+			"transcript": "I can't eat nuts, so I have to ask about the sauce.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“If” = nếu.",
+						"“choose” = chọn.",
+						"“different” = khác."
+					],
+					"en": [
+						"“If” sets a condition.",
+						"“choose” means pick.",
+						"“different” means not the same."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" there are nuts in it, we'll ",
+				" a ",
+				" one."
+			],
+			"answers": [
+				"If",
+				"choose",
+				"different"
+			],
+			"blankFeedback": [
+				"“If” = nếu.",
+				"“choose” = chọn.",
+				"“different” = khác."
+			],
+			"speaker": "Ben",
+			"transcript": "If there are nuts in it, we'll choose a different one.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“ask” = hỏi.",
+						"“because” = vì.",
+						"“menu” = thực đơn."
+					],
+					"en": [
+						"“ask” means request information.",
+						"“because” gives a reason.",
+						"“menu” lists the food."
+					]
+				}
+			},
+			"parts": [
+				"You should ",
+				" the waiter, ",
+				" the ",
+				" doesn't say."
+			],
+			"answers": [
+				"ask",
+				"because",
+				"menu"
+			],
+			"blankFeedback": [
+				"“ask” = hỏi.",
+				"“because” = vì.",
+				"“menu” = thực đơn."
+			],
+			"speaker": "Emma",
+			"transcript": "You should ask the waiter, because the menu doesn't say.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ ask the waiter.`",
+			"options": [
+				"`should to`",
+				"`should`",
+				"`shoulds`",
+				"`should asking`"
+			],
+			"answer": "`should`",
+			"optionFeedback": [
+				"Sau `should` không thêm `to`.",
+				"Đúng. `should + động từ` dùng để khuyên.",
+				"`should` không thêm -s.",
+				"Sau `should` dùng động từ gốc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ ask the waiter.`",
+					"en": "Choose the correct word: `You ___ ask the waiter.`"
+				},
+				"options": [
+					{
+						"vi": "`should to`",
+						"en": "`should to`"
+					},
+					{
+						"vi": "`should`",
+						"en": "`should`"
+					},
+					{
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
+					},
+					{
+						"vi": "`should asking`",
+						"en": "`should asking`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sau `should` không thêm `to`.",
+						"en": "Do not add `to` after `should`."
+					},
+					{
+						"vi": "Đúng. `should + động từ` dùng để khuyên.",
+						"en": "Correct. `should + verb` gives advice."
+					},
+					{
+						"vi": "`should` không thêm -s.",
+						"en": "`should` never takes -s."
+					},
+					{
+						"vi": "Sau `should` dùng động từ gốc.",
+						"en": "Use the base verb after `should`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "You should ask the waiter, because the menu doesn't say.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“ask” = hỏi.",
+						"“when” = khi, lúc.",
+						"“table” = bàn."
+					],
+					"en": [
+						"“ask” means request information.",
+						"“when” tells the time.",
+						"“table” is where you eat."
+					]
+				}
+			},
+			"parts": [
+				"Sure, I'll ",
+				" about that ",
+				" Alex comes to our ",
+				"."
+			],
+			"answers": [
+				"ask",
+				"when",
+				"table"
+			],
+			"blankFeedback": [
+				"“ask” = hỏi.",
+				"“when” = khi, lúc.",
+				"“table” = bàn."
+			],
+			"speaker": "Ben",
+			"transcript": "Sure, I'll ask about that when Alex comes to our table.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `You should ask the waiter, because the menu doesn't say.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I skipped lunch today.",
+				"The pasta sounds tasty.",
+				"Sure, I'll ask about that when Alex comes to our table.",
+				"Let's skip it."
+			],
+			"answer": "Sure, I'll ask about that when Alex comes to our table.",
+			"optionFeedback": [
+				"Câu này nói về bữa trưa.",
+				"Câu này nói về mì.",
+				"Đúng. Ben nhận lời hỏi giúp.",
+				"Câu này nói về đĩa hải sản."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `You should ask the waiter, because the menu doesn't say.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `You should ask the waiter, because the menu doesn't say.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I skipped lunch today.",
+						"en": "I skipped lunch today."
+					},
+					{
+						"vi": "The pasta sounds tasty.",
+						"en": "The pasta sounds tasty."
+					},
+					{
+						"vi": "Sure, I'll ask about that when Alex comes to our table.",
+						"en": "Sure, I'll ask about that when Alex comes to our table."
+					},
+					{
+						"vi": "Let's skip it.",
+						"en": "Let's skip it."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về bữa trưa.",
+						"en": "This is about lunch."
+					},
+					{
+						"vi": "Câu này nói về mì.",
+						"en": "This is about pasta."
+					},
+					{
+						"vi": "Đúng. Ben nhận lời hỏi giúp.",
+						"en": "Correct. Ben agrees to ask."
+					},
+					{
+						"vi": "Câu này nói về đĩa hải sản.",
+						"en": "This is about the seafood."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Sure, I'll ask about that when Alex comes to our table.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-06.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để từ chối ăn tối",
+				"Để đòi đổi quán",
+				"Để khoe chuyến đi",
+				"Để giải thích vì sao phải cẩn thận"
+			],
+			"answer": "Để giải thích vì sao phải cẩn thận",
+			"optionFeedback": [
+				"Emma vẫn muốn ăn.",
+				"Emma không đòi vậy.",
+				"Câu này nói về dị ứng.",
+				"Đúng. Emma từng bị dị ứng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để từ chối ăn tối",
+						"en": "To refuse dinner"
+					},
+					{
+						"vi": "Để đòi đổi quán",
+						"en": "To change restaurants"
+					},
+					{
+						"vi": "Để khoe chuyến đi",
+						"en": "To talk about a trip"
+					},
+					{
+						"vi": "Để giải thích vì sao phải cẩn thận",
+						"en": "To explain why she is careful"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma vẫn muốn ăn.",
+						"en": "Emma still wants to eat."
+					},
+					{
+						"vi": "Emma không đòi vậy.",
+						"en": "Emma does not ask that."
+					},
+					{
+						"vi": "Câu này nói về dị ứng.",
+						"en": "This is about a reaction."
+					},
+					{
+						"vi": "Đúng. Emma từng bị dị ứng.",
+						"en": "Correct. She had a bad reaction."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thanks. I had a bad reaction last year, so I'm careful.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
+			"dialogueLineId": 13,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“understand” = hiểu.",
+						"“health” = sức khỏe.",
+						"“important” = quan trọng."
+					],
+					"en": [
+						"“understand” means know why.",
+						"“health” is how well your body is.",
+						"“important” means it matters."
+					]
+				}
+			},
+			"parts": [
+				"I ",
+				". Your ",
+				" is more ",
+				" than a nice sauce."
+			],
+			"answers": [
+				"understand",
+				"health",
+				"important"
+			],
+			"blankFeedback": [
+				"“understand” = hiểu.",
+				"“health” = sức khỏe.",
+				"“important” = quan trọng."
+			],
+			"speaker": "Ben",
+			"transcript": "I understand. Your health is more important than a nice sauce.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/ben-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `I understand. Your health is more important than a nice sauce.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"That's kind. Let's close the menus so Alex knows we're ready.",
+				"The seafood plate is expensive.",
+				"I need something bigger.",
+				"What looks good?"
+			],
+			"answer": "That's kind. Let's close the menus so Alex knows we're ready.",
+			"optionFeedback": [
+				"Đúng. Emma cảm kích và chuyển sang gọi món.",
+				"Không đáp lời Ben.",
+				"Đây là ý của Ben.",
+				"Đây là câu hỏi đầu bài."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `I understand. Your health is more important than a nice sauce.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `I understand. Your health is more important than a nice sauce.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "That's kind. Let's close the menus so Alex knows we're ready.",
+						"en": "That's kind. Let's close the menus so Alex knows we're ready."
+					},
+					{
+						"vi": "The seafood plate is expensive.",
+						"en": "The seafood plate is expensive."
+					},
+					{
+						"vi": "I need something bigger.",
+						"en": "I need something bigger."
+					},
+					{
+						"vi": "What looks good?",
+						"en": "What looks good?"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma cảm kích và chuyển sang gọi món.",
+						"en": "Correct. She is thankful and ready to order."
+					},
+					{
+						"vi": "Không đáp lời Ben.",
+						"en": "This does not answer Ben."
+					},
+					{
+						"vi": "Đây là ý của Ben.",
+						"en": "That is Ben's idea."
+					},
+					{
+						"vi": "Đây là câu hỏi đầu bài.",
+						"en": "This is the opening question."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "That's kind. Let's close the menus so Alex knows we're ready.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/reading-the-menu/audio/emma-07.mp3"
+		},
+		{
+			"id": 20,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"I'm so hungry because I ",
+						{
+							"id": "1",
+							"blank": "skipped"
+						},
+						" lunch today. What looks good?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"The chicken salad looks nice if you want something ",
+						{
+							"id": "2",
+							"blank": "light"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I need something bigger, so I might choose the mushroom pasta."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"We could share a ",
+						{
+							"id": "3",
+							"blank": "starter"
+						},
+						" while we wait for the main dishes."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Good idea. Did you see the price of the seafood plate?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, it was much higher than I ",
+						{
+							"id": "4",
+							"blank": "expected"
+						},
+						", so let's skip it."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"The pasta is ",
+						{
+							"id": "5",
+							"blank": "cheaper"
+						},
+						" than the steak, and it sounds tasty."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"I can't eat ",
+						{
+							"id": "6",
+							"blank": "nuts"
+						},
+						", so I have to ask about the sauce."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"If there are nuts in it, we'll choose a ",
+						{
+							"id": "7",
+							"blank": "different"
+						},
+						" one."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"You should ask the ",
+						{
+							"id": "8",
+							"blank": "waiter"
+						},
+						", because the menu doesn't say."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Sure, I'll ask about that when Alex comes to our table."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thanks. I had a bad reaction last year, so I'm ",
+						{
+							"id": "9",
+							"blank": "careful"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 13,
+					"speaker": "Ben",
+					"parts": [
+						"I understand. Your health is more ",
+						{
+							"id": "10",
+							"blank": "important"
+						},
+						" than a nice sauce."
+					]
+				},
+				{
+					"dialogueLineId": 14,
+					"speaker": "Emma",
+					"parts": [
+						"That's kind. Let's close the menus so Alex knows we're ready."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "So sánh giá với cheaper than",
+			"explanation": "Với từ ngắn như cheap, thêm `-er`: __cheaper__. Dùng __than__ để nói rẻ hơn món nào.",
+			"example": "The pasta is cheaper than the steak, and it sounds tasty.",
+			"category": "grammar",
+			"extraExample": "The soup is cheaper than the salad.",
+			"localized": {
+				"title": {
+					"vi": "So sánh giá với cheaper than",
+					"en": "Comparing prices"
+				},
+				"explanation": {
+					"vi": "Với từ ngắn như cheap, thêm `-er`: __cheaper__. Dùng __than__ để nói rẻ hơn món nào.",
+					"en": "With a short word like cheap, add `-er`: __cheaper__. Use __than__ to name the other dish."
+				},
+				"extraExample": {
+					"vi": "Súp rẻ hơn salad.",
+					"en": "The soup is cheaper than the salad."
+				}
+			}
+		},
+		{
+			"title": "Khuyên với should",
+			"explanation": "Dùng `should + động từ` để khuyên ai nên làm gì. Thêm __because__ để nói lý do.",
+			"example": "You should ask the waiter, because the menu doesn't say.",
+			"category": "grammar",
+			"extraExample": "You should drink some water.",
+			"localized": {
+				"title": {
+					"vi": "Khuyên với should",
+					"en": "Advice with should"
+				},
+				"explanation": {
+					"vi": "Dùng `should + động từ` để khuyên ai nên làm gì. Thêm __because__ để nói lý do.",
+					"en": "Use `should + verb` to give advice. Add __because__ to give the reason."
+				},
+				"extraExample": {
+					"vi": "Cậu nên uống nước.",
+					"en": "You should drink some water."
+				}
+			}
+		}
+	]
+}

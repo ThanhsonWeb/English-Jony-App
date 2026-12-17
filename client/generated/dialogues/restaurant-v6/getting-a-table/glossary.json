@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-v6",
+  "dialogueId": "getting-a-table",
+  "characters": {
+    "Alex": {
+      "meaning": "Alex",
+      "role": "Nhân viên phục vụ nhà hàng."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    }
+  },
+  "entries": {
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt lành",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-evening": {
+      "word": "evening",
+      "meaning": "buổi tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "quý khách",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-booking": {
+      "word": "booking",
+      "meaning": "chỗ đặt trước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "chưa",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "chưa",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "vậy thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-fine": {
+      "word": "fine",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "bao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiêu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-how-many": {
+      "word": "how many",
+      "meaning": "bao nhiêu",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "(trong)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "ngồi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "cái bàn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "cạnh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "bên",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "dễ chịu",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-quiet": {
+      "word": "quiet",
+      "meaning": "yên tĩnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-bring": {
+      "word": "bring",
+      "meaning": "mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-menus": {
+      "word": "menus",
+      "meaning": "quyển thực đơn",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-water": {
+      "word": "water",
+      "meaning": "nước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sự",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-hungry": {
+      "word": "hungry",
+      "meaning": "đói",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau khi",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "đi làm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-soup": {
+      "word": "soup",
+      "meaning": "món súp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-popular": {
+      "word": "popular",
+      "meaning": "được ưa chuộng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good-2": {
+      "word": "good",
+      "meaning": "ngon",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "thử",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Alex",
+      "text": "Good evening. Do you have a booking?",
+      "translation": "Chào buổi tối. Quý khách có đặt bàn chưa?",
+      "tokens": [
+        "Good",
+        "evening",
+        "Do",
+        "you",
+        "have",
+        "a",
+        "booking"
+      ],
+      "words": [
+        "word-good",
+        "word-evening",
+        "word-do",
+        "word-you",
+        "word-have",
+        "word-a",
+        "word-booking"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "No, we don't have a booking.",
+      "translation": "Chưa, bọn mình chưa đặt bàn.",
+      "tokens": [
+        "No",
+        "we",
+        "don't",
+        "have",
+        "a",
+        "booking"
+      ],
+      "words": [
+        "word-no",
+        "word-we",
+        "word-don't",
+        "word-have",
+        "word-a",
+        "word-booking"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Alex",
+      "text": "That's fine. How many people are there?",
+      "translation": "Không sao. Mình đi mấy người ạ?",
+      "tokens": [
+        "That's",
+        "fine",
+        "How",
+        "many",
+        "people",
+        "are",
+        "there"
+      ],
+      "words": [
+        "word-that's",
+        "word-fine",
+        "word-how",
+        "word-many",
+        "word-people",
+        "word-are",
+        "word-there"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "How many",
+          "entry": "phrase-how-many"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "There are two of us tonight.",
+      "translation": "Tối nay bọn mình đi hai người.",
+      "tokens": [
+        "There",
+        "are",
+        "two",
+        "of",
+        "us",
+        "tonight"
+      ],
+      "words": [
+        "word-there",
+        "word-are",
+        "word-two",
+        "word-of",
+        "word-us",
+        "word-tonight"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Can we sit near the window?",
+      "translation": "Bọn mình ngồi gần cửa sổ được không?",
+      "tokens": [
+        "Can",
+        "we",
+        "sit",
+        "near",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-can",
+        "word-we",
+        "word-sit",
+        "word-near",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Alex",
+      "text": "Yes, this table is next to it.",
+      "translation": "Được ạ, bàn này ngay cạnh cửa sổ.",
+      "tokens": [
+        "Yes",
+        "this",
+        "table",
+        "is",
+        "next",
+        "to",
+        "it"
+      ],
+      "words": [
+        "word-yes",
+        "word-this",
+        "word-table",
+        "word-is",
+        "word-next",
+        "word-to",
+        "word-it"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "It's very nice and quiet here.",
+      "translation": "Chỗ này dễ chịu và yên tĩnh ghê.",
+      "tokens": [
+        "It's",
+        "very",
+        "nice",
+        "and",
+        "quiet",
+        "here"
+      ],
+      "words": [
+        "word-it's",
+        "word-very",
+        "word-nice",
+        "word-and",
+        "word-quiet",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Alex",
+      "text": "I'm going to bring you two menus.",
+      "translation": "Mình sẽ mang hai quyển thực đơn ra.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "bring",
+        "you",
+        "two",
+        "menus"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going",
+        "word-to-2",
+        "word-bring",
+        "word-you-2",
+        "word-two",
+        "word-menus"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Great. Can we have some water, too?",
+      "translation": "Tuyệt. Cho bọn mình xin thêm nước nhé?",
+      "tokens": [
+        "Great",
+        "Can",
+        "we",
+        "have",
+        "some",
+        "water",
+        "too"
+      ],
+      "words": [
+        "word-great",
+        "word-can",
+        "word-we",
+        "word-have",
+        "word-some",
+        "word-water",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "I'm really hungry after work today.",
+      "translation": "Hôm nay đi làm về mình đói quá.",
+      "tokens": [
+        "I'm",
+        "really",
+        "hungry",
+        "after",
+        "work",
+        "today"
+      ],
+      "words": [
+        "word-i'm",
+        "word-really",
+        "word-hungry",
+        "word-after",
+        "word-work",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Alex",
+      "text": "The soup is very popular here.",
+      "translation": "Món súp ở đây được gọi nhiều lắm ạ.",
+      "tokens": [
+        "The",
+        "soup",
+        "is",
+        "very",
+        "popular",
+        "here"
+      ],
+      "words": [
+        "word-the",
+        "word-soup",
+        "word-is",
+        "word-very",
+        "word-popular",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "That sounds good. We want to try it.",
+      "translation": "Nghe ngon đó. Bọn mình muốn ăn thử.",
+      "tokens": [
+        "That",
+        "sounds",
+        "good",
+        "We",
+        "want",
+        "to",
+        "try",
+        "it"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-good-2",
+        "word-we",
+        "word-want",
+        "word-to-2",
+        "word-try",
+        "word-it"
+      ],
+      "phrases": []
+    }
+  }
+}

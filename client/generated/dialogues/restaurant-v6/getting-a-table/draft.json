@@ -1,0 +1,1184 @@
+{
+	"metadata": {
+		"courseId": "restaurant-v6",
+		"dialogueId": "getting-a-table",
+		"title": "Xin bàn tại nhà hàng",
+		"level": "a1",
+		"situation": "Buổi tối, Ben và Emma đến nhà hàng mà chưa đặt bàn. Alex tìm cho hai người một bàn cạnh cửa sổ.",
+		"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+		"thumbnail": "/dialogue/restaurant/thumbnails/getting-a-table.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Nhà hàng",
+				"en": "Restaurant"
+			},
+			"courseDescription": {
+				"vi": "Học cách xin bàn, xem thực đơn, gọi món và trò chuyện trong bữa ăn ở nhà hàng.",
+				"en": "Learn to get a table, read the menu, order food and chat during a meal."
+			},
+			"title": {
+				"vi": "Xin bàn tại nhà hàng",
+				"en": "Getting a Table"
+			},
+			"description": {
+				"vi": "Buổi tối, Ben và Emma đến nhà hàng mà chưa đặt bàn. Alex tìm cho hai người một bàn cạnh cửa sổ.",
+				"en": "Ben and Emma arrive at a restaurant without a booking. Alex finds them a table next to the window."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Alex",
+			"text": "Good evening. Do you have a booking?",
+			"translation": "Chào buổi tối. Quý khách có đặt bàn chưa?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "No, we don't have a booking.",
+			"translation": "Chưa, bọn mình chưa đặt bàn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Alex",
+			"text": "That's fine. How many people are there?",
+			"translation": "Không sao. Mình đi mấy người ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "There are two of us tonight.",
+			"translation": "Tối nay bọn mình đi hai người.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Can we sit near the window?",
+			"translation": "Bọn mình ngồi gần cửa sổ được không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Alex",
+			"text": "Yes, this table is next to it.",
+			"translation": "Được ạ, bàn này ngay cạnh cửa sổ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "It's very nice and quiet here.",
+			"translation": "Chỗ này dễ chịu và yên tĩnh ghê.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Alex",
+			"text": "I'm going to bring you two menus.",
+			"translation": "Mình sẽ mang hai quyển thực đơn ra.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Great. Can we have some water, too?",
+			"translation": "Tuyệt. Cho bọn mình xin thêm nước nhé?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-03.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "I'm really hungry after work today.",
+			"translation": "Hôm nay đi làm về mình đói quá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-03.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Alex",
+			"text": "The soup is very popular here.",
+			"translation": "Món súp ở đây được gọi nhiều lắm ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-05.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Ben",
+			"text": "That sounds good. We want to try it.",
+			"translation": "Nghe ngon đó. Bọn mình muốn ăn thử.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-04.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "booking",
+			"pronunciation": "/ˈbʊkɪŋ/",
+			"meaning": "việc đặt bàn",
+			"example": "Good evening. Do you have a booking?",
+			"exampleVietnamese": "Chào buổi tối. Quý khách có đặt bàn chưa?"
+		},
+		{
+			"word": "people",
+			"pronunciation": "/ˈpiːpəl/",
+			"meaning": "người",
+			"example": "That's fine. How many people are there?",
+			"exampleVietnamese": "Không sao. Mình đi mấy người ạ?"
+		},
+		{
+			"word": "window",
+			"pronunciation": "/ˈwɪndoʊ/",
+			"meaning": "cửa sổ",
+			"example": "Can we sit near the window?",
+			"exampleVietnamese": "Bọn mình ngồi gần cửa sổ được không?"
+		},
+		{
+			"word": "next to",
+			"pronunciation": "/nekst tuː/",
+			"meaning": "bên cạnh",
+			"example": "Yes, this table is next to it.",
+			"exampleVietnamese": "Được ạ, bàn này ngay cạnh cửa sổ."
+		},
+		{
+			"word": "quiet",
+			"pronunciation": "/ˈkwaɪət/",
+			"meaning": "yên tĩnh",
+			"example": "It's very nice and quiet here.",
+			"exampleVietnamese": "Chỗ này dễ chịu và yên tĩnh ghê."
+		},
+		{
+			"word": "hungry",
+			"pronunciation": "/ˈhʌŋɡri/",
+			"meaning": "đói",
+			"example": "I'm really hungry after work today.",
+			"exampleVietnamese": "Hôm nay đi làm về mình đói quá."
+		},
+		{
+			"word": "popular",
+			"pronunciation": "/ˈpɑːpjələr/",
+			"meaning": "được nhiều người thích",
+			"example": "The soup is very popular here.",
+			"exampleVietnamese": "Món súp ở đây được gọi nhiều lắm ạ."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“evening” = buổi tối.",
+						"“booking” = việc đặt bàn trước."
+					],
+					"en": [
+						"“evening” is the end of the day.",
+						"“booking” means a table you asked for."
+					]
+				}
+			},
+			"parts": [
+				"Good ",
+				". Do you have a ",
+				"?"
+			],
+			"answers": [
+				"evening",
+				"booking"
+			],
+			"blankFeedback": [
+				"“evening” = buổi tối.",
+				"“booking” = việc đặt bàn trước."
+			],
+			"speaker": "Alex",
+			"transcript": "Good evening. Do you have a booking?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`No,` đứng đầu, rồi `we don't have` và `a booking`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`No,` đứng đầu, rồi `we don't have` và `a booking`.",
+					"en": "`No,` comes first, then `we don't have` and `a booking`."
+				}
+			},
+			"words": [
+				"don't",
+				"No,",
+				"a",
+				"we",
+				"booking.",
+				"have"
+			],
+			"answer": "No, we don't have a booking.",
+			"speaker": "Ben",
+			"transcript": "No, we don't have a booking.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`That's fine` = không sao.",
+						"“people” = người."
+					],
+					"en": [
+						"“fine” means it is okay.",
+						"“people” means more than one person."
+					]
+				}
+			},
+			"parts": [
+				"That's ",
+				". How many ",
+				" are there?"
+			],
+			"answers": [
+				"fine",
+				"people"
+			],
+			"blankFeedback": [
+				"`That's fine` = không sao.",
+				"“people” = người."
+			],
+			"speaker": "Alex",
+			"transcript": "That's fine. How many people are there?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex hỏi câu này để làm gì?",
+			"options": [
+				"Để hỏi tên khách",
+				"Để biết có mấy khách",
+				"Để hỏi món muốn ăn",
+				"Để báo hết bàn"
+			],
+			"answer": "Để biết có mấy khách",
+			"optionFeedback": [
+				"Alex không hỏi tên.",
+				"Đúng. `How many people` hỏi số người.",
+				"Chưa đến lúc gọi món.",
+				"Alex nói không sao."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex hỏi câu này để làm gì?",
+					"en": "Why does Alex ask this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi tên khách",
+						"en": "To ask their names"
+					},
+					{
+						"vi": "Để biết có mấy khách",
+						"en": "To know how many guests there are"
+					},
+					{
+						"vi": "Để hỏi món muốn ăn",
+						"en": "To ask what they want to eat"
+					},
+					{
+						"vi": "Để báo hết bàn",
+						"en": "To say there are no tables"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Alex không hỏi tên.",
+						"en": "Alex does not ask for names."
+					},
+					{
+						"vi": "Đúng. `How many people` hỏi số người.",
+						"en": "Correct. It asks for the number of people."
+					},
+					{
+						"vi": "Chưa đến lúc gọi món.",
+						"en": "It is not time to order yet."
+					},
+					{
+						"vi": "Alex nói không sao.",
+						"en": "Alex says it is fine."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "That's fine. How many people are there?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“two” = hai.",
+						"“tonight” = tối nay."
+					],
+					"en": [
+						"“two” is a number.",
+						"“tonight” is this evening."
+					]
+				}
+			},
+			"parts": [
+				"There are ",
+				" of us ",
+				"."
+			],
+			"answers": [
+				"two",
+				"tonight"
+			],
+			"blankFeedback": [
+				"“two” = hai.",
+				"“tonight” = tối nay."
+			],
+			"speaker": "Ben",
+			"transcript": "There are two of us tonight.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sit” = ngồi.",
+						"“window” = cửa sổ."
+					],
+					"en": [
+						"“sit” means take a seat.",
+						"“window” lets you look outside."
+					]
+				}
+			},
+			"parts": [
+				"Can we ",
+				" near the ",
+				"?"
+			],
+			"answers": [
+				"sit",
+				"window"
+			],
+			"blankFeedback": [
+				"“sit” = ngồi.",
+				"“window” = cửa sổ."
+			],
+			"speaker": "Emma",
+			"transcript": "Can we sit near the window?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ we sit near the window?`",
+			"options": [
+				"`Are`",
+				"`Is`",
+				"`Can`",
+				"`Am`"
+			],
+			"answer": "`Can`",
+			"optionFeedback": [
+				"`Are we sit` là sai.",
+				"`Is` không đi với `we`.",
+				"Đúng. `Can we…?` dùng để xin phép.",
+				"`Am` chỉ đi với `I`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ we sit near the window?`",
+					"en": "Choose the correct word: `___ we sit near the window?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Can`",
+						"en": "`Can`"
+					},
+					{
+						"vi": "`Am`",
+						"en": "`Am`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are we sit` là sai.",
+						"en": "`Are we sit` is wrong."
+					},
+					{
+						"vi": "`Is` không đi với `we`.",
+						"en": "`Is` does not go with `we`."
+					},
+					{
+						"vi": "Đúng. `Can we…?` dùng để xin phép.",
+						"en": "Correct. `Can we…?` asks if it is possible."
+					},
+					{
+						"vi": "`Am` chỉ đi với `I`.",
+						"en": "`Am` only goes with `I`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Can we sit near the window?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-01.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Yes,` đứng đầu, rồi `this table is` và vị trí `next to it`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Yes,` đứng đầu, rồi `this table is` và vị trí `next to it`.",
+					"en": "`Yes,` comes first, then `this table is` and the place `next to it`."
+				}
+			},
+			"words": [
+				"table",
+				"next",
+				"Yes,",
+				"to",
+				"this",
+				"it.",
+				"is"
+			],
+			"answer": "Yes, this table is next to it.",
+			"speaker": "Alex",
+			"transcript": "Yes, this table is next to it.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Bàn của hai bạn ở đâu?",
+			"options": [
+				"Cạnh cửa sổ",
+				"Cạnh cửa ra vào",
+				"Cạnh nhà bếp",
+				"Ở ngoài sân"
+			],
+			"answer": "Cạnh cửa sổ",
+			"optionFeedback": [
+				"Đúng. `next to it` là cạnh cửa sổ.",
+				"Emma hỏi về cửa sổ.",
+				"Không ai nhắc nhà bếp.",
+				"Bàn ở trong quán."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Bàn của hai bạn ở đâu?",
+					"en": "Where is their table?"
+				},
+				"options": [
+					{
+						"vi": "Cạnh cửa sổ",
+						"en": "Next to the window"
+					},
+					{
+						"vi": "Cạnh cửa ra vào",
+						"en": "Next to the door"
+					},
+					{
+						"vi": "Cạnh nhà bếp",
+						"en": "Next to the kitchen"
+					},
+					{
+						"vi": "Ở ngoài sân",
+						"en": "Outside"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `next to it` là cạnh cửa sổ.",
+						"en": "Correct. It is next to the window."
+					},
+					{
+						"vi": "Emma hỏi về cửa sổ.",
+						"en": "Emma asks about the window."
+					},
+					{
+						"vi": "Không ai nhắc nhà bếp.",
+						"en": "Nobody mentions the kitchen."
+					},
+					{
+						"vi": "Bàn ở trong quán.",
+						"en": "The table is inside."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Yes, this table is next to it.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“nice” = dễ chịu.",
+						"“quiet” = yên tĩnh."
+					],
+					"en": [
+						"“nice” means pleasant.",
+						"“quiet” means not noisy."
+					]
+				}
+			},
+			"parts": [
+				"It's very ",
+				" and ",
+				" here."
+			],
+			"answers": [
+				"nice",
+				"quiet"
+			],
+			"blankFeedback": [
+				"“nice” = dễ chịu.",
+				"“quiet” = yên tĩnh."
+			],
+			"speaker": "Emma",
+			"transcript": "It's very nice and quiet here.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-02.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`I'm going to` đứng trước, rồi đến `bring you two menus`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`I'm going to` đứng trước, rồi đến `bring you two menus`.",
+					"en": "`I'm going to` comes first, then `bring you two menus`."
+				}
+			},
+			"words": [
+				"bring",
+				"I'm",
+				"two",
+				"to",
+				"menus.",
+				"going",
+				"you"
+			],
+			"answer": "I'm going to bring you two menus.",
+			"speaker": "Alex",
+			"transcript": "I'm going to bring you two menus.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex sẽ mang gì ra?",
+			"options": [
+				"Hai bát súp",
+				"Hai cái ghế",
+				"Hóa đơn",
+				"Hai quyển thực đơn"
+			],
+			"answer": "Hai quyển thực đơn",
+			"optionFeedback": [
+				"Hai bạn chưa gọi súp.",
+				"Không ai cần thêm ghế.",
+				"Hai bạn mới đến.",
+				"Đúng. `bring you two menus`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex sẽ mang gì ra?",
+					"en": "What is Alex going to bring?"
+				},
+				"options": [
+					{
+						"vi": "Hai bát súp",
+						"en": "Two bowls of soup"
+					},
+					{
+						"vi": "Hai cái ghế",
+						"en": "Two chairs"
+					},
+					{
+						"vi": "Hóa đơn",
+						"en": "The bill"
+					},
+					{
+						"vi": "Hai quyển thực đơn",
+						"en": "Two menus"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Hai bạn chưa gọi súp.",
+						"en": "They have not ordered soup."
+					},
+					{
+						"vi": "Không ai cần thêm ghế.",
+						"en": "Nobody needs chairs."
+					},
+					{
+						"vi": "Hai bạn mới đến.",
+						"en": "They have just arrived."
+					},
+					{
+						"vi": "Đúng. `bring you two menus`.",
+						"en": "Correct. Two menus."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "I'm going to bring you two menus.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Can we have` = cho bọn mình xin.",
+						"“water” = nước."
+					],
+					"en": [
+						"“have” is used to ask for things.",
+						"“water” is something to drink."
+					]
+				}
+			},
+			"parts": [
+				"Great. Can we ",
+				" some ",
+				", too?"
+			],
+			"answers": [
+				"have",
+				"water"
+			],
+			"blankFeedback": [
+				"`Can we have` = cho bọn mình xin.",
+				"“water” = nước."
+			],
+			"speaker": "Ben",
+			"transcript": "Great. Can we have some water, too?",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“hungry” = đói.",
+						"“today” = hôm nay."
+					],
+					"en": [
+						"“hungry” means you want food.",
+						"“today” means this day."
+					]
+				}
+			},
+			"parts": [
+				"I'm really ",
+				" after work ",
+				"."
+			],
+			"answers": [
+				"hungry",
+				"today"
+			],
+			"blankFeedback": [
+				"“hungry” = đói.",
+				"“today” = hôm nay."
+			],
+			"speaker": "Emma",
+			"transcript": "I'm really hungry after work today.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/emma-03.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`The soup` đứng đầu, rồi `is very popular`, và `here` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`The soup` đứng đầu, rồi `is very popular`, và `here` đứng cuối.",
+					"en": "`The soup` comes first, then `is very popular`, and `here` is last."
+				}
+			},
+			"words": [
+				"is",
+				"popular",
+				"The",
+				"here.",
+				"soup",
+				"very"
+			],
+			"answer": "The soup is very popular here.",
+			"speaker": "Alex",
+			"transcript": "The soup is very popular here.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/alex-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "try",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex nói `The soup is very popular here.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"There are two of us.",
+				"No, we don't have a booking.",
+				"That sounds good. We want to try it.",
+				"It's very quiet here."
+			],
+			"answer": "That sounds good. We want to try it.",
+			"optionFeedback": [
+				"Câu này trả lời số người.",
+				"Câu này nói về đặt bàn.",
+				"Đúng. Ben thấy hay và muốn ăn thử.",
+				"Câu này nói về chỗ ngồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex nói `The soup is very popular here.` Câu đáp nào tự nhiên nhất?",
+					"en": "Alex says `The soup is very popular here.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "There are two of us.",
+						"en": "There are two of us."
+					},
+					{
+						"vi": "No, we don't have a booking.",
+						"en": "No, we don't have a booking."
+					},
+					{
+						"vi": "That sounds good. We want to try it.",
+						"en": "That sounds good. We want to try it."
+					},
+					{
+						"vi": "It's very quiet here.",
+						"en": "It's very quiet here."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này trả lời số người.",
+						"en": "This answers how many."
+					},
+					{
+						"vi": "Câu này nói về đặt bàn.",
+						"en": "This is about booking."
+					},
+					{
+						"vi": "Đúng. Ben thấy hay và muốn ăn thử.",
+						"en": "Correct. Ben wants to try it."
+					},
+					{
+						"vi": "Câu này nói về chỗ ngồi.",
+						"en": "This is about the place."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "That sounds good. We want to try it.",
+			"scene": "/dialogue/restaurant/getting-a-table/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/getting-a-table/audio/ben-04.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Alex",
+					"parts": [
+						"Good evening. Do you have a ",
+						{
+							"id": "1",
+							"blank": "booking"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"No, we don't have a booking."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Alex",
+					"parts": [
+						"That's fine. How many people are there?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"There are ",
+						{
+							"id": "2",
+							"blank": "two"
+						},
+						" of us tonight."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Can we sit near the ",
+						{
+							"id": "3",
+							"blank": "window"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Alex",
+					"parts": [
+						"Yes, this table is next to it."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"It's very nice and ",
+						{
+							"id": "4",
+							"blank": "quiet"
+						},
+						" here."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Alex",
+					"parts": [
+						"I'm going to bring you two ",
+						{
+							"id": "5",
+							"blank": "menus"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Great. Can we have some water, too?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"I'm really ",
+						{
+							"id": "6",
+							"blank": "hungry"
+						},
+						" after work today."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Alex",
+					"parts": [
+						"The soup is very popular here."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Ben",
+					"parts": [
+						"That sounds good. We want to try it."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Xin phép với Can we",
+			"explanation": "Dùng `Can we…?` để hỏi xin làm gì ở quán. Sau __Can we__ là động từ gốc, ví dụ __Can we sit__.",
+			"example": "Can we sit near the window?",
+			"category": "grammar",
+			"extraExample": "Can we order now?",
+			"localized": {
+				"title": {
+					"vi": "Xin phép với Can we",
+					"en": "Asking with Can we"
+				},
+				"explanation": {
+					"vi": "Dùng `Can we…?` để hỏi xin làm gì ở quán. Sau __Can we__ là động từ gốc, ví dụ __Can we sit__.",
+					"en": "Use `Can we…?` to ask to do something. A base verb follows, as in __Can we sit__."
+				},
+				"extraExample": {
+					"vi": "Bọn mình gọi món được không?",
+					"en": "Can we order now?"
+				}
+			}
+		},
+		{
+			"title": "Việc sắp làm với going to",
+			"explanation": "Dùng `going to + động từ` cho việc sắp làm. Với __I__ ta nói `I'm going to bring`.",
+			"example": "I'm going to bring you two menus.",
+			"category": "grammar",
+			"extraExample": "I'm going to order soup.",
+			"localized": {
+				"title": {
+					"vi": "Việc sắp làm với going to",
+					"en": "Next actions with going to"
+				},
+				"explanation": {
+					"vi": "Dùng `going to + động từ` cho việc sắp làm. Với __I__ ta nói `I'm going to bring`.",
+					"en": "Use `going to + verb` for what you will do next. With __I__ we say `I'm going to bring`."
+				},
+				"extraExample": {
+					"vi": "Mình sẽ gọi súp.",
+					"en": "I'm going to order soup."
+				}
+			}
+		}
+	]
+}

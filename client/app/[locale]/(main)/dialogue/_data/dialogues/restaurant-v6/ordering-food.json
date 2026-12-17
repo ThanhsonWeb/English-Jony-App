@@ -1,0 +1,1182 @@
+{
+	"metadata": {
+		"courseId": "restaurant-v6",
+		"dialogueId": "ordering-food",
+		"title": "Gọi món",
+		"level": "a1",
+		"situation": "Alex đến nhận món. Emma gọi salad, để riêng nước sốt, còn Ben gọi mì Ý nấm.",
+		"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+		"thumbnail": "/dialogue/restaurant/thumbnails/ordering-food.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Nhà hàng",
+				"en": "Restaurant"
+			},
+			"courseDescription": {
+				"vi": "Học cách xin bàn, xem thực đơn, gọi món và trò chuyện trong bữa ăn ở nhà hàng.",
+				"en": "Learn to get a table, read the menu, order food and chat during a meal."
+			},
+			"title": {
+				"vi": "Gọi món",
+				"en": "Ordering Food"
+			},
+			"description": {
+				"vi": "Alex đến nhận món. Emma gọi salad, để riêng nước sốt, còn Ben gọi mì Ý nấm.",
+				"en": "Alex takes their order. Emma asks for a salad with sauce on the side and Ben orders mushroom pasta."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Alex",
+			"text": "Hi again. Are you ready to order?",
+			"translation": "Chào lần nữa. Quý khách gọi món được chưa ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "Yes, we're ready to order.",
+			"translation": "Rồi, bọn mình chọn xong rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Emma",
+			"text": "Can I have the chicken salad, please?",
+			"translation": "Cho mình món salad gà nhé?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Alex",
+			"text": "Do you want any sauce with it?",
+			"translation": "Mình có dùng kèm nước sốt không ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Yes, but I want it on the side.",
+			"translation": "Có, nhưng cho mình để riêng nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "I want the mushroom pasta, please.",
+			"translation": "Mình lấy món mì Ý nấm.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Alex",
+			"text": "What do you want to drink?",
+			"translation": "Còn đồ uống quý khách dùng gì ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "Two glasses of water for us, please.",
+			"translation": "Cho bọn mình hai ly nước.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Alex",
+			"text": "Sure. Is there anything else for you?",
+			"translation": "Vâng. Quý khách cần gì nữa không ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ben",
+			"text": "No, thanks. That's everything for now.",
+			"translation": "Không, cảm ơn. Vậy đủ rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Alex",
+			"text": "Your food is coming very soon.",
+			"translation": "Món của quý khách sắp ra rồi ạ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-05.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thank you. We're not in a hurry.",
+			"translation": "Cảm ơn. Bọn mình không vội đâu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-04.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "ready",
+			"pronunciation": "/ˈredi/",
+			"meaning": "sẵn sàng",
+			"example": "Hi again. Are you ready to order?",
+			"exampleVietnamese": "Chào lần nữa. Quý khách gọi món được chưa ạ?"
+		},
+		{
+			"word": "order",
+			"pronunciation": "/ˈɔːrdər/",
+			"meaning": "gọi món",
+			"example": "Hi again. Are you ready to order?",
+			"exampleVietnamese": "Chào lần nữa. Quý khách gọi món được chưa ạ?"
+		},
+		{
+			"word": "sauce",
+			"pronunciation": "/sɔːs/",
+			"meaning": "nước sốt",
+			"example": "Do you want any sauce with it?",
+			"exampleVietnamese": "Mình có dùng kèm nước sốt không ạ?"
+		},
+		{
+			"word": "on the side",
+			"pronunciation": "/ɑːn ðə saɪd/",
+			"meaning": "để riêng",
+			"example": "Yes, but I want it on the side.",
+			"exampleVietnamese": "Có, nhưng cho mình để riêng nhé."
+		},
+		{
+			"word": "drink",
+			"pronunciation": "/drɪŋk/",
+			"meaning": "uống",
+			"example": "What do you want to drink?",
+			"exampleVietnamese": "Còn đồ uống quý khách dùng gì ạ?"
+		},
+		{
+			"word": "glasses",
+			"pronunciation": "/ˈɡlæsɪz/",
+			"meaning": "ly, cốc",
+			"example": "Two glasses of water for us, please.",
+			"exampleVietnamese": "Cho bọn mình hai ly nước."
+		},
+		{
+			"word": "in a hurry",
+			"pronunciation": "/ɪn ə ˈhɜːri/",
+			"meaning": "đang vội",
+			"example": "Thank you. We're not in a hurry.",
+			"exampleVietnamese": "Cảm ơn. Bọn mình không vội đâu."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“again” = lần nữa.",
+						"“ready” = sẵn sàng."
+					],
+					"en": [
+						"“again” means one more time.",
+						"“ready” means prepared."
+					]
+				}
+			},
+			"parts": [
+				"Hi ",
+				". Are you ",
+				" to order?"
+			],
+			"answers": [
+				"again",
+				"ready"
+			],
+			"blankFeedback": [
+				"“again” = lần nữa.",
+				"“ready” = sẵn sàng."
+			],
+			"speaker": "Alex",
+			"transcript": "Hi again. Are you ready to order?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Yes,` đứng đầu, rồi `we're ready` và `to order`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Yes,` đứng đầu, rồi `we're ready` và `to order`.",
+					"en": "`Yes,` comes first, then `we're ready` and `to order`."
+				}
+			},
+			"words": [
+				"ready",
+				"Yes,",
+				"order.",
+				"we're",
+				"to"
+			],
+			"answer": "Yes, we're ready to order.",
+			"speaker": "Ben",
+			"transcript": "Yes, we're ready to order.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Can I have` = cho mình.",
+						"“please” = làm ơn."
+					],
+					"en": [
+						"“have” is used to order.",
+						"“please” makes it polite."
+					]
+				}
+			},
+			"parts": [
+				"Can I ",
+				" the chicken salad, ",
+				"?"
+			],
+			"answers": [
+				"have",
+				"please"
+			],
+			"blankFeedback": [
+				"`Can I have` = cho mình.",
+				"“please” = làm ơn."
+			],
+			"speaker": "Emma",
+			"transcript": "Can I have the chicken salad, please?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để hỏi giá salad",
+				"Để gọi món salad gà",
+				"Để trả lại món",
+				"Để xin thực đơn"
+			],
+			"answer": "Để gọi món salad gà",
+			"optionFeedback": [
+				"Emma không hỏi giá ở đây.",
+				"Đúng. `Can I have…?` dùng để gọi món.",
+				"Món chưa ra.",
+				"Emma đã chọn món rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá salad",
+						"en": "To ask the price"
+					},
+					{
+						"vi": "Để gọi món salad gà",
+						"en": "To order the chicken salad"
+					},
+					{
+						"vi": "Để trả lại món",
+						"en": "To send the dish back"
+					},
+					{
+						"vi": "Để xin thực đơn",
+						"en": "To ask for a menu"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không hỏi giá ở đây.",
+						"en": "Emma does not ask the price here."
+					},
+					{
+						"vi": "Đúng. `Can I have…?` dùng để gọi món.",
+						"en": "Correct. `Can I have…?` is for ordering."
+					},
+					{
+						"vi": "Món chưa ra.",
+						"en": "The food has not come yet."
+					},
+					{
+						"vi": "Emma đã chọn món rồi.",
+						"en": "Emma has already chosen."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Can I have the chicken salad, please?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“want” = muốn.",
+						"“with” = kèm với."
+					],
+					"en": [
+						"“want” means would like.",
+						"“with” means together."
+					]
+				}
+			},
+			"parts": [
+				"Do you ",
+				" any sauce ",
+				" it?"
+			],
+			"answers": [
+				"want",
+				"with"
+			],
+			"blankFeedback": [
+				"“want” = muốn.",
+				"“with” = kèm với."
+			],
+			"speaker": "Alex",
+			"transcript": "Do you want any sauce with it?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Do",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you want any sauce with it?`",
+			"options": [
+				"`Are`",
+				"`Is`",
+				"`Do`",
+				"`Does`"
+			],
+			"answer": "`Do`",
+			"optionFeedback": [
+				"`Are you want` là sai.",
+				"`Is` không đi với `you`.",
+				"Đúng. `Do you want…?` là câu mời, hỏi ý khách.",
+				"`Does` dùng cho he, she, it."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you want any sauce with it?`",
+					"en": "Choose the correct word: `___ you want any sauce with it?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Do`",
+						"en": "`Do`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are you want` là sai.",
+						"en": "`Are you want` is wrong."
+					},
+					{
+						"vi": "`Is` không đi với `you`.",
+						"en": "`Is` does not go with `you`."
+					},
+					{
+						"vi": "Đúng. `Do you want…?` là câu mời, hỏi ý khách.",
+						"en": "Correct. `Do you want…?` asks what someone wants."
+					},
+					{
+						"vi": "`Does` dùng cho he, she, it.",
+						"en": "`Does` is for he, she, it."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Do you want any sauce with it?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“but” = nhưng.",
+						"`on the side` = để riêng."
+					],
+					"en": [
+						"“but” adds a different idea.",
+						"`on the side` means not mixed in."
+					]
+				}
+			},
+			"parts": [
+				"Yes, ",
+				" I want it on the ",
+				"."
+			],
+			"answers": [
+				"but",
+				"side"
+			],
+			"blankFeedback": [
+				"“but” = nhưng.",
+				"`on the side` = để riêng."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, but I want it on the side.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`I want` đứng trước, rồi tên món, và `please` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`I want` đứng trước, rồi tên món, và `please` đứng cuối.",
+					"en": "`I want` comes first, then the dish, and `please` is last."
+				}
+			},
+			"words": [
+				"the",
+				"pasta,",
+				"I",
+				"please.",
+				"want",
+				"mushroom"
+			],
+			"answer": "I want the mushroom pasta, please.",
+			"speaker": "Ben",
+			"transcript": "I want the mushroom pasta, please.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben gọi món gì?",
+			"options": [
+				"Mì Ý nấm",
+				"Salad gà",
+				"Súp cà chua",
+				"Bánh mì"
+			],
+			"answer": "Mì Ý nấm",
+			"optionFeedback": [
+				"Đúng. `I want the mushroom pasta`.",
+				"Đó là món của Emma.",
+				"Ben không gọi súp.",
+				"Không ai gọi bánh mì."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben gọi món gì?",
+					"en": "What does Ben order?"
+				},
+				"options": [
+					{
+						"vi": "Mì Ý nấm",
+						"en": "Mushroom pasta"
+					},
+					{
+						"vi": "Salad gà",
+						"en": "Chicken salad"
+					},
+					{
+						"vi": "Súp cà chua",
+						"en": "Tomato soup"
+					},
+					{
+						"vi": "Bánh mì",
+						"en": "Bread"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `I want the mushroom pasta`.",
+						"en": "Correct. Mushroom pasta."
+					},
+					{
+						"vi": "Đó là món của Emma.",
+						"en": "That is Emma's dish."
+					},
+					{
+						"vi": "Ben không gọi súp.",
+						"en": "Ben does not order soup."
+					},
+					{
+						"vi": "Không ai gọi bánh mì.",
+						"en": "Nobody orders bread."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I want the mushroom pasta, please.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-02.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“want” = muốn.",
+						"“drink” = uống."
+					],
+					"en": [
+						"“want” means would like.",
+						"“drink” is for liquids."
+					]
+				}
+			},
+			"parts": [
+				"What do you ",
+				" to ",
+				"?"
+			],
+			"answers": [
+				"want",
+				"drink"
+			],
+			"blankFeedback": [
+				"“want” = muốn.",
+				"“drink” = uống."
+			],
+			"speaker": "Alex",
+			"transcript": "What do you want to drink?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Two glasses of water` đứng trước, rồi `for us` và `please`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Two glasses of water` đứng trước, rồi `for us` và `please`.",
+					"en": "`Two glasses of water` comes first, then `for us` and `please`."
+				}
+			},
+			"words": [
+				"water",
+				"Two",
+				"us,",
+				"of",
+				"please.",
+				"glasses",
+				"for"
+			],
+			"answer": "Two glasses of water for us, please.",
+			"speaker": "Emma",
+			"transcript": "Two glasses of water for us, please.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Hai bạn uống gì?",
+			"options": [
+				"Hai ly nước cam",
+				"Một tách trà",
+				"Hai ly cà phê",
+				"Hai ly nước"
+			],
+			"answer": "Hai ly nước",
+			"optionFeedback": [
+				"Emma gọi nước thường.",
+				"Không ai gọi trà.",
+				"Không ai gọi cà phê.",
+				"Đúng. `Two glasses of water`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hai bạn uống gì?",
+					"en": "What are they drinking?"
+				},
+				"options": [
+					{
+						"vi": "Hai ly nước cam",
+						"en": "Two glasses of orange juice"
+					},
+					{
+						"vi": "Một tách trà",
+						"en": "A cup of tea"
+					},
+					{
+						"vi": "Hai ly cà phê",
+						"en": "Two coffees"
+					},
+					{
+						"vi": "Hai ly nước",
+						"en": "Two glasses of water"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma gọi nước thường.",
+						"en": "Emma asks for water."
+					},
+					{
+						"vi": "Không ai gọi trà.",
+						"en": "Nobody orders tea."
+					},
+					{
+						"vi": "Không ai gọi cà phê.",
+						"en": "Nobody orders coffee."
+					},
+					{
+						"vi": "Đúng. `Two glasses of water`.",
+						"en": "Correct. Two glasses of water."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Two glasses of water for us, please.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-03.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Sure” = vâng, được.",
+						"“else” = thêm, khác."
+					],
+					"en": [
+						"“Sure” means yes.",
+						"“else” means more."
+					]
+				}
+			},
+			"parts": [
+				"",
+				". Is there anything ",
+				" for you?"
+			],
+			"answers": [
+				"Sure",
+				"else"
+			],
+			"blankFeedback": [
+				"“Sure” = vâng, được.",
+				"“else” = thêm, khác."
+			],
+			"speaker": "Alex",
+			"transcript": "Sure. Is there anything else for you?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“thanks” = cảm ơn.",
+						"“everything” = tất cả."
+					],
+					"en": [
+						"“thanks” shows you are grateful.",
+						"“everything” means all things."
+					]
+				}
+			},
+			"parts": [
+				"No, ",
+				". That's ",
+				" for now."
+			],
+			"answers": [
+				"thanks",
+				"everything"
+			],
+			"blankFeedback": [
+				"“thanks” = cảm ơn.",
+				"“everything” = tất cả."
+			],
+			"speaker": "Ben",
+			"transcript": "No, thanks. That's everything for now.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/ben-03.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Your food` đứng đầu, rồi `is coming` và `very soon`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Your food` đứng đầu, rồi `is coming` và `very soon`.",
+					"en": "`Your food` comes first, then `is coming` and `very soon`."
+				}
+			},
+			"words": [
+				"is",
+				"very",
+				"Your",
+				"soon.",
+				"food",
+				"coming"
+			],
+			"answer": "Your food is coming very soon.",
+			"speaker": "Alex",
+			"transcript": "Your food is coming very soon.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/alex-05.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "hurry",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Alex nói `Your food is coming very soon.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"We're ready to order.",
+				"Can I have a salad?",
+				"Thank you. We're not in a hurry.",
+				"Yes, on the side."
+			],
+			"answer": "Thank you. We're not in a hurry.",
+			"optionFeedback": [
+				"Hai bạn gọi món xong rồi.",
+				"Emma đã gọi salad.",
+				"Đúng. Emma cảm ơn và nói không vội.",
+				"Câu này nói về nước sốt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex nói `Your food is coming very soon.` Câu đáp nào tự nhiên nhất?",
+					"en": "Alex says `Your food is coming very soon.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "We're ready to order.",
+						"en": "We're ready to order."
+					},
+					{
+						"vi": "Can I have a salad?",
+						"en": "Can I have a salad?"
+					},
+					{
+						"vi": "Thank you. We're not in a hurry.",
+						"en": "Thank you. We're not in a hurry."
+					},
+					{
+						"vi": "Yes, on the side.",
+						"en": "Yes, on the side."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Hai bạn gọi món xong rồi.",
+						"en": "They have already ordered."
+					},
+					{
+						"vi": "Emma đã gọi salad.",
+						"en": "Emma ordered it already."
+					},
+					{
+						"vi": "Đúng. Emma cảm ơn và nói không vội.",
+						"en": "Correct. Emma says thanks and they can wait."
+					},
+					{
+						"vi": "Câu này nói về nước sốt.",
+						"en": "This is about the sauce."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thank you. We're not in a hurry.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/ordering-food/audio/emma-04.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Alex",
+					"parts": [
+						"Hi again. Are you ready to ",
+						{
+							"id": "1",
+							"blank": "order"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, we're ready to order."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Emma",
+					"parts": [
+						"Can I have the chicken salad, ",
+						{
+							"id": "2",
+							"blank": "please"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Alex",
+					"parts": [
+						"Do you want any sauce with it?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, but I want it on the ",
+						{
+							"id": "3",
+							"blank": "side"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"I want the mushroom pasta, please."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Alex",
+					"parts": [
+						"What do you want to ",
+						{
+							"id": "4",
+							"blank": "drink"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"Two glasses of water for us, please."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Alex",
+					"parts": [
+						"Sure. Is there anything ",
+						{
+							"id": "5",
+							"blank": "else"
+						},
+						" for you?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ben",
+					"parts": [
+						"No, thanks. That's everything for now."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Alex",
+					"parts": [
+						"Your food is coming very ",
+						{
+							"id": "6",
+							"blank": "soon"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you. We're not in a hurry."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Gọi món với Can I have",
+			"explanation": "Dùng `Can I have…, please?` để gọi món một cách lịch sự. Đặt tên món sau __Can I have__.",
+			"example": "Can I have the chicken salad, please?",
+			"category": "grammar",
+			"extraExample": "Can I have a bowl of soup, please?",
+			"localized": {
+				"title": {
+					"vi": "Gọi món với Can I have",
+					"en": "Ordering with Can I have"
+				},
+				"explanation": {
+					"vi": "Dùng `Can I have…, please?` để gọi món một cách lịch sự. Đặt tên món sau __Can I have__.",
+					"en": "Use `Can I have…, please?` to order politely. Put the dish after __Can I have__."
+				},
+				"extraExample": {
+					"vi": "Cho mình một bát súp nhé?",
+					"en": "Can I have a bowl of soup, please?"
+				}
+			}
+		},
+		{
+			"title": "Hỏi ý với Do you want",
+			"explanation": "Dùng `Do you want…?` để hỏi người khác có muốn gì không. Trả lời bằng __Yes__ hoặc __No__.",
+			"example": "Do you want any sauce with it?",
+			"category": "grammar",
+			"extraExample": "Do you want some water?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi ý với Do you want",
+					"en": "Asking with Do you want"
+				},
+				"explanation": {
+					"vi": "Dùng `Do you want…?` để hỏi người khác có muốn gì không. Trả lời bằng __Yes__ hoặc __No__.",
+					"en": "Use `Do you want…?` to ask if someone would like something. Answer with __Yes__ or __No__."
+				},
+				"extraExample": {
+					"vi": "Cậu có muốn uống nước không?",
+					"en": "Do you want some water?"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,984 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-a2-v4",
+  "dialogueId": "getting-a-table",
+  "characters": {
+    "Alex": {
+      "meaning": "Alex",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-evening": {
+      "word": "evening",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-booking": {
+      "word": "booking",
+      "meaning": "",
+      "pos": []
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "",
+      "pos": []
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "",
+      "pos": []
+    },
+    "word-just": {
+      "word": "just",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walked": {
+      "word": "walked",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "",
+      "pos": []
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-may": {
+      "word": "may",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-place": {
+      "word": "place",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hear": {
+      "word": "hear",
+      "meaning": "",
+      "pos": []
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-someone": {
+      "word": "someone",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-friend": {
+      "word": "friend",
+      "meaning": "",
+      "pos": []
+    },
+    "word-said": {
+      "word": "said",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "",
+      "pos": []
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-expensive": {
+      "word": "expensive",
+      "meaning": "",
+      "pos": []
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-quieter": {
+      "word": "quieter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-by": {
+      "word": "by",
+      "meaning": "",
+      "pos": []
+    },
+    "word-door": {
+      "word": "door",
+      "meaning": "",
+      "pos": []
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "",
+      "pos": []
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "",
+      "pos": []
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "",
+      "pos": []
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "",
+      "pos": []
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-follow": {
+      "word": "follow",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-coats": {
+      "word": "coats",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "",
+      "pos": []
+    },
+    "word-mine": {
+      "word": "mine",
+      "meaning": "",
+      "pos": []
+    },
+    "word-feel": {
+      "word": "feel",
+      "meaning": "",
+      "pos": []
+    },
+    "word-bit": {
+      "word": "bit",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cold": {
+      "word": "cold",
+      "meaning": "",
+      "pos": []
+    },
+    "word-close": {
+      "word": "close",
+      "meaning": "",
+      "pos": []
+    },
+    "word-air": {
+      "word": "air",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "",
+      "pos": []
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "",
+      "pos": []
+    },
+    "word-lovely": {
+      "word": "lovely",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-catch": {
+      "word": "catch",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-menus": {
+      "word": "menus",
+      "meaning": "",
+      "pos": []
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "",
+      "pos": []
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "",
+      "pos": []
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-might": {
+      "word": "might",
+      "meaning": "",
+      "pos": []
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "",
+      "pos": []
+    },
+    "word-few": {
+      "word": "few",
+      "meaning": "",
+      "pos": []
+    },
+    "word-decide": {
+      "word": "decide",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Alex",
+      "text": "Good evening. Do you have a booking, or did you just walk in?",
+      "translation": "Chào buổi tối. Quý khách có đặt bàn hay ghé ngang ạ?",
+      "tokens": [
+        "Good",
+        "evening",
+        "Do",
+        "you",
+        "have",
+        "a",
+        "booking",
+        "or",
+        "did",
+        "you",
+        "just",
+        "walk",
+        "in"
+      ],
+      "words": [
+        "word-good",
+        "word-evening",
+        "word-do",
+        "word-you",
+        "word-have",
+        "word-a",
+        "word-booking",
+        "word-or",
+        "word-did",
+        "word-you",
+        "word-just",
+        "word-walk",
+        "word-in"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "We just walked in, so we don't have one.",
+      "translation": "Bọn mình ghé ngang, nên chưa đặt bàn.",
+      "tokens": [
+        "We",
+        "just",
+        "walked",
+        "in",
+        "so",
+        "we",
+        "don't",
+        "have",
+        "one"
+      ],
+      "words": [
+        "word-we",
+        "word-just",
+        "word-walked",
+        "word-in",
+        "word-so",
+        "word-we",
+        "word-don't",
+        "word-have",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Alex",
+      "text": "That's no problem, but you may have to wait ten minutes.",
+      "translation": "Không sao ạ, nhưng có thể phải chờ mười phút.",
+      "tokens": [
+        "That's",
+        "no",
+        "problem",
+        "but",
+        "you",
+        "may",
+        "have",
+        "to",
+        "wait",
+        "ten",
+        "minutes"
+      ],
+      "words": [
+        "word-that's",
+        "word-no",
+        "word-problem",
+        "word-but",
+        "word-you",
+        "word-may",
+        "word-have",
+        "word-to",
+        "word-wait",
+        "word-ten",
+        "word-minutes"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "We can wait, because this place looks really nice.",
+      "translation": "Bọn mình chờ được, vì quán trông đẹp lắm.",
+      "tokens": [
+        "We",
+        "can",
+        "wait",
+        "because",
+        "this",
+        "place",
+        "looks",
+        "really",
+        "nice"
+      ],
+      "words": [
+        "word-we",
+        "word-can",
+        "word-wait",
+        "word-because",
+        "word-this",
+        "word-place",
+        "word-looks",
+        "word-really",
+        "word-nice"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Did you hear about this place from someone at work?",
+      "translation": "Cậu nghe người ở chỗ làm kể về quán này à?",
+      "tokens": [
+        "Did",
+        "you",
+        "hear",
+        "about",
+        "this",
+        "place",
+        "from",
+        "someone",
+        "at",
+        "work"
+      ],
+      "words": [
+        "word-did",
+        "word-you",
+        "word-hear",
+        "word-about",
+        "word-this",
+        "word-place",
+        "word-from",
+        "word-someone",
+        "word-at",
+        "word-work"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Yes, my friend said the food was great and not expensive.",
+      "translation": "Ừ, người quen của mình bảo đồ ăn ngon mà không đắt.",
+      "tokens": [
+        "Yes",
+        "my",
+        "friend",
+        "said",
+        "the",
+        "food",
+        "was",
+        "great",
+        "and",
+        "not",
+        "expensive"
+      ],
+      "words": [
+        "word-yes",
+        "word-my",
+        "word-friend",
+        "word-said",
+        "word-the",
+        "word-food",
+        "word-was",
+        "word-great",
+        "word-and",
+        "word-not",
+        "word-expensive"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Alex",
+      "text": "A table is ready now. It's quieter than the one by the door.",
+      "translation": "Có bàn rồi ạ. Bàn này yên hơn bàn cạnh cửa.",
+      "tokens": [
+        "A",
+        "table",
+        "is",
+        "ready",
+        "now",
+        "It's",
+        "quieter",
+        "than",
+        "the",
+        "one",
+        "by",
+        "the",
+        "door"
+      ],
+      "words": [
+        "word-a",
+        "word-table",
+        "word-is",
+        "word-ready",
+        "word-now",
+        "word-it's",
+        "word-quieter",
+        "word-than",
+        "word-the",
+        "word-one",
+        "word-by",
+        "word-the",
+        "word-door"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Great. Could we sit next to the window if it's free?",
+      "translation": "Tuyệt. Nếu bàn cạnh cửa sổ còn trống, bọn mình ngồi đó được không?",
+      "tokens": [
+        "Great",
+        "Could",
+        "we",
+        "sit",
+        "next",
+        "to",
+        "the",
+        "window",
+        "if",
+        "it's",
+        "free"
+      ],
+      "words": [
+        "word-great",
+        "word-could",
+        "word-we",
+        "word-sit",
+        "word-next",
+        "word-to",
+        "word-the",
+        "word-window",
+        "word-if",
+        "word-it's",
+        "word-free"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Alex",
+      "text": "Sure, follow me. I'll take your coats if you like.",
+      "translation": "Được ạ, mời đi theo mình. Mình cất áo khoác giúp nhé.",
+      "tokens": [
+        "Sure",
+        "follow",
+        "me",
+        "I'll",
+        "take",
+        "your",
+        "coats",
+        "if",
+        "you",
+        "like"
+      ],
+      "words": [
+        "word-sure",
+        "word-follow",
+        "word-me",
+        "word-i'll",
+        "word-take",
+        "word-your",
+        "word-coats",
+        "word-if",
+        "word-you",
+        "word-like"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Thanks, but I should keep mine because I feel a bit cold.",
+      "translation": "Cảm ơn, nhưng mình nên giữ áo vì hơi lạnh.",
+      "tokens": [
+        "Thanks",
+        "but",
+        "I",
+        "should",
+        "keep",
+        "mine",
+        "because",
+        "I",
+        "feel",
+        "a",
+        "bit",
+        "cold"
+      ],
+      "words": [
+        "word-thanks",
+        "word-but",
+        "word-i",
+        "word-should",
+        "word-keep",
+        "word-mine",
+        "word-because",
+        "word-i",
+        "word-feel",
+        "word-a",
+        "word-bit",
+        "word-cold"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Alex",
+      "text": "I can close the window if the air is too cold for you.",
+      "translation": "Nếu gió lạnh quá mình đóng cửa sổ giúp ạ.",
+      "tokens": [
+        "I",
+        "can",
+        "close",
+        "the",
+        "window",
+        "if",
+        "the",
+        "air",
+        "is",
+        "too",
+        "cold",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-close",
+        "word-the",
+        "word-window",
+        "word-if",
+        "word-the",
+        "word-air",
+        "word-is",
+        "word-too",
+        "word-cold",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "That would be lovely. We don't want to catch a cold.",
+      "translation": "Vậy thì tốt quá. Bọn mình không muốn bị cảm.",
+      "tokens": [
+        "That",
+        "would",
+        "be",
+        "lovely",
+        "We",
+        "don't",
+        "want",
+        "to",
+        "catch",
+        "a",
+        "cold"
+      ],
+      "words": [
+        "word-that",
+        "word-would",
+        "word-be",
+        "word-lovely",
+        "word-we",
+        "word-don't",
+        "word-want",
+        "word-to",
+        "word-catch",
+        "word-a",
+        "word-cold"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Alex",
+      "text": "Here are your menus. I'll come back when you're ready.",
+      "translation": "Thực đơn đây ạ. Khi nào chọn xong mình quay lại.",
+      "tokens": [
+        "Here",
+        "are",
+        "your",
+        "menus",
+        "I'll",
+        "come",
+        "back",
+        "when",
+        "you're",
+        "ready"
+      ],
+      "words": [
+        "word-here",
+        "word-are",
+        "word-your",
+        "word-menus",
+        "word-i'll",
+        "word-come",
+        "word-back",
+        "word-when",
+        "word-you're",
+        "word-ready"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Ben",
+      "text": "Thank you. We might need a few minutes to decide.",
+      "translation": "Cảm ơn. Chắc bọn mình cần vài phút để chọn.",
+      "tokens": [
+        "Thank",
+        "you",
+        "We",
+        "might",
+        "need",
+        "a",
+        "few",
+        "minutes",
+        "to",
+        "decide"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-we",
+        "word-might",
+        "word-need",
+        "word-a",
+        "word-few",
+        "word-minutes",
+        "word-to",
+        "word-decide"
+      ],
+      "phrases": []
+    }
+  }
+}

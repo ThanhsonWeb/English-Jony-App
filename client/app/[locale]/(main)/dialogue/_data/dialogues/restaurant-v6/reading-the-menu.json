@@ -1,0 +1,1183 @@
+{
+	"metadata": {
+		"courseId": "restaurant-v6",
+		"dialogueId": "reading-the-menu",
+		"title": "Xem thực đơn",
+		"level": "a1",
+		"situation": "Ben và Emma xem thực đơn, hỏi giá và quyết định gọi hai món ăn chung.",
+		"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+		"thumbnail": "/dialogue/restaurant/thumbnails/reading-the-menu.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Nhà hàng",
+				"en": "Restaurant"
+			},
+			"courseDescription": {
+				"vi": "Học cách xin bàn, xem thực đơn, gọi món và trò chuyện trong bữa ăn ở nhà hàng.",
+				"en": "Learn to get a table, read the menu, order food and chat during a meal."
+			},
+			"title": {
+				"vi": "Xem thực đơn",
+				"en": "Reading the Menu"
+			},
+			"description": {
+				"vi": "Ben và Emma xem thực đơn, hỏi giá và quyết định gọi hai món ăn chung.",
+				"en": "Ben and Emma read the menu, check the price and decide to share two dishes."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Emma",
+			"text": "There are many dishes on this menu.",
+			"translation": "Thực đơn này nhiều món ghê.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "What do you want to eat?",
+			"translation": "Cậu muốn ăn gì?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Emma",
+			"text": "I'm looking at the salads now.",
+			"translation": "Mình đang xem các món salad.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Do you like cheese on your salad?",
+			"translation": "Cậu có thích phô mai trong salad không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Yes, but I don't like raw onions.",
+			"translation": "Có, nhưng mình không thích hành sống.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "The mushroom pasta looks really good too.",
+			"translation": "Món mì Ý nấm trông cũng ngon lắm.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "It's big. Can we share it?",
+			"translation": "Món đó to. Mình ăn chung được không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Ben",
+			"text": "Sure. We can share both dishes.",
+			"translation": "Được. Mình ăn chung cả hai món luôn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Emma",
+			"text": "How much does the chicken salad cost?",
+			"translation": "Salad gà giá bao nhiêu vậy?",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ben",
+			"text": "It's six dollars. That's not expensive.",
+			"translation": "Sáu đô. Không đắt đâu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Emma",
+			"text": "Great. Let's call the waiter now.",
+			"translation": "Tuyệt. Mình gọi phục vụ đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Ben",
+			"text": "Good idea. I can see Alex over there.",
+			"translation": "Ý hay. Mình thấy Alex đằng kia rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "menu",
+			"pronunciation": "/ˈmenjuː/",
+			"meaning": "thực đơn",
+			"example": "There are many dishes on this menu.",
+			"exampleVietnamese": "Thực đơn này nhiều món ghê."
+		},
+		{
+			"word": "cheese",
+			"pronunciation": "/tʃiːz/",
+			"meaning": "phô mai",
+			"example": "Do you like cheese on your salad?",
+			"exampleVietnamese": "Cậu có thích phô mai trong salad không?"
+		},
+		{
+			"word": "raw",
+			"pronunciation": "/rɔː/",
+			"meaning": "sống, chưa nấu",
+			"example": "Yes, but I don't like raw onions.",
+			"exampleVietnamese": "Có, nhưng mình không thích hành sống."
+		},
+		{
+			"word": "share",
+			"pronunciation": "/ʃer/",
+			"meaning": "ăn chung",
+			"example": "It's big. Can we share it?",
+			"exampleVietnamese": "Món đó to. Mình ăn chung được không?"
+		},
+		{
+			"word": "How much",
+			"pronunciation": "/haʊ mʌtʃ/",
+			"meaning": "bao nhiêu tiền",
+			"example": "How much does the chicken salad cost?",
+			"exampleVietnamese": "Salad gà giá bao nhiêu vậy?"
+		},
+		{
+			"word": "expensive",
+			"pronunciation": "/ɪkˈspensɪv/",
+			"meaning": "đắt",
+			"example": "It's six dollars. That's not expensive.",
+			"exampleVietnamese": "Sáu đô. Không đắt đâu."
+		},
+		{
+			"word": "waiter",
+			"pronunciation": "/ˈweɪtər/",
+			"meaning": "nhân viên phục vụ",
+			"example": "Great. Let's call the waiter now.",
+			"exampleVietnamese": "Tuyệt. Mình gọi phục vụ đi."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“many” = nhiều.",
+						"“menu” = thực đơn."
+					],
+					"en": [
+						"“many” means a large number.",
+						"“menu” is the list of food."
+					]
+				}
+			},
+			"parts": [
+				"There are ",
+				" dishes on this ",
+				"."
+			],
+			"answers": [
+				"many",
+				"menu"
+			],
+			"blankFeedback": [
+				"“many” = nhiều.",
+				"“menu” = thực đơn."
+			],
+			"speaker": "Emma",
+			"transcript": "There are many dishes on this menu.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi bắt đầu bằng `What do you`, rồi `want to eat`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi bắt đầu bằng `What do you`, rồi `want to eat`.",
+					"en": "The question starts with `What do you`, then `want to eat`."
+				}
+			},
+			"words": [
+				"you",
+				"What",
+				"to",
+				"do",
+				"eat?",
+				"want"
+			],
+			"answer": "What do you want to eat?",
+			"speaker": "Ben",
+			"transcript": "What do you want to eat?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`looking at` = đang xem.",
+						"“now” = lúc này."
+					],
+					"en": [
+						"`looking at` means reading or watching.",
+						"“now” means at this moment."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" at the salads ",
+				"."
+			],
+			"answers": [
+				"looking",
+				"now"
+			],
+			"blankFeedback": [
+				"`looking at` = đang xem.",
+				"“now” = lúc này."
+			],
+			"speaker": "Emma",
+			"transcript": "I'm looking at the salads now.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói câu này để làm gì?",
+			"options": [
+				"Để gọi phục vụ",
+				"Để chê thực đơn",
+				"Để nói mình đang xem món nào",
+				"Để đòi về"
+			],
+			"answer": "Để nói mình đang xem món nào",
+			"optionFeedback": [
+				"Chưa đến lúc gọi.",
+				"Emma không chê gì.",
+				"Đúng. Emma đang xem phần salad.",
+				"Emma vẫn đang chọn món."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói câu này để làm gì?",
+					"en": "Why does Emma say this?"
+				},
+				"options": [
+					{
+						"vi": "Để gọi phục vụ",
+						"en": "To call the waiter"
+					},
+					{
+						"vi": "Để chê thực đơn",
+						"en": "To complain about the menu"
+					},
+					{
+						"vi": "Để nói mình đang xem món nào",
+						"en": "To say what she is looking at"
+					},
+					{
+						"vi": "Để đòi về",
+						"en": "To ask to leave"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Chưa đến lúc gọi.",
+						"en": "It is not time yet."
+					},
+					{
+						"vi": "Emma không chê gì.",
+						"en": "Emma does not complain."
+					},
+					{
+						"vi": "Đúng. Emma đang xem phần salad.",
+						"en": "Correct. Emma is looking at the salads."
+					},
+					{
+						"vi": "Emma vẫn đang chọn món.",
+						"en": "Emma is still choosing."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "I'm looking at the salads now.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“like” = thích.",
+						"“your” = của cậu."
+					],
+					"en": [
+						"“like” means enjoy.",
+						"“your” shows it belongs to you."
+					]
+				}
+			},
+			"parts": [
+				"Do you ",
+				" cheese on ",
+				" salad?"
+			],
+			"answers": [
+				"like",
+				"your"
+			],
+			"blankFeedback": [
+				"“like” = thích.",
+				"“your” = của cậu."
+			],
+			"speaker": "Ben",
+			"transcript": "Do you like cheese on your salad?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Do",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ you like cheese on your salad?`",
+			"options": [
+				"`Are`",
+				"`Do`",
+				"`Is`",
+				"`Does`"
+			],
+			"answer": "`Do`",
+			"optionFeedback": [
+				"`Are you like` là sai.",
+				"Đúng. Hỏi với `you` và động từ thường thì dùng `Do`.",
+				"`Is` không đi với `you`.",
+				"`Does` dùng cho he, she, it."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ you like cheese on your salad?`",
+					"en": "Choose the correct word: `___ you like cheese on your salad?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Do`",
+						"en": "`Do`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are you like` là sai.",
+						"en": "`Are you like` is wrong."
+					},
+					{
+						"vi": "Đúng. Hỏi với `you` và động từ thường thì dùng `Do`.",
+						"en": "Correct. Use `Do` with `you` and an action verb."
+					},
+					{
+						"vi": "`Is` không đi với `you`.",
+						"en": "`Is` does not go with `you`."
+					},
+					{
+						"vi": "`Does` dùng cho he, she, it.",
+						"en": "`Does` is for he, she, it."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Do you like cheese on your salad?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“but” = nhưng.",
+						"“raw” = sống, chưa nấu."
+					],
+					"en": [
+						"“but” adds a different idea.",
+						"“raw” means not cooked."
+					]
+				}
+			},
+			"parts": [
+				"Yes, ",
+				" I don't like ",
+				" onions."
+			],
+			"answers": [
+				"but",
+				"raw"
+			],
+			"blankFeedback": [
+				"“but” = nhưng.",
+				"“raw” = sống, chưa nấu."
+			],
+			"speaker": "Emma",
+			"transcript": "Yes, but I don't like raw onions.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`The mushroom pasta` đứng đầu, rồi `looks really good` và `too`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`The mushroom pasta` đứng đầu, rồi `looks really good` và `too`.",
+					"en": "`The mushroom pasta` comes first, then `looks really good` and `too`."
+				}
+			},
+			"words": [
+				"looks",
+				"The",
+				"good",
+				"pasta",
+				"too.",
+				"mushroom",
+				"really"
+			],
+			"answer": "The mushroom pasta looks really good too.",
+			"speaker": "Ben",
+			"transcript": "The mushroom pasta looks really good too.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben thấy món nào trông ngon?",
+			"options": [
+				"Mì Ý nấm",
+				"Súp cà chua",
+				"Salad gà",
+				"Bít tết"
+			],
+			"answer": "Mì Ý nấm",
+			"optionFeedback": [
+				"Đúng. `The mushroom pasta looks really good`.",
+				"Ben không nhắc súp.",
+				"Đó là món Emma hỏi giá.",
+				"Không ai nhắc bít tết."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben thấy món nào trông ngon?",
+					"en": "Which dish looks good to Ben?"
+				},
+				"options": [
+					{
+						"vi": "Mì Ý nấm",
+						"en": "The mushroom pasta"
+					},
+					{
+						"vi": "Súp cà chua",
+						"en": "Tomato soup"
+					},
+					{
+						"vi": "Salad gà",
+						"en": "Chicken salad"
+					},
+					{
+						"vi": "Bít tết",
+						"en": "Steak"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `The mushroom pasta looks really good`.",
+						"en": "Correct. The mushroom pasta."
+					},
+					{
+						"vi": "Ben không nhắc súp.",
+						"en": "Ben does not mention soup."
+					},
+					{
+						"vi": "Đó là món Emma hỏi giá.",
+						"en": "That is the dish Emma asks about."
+					},
+					{
+						"vi": "Không ai nhắc bít tết.",
+						"en": "Nobody mentions steak."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "The mushroom pasta looks really good too.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“big” = to.",
+						"“share” = ăn chung, chia nhau."
+					],
+					"en": [
+						"“big” means large.",
+						"“share” means eat it together."
+					]
+				}
+			},
+			"parts": [
+				"It's ",
+				". Can we ",
+				" it?"
+			],
+			"answers": [
+				"big",
+				"share"
+			],
+			"blankFeedback": [
+				"“big” = to.",
+				"“share” = ăn chung, chia nhau."
+			],
+			"speaker": "Emma",
+			"transcript": "It's big. Can we share it?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Sure.` đứng đầu, rồi `We can share` và `both dishes`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Sure.` đứng đầu, rồi `We can share` và `both dishes`.",
+					"en": "`Sure.` comes first, then `We can share` and `both dishes`."
+				}
+			},
+			"words": [
+				"can",
+				"Sure.",
+				"both",
+				"We",
+				"dishes.",
+				"share"
+			],
+			"answer": "Sure. We can share both dishes.",
+			"speaker": "Ben",
+			"transcript": "Sure. We can share both dishes.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Hai bạn quyết định ăn thế nào?",
+			"options": [
+				"Mỗi người một món riêng",
+				"Chỉ gọi một món",
+				"Mang về nhà",
+				"Ăn chung cả hai món"
+			],
+			"answer": "Ăn chung cả hai món",
+			"optionFeedback": [
+				"Ben nói `share`.",
+				"Có hai món.",
+				"Không ai nói mang về.",
+				"Đúng. `We can share both dishes`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hai bạn quyết định ăn thế nào?",
+					"en": "How are they going to eat?"
+				},
+				"options": [
+					{
+						"vi": "Mỗi người một món riêng",
+						"en": "Eat separately"
+					},
+					{
+						"vi": "Chỉ gọi một món",
+						"en": "Order only one dish"
+					},
+					{
+						"vi": "Mang về nhà",
+						"en": "Take the food home"
+					},
+					{
+						"vi": "Ăn chung cả hai món",
+						"en": "Share both dishes"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben nói `share`.",
+						"en": "Ben says `share`."
+					},
+					{
+						"vi": "Có hai món.",
+						"en": "There are two dishes."
+					},
+					{
+						"vi": "Không ai nói mang về.",
+						"en": "Nobody says that."
+					},
+					{
+						"vi": "Đúng. `We can share both dishes`.",
+						"en": "Correct. They share both dishes."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Sure. We can share both dishes.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`How much` = bao nhiêu (tiền).",
+						"“cost” = có giá là."
+					],
+					"en": [
+						"`How much` asks about price.",
+						"“cost” means the price is."
+					]
+				}
+			},
+			"parts": [
+				"How ",
+				" does the chicken salad ",
+				"?"
+			],
+			"answers": [
+				"much",
+				"cost"
+			],
+			"blankFeedback": [
+				"`How much` = bao nhiêu (tiền).",
+				"“cost” = có giá là."
+			],
+			"speaker": "Emma",
+			"transcript": "How much does the chicken salad cost?",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“dollars” = đô la.",
+						"“expensive” = đắt."
+					],
+					"en": [
+						"“dollars” are American money.",
+						"“expensive” means it costs a lot."
+					]
+				}
+			},
+			"parts": [
+				"It's six ",
+				". That's not ",
+				"."
+			],
+			"answers": [
+				"dollars",
+				"expensive"
+			],
+			"blankFeedback": [
+				"“dollars” = đô la.",
+				"“expensive” = đắt."
+			],
+			"speaker": "Ben",
+			"transcript": "It's six dollars. That's not expensive.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Great.` đứng đầu, rồi `Let's call the waiter`, và `now` đứng cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Great.` đứng đầu, rồi `Let's call the waiter`, và `now` đứng cuối.",
+					"en": "`Great.` comes first, then `Let's call the waiter`, and `now` is last."
+				}
+			},
+			"words": [
+				"call",
+				"waiter",
+				"Great.",
+				"now.",
+				"Let's",
+				"the"
+			],
+			"answer": "Great. Let's call the waiter now.",
+			"speaker": "Emma",
+			"transcript": "Great. Let's call the waiter now.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/emma-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "see",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Great. Let's call the waiter now.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"It's six dollars.",
+				"Good idea. I can see Alex over there.",
+				"Yes, I like cheese.",
+				"I don't like onions."
+			],
+			"answer": "Good idea. I can see Alex over there.",
+			"optionFeedback": [
+				"Câu này trả lời giá tiền.",
+				"Đúng. Ben đồng ý và chỉ Alex.",
+				"Câu này nói về phô mai.",
+				"Câu này nói về hành."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Great. Let's call the waiter now.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `Great. Let's call the waiter now.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "It's six dollars.",
+						"en": "It's six dollars."
+					},
+					{
+						"vi": "Good idea. I can see Alex over there.",
+						"en": "Good idea. I can see Alex over there."
+					},
+					{
+						"vi": "Yes, I like cheese.",
+						"en": "Yes, I like cheese."
+					},
+					{
+						"vi": "I don't like onions.",
+						"en": "I don't like onions."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này trả lời giá tiền.",
+						"en": "This answers the price."
+					},
+					{
+						"vi": "Đúng. Ben đồng ý và chỉ Alex.",
+						"en": "Correct. Ben agrees and points to Alex."
+					},
+					{
+						"vi": "Câu này nói về phô mai.",
+						"en": "This is about cheese."
+					},
+					{
+						"vi": "Câu này nói về hành.",
+						"en": "This is about onions."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Good idea. I can see Alex over there.",
+			"scene": "/dialogue/restaurant/reading-the-menu/bg.webp",
+			"audioUrl": "/dialogue/restaurant-v6/reading-the-menu/audio/ben-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Emma",
+					"parts": [
+						"There are many dishes on this ",
+						{
+							"id": "1",
+							"blank": "menu"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"What do you want to eat?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Emma",
+					"parts": [
+						"I'm looking at the salads now."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Do you like ",
+						{
+							"id": "2",
+							"blank": "cheese"
+						},
+						" on your salad?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Yes, but I don't like raw onions."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"The mushroom pasta looks really good too."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"It's big. Can we ",
+						{
+							"id": "3",
+							"blank": "share"
+						},
+						" it?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Ben",
+					"parts": [
+						"Sure. We can share both dishes."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Emma",
+					"parts": [
+						"How much does the chicken salad ",
+						{
+							"id": "4",
+							"blank": "cost"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ben",
+					"parts": [
+						"It's six dollars. That's not ",
+						{
+							"id": "5",
+							"blank": "expensive"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Emma",
+					"parts": [
+						"Great. Let's call the ",
+						{
+							"id": "6",
+							"blank": "waiter"
+						},
+						" now."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Ben",
+					"parts": [
+						"Good idea. I can see Alex over there."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi sở thích với Do you like",
+			"explanation": "Muốn hỏi người khác thích gì, đặt `Do` trước __you like__. Trả lời ngắn bằng __Yes__ hoặc __No__.",
+			"example": "Do you like cheese on your salad?",
+			"category": "grammar",
+			"extraExample": "Do you like soup?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi sở thích với Do you like",
+					"en": "Asking with Do you like"
+				},
+				"explanation": {
+					"vi": "Muốn hỏi người khác thích gì, đặt `Do` trước __you like__. Trả lời ngắn bằng __Yes__ hoặc __No__.",
+					"en": "To ask what someone enjoys, put `Do` before __you like__. Answer with __Yes__ or __No__."
+				},
+				"extraExample": {
+					"vi": "Cậu có thích súp không?",
+					"en": "Do you like soup?"
+				}
+			}
+		},
+		{
+			"title": "Rủ rê với Let's",
+			"explanation": "Dùng `Let's + động từ` để rủ cùng làm. __Let's__ là cách nói ngắn của let us.",
+			"example": "Great. Let's call the waiter now.",
+			"category": "grammar",
+			"extraExample": "Let's order.",
+			"localized": {
+				"title": {
+					"vi": "Rủ rê với Let's",
+					"en": "Suggesting with Let's"
+				},
+				"explanation": {
+					"vi": "Dùng `Let's + động từ` để rủ cùng làm. __Let's__ là cách nói ngắn của let us.",
+					"en": "Use `Let's + verb` to suggest doing something together. __Let's__ is short for let us."
+				},
+				"extraExample": {
+					"vi": "Mình gọi món đi.",
+					"en": "Let's order."
+				}
+			}
+		}
+	]
+}

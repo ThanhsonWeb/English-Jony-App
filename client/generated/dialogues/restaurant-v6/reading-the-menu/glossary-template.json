@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-v6",
+  "dialogueId": "reading-the-menu",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dishes": {
+      "word": "dishes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-menu": {
+      "word": "menu",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looking": {
+      "word": "looking",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-salads": {
+      "word": "salads",
+      "meaning": "",
+      "pos": []
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "",
+      "pos": []
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cheese": {
+      "word": "cheese",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-salad": {
+      "word": "salad",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-raw": {
+      "word": "raw",
+      "meaning": "",
+      "pos": []
+    },
+    "word-onions": {
+      "word": "onions",
+      "meaning": "",
+      "pos": []
+    },
+    "word-mushroom": {
+      "word": "mushroom",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pasta": {
+      "word": "pasta",
+      "meaning": "",
+      "pos": []
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "",
+      "pos": []
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-share": {
+      "word": "share",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "",
+      "pos": []
+    },
+    "word-both": {
+      "word": "both",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "",
+      "pos": []
+    },
+    "word-chicken": {
+      "word": "chicken",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cost": {
+      "word": "cost",
+      "meaning": "",
+      "pos": []
+    },
+    "word-six": {
+      "word": "six",
+      "meaning": "",
+      "pos": []
+    },
+    "word-dollars": {
+      "word": "dollars",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "",
+      "pos": []
+    },
+    "word-expensive": {
+      "word": "expensive",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-call": {
+      "word": "call",
+      "meaning": "",
+      "pos": []
+    },
+    "word-waiter": {
+      "word": "waiter",
+      "meaning": "",
+      "pos": []
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-alex": {
+      "word": "alex",
+      "meaning": "",
+      "pos": []
+    },
+    "word-over": {
+      "word": "over",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "There are many dishes on this menu.",
+      "translation": "Thực đơn này nhiều món ghê.",
+      "tokens": [
+        "There",
+        "are",
+        "many",
+        "dishes",
+        "on",
+        "this",
+        "menu"
+      ],
+      "words": [
+        "word-there",
+        "word-are",
+        "word-many",
+        "word-dishes",
+        "word-on",
+        "word-this",
+        "word-menu"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "What do you want to eat?",
+      "translation": "Cậu muốn ăn gì?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "want",
+        "to",
+        "eat"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-want",
+        "word-to",
+        "word-eat"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "I'm looking at the salads now.",
+      "translation": "Mình đang xem các món salad.",
+      "tokens": [
+        "I'm",
+        "looking",
+        "at",
+        "the",
+        "salads",
+        "now"
+      ],
+      "words": [
+        "word-i'm",
+        "word-looking",
+        "word-at",
+        "word-the",
+        "word-salads",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Do you like cheese on your salad?",
+      "translation": "Cậu có thích phô mai trong salad không?",
+      "tokens": [
+        "Do",
+        "you",
+        "like",
+        "cheese",
+        "on",
+        "your",
+        "salad"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-like",
+        "word-cheese",
+        "word-on",
+        "word-your",
+        "word-salad"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, but I don't like raw onions.",
+      "translation": "Có, nhưng mình không thích hành sống.",
+      "tokens": [
+        "Yes",
+        "but",
+        "I",
+        "don't",
+        "like",
+        "raw",
+        "onions"
+      ],
+      "words": [
+        "word-yes",
+        "word-but",
+        "word-i",
+        "word-don't",
+        "word-like",
+        "word-raw",
+        "word-onions"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "The mushroom pasta looks really good too.",
+      "translation": "Món mì Ý nấm trông cũng ngon lắm.",
+      "tokens": [
+        "The",
+        "mushroom",
+        "pasta",
+        "looks",
+        "really",
+        "good",
+        "too"
+      ],
+      "words": [
+        "word-the",
+        "word-mushroom",
+        "word-pasta",
+        "word-looks",
+        "word-really",
+        "word-good",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "It's big. Can we share it?",
+      "translation": "Món đó to. Mình ăn chung được không?",
+      "tokens": [
+        "It's",
+        "big",
+        "Can",
+        "we",
+        "share",
+        "it"
+      ],
+      "words": [
+        "word-it's",
+        "word-big",
+        "word-can",
+        "word-we",
+        "word-share",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Sure. We can share both dishes.",
+      "translation": "Được. Mình ăn chung cả hai món luôn.",
+      "tokens": [
+        "Sure",
+        "We",
+        "can",
+        "share",
+        "both",
+        "dishes"
+      ],
+      "words": [
+        "word-sure",
+        "word-we",
+        "word-can",
+        "word-share",
+        "word-both",
+        "word-dishes"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "How much does the chicken salad cost?",
+      "translation": "Salad gà giá bao nhiêu vậy?",
+      "tokens": [
+        "How",
+        "much",
+        "does",
+        "the",
+        "chicken",
+        "salad",
+        "cost"
+      ],
+      "words": [
+        "word-how",
+        "word-much",
+        "word-does",
+        "word-the",
+        "word-chicken",
+        "word-salad",
+        "word-cost"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "It's six dollars. That's not expensive.",
+      "translation": "Sáu đô. Không đắt đâu.",
+      "tokens": [
+        "It's",
+        "six",
+        "dollars",
+        "That's",
+        "not",
+        "expensive"
+      ],
+      "words": [
+        "word-it's",
+        "word-six",
+        "word-dollars",
+        "word-that's",
+        "word-not",
+        "word-expensive"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Great. Let's call the waiter now.",
+      "translation": "Tuyệt. Mình gọi phục vụ đi.",
+      "tokens": [
+        "Great",
+        "Let's",
+        "call",
+        "the",
+        "waiter",
+        "now"
+      ],
+      "words": [
+        "word-great",
+        "word-let's",
+        "word-call",
+        "word-the",
+        "word-waiter",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Good idea. I can see Alex over there.",
+      "translation": "Ý hay. Mình thấy Alex đằng kia rồi.",
+      "tokens": [
+        "Good",
+        "idea",
+        "I",
+        "can",
+        "see",
+        "Alex",
+        "over",
+        "there"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-i",
+        "word-can",
+        "word-see",
+        "word-alex",
+        "word-over",
+        "word-there"
+      ],
+      "phrases": []
+    }
+  }
+}

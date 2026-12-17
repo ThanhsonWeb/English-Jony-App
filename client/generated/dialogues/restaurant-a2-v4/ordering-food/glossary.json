@@ -1,0 +1,1336 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "restaurant-a2-v4",
+  "dialogueId": "ordering-food",
+  "characters": {
+    "Alex": {
+      "meaning": "Alex",
+      "role": "Nhân viên phục vụ nhà hàng."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Bạn của Ben, đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn của Emma, đến từ Chicago, làm ở một quán cà phê."
+    }
+  },
+  "entries": {
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "quý khách",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-ready": {
+      "word": "ready",
+      "meaning": "sẵn sàng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-order": {
+      "word": "order",
+      "meaning": "gọi món",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "hay",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "thêm",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we're": {
+      "word": "we're",
+      "meaning": "chúng mình đã",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-question": {
+      "word": "question",
+      "meaning": "câu hỏi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-sauce": {
+      "word": "sauce",
+      "meaning": "nước sốt",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "trước đã",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "(đương)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "nhiên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-does": {
+      "word": "does",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-nuts": {
+      "word": "nuts",
+      "meaning": "hạt",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-them": {
+      "word": "them",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "chúng",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "làm cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sick": {
+      "word": "sick",
+      "meaning": "mệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-green": {
+      "word": "green",
+      "meaning": "xanh lá",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-does-2": {
+      "word": "does",
+      "meaning": "thì có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-tomato": {
+      "word": "tomato",
+      "meaning": "cà chua",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "loại",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-completely": {
+      "word": "completely",
+      "meaning": "hoàn toàn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-safe": {
+      "word": "safe",
+      "meaning": "an toàn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have-2": {
+      "word": "have",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-chicken": {
+      "word": "chicken",
+      "meaning": "gà",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-salad": {
+      "word": "salad",
+      "meaning": "salad",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề gì",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-sweeter": {
+      "word": "sweeter",
+      "meaning": "ngọt hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "so với",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-mushroom": {
+      "word": "mushroom",
+      "meaning": "nấm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-pasta": {
+      "word": "pasta",
+      "meaning": "mì Ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-without": {
+      "word": "without",
+      "meaning": "không kèm",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-cheese": {
+      "word": "cheese",
+      "meaning": "phô mai",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-too-much": {
+      "word": "too much",
+      "meaning": "nhiều quá",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-while": {
+      "word": "while",
+      "meaning": "trong khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-kitchen": {
+      "word": "kitchen",
+      "meaning": "nhà bếp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-prepares": {
+      "word": "prepares",
+      "meaning": "chuẩn bị",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của quý khách",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-food": {
+      "word": "food",
+      "meaning": "đồ ăn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-could": {
+      "word": "could",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-try": {
+      "word": "try",
+      "meaning": "thử",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-lemon": {
+      "word": "lemon",
+      "meaning": "chanh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-juice": {
+      "word": "juice",
+      "meaning": "nước ép",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "nếu",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-sour": {
+      "word": "sour",
+      "meaning": "chua",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-add": {
+      "word": "add",
+      "meaning": "thêm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một ít",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-honey": {
+      "word": "honey",
+      "meaning": "mật ong",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-a-little": {
+      "word": "a little",
+      "meaning": "hơi, một chút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-glasses": {
+      "word": "glasses",
+      "meaning": "ly",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-then-2": {
+      "word": "then",
+      "meaning": "vậy",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we've": {
+      "word": "we've",
+      "meaning": "chúng mình đã",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-walked": {
+      "word": "walked",
+      "meaning": "đi bộ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-lot": {
+      "word": "lot",
+      "meaning": "nhiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-we're-2": {
+      "word": "we're",
+      "meaning": "chúng mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-thirsty": {
+      "word": "thirsty",
+      "meaning": "khát",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-a-lot": {
+      "word": "a lot",
+      "meaning": "nhiều",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-meals": {
+      "word": "meals",
+      "meaning": "món ăn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "mất",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about-2": {
+      "word": "about",
+      "meaning": "khoảng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-twenty": {
+      "word": "twenty",
+      "meaning": "hai mươi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "đông khách",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-twenty-minutes": {
+      "word": "twenty minutes",
+      "meaning": "hai mươi phút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "vậy thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-fine": {
+      "word": "fine",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-plenty": {
+      "word": "plenty",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-of-2": {
+      "word": "of",
+      "meaning": "(của)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "không có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-rush": {
+      "word": "rush",
+      "meaning": "sự vội vàng",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-no-rush": {
+      "word": "no rush",
+      "meaning": "không vội",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Alex",
+      "text": "Are you ready to order, or do you need more time?",
+      "translation": "Quý khách gọi món được chưa, hay cần thêm thời gian ạ?",
+      "tokens": [
+        "Are",
+        "you",
+        "ready",
+        "to",
+        "order",
+        "or",
+        "do",
+        "you",
+        "need",
+        "more",
+        "time"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-ready",
+        "word-to",
+        "word-order",
+        "word-or",
+        "word-do",
+        "word-you",
+        "word-need",
+        "word-more",
+        "word-time"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "We're ready, but I have a question about the sauce first.",
+      "translation": "Bọn mình chọn rồi, nhưng mình muốn hỏi về nước sốt trước.",
+      "tokens": [
+        "We're",
+        "ready",
+        "but",
+        "I",
+        "have",
+        "a",
+        "question",
+        "about",
+        "the",
+        "sauce",
+        "first"
+      ],
+      "words": [
+        "word-we're",
+        "word-ready",
+        "word-but",
+        "word-i",
+        "word-have",
+        "word-a",
+        "word-question",
+        "word-about",
+        "word-the",
+        "word-sauce",
+        "word-first"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Alex",
+      "text": "Of course. What would you like to know about it?",
+      "translation": "Được ạ. Mình muốn biết gì về nước sốt?",
+      "tokens": [
+        "Of",
+        "course",
+        "What",
+        "would",
+        "you",
+        "like",
+        "to",
+        "know",
+        "about",
+        "it"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-what",
+        "word-would",
+        "word-you",
+        "word-like",
+        "word-to",
+        "word-know",
+        "word-about",
+        "word-it"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Does it have nuts? I can't eat them because they make me sick.",
+      "translation": "Sốt có hạt không? Mình không ăn được vì sẽ bị mệt.",
+      "tokens": [
+        "Does",
+        "it",
+        "have",
+        "nuts",
+        "I",
+        "can't",
+        "eat",
+        "them",
+        "because",
+        "they",
+        "make",
+        "me",
+        "sick"
+      ],
+      "words": [
+        "word-does",
+        "word-it",
+        "word-have",
+        "word-nuts",
+        "word-i",
+        "word-can't",
+        "word-eat",
+        "word-them",
+        "word-because",
+        "word-they",
+        "word-make",
+        "word-me",
+        "word-sick"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Alex",
+      "text": "The green sauce does, but the tomato one is completely safe.",
+      "translation": "Sốt xanh thì có, còn sốt cà chua hoàn toàn an toàn ạ.",
+      "tokens": [
+        "The",
+        "green",
+        "sauce",
+        "does",
+        "but",
+        "the",
+        "tomato",
+        "one",
+        "is",
+        "completely",
+        "safe"
+      ],
+      "words": [
+        "word-the",
+        "word-green",
+        "word-sauce",
+        "word-does-2",
+        "word-but",
+        "word-the",
+        "word-tomato",
+        "word-one",
+        "word-is",
+        "word-completely",
+        "word-safe"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Then I'll have the chicken salad with the tomato sauce, please.",
+      "translation": "Vậy cho mình salad gà với sốt cà chua.",
+      "tokens": [
+        "Then",
+        "I'll",
+        "have",
+        "the",
+        "chicken",
+        "salad",
+        "with",
+        "the",
+        "tomato",
+        "sauce",
+        "please"
+      ],
+      "words": [
+        "word-then",
+        "word-i'll",
+        "word-have-2",
+        "word-the",
+        "word-chicken",
+        "word-salad",
+        "word-with",
+        "word-the",
+        "word-tomato",
+        "word-sauce",
+        "word-please"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Alex",
+      "text": "No problem. That sauce is sweeter than the green one.",
+      "translation": "Vâng ạ. Sốt đó ngọt hơn sốt xanh.",
+      "tokens": [
+        "No",
+        "problem",
+        "That",
+        "sauce",
+        "is",
+        "sweeter",
+        "than",
+        "the",
+        "green",
+        "one"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-that",
+        "word-sauce",
+        "word-is",
+        "word-sweeter",
+        "word-than",
+        "word-the",
+        "word-green",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Can I get the mushroom pasta, but without too much cheese?",
+      "translation": "Cho mình mì Ý nấm, nhưng đừng nhiều phô mai quá nhé?",
+      "tokens": [
+        "Can",
+        "I",
+        "get",
+        "the",
+        "mushroom",
+        "pasta",
+        "but",
+        "without",
+        "too",
+        "much",
+        "cheese"
+      ],
+      "words": [
+        "word-can",
+        "word-i",
+        "word-get",
+        "word-the",
+        "word-mushroom",
+        "word-pasta",
+        "word-but",
+        "word-without",
+        "word-too",
+        "word-much",
+        "word-cheese"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "too much",
+          "entry": "phrase-too-much"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Alex",
+      "text": "Sure. Would you like a drink while the kitchen prepares your food?",
+      "translation": "Được ạ. Trong lúc bếp làm, mình dùng đồ uống không?",
+      "tokens": [
+        "Sure",
+        "Would",
+        "you",
+        "like",
+        "a",
+        "drink",
+        "while",
+        "the",
+        "kitchen",
+        "prepares",
+        "your",
+        "food"
+      ],
+      "words": [
+        "word-sure",
+        "word-would",
+        "word-you",
+        "word-like",
+        "word-a",
+        "word-drink",
+        "word-while",
+        "word-the",
+        "word-kitchen",
+        "word-prepares",
+        "word-your",
+        "word-food"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "We could try the lemon juice if it isn't too sour.",
+      "translation": "Bọn mình thử nước chanh cũng được, nếu không chua quá.",
+      "tokens": [
+        "We",
+        "could",
+        "try",
+        "the",
+        "lemon",
+        "juice",
+        "if",
+        "it",
+        "isn't",
+        "too",
+        "sour"
+      ],
+      "words": [
+        "word-we",
+        "word-could",
+        "word-try",
+        "word-the",
+        "word-lemon",
+        "word-juice",
+        "word-if",
+        "word-it",
+        "word-isn't",
+        "word-too",
+        "word-sour"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Alex",
+      "text": "It's a little sour, so I can add some honey for you.",
+      "translation": "Hơi chua ạ, nên mình thêm chút mật ong nhé.",
+      "tokens": [
+        "It's",
+        "a",
+        "little",
+        "sour",
+        "so",
+        "I",
+        "can",
+        "add",
+        "some",
+        "honey",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-it's",
+        "word-a",
+        "word-little",
+        "word-sour",
+        "word-so",
+        "word-i",
+        "word-can-2",
+        "word-add",
+        "word-some",
+        "word-honey",
+        "word-for",
+        "word-you"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "a little",
+          "entry": "phrase-a-little"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Great, two glasses then. We've walked a lot and we're thirsty.",
+      "translation": "Tuyệt, vậy hai ly. Bọn mình đi bộ nhiều nên khát.",
+      "tokens": [
+        "Great",
+        "two",
+        "glasses",
+        "then",
+        "We've",
+        "walked",
+        "a",
+        "lot",
+        "and",
+        "we're",
+        "thirsty"
+      ],
+      "words": [
+        "word-great",
+        "word-two",
+        "word-glasses",
+        "word-then-2",
+        "word-we've",
+        "word-walked",
+        "word-a",
+        "word-lot",
+        "word-and",
+        "word-we're-2",
+        "word-thirsty"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "a lot",
+          "entry": "phrase-a-lot"
+        }
+      ]
+    },
+    "13": {
+      "speaker": "Alex",
+      "text": "Your meals will take about twenty minutes because we're busy tonight.",
+      "translation": "Món sẽ mất khoảng hai mươi phút vì tối nay quán đông ạ.",
+      "tokens": [
+        "Your",
+        "meals",
+        "will",
+        "take",
+        "about",
+        "twenty",
+        "minutes",
+        "because",
+        "we're",
+        "busy",
+        "tonight"
+      ],
+      "words": [
+        "word-your",
+        "word-meals",
+        "word-will",
+        "word-take",
+        "word-about-2",
+        "word-twenty",
+        "word-minutes",
+        "word-because",
+        "word-we're-2",
+        "word-busy",
+        "word-tonight"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "twenty minutes",
+          "entry": "phrase-twenty-minutes"
+        }
+      ]
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "That's fine. We have plenty of time, so there's no rush.",
+      "translation": "Không sao. Bọn mình còn nhiều thời gian, không vội đâu.",
+      "tokens": [
+        "That's",
+        "fine",
+        "We",
+        "have",
+        "plenty",
+        "of",
+        "time",
+        "so",
+        "there's",
+        "no",
+        "rush"
+      ],
+      "words": [
+        "word-that's",
+        "word-fine",
+        "word-we",
+        "word-have",
+        "word-plenty",
+        "word-of-2",
+        "word-time",
+        "word-so",
+        "word-there's",
+        "word-no",
+        "word-rush"
+      ],
+      "phrases": [
+        {
+          "start": 9,
+          "end": 10,
+          "text": "no rush",
+          "entry": "phrase-no-rush"
+        }
+      ]
+    }
+  }
+}
