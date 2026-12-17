@@ -1,4 +1,4 @@
-// Test course for the A1 v6 rules; registered only in development.
+// Coffee Shop course built on the A1 v6 rules.
 import orderingACoffee from "../dialogues/coffee-shop-v6/ordering-a-coffee.json";
 import choosingASnack from "../dialogues/coffee-shop-v6/choosing-a-snack.json";
 import askingAboutTheWifi from "../dialogues/coffee-shop-v6/asking-about-the-wifi.json";

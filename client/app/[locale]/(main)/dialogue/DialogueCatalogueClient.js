@@ -55,9 +55,8 @@ const STARTER_COURSE_ID = "greetings-and-introductions";
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",
-	// Development-only test pair for the A1 v6 / A2 v4 rules.
+	// Pairs built on the A1 v6 / A2 v4 rules.
 	"coffee-shop-v6": "coffee-shop-a2-v4",
-	// Live pair built on the A1 v6 / A2 v4 rules.
 	"grocery-store-v6": "grocery-store-a2-v4",
 };
 

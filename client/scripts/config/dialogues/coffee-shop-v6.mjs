@@ -1,15 +1,15 @@
-// Test course for the A1 v6 content rules. Reuses the Coffee Shop images;
-// audio lives in its own folder. Shown only in development (see lessonData.js).
+// A1 v6 coffee shop course. Reuses the Coffee Shop images;
+// audio lives in its own folder.
 export default {
 	courseId: "coffee-shop-v6",
 	contentType: "dialogue",
 	level: "a1",
 	a1ContentRulesVersion: 6,
-	description: "Bài thử nghiệm luật A1 v6: gọi đồ uống ở quán cà phê.",
+	description: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
 	localized: {
 		description: {
-			vi: "Bài thử nghiệm luật A1 v6: gọi đồ uống ở quán cà phê.",
-			en: "A1 v6 rules test: ordering drinks at a café.",
+			vi: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+			en: "Learn to order drinks and talk in everyday coffee shop situations.",
 		},
 	},
 	characters: ["Ben", "Emma", "Alex"],

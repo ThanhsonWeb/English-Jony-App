@@ -1,4 +1,4 @@
-// Test course for the A2 v4 rules; registered only in development.
+// Coffee Shop course built on the A2 v4 rules.
 import orderingACoffee from "../dialogues/coffee-shop-a2-v4/ordering-a-coffee.json";
 import choosingASnack from "../dialogues/coffee-shop-a2-v4/choosing-a-snack.json";
 import askingAboutTheWifi from "../dialogues/coffee-shop-a2-v4/asking-about-the-wifi.json";

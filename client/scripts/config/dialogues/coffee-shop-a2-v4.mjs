@@ -1,15 +1,15 @@
-// Test course for the A2 v4 content rules. Reuses the Coffee Shop images;
-// audio lives in its own folder. Shown only in development (see lessonData.js).
+// A2 v4 coffee shop course. Reuses the Coffee Shop images;
+// audio lives in its own folder.
 export default {
 	courseId: "coffee-shop-a2-v4",
 	contentType: "dialogue",
 	level: "a2",
 	a2ContentRulesVersion: 4,
-	description: "Bài thử nghiệm luật A2 v4: gọi đồ uống ở quán cà phê.",
+	description: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
 	localized: {
 		description: {
-			vi: "Bài thử nghiệm luật A2 v4: gọi đồ uống ở quán cà phê.",
-			en: "A2 v4 rules test: ordering drinks at a café.",
+			vi: "Học cách gọi đồ uống và giao tiếp trong những tình huống quen thuộc tại quán cà phê.",
+			en: "Learn to order drinks and talk in everyday coffee shop situations.",
 		},
 	},
 	characters: ["Ben", "Emma", "Alex"],

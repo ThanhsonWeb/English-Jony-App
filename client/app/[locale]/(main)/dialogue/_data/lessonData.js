@@ -28,7 +28,7 @@ export const lessonData = {
    // [officeIntroductionCourse.id]: withDialogueLocalization(officeIntroductionCourse),
    // [weekendCampingCourse.id]: withDialogueLocalization(weekendCampingCourse),
    [askingForDirectionsCourse.id]: withDialogueLocalization(askingForDirectionsCourse),
-   [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
+   [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
    [groceryStoreV6Course.id]: withDialogueLocalization(groceryStoreV6Course),
    [restaurantCourse.id]: withDialogueLocalization(restaurantCourse),
    [walkInTheParkCourse.id]: withDialogueLocalization(walkInTheParkCourse),
@@ -41,16 +41,13 @@ export const lessonData = {
    [everydayPlansCourse.id]: withDialogueLocalization(everydayPlansCourse),
    [greetingsAndIntroductionsCourse.id]: withDialogueLocalization(greetingsAndIntroductionsCourse),
    [greetingsAndIntroductionsA2Course.id]: withDialogueLocalization(greetingsAndIntroductionsA2Course),
-    [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
+   [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
    [groceryStoreA2V4Course.id]: withDialogueLocalization(groceryStoreA2V4Course),
-   // Replaced by the v6/v4 grocery courses above. Kept so old links and saved progress still open.
+   // Replaced by the v6/v4 grocery and coffee courses above. Kept so old links and saved progress still open.
+   [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
+   [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
    [groceryStoreCourse.id]: withDialogueLocalization(groceryStoreCourse),
-   // Test lessons for the A1 v6 / A2 v4 rules; hidden from production builds.
-   ...(process.env.NODE_ENV !== "production" ? {
-      [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
-      [coffeeShopA2V4Course.id]: withDialogueLocalization(coffeeShopA2V4Course),
-   } : {}),
 };
 
 // Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
-export const legacyCourseIds = [groceryStoreCourse.id];
+export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id];
