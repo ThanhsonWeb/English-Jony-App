@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: walk-in-the-park-v6/meeting-at-the-park
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=walk-in-the-park-v6, dialogueId=meeting-at-the-park, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- walk-in-the-park-v6 meeting-at-the-park
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "walk-in-the-park-v6",
+    "dialogueId": "meeting-at-the-park",
+    "title": "Gặp nhau ở công viên",
+    "level": "a1",
+    "situation": "Ben và Emma tình cờ gặp nhau ở công viên, cùng đi dạo quanh hồ rồi ngồi nghỉ.",
+    "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+    "thumbnail": "/dialogue/walk-in-the-park/thumbnails/meeting-at-the-park.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Đi dạo công viên (thử v6)",
+        "en": "A Walk in the Park (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: trò chuyện khi đi dạo.",
+        "en": "A1 v6 rules test: chatting on a walk."
+      },
+      "title": {
+        "vi": "Gặp nhau ở công viên",
+        "en": "Meeting at the Park"
+      },
+      "description": {
+        "vi": "Ben và Emma tình cờ gặp nhau ở công viên, cùng đi dạo quanh hồ rồi ngồi nghỉ.",
+        "en": "Ben and Emma meet at the park, walk by the lake and take a break on a bench."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Hi, Emma! It's nice to see you.",
+      "translation": "Chào Emma! Gặp cậu vui quá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Hi, Ben! Are you here often?",
+      "translation": "Chào Ben! Cậu hay ra đây à?",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "I'm going to walk around the lake.",
+      "translation": "Mình định đi bộ quanh hồ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Do you want to walk together?",
+      "translation": "Cậu có muốn đi cùng không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Sure, I can walk with you.",
+      "translation": "Được chứ, mình đi cùng cậu.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "It's warm and sunny today.",
+      "translation": "Hôm nay trời ấm và nắng đẹp.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Yes, and the air is very fresh.",
+      "translation": "Ừ, không khí cũng trong lành nữa.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "I can see the city from here.",
+      "translation": "Đứng đây mình thấy được cả thành phố.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "Let's sit on that bench for a minute.",
+      "translation": "Mình ngồi ghế kia một chút đi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Good idea. My feet are tired.",
+      "translation": "Ý hay đó. Chân mình mỏi rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "I have some water for you.",
+      "translation": "Mình có nước cho cậu nè.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Thank you. That's very nice of you.",
+      "translation": "Cảm ơn. Cậu chu đáo quá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+      "audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "often",
+      "pronunciation": "/ˈɔːfən/",
+      "meaning": "thường xuyên",
+      "example": "Hi, Ben! Are you here often?",
+      "exampleVietnamese": "Chào Ben! Cậu hay ra đây à?"
+    },
+    {
+      "word": "lake",
+      "pronunciation": "/leɪk/",
+      "meaning": "cái hồ",
+      "example": "I'm going to walk around the lake.",
+      "exampleVietnamese": "Mình định đi bộ quanh hồ."
+    },
+    {
+      "word": "together",
+      "pronunciation": "/təˈɡeðər/",
+      "meaning": "cùng nhau",
+      "example": "Do you want to walk together?",
+      "exampleVietnamese": "Cậu có muốn đi cùng không?"
+    },
+    {
+      "word": "sunny",
+      "pronunciation": "/ˈsʌni/",
+      "meaning": "nắng đẹp",
+      "example": "It's warm and sunny today.",
+      "exampleVietnamese": "Hôm nay trời ấm và nắng đẹp."
+    },
+    {
+      "word": "fresh",
+      "pronunciation": "/freʃ/",
+      "meaning": "trong lành",
+      "example": "Yes, and the air is very fresh.",
+      "exampleVietnamese": "Ừ, không khí cũng trong lành nữa."
+    },
+    {
+      "word": "bench",
+      "pronunciation": "/bentʃ/",
+      "meaning": "ghế dài",
+      "example": "Let's sit on that bench for a minute.",
+      "exampleVietnamese": "Mình ngồi ghế kia một chút đi."
+    },
+    {
+      "word": "tired",
+      "pronunciation": "/ˈtaɪərd/",
+      "meaning": "mệt, mỏi",
+      "example": "Good idea. My feet are tired.",
+      "exampleVietnamese": "Ý hay đó. Chân mình mỏi rồi."
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "walk-in-the-park-v6",
+  "dialogueId": "weekend-plans",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, làm ở quán cà phê."
+    }
+  },
+  "entries": {
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-sky": {
+      "word": "sky",
+      "meaning": "bầu trời",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-beautiful": {
+      "word": "beautiful",
+      "meaning": "đẹp",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-evening": {
+      "word": "evening",
+      "meaning": "buổi chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "ừ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "rất thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-sunset": {
+      "word": "sunset",
+      "meaning": "hoàng hôn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-doing": {
+      "word": "doing",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-weekend": {
+      "word": "weekend",
+      "meaning": "cuối tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-going": {
+      "word": "going",
+      "meaning": "sẽ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ride": {
+      "word": "ride",
+      "meaning": "đạp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bike": {
+      "word": "bike",
+      "meaning": "xe đạp",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-going-to": {
+      "word": "going to",
+      "meaning": "định, sẽ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-fun": {
+      "word": "fun",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are-2": {
+      "word": "are",
+      "meaning": "đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-going-2": {
+      "word": "going",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-market": {
+      "word": "market",
+      "meaning": "khu chợ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-visiting": {
+      "word": "visiting",
+      "meaning": "đi thăm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-aunt": {
+      "word": "aunt",
+      "meaning": "dì",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-sunday": {
+      "word": "sunday",
+      "meaning": "Chủ nhật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are-3": {
+      "word": "are",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "rảnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-saturday": {
+      "word": "saturday",
+      "meaning": "thứ Bảy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-afternoon": {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes-2": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-after": {
+      "word": "after",
+      "meaning": "sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-lunch": {
+      "word": "lunch",
+      "meaning": "bữa trưa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "mình cùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "uống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-park": {
+      "word": "park",
+      "meaning": "công viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý kiến",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-great-idea": {
+      "word": "great idea",
+      "meaning": "ý hay quá",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "hẹn gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-see-you": {
+      "word": "see you",
+      "meaning": "hẹn gặp lại",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "The sky looks beautiful this evening.",
+      "translation": "Chiều nay trời đẹp quá.",
+      "tokens": [
+        "The",
+        "sky",
+        "looks",
+        "beautiful",
+        "this",
+        "evening"
+      ],
+      "words": [
+        "word-the",
+        "word-sky",
+        "word-looks",
+        "word-beautiful",
+        "word-this",
+        "word-evening"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Yes, I love the sunset here.",
+      "translation": "Ừ, mình thích ngắm hoàng hôn ở đây.",
+      "tokens": [
+        "Yes",
+        "I",
+        "love",
+        "the",
+        "sunset",
+        "here"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-love",
+        "word-the",
+        "word-sunset",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "What are you doing this weekend?",
+      "translation": "Cuối tuần này cậu làm gì?",
+      "tokens": [
+        "What",
+        "are",
+        "you",
+        "doing",
+        "this",
+        "weekend"
+      ],
+      "words": [
+        "word-what",
+        "word-are",
+        "word-you",
+        "word-doing",
+        "word-this",
+        "word-weekend"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "I'm going to ride my bike.",
+      "translation": "Mình định đạp xe.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "ride",
+        "my",
+        "bike"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going",
+        "word-to",
+        "word-ride",
+        "word-my",
+        "word-bike"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "going to",
+          "entry": "phrase-going-to"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "That sounds fun. Where are you going?",
+      "translation": "Nghe vui đó. Cậu định đạp đi đâu?",
+      "tokens": [
+        "That",
+        "sounds",
+        "fun",
+        "Where",
+        "are",
+        "you",
+        "going"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-fun",
+        "word-where",
+        "word-are-2",
+        "word-you",
+        "word-going-2"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "I'm going to the big market.",
+      "translation": "Mình đi ra khu chợ lớn.",
+      "tokens": [
+        "I'm",
+        "going",
+        "to",
+        "the",
+        "big",
+        "market"
+      ],
+      "words": [
+        "word-i'm",
+        "word-going-2",
+        "word-to-2",
+        "word-the",
+        "word-big",
+        "word-market"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "I'm visiting my aunt on Sunday.",
+      "translation": "Chủ nhật mình đi thăm dì.",
+      "tokens": [
+        "I'm",
+        "visiting",
+        "my",
+        "aunt",
+        "on",
+        "Sunday"
+      ],
+      "words": [
+        "word-i'm",
+        "word-visiting",
+        "word-my",
+        "word-aunt",
+        "word-on",
+        "word-sunday"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Are you free on Saturday afternoon?",
+      "translation": "Chiều thứ Bảy cậu rảnh không?",
+      "tokens": [
+        "Are",
+        "you",
+        "free",
+        "on",
+        "Saturday",
+        "afternoon"
+      ],
+      "words": [
+        "word-are-3",
+        "word-you",
+        "word-free",
+        "word-on",
+        "word-saturday",
+        "word-afternoon"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Yes, I'm free after lunch.",
+      "translation": "Rảnh, ăn trưa xong là mình rảnh.",
+      "tokens": [
+        "Yes",
+        "I'm",
+        "free",
+        "after",
+        "lunch"
+      ],
+      "words": [
+        "word-yes-2",
+        "word-i'm",
+        "word-free",
+        "word-after",
+        "word-lunch"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Let's have coffee near the park.",
+      "translation": "Mình uống cà phê gần công viên đi.",
+      "tokens": [
+        "Let's",
+        "have",
+        "coffee",
+        "near",
+        "the",
+        "park"
+      ],
+      "words": [
+        "word-let's",
+        "word-have",
+        "word-coffee",
+        "word-near",
+        "word-the",
+        "word-park"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Great idea. I can meet you there.",
+      "translation": "Ý hay. Mình gặp cậu ở đó.",
+      "tokens": [
+        "Great",
+        "idea",
+        "I",
+        "can",
+        "meet",
+        "you",
+        "there"
+      ],
+      "words": [
+        "word-great",
+        "word-idea",
+        "word-i",
+        "word-can",
+        "word-meet",
+        "word-you",
+        "word-there"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Great idea",
+          "entry": "phrase-great-idea"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Perfect. See you on Saturday, Emma.",
+      "translation": "Tuyệt. Hẹn cậu thứ Bảy nha Emma.",
+      "tokens": [
+        "Perfect",
+        "See",
+        "you",
+        "on",
+        "Saturday",
+        "Emma"
+      ],
+      "words": [
+        "word-perfect",
+        "word-see",
+        "word-you",
+        "word-on",
+        "word-saturday",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "See you",
+          "entry": "phrase-see-you"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1182 @@
+{
+	"metadata": {
+		"courseId": "walk-in-the-park-v6",
+		"dialogueId": "meeting-at-the-park",
+		"title": "Gặp nhau ở công viên",
+		"level": "a1",
+		"situation": "Ben và Emma tình cờ gặp nhau ở công viên, cùng đi dạo quanh hồ rồi ngồi nghỉ.",
+		"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+		"thumbnail": "/dialogue/walk-in-the-park/thumbnails/meeting-at-the-park.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đi dạo công viên",
+				"en": "A Walk in the Park"
+			},
+			"courseDescription": {
+				"vi": "Trò chuyện tự nhiên khi đi dạo: chào hỏi, công việc, sở thích và cuối tuần.",
+				"en": "Chat naturally on a walk: greetings, work, hobbies and the weekend."
+			},
+			"title": {
+				"vi": "Gặp nhau ở công viên",
+				"en": "Meeting at the Park"
+			},
+			"description": {
+				"vi": "Ben và Emma tình cờ gặp nhau ở công viên, cùng đi dạo quanh hồ rồi ngồi nghỉ.",
+				"en": "Ben and Emma meet at the park, walk by the lake and take a break on a bench."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Hi, Emma! It's nice to see you.",
+			"translation": "Chào Emma! Gặp cậu vui quá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Hi, Ben! Are you here often?",
+			"translation": "Chào Ben! Cậu hay ra đây à?",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "I'm going to walk around the lake.",
+			"translation": "Mình định đi bộ quanh hồ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Emma",
+			"text": "Do you want to walk together?",
+			"translation": "Cậu có muốn đi cùng không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Sure, I can walk with you.",
+			"translation": "Được chứ, mình đi cùng cậu.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Emma",
+			"text": "It's warm and sunny today.",
+			"translation": "Hôm nay trời ấm và nắng đẹp.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Yes, and the air is very fresh.",
+			"translation": "Ừ, không khí cũng trong lành nữa.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "I can see the city from here.",
+			"translation": "Đứng đây mình thấy được cả thành phố.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "Let's sit on that bench for a minute.",
+			"translation": "Mình ngồi ghế kia một chút đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Emma",
+			"text": "Good idea. My feet are tired.",
+			"translation": "Ý hay đó. Chân mình mỏi rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-05.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "I have some water for you.",
+			"translation": "Mình có nước cho cậu nè.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thank you. That's very nice of you.",
+			"translation": "Cảm ơn. Cậu chu đáo quá.",
+			"practicePriority": "important",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-06.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "often",
+			"pronunciation": "/ˈɔːfən/",
+			"meaning": "thường xuyên",
+			"example": "Hi, Ben! Are you here often?",
+			"exampleVietnamese": "Chào Ben! Cậu hay ra đây à?"
+		},
+		{
+			"word": "lake",
+			"pronunciation": "/leɪk/",
+			"meaning": "cái hồ",
+			"example": "I'm going to walk around the lake.",
+			"exampleVietnamese": "Mình định đi bộ quanh hồ."
+		},
+		{
+			"word": "together",
+			"pronunciation": "/təˈɡeðər/",
+			"meaning": "cùng nhau",
+			"example": "Do you want to walk together?",
+			"exampleVietnamese": "Cậu có muốn đi cùng không?"
+		},
+		{
+			"word": "sunny",
+			"pronunciation": "/ˈsʌni/",
+			"meaning": "nắng đẹp",
+			"example": "It's warm and sunny today.",
+			"exampleVietnamese": "Hôm nay trời ấm và nắng đẹp."
+		},
+		{
+			"word": "fresh",
+			"pronunciation": "/freʃ/",
+			"meaning": "trong lành",
+			"example": "Yes, and the air is very fresh.",
+			"exampleVietnamese": "Ừ, không khí cũng trong lành nữa."
+		},
+		{
+			"word": "bench",
+			"pronunciation": "/bentʃ/",
+			"meaning": "ghế dài",
+			"example": "Let's sit on that bench for a minute.",
+			"exampleVietnamese": "Mình ngồi ghế kia một chút đi."
+		},
+		{
+			"word": "tired",
+			"pronunciation": "/ˈtaɪərd/",
+			"meaning": "mệt, mỏi",
+			"example": "Good idea. My feet are tired.",
+			"exampleVietnamese": "Ý hay đó. Chân mình mỏi rồi."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“nice” = vui.",
+						"“see” = gặp, thấy."
+					],
+					"en": [
+						"“nice” shows you are happy.",
+						"“see” means meet."
+					]
+				}
+			},
+			"parts": [
+				"Hi, Emma! It's ",
+				" to ",
+				" you."
+			],
+			"answers": [
+				"nice",
+				"see"
+			],
+			"blankFeedback": [
+				"“nice” = vui.",
+				"“see” = gặp, thấy."
+			],
+			"speaker": "Ben",
+			"transcript": "Hi, Emma! It's nice to see you.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Hi, Ben!` đứng đầu, rồi câu hỏi `Are you here often?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Hi, Ben!` đứng đầu, rồi câu hỏi `Are you here often?`",
+					"en": "`Hi, Ben!` comes first, then `Are you here often?`"
+				}
+			},
+			"words": [
+				"Are",
+				"Hi,",
+				"here",
+				"Ben!",
+				"often?",
+				"you"
+			],
+			"answer": "Hi, Ben! Are you here often?",
+			"speaker": "Emma",
+			"transcript": "Hi, Ben! Are you here often?",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`going to` = định, sẽ.",
+						"“lake” = cái hồ."
+					],
+					"en": [
+						"`going to` shows a plan.",
+						"“lake” is water with land around it."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				" to walk around the ",
+				"."
+			],
+			"answers": [
+				"going",
+				"lake"
+			],
+			"blankFeedback": [
+				"`going to` = định, sẽ.",
+				"“lake” = cái hồ."
+			],
+			"speaker": "Ben",
+			"transcript": "I'm going to walk around the lake.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói câu này để làm gì?",
+			"options": [
+				"Để mời Emma ăn tối",
+				"Để nói mình định làm gì",
+				"Để chào tạm biệt",
+				"Để hỏi đường"
+			],
+			"answer": "Để nói mình định làm gì",
+			"optionFeedback": [
+				"Ben không nhắc ăn tối.",
+				"Đúng. `going to walk` là định đi bộ.",
+				"Hai bạn vừa gặp nhau.",
+				"Ben không hỏi đường."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói câu này để làm gì?",
+					"en": "Why does Ben say this?"
+				},
+				"options": [
+					{
+						"vi": "Để mời Emma ăn tối",
+						"en": "To invite Emma to dinner"
+					},
+					{
+						"vi": "Để nói mình định làm gì",
+						"en": "To say what he plans to do"
+					},
+					{
+						"vi": "Để chào tạm biệt",
+						"en": "To say goodbye"
+					},
+					{
+						"vi": "Để hỏi đường",
+						"en": "To ask the way"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nhắc ăn tối.",
+						"en": "He does not mention dinner."
+					},
+					{
+						"vi": "Đúng. `going to walk` là định đi bộ.",
+						"en": "Correct. He says his plan."
+					},
+					{
+						"vi": "Hai bạn vừa gặp nhau.",
+						"en": "They have just met."
+					},
+					{
+						"vi": "Ben không hỏi đường.",
+						"en": "He does not ask the way."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'm going to walk around the lake.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“want” = muốn.",
+						"“together” = cùng nhau."
+					],
+					"en": [
+						"“want” means would like.",
+						"“together” means with each other."
+					]
+				}
+			},
+			"parts": [
+				"Do you ",
+				" to walk ",
+				"?"
+			],
+			"answers": [
+				"want",
+				"together"
+			],
+			"blankFeedback": [
+				"“want” = muốn.",
+				"“together” = cùng nhau."
+			],
+			"speaker": "Emma",
+			"transcript": "Do you want to walk together?",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "to",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Do you want ___ walk together?`",
+			"options": [
+				"`for`",
+				"`at`",
+				"`to`",
+				"`in`"
+			],
+			"answer": "`to`",
+			"optionFeedback": [
+				"`want for walk` là sai.",
+				"`at` chỉ giờ hoặc nơi.",
+				"Đúng. `want to + động từ` = muốn làm gì.",
+				"`want in walk` là sai."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Do you want ___ walk together?`",
+					"en": "Choose the correct word: `Do you want ___ walk together?`"
+				},
+				"options": [
+					{
+						"vi": "`for`",
+						"en": "`for`"
+					},
+					{
+						"vi": "`at`",
+						"en": "`at`"
+					},
+					{
+						"vi": "`to`",
+						"en": "`to`"
+					},
+					{
+						"vi": "`in`",
+						"en": "`in`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`want for walk` là sai.",
+						"en": "`want for walk` is wrong."
+					},
+					{
+						"vi": "`at` chỉ giờ hoặc nơi.",
+						"en": "`at` is for times and places."
+					},
+					{
+						"vi": "Đúng. `want to + động từ` = muốn làm gì.",
+						"en": "Correct. `want to + verb`."
+					},
+					{
+						"vi": "`want in walk` là sai.",
+						"en": "`want in walk` is wrong."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Do you want to walk together?",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Sure” = được chứ.",
+						"“with” = cùng với."
+					],
+					"en": [
+						"“Sure” means yes.",
+						"“with” means together."
+					]
+				}
+			},
+			"parts": [
+				"",
+				", I can walk ",
+				" you."
+			],
+			"answers": [
+				"Sure",
+				"with"
+			],
+			"blankFeedback": [
+				"“Sure” = được chứ.",
+				"“with” = cùng với."
+			],
+			"speaker": "Ben",
+			"transcript": "Sure, I can walk with you.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`It's` đứng đầu, rồi `warm and sunny` và `today`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`It's` đứng đầu, rồi `warm and sunny` và `today`.",
+					"en": "`It's` comes first, then `warm and sunny` and `today`."
+				}
+			},
+			"words": [
+				"and",
+				"It's",
+				"today.",
+				"warm",
+				"sunny"
+			],
+			"answer": "It's warm and sunny today.",
+			"speaker": "Emma",
+			"transcript": "It's warm and sunny today.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Hôm nay trời thế nào?",
+			"options": [
+				"Ấm và nắng",
+				"Lạnh và mưa",
+				"Nhiều gió",
+				"Nhiều mây"
+			],
+			"answer": "Ấm và nắng",
+			"optionFeedback": [
+				"Đúng. `warm and sunny`.",
+				"Ngược lại với lời Emma.",
+				"Emma không nói gió.",
+				"Emma nói `sunny`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hôm nay trời thế nào?",
+					"en": "What is the weather like?"
+				},
+				"options": [
+					{
+						"vi": "Ấm và nắng",
+						"en": "Warm and sunny"
+					},
+					{
+						"vi": "Lạnh và mưa",
+						"en": "Cold and rainy"
+					},
+					{
+						"vi": "Nhiều gió",
+						"en": "Windy"
+					},
+					{
+						"vi": "Nhiều mây",
+						"en": "Cloudy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `warm and sunny`.",
+						"en": "Correct. Warm and sunny."
+					},
+					{
+						"vi": "Ngược lại với lời Emma.",
+						"en": "That is the opposite."
+					},
+					{
+						"vi": "Emma không nói gió.",
+						"en": "She does not mention wind."
+					},
+					{
+						"vi": "Emma nói `sunny`.",
+						"en": "She says `sunny`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It's warm and sunny today.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“air” = không khí.",
+						"“fresh” = trong lành."
+					],
+					"en": [
+						"“air” is what you breathe.",
+						"“fresh” means clean."
+					]
+				}
+			},
+			"parts": [
+				"Yes, and the ",
+				" is very ",
+				"."
+			],
+			"answers": [
+				"air",
+				"fresh"
+			],
+			"blankFeedback": [
+				"“air” = không khí.",
+				"“fresh” = trong lành."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, and the air is very fresh.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`I can see` đứng trước, rồi `the city` và `from here`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`I can see` đứng trước, rồi `the city` và `from here`.",
+					"en": "`I can see` comes first, then `the city` and `from here`."
+				}
+			},
+			"words": [
+				"see",
+				"city",
+				"I",
+				"from",
+				"can",
+				"here.",
+				"the"
+			],
+			"answer": "I can see the city from here.",
+			"speaker": "Emma",
+			"transcript": "I can see the city from here.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Từ chỗ đó Emma thấy gì?",
+			"options": [
+				"Trường học",
+				"Quán cà phê",
+				"Biển",
+				"Thành phố"
+			],
+			"answer": "Thành phố",
+			"optionFeedback": [
+				"Emma nói `city`.",
+				"Không ai nhắc quán.",
+				"Ở đây là hồ, không phải biển.",
+				"Đúng. `I can see the city`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Từ chỗ đó Emma thấy gì?",
+					"en": "What can Emma see?"
+				},
+				"options": [
+					{
+						"vi": "Trường học",
+						"en": "A school"
+					},
+					{
+						"vi": "Quán cà phê",
+						"en": "A café"
+					},
+					{
+						"vi": "Biển",
+						"en": "The sea"
+					},
+					{
+						"vi": "Thành phố",
+						"en": "The city"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói `city`.",
+						"en": "She says `city`."
+					},
+					{
+						"vi": "Không ai nhắc quán.",
+						"en": "Nobody mentions a café."
+					},
+					{
+						"vi": "Ở đây là hồ, không phải biển.",
+						"en": "It is a lake, not the sea."
+					},
+					{
+						"vi": "Đúng. `I can see the city`.",
+						"en": "Correct. The city."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "I can see the city from here.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sit” = ngồi.",
+						"“bench” = ghế dài."
+					],
+					"en": [
+						"“sit” means take a seat.",
+						"“bench” is a long seat."
+					]
+				}
+			},
+			"parts": [
+				"Let's ",
+				" on that ",
+				" for a minute."
+			],
+			"answers": [
+				"sit",
+				"bench"
+			],
+			"blankFeedback": [
+				"“sit” = ngồi.",
+				"“bench” = ghế dài."
+			],
+			"speaker": "Ben",
+			"transcript": "Let's sit on that bench for a minute.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“idea” = ý kiến.",
+						"“tired” = mệt, mỏi."
+					],
+					"en": [
+						"“idea” is a thought.",
+						"“tired” means you need rest."
+					]
+				}
+			},
+			"parts": [
+				"Good ",
+				". My feet are ",
+				"."
+			],
+			"answers": [
+				"idea",
+				"tired"
+			],
+			"blankFeedback": [
+				"“idea” = ý kiến.",
+				"“tired” = mệt, mỏi."
+			],
+			"speaker": "Emma",
+			"transcript": "Good idea. My feet are tired.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`I have` đứng đầu, rồi `some water` và `for you`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`I have` đứng đầu, rồi `some water` và `for you`.",
+					"en": "`I have` comes first, then `some water` and `for you`."
+				}
+			},
+			"words": [
+				"some",
+				"for",
+				"I",
+				"you.",
+				"have",
+				"water"
+			],
+			"answer": "I have some water for you.",
+			"speaker": "Ben",
+			"transcript": "I have some water for you.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "nice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `I have some water for you.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I'm going to walk.",
+				"Thank you. That's very nice of you.",
+				"Are you here often?",
+				"Sure, I can walk."
+			],
+			"answer": "Thank you. That's very nice of you.",
+			"optionFeedback": [
+				"Câu này nói về đi bộ.",
+				"Đúng. Emma cảm ơn vì được mời nước.",
+				"Câu này hỏi lúc mới gặp.",
+				"Không đáp lời mời nước."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `I have some water for you.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `I have some water for you.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "I'm going to walk.",
+						"en": "I'm going to walk."
+					},
+					{
+						"vi": "Thank you. That's very nice of you.",
+						"en": "Thank you. That's very nice of you."
+					},
+					{
+						"vi": "Are you here often?",
+						"en": "Are you here often?"
+					},
+					{
+						"vi": "Sure, I can walk.",
+						"en": "Sure, I can walk."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về đi bộ.",
+						"en": "This is about walking."
+					},
+					{
+						"vi": "Đúng. Emma cảm ơn vì được mời nước.",
+						"en": "Correct. She thanks him."
+					},
+					{
+						"vi": "Câu này hỏi lúc mới gặp.",
+						"en": "This was the first question."
+					},
+					{
+						"vi": "Không đáp lời mời nước.",
+						"en": "This does not answer the offer."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Thank you. That's very nice of you.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-v6/meeting-at-the-park/audio/emma-06.mp3"
+		},
+		{
+			"id": 17,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Hi, Emma! It's ",
+						{
+							"id": "1",
+							"blank": "nice"
+						},
+						" to see you."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Hi, Ben! Are you here often?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"I'm going to walk around the ",
+						{
+							"id": "2",
+							"blank": "lake"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Emma",
+					"parts": [
+						"Do you want to walk together?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Sure, I can ",
+						{
+							"id": "3",
+							"blank": "walk"
+						},
+						" with you."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Emma",
+					"parts": [
+						"It's warm and sunny today."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, and the air is very ",
+						{
+							"id": "4",
+							"blank": "fresh"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"I can see the city from here."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"Let's sit on that ",
+						{
+							"id": "5",
+							"blank": "bench"
+						},
+						" for a minute."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Emma",
+					"parts": [
+						"Good idea. My feet are ",
+						{
+							"id": "6",
+							"blank": "tired"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"I have some water for you."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you. That's very nice of you."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Muốn làm gì với want to",
+			"explanation": "Dùng `want to + động từ` khi muốn làm gì. Hỏi người khác thì thêm __Do you__ phía trước.",
+			"example": "Do you want to walk together?",
+			"category": "grammar",
+			"extraExample": "I want to sit down.",
+			"localized": {
+				"title": {
+					"vi": "Muốn làm gì với want to",
+					"en": "Saying want to"
+				},
+				"explanation": {
+					"vi": "Dùng `want to + động từ` khi muốn làm gì. Hỏi người khác thì thêm __Do you__ phía trước.",
+					"en": "Use `want to + verb` for what you wish to do. Add __Do you__ to ask someone."
+				},
+				"extraExample": {
+					"vi": "Mình muốn ngồi nghỉ.",
+					"en": "I want to sit down."
+				}
+			}
+		},
+		{
+			"title": "Rủ rê với Let's",
+			"explanation": "Dùng `Let's + động từ` để rủ cùng làm. __Let's__ là cách nói ngắn của let us.",
+			"example": "Let's sit on that bench for a minute.",
+			"category": "grammar",
+			"extraExample": "Let's go.",
+			"localized": {
+				"title": {
+					"vi": "Rủ rê với Let's",
+					"en": "Suggesting with Let's"
+				},
+				"explanation": {
+					"vi": "Dùng `Let's + động từ` để rủ cùng làm. __Let's__ là cách nói ngắn của let us.",
+					"en": "Use `Let's + verb` to suggest doing something together. __Let's__ is short for let us."
+				},
+				"extraExample": {
+					"vi": "Mình đi thôi.",
+					"en": "Let's go."
+				}
+			}
+		}
+	]
+}

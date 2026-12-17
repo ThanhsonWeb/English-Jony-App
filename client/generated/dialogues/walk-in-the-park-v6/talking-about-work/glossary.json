@@ -1,0 +1,771 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "walk-in-the-park-v6",
+  "dialogueId": "talking-about-work",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, làm ở quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh."
+    }
+  },
+  "entries": {
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bit": {
+      "word": "bit",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-tired": {
+      "word": "tired",
+      "meaning": "mệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-a-bit": {
+      "word": "a bit",
+      "meaning": "một chút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "ừ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-classes": {
+      "word": "classes",
+      "meaning": "lớp học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "thế nào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "đang",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của cậu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "học viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-doing": {
+      "word": "doing",
+      "meaning": "học hành",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-they're": {
+      "word": "they're",
+      "meaning": "tụi nhỏ đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-doing-2": {
+      "word": "doing",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-well": {
+      "word": "well",
+      "meaning": "tốt",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "tụi nhỏ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-english": {
+      "word": "english",
+      "meaning": "tiếng Anh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-songs": {
+      "word": "songs",
+      "meaning": "bài hát",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-doing-well": {
+      "word": "doing well",
+      "meaning": "học tốt",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "đi làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-morning": {
+      "word": "morning",
+      "meaning": "buổi sáng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-start": {
+      "word": "start",
+      "meaning": "bắt đầu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-work-2": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "lúc",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-seven": {
+      "word": "seven",
+      "meaning": "bảy giờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "vậy là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-early": {
+      "word": "early",
+      "meaning": "sớm",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "trợ động từ be",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "quán cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "đông khách",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "lúc đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-yes-2": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "trước",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-work-3": {
+      "word": "work",
+      "meaning": "giờ làm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-working": {
+      "word": "working",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "rất thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-team": {
+      "word": "team",
+      "meaning": "nhóm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-friendly": {
+      "word": "friendly",
+      "meaning": "thân thiện",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-visit": {
+      "word": "visit",
+      "meaning": "ghé thăm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-friday": {
+      "word": "friday",
+      "meaning": "thứ Sáu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "pha",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-favorite": {
+      "word": "favorite",
+      "meaning": "yêu thích",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "đồ uống",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "You look a bit tired today.",
+      "translation": "Hôm nay trông cậu hơi mệt.",
+      "tokens": [
+        "You",
+        "look",
+        "a",
+        "bit",
+        "tired",
+        "today"
+      ],
+      "words": [
+        "word-you",
+        "word-look",
+        "word-a",
+        "word-bit",
+        "word-tired",
+        "word-today"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "a bit",
+          "entry": "phrase-a-bit"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Yes, I have many classes this week.",
+      "translation": "Ừ, tuần này mình có nhiều lớp.",
+      "tokens": [
+        "Yes",
+        "I",
+        "have",
+        "many",
+        "classes",
+        "this",
+        "week"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-have",
+        "word-many",
+        "word-classes",
+        "word-this",
+        "word-week"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "How are your students doing now?",
+      "translation": "Học viên của cậu dạo này sao rồi?",
+      "tokens": [
+        "How",
+        "are",
+        "your",
+        "students",
+        "doing",
+        "now"
+      ],
+      "words": [
+        "word-how",
+        "word-are",
+        "word-your",
+        "word-students",
+        "word-doing",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "They're doing well. They like English songs.",
+      "translation": "Tụi nhỏ học tốt. Chúng thích bài hát tiếng Anh.",
+      "tokens": [
+        "They're",
+        "doing",
+        "well",
+        "They",
+        "like",
+        "English",
+        "songs"
+      ],
+      "words": [
+        "word-they're",
+        "word-doing-2",
+        "word-well",
+        "word-they",
+        "word-like",
+        "word-english",
+        "word-songs"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "doing well",
+          "entry": "phrase-doing-well"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Do you work every morning, Ben?",
+      "translation": "Sáng nào cậu cũng đi làm hả Ben?",
+      "tokens": [
+        "Do",
+        "you",
+        "work",
+        "every",
+        "morning",
+        "Ben"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-work",
+        "word-every",
+        "word-morning",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Yes, I start work at seven.",
+      "translation": "Ừ, mình bắt đầu làm lúc bảy giờ.",
+      "tokens": [
+        "Yes",
+        "I",
+        "start",
+        "work",
+        "at",
+        "seven"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-start",
+        "word-work-2",
+        "word-at",
+        "word-seven"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "That's early! Is the café busy then?",
+      "translation": "Sớm vậy! Giờ đó quán có đông không?",
+      "tokens": [
+        "That's",
+        "early",
+        "Is",
+        "the",
+        "café",
+        "busy",
+        "then"
+      ],
+      "words": [
+        "word-that's",
+        "word-early",
+        "word-is",
+        "word-the",
+        "word-café",
+        "word-busy",
+        "word-then"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Yes, many people want coffee before work.",
+      "translation": "Đông, nhiều người muốn uống cà phê trước giờ làm.",
+      "tokens": [
+        "Yes",
+        "many",
+        "people",
+        "want",
+        "coffee",
+        "before",
+        "work"
+      ],
+      "words": [
+        "word-yes-2",
+        "word-many",
+        "word-people",
+        "word-want",
+        "word-coffee",
+        "word-before",
+        "word-work-3"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Do you like working there, Ben?",
+      "translation": "Cậu có thích làm ở đó không, Ben?",
+      "tokens": [
+        "Do",
+        "you",
+        "like",
+        "working",
+        "there",
+        "Ben"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-like",
+        "word-working",
+        "word-there",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "I love it. My team is friendly.",
+      "translation": "Mình thích lắm. Đồng nghiệp thân thiện.",
+      "tokens": [
+        "I",
+        "love",
+        "it",
+        "My",
+        "team",
+        "is",
+        "friendly"
+      ],
+      "words": [
+        "word-i",
+        "word-love",
+        "word-it",
+        "word-my",
+        "word-team",
+        "word-is-2",
+        "word-friendly"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "I can visit you on Friday.",
+      "translation": "Thứ Sáu mình ghé thăm cậu được.",
+      "tokens": [
+        "I",
+        "can",
+        "visit",
+        "you",
+        "on",
+        "Friday"
+      ],
+      "words": [
+        "word-i",
+        "word-can",
+        "word-visit",
+        "word-you",
+        "word-on",
+        "word-friday"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Great! I can make your favorite drink.",
+      "translation": "Tuyệt! Mình pha món cậu thích nhất.",
+      "tokens": [
+        "Great",
+        "I",
+        "can",
+        "make",
+        "your",
+        "favorite",
+        "drink"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-can",
+        "word-make",
+        "word-your",
+        "word-favorite",
+        "word-drink"
+      ],
+      "phrases": []
+    }
+  }
+}

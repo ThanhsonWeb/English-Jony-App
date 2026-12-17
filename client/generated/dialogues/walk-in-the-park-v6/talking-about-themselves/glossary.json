@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "walk-in-the-park-v6",
+  "dialogueId": "talking-about-themselves",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đến từ Chicago, làm ở quán cà phê."
+    }
+  },
+  "entries": {
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do-2": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của cậu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "rảnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-free-time": {
+      "word": "free time",
+      "meaning": "thời gian rảnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-cooking": {
+      "word": "cooking",
+      "meaning": "nấu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-dinner": {
+      "word": "dinner",
+      "meaning": "bữa tối",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-home": {
+      "word": "home",
+      "meaning": "nhà",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-fun": {
+      "word": "fun",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "mê",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-reading": {
+      "word": "reading",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-books": {
+      "word": "books",
+      "meaning": "sách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-read": {
+      "word": "read",
+      "meaning": "đọc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-park": {
+      "word": "park",
+      "meaning": "công viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-usually": {
+      "word": "usually",
+      "meaning": "thường",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "ngồi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-water": {
+      "word": "water",
+      "meaning": "nước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-sometimes": {
+      "word": "sometimes",
+      "meaning": "thỉnh thoảng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "chụp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-photos": {
+      "word": "photos",
+      "meaning": "ảnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-lake": {
+      "word": "lake",
+      "meaning": "hồ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật hả",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "được không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-show": {
+      "word": "show",
+      "meaning": "cho xem",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một tấm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-one-2": {
+      "word": "one",
+      "meaning": "tấm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-beautiful": {
+      "word": "beautiful",
+      "meaning": "đẹp",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-pink": {
+      "word": "pink",
+      "meaning": "màu hồng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-flowers": {
+      "word": "flowers",
+      "meaning": "hoa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-wow": {
+      "word": "wow",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-photo": {
+      "word": "photo",
+      "meaning": "ảnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-learning": {
+      "word": "learning",
+      "meaning": "tập",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-use": {
+      "word": "use",
+      "meaning": "dùng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-camera": {
+      "word": "camera",
+      "meaning": "máy ảnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-teach": {
+      "word": "teach",
+      "meaning": "dạy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-some": {
+      "word": "some",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày nào đó",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-some-day": {
+      "word": "some day",
+      "meaning": "một ngày nào đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-of-2": {
+      "word": "of",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "dĩ nhiên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can-2": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-practice": {
+      "word": "practice",
+      "meaning": "luyện tập",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "được chứ",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "What do you do in your free time?",
+      "translation": "Lúc rảnh cậu thường làm gì?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "do",
+        "in",
+        "your",
+        "free",
+        "time"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-do-2",
+        "word-in",
+        "word-your",
+        "word-free",
+        "word-time"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "free time",
+          "entry": "phrase-free-time"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "I like cooking dinner at home.",
+      "translation": "Mình thích nấu bữa tối ở nhà.",
+      "tokens": [
+        "I",
+        "like",
+        "cooking",
+        "dinner",
+        "at",
+        "home"
+      ],
+      "words": [
+        "word-i",
+        "word-like",
+        "word-cooking",
+        "word-dinner",
+        "word-at",
+        "word-home"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "That sounds fun. I love reading books.",
+      "translation": "Nghe vui đó. Mình mê đọc sách.",
+      "tokens": [
+        "That",
+        "sounds",
+        "fun",
+        "I",
+        "love",
+        "reading",
+        "books"
+      ],
+      "words": [
+        "word-that",
+        "word-sounds",
+        "word-fun",
+        "word-i",
+        "word-love",
+        "word-reading",
+        "word-books"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Do you read in this park?",
+      "translation": "Cậu có đọc sách ở công viên này không?",
+      "tokens": [
+        "Do",
+        "you",
+        "read",
+        "in",
+        "this",
+        "park"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-read",
+        "word-in",
+        "word-this",
+        "word-park"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "Yes, I usually sit near the water.",
+      "translation": "Có, mình thường ngồi gần mặt nước.",
+      "tokens": [
+        "Yes",
+        "I",
+        "usually",
+        "sit",
+        "near",
+        "the",
+        "water"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-usually",
+        "word-sit",
+        "word-near",
+        "word-the",
+        "word-water"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "I sometimes take photos of the lake.",
+      "translation": "Thỉnh thoảng mình chụp ảnh cái hồ.",
+      "tokens": [
+        "I",
+        "sometimes",
+        "take",
+        "photos",
+        "of",
+        "the",
+        "lake"
+      ],
+      "words": [
+        "word-i",
+        "word-sometimes",
+        "word-take",
+        "word-photos",
+        "word-of",
+        "word-the",
+        "word-lake"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Really? Can you show me one?",
+      "translation": "Thật hả? Cho mình xem một tấm được không?",
+      "tokens": [
+        "Really",
+        "Can",
+        "you",
+        "show",
+        "me",
+        "one"
+      ],
+      "words": [
+        "word-really",
+        "word-can",
+        "word-you",
+        "word-show",
+        "word-me",
+        "word-one"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Sure. This one has beautiful pink flowers.",
+      "translation": "Được. Tấm này có hoa hồng đẹp lắm.",
+      "tokens": [
+        "Sure",
+        "This",
+        "one",
+        "has",
+        "beautiful",
+        "pink",
+        "flowers"
+      ],
+      "words": [
+        "word-sure",
+        "word-this",
+        "word-one-2",
+        "word-has",
+        "word-beautiful",
+        "word-pink",
+        "word-flowers"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Wow, your photo is very beautiful.",
+      "translation": "Ôi, ảnh của cậu đẹp quá.",
+      "tokens": [
+        "Wow",
+        "your",
+        "photo",
+        "is",
+        "very",
+        "beautiful"
+      ],
+      "words": [
+        "word-wow",
+        "word-your",
+        "word-photo",
+        "word-is",
+        "word-very",
+        "word-beautiful"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Thanks. I'm learning to use my camera.",
+      "translation": "Cảm ơn. Mình đang tập dùng máy ảnh.",
+      "tokens": [
+        "Thanks",
+        "I'm",
+        "learning",
+        "to",
+        "use",
+        "my",
+        "camera"
+      ],
+      "words": [
+        "word-thanks",
+        "word-i'm",
+        "word-learning",
+        "word-to",
+        "word-use",
+        "word-my",
+        "word-camera"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Can you teach me some day?",
+      "translation": "Bữa nào cậu dạy mình được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "teach",
+        "me",
+        "some",
+        "day"
+      ],
+      "words": [
+        "word-can",
+        "word-you",
+        "word-teach",
+        "word-me",
+        "word-some",
+        "word-day"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "some day",
+          "entry": "phrase-some-day"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Of course. We can practice here together.",
+      "translation": "Được chứ. Mình tập chung ở đây luôn.",
+      "tokens": [
+        "Of",
+        "course",
+        "We",
+        "can",
+        "practice",
+        "here",
+        "together"
+      ],
+      "words": [
+        "word-of-2",
+        "word-course",
+        "word-we",
+        "word-can-2",
+        "word-practice",
+        "word-here",
+        "word-together"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    }
+  }
+}
