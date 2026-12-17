@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-v6",
+  "dialogueId": "talking-about-your-job",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn mới quen của Emma, đến từ Chicago, làm ở một quán cà phê."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    }
+  },
+  "entries": {
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do-2": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-what-do-you-do": {
+      "word": "what do you do",
+      "meaning": "bạn làm nghề gì",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-an": {
+      "word": "an",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-english": {
+      "word": "english",
+      "meaning": "tiếng Anh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-teacher": {
+      "word": "teacher",
+      "meaning": "giáo viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó thật là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bạn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-job": {
+      "word": "job",
+      "meaning": "công việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "rất thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-helping": {
+      "word": "helping",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "học viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "công việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-work-2": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "quán cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-make": {
+      "word": "make",
+      "meaning": "pha",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-coffee": {
+      "word": "coffee",
+      "meaning": "cà phê",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-every-day": {
+      "word": "every day",
+      "meaning": "mỗi ngày",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "trò chuyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "có",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-working": {
+      "word": "working",
+      "meaning": "đang làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-afternoon": {
+      "word": "afternoon",
+      "meaning": "buổi chiều",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-this-afternoon": {
+      "word": "this afternoon",
+      "meaning": "chiều nay",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-working-2": {
+      "word": "working",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-until": {
+      "word": "until",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-six": {
+      "word": "six",
+      "meaning": "sáu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-visit": {
+      "word": "visit",
+      "meaning": "ghé",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-great-2": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-make-2": {
+      "word": "make",
+      "meaning": "pha cho",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "What do you do here, Emma?",
+      "translation": "Bạn làm nghề gì ở đây vậy, Emma?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "do",
+        "here",
+        "Emma"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-do-2",
+        "word-here",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "What do you do",
+          "entry": "phrase-what-do-you-do"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "I'm an English teacher now.",
+      "translation": "Giờ mình là giáo viên tiếng Anh.",
+      "tokens": [
+        "I'm",
+        "an",
+        "English",
+        "teacher",
+        "now"
+      ],
+      "words": [
+        "word-i'm",
+        "word-an",
+        "word-english",
+        "word-teacher",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "That's great. Do you like your job?",
+      "translation": "Hay quá. Bạn có thích công việc đó không?",
+      "tokens": [
+        "That's",
+        "great",
+        "Do",
+        "you",
+        "like",
+        "your",
+        "job"
+      ],
+      "words": [
+        "word-that's",
+        "word-great",
+        "word-do",
+        "word-you",
+        "word-like",
+        "word-your",
+        "word-job"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Yes, I love helping my students.",
+      "translation": "Có, mình rất thích giúp học viên.",
+      "tokens": [
+        "Yes",
+        "I",
+        "love",
+        "helping",
+        "my",
+        "students"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-love",
+        "word-helping",
+        "word-my",
+        "word-students"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "What do you do for work?",
+      "translation": "Còn bạn làm công việc gì?",
+      "tokens": [
+        "What",
+        "do",
+        "you",
+        "do",
+        "for",
+        "work"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-you",
+        "word-do-2",
+        "word-for",
+        "word-work"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "I work at a small café.",
+      "translation": "Mình làm ở một quán cà phê nhỏ.",
+      "tokens": [
+        "I",
+        "work",
+        "at",
+        "a",
+        "small",
+        "café"
+      ],
+      "words": [
+        "word-i",
+        "word-work-2",
+        "word-at",
+        "word-a",
+        "word-small",
+        "word-café"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Do you make coffee every day?",
+      "translation": "Ngày nào bạn cũng pha cà phê à?",
+      "tokens": [
+        "Do",
+        "you",
+        "make",
+        "coffee",
+        "every",
+        "day"
+      ],
+      "words": [
+        "word-do",
+        "word-you",
+        "word-make",
+        "word-coffee",
+        "word-every",
+        "word-day"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "every day",
+          "entry": "phrase-every-day"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Yes, and I talk with many people.",
+      "translation": "Ừ, và mình trò chuyện với nhiều người.",
+      "tokens": [
+        "Yes",
+        "and",
+        "I",
+        "talk",
+        "with",
+        "many",
+        "people"
+      ],
+      "words": [
+        "word-yes",
+        "word-and",
+        "word-i",
+        "word-talk",
+        "word-with",
+        "word-many",
+        "word-people"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "Are you working this afternoon, Ben?",
+      "translation": "Chiều nay bạn có đi làm không, Ben?",
+      "tokens": [
+        "Are",
+        "you",
+        "working",
+        "this",
+        "afternoon",
+        "Ben"
+      ],
+      "words": [
+        "word-are",
+        "word-you",
+        "word-working",
+        "word-this",
+        "word-afternoon",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "this afternoon",
+          "entry": "phrase-this-afternoon"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Yes, I'm working until six today.",
+      "translation": "Có, hôm nay mình làm đến sáu giờ.",
+      "tokens": [
+        "Yes",
+        "I'm",
+        "working",
+        "until",
+        "six",
+        "today"
+      ],
+      "words": [
+        "word-yes",
+        "word-i'm-2",
+        "word-working-2",
+        "word-until",
+        "word-six",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Then I can visit your café.",
+      "translation": "Vậy mình có thể ghé quán của bạn.",
+      "tokens": [
+        "Then",
+        "I",
+        "can",
+        "visit",
+        "your",
+        "café"
+      ],
+      "words": [
+        "word-then",
+        "word-i",
+        "word-can",
+        "word-visit",
+        "word-your",
+        "word-café"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Great! I can make you coffee.",
+      "translation": "Tuyệt! Mình pha cà phê cho bạn.",
+      "tokens": [
+        "Great",
+        "I",
+        "can",
+        "make",
+        "you",
+        "coffee"
+      ],
+      "words": [
+        "word-great-2",
+        "word-i",
+        "word-can",
+        "word-make-2",
+        "word-you",
+        "word-coffee"
+      ],
+      "phrases": []
+    }
+  }
+}

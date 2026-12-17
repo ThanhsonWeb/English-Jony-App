@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-v6",
+  "dialogueId": "asking-names-and-countries",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn mới quen của Emma, đến từ Chicago, làm ở một quán cà phê."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "thật là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng vậy",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "thế nào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-making": {
+      "word": "making",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-cards": {
+      "word": "cards",
+      "meaning": "thẻ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-name-cards": {
+      "word": "name cards",
+      "meaning": "thẻ tên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-idea": {
+      "word": "idea",
+      "meaning": "ý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-spell": {
+      "word": "spell",
+      "meaning": "đánh vần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-yours": {
+      "word": "yours",
+      "meaning": "tên của bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-good-idea": {
+      "word": "good idea",
+      "meaning": "ý hay",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "nó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-e-m-m-a": {
+      "word": "e-m-m-a",
+      "meaning": "E-M-M-A (đánh vần tên Emma)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "còn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-yours-2": {
+      "word": "yours",
+      "meaning": "của bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-b-e-n": {
+      "word": "b-e-n",
+      "meaning": "B-E-N (đánh vần tên Ben)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's-3": {
+      "word": "it's",
+      "meaning": "nó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-short": {
+      "word": "short",
+      "meaning": "ngắn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-easy": {
+      "word": "easy",
+      "meaning": "dễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-are-2": {
+      "word": "are",
+      "meaning": "có phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-chicago": {
+      "word": "chicago",
+      "meaning": "Chicago",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-or": {
+      "word": "or",
+      "meaning": "hay",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "New (trong New York)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-york": {
+      "word": "york",
+      "meaning": "York",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-it's-4": {
+      "word": "it's",
+      "meaning": "ở đó thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-windy": {
+      "word": "windy",
+      "meaning": "nhiều gió",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-city": {
+      "word": "city",
+      "meaning": "thành phố",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "Đà (trong Đà Nẵng)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "Nẵng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-nice-2": {
+      "word": "nice",
+      "meaning": "đẹp",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-beaches": {
+      "word": "beaches",
+      "meaning": "bãi biển",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-visit": {
+      "word": "visit",
+      "meaning": "thăm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nơi đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-one-day": {
+      "word": "one day",
+      "meaning": "một ngày nào đó",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-summer": {
+      "word": "summer",
+      "meaning": "mùa hè",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "kể",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "thêm",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-later": {
+      "word": "later",
+      "meaning": "sau",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, Ben. It's nice to see you.",
+      "translation": "Chào Ben. Gặp lại bạn vui quá.",
+      "tokens": [
+        "Hi",
+        "Ben",
+        "It's",
+        "nice",
+        "to",
+        "see",
+        "you"
+      ],
+      "words": [
+        "word-hi",
+        "word-ben",
+        "word-it's",
+        "word-nice",
+        "word-to",
+        "word-see",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "You too. How are you today?",
+      "translation": "Mình cũng vậy. Hôm nay bạn thế nào?",
+      "tokens": [
+        "You",
+        "too",
+        "How",
+        "are",
+        "you",
+        "today"
+      ],
+      "words": [
+        "word-you",
+        "word-too",
+        "word-how",
+        "word-are",
+        "word-you",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "I'm making name cards for everyone.",
+      "translation": "Mình đang làm thẻ tên cho mọi người.",
+      "tokens": [
+        "I'm",
+        "making",
+        "name",
+        "cards",
+        "for",
+        "everyone"
+      ],
+      "words": [
+        "word-i'm",
+        "word-making",
+        "word-name",
+        "word-cards",
+        "word-for",
+        "word-everyone"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "name cards",
+          "entry": "phrase-name-cards"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Good idea. How do you spell yours?",
+      "translation": "Ý hay đó. Tên bạn đánh vần thế nào?",
+      "tokens": [
+        "Good",
+        "idea",
+        "How",
+        "do",
+        "you",
+        "spell",
+        "yours"
+      ],
+      "words": [
+        "word-good",
+        "word-idea",
+        "word-how",
+        "word-do",
+        "word-you",
+        "word-spell",
+        "word-yours"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Good idea",
+          "entry": "phrase-good-idea"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "It's E-M-M-A. What about yours?",
+      "translation": "Là E-M-M-A. Còn tên bạn?",
+      "tokens": [
+        "It's",
+        "E-M-M-A",
+        "What",
+        "about",
+        "yours"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-e-m-m-a",
+        "word-what",
+        "word-about",
+        "word-yours-2"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "B-E-N. It's short and easy.",
+      "translation": "B-E-N. Ngắn và dễ lắm.",
+      "tokens": [
+        "B-E-N",
+        "It's",
+        "short",
+        "and",
+        "easy"
+      ],
+      "words": [
+        "word-b-e-n",
+        "word-it's-3",
+        "word-short",
+        "word-and",
+        "word-easy"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "Are you from Chicago or New York?",
+      "translation": "Bạn đến từ Chicago hay New York?",
+      "tokens": [
+        "Are",
+        "you",
+        "from",
+        "Chicago",
+        "or",
+        "New",
+        "York"
+      ],
+      "words": [
+        "word-are-2",
+        "word-you",
+        "word-from",
+        "word-chicago",
+        "word-or",
+        "word-new",
+        "word-york"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "I'm from Chicago. It's windy.",
+      "translation": "Mình đến từ Chicago. Ở đó nhiều gió.",
+      "tokens": [
+        "I'm",
+        "from",
+        "Chicago",
+        "It's",
+        "windy"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-from",
+        "word-chicago",
+        "word-it's-4",
+        "word-windy"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "My city, Da Nang, has nice beaches.",
+      "translation": "Thành phố của mình, Đà Nẵng, có bãi biển đẹp.",
+      "tokens": [
+        "My",
+        "city",
+        "Da",
+        "Nang",
+        "has",
+        "nice",
+        "beaches"
+      ],
+      "words": [
+        "word-my",
+        "word-city",
+        "word-da",
+        "word-nang",
+        "word-has",
+        "word-nice-2",
+        "word-beaches"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "I want to visit it one day.",
+      "translation": "Một ngày nào đó mình muốn đến đó.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "visit",
+        "it",
+        "one",
+        "day"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-visit",
+        "word-it",
+        "word-one",
+        "word-day"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "one day",
+          "entry": "phrase-one-day"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "You can come in the summer.",
+      "translation": "Bạn có thể đến vào mùa hè.",
+      "tokens": [
+        "You",
+        "can",
+        "come",
+        "in",
+        "the",
+        "summer"
+      ],
+      "words": [
+        "word-you",
+        "word-can",
+        "word-come",
+        "word-in",
+        "word-the",
+        "word-summer"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Great! Please tell me more later.",
+      "translation": "Tuyệt! Lát nữa kể thêm cho mình nhé.",
+      "tokens": [
+        "Great",
+        "Please",
+        "tell",
+        "me",
+        "more",
+        "later"
+      ],
+      "words": [
+        "word-great",
+        "word-please",
+        "word-tell",
+        "word-me",
+        "word-more",
+        "word-later"
+      ],
+      "phrases": []
+    }
+  }
+}

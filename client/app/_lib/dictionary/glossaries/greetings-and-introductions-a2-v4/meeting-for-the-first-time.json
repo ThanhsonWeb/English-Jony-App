@@ -1,0 +1,1359 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-a2-v4",
+  "dialogueId": "meeting-for-the-first-time",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn mới quen của Emma, đến từ Chicago, làm ở một quán cà phê."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-came": {
+      "word": "came",
+      "meaning": "đã đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-learn": {
+      "word": "learn",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-spanish": {
+      "word": "spanish",
+      "meaning": "tiếng Tây Ban Nha",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-welcome": {
+      "word": "welcome",
+      "meaning": "chào mừng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "ngồi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "bên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "cạnh",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-window": {
+      "word": "window",
+      "meaning": "cửa sổ",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-week": {
+      "word": "week",
+      "meaning": "tuần",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-every-week": {
+      "word": "every week",
+      "meaning": "mỗi tuần",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-joined": {
+      "word": "joined",
+      "meaning": "đã tham gia",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "lớp học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-last": {
+      "word": "last",
+      "meaning": "trước",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-month": {
+      "word": "month",
+      "meaning": "tháng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-had": {
+      "word": "had",
+      "meaning": "đã có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "nhiều hơn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-last-month": {
+      "word": "last month",
+      "meaning": "tháng trước",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-moved": {
+      "word": "moved",
+      "meaning": "đã chuyển",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here-2": {
+      "word": "here",
+      "meaning": "đến đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-months": {
+      "word": "months",
+      "meaning": "tháng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-ago": {
+      "word": "ago",
+      "meaning": "trước",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-everything": {
+      "word": "everything",
+      "meaning": "mọi thứ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-still": {
+      "word": "still",
+      "meaning": "vẫn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới lạ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-months-ago": {
+      "word": "months ago",
+      "meaning": "vài tháng trước",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-did": {
+      "word": "did",
+      "meaning": "trợ động từ quá khứ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "trước khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-to-3": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-america": {
+      "word": "america",
+      "meaning": "nước Mỹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-lived": {
+      "word": "lived",
+      "meaning": "đã sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "Đà (trong Đà Nẵng)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "Nẵng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "nơi mà",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-warmer": {
+      "word": "warmer",
+      "meaning": "ấm hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "so với",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-town": {
+      "word": "town",
+      "meaning": "thị trấn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-like": {
+      "word": "like",
+      "meaning": "thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-teacher": {
+      "word": "teacher",
+      "meaning": "giáo viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-friendly": {
+      "word": "friendly",
+      "meaning": "thân thiện",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó thật là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "đã",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "chút",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nervous": {
+      "word": "nervous",
+      "meaning": "hồi hộp",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-walked": {
+      "word": "walked",
+      "meaning": "đã bước",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in-2": {
+      "word": "in",
+      "meaning": "vào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-a-little": {
+      "word": "a little",
+      "meaning": "hơi, một chút",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "nên",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-classmates": {
+      "word": "classmates",
+      "meaning": "bạn cùng lớp",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "họ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-love": {
+      "word": "love",
+      "meaning": "rất thích",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-helping": {
+      "word": "helping",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-new-2": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-students": {
+      "word": "students",
+      "meaning": "học viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "sẽ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-love-2": {
+      "word": "love",
+      "meaning": "rất muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-4": {
+      "word": "to",
+      "meaning": "(làm vậy)",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-isn't": {
+      "word": "isn't",
+      "meaning": "không",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good-2": {
+      "word": "good",
+      "meaning": "giỏi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-yet": {
+      "word": "yet",
+      "meaning": "(chưa)",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-would-love-to": {
+      "word": "would love to",
+      "meaning": "rất muốn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-nobody": {
+      "word": "nobody",
+      "meaning": "không ai",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-perfect": {
+      "word": "perfect",
+      "meaning": "hoàn hảo",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-here-3": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-practice": {
+      "word": "practice",
+      "meaning": "luyện tập",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-makes": {
+      "word": "makes",
+      "meaning": "làm cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-feel": {
+      "word": "feel",
+      "meaning": "cảm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-better": {
+      "word": "better",
+      "meaning": "tốt hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-come-2": {
+      "word": "come",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "nào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "mình sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-introduce": {
+      "word": "introduce",
+      "meaning": "giới thiệu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-5": {
+      "word": "to",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-starts": {
+      "word": "starts",
+      "meaning": "bắt đầu",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-come-on": {
+      "word": "come on",
+      "meaning": "đi nào",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, I'm Emma. I came here because I want to learn Spanish.",
+      "translation": "Chào bạn, mình là Emma. Mình đến đây vì muốn học tiếng Tây Ban Nha.",
+      "tokens": [
+        "Hi",
+        "I'm",
+        "Emma",
+        "I",
+        "came",
+        "here",
+        "because",
+        "I",
+        "want",
+        "to",
+        "learn",
+        "Spanish"
+      ],
+      "words": [
+        "word-hi",
+        "word-i'm",
+        "word-emma",
+        "word-i",
+        "word-came",
+        "word-here",
+        "word-because",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-learn",
+        "word-spanish"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Welcome, Emma! I'm Ben, and I sit next to the window.",
+      "translation": "Chào mừng Emma! Mình là Ben, mình ngồi cạnh cửa sổ.",
+      "tokens": [
+        "Welcome",
+        "Emma",
+        "I'm",
+        "Ben",
+        "and",
+        "I",
+        "sit",
+        "next",
+        "to",
+        "the",
+        "window"
+      ],
+      "words": [
+        "word-welcome",
+        "word-emma",
+        "word-i'm",
+        "word-ben",
+        "word-and",
+        "word-i",
+        "word-sit",
+        "word-next",
+        "word-to-2",
+        "word-the",
+        "word-window"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 8,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Nice to meet you. Do you come here every week?",
+      "translation": "Rất vui được gặp bạn. Tuần nào bạn cũng đến đây à?",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "Do",
+        "you",
+        "come",
+        "here",
+        "every",
+        "week"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-do",
+        "word-you",
+        "word-come",
+        "word-here",
+        "word-every",
+        "word-week"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "every week",
+          "entry": "phrase-every-week"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Yes, I joined the class last month when I had more time.",
+      "translation": "Ừ, mình vào lớp tháng trước, lúc rảnh hơn.",
+      "tokens": [
+        "Yes",
+        "I",
+        "joined",
+        "the",
+        "class",
+        "last",
+        "month",
+        "when",
+        "I",
+        "had",
+        "more",
+        "time"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-joined",
+        "word-the",
+        "word-class",
+        "word-last",
+        "word-month",
+        "word-when",
+        "word-i",
+        "word-had",
+        "word-more",
+        "word-time"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "last month",
+          "entry": "phrase-last-month"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Emma",
+      "text": "I moved here two months ago, so everything is still new.",
+      "translation": "Mình chuyển đến hai tháng trước, nên mọi thứ vẫn còn mới lạ.",
+      "tokens": [
+        "I",
+        "moved",
+        "here",
+        "two",
+        "months",
+        "ago",
+        "so",
+        "everything",
+        "is",
+        "still",
+        "new"
+      ],
+      "words": [
+        "word-i",
+        "word-moved",
+        "word-here-2",
+        "word-two",
+        "word-months",
+        "word-ago",
+        "word-so",
+        "word-everything",
+        "word-is",
+        "word-still",
+        "word-new"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "months ago",
+          "entry": "phrase-months-ago"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Where did you live before you came to America?",
+      "translation": "Trước khi đến Mỹ bạn sống ở đâu?",
+      "tokens": [
+        "Where",
+        "did",
+        "you",
+        "live",
+        "before",
+        "you",
+        "came",
+        "to",
+        "America"
+      ],
+      "words": [
+        "word-where",
+        "word-did",
+        "word-you",
+        "word-live",
+        "word-before",
+        "word-you",
+        "word-came",
+        "word-to-3",
+        "word-america"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "I lived in Da Nang, which is warmer than this town.",
+      "translation": "Mình sống ở Đà Nẵng, nơi ấm hơn thị trấn này.",
+      "tokens": [
+        "I",
+        "lived",
+        "in",
+        "Da",
+        "Nang",
+        "which",
+        "is",
+        "warmer",
+        "than",
+        "this",
+        "town"
+      ],
+      "words": [
+        "word-i",
+        "word-lived",
+        "word-in",
+        "word-da",
+        "word-nang",
+        "word-which",
+        "word-is",
+        "word-warmer",
+        "word-than",
+        "word-this",
+        "word-town"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "You will like this class because the teacher is very friendly.",
+      "translation": "Bạn sẽ thích lớp này vì giáo viên rất thân thiện.",
+      "tokens": [
+        "You",
+        "will",
+        "like",
+        "this",
+        "class",
+        "because",
+        "the",
+        "teacher",
+        "is",
+        "very",
+        "friendly"
+      ],
+      "words": [
+        "word-you",
+        "word-will",
+        "word-like",
+        "word-this",
+        "word-class",
+        "word-because",
+        "word-the",
+        "word-teacher",
+        "word-is",
+        "word-very",
+        "word-friendly"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Emma",
+      "text": "That's good. I was a little nervous when I walked in.",
+      "translation": "Vậy thì tốt. Lúc bước vào mình hơi hồi hộp.",
+      "tokens": [
+        "That's",
+        "good",
+        "I",
+        "was",
+        "a",
+        "little",
+        "nervous",
+        "when",
+        "I",
+        "walked",
+        "in"
+      ],
+      "words": [
+        "word-that's",
+        "word-good",
+        "word-i",
+        "word-was",
+        "word-a",
+        "word-little",
+        "word-nervous",
+        "word-when",
+        "word-i",
+        "word-walked",
+        "word-in-2"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "a little",
+          "entry": "phrase-a-little"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "You should meet my classmates, because they love helping new students.",
+      "translation": "Bạn nên gặp các bạn cùng lớp, họ thích giúp người mới lắm.",
+      "tokens": [
+        "You",
+        "should",
+        "meet",
+        "my",
+        "classmates",
+        "because",
+        "they",
+        "love",
+        "helping",
+        "new",
+        "students"
+      ],
+      "words": [
+        "word-you",
+        "word-should",
+        "word-meet",
+        "word-my",
+        "word-classmates",
+        "word-because",
+        "word-they",
+        "word-love",
+        "word-helping",
+        "word-new-2",
+        "word-students"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "I would love to, but my Spanish isn't very good yet.",
+      "translation": "Mình thích lắm, nhưng tiếng Tây Ban Nha của mình chưa giỏi.",
+      "tokens": [
+        "I",
+        "would",
+        "love",
+        "to",
+        "but",
+        "my",
+        "Spanish",
+        "isn't",
+        "very",
+        "good",
+        "yet"
+      ],
+      "words": [
+        "word-i",
+        "word-would",
+        "word-love-2",
+        "word-to-4",
+        "word-but",
+        "word-my",
+        "word-spanish",
+        "word-isn't",
+        "word-very",
+        "word-good-2",
+        "word-yet"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 3,
+          "text": "would love to",
+          "entry": "phrase-would-love-to"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Don't worry. Nobody is perfect here, and we can practice together.",
+      "translation": "Đừng lo. Ở đây chẳng ai giỏi hết, tụi mình luyện cùng nhau.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "Nobody",
+        "is",
+        "perfect",
+        "here",
+        "and",
+        "we",
+        "can",
+        "practice",
+        "together"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-nobody",
+        "word-is",
+        "word-perfect",
+        "word-here-3",
+        "word-and",
+        "word-we",
+        "word-can",
+        "word-practice",
+        "word-together"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Emma",
+      "text": "Thank you. That makes me feel much better about tonight.",
+      "translation": "Cảm ơn bạn. Nghe vậy mình thấy yên tâm hơn nhiều về tối nay.",
+      "tokens": [
+        "Thank",
+        "you",
+        "That",
+        "makes",
+        "me",
+        "feel",
+        "much",
+        "better",
+        "about",
+        "tonight"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-that",
+        "word-makes",
+        "word-me",
+        "word-feel",
+        "word-much",
+        "word-better",
+        "word-about",
+        "word-tonight"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Ben",
+      "text": "Come on, then. I'll introduce you to everyone before class starts.",
+      "translation": "Vậy đi nào. Mình giới thiệu bạn với mọi người trước khi vào học.",
+      "tokens": [
+        "Come",
+        "on",
+        "then",
+        "I'll",
+        "introduce",
+        "you",
+        "to",
+        "everyone",
+        "before",
+        "class",
+        "starts"
+      ],
+      "words": [
+        "word-come-2",
+        "word-on",
+        "word-then",
+        "word-i'll",
+        "word-introduce",
+        "word-you",
+        "word-to-5",
+        "word-everyone",
+        "word-before",
+        "word-class",
+        "word-starts"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Come on",
+          "entry": "phrase-come-on"
+        }
+      ]
+    }
+  }
+}

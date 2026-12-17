@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — dialogue: greetings-and-introductions-a2-v4/asking-names-and-countries
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=greetings-and-introductions-a2-v4, dialogueId=asking-names-and-countries, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- greetings-and-introductions-a2-v4 asking-names-and-countries
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-a2-v4",
+    "dialogueId": "asking-names-and-countries",
+    "title": "Hỏi tên và quê quán",
+    "level": "a2",
+    "situation": "Ben cần điền phiếu đăng ký và nhờ Emma giúp. Hai bạn đánh vần tên rồi kể về Đà Nẵng.",
+    "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân (thử v4)",
+        "en": "Greetings and Introductions (v4 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A2 v4: chào hỏi và giới thiệu bản thân.",
+        "en": "A2 v4 rules test: greetings and introductions."
+      },
+      "title": {
+        "vi": "Hỏi tên và quê quán",
+        "en": "Asking Names and Countries"
+      },
+      "description": {
+        "vi": "Ben cần điền phiếu đăng ký và nhờ Emma giúp. Hai bạn đánh vần tên rồi kể về Đà Nẵng.",
+        "en": "Ben needs help with a sign-up form. They spell names and then talk about Da Nang."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Ben",
+      "text": "Hi again, Emma. I'm filling in this form, but I need help.",
+      "translation": "Chào Emma. Mình đang điền phiếu này nhưng cần giúp.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Sure, I can help you if you show me the paper.",
+      "translation": "Được, mình giúp được nếu bạn cho mình xem tờ giấy.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Ben",
+      "text": "They want your full name, so how do you spell it?",
+      "translation": "Họ cần họ tên đầy đủ của bạn, vậy đánh vần thế nào?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "My first name is E-M-M-A, and my family name is Tran.",
+      "translation": "Tên mình là E-M-M-A, còn họ là Trần.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Did you grow up in Da Nang, or did you move there?",
+      "translation": "Bạn lớn lên ở Đà Nẵng hay sau này mới chuyển đến?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "I grew up there, but I left when I was twenty.",
+      "translation": "Mình lớn lên ở đó, nhưng năm hai mươi tuổi thì đi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Is Da Nang bigger than Chicago, or is it smaller?",
+      "translation": "Đà Nẵng lớn hơn Chicago hay nhỏ hơn?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "It's much smaller, but the beaches are more beautiful.",
+      "translation": "Nhỏ hơn nhiều, nhưng bãi biển đẹp hơn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "I have to visit one day because I really love the sea.",
+      "translation": "Hôm nào mình phải đến mới được, vì mình rất thích biển.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "You should go in April, when the weather is not too hot.",
+      "translation": "Bạn nên đi vào tháng Tư, lúc trời chưa nóng lắm.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "That sounds perfect. What will I need to bring with me?",
+      "translation": "Nghe tuyệt đó. Mình sẽ cần mang theo gì?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Bring light clothes and a hat, because the sun is strong.",
+      "translation": "Mang quần áo mỏng và mũ, vì nắng gắt lắm.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-06.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Ben",
+      "text": "Thanks. Could you write the names of some good places?",
+      "translation": "Cảm ơn. Bạn ghi giúp mình tên vài chỗ hay được không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-07.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Emma",
+      "text": "Of course. I'll write them on the back of this form.",
+      "translation": "Được chứ. Mình sẽ ghi ở mặt sau tờ phiếu này.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-07.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "form",
+      "pronunciation": "/fɔːrm/",
+      "meaning": "phiếu, mẫu đơn",
+      "example": "Hi again, Emma. I'm filling in this form, but I need help.",
+      "exampleVietnamese": "Chào Emma. Mình đang điền phiếu này nhưng cần giúp."
+    },
+    {
+      "word": "spell",
+      "pronunciation": "/spel/",
+      "meaning": "đánh vần",
+      "example": "They want your full name, so how do you spell it?",
+      "exampleVietnamese": "Họ cần họ tên đầy đủ của bạn, vậy đánh vần thế nào?"
+    },
+    {
+      "word": "weather",
+      "pronunciation": "/ˈweðər/",
+      "meaning": "thời tiết",
+      "example": "You should go in April, when the weather is not too hot.",
+      "exampleVietnamese": "Bạn nên đi vào tháng Tư, lúc trời chưa nóng lắm."
+    },
+    {
+      "word": "light",
+      "pronunciation": "/laɪt/",
+      "meaning": "mỏng, nhẹ",
+      "example": "Bring light clothes and a hat, because the sun is strong.",
+      "exampleVietnamese": "Mang quần áo mỏng và mũ, vì nắng gắt lắm."
+    },
+    {
+      "word": "strong",
+      "pronunciation": "/strɔːŋ/",
+      "meaning": "gắt, mạnh",
+      "example": "Bring light clothes and a hat, because the sun is strong.",
+      "exampleVietnamese": "Mang quần áo mỏng và mũ, vì nắng gắt lắm."
+    },
+    {
+      "word": "beautiful",
+      "pronunciation": "/ˈbjuːtɪfəl/",
+      "meaning": "đẹp",
+      "example": "It's much smaller, but the beaches are more beautiful.",
+      "exampleVietnamese": "Nhỏ hơn nhiều, nhưng bãi biển đẹp hơn."
+    },
+    {
+      "word": "filling in",
+      "pronunciation": "/ˈfɪlɪŋ ɪn/",
+      "meaning": "đang điền",
+      "example": "Hi again, Emma. I'm filling in this form, but I need help.",
+      "exampleVietnamese": "Chào Emma. Mình đang điền phiếu này nhưng cần giúp."
+    },
+    {
+      "word": "full name",
+      "pronunciation": "/fʊl neɪm/",
+      "meaning": "họ tên đầy đủ",
+      "example": "They want your full name, so how do you spell it?",
+      "exampleVietnamese": "Họ cần họ tên đầy đủ của bạn, vậy đánh vần thế nào?"
+    },
+    {
+      "word": "family name",
+      "pronunciation": "/ˈfæməli neɪm/",
+      "meaning": "họ",
+      "example": "My first name is E-M-M-A, and my family name is Tran.",
+      "exampleVietnamese": "Tên mình là E-M-M-A, còn họ là Trần."
+    },
+    {
+      "word": "grow up",
+      "pronunciation": "/ɡroʊ ʌp/",
+      "meaning": "lớn lên",
+      "example": "Did you grow up in Da Nang, or did you move there?",
+      "exampleVietnamese": "Bạn lớn lên ở Đà Nẵng hay sau này mới chuyển đến?"
+    }
+  ]
+}

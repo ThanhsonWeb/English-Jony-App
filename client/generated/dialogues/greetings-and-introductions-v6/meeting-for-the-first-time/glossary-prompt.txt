@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: greetings-and-introductions-v6/meeting-for-the-first-time
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=greetings-and-introductions-v6, dialogueId=meeting-for-the-first-time, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- greetings-and-introductions-v6 meeting-for-the-first-time
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-v6",
+    "dialogueId": "meeting-for-the-first-time",
+    "title": "Gặp nhau lần đầu",
+    "level": "a1",
+    "situation": "Emma mới đến câu lạc bộ. Ben chào đón, hỏi quê của Emma và mời Emma uống trà.",
+    "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân (thử v6)",
+        "en": "Greetings and Introductions (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: chào hỏi và giới thiệu bản thân.",
+        "en": "A1 v6 rules test: greetings and introductions."
+      },
+      "title": {
+        "vi": "Gặp nhau lần đầu",
+        "en": "Meeting for the First Time"
+      },
+      "description": {
+        "vi": "Emma mới đến câu lạc bộ. Ben chào đón, hỏi quê của Emma và mời Emma uống trà.",
+        "en": "Emma is new at the club. Ben welcomes her, asks where she comes from and shows her the free tea."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "Hi, I'm new here. My name is Emma.",
+      "translation": "Chào bạn, mình mới đến. Mình tên là Emma.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Welcome! My name is Ben.",
+      "translation": "Chào mừng bạn! Mình tên là Ben.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma.",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Ben",
+      "text": "Where do you come from, Emma?",
+      "translation": "Bạn đến từ đâu vậy, Emma?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Emma",
+      "text": "I come from Da Nang, in Vietnam.",
+      "translation": "Mình đến từ Đà Nẵng, ở Việt Nam.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "What about you? Do you live here?",
+      "translation": "Còn bạn thì sao? Bạn sống ở đây à?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "Yes, I live near this building.",
+      "translation": "Đúng vậy, mình sống gần tòa nhà này.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "There's free tea on that table.",
+      "translation": "Trên bàn kia có trà miễn phí đó.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Emma",
+      "text": "Great. I want a cup of tea.",
+      "translation": "Hay quá. Mình muốn một tách trà.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Come with me. I can show you.",
+      "translation": "Đi với mình. Mình chỉ cho bạn.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/ben-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Thank you. You're very kind.",
+      "translation": "Cảm ơn bạn. Bạn tốt bụng quá.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/meeting-for-the-first-time/audio/emma-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "new",
+      "pronunciation": "/nuː/",
+      "meaning": "mới",
+      "example": "Hi, I'm new here. My name is Emma.",
+      "exampleVietnamese": "Chào bạn, mình mới đến. Mình tên là Emma."
+    },
+    {
+      "word": "welcome",
+      "pronunciation": "/ˈwelkəm/",
+      "meaning": "chào mừng",
+      "example": "Welcome! My name is Ben.",
+      "exampleVietnamese": "Chào mừng bạn! Mình tên là Ben."
+    },
+    {
+      "word": "come from",
+      "pronunciation": "/kʌm frʌm/",
+      "meaning": "đến từ",
+      "example": "Where do you come from, Emma?",
+      "exampleVietnamese": "Bạn đến từ đâu vậy, Emma?"
+    },
+    {
+      "word": "near",
+      "pronunciation": "/nɪr/",
+      "meaning": "gần",
+      "example": "Yes, I live near this building.",
+      "exampleVietnamese": "Đúng vậy, mình sống gần tòa nhà này."
+    },
+    {
+      "word": "free",
+      "pronunciation": "/friː/",
+      "meaning": "miễn phí",
+      "example": "There's free tea on that table.",
+      "exampleVietnamese": "Trên bàn kia có trà miễn phí đó."
+    },
+    {
+      "word": "cup",
+      "pronunciation": "/kʌp/",
+      "meaning": "tách, cốc",
+      "example": "Great. I want a cup of tea.",
+      "exampleVietnamese": "Hay quá. Mình muốn một tách trà."
+    },
+    {
+      "word": "kind",
+      "pronunciation": "/kaɪnd/",
+      "meaning": "tốt bụng",
+      "example": "Thank you. You're very kind.",
+      "exampleVietnamese": "Cảm ơn bạn. Bạn tốt bụng quá."
+    }
+  ]
+}

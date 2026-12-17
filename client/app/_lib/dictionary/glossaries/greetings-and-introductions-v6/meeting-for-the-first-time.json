@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-v6",
+  "dialogueId": "meeting-for-the-first-time",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đến từ Đà Nẵng, giáo viên tiếng Anh sống ở Mỹ."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Bạn mới quen của Emma, đến từ Chicago, làm ở một quán cà phê."
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới đến",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "Emma",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-welcome": {
+      "word": "welcome",
+      "meaning": "chào mừng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-nice-to-meet-you": {
+      "word": "nice to meet you",
+      "meaning": "rất vui được gặp bạn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-come-from": {
+      "word": "come from",
+      "meaning": "đến từ",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "Đà (trong Đà Nẵng)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "Nẵng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-vietnam": {
+      "word": "vietnam",
+      "meaning": "Việt Nam",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì, thế nào",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-what-about-you": {
+      "word": "what about you",
+      "meaning": "còn bạn thì sao",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "đúng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "gần",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-school": {
+      "word": "school",
+      "meaning": "trường học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-there's": {
+      "word": "there's",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "còn trống",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-chair": {
+      "word": "chair",
+      "meaning": "cái ghế",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-next": {
+      "word": "next",
+      "meaning": "bên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "cạnh",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-next-to": {
+      "word": "next to",
+      "meaning": "bên cạnh",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "có phải",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-spanish": {
+      "word": "spanish",
+      "meaning": "tiếng Tây Ban Nha",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-class": {
+      "word": "class",
+      "meaning": "lớp học",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-hard": {
+      "word": "hard",
+      "meaning": "khó",
+      "pos": [
+        "adj"
+      ]
+    },
+    "phrase-spanish-class": {
+      "word": "spanish class",
+      "meaning": "lớp tiếng Tây Ban Nha",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "bạn thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-kind": {
+      "word": "kind",
+      "meaning": "tốt bụng",
+      "pos": [
+        "adj"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, I'm new here. My name is Emma.",
+      "translation": "Chào bạn, mình mới đến. Mình tên là Emma.",
+      "tokens": [
+        "Hi",
+        "I'm",
+        "new",
+        "here",
+        "My",
+        "name",
+        "is",
+        "Emma"
+      ],
+      "words": [
+        "word-hi",
+        "word-i'm",
+        "word-new",
+        "word-here",
+        "word-my",
+        "word-name",
+        "word-is",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Welcome! My name is Ben.",
+      "translation": "Chào mừng bạn! Mình tên là Ben.",
+      "tokens": [
+        "Welcome",
+        "My",
+        "name",
+        "is",
+        "Ben"
+      ],
+      "words": [
+        "word-welcome",
+        "word-my",
+        "word-name",
+        "word-is",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "Ben"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-ben"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 3,
+          "text": "Nice to meet you",
+          "entry": "phrase-nice-to-meet-you"
+        }
+      ]
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma.",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "Emma"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-too",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Where do you come from, Emma?",
+      "translation": "Bạn đến từ đâu vậy, Emma?",
+      "tokens": [
+        "Where",
+        "do",
+        "you",
+        "come",
+        "from",
+        "Emma"
+      ],
+      "words": [
+        "word-where",
+        "word-do",
+        "word-you",
+        "word-come",
+        "word-from",
+        "word-emma"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "come from",
+          "entry": "phrase-come-from"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I come from Da Nang, in Vietnam.",
+      "translation": "Mình đến từ Đà Nẵng, ở Việt Nam.",
+      "tokens": [
+        "I",
+        "come",
+        "from",
+        "Da",
+        "Nang",
+        "in",
+        "Vietnam"
+      ],
+      "words": [
+        "word-i",
+        "word-come",
+        "word-from",
+        "word-da",
+        "word-nang",
+        "word-in",
+        "word-vietnam"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "What about you? Do you live here?",
+      "translation": "Còn bạn thì sao? Bạn sống ở đây à?",
+      "tokens": [
+        "What",
+        "about",
+        "you",
+        "Do",
+        "you",
+        "live",
+        "here"
+      ],
+      "words": [
+        "word-what",
+        "word-about",
+        "word-you",
+        "word-do",
+        "word-you",
+        "word-live",
+        "word-here"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "What about you",
+          "entry": "phrase-what-about-you"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Yes, I live near this school.",
+      "translation": "Đúng vậy, mình sống gần trường này.",
+      "tokens": [
+        "Yes",
+        "I",
+        "live",
+        "near",
+        "this",
+        "school"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-live",
+        "word-near",
+        "word-this",
+        "word-school"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "There's a free chair next to me.",
+      "translation": "Cạnh mình còn một ghế trống đó.",
+      "tokens": [
+        "There's",
+        "a",
+        "free",
+        "chair",
+        "next",
+        "to",
+        "me"
+      ],
+      "words": [
+        "word-there's",
+        "word-a",
+        "word-free",
+        "word-chair",
+        "word-next",
+        "word-to-2",
+        "word-me"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "next to",
+          "entry": "phrase-next-to"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Thanks. Is the Spanish class hard?",
+      "translation": "Cảm ơn. Lớp tiếng Tây Ban Nha có khó không?",
+      "tokens": [
+        "Thanks",
+        "Is",
+        "the",
+        "Spanish",
+        "class",
+        "hard"
+      ],
+      "words": [
+        "word-thanks",
+        "word-is-2",
+        "word-the",
+        "word-spanish",
+        "word-class",
+        "word-hard"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "Spanish class",
+          "entry": "phrase-spanish-class"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Don't worry. I can help you.",
+      "translation": "Đừng lo. Mình giúp bạn được.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "I",
+        "can",
+        "help",
+        "you"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-i",
+        "word-can",
+        "word-help",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thank you. You're very kind.",
+      "translation": "Cảm ơn bạn. Bạn tốt bụng quá.",
+      "tokens": [
+        "Thank",
+        "you",
+        "You're",
+        "very",
+        "kind"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-you're",
+        "word-very",
+        "word-kind"
+      ],
+      "phrases": []
+    }
+  }
+}

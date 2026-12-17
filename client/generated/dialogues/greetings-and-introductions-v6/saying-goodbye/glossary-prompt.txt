@@ -1,0 +1,231 @@
+StudyJony contextual glossary authoring — dialogue: greetings-and-introductions-v6/saying-goodbye
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=greetings-and-introductions-v6, dialogueId=saying-goodbye, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- greetings-and-introductions-v6 saying-goodbye
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "greetings-and-introductions-v6",
+    "dialogueId": "saying-goodbye",
+    "title": "Chào tạm biệt",
+    "level": "a1",
+    "situation": "Trời đã muộn. Ben và Emma cảm ơn nhau, hẹn tuần sau gặp lại rồi chào tạm biệt.",
+    "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+    "thumbnail": "/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Giới thiệu bản thân (thử v6)",
+        "en": "Greetings and Introductions (v6 test)"
+      },
+      "courseDescription": {
+        "vi": "Bài thử nghiệm luật A1 v6: chào hỏi và giới thiệu bản thân.",
+        "en": "A1 v6 rules test: greetings and introductions."
+      },
+      "title": {
+        "vi": "Chào tạm biệt",
+        "en": "Saying Goodbye"
+      },
+      "description": {
+        "vi": "Trời đã muộn. Ben và Emma cảm ơn nhau, hẹn tuần sau gặp lại rồi chào tạm biệt.",
+        "en": "It is getting late. Ben and Emma thank each other, plan to meet next week and say goodbye."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "It's getting late now, Ben.",
+      "translation": "Giờ muộn rồi đó, Ben.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Yes, time goes fast with friends.",
+      "translation": "Ừ, ở với bạn bè thời gian trôi nhanh thật.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "I need to go home now.",
+      "translation": "Giờ mình phải về nhà.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "Thank you for coming to the party.",
+      "translation": "Cảm ơn bạn đã đến bữa tiệc.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "I'm really happy to be here.",
+      "translation": "Mình rất vui khi được ở đây.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "Are you coming again next week?",
+      "translation": "Tuần sau bạn có đến nữa không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "Yes, I'm going to come early.",
+      "translation": "Có, mình sẽ đến sớm.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "We can have coffee before the event.",
+      "translation": "Mình có thể uống cà phê trước buổi gặp.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "That sounds good. I can bring cake.",
+      "translation": "Nghe hay đó. Mình mang bánh được.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Do you need a ride home tonight?",
+      "translation": "Tối nay bạn có cần đi nhờ về không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Emma",
+      "text": "No, thank you. My bus is coming.",
+      "translation": "Không, cảm ơn bạn. Xe buýt sắp tới rồi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/emma-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ben",
+      "text": "Okay. Goodbye, Emma. Have a safe trip!",
+      "translation": "Được. Tạm biệt Emma. Đi đường bình an nhé!",
+      "practicePriority": "important",
+      "scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+      "audioUrl": "/dialogue/greetings-and-introductions-v6/saying-goodbye/audio/ben-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "late",
+      "pronunciation": "/leɪt/",
+      "meaning": "muộn",
+      "example": "It's getting late now, Ben.",
+      "exampleVietnamese": "Giờ muộn rồi đó, Ben."
+    },
+    {
+      "word": "party",
+      "pronunciation": "/ˈpɑːrti/",
+      "meaning": "bữa tiệc",
+      "example": "Thank you for coming to the party.",
+      "exampleVietnamese": "Cảm ơn bạn đã đến bữa tiệc."
+    },
+    {
+      "word": "next week",
+      "pronunciation": "/nekst wiːk/",
+      "meaning": "tuần sau",
+      "example": "Are you coming again next week?",
+      "exampleVietnamese": "Tuần sau bạn có đến nữa không?"
+    },
+    {
+      "word": "early",
+      "pronunciation": "/ˈɜːrli/",
+      "meaning": "sớm",
+      "example": "Yes, I'm going to come early.",
+      "exampleVietnamese": "Có, mình sẽ đến sớm."
+    },
+    {
+      "word": "bring",
+      "pronunciation": "/brɪŋ/",
+      "meaning": "mang theo",
+      "example": "That sounds good. I can bring cake.",
+      "exampleVietnamese": "Nghe hay đó. Mình mang bánh được."
+    },
+    {
+      "word": "ride",
+      "pronunciation": "/raɪd/",
+      "meaning": "chuyến đi nhờ xe",
+      "example": "Do you need a ride home tonight?",
+      "exampleVietnamese": "Tối nay bạn có cần đi nhờ về không?"
+    },
+    {
+      "word": "safe",
+      "pronunciation": "/seɪf/",
+      "meaning": "an toàn, bình an",
+      "example": "Okay. Goodbye, Emma. Have a safe trip!",
+      "exampleVietnamese": "Được. Tạm biệt Emma. Đi đường bình an nhé!"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "greetings-and-introductions-v6",
+  "dialogueId": "meeting-for-the-first-time",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-hi": {
+      "word": "hi",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "",
+      "pos": []
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "",
+      "pos": []
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-emma": {
+      "word": "emma",
+      "meaning": "",
+      "pos": []
+    },
+    "word-welcome": {
+      "word": "welcome",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ben": {
+      "word": "ben",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "",
+      "pos": []
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "",
+      "pos": []
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "",
+      "pos": []
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-come": {
+      "word": "come",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-da": {
+      "word": "da",
+      "meaning": "",
+      "pos": []
+    },
+    "word-nang": {
+      "word": "nang",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-vietnam": {
+      "word": "vietnam",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "",
+      "pos": []
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-near": {
+      "word": "near",
+      "meaning": "",
+      "pos": []
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "",
+      "pos": []
+    },
+    "word-building": {
+      "word": "building",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-free": {
+      "word": "free",
+      "meaning": "",
+      "pos": []
+    },
+    "word-tea": {
+      "word": "tea",
+      "meaning": "",
+      "pos": []
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "",
+      "pos": []
+    },
+    "word-table": {
+      "word": "table",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-cup": {
+      "word": "cup",
+      "meaning": "",
+      "pos": []
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "",
+      "pos": []
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "",
+      "pos": []
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-show": {
+      "word": "show",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-kind": {
+      "word": "kind",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Hi, I'm new here. My name is Emma.",
+      "translation": "Chào bạn, mình mới đến. Mình tên là Emma.",
+      "tokens": [
+        "Hi",
+        "I'm",
+        "new",
+        "here",
+        "My",
+        "name",
+        "is",
+        "Emma"
+      ],
+      "words": [
+        "word-hi",
+        "word-i'm",
+        "word-new",
+        "word-here",
+        "word-my",
+        "word-name",
+        "word-is",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Welcome! My name is Ben.",
+      "translation": "Chào mừng bạn! Mình tên là Ben.",
+      "tokens": [
+        "Welcome",
+        "My",
+        "name",
+        "is",
+        "Ben"
+      ],
+      "words": [
+        "word-welcome",
+        "word-my",
+        "word-name",
+        "word-is",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "Nice to meet you, Ben.",
+      "translation": "Rất vui được gặp bạn, Ben.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "Ben"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-ben"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Nice to meet you too, Emma.",
+      "translation": "Mình cũng rất vui được gặp bạn, Emma.",
+      "tokens": [
+        "Nice",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "Emma"
+      ],
+      "words": [
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you",
+        "word-too",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "Where do you come from, Emma?",
+      "translation": "Bạn đến từ đâu vậy, Emma?",
+      "tokens": [
+        "Where",
+        "do",
+        "you",
+        "come",
+        "from",
+        "Emma"
+      ],
+      "words": [
+        "word-where",
+        "word-do",
+        "word-you",
+        "word-come",
+        "word-from",
+        "word-emma"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "I come from Da Nang, in Vietnam.",
+      "translation": "Mình đến từ Đà Nẵng, ở Việt Nam.",
+      "tokens": [
+        "I",
+        "come",
+        "from",
+        "Da",
+        "Nang",
+        "in",
+        "Vietnam"
+      ],
+      "words": [
+        "word-i",
+        "word-come",
+        "word-from",
+        "word-da",
+        "word-nang",
+        "word-in",
+        "word-vietnam"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "What about you? Do you live here?",
+      "translation": "Còn bạn thì sao? Bạn sống ở đây à?",
+      "tokens": [
+        "What",
+        "about",
+        "you",
+        "Do",
+        "you",
+        "live",
+        "here"
+      ],
+      "words": [
+        "word-what",
+        "word-about",
+        "word-you",
+        "word-do",
+        "word-you",
+        "word-live",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Yes, I live near this building.",
+      "translation": "Đúng vậy, mình sống gần tòa nhà này.",
+      "tokens": [
+        "Yes",
+        "I",
+        "live",
+        "near",
+        "this",
+        "building"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-live",
+        "word-near",
+        "word-this",
+        "word-building"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "There is free tea on that table.",
+      "translation": "Trên bàn kia có trà miễn phí đó.",
+      "tokens": [
+        "There",
+        "is",
+        "free",
+        "tea",
+        "on",
+        "that",
+        "table"
+      ],
+      "words": [
+        "word-there",
+        "word-is",
+        "word-free",
+        "word-tea",
+        "word-on",
+        "word-that",
+        "word-table"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "Great. I want a cup of tea.",
+      "translation": "Hay quá. Mình muốn một tách trà.",
+      "tokens": [
+        "Great",
+        "I",
+        "want",
+        "a",
+        "cup",
+        "of",
+        "tea"
+      ],
+      "words": [
+        "word-great",
+        "word-i",
+        "word-want",
+        "word-a",
+        "word-cup",
+        "word-of",
+        "word-tea"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "Come with me. I can show you.",
+      "translation": "Đi với mình. Mình chỉ cho bạn.",
+      "tokens": [
+        "Come",
+        "with",
+        "me",
+        "I",
+        "can",
+        "show",
+        "you"
+      ],
+      "words": [
+        "word-come",
+        "word-with",
+        "word-me",
+        "word-i",
+        "word-can",
+        "word-show",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Emma",
+      "text": "Thank you. You are very kind.",
+      "translation": "Cảm ơn bạn. Bạn tốt bụng quá.",
+      "tokens": [
+        "Thank",
+        "you",
+        "You",
+        "are",
+        "very",
+        "kind"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-you",
+        "word-are",
+        "word-very",
+        "word-kind"
+      ],
+      "phrases": []
+    }
+  }
+}
