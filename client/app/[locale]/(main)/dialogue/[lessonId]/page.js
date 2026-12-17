@@ -28,6 +28,7 @@ export default function DialogueLessonPage() {
 		["greetings-and-introductions", "greetings-and-introductions-a2"],
 		["coffee-shop", "coffee-shop-a2"],
 		["coffee-shop-v6", "coffee-shop-a2-v4"],
+		["asking-for-directions-v6", "asking-for-directions-a2-v4"],
 		["restaurant-v6", "restaurant-a2-v4"],
 		["greetings-and-introductions-v6", "greetings-and-introductions-a2-v4"],
 		["grocery-store-v6", "grocery-store-a2-v4"],
