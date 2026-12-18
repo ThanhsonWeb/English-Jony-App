@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "the-forbidden-scroll",
+  "characters": {
+    "Mizuki": {
+      "meaning": "Mizuki",
+      "role": "Người lừa Naruto lấy cuộn giấy."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    }
+  },
+  "entries": {
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-way": {
+      "word": "way",
+      "meaning": "cách",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-pass": {
+      "word": "pass",
+      "meaning": "đậu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-secret": {
+      "word": "secret",
+      "meaning": "bí mật",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-scroll": {
+      "word": "scroll",
+      "meaning": "cuộn giấy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "trợ động từ hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-safe": {
+      "word": "safe",
+      "meaning": "an toàn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-iruka": {
+      "word": "iruka",
+      "meaning": "Iruka",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-says": {
+      "word": "says",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đây là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-special": {
+      "word": "special",
+      "meaning": "đặc biệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-test": {
+      "word": "test",
+      "meaning": "bài kiểm tra",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sounds": {
+      "word": "sounds",
+      "meaning": "nghe có vẻ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-easy": {
+      "word": "easy",
+      "meaning": "dễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-ask": {
+      "word": "ask",
+      "meaning": "hỏi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "trước",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "ông ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-stops": {
+      "word": "stops",
+      "meaning": "cản",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-scared": {
+      "word": "scared",
+      "meaning": "sợ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-forest": {
+      "word": "forest",
+      "meaning": "rừng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-there-2": {
+      "word": "there",
+      "meaning": "đến đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Mizuki",
+      "text": "Naruto, I know a way to pass.",
+      "translation": "Naruto, thầy biết cách để đậu.",
+      "tokens": [
+        "Naruto",
+        "I",
+        "know",
+        "a",
+        "way",
+        "to",
+        "pass"
+      ],
+      "words": [
+        "word-naruto",
+        "word-i",
+        "word-know",
+        "word-a",
+        "word-way",
+        "word-to",
+        "word-pass"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Naruto",
+      "text": "Really? Please tell me the way.",
+      "translation": "Thật sao? Làm ơn chỉ em cách đó.",
+      "tokens": [
+        "Really",
+        "Please",
+        "tell",
+        "me",
+        "the",
+        "way"
+      ],
+      "words": [
+        "word-really",
+        "word-please",
+        "word-tell",
+        "word-me",
+        "word-the",
+        "word-way"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Mizuki",
+      "text": "There is a secret scroll here.",
+      "translation": "Có một cuộn giấy bí mật ở đây.",
+      "tokens": [
+        "There",
+        "is",
+        "a",
+        "secret",
+        "scroll",
+        "here"
+      ],
+      "words": [
+        "word-there",
+        "word-is",
+        "word-a",
+        "word-secret",
+        "word-scroll",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Naruto",
+      "text": "Is it safe? Iruka says no.",
+      "translation": "Có an toàn không? Thầy Iruka nói không.",
+      "tokens": [
+        "Is",
+        "it",
+        "safe",
+        "Iruka",
+        "says",
+        "no"
+      ],
+      "words": [
+        "word-is-2",
+        "word-it",
+        "word-safe",
+        "word-iruka",
+        "word-says",
+        "word-no"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Mizuki",
+      "text": "Don't worry. It's a special test.",
+      "translation": "Đừng lo. Đây là bài kiểm tra đặc biệt.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "It's",
+        "a",
+        "special",
+        "test"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-it's",
+        "word-a",
+        "word-special",
+        "word-test"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Naruto",
+      "text": "A special test? That sounds easy!",
+      "translation": "Bài kiểm tra đặc biệt hả? Nghe dễ quá!",
+      "tokens": [
+        "A",
+        "special",
+        "test",
+        "That",
+        "sounds",
+        "easy"
+      ],
+      "words": [
+        "word-a",
+        "word-special",
+        "word-test",
+        "word-that",
+        "word-sounds",
+        "word-easy"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Mizuki",
+      "text": "Yes. You take the scroll tonight.",
+      "translation": "Ừ. Tối nay em lấy cuộn giấy.",
+      "tokens": [
+        "Yes",
+        "You",
+        "take",
+        "the",
+        "scroll",
+        "tonight"
+      ],
+      "words": [
+        "word-yes",
+        "word-you",
+        "word-take",
+        "word-the",
+        "word-scroll",
+        "word-tonight"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Naruto",
+      "text": "Do I ask Iruka first?",
+      "translation": "Em có nên hỏi thầy Iruka trước không?",
+      "tokens": [
+        "Do",
+        "I",
+        "ask",
+        "Iruka",
+        "first"
+      ],
+      "words": [
+        "word-do",
+        "word-i-2",
+        "word-ask",
+        "word-iruka",
+        "word-first"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Mizuki",
+      "text": "No. He stops you. Keep it secret.",
+      "translation": "Không. Ông ấy sẽ cản em. Hãy giữ bí mật.",
+      "tokens": [
+        "No",
+        "He",
+        "stops",
+        "you",
+        "Keep",
+        "it",
+        "secret"
+      ],
+      "words": [
+        "word-no",
+        "word-he",
+        "word-stops",
+        "word-you",
+        "word-keep",
+        "word-it",
+        "word-secret"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Naruto",
+      "text": "I'm scared, but I want to pass.",
+      "translation": "Em sợ, nhưng em muốn đậu.",
+      "tokens": [
+        "I'm",
+        "scared",
+        "but",
+        "I",
+        "want",
+        "to",
+        "pass"
+      ],
+      "words": [
+        "word-i'm",
+        "word-scared",
+        "word-but",
+        "word-i-2",
+        "word-want",
+        "word-to-2",
+        "word-pass"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Mizuki",
+      "text": "Good. Meet me in the forest.",
+      "translation": "Tốt. Gặp thầy ở trong rừng.",
+      "tokens": [
+        "Good",
+        "Meet",
+        "me",
+        "in",
+        "the",
+        "forest"
+      ],
+      "words": [
+        "word-good",
+        "word-meet",
+        "word-me-2",
+        "word-in",
+        "word-the",
+        "word-forest"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Naruto",
+      "text": "Okay! I go there now.",
+      "translation": "Vâng! Em đi đến đó ngay.",
+      "tokens": [
+        "Okay",
+        "I",
+        "go",
+        "there",
+        "now"
+      ],
+      "words": [
+        "word-okay",
+        "word-i-2",
+        "word-go",
+        "word-there-2",
+        "word-now"
+      ],
+      "phrases": []
+    }
+  }
+}

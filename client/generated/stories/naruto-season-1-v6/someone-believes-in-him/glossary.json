@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "someone-believes-in-him",
+  "characters": {
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    },
+    "Mizuki": {
+      "meaning": "Mizuki",
+      "role": "Người lừa Naruto lấy cuộn giấy."
+    },
+    "Iruka": {
+      "meaning": "Iruka",
+      "role": "Thầy giáo tận tâm của Naruto."
+    }
+  },
+  "entries": {
+    "word-mizuki": {
+      "word": "mizuki",
+      "meaning": "Mizuki",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-scroll": {
+      "word": "scroll",
+      "meaning": "cuộn giấy",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-give": {
+      "word": "give",
+      "meaning": "đưa",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "dừng lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "hắn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-lies": {
+      "word": "lies",
+      "meaning": "nói dối",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đây là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-special": {
+      "word": "special",
+      "meaning": "đặc biệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-test": {
+      "word": "test",
+      "meaning": "bài kiểm tra",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "mày thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-easy": {
+      "word": "easy",
+      "meaning": "dễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to-3": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-trick": {
+      "word": "trick",
+      "meaning": "lừa",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-boy": {
+      "word": "boy",
+      "meaning": "nhóc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-stay": {
+      "word": "stay",
+      "meaning": "ở lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-behind": {
+      "word": "behind",
+      "meaning": "phía sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-protect": {
+      "word": "protect",
+      "meaning": "bảo vệ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "ông",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-believe": {
+      "word": "believe",
+      "meaning": "tin",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-him": {
+      "word": "him",
+      "meaning": "cậu ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-he-2": {
+      "word": "he",
+      "meaning": "cậu ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-works": {
+      "word": "works",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hard": {
+      "word": "hard",
+      "meaning": "chăm chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-leave": {
+      "word": "leave",
+      "meaning": "để",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-him-2": {
+      "word": "him",
+      "meaning": "ông ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-alone": {
+      "word": "alone",
+      "meaning": "yên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-hurt": {
+      "word": "hurt",
+      "meaning": "làm đau",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-iruka": {
+      "word": "iruka",
+      "meaning": "Iruka",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "mày",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-stop-2": {
+      "word": "stop",
+      "meaning": "cản",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-watch": {
+      "word": "watch",
+      "meaning": "xem",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this-2": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-many": {
+      "word": "many",
+      "meaning": "nhiều",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me-3": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-win": {
+      "word": "win",
+      "meaning": "thắng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this-3": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-headband": {
+      "word": "headband",
+      "meaning": "băng trán",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-yours": {
+      "word": "yours",
+      "meaning": "của em",
+      "pos": [
+        "pron"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Naruto",
+      "text": "Mizuki, I have the scroll!",
+      "translation": "Mizuki, em có cuộn giấy rồi!",
+      "tokens": [
+        "Mizuki",
+        "I",
+        "have",
+        "the",
+        "scroll"
+      ],
+      "words": [
+        "word-mizuki",
+        "word-i",
+        "word-have",
+        "word-the",
+        "word-scroll"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Mizuki",
+      "text": "Good. Now give it to me.",
+      "translation": "Tốt. Giờ đưa nó cho ta.",
+      "tokens": [
+        "Good",
+        "Now",
+        "give",
+        "it",
+        "to",
+        "me"
+      ],
+      "words": [
+        "word-good",
+        "word-now",
+        "word-give",
+        "word-it",
+        "word-to",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Iruka",
+      "text": "Stop, Naruto! He lies to you.",
+      "translation": "Dừng lại, Naruto! Hắn nói dối em.",
+      "tokens": [
+        "Stop",
+        "Naruto",
+        "He",
+        "lies",
+        "to",
+        "you"
+      ],
+      "words": [
+        "word-stop",
+        "word-naruto",
+        "word-he",
+        "word-lies",
+        "word-to-2",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Naruto",
+      "text": "What? But it's a special test!",
+      "translation": "Gì cơ? Nhưng đây là bài kiểm tra đặc biệt!",
+      "tokens": [
+        "What",
+        "But",
+        "it's",
+        "a",
+        "special",
+        "test"
+      ],
+      "words": [
+        "word-what",
+        "word-but",
+        "word-it's",
+        "word-a",
+        "word-special",
+        "word-test"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Mizuki",
+      "text": "You're easy to trick, boy.",
+      "translation": "Mày dễ bị lừa lắm, nhóc.",
+      "tokens": [
+        "You're",
+        "easy",
+        "to",
+        "trick",
+        "boy"
+      ],
+      "words": [
+        "word-you're",
+        "word-easy",
+        "word-to-3",
+        "word-trick",
+        "word-boy"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Iruka",
+      "text": "Stay behind me. I protect you.",
+      "translation": "Đứng sau thầy. Thầy bảo vệ em.",
+      "tokens": [
+        "Stay",
+        "behind",
+        "me",
+        "I",
+        "protect",
+        "you"
+      ],
+      "words": [
+        "word-stay",
+        "word-behind",
+        "word-me-2",
+        "word-i-2",
+        "word-protect",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Mizuki",
+      "text": "Why do you help this boy?",
+      "translation": "Sao ông giúp thằng nhóc này?",
+      "tokens": [
+        "Why",
+        "do",
+        "you",
+        "help",
+        "this",
+        "boy"
+      ],
+      "words": [
+        "word-why",
+        "word-do",
+        "word-you-2",
+        "word-help",
+        "word-this",
+        "word-boy"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Iruka",
+      "text": "I believe in him. He works hard.",
+      "translation": "Thầy tin cậu ấy. Cậu ấy làm việc chăm chỉ.",
+      "tokens": [
+        "I",
+        "believe",
+        "in",
+        "him",
+        "He",
+        "works",
+        "hard"
+      ],
+      "words": [
+        "word-i-2",
+        "word-believe",
+        "word-in",
+        "word-him",
+        "word-he-2",
+        "word-works",
+        "word-hard"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Naruto",
+      "text": "Leave him alone! Don't hurt Iruka!",
+      "translation": "Để ông ấy yên! Đừng làm Iruka đau!",
+      "tokens": [
+        "Leave",
+        "him",
+        "alone",
+        "Don't",
+        "hurt",
+        "Iruka"
+      ],
+      "words": [
+        "word-leave",
+        "word-him-2",
+        "word-alone",
+        "word-don't",
+        "word-hurt",
+        "word-iruka"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Mizuki",
+      "text": "You can't stop me, little boy.",
+      "translation": "Mày không cản nổi ta, nhóc.",
+      "tokens": [
+        "You",
+        "can't",
+        "stop",
+        "me",
+        "little",
+        "boy"
+      ],
+      "words": [
+        "word-you-3",
+        "word-can't",
+        "word-stop-2",
+        "word-me",
+        "word-little",
+        "word-boy"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Naruto",
+      "text": "Watch this! Now there are many of me!",
+      "translation": "Xem này! Giờ có nhiều em!",
+      "tokens": [
+        "Watch",
+        "this",
+        "Now",
+        "there",
+        "are",
+        "many",
+        "of",
+        "me"
+      ],
+      "words": [
+        "word-watch",
+        "word-this-2",
+        "word-now",
+        "word-there",
+        "word-are",
+        "word-many",
+        "word-of",
+        "word-me-3"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Iruka",
+      "text": "You win, Naruto! This headband is yours.",
+      "translation": "Em thắng rồi, Naruto! Băng trán này là của em.",
+      "tokens": [
+        "You",
+        "win",
+        "Naruto",
+        "This",
+        "headband",
+        "is",
+        "yours"
+      ],
+      "words": [
+        "word-you",
+        "word-win",
+        "word-naruto",
+        "word-this-3",
+        "word-headband",
+        "word-is",
+        "word-yours"
+      ],
+      "phrases": []
+    }
+  }
+}

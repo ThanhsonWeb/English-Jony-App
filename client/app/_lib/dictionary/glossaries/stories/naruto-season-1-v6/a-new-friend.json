@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "a-new-friend",
+  "characters": {
+    "Konohamaru": {
+      "meaning": "Konohamaru",
+      "role": "Cậu nhóc muốn học theo Naruto."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    }
+  },
+  "entries": {
+    "word-hey": {
+      "word": "hey",
+      "meaning": "này",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "trợ động từ hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của anh",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-headband": {
+      "word": "headband",
+      "meaning": "băng trán",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "ừ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đây là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của anh",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "đầu tiên",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-wow": {
+      "word": "wow",
+      "meaning": "oa",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "anh thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-real": {
+      "word": "real",
+      "meaning": "thật",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-ninja": {
+      "word": "ninja",
+      "meaning": "ninja",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "đúng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-what's": {
+      "word": "what's",
+      "meaning": "gì là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your-2": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-konohamaru": {
+      "word": "konohamaru",
+      "meaning": "Konohamaru",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "trở nên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-strong": {
+      "word": "strong",
+      "meaning": "mạnh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-hard": {
+      "word": "hard",
+      "meaning": "chăm chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-teach": {
+      "word": "teach",
+      "meaning": "dạy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-trick": {
+      "word": "trick",
+      "meaning": "chiêu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-practice": {
+      "word": "practice",
+      "meaning": "luyện tập",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "có",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-be-2": {
+      "word": "be",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hokage": {
+      "word": "hokage",
+      "meaning": "Hokage",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "anh",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-that-2": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-job": {
+      "word": "job",
+      "meaning": "công việc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-train": {
+      "word": "train",
+      "meaning": "tập luyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-okay-2": {
+      "word": "okay",
+      "meaning": "được không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-sure": {
+      "word": "sure",
+      "meaning": "chắc chắn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-tomorrow": {
+      "word": "tomorrow",
+      "meaning": "ngày mai",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Konohamaru",
+      "text": "Hey! Is that your new headband?",
+      "translation": "Này! Đó là băng trán mới của anh hả?",
+      "tokens": [
+        "Hey",
+        "Is",
+        "that",
+        "your",
+        "new",
+        "headband"
+      ],
+      "words": [
+        "word-hey",
+        "word-is",
+        "word-that",
+        "word-your",
+        "word-new",
+        "word-headband"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Naruto",
+      "text": "Yes! It's my first headband.",
+      "translation": "Ừ! Đây là băng trán đầu tiên của anh.",
+      "tokens": [
+        "Yes",
+        "It's",
+        "my",
+        "first",
+        "headband"
+      ],
+      "words": [
+        "word-yes",
+        "word-it's",
+        "word-my",
+        "word-first",
+        "word-headband"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Konohamaru",
+      "text": "Wow, you're a real ninja!",
+      "translation": "Oa, anh là ninja thật rồi!",
+      "tokens": [
+        "Wow",
+        "you're",
+        "a",
+        "real",
+        "ninja"
+      ],
+      "words": [
+        "word-wow",
+        "word-you're",
+        "word-a",
+        "word-real",
+        "word-ninja"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Naruto",
+      "text": "That's right. What's your name?",
+      "translation": "Đúng vậy. Em tên gì?",
+      "tokens": [
+        "That's",
+        "right",
+        "What's",
+        "your",
+        "name"
+      ],
+      "words": [
+        "word-that's",
+        "word-right",
+        "word-what's",
+        "word-your-2",
+        "word-name"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Konohamaru",
+      "text": "I'm Konohamaru. I want to be strong.",
+      "translation": "Em là Konohamaru. Em muốn trở nên mạnh.",
+      "tokens": [
+        "I'm",
+        "Konohamaru",
+        "I",
+        "want",
+        "to",
+        "be",
+        "strong"
+      ],
+      "words": [
+        "word-i'm",
+        "word-konohamaru",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-be",
+        "word-strong"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Naruto",
+      "text": "Strong? Then you work very hard.",
+      "translation": "Mạnh hả? Vậy em phải làm việc rất chăm.",
+      "tokens": [
+        "Strong",
+        "Then",
+        "you",
+        "work",
+        "very",
+        "hard"
+      ],
+      "words": [
+        "word-strong",
+        "word-then",
+        "word-you",
+        "word-work",
+        "word-very",
+        "word-hard"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Konohamaru",
+      "text": "Can you teach me a trick?",
+      "translation": "Anh dạy em một chiêu được không?",
+      "tokens": [
+        "Can",
+        "you",
+        "teach",
+        "me",
+        "a",
+        "trick"
+      ],
+      "words": [
+        "word-can",
+        "word-you-2",
+        "word-teach",
+        "word-me",
+        "word-a",
+        "word-trick"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Naruto",
+      "text": "Okay, but you practice every day.",
+      "translation": "Được, nhưng em phải luyện tập mỗi ngày.",
+      "tokens": [
+        "Okay",
+        "but",
+        "you",
+        "practice",
+        "every",
+        "day"
+      ],
+      "words": [
+        "word-okay",
+        "word-but",
+        "word-you",
+        "word-practice",
+        "word-every",
+        "word-day"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Konohamaru",
+      "text": "I do! I want to be Hokage!",
+      "translation": "Em có! Em muốn làm Hokage!",
+      "tokens": [
+        "I",
+        "do",
+        "I",
+        "want",
+        "to",
+        "be",
+        "Hokage"
+      ],
+      "words": [
+        "word-i",
+        "word-do",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-be-2",
+        "word-hokage"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Naruto",
+      "text": "Hey! I want that job too!",
+      "translation": "Này! Anh cũng muốn công việc đó!",
+      "tokens": [
+        "Hey",
+        "I",
+        "want",
+        "that",
+        "job",
+        "too"
+      ],
+      "words": [
+        "word-hey",
+        "word-i-2",
+        "word-want",
+        "word-that-2",
+        "word-job",
+        "word-too"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Konohamaru",
+      "text": "Then we train together. Okay?",
+      "translation": "Vậy mình cùng tập. Được không?",
+      "tokens": [
+        "Then",
+        "we",
+        "train",
+        "together",
+        "Okay"
+      ],
+      "words": [
+        "word-then",
+        "word-we",
+        "word-train",
+        "word-together",
+        "word-okay-2"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Naruto",
+      "text": "Sure. See you here tomorrow.",
+      "translation": "Chắc chắn. Mai gặp em ở đây.",
+      "tokens": [
+        "Sure",
+        "See",
+        "you",
+        "here",
+        "tomorrow"
+      ],
+      "words": [
+        "word-sure",
+        "word-see",
+        "word-you",
+        "word-here",
+        "word-tomorrow"
+      ],
+      "phrases": []
+    }
+  }
+}

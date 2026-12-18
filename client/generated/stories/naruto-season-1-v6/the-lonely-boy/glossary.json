@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "the-lonely-boy",
+  "characters": {
+    "Iruka": {
+      "meaning": "Iruka",
+      "role": "Thầy giáo tận tâm của Naruto."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    }
+  },
+  "entries": {
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "ngồi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-alone": {
+      "word": "alone",
+      "meaning": "một mình",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "mọi người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "nói chuyện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "thầy thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-talk-2": {
+      "word": "talk",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-say": {
+      "word": "say",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hello": {
+      "word": "hello",
+      "meaning": "xin chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "kể",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-dream": {
+      "word": "dream",
+      "meaning": "ước mơ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hokage": {
+      "word": "hokage",
+      "meaning": "Hokage",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-knows": {
+      "word": "knows",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-must": {
+      "word": "must",
+      "meaning": "phải",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-study": {
+      "word": "study",
+      "meaning": "học",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-hard": {
+      "word": "hard",
+      "meaning": "chăm chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-every": {
+      "word": "every",
+      "meaning": "mỗi",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do-2": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-never": {
+      "word": "never",
+      "meaning": "không bao giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-give": {
+      "word": "give",
+      "meaning": "bỏ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-up": {
+      "word": "up",
+      "meaning": "cuộc",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "mình hãy",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ramen": {
+      "word": "ramen",
+      "meaning": "ramen",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-together": {
+      "word": "together",
+      "meaning": "cùng nhau",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Iruka",
+      "text": "Naruto, why do you sit alone?",
+      "translation": "Naruto, sao em ngồi một mình?",
+      "tokens": [
+        "Naruto",
+        "why",
+        "do",
+        "you",
+        "sit",
+        "alone"
+      ],
+      "words": [
+        "word-naruto",
+        "word-why",
+        "word-do",
+        "word-you",
+        "word-sit",
+        "word-alone"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Naruto",
+      "text": "People don't talk to me.",
+      "translation": "Mọi người không nói chuyện với em.",
+      "tokens": [
+        "People",
+        "don't",
+        "talk",
+        "to",
+        "me"
+      ],
+      "words": [
+        "word-people",
+        "word-don't",
+        "word-talk",
+        "word-to",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Iruka",
+      "text": "I'm here now. Talk to me.",
+      "translation": "Thầy ở đây rồi. Hãy nói với thầy.",
+      "tokens": [
+        "I'm",
+        "here",
+        "now",
+        "Talk",
+        "to",
+        "me"
+      ],
+      "words": [
+        "word-i'm",
+        "word-here",
+        "word-now",
+        "word-talk-2",
+        "word-to",
+        "word-me-2"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Naruto",
+      "text": "I want people to say hello.",
+      "translation": "Em muốn mọi người chào em.",
+      "tokens": [
+        "I",
+        "want",
+        "people",
+        "to",
+        "say",
+        "hello"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-people",
+        "word-to-2",
+        "word-say",
+        "word-hello"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Iruka",
+      "text": "Tell me about your dream, Naruto.",
+      "translation": "Kể thầy nghe về ước mơ của em, Naruto.",
+      "tokens": [
+        "Tell",
+        "me",
+        "about",
+        "your",
+        "dream",
+        "Naruto"
+      ],
+      "words": [
+        "word-tell",
+        "word-me-2",
+        "word-about",
+        "word-your",
+        "word-dream",
+        "word-naruto"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Naruto",
+      "text": "I want to be Hokage!",
+      "translation": "Em muốn làm Hokage!",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "be",
+        "Hokage"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-to-2",
+        "word-be",
+        "word-hokage"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Iruka",
+      "text": "That is a big dream. Why?",
+      "translation": "Đó là ước mơ lớn. Vì sao?",
+      "tokens": [
+        "That",
+        "is",
+        "a",
+        "big",
+        "dream",
+        "Why"
+      ],
+      "words": [
+        "word-that",
+        "word-is",
+        "word-a",
+        "word-big",
+        "word-dream",
+        "word-why"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Naruto",
+      "text": "Then everyone knows my name.",
+      "translation": "Rồi ai cũng biết tên em.",
+      "tokens": [
+        "Then",
+        "everyone",
+        "knows",
+        "my",
+        "name"
+      ],
+      "words": [
+        "word-then",
+        "word-everyone",
+        "word-knows",
+        "word-my",
+        "word-name"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Iruka",
+      "text": "You must study hard every day.",
+      "translation": "Em phải học chăm mỗi ngày.",
+      "tokens": [
+        "You",
+        "must",
+        "study",
+        "hard",
+        "every",
+        "day"
+      ],
+      "words": [
+        "word-you",
+        "word-must",
+        "word-study",
+        "word-hard",
+        "word-every",
+        "word-day"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Naruto",
+      "text": "Do you think I can?",
+      "translation": "Thầy nghĩ em làm được không?",
+      "tokens": [
+        "Do",
+        "you",
+        "think",
+        "I",
+        "can"
+      ],
+      "words": [
+        "word-do",
+        "word-you-2",
+        "word-think",
+        "word-i",
+        "word-can"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Iruka",
+      "text": "Yes, I do. You never give up.",
+      "translation": "Có chứ. Em không bao giờ bỏ cuộc.",
+      "tokens": [
+        "Yes",
+        "I",
+        "do",
+        "You",
+        "never",
+        "give",
+        "up"
+      ],
+      "words": [
+        "word-yes",
+        "word-i-2",
+        "word-do-2",
+        "word-you",
+        "word-never",
+        "word-give",
+        "word-up"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Iruka",
+      "text": "Good. Let's eat ramen together.",
+      "translation": "Tốt. Mình cùng ăn ramen nhé.",
+      "tokens": [
+        "Good",
+        "Let's",
+        "eat",
+        "ramen",
+        "together"
+      ],
+      "words": [
+        "word-good",
+        "word-let's",
+        "word-eat",
+        "word-ramen",
+        "word-together"
+      ],
+      "phrases": []
+    }
+  }
+}
