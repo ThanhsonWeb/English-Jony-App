@@ -115,7 +115,7 @@ export default function DialogueLessonPage() {
 				</Link>
 			</div>
 			{isProgressLoading && (
-				<div role="status" aria-live="polite" className="mx-auto mt-4 flex max-w-6xl items-center gap-2 rounded-xl border border-app bg-surface px-4 py-3 text-sm text-secondary">
+				<div role="status" aria-live="polite" className="sr-only">
 					<LoaderCircle size={17} aria-hidden="true" className="shrink-0 animate-spin text-brand-text" />
 					{t("progressLoading")}
 				</div>
