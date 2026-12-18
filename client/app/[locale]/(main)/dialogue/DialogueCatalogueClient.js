@@ -513,7 +513,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 
 	const continueButton = continueTarget && (
 		<Link
-			href={continueTarget.href}
+			href={`/dialogue/${continueTarget.course.id}`}
 			className="inline-flex h-12 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-xl border-b-4 border-black/15 bg-primary px-5 font-bold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text max-sm:w-full"
 		>
 			{t("continue")}
