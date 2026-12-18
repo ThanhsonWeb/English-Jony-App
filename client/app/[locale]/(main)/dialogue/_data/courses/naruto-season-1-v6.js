@@ -4,11 +4,16 @@ import theNinjaTest from "../stories/naruto-season-1-v6/the-ninja-test.json";
 import theForbiddenScroll from "../stories/naruto-season-1-v6/the-forbidden-scroll.json";
 import someoneBelievesInHim from "../stories/naruto-season-1-v6/someone-believes-in-him.json";
 import aNewFriend from "../stories/naruto-season-1-v6/a-new-friend.json";
+import teamSeven from "../stories/naruto-season-1-v6/team-seven.json";
+import meetKakashi from "../stories/naruto-season-1-v6/meet-kakashi.json";
+import theBellTest from "../stories/naruto-season-1-v6/the-bell-test.json";
+import workingTogether from "../stories/naruto-season-1-v6/working-together.json";
+import aRealTeam from "../stories/naruto-season-1-v6/a-real-team.json";
 import courseConfig from "@/scripts/config/anime/naruto-season-1-v6.mjs";
 import { narutoSeason1Media } from "../stories/naruto-season-1/media";
 import { buildGeneratedDialogue } from "../helpers/buildDialogue";
 
-const lessonDrafts = [theLonelyBoy, theNinjaTest, theForbiddenScroll, someoneBelievesInHim, aNewFriend];
+const lessonDrafts = [theLonelyBoy, theNinjaTest, theForbiddenScroll, someoneBelievesInHim, aNewFriend, teamSeven, meetKakashi, theBellTest, workingTogether, aRealTeam];
 
 function buildLesson(draft) {
 	const media = { ...narutoSeason1Media[draft.metadata.dialogueId], scene: draft.metadata.scene };

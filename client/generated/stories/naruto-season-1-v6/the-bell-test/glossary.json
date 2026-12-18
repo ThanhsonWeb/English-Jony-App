@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "the-bell-test",
+  "characters": {
+    "Kakashi": {
+      "meaning": "Kakashi",
+      "role": "Thầy của Đội Bảy."
+    },
+    "Sakura": {
+      "meaning": "Sakura",
+      "role": "Đồng đội thông minh của Naruto."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    },
+    "Sasuke": {
+      "meaning": "Sasuke",
+      "role": "Đồng đội ít nói của Naruto."
+    }
+  },
+  "entries": {
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bells": {
+      "word": "bells",
+      "meaning": "chuông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "lấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "trước",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-noon": {
+      "word": "noon",
+      "meaning": "buổi trưa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "để",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-pass": {
+      "word": "pass",
+      "meaning": "đậu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-three": {
+      "word": "three",
+      "meaning": "ba",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "đúng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-one-2": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-of-2": {
+      "word": "of",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "các em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-fails": {
+      "word": "fails",
+      "meaning": "trượt",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-easy": {
+      "word": "easy",
+      "meaning": "dễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-faster": {
+      "word": "faster",
+      "meaning": "nhanh hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "hơn",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "các cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-plan": {
+      "word": "plan",
+      "meaning": "kế hoạch",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "tôi",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-alone": {
+      "word": "alone",
+      "meaning": "một mình",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-test": {
+      "word": "test",
+      "meaning": "bài kiểm tra",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-starts": {
+      "word": "starts",
+      "meaning": "bắt đầu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-luck": {
+      "word": "luck",
+      "meaning": "may mắn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-i-3": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-catch": {
+      "word": "catch",
+      "meaning": "bắt",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "thầy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-teacher": {
+      "word": "teacher",
+      "meaning": "thầy giáo",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-almost": {
+      "word": "almost",
+      "meaning": "suýt",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-touch": {
+      "word": "touch",
+      "meaning": "chạm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-bell": {
+      "word": "bell",
+      "meaning": "chuông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-he's": {
+      "word": "he's",
+      "meaning": "thầy ấy thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-quick": {
+      "word": "quick",
+      "meaning": "nhanh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "thời gian",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-up": {
+      "word": "up",
+      "meaning": "hết",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-we-2": {
+      "word": "we",
+      "meaning": "chúng em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-fail": {
+      "word": "fail",
+      "meaning": "trượt",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "bởi vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Kakashi",
+      "text": "Look. I have two small bells.",
+      "translation": "Nhìn này. Thầy có hai cái chuông nhỏ.",
+      "tokens": [
+        "Look",
+        "I",
+        "have",
+        "two",
+        "small",
+        "bells"
+      ],
+      "words": [
+        "word-look",
+        "word-i",
+        "word-have",
+        "word-two",
+        "word-small",
+        "word-bells"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Kakashi",
+      "text": "Take one before noon to pass.",
+      "translation": "Lấy một cái trước trưa để đậu.",
+      "tokens": [
+        "Take",
+        "one",
+        "before",
+        "noon",
+        "to",
+        "pass"
+      ],
+      "words": [
+        "word-take",
+        "word-one",
+        "word-before",
+        "word-noon",
+        "word-to",
+        "word-pass"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Sakura",
+      "text": "But there are three of us.",
+      "translation": "Nhưng bọn em có ba người.",
+      "tokens": [
+        "But",
+        "there",
+        "are",
+        "three",
+        "of",
+        "us"
+      ],
+      "words": [
+        "word-but",
+        "word-there",
+        "word-are",
+        "word-three",
+        "word-of",
+        "word-us"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Kakashi",
+      "text": "Right. One of you fails.",
+      "translation": "Đúng. Một trong các em sẽ trượt.",
+      "tokens": [
+        "Right",
+        "One",
+        "of",
+        "you",
+        "fails"
+      ],
+      "words": [
+        "word-right",
+        "word-one-2",
+        "word-of-2",
+        "word-you",
+        "word-fails"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Naruto",
+      "text": "Easy! I'm faster than you two.",
+      "translation": "Dễ! Em nhanh hơn hai bạn.",
+      "tokens": [
+        "Easy",
+        "I'm",
+        "faster",
+        "than",
+        "you",
+        "two"
+      ],
+      "words": [
+        "word-easy",
+        "word-i'm",
+        "word-faster",
+        "word-than",
+        "word-you-2",
+        "word-two"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Sakura",
+      "text": "Wait, Naruto. We need a plan.",
+      "translation": "Khoan, Naruto. Mình cần một kế hoạch.",
+      "tokens": [
+        "Wait",
+        "Naruto",
+        "We",
+        "need",
+        "a",
+        "plan"
+      ],
+      "words": [
+        "word-wait",
+        "word-naruto",
+        "word-we",
+        "word-need",
+        "word-a",
+        "word-plan"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Sasuke",
+      "text": "I don't need a plan. I go alone.",
+      "translation": "Tôi không cần kế hoạch. Tôi đi một mình.",
+      "tokens": [
+        "I",
+        "don't",
+        "need",
+        "a",
+        "plan",
+        "I",
+        "go",
+        "alone"
+      ],
+      "words": [
+        "word-i-2",
+        "word-don't",
+        "word-need",
+        "word-a",
+        "word-plan",
+        "word-i-2",
+        "word-go",
+        "word-alone"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Kakashi",
+      "text": "The test starts now. Good luck.",
+      "translation": "Bài kiểm tra bắt đầu. Chúc may mắn.",
+      "tokens": [
+        "The",
+        "test",
+        "starts",
+        "now",
+        "Good",
+        "luck"
+      ],
+      "words": [
+        "word-the",
+        "word-test",
+        "word-starts",
+        "word-now",
+        "word-good",
+        "word-luck"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Naruto",
+      "text": "Why can't I catch you, teacher?",
+      "translation": "Sao em không bắt được thầy?",
+      "tokens": [
+        "Why",
+        "can't",
+        "I",
+        "catch",
+        "you",
+        "teacher"
+      ],
+      "words": [
+        "word-why",
+        "word-can't",
+        "word-i-3",
+        "word-catch",
+        "word-you-3",
+        "word-teacher"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Sasuke",
+      "text": "I almost touch a bell. He's quick.",
+      "translation": "Tôi suýt chạm vào chuông. Thầy ấy nhanh.",
+      "tokens": [
+        "I",
+        "almost",
+        "touch",
+        "a",
+        "bell",
+        "He's",
+        "quick"
+      ],
+      "words": [
+        "word-i-2",
+        "word-almost",
+        "word-touch",
+        "word-a",
+        "word-bell",
+        "word-he's",
+        "word-quick"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Kakashi",
+      "text": "Time is up. You have no bells.",
+      "translation": "Hết giờ. Các em không có chuông.",
+      "tokens": [
+        "Time",
+        "is",
+        "up",
+        "You",
+        "have",
+        "no",
+        "bells"
+      ],
+      "words": [
+        "word-time",
+        "word-is",
+        "word-up",
+        "word-you",
+        "word-have",
+        "word-no",
+        "word-bells"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Sakura",
+      "text": "We fail because we work alone.",
+      "translation": "Bọn em trượt vì làm việc một mình.",
+      "tokens": [
+        "We",
+        "fail",
+        "because",
+        "we",
+        "work",
+        "alone"
+      ],
+      "words": [
+        "word-we-2",
+        "word-fail",
+        "word-because",
+        "word-we-2",
+        "word-work",
+        "word-alone"
+      ],
+      "phrases": []
+    }
+  }
+}

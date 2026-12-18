@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "naruto-season-1-v6",
+  "dialogueId": "team-seven",
+  "characters": {
+    "Iruka": {
+      "meaning": "Iruka",
+      "role": "Thầy giáo tận tâm của Naruto."
+    },
+    "Naruto": {
+      "meaning": "Naruto",
+      "role": "Cậu bé ninja ước mơ làm Hokage."
+    },
+    "Sakura": {
+      "meaning": "Sakura",
+      "role": "Đồng đội thông minh của Naruto."
+    },
+    "Sasuke": {
+      "meaning": "Sasuke",
+      "role": "Đồng đội ít nói của Naruto."
+    }
+  },
+  "entries": {
+    "word-listen": {
+      "word": "listen",
+      "meaning": "nghe",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-everyone": {
+      "word": "everyone",
+      "meaning": "mọi người",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "các em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-join": {
+      "word": "join",
+      "meaning": "tham gia",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-teams": {
+      "word": "teams",
+      "meaning": "các đội",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "ở trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-team": {
+      "word": "team",
+      "meaning": "đội",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-seven": {
+      "word": "seven",
+      "meaning": "bảy",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-cool": {
+      "word": "cool",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-sakura": {
+      "word": "sakura",
+      "meaning": "Sakura",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-sasuke": {
+      "word": "sasuke",
+      "meaning": "Sasuke",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on-2": {
+      "word": "on",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-happy": {
+      "word": "happy",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-naruto": {
+      "word": "naruto",
+      "meaning": "Naruto",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-hey": {
+      "word": "hey",
+      "meaning": "này",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-right": {
+      "word": "right",
+      "meaning": "ngay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "hãy",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-serious": {
+      "word": "serious",
+      "meaning": "nghiêm túc",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-important": {
+      "word": "important",
+      "meaning": "quan trọng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "tôi",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-alone": {
+      "word": "alone",
+      "meaning": "một mình",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you're": {
+      "word": "you're",
+      "meaning": "cậu thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-better": {
+      "word": "better",
+      "meaning": "giỏi hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "hơn",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-us": {
+      "word": "us",
+      "meaning": "chúng tôi",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-talk": {
+      "word": "talk",
+      "meaning": "nói",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "dừng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-helps": {
+      "word": "helps",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-each": {
+      "word": "each",
+      "meaning": "lẫn",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-other": {
+      "word": "other",
+      "meaning": "nhau",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-all": {
+      "word": "all",
+      "meaning": "được",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-right-2": {
+      "word": "right",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-you-3": {
+      "word": "you",
+      "meaning": "các cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-too-2": {
+      "word": "too",
+      "meaning": "cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we're": {
+      "word": "we're",
+      "meaning": "chúng ta là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-best": {
+      "word": "best",
+      "meaning": "giỏi nhất",
+      "pos": [
+        "adj"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Iruka",
+      "text": "Listen, everyone. You join teams today.",
+      "translation": "Nghe này, các em. Hôm nay các em vào đội.",
+      "tokens": [
+        "Listen",
+        "everyone",
+        "You",
+        "join",
+        "teams",
+        "today"
+      ],
+      "words": [
+        "word-listen",
+        "word-everyone",
+        "word-you",
+        "word-join",
+        "word-teams",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Naruto",
+      "text": "I'm on Team Seven. That's cool!",
+      "translation": "Em ở Đội Bảy. Hay quá!",
+      "tokens": [
+        "I'm",
+        "on",
+        "Team",
+        "Seven",
+        "That's",
+        "cool"
+      ],
+      "words": [
+        "word-i'm",
+        "word-on",
+        "word-team",
+        "word-seven",
+        "word-that's",
+        "word-cool"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Iruka",
+      "text": "Sakura and Sasuke are on your team.",
+      "translation": "Sakura và Sasuke ở cùng đội em.",
+      "tokens": [
+        "Sakura",
+        "and",
+        "Sasuke",
+        "are",
+        "on",
+        "your",
+        "team"
+      ],
+      "words": [
+        "word-sakura",
+        "word-and",
+        "word-sasuke",
+        "word-are",
+        "word-on-2",
+        "word-your",
+        "word-team"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Sakura",
+      "text": "I'm happy with Sasuke, but Naruto?",
+      "translation": "Em vui khi cùng Sasuke, nhưng Naruto thì sao?",
+      "tokens": [
+        "I'm",
+        "happy",
+        "with",
+        "Sasuke",
+        "but",
+        "Naruto"
+      ],
+      "words": [
+        "word-i'm",
+        "word-happy",
+        "word-with",
+        "word-sasuke",
+        "word-but",
+        "word-naruto"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Naruto",
+      "text": "Hey! I'm right here, Sakura!",
+      "translation": "Này! Mình ở ngay đây, Sakura!",
+      "tokens": [
+        "Hey",
+        "I'm",
+        "right",
+        "here",
+        "Sakura"
+      ],
+      "words": [
+        "word-hey",
+        "word-i'm-2",
+        "word-right",
+        "word-here",
+        "word-sakura"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Sakura",
+      "text": "Then be serious. This is important.",
+      "translation": "Vậy hãy nghiêm túc. Chuyện này quan trọng.",
+      "tokens": [
+        "Then",
+        "be",
+        "serious",
+        "This",
+        "is",
+        "important"
+      ],
+      "words": [
+        "word-then",
+        "word-be",
+        "word-serious",
+        "word-this",
+        "word-is",
+        "word-important"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Sasuke",
+      "text": "I don't need a team. I work alone.",
+      "translation": "Tôi không cần đội. Tôi làm một mình.",
+      "tokens": [
+        "I",
+        "don't",
+        "need",
+        "a",
+        "team",
+        "I",
+        "work",
+        "alone"
+      ],
+      "words": [
+        "word-i",
+        "word-don't",
+        "word-need",
+        "word-a",
+        "word-team",
+        "word-i",
+        "word-work",
+        "word-alone"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Naruto",
+      "text": "You think you're better than us?",
+      "translation": "Cậu nghĩ cậu giỏi hơn bọn tôi hả?",
+      "tokens": [
+        "You",
+        "think",
+        "you're",
+        "better",
+        "than",
+        "us"
+      ],
+      "words": [
+        "word-you-2",
+        "word-think",
+        "word-you're",
+        "word-better",
+        "word-than",
+        "word-us"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Sasuke",
+      "text": "You talk too much, Naruto.",
+      "translation": "Cậu nói nhiều quá, Naruto.",
+      "tokens": [
+        "You",
+        "talk",
+        "too",
+        "much",
+        "Naruto"
+      ],
+      "words": [
+        "word-you-2",
+        "word-talk",
+        "word-too",
+        "word-much",
+        "word-naruto"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Iruka",
+      "text": "Stop it. A team helps each other.",
+      "translation": "Thôi đi. Một đội giúp đỡ lẫn nhau.",
+      "tokens": [
+        "Stop",
+        "it",
+        "A",
+        "team",
+        "helps",
+        "each",
+        "other"
+      ],
+      "words": [
+        "word-stop",
+        "word-it",
+        "word-a",
+        "word-team",
+        "word-helps",
+        "word-each",
+        "word-other"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Sakura",
+      "text": "All right. I work with you.",
+      "translation": "Được rồi. Em làm việc với các cậu.",
+      "tokens": [
+        "All",
+        "right",
+        "I",
+        "work",
+        "with",
+        "you"
+      ],
+      "words": [
+        "word-all",
+        "word-right-2",
+        "word-i-2",
+        "word-work",
+        "word-with",
+        "word-you-3"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Naruto",
+      "text": "Me too! We're the best team!",
+      "translation": "Em cũng vậy! Mình là đội giỏi nhất!",
+      "tokens": [
+        "Me",
+        "too",
+        "We're",
+        "the",
+        "best",
+        "team"
+      ],
+      "words": [
+        "word-me",
+        "word-too-2",
+        "word-we're",
+        "word-the",
+        "word-best",
+        "word-team"
+      ],
+      "phrases": []
+    }
+  }
+}
