@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "conan-season-1-v6",
+  "dialogueId": "a-small-body",
+  "characters": {
+    "Conan": {
+      "meaning": "Conan",
+      "role": "Shinichi trong cơ thể trẻ con."
+    },
+    "Agasa": {
+      "meaning": "Agasa",
+      "role": "Tiến sĩ hàng xóm tốt bụng."
+    }
+  },
+  "entries": {
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của mình",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-hands": {
+      "word": "hands",
+      "meaning": "đôi tay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-hello": {
+      "word": "hello",
+      "meaning": "xin chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-boy": {
+      "word": "boy",
+      "meaning": "cậu bé",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cháu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "đây là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-shinichi": {
+      "word": "shinichi",
+      "meaning": "Shinichi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của bác",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-neighbor": {
+      "word": "neighbor",
+      "meaning": "hàng xóm",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-child": {
+      "word": "child",
+      "meaning": "đứa trẻ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bad": {
+      "word": "bad",
+      "meaning": "xấu",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-men": {
+      "word": "men",
+      "meaning": "người đàn ông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-give": {
+      "word": "give",
+      "meaning": "cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-pill": {
+      "word": "pill",
+      "meaning": "viên thuốc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are-2": {
+      "word": "are",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "ổn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-sit": {
+      "word": "sit",
+      "meaning": "ngồi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-down": {
+      "word": "down",
+      "meaning": "xuống",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "bác",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "phrase-sit-down": {
+      "word": "sit down",
+      "meaning": "ngồi xuống",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my-2": {
+      "word": "my",
+      "meaning": "của cháu",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-secret": {
+      "word": "secret",
+      "meaning": "bí mật",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "họ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-dangerous": {
+      "word": "dangerous",
+      "meaning": "nguy hiểm",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-understand": {
+      "word": "understand",
+      "meaning": "hiểu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-new": {
+      "word": "new",
+      "meaning": "mới",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-name": {
+      "word": "name",
+      "meaning": "tên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-conan": {
+      "word": "conan",
+      "meaning": "Conan",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-okay-2": {
+      "word": "okay",
+      "meaning": "được không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "hay",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-stay": {
+      "word": "stay",
+      "meaning": "ở lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "bác",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-tonight": {
+      "word": "tonight",
+      "meaning": "tối nay",
+      "pos": [
+        "adv"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Conan",
+      "text": "Oh no! My hands are so small!",
+      "translation": "Ôi không! Tay mình nhỏ xíu!",
+      "tokens": [
+        "Oh",
+        "no",
+        "My",
+        "hands",
+        "are",
+        "so",
+        "small"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-my",
+        "word-hands",
+        "word-are",
+        "word-so",
+        "word-small"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Agasa",
+      "text": "Hello, little boy. Why are you here?",
+      "translation": "Chào cháu bé. Sao cháu ở đây?",
+      "tokens": [
+        "Hello",
+        "little",
+        "boy",
+        "Why",
+        "are",
+        "you",
+        "here"
+      ],
+      "words": [
+        "word-hello",
+        "word-little",
+        "word-boy",
+        "word-why",
+        "word-are",
+        "word-you",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Conan",
+      "text": "It's me, Shinichi! I'm your neighbor.",
+      "translation": "Là cháu, Shinichi! Cháu là hàng xóm bác.",
+      "tokens": [
+        "It's",
+        "me",
+        "Shinichi",
+        "I'm",
+        "your",
+        "neighbor"
+      ],
+      "words": [
+        "word-it's",
+        "word-me",
+        "word-shinichi",
+        "word-i'm",
+        "word-your",
+        "word-neighbor"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Agasa",
+      "text": "Shinichi? You are a little child.",
+      "translation": "Shinichi á? Cháu là đứa trẻ mà.",
+      "tokens": [
+        "Shinichi",
+        "You",
+        "are",
+        "a",
+        "little",
+        "child"
+      ],
+      "words": [
+        "word-shinichi",
+        "word-you",
+        "word-are",
+        "word-a",
+        "word-little",
+        "word-child"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Conan",
+      "text": "Two bad men give me a pill.",
+      "translation": "Hai người xấu cho cháu uống thuốc.",
+      "tokens": [
+        "Two",
+        "bad",
+        "men",
+        "give",
+        "me",
+        "a",
+        "pill"
+      ],
+      "words": [
+        "word-two",
+        "word-bad",
+        "word-men",
+        "word-give",
+        "word-me",
+        "word-a",
+        "word-pill"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Agasa",
+      "text": "A pill? Are you okay, Shinichi?",
+      "translation": "Thuốc hả? Cháu có sao không, Shinichi?",
+      "tokens": [
+        "A",
+        "pill",
+        "Are",
+        "you",
+        "okay",
+        "Shinichi"
+      ],
+      "words": [
+        "word-a",
+        "word-pill",
+        "word-are-2",
+        "word-you",
+        "word-okay",
+        "word-shinichi"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Conan",
+      "text": "I'm okay, but I'm very small now.",
+      "translation": "Cháu ổn, nhưng giờ cháu nhỏ xíu.",
+      "tokens": [
+        "I'm",
+        "okay",
+        "but",
+        "I'm",
+        "very",
+        "small",
+        "now"
+      ],
+      "words": [
+        "word-i'm-2",
+        "word-okay",
+        "word-but",
+        "word-i'm-2",
+        "word-very",
+        "word-small",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Agasa",
+      "text": "Sit down. I want to help you.",
+      "translation": "Ngồi xuống đi. Bác muốn giúp cháu.",
+      "tokens": [
+        "Sit",
+        "down",
+        "I",
+        "want",
+        "to",
+        "help",
+        "you"
+      ],
+      "words": [
+        "word-sit",
+        "word-down",
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-help",
+        "word-you"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Sit down",
+          "entry": "phrase-sit-down"
+        }
+      ]
+    },
+    "9": {
+      "speaker": "Conan",
+      "text": "Please keep my secret. They are dangerous.",
+      "translation": "Bác giữ bí mật giúp cháu. Họ nguy hiểm lắm.",
+      "tokens": [
+        "Please",
+        "keep",
+        "my",
+        "secret",
+        "They",
+        "are",
+        "dangerous"
+      ],
+      "words": [
+        "word-please",
+        "word-keep",
+        "word-my-2",
+        "word-secret",
+        "word-they",
+        "word-are",
+        "word-dangerous"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Agasa",
+      "text": "I understand. But you need a new name.",
+      "translation": "Bác hiểu. Nhưng cháu cần một tên mới.",
+      "tokens": [
+        "I",
+        "understand",
+        "But",
+        "you",
+        "need",
+        "a",
+        "new",
+        "name"
+      ],
+      "words": [
+        "word-i",
+        "word-understand",
+        "word-but",
+        "word-you",
+        "word-need",
+        "word-a",
+        "word-new",
+        "word-name"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Conan",
+      "text": "My new name is Conan, okay?",
+      "translation": "Tên mới của cháu là Conan, được không?",
+      "tokens": [
+        "My",
+        "new",
+        "name",
+        "is",
+        "Conan",
+        "okay"
+      ],
+      "words": [
+        "word-my-2",
+        "word-new",
+        "word-name",
+        "word-is",
+        "word-conan",
+        "word-okay-2"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Agasa",
+      "text": "Conan is good. Stay with me tonight.",
+      "translation": "Conan nghe hay đó. Tối nay ở với bác.",
+      "tokens": [
+        "Conan",
+        "is",
+        "good",
+        "Stay",
+        "with",
+        "me",
+        "tonight"
+      ],
+      "words": [
+        "word-conan",
+        "word-is",
+        "word-good",
+        "word-stay",
+        "word-with",
+        "word-me-2",
+        "word-tonight"
+      ],
+      "phrases": []
+    }
+  }
+}

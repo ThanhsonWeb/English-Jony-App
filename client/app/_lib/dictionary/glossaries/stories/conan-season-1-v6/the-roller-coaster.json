@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "conan-season-1-v6",
+  "dialogueId": "the-roller-coaster",
+  "characters": {
+    "Ran": {
+      "meaning": "Ran",
+      "role": "Bạn thân của Shinichi."
+    },
+    "Shinichi": {
+      "meaning": "Shinichi",
+      "role": "Cậu học sinh trung học thích phá án."
+    }
+  },
+  "entries": {
+    "word-that": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-ride": {
+      "word": "ride",
+      "meaning": "trò chơi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-fun": {
+      "word": "fun",
+      "meaning": "vui",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "cậu",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-scared": {
+      "word": "scared",
+      "meaning": "sợ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ride-2": {
+      "word": "ride",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lần nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-first": {
+      "word": "first",
+      "meaning": "trước tiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng mình",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-eat": {
+      "word": "eat",
+      "meaning": "ăn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-ice": {
+      "word": "ice",
+      "meaning": "đá lạnh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-cream": {
+      "word": "cream",
+      "meaning": "kem",
+      "pos": [
+        "n"
+      ]
+    },
+    "phrase-ice-cream": {
+      "word": "ice cream",
+      "meaning": "kem",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-chocolate": {
+      "word": "chocolate",
+      "meaning": "sô-cô-la",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "vào",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-those": {
+      "word": "those",
+      "meaning": "những",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-men": {
+      "word": "men",
+      "meaning": "người đàn ông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "mặc",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-black": {
+      "word": "black",
+      "meaning": "đồ đen",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "họ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-look-2": {
+      "word": "look",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-strange": {
+      "word": "strange",
+      "meaning": "lạ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-man": {
+      "word": "man",
+      "meaning": "người đàn ông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-has": {
+      "word": "has",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "to",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "túi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "ông ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-looks": {
+      "word": "looks",
+      "meaning": "trông",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-worried": {
+      "word": "worried",
+      "meaning": "lo lắng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-shinichi": {
+      "word": "shinichi",
+      "meaning": "Shinichi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "về",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "đừng",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-far": {
+      "word": "far",
+      "meaning": "xa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "khỏi",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "mình thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-back": {
+      "word": "back",
+      "meaning": "trở lại",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-in-2": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "mười",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "phút",
+      "pos": [
+        "n"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ran",
+      "text": "That ride is so much fun!",
+      "translation": "Trò này vui quá đi!",
+      "tokens": [
+        "That",
+        "ride",
+        "is",
+        "so",
+        "much",
+        "fun"
+      ],
+      "words": [
+        "word-that",
+        "word-ride",
+        "word-is",
+        "word-so",
+        "word-much",
+        "word-fun"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Shinichi",
+      "text": "Yes! Now you are not scared.",
+      "translation": "Ừ! Giờ cậu hết sợ rồi.",
+      "tokens": [
+        "Yes",
+        "Now",
+        "you",
+        "are",
+        "not",
+        "scared"
+      ],
+      "words": [
+        "word-yes",
+        "word-now",
+        "word-you",
+        "word-are",
+        "word-not",
+        "word-scared"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ran",
+      "text": "I want to ride it again.",
+      "translation": "Mình muốn đi lần nữa.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "ride",
+        "it",
+        "again"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-ride-2",
+        "word-it",
+        "word-again"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Shinichi",
+      "text": "Okay, but first we eat ice cream.",
+      "translation": "Được, nhưng trước tiên mình ăn kem.",
+      "tokens": [
+        "Okay",
+        "but",
+        "first",
+        "we",
+        "eat",
+        "ice",
+        "cream"
+      ],
+      "words": [
+        "word-okay",
+        "word-but",
+        "word-first",
+        "word-we",
+        "word-eat",
+        "word-ice",
+        "word-cream"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "ice cream",
+          "entry": "phrase-ice-cream"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ran",
+      "text": "Yes! I want chocolate ice cream.",
+      "translation": "Ừ! Mình muốn kem sô-cô-la.",
+      "tokens": [
+        "Yes",
+        "I",
+        "want",
+        "chocolate",
+        "ice",
+        "cream"
+      ],
+      "words": [
+        "word-yes",
+        "word-i",
+        "word-want",
+        "word-chocolate",
+        "word-ice",
+        "word-cream"
+      ],
+      "phrases": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "ice cream",
+          "entry": "phrase-ice-cream"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Shinichi",
+      "text": "Wait. Look at those two men.",
+      "translation": "Khoan. Nhìn hai người kia kìa.",
+      "tokens": [
+        "Wait",
+        "Look",
+        "at",
+        "those",
+        "two",
+        "men"
+      ],
+      "words": [
+        "word-wait",
+        "word-look",
+        "word-at",
+        "word-those",
+        "word-two",
+        "word-men"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Ran",
+      "text": "The men in black? They look strange.",
+      "translation": "Hai người áo đen hả? Trông lạ quá.",
+      "tokens": [
+        "The",
+        "men",
+        "in",
+        "black",
+        "They",
+        "look",
+        "strange"
+      ],
+      "words": [
+        "word-the",
+        "word-men",
+        "word-in",
+        "word-black",
+        "word-they",
+        "word-look-2",
+        "word-strange"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Shinichi",
+      "text": "One man has a big bag.",
+      "translation": "Một người có cái túi to.",
+      "tokens": [
+        "One",
+        "man",
+        "has",
+        "a",
+        "big",
+        "bag"
+      ],
+      "words": [
+        "word-one",
+        "word-man",
+        "word-has",
+        "word-a",
+        "word-big",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ran",
+      "text": "He looks very worried, Shinichi.",
+      "translation": "Ông ấy trông lo lắng lắm, Shinichi.",
+      "tokens": [
+        "He",
+        "looks",
+        "very",
+        "worried",
+        "Shinichi"
+      ],
+      "words": [
+        "word-he",
+        "word-looks",
+        "word-very",
+        "word-worried",
+        "word-shinichi"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Shinichi",
+      "text": "I want to know about that bag.",
+      "translation": "Mình muốn biết về cái túi đó.",
+      "tokens": [
+        "I",
+        "want",
+        "to",
+        "know",
+        "about",
+        "that",
+        "bag"
+      ],
+      "words": [
+        "word-i",
+        "word-want",
+        "word-to",
+        "word-know",
+        "word-about",
+        "word-that",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ran",
+      "text": "Please don't go far from here.",
+      "translation": "Đừng đi xa khỏi đây nha.",
+      "tokens": [
+        "Please",
+        "don't",
+        "go",
+        "far",
+        "from",
+        "here"
+      ],
+      "words": [
+        "word-please",
+        "word-don't",
+        "word-go",
+        "word-far",
+        "word-from",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Shinichi",
+      "text": "Don't worry. I'm back in ten minutes.",
+      "translation": "Đừng lo. Mười phút nữa mình về.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "I'm",
+        "back",
+        "in",
+        "ten",
+        "minutes"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-i'm",
+        "word-back",
+        "word-in-2",
+        "word-ten",
+        "word-minutes"
+      ],
+      "phrases": []
+    }
+  }
+}

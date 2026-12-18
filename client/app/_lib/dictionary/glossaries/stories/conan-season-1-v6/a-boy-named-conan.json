@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "conan-season-1-v6",
+  "dialogueId": "a-boy-named-conan",
+  "characters": {
+    "Ran": {
+      "meaning": "Ran",
+      "role": "Bạn thân của Shinichi."
+    },
+    "Agasa": {
+      "meaning": "Agasa",
+      "role": "Tiến sĩ hàng xóm tốt bụng."
+    },
+    "Conan": {
+      "meaning": "Conan",
+      "role": "Shinichi trong cơ thể trẻ con."
+    }
+  },
+  "entries": {
+    "word-agasa": {
+      "word": "agasa",
+      "meaning": "Agasa",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-shinichi": {
+      "word": "shinichi",
+      "meaning": "Shinichi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-ran": {
+      "word": "ran",
+      "meaning": "Ran",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "bác",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-think": {
+      "word": "think",
+      "meaning": "nghĩ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "cậu ấy",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-busy": {
+      "word": "busy",
+      "meaning": "bận",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ồ",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i-2": {
+      "word": "i",
+      "meaning": "chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "hiểu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-who": {
+      "word": "who",
+      "meaning": "ai",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is-3": {
+      "word": "is",
+      "meaning": "là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-boy": {
+      "word": "boy",
+      "meaning": "cậu bé",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-he-2": {
+      "word": "he",
+      "meaning": "cậu bé",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-conan": {
+      "word": "conan",
+      "meaning": "Conan",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-stays": {
+      "word": "stays",
+      "meaning": "ở lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "bác",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-hello": {
+      "word": "hello",
+      "meaning": "xin chào",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "em là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-seven": {
+      "word": "seven",
+      "meaning": "bảy",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-nice": {
+      "word": "nice",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-meet": {
+      "word": "meet",
+      "meaning": "gặp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-where": {
+      "word": "where",
+      "meaning": "ở đâu",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-family": {
+      "word": "family",
+      "meaning": "gia đình",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-mom": {
+      "word": "mom",
+      "meaning": "mẹ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-dad": {
+      "word": "dad",
+      "meaning": "ba",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-work": {
+      "word": "work",
+      "meaning": "làm việc",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-far": {
+      "word": "far",
+      "meaning": "xa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-away": {
+      "word": "away",
+      "meaning": "xa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "phrase-far-away": {
+      "word": "far away",
+      "meaning": "ở xa",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "word-oh-2": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-you-2": {
+      "word": "you",
+      "meaning": "em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-live": {
+      "word": "live",
+      "meaning": "sống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-alone": {
+      "word": "alone",
+      "meaning": "một mình",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-am": {
+      "word": "am",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "vậy thì",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-stay": {
+      "word": "stay",
+      "meaning": "ở lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my-2": {
+      "word": "my",
+      "meaning": "của chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-me-2": {
+      "word": "me",
+      "meaning": "chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-really": {
+      "word": "really",
+      "meaning": "thật sao",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-i'm-2": {
+      "word": "i'm",
+      "meaning": "em thì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-happy": {
+      "word": "happy",
+      "meaning": "vui",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "trong cụm Of course",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "nhà chị",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-room": {
+      "word": "room",
+      "meaning": "phòng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ran",
+      "text": "Agasa, is Shinichi here today?",
+      "translation": "Bác Agasa, hôm nay Shinichi có ở đây không?",
+      "tokens": [
+        "Agasa",
+        "is",
+        "Shinichi",
+        "here",
+        "today"
+      ],
+      "words": [
+        "word-agasa",
+        "word-is",
+        "word-shinichi",
+        "word-here",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Agasa",
+      "text": "No, Ran. I think he is busy.",
+      "translation": "Không, Ran. Bác nghĩ cậu ấy bận.",
+      "tokens": [
+        "No",
+        "Ran",
+        "I",
+        "think",
+        "he",
+        "is",
+        "busy"
+      ],
+      "words": [
+        "word-no",
+        "word-ran",
+        "word-i",
+        "word-think",
+        "word-he",
+        "word-is-2",
+        "word-busy"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ran",
+      "text": "Oh, I see. Who is this boy?",
+      "translation": "Ồ, ra vậy. Cậu bé này là ai?",
+      "tokens": [
+        "Oh",
+        "I",
+        "see",
+        "Who",
+        "is",
+        "this",
+        "boy"
+      ],
+      "words": [
+        "word-oh",
+        "word-i-2",
+        "word-see",
+        "word-who",
+        "word-is-3",
+        "word-this",
+        "word-boy"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Agasa",
+      "text": "He is Conan. He stays with me.",
+      "translation": "Là Conan. Cậu bé ở với bác.",
+      "tokens": [
+        "He",
+        "is",
+        "Conan",
+        "He",
+        "stays",
+        "with",
+        "me"
+      ],
+      "words": [
+        "word-he-2",
+        "word-is-3",
+        "word-conan",
+        "word-he-2",
+        "word-stays",
+        "word-with",
+        "word-me"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Conan",
+      "text": "Hello! I'm seven. Nice to meet you.",
+      "translation": "Chào chị! Em bảy tuổi. Rất vui được gặp chị.",
+      "tokens": [
+        "Hello",
+        "I'm",
+        "seven",
+        "Nice",
+        "to",
+        "meet",
+        "you"
+      ],
+      "words": [
+        "word-hello",
+        "word-i'm",
+        "word-seven",
+        "word-nice",
+        "word-to",
+        "word-meet",
+        "word-you"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Ran",
+      "text": "Hello, Conan. Where is your family?",
+      "translation": "Chào em, Conan. Gia đình em ở đâu?",
+      "tokens": [
+        "Hello",
+        "Conan",
+        "Where",
+        "is",
+        "your",
+        "family"
+      ],
+      "words": [
+        "word-hello",
+        "word-conan",
+        "word-where",
+        "word-is-2",
+        "word-your",
+        "word-family"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Conan",
+      "text": "My mom and dad work far away.",
+      "translation": "Ba mẹ em làm việc ở xa.",
+      "tokens": [
+        "My",
+        "mom",
+        "and",
+        "dad",
+        "work",
+        "far",
+        "away"
+      ],
+      "words": [
+        "word-my",
+        "word-mom",
+        "word-and",
+        "word-dad",
+        "word-work",
+        "word-far",
+        "word-away"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "far away",
+          "entry": "phrase-far-away"
+        }
+      ]
+    },
+    "8": {
+      "speaker": "Ran",
+      "text": "Oh no. Do you live alone now?",
+      "translation": "Ôi không. Giờ em sống một mình sao?",
+      "tokens": [
+        "Oh",
+        "no",
+        "Do",
+        "you",
+        "live",
+        "alone",
+        "now"
+      ],
+      "words": [
+        "word-oh-2",
+        "word-no",
+        "word-do",
+        "word-you-2",
+        "word-live",
+        "word-alone",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Agasa",
+      "text": "No, but I am too busy today.",
+      "translation": "Không, nhưng hôm nay bác quá bận.",
+      "tokens": [
+        "No",
+        "but",
+        "I",
+        "am",
+        "too",
+        "busy",
+        "today"
+      ],
+      "words": [
+        "word-no",
+        "word-but",
+        "word-i",
+        "word-am",
+        "word-too",
+        "word-busy",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Ran",
+      "text": "Then stay with my dad and me.",
+      "translation": "Vậy em ở với ba và chị nhé.",
+      "tokens": [
+        "Then",
+        "stay",
+        "with",
+        "my",
+        "dad",
+        "and",
+        "me"
+      ],
+      "words": [
+        "word-then",
+        "word-stay",
+        "word-with",
+        "word-my-2",
+        "word-dad",
+        "word-and",
+        "word-me-2"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Conan",
+      "text": "Really? Thank you, Ran. I'm very happy.",
+      "translation": "Thật hả? Cảm ơn chị Ran. Em rất vui.",
+      "tokens": [
+        "Really",
+        "Thank",
+        "you",
+        "Ran",
+        "I'm",
+        "very",
+        "happy"
+      ],
+      "words": [
+        "word-really",
+        "word-thank",
+        "word-you",
+        "word-ran",
+        "word-i'm-2",
+        "word-very",
+        "word-happy"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ran",
+      "text": "Of course. We have a room for you.",
+      "translation": "Được chứ. Nhà chị có phòng cho em.",
+      "tokens": [
+        "Of",
+        "course",
+        "We",
+        "have",
+        "a",
+        "room",
+        "for",
+        "you"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-we",
+        "word-have",
+        "word-a",
+        "word-room",
+        "word-for",
+        "word-you-2"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        }
+      ]
+    }
+  }
+}

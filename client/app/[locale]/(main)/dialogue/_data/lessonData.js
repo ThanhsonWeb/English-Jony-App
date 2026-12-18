@@ -27,6 +27,7 @@ import lieA2V4Course from "./courses/a-little-lie-a2-v4";
 import surpriseV6Course from "./courses/a-small-surprise-v6";
 import surpriseA2V4Course from "./courses/a-small-surprise-a2-v4";
 import conanV4Course from "./courses/conan-season-1-a2-v4";
+import conanV6Course from "./courses/conan-season-1-v6";
 import narutoV4Course from "./courses/naruto-season-1-a2-v4";
 import parkV6Course from "./courses/walk-in-the-park-v6";
 import parkA2V4Course from "./courses/walk-in-the-park-a2-v4";
@@ -56,6 +57,7 @@ export const lessonData = {
    [narutoV4Course.id]: withDialogueLocalization(narutoV4Course),
    [lieV6Course.id]: withDialogueLocalization(lieV6Course),
    [conanV4Course.id]: withDialogueLocalization(conanV4Course),
+   [conanV6Course.id]: withDialogueLocalization(conanV6Course),
    [everydayPlansCourse.id]: withDialogueLocalization(everydayPlansCourse),
    [greetingsV6Course.id]: withDialogueLocalization(greetingsV6Course),
    [greetingsA2V4Course.id]: withDialogueLocalization(greetingsA2V4Course),

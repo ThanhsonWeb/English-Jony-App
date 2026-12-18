@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "conan-season-1-v6",
+  "dialogueId": "the-men-in-black",
+  "characters": {
+    "Shinichi": {
+      "meaning": "Shinichi",
+      "role": "Cậu học sinh trung học thích phá án."
+    },
+    "Vodka": {
+      "meaning": "Vodka",
+      "role": "Đồng bọn của Gin."
+    },
+    "Gin": {
+      "meaning": "Gin",
+      "role": "Kẻ mặc đồ đen lạnh lùng."
+    }
+  },
+  "entries": {
+    "word-those": {
+      "word": "those",
+      "meaning": "những",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-two": {
+      "word": "two",
+      "meaning": "hai",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-men": {
+      "word": "men",
+      "meaning": "người đàn ông",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "ở đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-again": {
+      "word": "again",
+      "meaning": "lần nữa",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng ta",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-must": {
+      "word": "must",
+      "meaning": "phải",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "đi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-gin": {
+      "word": "gin",
+      "meaning": "Gin",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-wait": {
+      "word": "wait",
+      "meaning": "đợi",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "mạo từ xác định",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-money": {
+      "word": "money",
+      "meaning": "tiền",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "túi",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-all": {
+      "word": "all",
+      "meaning": "tất cả",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "họ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "rất",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "nhiều",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-why": {
+      "word": "why",
+      "meaning": "tại sao",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-stop": {
+      "word": "stop",
+      "meaning": "dừng lại",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-who": {
+      "word": "who",
+      "meaning": "ai",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-is-2": {
+      "word": "is",
+      "meaning": "thì",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-behind": {
+      "word": "behind",
+      "meaning": "phía sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "cái đó",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-wall": {
+      "word": "wall",
+      "meaning": "bức tường",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's-2": {
+      "word": "it's",
+      "meaning": "đó là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-boy": {
+      "word": "boy",
+      "meaning": "cậu bé",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "từ",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-park": {
+      "word": "park",
+      "meaning": "công viên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "tôi",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-only": {
+      "word": "only",
+      "meaning": "chỉ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-want": {
+      "word": "want",
+      "meaning": "muốn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "trợ từ to",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "nhìn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "mày",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-little": {
+      "word": "little",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-tell": {
+      "word": "tell",
+      "meaning": "kể",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-anyone": {
+      "word": "anyone",
+      "meaning": "ai",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "gì",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "trợ động từ để hỏi",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-do-2": {
+      "word": "do",
+      "meaning": "làm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-him": {
+      "word": "him",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-he": {
+      "word": "he",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-takes": {
+      "word": "takes",
+      "meaning": "uống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "cái này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-pill": {
+      "word": "pill",
+      "meaning": "viên thuốc",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "rồi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-sleeps": {
+      "word": "sleeps",
+      "meaning": "ngủ",
+      "pos": [
+        "v"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Shinichi",
+      "text": "Those two men are here again.",
+      "translation": "Hai người đó lại ở đây rồi.",
+      "tokens": [
+        "Those",
+        "two",
+        "men",
+        "are",
+        "here",
+        "again"
+      ],
+      "words": [
+        "word-those",
+        "word-two",
+        "word-men",
+        "word-are",
+        "word-here",
+        "word-again"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Vodka",
+      "text": "We must go now, Gin.",
+      "translation": "Mình phải đi ngay, Gin.",
+      "tokens": [
+        "We",
+        "must",
+        "go",
+        "now",
+        "Gin"
+      ],
+      "words": [
+        "word-we",
+        "word-must",
+        "word-go",
+        "word-now",
+        "word-gin"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Gin",
+      "text": "Wait. Is the money in the bag?",
+      "translation": "Khoan. Tiền có trong túi không?",
+      "tokens": [
+        "Wait",
+        "Is",
+        "the",
+        "money",
+        "in",
+        "the",
+        "bag"
+      ],
+      "words": [
+        "word-wait",
+        "word-is",
+        "word-the",
+        "word-money",
+        "word-in",
+        "word-the",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Vodka",
+      "text": "Yes, it's all in the bag.",
+      "translation": "Rồi, tiền đủ trong túi.",
+      "tokens": [
+        "Yes",
+        "it's",
+        "all",
+        "in",
+        "the",
+        "bag"
+      ],
+      "words": [
+        "word-yes",
+        "word-it's",
+        "word-all",
+        "word-in",
+        "word-the",
+        "word-bag"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Shinichi",
+      "text": "They have so much money. Why?",
+      "translation": "Họ có nhiều tiền quá. Sao vậy?",
+      "tokens": [
+        "They",
+        "have",
+        "so",
+        "much",
+        "money",
+        "Why"
+      ],
+      "words": [
+        "word-they",
+        "word-have",
+        "word-so",
+        "word-much",
+        "word-money",
+        "word-why"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Gin",
+      "text": "Stop! Who is behind that wall?",
+      "translation": "Đứng lại! Ai ở sau bức tường đó?",
+      "tokens": [
+        "Stop",
+        "Who",
+        "is",
+        "behind",
+        "that",
+        "wall"
+      ],
+      "words": [
+        "word-stop",
+        "word-who",
+        "word-is-2",
+        "word-behind",
+        "word-that",
+        "word-wall"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Vodka",
+      "text": "It's the boy from the park.",
+      "translation": "Là thằng nhóc ở công viên.",
+      "tokens": [
+        "It's",
+        "the",
+        "boy",
+        "from",
+        "the",
+        "park"
+      ],
+      "words": [
+        "word-it's-2",
+        "word-the",
+        "word-boy",
+        "word-from",
+        "word-the",
+        "word-park"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Shinichi",
+      "text": "Please, I only want to look.",
+      "translation": "Làm ơn, tôi chỉ muốn nhìn thôi.",
+      "tokens": [
+        "Please",
+        "I",
+        "only",
+        "want",
+        "to",
+        "look"
+      ],
+      "words": [
+        "word-please",
+        "word-i",
+        "word-only",
+        "word-want",
+        "word-to",
+        "word-look"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Gin",
+      "text": "You see too much, little boy.",
+      "translation": "Mày thấy quá nhiều rồi, nhóc.",
+      "tokens": [
+        "You",
+        "see",
+        "too",
+        "much",
+        "little",
+        "boy"
+      ],
+      "words": [
+        "word-you",
+        "word-see",
+        "word-too",
+        "word-much",
+        "word-little",
+        "word-boy"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Shinichi",
+      "text": "I don't tell anyone. Please stop!",
+      "translation": "Tôi không kể ai đâu. Làm ơn dừng lại!",
+      "tokens": [
+        "I",
+        "don't",
+        "tell",
+        "anyone",
+        "Please",
+        "stop"
+      ],
+      "words": [
+        "word-i",
+        "word-don't",
+        "word-tell",
+        "word-anyone",
+        "word-please",
+        "word-stop"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Vodka",
+      "text": "What do we do with him?",
+      "translation": "Mình làm gì với nó đây?",
+      "tokens": [
+        "What",
+        "do",
+        "we",
+        "do",
+        "with",
+        "him"
+      ],
+      "words": [
+        "word-what",
+        "word-do",
+        "word-we",
+        "word-do-2",
+        "word-with",
+        "word-him"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Gin",
+      "text": "He takes this pill. Then he sleeps.",
+      "translation": "Nó uống viên thuốc này. Rồi nó ngủ.",
+      "tokens": [
+        "He",
+        "takes",
+        "this",
+        "pill",
+        "Then",
+        "he",
+        "sleeps"
+      ],
+      "words": [
+        "word-he",
+        "word-takes",
+        "word-this",
+        "word-pill",
+        "word-then",
+        "word-he",
+        "word-sleeps"
+      ],
+      "phrases": []
+    }
+  }
+}
