@@ -26,11 +26,9 @@ test("Story of Life and Anime remain separate categories", () => {
 	assert.equal(englishMessages.DialogueLanding.categories.anime, "Anime");
 	assert.equal(vietnameseMessages.DialogueLanding.categories.anime, "Anime");
 	assert.equal(englishMessages.DialogueLanding.categories.story, "Story of Life");
-	assert.equal(vietnameseMessages.DialogueLanding.categories.story, "Câu chuyện");
+	assert.equal(vietnameseMessages.DialogueLanding.categories.story, "Bài học nhỏ");
 	assert.equal("life" in englishMessages.DialogueLanding.categories, false);
 	assert.equal("life" in vietnameseMessages.DialogueLanding.categories, false);
-	assert.equal("daily" in englishMessages.DialogueLanding.categories, false);
-	assert.equal("daily" in vietnameseMessages.DialogueLanding.categories, false);
 	assert.equal(matchesCourseCategory({ id: "any-new-story", contentType: "story" }, "story"), true);
 	assert.equal(matchesCourseCategory({ id: "any-new-story", contentType: "story" }, "anime"), false);
 	assert.equal(matchesCourseCategory({ id: "weekend-camping" }, "story"), false);

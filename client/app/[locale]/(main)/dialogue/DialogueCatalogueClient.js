@@ -13,11 +13,8 @@ import {
 	GraduationCap,
 	Grid2X2,
 	LoaderCircle,
-	Plane,
 	Search,
-	Sparkles,
-	FolderOpen,
-	Utensils,
+	Sun,
 } from "lucide-react";
 import { lessonData, legacyCourseIds } from "./_data/lessonData";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
@@ -66,8 +63,6 @@ const courseImages = {
 	"naruto-season-1": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 };
-// Shown first to new learners under "Start here"; falls back to the easiest A1 course if it is missing.
-const STARTER_COURSE_ID = "greetings-and-introductions-v6";
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",
@@ -113,32 +108,22 @@ function getCourseLevelFilter(level) {
 	)?.[0];
 }
 
-const dialogueCategories = [
-	"all",
-	"travel",
-	"food",
-	"anime",
-	"story",
-	"other",
-];
+// "Daily life" gathers every everyday dialogue (food, travel and the rest); stories and anime keep their own topics.
+const dialogueCategories = ["all", "daily", "anime", "story"];
 
-const topicCategories = ["travel", "food", "anime", "story"];
-// A topic with fewer courses than this folds into "other" instead of getting its own chip.
-const MIN_CATEGORY_COURSES = 2;
+const topicCategories = ["daily", "anime", "story"];
+// A topic with fewer courses than this folds into "other" instead of getting its own chip. Zero keeps every topic visible.
+const MIN_CATEGORY_COURSES = 0;
 
-function matchesCategory(course, category, sparseCategories) {
-	return category === "other"
-		? !topicCategories.filter(value => !sparseCategories.has(value)).some(value => matchesCourseCategory(course, value))
-		: matchesCourseCategory(course, category);
+function matchesCategory(course, category) {
+	return category === "daily" ? course.contentType !== "story" : matchesCourseCategory(course, category);
 }
 
 const categoryIcons = {
 	all: Grid2X2,
-	travel: Plane,
-	food: Utensils,
+	daily: Sun,
 	anime: Clapperboard,
 	story: BookOpen,
-	other: FolderOpen,
 };
 
 const levelRank = { beginner: 1, a1: 1, a2: 2, intermediate: 3, b1: 3, b2: 4, advanced: 5, c1: 5, c2: 6 };
@@ -181,11 +166,9 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	}, [allCourses]);
 	const sparseCategories = useMemo(() => new Set(topicCategories.filter(category =>
 		courses.filter(course => matchesCourseCategory(course, category)).length < MIN_CATEGORY_COURSES)), [courses]);
-	// Every course is A1–A2 for now, so a level filter has nothing to narrow. It returns by itself with the first B1+ course.
-	const showLevelFilter = courses.some(course => ["intermediate", "advanced"].includes(getCourseLevelFilter(course.level)));
 	const shownCategories = dialogueCategories.filter(category => !sparseCategories.has(category));
 	const categoryCounts = useMemo(() => Object.fromEntries(dialogueCategories.map(category => [category,
-		category === "all" ? courses.length : courses.filter(course => matchesCategory(course, category, sparseCategories)).length])), [courses, sparseCategories]);
+		category === "all" ? courses.length : courses.filter(course => matchesCategory(course, category)).length])), [courses]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const {
@@ -202,7 +185,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const [search, setSearch] = useState("");
 	const [selectedLevel, setSelectedLevel] = useState("all");
 	const [levelMenuOpen, setLevelMenuOpen] = useState(false);
-	const [selectedCategory, setSelectedCategory] = useState(sparseCategories.has(initialCategory) ? "other" : initialCategory);
+	const [selectedCategory, setSelectedCategory] = useState(dialogueCategories.includes(initialCategory) ? initialCategory : ["food", "travel", "other"].includes(initialCategory) ? "daily" : "all");
 	const startIntentHandled = useRef(false);
 	const categoryNavRef = useRef(null);
 	const searchRef = useRef(null);
@@ -418,29 +401,20 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		);
 	};
 	const courseMatchesCategory = (course) =>
-		matchesCategory(course, selectedCategory, sparseCategories);
+		matchesCategory(course, selectedCategory);
 	const courseMatchesFilters = (course) =>
 		courseMatchesSearch(course) && courseMatchesLevel(course);
 	const visibleCourses = courses.filter(
 		(course) => courseMatchesFilters(course) && courseMatchesCategory(course),
 	);
 	const groupedView = selectedCategory === "all" && !normalizedSearch;
-	// New learners (nothing started yet) get the easiest A1 course on top. It links to the A1 half of a combined
-	// A1–A2 course, so the card shows A1 and only that half's counts.
-	const hasAnyProgress = Object.values(courseStats).some(stats => stats.isStarted);
-	const starterId = visibleCourses.some(course => course.id === STARTER_COURSE_ID)
-		? STARTER_COURSE_ID
-		: sortByLevel(visibleCourses).find(course => getCourseRank(course) === levelRank.a1)?.id;
-	const starterCourse = groupedView && hasConfirmedProgress && !hasAnyProgress && selectedLevel !== "intermediate" && selectedLevel !== "advanced" && starterId
-		? lessonData[starterId]
-		: null;
 	const sections = groupedView
 		? shownCategories
 			.filter(category => category !== "all")
 			.map(category => {
-				const all = visibleCourses.filter(course => matchesCategory(course, category, sparseCategories));
+				const all = visibleCourses.filter(course => matchesCategory(course, category));
 				// The starter course already sits on top, so its section skips it but still counts it.
-				return { category, total: all.length, items: sortByLevel(all.filter(course => course.id !== starterCourse?.id)) };
+				return { category, total: all.length, items: sortByLevel(all) };
 			})
 			.filter(section => section.items.length)
 			// Sections open with their easiest course; ties keep the bigger section first.
@@ -606,7 +580,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-4 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
 				/>
 			</label>
-			{showLevelFilter && <div className="sm:hidden">{renderLevelFilter(true)}</div>}
+			<div className="sm:hidden">{renderLevelFilter(true)}</div>
 		</div>
 	);
 
@@ -701,7 +675,6 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					<div className="xl:grid xl:grid-cols-[272px_minmax(0,1fr)] xl:items-start xl:gap-6">
 					<aside className="hidden self-stretch border-r border-app pr-6 xl:block">
 						<div style={{ top: headerHeight + 16 }} className="sticky">
-							{showLevelFilter && <div className="mb-5 [&_[aria-haspopup]]:w-full">{renderLevelFilter()}</div>}
 							<h2 className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-secondary">{t("categoryHeading")}</h2>
 							<nav aria-label={t("categoryNavLabel")} className="flex flex-col gap-1">
 								{shownCategories.map(category => {
@@ -725,8 +698,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						</div>
 					</aside>
 					<div className="min-w-0">
-						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2 xl:hidden">
-							<h2 className="sr-only">{t("explore")}</h2>
+						<div style={{ top: headerHeight }} className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2">
+							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:flex-1 xl:truncate">{t("explore")}</h2>
 							<div className="flex min-w-0 flex-1 items-center gap-1 xl:hidden">
 								{categoryScroll.left && (
 									<button
@@ -795,22 +768,11 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								)}
 							</div>
 							{continueTarget && isWide && <div className="w-64 shrink-0 xl:w-80">{renderSearch()}</div>}
-							{showLevelFilter && <div className="max-sm:hidden">{renderLevelFilter()}</div>}
+							<div className="max-sm:hidden">{renderLevelFilter()}</div>
 						</div>
 						<div className="min-w-0">
 							{visibleCourses.length > 0 ? (
 								<div className="space-y-6">
-								{starterCourse && (
-									<section data-testid="dialogue-start-here">
-										<div className="mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-											<h3 className="flex items-center gap-2 text-lg font-bold text-main"><Sparkles size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t("startHere")}</h3>
-											<p className="text-sm text-secondary">{t("startHereHint")}</p>
-										</div>
-										<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-											{renderCourseCard(starterCourse)}
-										</div>
-									</section>
-								)}
 								{sections.map(({ category, items, total }) => {
 									const Icon = category ? categoryIcons[category] : null;
 									return <section key={category || "results"}>
