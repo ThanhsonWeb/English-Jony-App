@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import { useParams } from "next/navigation";
 import {
@@ -42,6 +42,29 @@ export default function DialogueLessonPage() {
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	// Phones show one line of the course description until it is tapped.
 	const [showDescription, setShowDescription] = useState(false);
+	const levelKey = levelPair ? levelPair.join("|") : null;
+	const levelIndex = levelPair ? levelPair.indexOf(lessonId) : -1;
+	// Each level is its own page, so the previous level is kept in sessionStorage
+	// to let the A1/A2 switch slide from where the learner was.
+	const [indicatorIndex, setIndicatorIndex] = useState(() => {
+		if (typeof window === "undefined" || levelIndex < 0) return levelIndex;
+		try {
+			const previous = JSON.parse(sessionStorage.getItem("sj-dialogue-level") || "null");
+			return previous?.key === levelKey ? previous.index : levelIndex;
+		} catch {
+			return levelIndex;
+		}
+	});
+	useEffect(() => {
+		if (levelIndex < 0) return undefined;
+		try {
+			sessionStorage.setItem("sj-dialogue-level", JSON.stringify({ key: levelKey, index: levelIndex }));
+		} catch {}
+		let frame = requestAnimationFrame(() => {
+			frame = requestAnimationFrame(() => setIndicatorIndex(levelIndex));
+		});
+		return () => cancelAnimationFrame(frame);
+	}, [levelIndex, levelKey]);
 	const [openDialogueIds, setOpenDialogueIds] = useState([]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
@@ -119,7 +142,7 @@ export default function DialogueLessonPage() {
 						/>
 
 						{/* Fade image into background */}
-						<div className="absolute inset-0 bg-gradient-to-r from-hero via-hero/40 to-transparent" />
+						<div className="absolute inset-0 bg-gradient-to-r from-hero via-hero/60 via-30% to-transparent to-60% dark:via-hero/40 dark:via-50% dark:to-100%" />
 					</div>
 
 					{/* Mobile background decoration */}
@@ -135,22 +158,10 @@ export default function DialogueLessonPage() {
 								{getLocalizedDialogueValue(lesson, "title", locale)}
 							</h1>
 
-							<span className={`rounded-full px-3 py-1 text-xs font-bold max-sm:shrink-0 ${lesson.level?.toLowerCase() === "a2" ? "bg-violet-500/15 text-violet-300" : "bg-primary-soft text-brand-text"}`}>
+							<span className={`rounded-full border px-3 py-0.5 text-sm font-bold tracking-wide max-sm:shrink-0 ${lesson.level?.toLowerCase() === "a2" ? "border-violet-500/60 bg-violet-500/10 text-violet-700 dark:text-violet-300" : "border-emerald-500/60 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300"}`}>
 								{["a1", "a2"].includes(lesson.level?.toLowerCase()) ? lesson.level.toUpperCase() : t.has(`level.${lesson.level}`) ? t(`level.${lesson.level}`) : lesson.level}
 							</span>
 						</div>
-						{levelPair && (
-							<nav aria-label="Chọn cấp độ hội thoại" className="mt-4 inline-flex w-fit items-center rounded-full border border-app bg-surface p-1 text-sm max-sm:mt-1">
-								{levelPair.map((id, index) => (
-									<Link key={id} href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`whitespace-nowrap rounded-full px-4 py-2 font-semibold transition ${lessonId === id ? (index === 1 ? "bg-violet-600 text-white" : "bg-primary text-white") : "text-secondary hover:bg-hover hover:text-main"}`}>
-										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
-									</Link>
-								))}
-							</nav>
-						)}
-						{levelPair && ["a1", "a2"].includes(lesson.level?.toLowerCase()) && (
-							<p className="mt-2 text-sm font-medium text-secondary">{t(`levelHint.${lesson.level.toLowerCase()}`)}</p>
-						)}
 
 						<p className="mt-3 max-w-xl leading-relaxed text-slate-400 max-sm:hidden">
 							{getLocalizedDialogueValue(lesson, "description", locale)}
@@ -198,7 +209,19 @@ export default function DialogueLessonPage() {
 			<div className="mx-auto max-w-5xl">
 				{/* Dialogues */}
 				<section className="mt-10 max-sm:mt-4">
-					<h2 className="text-xl font-semibold max-sm:sr-only">{t("dialoguesHeading")}</h2>
+					<div className="flex flex-wrap items-center justify-between gap-3 max-sm:mb-3">
+						<h2 className="text-xl font-semibold max-sm:sr-only">{t("dialoguesHeading")}</h2>
+						{levelPair && (
+							<nav aria-label="Chọn cấp độ hội thoại" className="relative inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
+								<span aria-hidden="true" suppressHydrationWarning className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${indicatorIndex === 1 ? "translate-x-full bg-violet-600" : "translate-x-0 bg-primary"}`} />
+								{levelPair.map((id, index) => (
+									<Link key={id} suppressHydrationWarning href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`relative z-10 whitespace-nowrap rounded-full px-4 py-2 text-center font-semibold transition-colors duration-300 ${indicatorIndex === index ? "text-white" : "text-secondary hover:text-main"}`}>
+										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
+									</Link>
+								))}
+							</nav>
+						)}
+					</div>
 
 					<div className="mt-4 space-y-3 max-sm:mt-0">
 						{lesson.dialogues.map((dialogue, index) => {
@@ -299,7 +322,7 @@ export default function DialogueLessonPage() {
 									{isOpen && dialogue.tasks.length > 0 && (
 										<div className="flex flex-wrap items-center gap-2 border-t border-slate-800 px-4 py-3 max-sm:grid max-sm:grid-cols-6 max-sm:gap-1.5 max-sm:px-3">
 											{hasListen && (
-												<Link href={listenHref} className="flex h-10 items-center justify-center gap-1.5 rounded-lg border border-violet-500/40 bg-violet-500/10 px-3 text-sm font-semibold text-violet-300 transition hover:bg-violet-500/20 hover:text-white max-sm:col-span-full max-sm:h-10 max-sm:px-2.5">
+												<Link href={listenHref} className="flex h-10 items-center justify-center gap-1.5 rounded-lg border border-primary/40 bg-primary-soft px-3 text-sm font-semibold text-brand-text transition hover:border-primary max-sm:col-span-full max-sm:h-10 max-sm:px-2.5">
 												<Headphones size={16} aria-hidden="true" />
 												{t("listenShort")}
 											</Link>
