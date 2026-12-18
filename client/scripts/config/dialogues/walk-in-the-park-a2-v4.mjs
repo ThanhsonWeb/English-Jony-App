@@ -6,11 +6,11 @@ export default {
 	level: "a2",
 	a2ContentRulesVersion: 4,
 	title: "Đi dạo công viên",
-	description: "Trò chuyện tự nhiên khi đi dạo: chào hỏi, công việc, sở thích và cuối tuần.",
+	description: "Học cách bắt chuyện, nói về công việc, sở thích và kế hoạch cuối tuần khi đi dạo.",
 	localized: {
 		description: {
-			vi: "Trò chuyện tự nhiên khi đi dạo: chào hỏi, công việc, sở thích và cuối tuần.",
-			en: "Chat naturally on a walk: greetings, work, hobbies and the weekend.",
+			vi: "Học cách bắt chuyện, nói về công việc, sở thích và kế hoạch cuối tuần khi đi dạo.",
+			en: "Learn to start a chat and talk about work, hobbies and weekend plans on a walk.",
 		},
 	},
 	characters: ["Ben", "Emma"],
