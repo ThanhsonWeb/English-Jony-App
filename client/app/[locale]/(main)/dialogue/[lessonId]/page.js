@@ -9,6 +9,7 @@ import {
 	CheckCircle2,
 	ChevronDown,
 	Headphones,
+	ListChecks,
 	LoaderCircle,
 } from "lucide-react";
 import { lessonData } from "../_data/lessonData";
@@ -39,9 +40,9 @@ export default function DialogueLessonPage() {
 		["grocery-store-v6", "grocery-store-a2-v4"],
 	];
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
-	const [openDialogueId, setOpenDialogueId] = useState(null);
 	// Phones show one line of the course description until it is tapped.
 	const [showDescription, setShowDescription] = useState(false);
+	const [openDialogueIds, setOpenDialogueIds] = useState([]);
 	const { user, loading: authLoading } = useAuth();
 	const userId = user?._id || user?.id;
 	const {
@@ -63,8 +64,14 @@ export default function DialogueLessonPage() {
 			const completedIds = new Set(progress[lessonId]?.[dialogue.id] || []);
 			return dialogue.tasks.length > 0 && dialogue.tasks.every((task) => completedIds.has(task.id));
 		}).length || 0;
-	const progressPercent = totalDialogueCount
-		? Math.round((completedDialogueCount / totalDialogueCount) * 100)
+	// The course bar counts finished exercises, so it moves as soon as a learner starts.
+	const totalTaskCount = lesson?.dialogues.reduce((total, dialogue) => total + dialogue.tasks.length, 0) || 0;
+	const completedTaskCount = lesson?.dialogues.reduce((total, dialogue) => {
+		const completedIds = new Set(progress[lessonId]?.[dialogue.id] || []);
+		return total + dialogue.tasks.filter((task) => completedIds.has(task.id)).length;
+	}, 0) || 0;
+	const progressPercent = totalTaskCount
+		? Math.round((completedTaskCount / totalTaskCount) * 100)
 		: 0;
 
 	if (!lesson) {
@@ -128,18 +135,21 @@ export default function DialogueLessonPage() {
 								{getLocalizedDialogueValue(lesson, "title", locale)}
 							</h1>
 
-							<span className="rounded-full bg-primary-soft px-3 py-1 text-xs font-semibold text-brand-text max-sm:shrink-0">
+							<span className={`rounded-full px-3 py-1 text-xs font-bold max-sm:shrink-0 ${lesson.level?.toLowerCase() === "a2" ? "bg-violet-500/15 text-violet-300" : "bg-primary-soft text-brand-text"}`}>
 								{["a1", "a2"].includes(lesson.level?.toLowerCase()) ? lesson.level.toUpperCase() : t.has(`level.${lesson.level}`) ? t(`level.${lesson.level}`) : lesson.level}
 							</span>
 						</div>
 						{levelPair && (
 							<nav aria-label="Chọn cấp độ hội thoại" className="mt-4 inline-flex w-fit items-center rounded-full border border-app bg-surface p-1 text-sm max-sm:mt-1">
 								{levelPair.map((id, index) => (
-									<Link key={id} href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`whitespace-nowrap rounded-full px-4 py-2 font-semibold transition ${lessonId === id ? "bg-primary text-white" : "text-secondary hover:bg-hover hover:text-main"}`}>
+									<Link key={id} href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`whitespace-nowrap rounded-full px-4 py-2 font-semibold transition ${lessonId === id ? (index === 1 ? "bg-violet-600 text-white" : "bg-primary text-white") : "text-secondary hover:bg-hover hover:text-main"}`}>
 										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
 									</Link>
 								))}
-							</nav>
+							</nav>
+						)}
+						{levelPair && ["a1", "a2"].includes(lesson.level?.toLowerCase()) && (
+							<p className="mt-2 text-sm font-medium text-secondary">{t(`levelHint.${lesson.level.toLowerCase()}`)}</p>
 						)}
 
 						<p className="mt-3 max-w-xl leading-relaxed text-slate-400 max-sm:hidden">
@@ -163,7 +173,7 @@ export default function DialogueLessonPage() {
 
 						{/* Progress */}
 						{hasConfirmedProgress && <div className="mt-6 max-w-xl max-sm:mt-2 max-sm:flex max-sm:items-center max-sm:gap-3">
-							<span className="order-2 shrink-0 text-sm text-secondary sm:hidden">{t("dialoguesProgressShort", { completed: completedDialogueCount, total: totalDialogueCount })}</span>
+							<span className="order-2 shrink-0 text-sm text-secondary sm:hidden">{progressPercent}%</span>
 							<div className="mb-2 flex items-center justify-between text-xs max-sm:hidden">
 								<span className="text-slate-500">{t("courseProgress")}</span>
 								<span className="font-semibold text-emerald-400">
@@ -192,7 +202,6 @@ export default function DialogueLessonPage() {
 
 					<div className="mt-4 space-y-3 max-sm:mt-0">
 						{lesson.dialogues.map((dialogue, index) => {
-							const isOpen = openDialogueId === dialogue.id;
 							const completedTaskIds = new Set(
 								progress[lessonId]?.[dialogue.id] || [],
 							);
@@ -210,116 +219,101 @@ export default function DialogueLessonPage() {
 							const isInProgress = hasConfirmedProgress && completedCount > 0 && !isCompleted;
 							const statusKey = isCompleted ? "completed" : isInProgress ? "continue" : "notStarted";
 							const statusTone = isCompleted
-								? "bg-success-soft text-success"
+								? "text-success"
 								: isInProgress
-									? "bg-primary-soft text-brand-text"
-									: "bg-hover text-secondary";
+									? "text-brand-text"
+									: "text-secondary";
 							const thumbnail = dialogue.thumbnail;
+							const isOpen = openDialogueIds.includes(dialogue.id);
+							const hasListen = dialogue.dialogue?.length > 0;
+							const listenHref = `/dialogue/${lessonId}/${dialogue.id}`;
+							const taskHref = (task) => `/dialogue/${lessonId}/${dialogue.id}/${task.id}`;
+							let ctaHref = hasListen ? listenHref : dialogue.tasks[0] ? taskHref(dialogue.tasks[0]) : null;
+							let ctaLabel = t(hasListen ? "startListenFirst" : "startLearning");
+							if (isCompleted) {
+								ctaLabel = t("reviewAgain");
+							} else if (isInProgress && currentTask) {
+								ctaHref = taskHref(currentTask);
+								ctaLabel = t("continueTask", { number: currentTask.id });
+							}
 
 							return (
 								<div
 									key={dialogue.id}
-									className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/50"
+									className="group relative rounded-2xl border border-slate-800 bg-slate-900/50 transition duration-200 hover:border-slate-600 hover:bg-slate-800/40 hover:shadow-lg hover:shadow-black/20 motion-safe:hover:-translate-y-0.5"
 								>
-									<button
-										type="button"
-										onClick={() =>
-											setOpenDialogueId(isOpen ? null : dialogue.id)
-										}
-										aria-expanded={isOpen}
-										className="flex w-full items-center gap-3 p-3 text-left transition hover:bg-slate-800/40 sm:gap-4"
-									>
-										{/* Thumbnail */}
-										{thumbnail && (
-											<span className="relative h-16 w-24 shrink-0 overflow-hidden rounded-xl border border-slate-700 max-sm:h-[72px] max-sm:w-[88px] sm:h-20 sm:w-32">
-												<A2MediaImage
-													src={thumbnail}
-													alt={getLocalizedDialogueValue(dialogue, "title", locale)}
-													fill
-													className="object-cover"
-													sizes="(max-width: 640px) 96px, 128px"
-												/>
-											</span>
+									<div className="flex items-center gap-1 pr-3 sm:gap-2">
+								<Link
+									href={ctaHref || "#"}
+									aria-label={`${getLocalizedDialogueValue(dialogue, "title", locale)} — ${ctaLabel}`}
+									aria-disabled={!ctaHref || undefined}
+									className="flex min-w-0 flex-1 items-center gap-3 rounded-2xl p-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:gap-4"
+								>
+									{/* Thumbnail */}
+									{thumbnail && (
+										<span className="relative h-[76px] w-[100px] shrink-0 overflow-hidden rounded-xl border border-slate-700 sm:h-[88px] sm:w-36">
+											<A2MediaImage
+												src={thumbnail}
+												alt={getLocalizedDialogueValue(dialogue, "title", locale)}
+												fill
+												className="object-cover"
+												sizes="(max-width: 640px) 100px, 144px"
+											/>
+										</span>
+									)}
+
+									{/* Number */}
+									<span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-800 text-sm font-semibold text-slate-300 max-sm:hidden">
+										{index + 1}
+									</span>
+
+									{/* Information */}
+									<span className="min-w-0 flex-1">
+										<span className="block truncate text-base font-semibold text-white sm:text-lg max-sm:line-clamp-2 max-sm:whitespace-normal max-sm:leading-6">
+											<span className="sm:hidden">{index + 1}. </span>
+											{getLocalizedDialogueValue(dialogue, "title", locale)}
+										</span>
+										<span className="mt-1 hidden truncate text-sm text-slate-500 sm:block">
+											{getLocalizedDialogueValue(dialogue, "description", locale)}
+										</span>
+									</span>
+
+									{/* Status */}
+
+									{hasConfirmedProgress && <span data-testid="dialogue-progress-status" className="shrink-0 text-sm font-semibold sm:hidden">
+										{isCompleted && <CheckCircle2 size={22} aria-hidden="true" className="text-success" />}
+										{isInProgress && <span className="text-brand-text">{completedCount}/{totalTasks}</span>}
+										<span className="sr-only">{t(statusKey)}</span>
+									</span>}
+
+									</Link>
+										{dialogue.tasks.length > 0 && (
+											<button type="button" aria-expanded={isOpen} aria-label={`${t("taskList")}: ${getLocalizedDialogueValue(dialogue, "title", locale)}`} onClick={() => setOpenDialogueIds((ids) => (ids.includes(dialogue.id) ? ids.filter((id) => id !== dialogue.id) : [...ids, dialogue.id]))} className={`inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-xl border px-3 text-sm font-semibold transition min-w-10 justify-center gap-1.5 max-sm:px-0 ${isOpen ? "border-slate-500 bg-slate-800 text-white" : "border-slate-700 text-secondary"} hover:border-slate-500 hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}>
+												<ListChecks size={17} aria-hidden="true" className="sm:hidden" />
+												<span className="sr-only">{t("taskList")}</span>
+												<span className={`text-sm font-medium max-sm:hidden ${statusTone}`}>{hasConfirmedProgress && completedCount > 0 ? t("tasksProgress", { completed: completedCount, total: totalTasks }) : t("taskCountOnly", { total: totalTasks })}</span>
+												<ChevronDown size={16} aria-hidden="true" className={`transition-transform max-sm:hidden ${isOpen ? "rotate-180" : ""}`} />
+											</button>
 										)}
-
-										{/* Number */}
-										<span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-800 text-sm font-semibold text-slate-300 max-sm:hidden">
-											{index + 1}
-										</span>
-
-										{/* Information */}
-										<span className="min-w-0 flex-1">
-											<span className="block truncate font-semibold text-white max-sm:line-clamp-2 max-sm:whitespace-normal max-sm:leading-6">
-												<span className="sm:hidden">{index + 1}. </span>
-												{getLocalizedDialogueValue(dialogue, "title", locale)}
-											</span>
-											<span className="mt-1 hidden truncate text-sm text-slate-500 sm:block">
-												{getLocalizedDialogueValue(dialogue, "description", locale)}
-											</span>
-										</span>
-
-										{/* Status */}
-										{hasConfirmedProgress && <span
-											data-testid="dialogue-progress-status"
-											className={`hidden shrink-0 rounded-full px-3 py-1 text-xs font-medium sm:inline-flex ${statusTone}`}
-										>
-											{t(statusKey)}
-											</span>}
-
-										{hasConfirmedProgress && <span data-testid="dialogue-progress-status" className="shrink-0 text-sm font-semibold sm:hidden">
-											{isCompleted && <CheckCircle2 size={22} aria-hidden="true" className="text-success" />}
-											{isInProgress && <span className="text-brand-text">{completedCount}/{totalTasks}</span>}
-											<span className="sr-only">{t(statusKey)}</span>
-										</span>}
-
-										<ChevronDown
-											size={20}
-											className={`shrink-0 text-slate-500 transition-transform ${
-												isOpen ? "rotate-180" : ""
-											}`}
-										/>
-									</button>
-
-									{isOpen && (
-										<div className="space-y-4 border-t border-slate-800 px-4 py-4 max-sm:space-y-3 max-sm:p-3 sm:px-5">
-											{dialogue.dialogue?.length > 0 && (
-												<Link
-													href={`/dialogue/${lessonId}/${dialogue.id}`}
-													className="inline-flex items-center gap-2 rounded-xl border border-violet-500/40 bg-violet-500/10 px-4 py-2.5 text-sm font-semibold text-violet-300 transition hover:bg-violet-500/20 hover:text-white max-sm:flex max-sm:min-h-11 max-sm:justify-center"
-												>
-													<Headphones size={17} />
-													{t("listenDialogue")}
-												</Link>
+									</div>
+									{isOpen && dialogue.tasks.length > 0 && (
+										<div className="flex flex-wrap items-center gap-2 border-t border-slate-800 px-4 py-3 max-sm:grid max-sm:grid-cols-6 max-sm:gap-1.5 max-sm:px-3">
+											{hasListen && (
+												<Link href={listenHref} className="flex h-10 items-center justify-center gap-1.5 rounded-lg border border-violet-500/40 bg-violet-500/10 px-3 text-sm font-semibold text-violet-300 transition hover:bg-violet-500/20 hover:text-white max-sm:col-span-full max-sm:h-10 max-sm:px-2.5">
+												<Headphones size={16} aria-hidden="true" />
+												{t("listenShort")}
+											</Link>
 											)}
-											{dialogue.tasks.length > 0 ? (
-												<div className="grid grid-cols-3 gap-2 max-sm:grid-cols-7 max-sm:gap-1.5 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-10">
-													{dialogue.tasks.map((task) => {
-															const isCompleted = hasConfirmedProgress && completedTaskIds.has(task.id);
-																			const isCurrent = isInProgress && currentTask?.id === task.id;
-
-														return (
-															<Link
-																key={task.id}
-																href={`/dialogue/${lessonId}/${dialogue.id}/${task.id}`}
-																className={`flex min-h-10 items-center justify-center rounded-lg border px-2 py-2 text-center text-xs font-semibold transition max-sm:aspect-square max-sm:min-h-0 max-sm:rounded-full max-sm:p-0 sm:text-sm ${
-																	isCompleted
-																		? "border-green-500/40 bg-green-500/10 text-green-400 hover:bg-green-500/20"
-																		: isCurrent
-																					? "border-emerald-400 bg-emerald-500/10 text-emerald-300 ring-1 ring-emerald-400/30 hover:bg-emerald-500/20"
-																			: "border-slate-700 bg-slate-950/40 text-slate-400 hover:border-slate-600 hover:text-white"
-																}`}
-															>
-																<span className="max-sm:sr-only">{isCompleted ? "✓ " : ""}{t("exerciseNumber", { number: task.id })}</span>
-																<span aria-hidden="true" className="sm:hidden">{task.id}</span>
-															</Link>
-														);
-													})}
-												</div>
-											) : (
-												<p className="text-sm text-slate-500">
-													{t("contentUpdating")}
-												</p>
-											)}
+											{dialogue.tasks.map((task) => {
+												const isTaskCompleted = hasConfirmedProgress && completedTaskIds.has(task.id);
+												const isCurrent = isInProgress && currentTask?.id === task.id;
+												const label = t("exerciseNumber", { number: task.id });
+												return (
+													<Link key={task.id} href={taskHref(task)} aria-label={isTaskCompleted ? `✓ ${label}` : label} title={label} className={`flex h-10 w-10 items-center justify-center rounded-lg border text-sm font-semibold transition max-sm:h-10 max-sm:w-full ${isTaskCompleted ? "border-green-500/40 bg-green-500/10 text-green-400 hover:bg-green-500/20" : isCurrent ? "border-emerald-400 bg-emerald-500/10 text-emerald-300 ring-1 ring-emerald-400/30 hover:bg-emerald-500/20" : "border-slate-700 bg-slate-950/40 text-slate-400 hover:border-slate-600 hover:text-white"}`}>
+														{isTaskCompleted ? "✓" : task.id}
+													</Link>
+												);
+											})}
 										</div>
 									)}
 								</div>
