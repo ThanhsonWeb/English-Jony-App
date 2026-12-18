@@ -38,6 +38,7 @@ export default function DialogueLessonPage() {
 		["restaurant-v6", "restaurant-a2-v4"],
 		["greetings-and-introductions-v6", "greetings-and-introductions-a2-v4"],
 		["grocery-store-v6", "grocery-store-a2-v4"],
+		["conan-season-1-v6", "conan-season-1-a2-v4"],
 	];
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	// Phones show one line of the course description until it is tapped.
