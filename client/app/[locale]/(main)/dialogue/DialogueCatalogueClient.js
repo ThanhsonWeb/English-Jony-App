@@ -44,6 +44,7 @@ const courseImages = {
 	"conan-season-1-a2-v4": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 	"naruto-season-1-a2-v4": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1-v6": "/stories/conan-season-1/thumbnails/conan-season-1.png",
+	"naruto-season-1-v6": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"walk-in-the-park-v6": "/dialogue/walk-in-the-park/thumbnails/walk-in-the-park.webp",
 	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"grocery-store-v6": "/dialogue/grocery-store/thumbnails/grocery-store.webp",
@@ -82,6 +83,7 @@ const combinedCourses = {
 	"greetings-and-introductions-v6": "greetings-and-introductions-a2-v4",
 	"grocery-store-v6": "grocery-store-a2-v4",
 	"conan-season-1-v6": "conan-season-1-a2-v4",
+	"naruto-season-1-v6": "naruto-season-1-a2-v4",
 };
 
 function getCourseImage(courseId) {
