@@ -214,9 +214,9 @@ export default function DialogueLessonPage() {
 						<h2 className="text-xl font-semibold max-sm:sr-only">{t("dialoguesHeading")}</h2>
 						{levelPair && (
 							<nav aria-label="Chọn cấp độ hội thoại" className="relative inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
-								<span aria-hidden="true" suppressHydrationWarning className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${indicatorIndex === 1 ? "translate-x-full bg-violet-600" : "translate-x-0 bg-primary"}`} />
+								<span aria-hidden="true" suppressHydrationWarning className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${indicatorIndex === 1 ? "translate-x-full bg-violet-500/15 ring-1 ring-inset ring-violet-500/40" : "translate-x-0 bg-primary/15 ring-1 ring-inset ring-primary/40"}`} />
 								{levelPair.map((id, index) => (
-									<Link key={id} suppressHydrationWarning href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`relative z-10 whitespace-nowrap rounded-full px-4 py-2 text-center font-semibold transition-colors duration-300 ${indicatorIndex === index ? "text-white" : "text-secondary hover:text-main"}`}>
+									<Link key={id} suppressHydrationWarning href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`relative z-10 whitespace-nowrap rounded-full px-4 py-2 text-center font-semibold transition-colors duration-300 ${indicatorIndex === index ? (index === 1 ? "text-violet-700 dark:text-violet-300" : "text-primary") : "text-secondary hover:text-main"}`}>
 										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
 									</Link>
 								))}
@@ -323,7 +323,7 @@ export default function DialogueLessonPage() {
 									{isOpen && dialogue.tasks.length > 0 && (
 										<div className="flex flex-wrap items-center gap-2 border-t border-slate-800 px-4 py-3 max-sm:grid max-sm:grid-cols-6 max-sm:gap-1.5 max-sm:px-3">
 											{hasListen && (
-												<Link href={listenHref} className="flex h-10 items-center justify-center gap-1.5 rounded-lg border border-primary/40 bg-primary-soft px-3 text-sm font-semibold text-brand-text transition hover:border-primary max-sm:col-span-full max-sm:h-10 max-sm:px-2.5">
+												<Link href={listenHref} className={`flex h-10 items-center justify-center gap-1.5 rounded-lg border ${lesson.level?.toLowerCase() === "a2" ? "border-violet-500/40 bg-violet-500/10 text-violet-700 hover:border-violet-500 dark:text-violet-300" : "border-primary/40 bg-primary-soft text-brand-text hover:border-primary"} px-3 text-sm font-semibold transition max-sm:col-span-full max-sm:h-10 max-sm:px-2.5`}>
 												<Headphones size={16} aria-hidden="true" />
 												{t("listenShort")}
 											</Link>
