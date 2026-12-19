@@ -364,7 +364,8 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 				)}
 
 				{/* Controls */}
-				<div className="flex items-center justify-between bg-slate-950 px-4 py-3 max-sm:px-3 max-sm:py-1.5">
+				{/* Pressing a control must not blur the blank, or the keyboard closes and the layout jumps under the finger. */}
+				<div onMouseDown={(event) => { if (event.target.closest("button")) event.preventDefault(); }} className="flex items-center justify-between bg-slate-950 px-4 py-3 max-sm:px-3 max-sm:py-1.5">
 					<div className="flex shrink-0 items-center gap-2">
 						<button
 							type="button"
