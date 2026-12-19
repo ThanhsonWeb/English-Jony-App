@@ -45,6 +45,8 @@ function Header() {
 	const router = useRouter();
 	const pathname = usePathname();
 	const isWordlist = pathname.replace(/^\/(en|vi)(?=\/|$)/, "") === "/wordlist";
+	// Inside a dialogue lesson, an exercise or a word review the phone screen is kept for the lesson, so the site header is hidden there.
+	const isLessonScreen = /^\/(?:(?:en|vi)\/)?(?:dialogue\/[^/]+\/[^/]+|wordlist\/review\/[^/]+)/.test(pathname);
 
 	const { user, logout, loading } = useAuth();
 	const { data: leaderboard } = useLeaderboardResource(user?._id || user?.id, "all", "current", isDropdownOpen && !loading && Boolean(user), 1);
@@ -70,7 +72,7 @@ function Header() {
 
 	return (
 		<header
-			className={`sticky top-0 z-50 w-full border-b border-app bg-surface/95 px-4 py-1 backdrop-blur-xl sm:px-6 lg:px-4 xl:px-8${isWordlist ? " max-md:min-h-[60px] max-md:px-3" : ""}`}
+			className={`sticky top-0 z-50 w-full border-b border-app bg-surface/95 px-4 py-1 backdrop-blur-xl sm:px-6 lg:px-4 xl:px-8${isLessonScreen ? " max-sm:hidden" : ""}${isWordlist ? " max-md:min-h-[60px] max-md:px-3" : ""}`}
 		>
 			<div className="mx-auto grid max-w-8xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]">
 				{/* Mobile menu */}

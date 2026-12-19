@@ -216,8 +216,8 @@ function FillBlankTask({
 						</div>
 						{review && <p role="status" className="mt-3 font-semibold text-emerald-400">{t("completedCorrectAnswers")}</p>}
 
-						<div className="mt-4 min-w-0 rounded-lg border-2 border-slate-600 bg-slate-900/60 p-4 sm:mt-6 sm:p-6">
-							<p className="min-w-0 max-w-full whitespace-normal break-words text-lg leading-10">
+						<div className="mt-4 min-w-0 rounded-lg border-2 border-slate-600 bg-slate-900/60 p-4 max-sm:p-3 sm:mt-6 sm:p-6">
+							<p className="min-w-0 max-w-full whitespace-normal break-words text-lg leading-10 max-sm:leading-9">
 								{isMultiBlank ? (
 									task.parts.map((part, index) => (
 										<Fragment key={index}>
@@ -250,7 +250,7 @@ function FillBlankTask({
 														boxShadow: "none",
 																		transition: review ? "none" : undefined,
 													}}
-														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
+														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
 												/>
 												</BlankSlot>
 											)}
@@ -282,7 +282,7 @@ function FillBlankTask({
 												boxShadow: "none",
 															transition: review ? "none" : undefined,
 											}}
-										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
+										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
 										/>
 										</BlankSlot>{" "}
 										{task.sentenceAfter || ""}
@@ -321,9 +321,9 @@ function FillBlankTask({
 						<div role="status" aria-live="polite">
 							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
-						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
-							{(result || review) && <GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} />}
-							<div className="ml-auto shrink-0">
+						<div className="mt-4 flex flex-wrap items-start justify-between gap-4 max-sm:contents">
+							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} /></div>}
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:justify-end max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false}
 										href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`}

@@ -319,8 +319,8 @@ function ArrangeWordsTask({
 
 						<span className="sr-only" role="status">{result === "correct" ? t("correct") : ""}</span>
 						{!hasMedia && <DialogueShortcutHint showReplay={false} />}
-						<div className="mt-5 flex items-center justify-between gap-4">
-							<div className="flex items-center gap-4">
+						<div className="mt-5 flex items-center justify-between gap-4 max-sm:contents">
+							<div className="flex items-center gap-4 max-sm:mt-5">
 								{result !== "correct" && (
 								<button
 									type="button"
@@ -333,7 +333,7 @@ function ArrangeWordsTask({
 								{result && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
 							</div>
 
-							<div className="ml-auto shrink-0">
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:justify-end max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
 							{result !== "correct" && (
 								<button
 									ref={actionRef}

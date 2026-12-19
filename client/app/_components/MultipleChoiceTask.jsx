@@ -179,7 +179,7 @@ function MultipleChoiceTask({
 								);
 							})}
 						</div>
-						<div className="mt-4 flex flex-wrap items-start justify-between gap-4">
+						<div className="mt-4 flex flex-wrap items-start justify-between gap-4 max-sm:contents">
 							{/* The hint sits by the Check button, closed, so it never pushes the question or choices around. */}
 							{!result && !review && task.showGrammarBeforeQuestion && task.instructionGrammar && (
 								<>
@@ -189,8 +189,8 @@ function MultipleChoiceTask({
 									{showHint && <div className="order-3 w-full"><GrammarHint grammar={task.instructionGrammar} locale={locale} /></div>}
 								</>
 							)}
-							{(result || review) && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
-							<div className="ml-auto shrink-0">
+							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} autoOpen={hadWrong} /></div>}
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:justify-end max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
 								) : result === "correct" ? (
