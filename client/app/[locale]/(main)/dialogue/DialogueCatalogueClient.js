@@ -437,7 +437,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		router.replace(
 			hasLearningProgress
 				? "/dialogue"
-				: "/dialogue/asking-for-directions/finding-a-cafe",
+				: "/dialogue/greetings-and-introductions-v6",
 		);
 	}, [courseStats, isProgressLoading, isStartIntent, progressError, progressSnapshot, router, userId]);
 
@@ -512,35 +512,29 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				: stats.isStarted
 					? t("learning")
 					: null;
-		const statusClassName = stats.isCompleted
-			? "border-sky-400/40 bg-sky-950/85 text-sky-300"
-			: "course-status-learning border-emerald-500/40 bg-emerald-950/85 text-emerald-300";
+		// The status replaces "Explore" in the card footer; the colour tells completed (blue) from learning (violet).
+		const statusClassName = stats.isCompleted ? "text-sky-500 dark:text-sky-300" : "text-violet-500 dark:text-violet-300";
 
 		return (
 			<Link
 				key={course.id}
 				href={`/dialogue/${targetId}`}
-				className={`group h-full cursor-pointer flex-col rounded-[18px] border border-slate-800 bg-slate-900 p-2 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-xl hover:shadow-teal-500/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none flex`}
+				className={`group h-full cursor-pointer flex-col overflow-hidden rounded-[18px] border border-slate-800 bg-slate-900 transition-all duration-300 ease-out hover:border-emerald-500/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none flex`}
 			>
 				{/* Thumbnail */}
-				<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden rounded-[14px] bg-slate-900">
+				<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden bg-slate-900">
 					<Image
 						src={getCourseImage(course.id)}
 						alt={getLocalizedCourseValue(course, "title")}
 						fill
-						className="object-cover transition-transform duration-500 ease-out group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none"
+						className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03] motion-reduce:transform-none motion-reduce:transition-none"
 						sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
 					/>
 					<div className="absolute inset-0 bg-gradient-to-t from-[#0b1424]/30 via-transparent to-transparent" />
-					{statusLabel && (
-						<span className={`absolute bottom-2 right-2 rounded-md border px-2.5 py-1 text-[10px] font-semibold shadow-sm backdrop-blur-md ${statusClassName}`}>
-							{stats.isCompleted && <span aria-hidden="true" className="mr-1">✓</span>}{statusLabel}
-						</span>
-					)}
 				</div>
 
 				{/* Content */}
-				<div className="flex flex-1 flex-col px-1 pb-1 pt-2 sm:pt-3">
+				<div className="flex flex-1 flex-col px-4 pb-3 pt-3 sm:pt-4">
 					{/* Long titles wrap to a second line instead of being cut off. */}
 					<div className="mb-3 flex min-w-0 items-start gap-2">
 						<h3 className="min-w-0 flex-1 line-clamp-2 break-words text-lg font-bold leading-snug text-slate-50 transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
@@ -555,9 +549,9 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					</p>
 
 					<div className="mt-auto flex items-center justify-between gap-2 border-t border-app pt-2.5 text-xs text-secondary">
-						<span>{t("dialogues", { count: course.dialogues.length + (secondary?.dialogues.length || 0) })}</span>
-						<span className="inline-flex shrink-0 items-center gap-1 font-semibold text-emerald-400">
-							{t("exploreAction")}
+						<span>{t("dialogues", { count: course.dialogues.length })}</span>
+						<span className={`inline-flex shrink-0 items-center gap-1 font-semibold ${statusLabel ? statusClassName : "text-emerald-400"}`}>
+							{statusLabel ? <>{stats.isCompleted && <span aria-hidden="true">✓</span>}{statusLabel}</> : t("exploreAction")}
 							<ArrowRight size={14} className="transition duration-200 group-hover:translate-x-1 motion-reduce:transform-none motion-reduce:transition-none" aria-hidden="true" />
 						</span>
 					</div>
@@ -588,7 +582,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
-				<section className={`relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center ${continueTarget ? "sm:mt-5 sm:rounded-3xl sm:border sm:border-primary/40" : ""}`}>
+				<section className={`relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center ${continueTarget ? "max-sm:hidden sm:mt-5 sm:rounded-3xl sm:border sm:border-primary/40" : ""}`}>
 					{continueTarget ? (
 						// The banner shows the course being studied. Its art fills the left side (one third on large screens) and fades into the banner right where
 						// the text begins, so text and picture read as one block.
@@ -655,7 +649,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				{/* While the banner shows the course being studied, search sits below it (on large screens it joins the filter row; the desktop sidebar has no search). */}
 				{continueTarget && !isWide && <div className="mt-4 max-sm:mt-3">{renderSearch()}</div>}
 				{isProgressLoading && (
-					<div role="status" aria-live="polite" className="mt-4 flex items-center gap-2 rounded-xl border border-app bg-surface px-4 py-3 text-sm text-secondary">
+					<div role="status" aria-live="polite" className="sr-only">
 						<LoaderCircle size={17} aria-hidden="true" className="shrink-0 animate-spin text-brand-text" />
 						{t("progressLoading")}
 					</div>
@@ -673,7 +667,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				<section className="mt-6 pb-10 max-sm:mt-3">
 					{/* Desktop: categories in a sticky menu on the left. Smaller screens: the chip row above the cards. */}
 					<div className="xl:grid xl:grid-cols-[272px_minmax(0,1fr)] xl:items-start xl:gap-6">
-					<aside className="hidden self-stretch border-r border-app pr-6 xl:block">
+					<aside className="hidden self-stretch border-r border-border-strong/60 pr-6 xl:block">
 						<div style={{ top: headerHeight + 16 }} className="sticky">
 							<h2 className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-secondary">{t("categoryHeading")}</h2>
 							<nav aria-label={t("categoryNavLabel")} className="flex flex-col gap-1">

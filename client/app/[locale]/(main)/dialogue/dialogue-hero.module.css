@@ -54,3 +54,14 @@
 		background: linear-gradient(90deg, var(--sj-hero) 0%, color-mix(in srgb, var(--sj-hero) 90%, transparent) 30%, color-mix(in srgb, var(--sj-hero) 55%, transparent) 45%, transparent 60%);
 	}
 }
+
+/* On the light and cream themes the long semi-transparent fade mixes the beige with the dark night picture and looks muddy, so the banner keeps a clean solid colour under the text and fades out over a short distance. */
+:global(html:is([data-theme="light"], [data-theme="cream"])) .overlay {
+	background: linear-gradient(90deg, var(--sj-hero) 0%, var(--sj-hero) 40%, transparent 50%);
+}
+
+@media (max-width: 767px) {
+	:global(html:is([data-theme="light"], [data-theme="cream"])) .overlay {
+		background: linear-gradient(90deg, var(--sj-hero) 0%, var(--sj-hero) 45%, transparent 58%);
+	}
+}
