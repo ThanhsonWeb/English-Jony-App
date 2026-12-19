@@ -64,6 +64,9 @@ const NUMBER_PHRASE_PATTERN = new RegExp(
 function normalizeAnswer(value) {
 	return String(value ?? "")
 		.toLocaleLowerCase()
+		// "cafe" and "café" count as the same word.
+		.normalize("NFD")
+		.replace(/[\u0300-\u036f]/g, "")
 		.replace(/(\d),(?=\d{3}(?:,|\b))/g, "$1")
 		.replace(/[,.?!]/g, " ")
 		.replace(/[’‘]/g, "'")
