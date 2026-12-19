@@ -47,8 +47,8 @@ export default function DialogueExerciseHeader({
 				</button>
 				<div className="flex min-w-0 items-center gap-2 text-sm sm:text-base">
 					<MessagesSquare size={20} className="shrink-0 text-muted" />
-					<span className="truncate text-muted">{lessonTitle}</span>
-					<span className="text-muted">/</span>
+					<span className="hidden truncate text-muted">{lessonTitle}</span>
+					<span className="hidden text-muted">/</span>
 					<span className="truncate font-bold text-main">{dialogueTitle}</span>
 				</div>
 				</div>
