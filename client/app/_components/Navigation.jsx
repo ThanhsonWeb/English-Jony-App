@@ -21,7 +21,6 @@ const desktopLinks = [
 ];
 
 const mobileLinks = [
-	{ key: "home", href: "/", icon: House },
 	{ key: "dialogue", href: "/dialogue", icon: "dialogue" },
 	{ key: "vocabulary", href: "/wordlist", icon: "notebook" },
 	{ key: "rank", href: "/rank", icon: "rank" },

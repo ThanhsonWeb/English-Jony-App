@@ -364,13 +364,13 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 				)}
 
 				{/* Controls */}
-				<div className="flex items-center justify-between bg-slate-950 px-4 py-3">
+				<div className="flex items-center justify-between bg-slate-950 px-4 py-3 max-sm:px-3 max-sm:py-1.5">
 					<div className="flex shrink-0 items-center gap-2">
 						<button
 							type="button"
 							onClick={toggleAudio}
 							aria-label={isPlaying ? t("pause") : t("play")}
-							className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-white text-slate-950 transition hover:bg-slate-200"
+							className="flex h-10 w-10 max-sm:h-9 max-sm:w-9 cursor-pointer items-center justify-center rounded-full bg-white text-slate-950 transition hover:bg-slate-200"
 						>
 							{isPlaying ? (
 								<Pause size={18} fill="currentColor" />
@@ -426,7 +426,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 								aria-label={t("translateSentence")}
 								aria-pressed={showTranslation}
 								title={t("translateSentence")}
-								className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition ${
+								className={`flex h-11 w-11 max-sm:h-9 max-sm:w-9 cursor-pointer items-center justify-center rounded-full transition ${
 									showTranslation
 										? "text-brand-text"
 										: "text-slate-500 hover:text-white"
@@ -441,7 +441,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 							aria-label={t("toggleSubtitles")}
 							aria-pressed={showCaptions}
 							title={t("toggleSubtitles")}
-							className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition ${
+							className={`flex h-11 w-11 max-sm:h-9 max-sm:w-9 cursor-pointer items-center justify-center rounded-full transition ${
 								showCaptions
 									? "text-brand-text"
 									: "text-slate-500 hover:text-white"

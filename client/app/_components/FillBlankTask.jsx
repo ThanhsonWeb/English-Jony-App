@@ -10,7 +10,7 @@ import { isUsefulBlankFeedback } from "../_utils/fillBlankFeedback.mjs";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "../_contexts/AuthContext";
 import { DialogueProgressLink } from "./DialogueProgressSave";
-import { CircleX } from "lucide-react";
+import { CircleCheck, CircleX } from "lucide-react";
 
 function getExpectedAnswers(task) {
 	return Array.isArray(task.answers) ? task.answers : [task.answer];
@@ -193,11 +193,11 @@ function FillBlankTask({
 	}
 
 	return (
-		<div className="px-4 py-3 text-white sm:px-8">
+		<div className="px-4 py-3 max-sm:py-2 text-white sm:px-8">
 			<div className="mx-auto max-w-7xl">
 				<h1 className="sr-only">{task.title}</h1>
 
-				<div className="grid gap-4 sm:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+				<div className="grid gap-2 sm:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
 					<div><TaskAudioScene ref={audioSceneRef} key={task.audioUrl} task={task}
 						lessonId={lessonId} dialogueId={dialogueId} dialogueLine={dialogueLine} autoPlay />
 						<DialogueShortcutHint belowPlayer /></div>
@@ -319,15 +319,21 @@ function FillBlankTask({
 						)}
 
 						<div role="status" aria-live="polite">
-							{result === "correct" && <div className="mt-5"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
+							{result === "correct" && <div className="mt-5 max-sm:hidden"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4 max-sm:contents">
 							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} /></div>}
-							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:justify-end max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+								{result === "correct" && (
+									<div className="sm:hidden">
+										<p className="flex items-center gap-2 text-lg font-bold text-green-600 dark:text-green-400"><CircleCheck size={22} aria-hidden="true" />{t("correct")}</p>
+										{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1 text-base leading-snug text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}
+									</div>
+								)}
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false}
 										href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`}
-										className="inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">
+										className="max-sm:w-full max-sm:justify-center inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">
 										{t("continue")}
 									</DialogueProgressLink>
 								) : result === "correct" ? (
@@ -336,7 +342,7 @@ function FillBlankTask({
 									type="button"
 									onClick={() => autoAdvance.continue()}
 									disabled={!autoAdvance.canContinue}
-									className="sj-next-ready rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="max-sm:w-full max-sm:justify-center sj-next-ready rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("continue")}
 								</button>
@@ -345,7 +351,7 @@ function FillBlankTask({
 									ref={actionRef}
 									type="button"
 									onClick={checkAnswer}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="max-sm:w-full max-sm:justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 									</button>

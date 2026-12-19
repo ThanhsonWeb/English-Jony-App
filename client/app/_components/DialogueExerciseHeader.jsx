@@ -34,7 +34,7 @@ export default function DialogueExerciseHeader({
 
 	return (
 		<>
-			<header className={`w-full px-4 pb-3 sm:px-8 ${compact ? "pt-4" : "pt-6"}`}>
+			<header className={`w-full px-4 pb-3 max-sm:pb-1 sm:px-8 ${compact ? "pt-4" : "pt-6"} max-sm:pt-2`}>
 				<div className="mx-auto max-w-7xl">
 				<div className="flex min-w-0 items-center gap-3">
 				<button

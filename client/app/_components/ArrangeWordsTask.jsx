@@ -224,7 +224,7 @@ function ArrangeWordsTask({
 	}
 
 	return (
-		<div className="px-4 py-3 text-white sm:px-8">
+		<div className="px-4 py-3 max-sm:py-2 text-white sm:px-8">
 			<div ref={rootRef} className="mx-auto max-w-7xl">
 				<h1 className="sr-only">{task.title}</h1>
 				{drag && (
@@ -238,7 +238,7 @@ function ArrangeWordsTask({
 				)}
 
 				<div
-					className={`grid gap-4 sm:gap-8 lg:items-start ${
+					className={`grid gap-2 sm:gap-8 lg:items-start ${
 						hasMedia ? "lg:grid-cols-[0.8fr_1.2fr]" : ""
 					}`}
 				>
@@ -333,14 +333,14 @@ function ArrangeWordsTask({
 								{result && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
 							</div>
 
-							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:justify-end max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
 							{result !== "correct" && (
 								<button
 									ref={actionRef}
 									type="button"
 									onClick={checkAnswer}
 									disabled={selectedWords.length === 0}
-									className="rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:bg-slate-800 disabled:text-slate-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="max-sm:w-full max-sm:justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:bg-slate-800 disabled:text-slate-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 								</button>
