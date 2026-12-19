@@ -21,6 +21,13 @@ export const metadata = {
 	description: "Học tiếng Anh cùng StudyJony",
 };
 
+// On Android the keyboard shrinks the page, so a bottom-stuck button stays above it.
+export const viewport = {
+	width: "device-width",
+	initialScale: 1,
+	interactiveWidget: "resizes-content",
+};
+
 export default async function RootLayout({ children }) {
 	const locale = await getLocale();
 	return (
