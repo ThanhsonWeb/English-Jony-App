@@ -257,8 +257,9 @@ export default function DialoguePlayer({
 		}
 
 		const wordBounds = event.currentTarget.getBoundingClientRect();
-		const isMobile = window.innerWidth < 640;
-		const popupWidth = 256;
+		// Phones use the same small card next to the tapped word, so it never covers the controls.
+		const isMobile = false;
+		const popupWidth = window.innerWidth < 640 ? 208 : 256;
 		const viewportPadding = 12;
 		const opensAbove = wordBounds.top >= 180;
 		const left = Math.min(
@@ -613,7 +614,8 @@ export default function DialoguePlayer({
 
 						{/* Subtitle + controls */}
 						<div className={`player-overlay absolute inset-x-0 bottom-0 z-20 bg-black/55 backdrop-blur-md ${styles.panel}`}>
-							<div className={styles.captions}>
+							{/* The reserved caption space only exists while captions are showing, so there is no empty black gap. */}
+							<div className={hasStarted && showSubtitles && !dialogueFinished ? `${styles.captions} ${showTranslation ? "" : styles.captionsEnglishOnly}` : undefined}>
 							{/* Subtitle - only visible while playing */}
 							{hasStarted && showSubtitles && !dialogueFinished && (
 								<div
@@ -660,16 +662,12 @@ export default function DialoguePlayer({
 							)}
 
 							</div>
-							<div className="flex items-center gap-3 px-4 pb-2 sm:hidden">
-								<div className="h-1 flex-1 overflow-hidden rounded-full bg-slate-800" aria-hidden="true">
-									<div className="h-full rounded-full bg-emerald-500" style={{ width: `${((currentLine + 1) / task.dialogue.length) * 100}%` }} />
-								</div>
-								<span className="text-xs text-secondary">{currentLine + 1} / {task.dialogue.length}</span>
-							</div>
-							<p role="status" className="min-h-4 text-center text-xs text-secondary sm:hidden">{captionsNotice && t(captionsNotice)}</p>
+							{captionsNotice && <p role="status" className="py-1 text-center text-xs text-secondary sm:hidden">{t(captionsNotice)}</p>}
 
 							{/* Controls */}
-							<div className={`flex items-center justify-between border-t border-white/10 bg-player-toolbar px-3 py-1.5 md:px-5 md:py-2 ${styles.toolbar}`}>
+							<div className={`relative flex items-center justify-between border-t border-white/10 bg-player-toolbar px-3 py-1.5 max-sm:border-t-0 md:px-5 md:py-2 ${styles.toolbar}`}>
+								{/* Phones: lesson progress is the thin line on top of the controls. */}
+								<div className="absolute inset-x-0 top-0 h-0.5 bg-white/10 sm:hidden" aria-hidden="true"><div className="h-full bg-emerald-500 transition-[width]" style={{ width: `${((currentLine + 1) / task.dialogue.length) * 100}%` }} /></div>
 								<div className="flex items-center gap-2 max-sm:contents">
 									<button type="button" onClick={() => handleTranscriptClick(currentLine - 1)} data-slot="previous" disabled={isPreparing || currentLine === 0} aria-label={t("previousDialogueLine")} title={t("previousDialogueLine")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white disabled:cursor-not-allowed disabled:opacity-40">
 										<SkipBack size={18} />

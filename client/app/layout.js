@@ -9,7 +9,7 @@ import { ThemeProvider } from "./_contexts/ThemeContext";
 import { themeScript } from "./_lib/theme.mjs";
 
 const inter = Inter({
-	subsets: ["latin"],
+	subsets: ["latin", "vietnamese"],
 	display: "swap",
 });
 

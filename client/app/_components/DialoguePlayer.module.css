@@ -21,10 +21,10 @@
 	.stage .character[data-solo="true"] { translate: 0; }
 	.panel.panel { position: static; background: var(--sj-surface); backdrop-filter: none; }
 	.captions { min-height: 118px; }
+	/* English only: no room kept for a Vietnamese line. */
+	.captions.captionsEnglishOnly { min-height: 72px; }
 	.captions.captions p:global(.dialogue-subtitle-text), .captions.captions p:global(.dialogue-subtitle-translation) { color: var(--sj-text) !important; }
 	.captions.captions p:global(.dialogue-subtitle-speaker) { color: var(--sj-brand-text) !important; }
-	.captions > div { text-align: left; }
-	.captions > div > div { justify-content: flex-start; }
 	.toolbar.toolbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); justify-items: center; padding-block: 10px; }
 	.toolbar [data-slot="speed"] { order: 1; }
 	.toolbar [data-slot="previous"] { order: 2; }
