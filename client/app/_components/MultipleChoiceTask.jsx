@@ -88,21 +88,21 @@ function MultipleChoiceTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
-						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-main">
+						<h2 className="mt-2 text-lg font-semibold leading-relaxed text-main max-sm:leading-snug">
 							{renderKeywords(task.question)}
 						</h2>
 						{locale === "en" && !task.localizedOptions && <p className="mt-2 text-sm text-secondary">{t("vietnameseChoices")}</p>}
 
 						{task.context && (
-							<div className="mt-4 rounded-xl border border-app bg-surface px-5 py-4">
+							<div className="mt-4 max-sm:mt-2 rounded-xl border border-app bg-surface px-5 py-4 max-sm:px-4 max-sm:py-2.5">
 								<p className="text-sm text-secondary">{t("inDialogue")}</p>
-								<p className="mt-2 text-lg font-medium text-main">
+								<p className="mt-2 max-sm:mt-1 text-lg font-medium text-main">
 									“{task.context}”
 								</p>
 							</div>
 						)}
 
-						<div className="mt-6 overflow-hidden rounded-xl border border-app">
+						<div className="mt-6 max-sm:mt-3 overflow-hidden rounded-xl border border-app">
 							{task.options.map((option, optionIndex) => {
 								const isSelected = review ? option === task.answer : selected === option;
 								const isCorrectAnswer =
@@ -128,7 +128,7 @@ function MultipleChoiceTask({
 											setResult(null);
 											if (event.detail > 0) event.currentTarget.blur();
 										}}
-										className={`flex w-full cursor-pointer items-start gap-3 border-b border-app px-5 py-4 text-left text-main transition last:border-b-0 disabled:cursor-default ${
+										className={`flex w-full cursor-pointer items-start gap-3 max-sm:gap-2.5 border-b border-app px-5 py-4 max-sm:px-4 max-sm:py-2.5 text-left text-main transition last:border-b-0 disabled:cursor-default ${
 											isWrongSelection
 												? "bg-rose-500/[0.06]"
 												: isCorrectAnswer
@@ -190,7 +190,7 @@ function MultipleChoiceTask({
 								</>
 							)}
 							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} autoOpen={hadWrong} /></div>}
-							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-4 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-3 max-sm:pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-3 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-2 max-sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
 								{review ? (
 									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="max-sm:w-full max-sm:justify-center inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
 								) : result === "correct" ? (
