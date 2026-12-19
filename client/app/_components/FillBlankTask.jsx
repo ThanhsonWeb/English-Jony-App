@@ -83,6 +83,9 @@ function FillBlankTask({
 	useEffect(() => {
 		// Focus once the session is known, so the learner's own state is on screen.
 		if (authLoading || task.completed || task.locked || review || reviewLoading || started) return;
+		// On phones the keyboard would cover the scene and block replaying the audio; let the learner tap the blank instead.
+		if (window.matchMedia("(pointer: coarse)").matches) return;
+
 		const focusFrame = requestAnimationFrame(() =>
 			inputRefs.current[0]?.focus({ preventScroll: true }),
 		);
