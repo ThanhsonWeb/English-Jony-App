@@ -18,6 +18,8 @@ const features = [
 ];
 const steps = ["choose", "listen", "save", "review"];
 
+const heroDescriptionTags = Object.fromEntries(["listen", "save", "practise", "rank"].map(key => [key, (text) => <strong data-kind={key}>{text}</strong>]));
+
 function Waveform() {
 	return <span className={styles.waveform}>{[12, 22, 34, 18, 42, 27, 14].map((height, index) => <i key={index} style={{ height }} />)}</span>;
 }
@@ -31,8 +33,12 @@ export default async function Home() {
 				<section className={styles.hero} aria-labelledby="home-title">
 					<div className={styles.heroCopy}>
 						<p className={styles.eyebrow}><Headphones size={14} aria-hidden="true" />{t("eyebrow")}</p>
-						<h1 id="home-title" className={headingFont.className}>{t.rich("heroTitle", { accent: (text) => <span>{text}</span> })}</h1>
-						<p className={styles.heroDescription}>{t.rich("heroDescription", Object.fromEntries(["listen", "save", "practise", "rank"].map(key => [key, (text) => <strong data-kind={key}>{text}</strong>])))}</p>
+						<h1 id="home-title" className={headingFont.className}>
+							<span className="max-sm:hidden">{t.rich("heroTitle", { accent: (text) => <span data-accent>{text}</span> })}</span>
+							<span className="sm:hidden">{t.rich("heroTitleShort", { accent: (text) => <span data-accent>{text}</span> })}</span>
+						</h1>
+						<p className={`${styles.heroDescription} max-sm:hidden`}>{t.rich("heroDescription", heroDescriptionTags)}</p>
+						<p className={`${styles.heroDescription} sm:hidden`}>{t.rich("heroDescriptionShort", heroDescriptionTags)}</p>
 						<div className={styles.ctas}>
 							<Link href="/dialogue?onboarding=start" className={styles.primary}>{t("startLearning")}<ArrowRight size={18} aria-hidden="true" /></Link>
 							<Link href="/dialogue" className={styles.secondary}>{t("exploreDialogues")}</Link>

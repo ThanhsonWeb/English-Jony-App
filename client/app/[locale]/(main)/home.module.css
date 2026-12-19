@@ -9,7 +9,7 @@
 @media (min-width: 1024px) { .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; min-height: 510px; } }
 .eyebrow { display: inline-flex; align-items: center; gap: 7px; width: fit-content; border: 1px solid color-mix(in srgb, var(--sj-primary) 40%, transparent); border-radius: 30px; background: var(--sj-primary-soft); color: var(--sj-brand-text); padding: 6px 10px; font-size: 10px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
 .hero h1 { margin: 16px 0; font-size: clamp(34px, 3.6vw, 52px); font-weight: 700; letter-spacing: -.02em; line-height: 1.25; text-wrap: balance; }
-.hero h1 span { color: var(--sj-brand-text); }
+.hero h1 span[data-accent] { color: var(--sj-brand-text); }
 .heroDescription { max-width: 440px; color: var(--sj-text-secondary); line-height: 1.75; font-size: 16px; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 @media (max-width: 1023px) {
