@@ -305,6 +305,15 @@
 .practiceHeader button { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: var(--sj-text-secondary); cursor: pointer; }
 .practiceHeader button:hover { background: var(--sj-surface-muted); color: var(--sj-text); }
 .exampleMatch { color: var(--sj-brand-text); font-weight: 550; }
+/* Light themes: the word being learned gets a soft highlight and heavier weight so it stands out in the sentence. */
+:global(html:is([data-theme="light"], [data-theme="cream"])) .exampleMatch {
+	font-weight: 700;
+	background: color-mix(in srgb, var(--sj-primary) 14%, transparent);
+	border-radius: 4px;
+	padding: 1px 4px;
+	box-decoration-break: clone;
+	-webkit-box-decoration-break: clone;
+}
 .filteredEmptyIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: rgb(20 184 166 / 10%); border: 1px solid rgb(20 184 166 / 20%); color: #2dd4bf; }
 .filteredEmpty p { max-width: 32rem; color: var(--sj-text-secondary); }
 .filteredEmptyActions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
@@ -588,6 +597,19 @@
 	background: var(--sj-success-soft);
 	color: var(--sj-success);
 }
+/* Light themes: bigger, bolder status badges with a thin outline so they read clearly on the white table. */
+:global(html:is([data-theme="light"], [data-theme="cream"])) .badge {
+	padding: 6px 11px;
+	font-size: 12px;
+	font-weight: 600;
+	border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+}
+:global(html:is([data-theme="light"], [data-theme="cream"])) .badge[data-status="review"] {
+	background: color-mix(in srgb, #e89a4d 26%, var(--sj-surface));
+	color: #9a3d00;
+}
+:global(html:is([data-theme="light"], [data-theme="cream"])) .badge[data-status="new"] { background: color-mix(in srgb, #3b82f6 16%, var(--sj-surface)); }
+:global(html:is([data-theme="light"], [data-theme="cream"])) .badge[data-status="learning"] { background: color-mix(in srgb, #8b5cf6 16%, var(--sj-surface)); }
 .actions {
 	white-space: nowrap;
 }

@@ -41,7 +41,8 @@ function getShortTip(explanation) {
 }
 
 // autoOpen opens the note by itself (after a wrong answer); the learner can still close it.
-function GrammarNote({ grammar, compact = false, autoOpen = false }) {
+// hideTip hides the one-line hint under the closed note (used after a correct answer).
+function GrammarNote({ grammar, compact = false, autoOpen = false, hideTip = false }) {
 	const [manualOpen, setManualOpen] = useState(null);
 	const isOpen = manualOpen ?? autoOpen;
 	const locale = useLocale();
@@ -65,7 +66,7 @@ function GrammarNote({ grammar, compact = false, autoOpen = false }) {
 				/>
 			</button>
 
-			{!isOpen && shortTip && (
+			{!isOpen && !hideTip && shortTip && (
 				<p className={`${compact ? "order-3 w-full" : "max-w-xl"} mt-3 text-sm leading-relaxed text-muted-foreground`}>
 					💡 {renderKeywords(shortTip)}
 				</p>

@@ -1,12 +1,14 @@
 import { matchesWordStatus, selectReviewWords } from "./vocabulary.mjs";
 import { lessonData } from "../[locale]/(main)/dialogue/_data/lessonData.js";
-import { getCourseCategory } from "./dialogue/catalogueCategories.mjs";
+import { getCourseCategory, matchesCourseCategory } from "./dialogue/catalogueCategories.mjs";
 
 export function sourceKey(word) {
 	const source = word.source;
 	if (!source?.lessonId) return "custom";
 	const course = lessonData[source.lessonId];
 	if (!course) return "other";
+	// Same grouping as the dialogue catalogue: every dialogue that is not about travel belongs to "daily life".
+	if (course.contentType !== "story") return matchesCourseCategory(course, "travel") ? "travel" : "daily";
 	return getCourseCategory(course);
 }
 

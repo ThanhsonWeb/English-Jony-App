@@ -18,22 +18,49 @@ function getExpectedAnswers(task) {
 
 function getInputWidth(expectedAnswer) {
 	const answerLength = String(expectedAnswer ?? "").trim().length;
-	const characterWidth = Math.max(answerLength + 4, 6);
+	// Sized so the answer plus its dotted hint (one dash per missing letter) always fits inside the box.
+	const hintWidth = `calc(${Math.max(answerLength, 3)} * 0.66em + 1.5rem)`;
 
-	return `clamp(64px, ${characterWidth}ch, 280px)`;
+	return `clamp(64px, ${hintWidth}, 280px)`;
 }
 
 // Shows what the learner typed followed by one dot for every letter still missing.
+// The words a grammar note teaches are marked __like this__ in its explanation.
+// The note only opens by itself when a missed blank is one of those words (or when the note marks none).
+function getGrammarKeywords(grammar) {
+	const text = [grammar?.explanation, grammar?.localized?.explanation?.vi, grammar?.localized?.explanation?.en].filter(Boolean).join(" ");
+	const words = new Set();
+	for (const match of text.matchAll(/__([^_\n]+)__/g)) {
+		for (const word of match[1].toLocaleLowerCase("en").split(/\s+/)) {
+			const clean = word.replace(/[^\p{L}\p{N}']/gu, "");
+			if (clean) words.add(clean);
+		}
+	}
+	return words;
+}
+
+// Tabbing into a filled blank selects its whole text; put the caret after the text instead so typing does not wipe it.
+function keepCaretAtEnd(event) {
+	const input = event.currentTarget;
+	const end = input.value.length;
+	const collapse = () => {
+		if (input.selectionStart === 0 && input.selectionEnd === end && end > 0) input.setSelectionRange(end, end);
+	};
+	collapse();
+	requestAnimationFrame(collapse);
+}
+
 function BlankSlot({ value, expected, children }) {
 	const typed = String(value ?? "");
-	const remaining = Math.max(String(expected ?? "").trim().length - typed.length, 0);
+	// One dash per missing letter; a phrase keeps its gaps between words (e.g. "___ ___").
+	const hint = String(expected ?? "").trim().slice(typed.length).replace(/\S/gu, "_");
 
 	return (
 		<span className="relative mx-1.5 my-1.5 inline-block max-w-[calc(100%-0.75rem)] align-baseline">
 			{children}
-			<span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border-2 border-transparent px-3 leading-snug tracking-wide text-white">
+			<span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border-2 border-transparent px-2.5 leading-snug tracking-wide text-white">
 				{typed}
-				<span className="tracking-[0.35em] text-slate-500/60">{"_".repeat(remaining)}</span>
+				<span className="tracking-[0.06em] text-slate-500/60">{hint}</span>
 			</span>
 		</span>
 	);
@@ -128,7 +155,13 @@ function FillBlankTask({
 		);
 
 		setResult(isCorrect ? "correct" : "wrong");
-		if (!isCorrect) setHadWrong(true);
+		if (!isCorrect) {
+			const keywords = getGrammarKeywords(task.grammar);
+			const missedGrammarWord = expectedAnswers.some((expectedAnswer, index) =>
+				!fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer)
+				&& (keywords.size === 0 || keywords.has(String(expectedAnswer).trim().toLocaleLowerCase("en"))));
+			if (missedGrammarWord) setHadWrong(true);
+		}
 		setBlankResults(expectedAnswers.map((expectedAnswer, index) =>
 			fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer) ? "correct" : "wrong",
 		));
@@ -189,6 +222,7 @@ function FillBlankTask({
 			autoCapitalize: "off",
 			spellCheck: false,
 			enterKeyHint: index < expectedAnswers.length - 1 ? "next" : "done",
+			onFocus: keepCaretAtEnd,
 		};
 	}
 
@@ -250,7 +284,7 @@ function FillBlankTask({
 														boxShadow: "none",
 																		transition: review ? "none" : undefined,
 													}}
-														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
+														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-2.5 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
 												/>
 												</BlankSlot>
 											)}
@@ -282,7 +316,7 @@ function FillBlankTask({
 												boxShadow: "none",
 															transition: review ? "none" : undefined,
 											}}
-										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-3 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-white"}`}
+										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-2.5 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
 										/>
 										</BlankSlot>{" "}
 										{task.sentenceAfter || ""}
@@ -322,7 +356,7 @@ function FillBlankTask({
 							{result === "correct" && <div className="mt-5 max-sm:hidden"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4 max-sm:contents">
-							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} /></div>}
+							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} hideTip={result !== "wrong"} /></div>}
 							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-3 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-2 max-sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
 								{result === "correct" && (
 									<div className="sm:hidden">

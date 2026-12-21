@@ -45,7 +45,7 @@ const statuses = ["all", "new", "learning", "review", "mastered"];
 // Words to study first come first: due, then new, then learning, then mastered.
 const statusPriority = { review: 0, new: 1, learning: 2, mastered: 3 };
 const WORDS_PER_PAGE = 10;
-const EXAMPLE_TRANSLATION_KEY = "studyjony-notebook-example-translation";
+const EXAMPLE_TRANSLATION_KEY = "studyjony-notebook-example-translation-v2";
 const reviewModes = [
 	{ value: "flashcard", Icon: BookOpen },
 	{ value: "quiz", Icon: GraduationCap },
@@ -288,7 +288,9 @@ export default function WordlistPage() {
 			[word.english, word.vietnamese, word.example, word.exampleVietnamese, word.pronunciation].some(
 				(value) => value?.toLocaleLowerCase().includes(query),
 			),
-	).sort((a, b) => statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]);
+	).sort((a, b) => statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]
+		// Within the same status the newest words come first, so just-saved words are on top.
+		|| String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
 	const pages = Math.max(1, Math.ceil(filtered.length / WORDS_PER_PAGE));
 	const currentPage = Math.min(page, pages);
 	const firstVisiblePage = Math.max(1, Math.min(currentPage - 2, pages - 4));

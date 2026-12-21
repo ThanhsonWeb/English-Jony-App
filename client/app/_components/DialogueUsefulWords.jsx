@@ -345,7 +345,7 @@ export default function DialogueUsefulWords({
 						</span>
 						<div className="min-w-0 flex-1">
 							<p className="text-sm font-semibold leading-5">{t("savedWords", { count: savedCount })}</p>
-							<Link href="/wordlist/review/flashcard" className="text-sm font-medium text-brand-text hover:underline">
+							<Link href="/wordlist?status=new" className="text-sm font-medium text-brand-text hover:underline">
 								{t("reviewWordsInNotebook")} →
 							</Link>
 						</div>

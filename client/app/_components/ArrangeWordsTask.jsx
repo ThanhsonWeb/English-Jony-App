@@ -1,4 +1,4 @@
-import { CircleX, RotateCcw } from "lucide-react";
+import { CircleCheck, CircleX, RotateCcw } from "lucide-react";
 import { useLayoutEffect, useRef, useState } from "react";
 import DialogueShortcutHint from "./DialogueShortcutHint";
 import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
@@ -6,7 +6,16 @@ import GrammarNote from "./GrammarNote";
 import TaskAudioScene from "./TaskAudioScene";
 import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { playPlaceSfx, QUIZ_SFX_MUTED_KEY } from "../_lib/quizSfx.mjs";
+
+// The same soft blip as dropping a word into a blank, honouring the sound mute setting.
+function playTapSfx() {
+	try {
+		if (localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1") return;
+	} catch { /* Storage is optional. */ }
+	void playPlaceSfx();
+}
 
 function getAnswerText(answer) {
 	return Array.isArray(answer) ? answer.join(" ") : String(answer || "");
@@ -72,6 +81,7 @@ function mixWordsForInitialRender(words) {
 
 function ArrangeWordsTask({
 	task,
+	dialogueLine,
 	lessonId,
 	dialogueId,
 	previousTask,
@@ -81,6 +91,9 @@ function ArrangeWordsTask({
 	totalTasks,
 }) {
 	const t = useTranslations("DialogueFeature");
+	const locale = useLocale();
+	const lineTranslation = dialogueLine?.localized?.translation?.vi ?? dialogueLine?.localized?.vi ?? dialogueLine?.translation ?? task.translation;
+	const shownTranslation = locale === "vi" && typeof lineTranslation === "string" ? lineTranslation.trim() : "";
 	const [availableWords, setAvailableWords] = useState(() =>
 		mixWordsForInitialRender(toTiles(task.words || [])),
 	);
@@ -92,6 +105,8 @@ function ArrangeWordsTask({
 	const [hadWrong, setHadWrong] = useState(false);
 	const autoAdvance = useDialogueAutoAdvance({
 		onComplete,
+		// The learner reads the translation first and moves on with Continue, like Fill Blank.
+		manual: true,
 		href: nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`,
 	});
 	const actionRef = useRef(null);
@@ -132,6 +147,7 @@ function ArrangeWordsTask({
 
 	function selectWord(tile, index) {
 		if (autoAdvance.isSubmitted()) return;
+		playTapSfx();
 		captureTilePositions();
 		setSelectedWords((previous) => [...previous, tile]);
 		setAvailableWords((previous) =>
@@ -145,6 +161,7 @@ function ArrangeWordsTask({
 			suppressClickRef.current = false;
 			return;
 		}
+		playTapSfx();
 		captureTilePositions();
 		setAvailableWords((previous) => [...previous, tile]);
 		setSelectedWords((previous) =>
@@ -260,7 +277,7 @@ function ArrangeWordsTask({
 							{task.instruction || t("arrangeWordsFallback")}
 						</p>
 
-						<div className={`mt-4 min-h-[4.5rem] max-sm:min-h-14 rounded-lg border-2 sm:mt-6 ${result === "correct" ? "border-green-500" : "border-slate-600"} bg-slate-900/60 p-4 max-sm:p-3 sm:p-6`}>
+						<div className={`mt-4 min-h-[4.5rem] max-sm:min-h-14 rounded-lg border-2 sm:mt-6 border-slate-600 bg-slate-900/60 p-4 max-sm:p-3 sm:p-6`}>
 							{selectedWords.length === 0 ? (
 								<p className="text-sm text-slate-500">{t("chooseWordsPrompt")}</p>
 							) : (
@@ -317,7 +334,9 @@ function ArrangeWordsTask({
 							</div>
 						)}
 
-						<span className="sr-only" role="status">{result === "correct" ? t("correct") : ""}</span>
+						<div role="status" aria-live="polite">
+							{result === "correct" && <div className="mt-5 max-sm:hidden"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{shownTranslation && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{shownTranslation}</p>}</div>}
+						</div>
 						{!hasMedia && <DialogueShortcutHint showReplay={false} />}
 						<div className="mt-5 flex items-center justify-between gap-4 max-sm:contents">
 							<div className="flex items-center gap-4 max-sm:mt-5">
@@ -330,11 +349,27 @@ function ArrangeWordsTask({
 									<RotateCcw size={14} aria-hidden="true" />{t("tryAgain")}
 								</button>
 								)}
-								{result && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} />}
+								{result && <GrammarNote grammar={task.grammar} autoOpen={hadWrong} hideTip={result !== "wrong"} />}
 							</div>
 
 							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-3 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-2 max-sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
-							{result !== "correct" && (
+							{result === "correct" ? (
+								<>
+									<div className="sm:hidden">
+										<p className="flex items-center gap-2 text-lg font-bold text-green-600 dark:text-green-400"><CircleCheck size={22} aria-hidden="true" />{t("correct")}</p>
+										{shownTranslation && <p className="mt-1 text-base leading-snug text-emerald-900/90 dark:text-emerald-100/90">{shownTranslation}</p>}
+									</div>
+									<button
+										ref={actionRef}
+										type="button"
+										onClick={() => autoAdvance.continue()}
+										disabled={!autoAdvance.canContinue}
+										className="max-sm:w-full max-sm:justify-center sj-next-ready rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									>
+										{t("continue")}
+									</button>
+								</>
+							) : (
 								<button
 									ref={actionRef}
 									type="button"

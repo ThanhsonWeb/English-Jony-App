@@ -63,13 +63,13 @@ function getBlankIndex(lines, lineIndex, partIndex) {
 }
 
 const SPEAKER_STYLES = {
-	emma: "text-teal-300",
-	ben: "text-amber-300",
+	emma: "text-teal-700 dark:text-teal-300",
+	ben: "text-amber-700 dark:text-amber-300",
 };
 const FALLBACK_SPEAKER_STYLES = [
-	"text-sky-300",
-	"text-rose-300",
-	"text-violet-300",
+	"text-sky-700 dark:text-sky-300",
+	"text-rose-700 dark:text-rose-300",
+	"text-violet-700 dark:text-violet-300",
 ];
 
 // The same speaker always gets the same name colour.
@@ -170,15 +170,20 @@ function DialogueClozeReviewTask({
 		void audio.play().catch(() => setAudioError(true));
 	}
 
-	// Ctrl replays the line that holds the blank the learner is working on.
-	function replayCurrentLine() {
-		const focusedBlank = blankRefs.current.indexOf(document.activeElement);
-		const blankIndex = focusedBlank !== -1 ? focusedBlank : tapToFill && activeBlank !== -1 ? activeBlank : answers.findIndex((answer, index) => blankResults[index] !== "correct" && answer.trim() === "");
+	// Play the dialogue line that holds this blank.
+	function playBlankLine(blankIndex) {
 		let seen = 0;
 		for (let lineIndex = 0; lineIndex < task.lines.length; lineIndex += 1) {
 			seen += task.lines[lineIndex].parts.filter((part) => typeof part === "object").length;
 			if (blankIndex < seen) return playLine(lineIndex);
 		}
+	}
+
+	// Ctrl replays the line that holds the blank the learner is working on.
+	function replayCurrentLine() {
+		const focusedBlank = blankRefs.current.indexOf(document.activeElement);
+		const blankIndex = focusedBlank !== -1 ? focusedBlank : tapToFill && activeBlank !== -1 ? activeBlank : answers.findIndex((answer, index) => blankResults[index] !== "correct" && answer.trim() === "");
+		playBlankLine(blankIndex);
 	}
 
 	useDialogueShortcuts({
@@ -218,6 +223,8 @@ function DialogueClozeReviewTask({
 		if (next === undefined) return;
 		setSelectedBlank(next);
 		blankRefs.current[next]?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+		// A1: hear the next sentence right away, without reaching for the speaker button.
+		if (level === "a1" || level === "beginner") playBlankLine(next);
 	}
 
 	function chooseBlank(index) {
@@ -272,7 +279,7 @@ function DialogueClozeReviewTask({
 						</div>
 						<span className="sr-only" role="status" aria-live="polite">{t("clozeProgress", { filled: filledCount, total: answers.length })}</span>
 					<section
-						className={`${styles.dialogueScroll} rounded-lg rounded-l-none border border-l-0 border-app bg-surface/70 p-4 pl-5 sm:p-6 sm:pl-7 lg:max-h-[calc(100dvh-23.5rem)] lg:overflow-y-auto`}
+						className={`${styles.dialogueScroll} rounded-lg rounded-l-none border border-l-0 border-border-strong/60 bg-surface shadow-lg shadow-black/10 p-4 pl-5 sm:p-6 sm:pl-7 lg:max-h-[calc(100dvh-23.5rem)] lg:overflow-y-auto`}
 						aria-label={t("reviewDialogue")}
 					>
 						<div className="space-y-7">
@@ -335,7 +342,7 @@ function DialogueClozeReviewTask({
 															autoComplete="off"
 															spellCheck="false"
 															aria-label={t("blankNumber", { number: blankIndex + 1 })}
-															className={`block h-10 w-full rounded-md border px-3 text-left text-lg font-semibold tracking-wide text-transparent outline-none transition scroll-mb-72 data-[active=true]:ring-2 data-[active=true]:ring-teal-400 ${tapToFill ? "cursor-pointer caret-transparent" : "caret-white"} ${
+															className={`block h-10 w-full rounded-md border px-3 text-left text-lg font-semibold tracking-wide text-transparent outline-none transition scroll-mb-72 data-[active=true]:ring-2 data-[active=true]:ring-teal-400 ${tapToFill ? "cursor-pointer caret-transparent" : "caret-[var(--sj-text)]"} ${
 																blankResults[blankIndex] === "correct"
 																	? "border-emerald-500"
 																	: blankResults[blankIndex] === "wrong"
@@ -360,7 +367,7 @@ function DialogueClozeReviewTask({
 					</div>
 
 					<div className="order-2 sticky bottom-0 z-20 bg-page pb-2 lg:sticky lg:bottom-auto lg:top-4 lg:col-start-2 lg:row-start-1 lg:bg-transparent lg:pb-0">
-						<aside className="relative rounded-lg rounded-t-none border border-t-0 border-app bg-surface p-4 pt-5 max-sm:p-3 max-sm:pt-4">
+						<aside className="relative rounded-lg rounded-t-none border border-t-0 border-border-strong/60 bg-surface shadow-lg shadow-black/10 p-4 pt-5 max-sm:p-3 max-sm:pt-4">
 							{/* Mirror of the left strip: this glowing top edge shrinks as blanks get filled and is gone when none are left. */}
 							<div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 z-10 h-1.5">
 								<div
