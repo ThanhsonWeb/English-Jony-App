@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "arriving-in-chicago-a2-v4",
+  "dialogueId": "a-missing-bag",
+  "characters": {
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đang đi du lịch cùng Emma."
+    },
+    "Lisa": {
+      "meaning": "Lisa",
+      "role": "Nhân viên quầy hãng hàng không."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đang đi du lịch cùng Ben."
+    }
+  },
+  "entries": {
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "xin lỗi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "tôi, em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "tôi, em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-waited": {
+      "word": "waited",
+      "meaning": "đã chờ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "lúc, ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-belt": {
+      "word": "belt",
+      "meaning": "dây",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-six": {
+      "word": "six",
+      "meaning": "sáu",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của tôi, của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-suitcase": {
+      "word": "suitcase",
+      "meaning": "vali",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì, là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-missing": {
+      "word": "missing",
+      "meaning": "bị mất",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "tôi là, tôi đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to": {
+      "word": "to",
+      "meaning": "đến",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-hear": {
+      "word": "hear",
+      "meaning": "nghe thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó, điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-which": {
+      "word": "which",
+      "meaning": "nào",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-flight": {
+      "word": "flight",
+      "meaning": "chuyến bay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-were": {
+      "word": "were",
+      "meaning": "đã là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh, chị, các bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "trên, ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-checked": {
+      "word": "checked",
+      "meaning": "đã gửi (hành lý ký gửi)",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-one": {
+      "word": "one",
+      "meaning": "một",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-black": {
+      "word": "black",
+      "meaning": "màu đen",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-with": {
+      "word": "with",
+      "meaning": "với, theo",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-red": {
+      "word": "red",
+      "meaning": "màu đỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-tag": {
+      "word": "tag",
+      "meaning": "thẻ hành lý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "cảm ơn",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-describe": {
+      "word": "describe",
+      "meaning": "tả, mô tả",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-fill": {
+      "word": "fill",
+      "meaning": "điền vào",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-out": {
+      "word": "out",
+      "meaning": "ra ngoài",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-form": {
+      "word": "form",
+      "meaning": "mẫu đơn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "nó là, nó ở",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-wheels": {
+      "word": "wheels",
+      "meaning": "bánh xe",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-weighs": {
+      "word": "weighs",
+      "meaning": "nặng (cân nặng)",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-forty-eight": {
+      "word": "forty-eight",
+      "meaning": "bốn mươi tám",
+      "pos": [
+        "num"
+      ]
+    },
+    "word-pounds": {
+      "word": "pounds",
+      "meaning": "pound (đơn vị cân nặng)",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-write": {
+      "word": "write",
+      "meaning": "viết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của anh chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-hotel": {
+      "word": "hotel",
+      "meaning": "khách sạn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-address": {
+      "word": "address",
+      "meaning": "địa chỉ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-phone": {
+      "word": "phone",
+      "meaning": "điện thoại",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-number": {
+      "word": "number",
+      "meaning": "số",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "(mạo từ xác định)",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá, cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "nếu",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-find": {
+      "word": "find",
+      "meaning": "tìm thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-deliver": {
+      "word": "deliver",
+      "meaning": "giao, chuyển đến",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng, có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng tôi, bọn em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sometimes": {
+      "word": "sometimes",
+      "meaning": "đôi khi",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "túi, hành lý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-delayed": {
+      "word": "delayed",
+      "meaning": "bị trễ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-day": {
+      "word": "day",
+      "meaning": "ngày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-no": {
+      "word": "no",
+      "meaning": "không",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "có",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-any": {
+      "word": "any",
+      "meaning": "nào, bất kỳ",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-clean": {
+      "word": "clean",
+      "meaning": "sạch",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-clothes": {
+      "word": "clothes",
+      "meaning": "quần áo",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "nên, vì vậy",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-worried": {
+      "word": "worried",
+      "meaning": "lo lắng",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-understand": {
+      "word": "understand",
+      "meaning": "hiểu",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-give": {
+      "word": "give",
+      "meaning": "đưa, cho",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-small": {
+      "word": "small",
+      "meaning": "nhỏ",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-kit": {
+      "word": "kit",
+      "meaning": "bộ đồ dùng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-toothbrush": {
+      "word": "toothbrush",
+      "meaning": "bàn chải đánh răng",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-would": {
+      "word": "would",
+      "meaning": "sẽ (lịch sự)",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "như thế nào",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-will": {
+      "word": "will",
+      "meaning": "sẽ",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-contact": {
+      "word": "contact",
+      "meaning": "liên lạc với",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-we'll": {
+      "word": "we'll",
+      "meaning": "chúng ta sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-call": {
+      "word": "call",
+      "meaning": "gọi điện",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-as": {
+      "word": "as",
+      "meaning": "khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-soon": {
+      "word": "soon",
+      "meaning": "sắp",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-ben's": {
+      "word": "ben's",
+      "meaning": "của Ben",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "vì",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-battery": {
+      "word": "battery",
+      "meaning": "pin",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-low": {
+      "word": "low",
+      "meaning": "sắp hết, thấp",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-problem": {
+      "word": "problem",
+      "meaning": "vấn đề",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here's": {
+      "word": "here's",
+      "meaning": "đây là",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-copy": {
+      "word": "copy",
+      "meaning": "bản sao",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-safe": {
+      "word": "safe",
+      "meaning": "an toàn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "(đứng trước động từ)",
+      "pos": [
+        "part"
+      ]
+    },
+    "phrase-excuse-me": {
+      "word": "excuse me",
+      "meaning": "xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-thank-you": {
+      "word": "thank you",
+      "meaning": "cảm ơn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-fill-out": {
+      "word": "fill out",
+      "meaning": "điền vào",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-phone-number": {
+      "word": "phone number",
+      "meaning": "số điện thoại",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-hotel-address": {
+      "word": "hotel address",
+      "meaning": "địa chỉ khách sạn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-clean-clothes": {
+      "word": "clean clothes",
+      "meaning": "quần áo sạch",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-as-soon-as": {
+      "word": "as soon as",
+      "meaning": "ngay khi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-no-problem": {
+      "word": "no problem",
+      "meaning": "không sao",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Ben",
+      "text": "Excuse me. I waited at belt six, but my suitcase is missing.",
+      "translation": "Xin lỗi chị. Em đã chờ ở băng chuyền số sáu nhưng vali của em bị mất.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "I",
+        "waited",
+        "at",
+        "belt",
+        "six",
+        "but",
+        "my",
+        "suitcase",
+        "is",
+        "missing"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-i",
+        "word-waited",
+        "word-at",
+        "word-belt",
+        "word-six",
+        "word-but",
+        "word-my",
+        "word-suitcase",
+        "word-is",
+        "word-missing"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Excuse me",
+          "entry": "phrase-excuse-me"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Lisa",
+      "text": "I'm sorry to hear that. Which flight were you on?",
+      "translation": "Tôi rất tiếc khi nghe vậy. Anh đã đi chuyến bay nào?",
+      "tokens": [
+        "I'm",
+        "sorry",
+        "to",
+        "hear",
+        "that",
+        "Which",
+        "flight",
+        "were",
+        "you",
+        "on"
+      ],
+      "words": [
+        "word-i'm",
+        "word-sorry",
+        "word-to-2",
+        "word-hear",
+        "word-that",
+        "word-which",
+        "word-flight",
+        "word-were",
+        "word-you",
+        "word-on"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Ben",
+      "text": "Flight 52. I checked one big black suitcase with a red tag.",
+      "translation": "Chuyến bay 52. Em đã gửi một vali lớn màu đen có thẻ màu đỏ.",
+      "tokens": [
+        "Flight",
+        "I",
+        "checked",
+        "one",
+        "big",
+        "black",
+        "suitcase",
+        "with",
+        "a",
+        "red",
+        "tag"
+      ],
+      "words": [
+        "word-flight",
+        "word-i",
+        "word-checked",
+        "word-one",
+        "word-big",
+        "word-black",
+        "word-suitcase",
+        "word-with",
+        "word-a",
+        "word-red",
+        "word-tag"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Lisa",
+      "text": "Thank you. Please describe it, and fill out this form.",
+      "translation": "Cảm ơn anh. Anh hãy tả nó và điền vào mẫu đơn này.",
+      "tokens": [
+        "Thank",
+        "you",
+        "Please",
+        "describe",
+        "it",
+        "and",
+        "fill",
+        "out",
+        "this",
+        "form"
+      ],
+      "words": [
+        "word-thank",
+        "word-you",
+        "word-please",
+        "word-describe",
+        "word-it",
+        "word-and",
+        "word-fill",
+        "word-out",
+        "word-this",
+        "word-form"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Thank you",
+          "entry": "phrase-thank-you"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "text": "fill out",
+          "entry": "phrase-fill-out"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Ben",
+      "text": "It's a big black suitcase with wheels. It weighs forty-eight pounds.",
+      "translation": "Đó là một vali lớn màu đen có bánh xe. Nó nặng bốn mươi tám pound.",
+      "tokens": [
+        "It's",
+        "a",
+        "big",
+        "black",
+        "suitcase",
+        "with",
+        "wheels",
+        "It",
+        "weighs",
+        "forty-eight",
+        "pounds"
+      ],
+      "words": [
+        "word-it's",
+        "word-a",
+        "word-big",
+        "word-black",
+        "word-suitcase",
+        "word-with",
+        "word-wheels",
+        "word-it",
+        "word-weighs",
+        "word-forty-eight",
+        "word-pounds"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Lisa",
+      "text": "Write your hotel address and phone number on the form too.",
+      "translation": "Anh cũng viết địa chỉ khách sạn và số điện thoại vào mẫu đơn nhé.",
+      "tokens": [
+        "Write",
+        "your",
+        "hotel",
+        "address",
+        "and",
+        "phone",
+        "number",
+        "on",
+        "the",
+        "form",
+        "too"
+      ],
+      "words": [
+        "word-write",
+        "word-your",
+        "word-hotel",
+        "word-address",
+        "word-and",
+        "word-phone",
+        "word-number",
+        "word-on",
+        "word-the",
+        "word-form",
+        "word-too"
+      ],
+      "phrases": [
+        {
+          "start": 2,
+          "end": 3,
+          "text": "hotel address",
+          "entry": "phrase-hotel-address"
+        },
+        {
+          "start": 5,
+          "end": 6,
+          "text": "phone number",
+          "entry": "phrase-phone-number"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Emma",
+      "text": "If you find it today, can you deliver it to the hotel?",
+      "translation": "Nếu chị tìm thấy nó hôm nay, chị giao đến khách sạn được không?",
+      "tokens": [
+        "If",
+        "you",
+        "find",
+        "it",
+        "today",
+        "can",
+        "you",
+        "deliver",
+        "it",
+        "to",
+        "the",
+        "hotel"
+      ],
+      "words": [
+        "word-if",
+        "word-you",
+        "word-find",
+        "word-it",
+        "word-today",
+        "word-can",
+        "word-you",
+        "word-deliver",
+        "word-it",
+        "word-to",
+        "word-the",
+        "word-hotel"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Lisa",
+      "text": "Yes, we can deliver it. Sometimes a bag is delayed for a day.",
+      "translation": "Được, chúng tôi có thể giao nó. Đôi khi hành lý bị trễ một ngày.",
+      "tokens": [
+        "Yes",
+        "we",
+        "can",
+        "deliver",
+        "it",
+        "Sometimes",
+        "a",
+        "bag",
+        "is",
+        "delayed",
+        "for",
+        "a",
+        "day"
+      ],
+      "words": [
+        "word-yes",
+        "word-we",
+        "word-can",
+        "word-deliver",
+        "word-it",
+        "word-sometimes",
+        "word-a",
+        "word-bag",
+        "word-is",
+        "word-delayed",
+        "word-for",
+        "word-a",
+        "word-day"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Ben",
+      "text": "Oh no. I don't have any clean clothes, so I'm worried.",
+      "translation": "Ôi không. Em không có quần áo sạch nên em lo lắng.",
+      "tokens": [
+        "Oh",
+        "no",
+        "I",
+        "don't",
+        "have",
+        "any",
+        "clean",
+        "clothes",
+        "so",
+        "I'm",
+        "worried"
+      ],
+      "words": [
+        "word-oh",
+        "word-no",
+        "word-i",
+        "word-don't",
+        "word-have",
+        "word-any",
+        "word-clean",
+        "word-clothes",
+        "word-so",
+        "word-i'm",
+        "word-worried"
+      ],
+      "phrases": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "clean clothes",
+          "entry": "phrase-clean-clothes"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Lisa",
+      "text": "I understand. I can give you a small kit with a toothbrush.",
+      "translation": "Tôi hiểu. Tôi có thể đưa anh một bộ đồ dùng nhỏ có bàn chải đánh răng.",
+      "tokens": [
+        "I",
+        "understand",
+        "I",
+        "can",
+        "give",
+        "you",
+        "a",
+        "small",
+        "kit",
+        "with",
+        "a",
+        "toothbrush"
+      ],
+      "words": [
+        "word-i",
+        "word-understand",
+        "word-i",
+        "word-can",
+        "word-give",
+        "word-you",
+        "word-a",
+        "word-small",
+        "word-kit",
+        "word-with",
+        "word-a",
+        "word-toothbrush"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Ben",
+      "text": "That would help. Thank you. How will you contact me?",
+      "translation": "Vậy thì tốt quá. Cảm ơn chị. Chị sẽ liên lạc với em thế nào?",
+      "tokens": [
+        "That",
+        "would",
+        "help",
+        "Thank",
+        "you",
+        "How",
+        "will",
+        "you",
+        "contact",
+        "me"
+      ],
+      "words": [
+        "word-that",
+        "word-would",
+        "word-help",
+        "word-thank",
+        "word-you",
+        "word-how",
+        "word-will",
+        "word-you",
+        "word-contact",
+        "word-me"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "Thank you",
+          "entry": "phrase-thank-you"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Lisa",
+      "text": "We'll call you as soon as we find your suitcase.",
+      "translation": "Chúng tôi sẽ gọi cho anh ngay khi tìm thấy vali của anh.",
+      "tokens": [
+        "We'll",
+        "call",
+        "you",
+        "as",
+        "soon",
+        "as",
+        "we",
+        "find",
+        "your",
+        "suitcase"
+      ],
+      "words": [
+        "word-we'll",
+        "word-call",
+        "word-you",
+        "word-as",
+        "word-soon",
+        "word-as",
+        "word-we",
+        "word-find",
+        "word-your",
+        "word-suitcase"
+      ],
+      "phrases": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "as soon as",
+          "entry": "phrase-as-soon-as"
+        }
+      ]
+    },
+    "13": {
+      "speaker": "Emma",
+      "text": "Please call Ben's phone, because my battery is low.",
+      "translation": "Chị hãy gọi vào điện thoại của Ben, vì điện thoại của em sắp hết pin.",
+      "tokens": [
+        "Please",
+        "call",
+        "Ben's",
+        "phone",
+        "because",
+        "my",
+        "battery",
+        "is",
+        "low"
+      ],
+      "words": [
+        "word-please",
+        "word-call",
+        "word-ben's",
+        "word-phone",
+        "word-because",
+        "word-my",
+        "word-battery",
+        "word-is",
+        "word-low"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Lisa",
+      "text": "No problem. Here's a copy of the form. Keep it safe.",
+      "translation": "Không sao. Đây là bản sao mẫu đơn. Anh giữ cẩn thận nhé.",
+      "tokens": [
+        "No",
+        "problem",
+        "Here's",
+        "a",
+        "copy",
+        "of",
+        "the",
+        "form",
+        "Keep",
+        "it",
+        "safe"
+      ],
+      "words": [
+        "word-no",
+        "word-problem",
+        "word-here's",
+        "word-a",
+        "word-copy",
+        "word-of",
+        "word-the",
+        "word-form",
+        "word-keep",
+        "word-it",
+        "word-safe"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "No problem",
+          "entry": "phrase-no-problem"
+        }
+      ]
+    }
+  }
+}

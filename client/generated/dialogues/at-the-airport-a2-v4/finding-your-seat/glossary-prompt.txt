@@ -1,0 +1,269 @@
+StudyJony contextual glossary authoring — dialogue: at-the-airport-a2-v4/finding-your-seat
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=at-the-airport-a2-v4, dialogueId=finding-your-seat, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- at-the-airport-a2-v4 finding-your-seat
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "at-the-airport-a2-v4",
+    "dialogueId": "finding-your-seat",
+    "title": "Lên máy bay và tìm chỗ ngồi",
+    "level": "a2",
+    "situation": "Ben và Emma lên máy bay. Tiếp viên Kate chỉ hàng ghế và giúp Ben cất túi lên ngăn hành lý.",
+    "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+    "thumbnail": "/dialogue/at-the-airport-v6/thumbnails/finding-your-seat.webp",
+    "a2ContentRulesVersion": 4,
+    "localizationVersion": 1,
+    "localized": {
+      "courseTitle": {
+        "vi": "Ở sân bay",
+        "en": "At the Airport"
+      },
+      "courseDescription": {
+        "vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+        "en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+      },
+      "title": {
+        "vi": "Lên máy bay và tìm chỗ ngồi",
+        "en": "Finding Your Seat"
+      },
+      "description": {
+        "vi": "Ben và Emma lên máy bay. Tiếp viên Kate chỉ hàng ghế và giúp Ben cất túi lên ngăn hành lý.",
+        "en": "Ben and Emma get on the plane. The flight attendant Kate shows them their row and helps Ben with his bag."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Kate",
+      "text": "Welcome on board! Could I see your boarding passes, please?",
+      "translation": "Chào mừng quý khách lên máy bay! Cho tôi xem thẻ lên máy bay của hai bạn nhé?",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/kate-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Sure. We're in seats 14A and 14B, but I can't find them.",
+      "translation": "Vâng. Bọn em ngồi ghế 14A và 14B, nhưng em không tìm thấy.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Kate",
+      "text": "No problem. Row 14 is near the back, on your left.",
+      "translation": "Không sao. Hàng 14 ở gần phía cuối, bên trái của anh chị.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/kate-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "Look, Emma! Here is row 14. You can have the window seat.",
+      "translation": "Nhìn này, Emma! Hàng 14 đây rồi. Cậu ngồi ghế cạnh cửa sổ nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-01.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "Thanks, Ben. I'll take the window seat, because I like looking outside.",
+      "translation": "Cảm ơn Ben. Mình sẽ ngồi cạnh cửa sổ vì mình thích nhìn ra ngoài.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/emma-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "I don't mind. The aisle seat has more space for my legs.",
+      "translation": "Mình không ngại. Ghế cạnh lối đi có nhiều chỗ để chân hơn.",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-02.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Ben",
+      "text": "Excuse me. Could you tell me where I should put my bag?",
+      "translation": "Xin lỗi chị. Chị cho em hỏi em nên để túi ở đâu ạ?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-03.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Kate",
+      "text": "You can put it in the overhead bin above your seat.",
+      "translation": "Anh để túi trong ngăn hành lý phía trên ghế nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/kate-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Ben",
+      "text": "I tried, but it's too high for me. Could you help?",
+      "translation": "Em thử rồi nhưng cao quá với em. Chị giúp em được không ạ?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-04.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Kate",
+      "text": "Of course. I'll put it in for you, so you can sit down.",
+      "translation": "Được chứ. Tôi sẽ cất giúp anh để anh ngồi xuống.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/kate-04.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Ben",
+      "text": "Thank you. This seat is more comfortable than I expected.",
+      "translation": "Cảm ơn chị. Ghế này thoải mái hơn em nghĩ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-05.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Kate",
+      "text": "Please fasten your seat belt, because we're leaving in ten minutes.",
+      "translation": "Mời anh chị thắt dây an toàn vì máy bay sẽ cất cánh sau mười phút.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/kate-05.mp3"
+    },
+    {
+      "id": 13,
+      "speaker": "Emma",
+      "text": "Got it. I'm excited, because this is our first trip together!",
+      "translation": "Em hiểu rồi. Em háo hức lắm vì đây là chuyến đi đầu tiên của hai đứa em!",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/emma-03.mp3"
+    },
+    {
+      "id": 14,
+      "speaker": "Ben",
+      "text": "Me too! Thanks for your help, Kate. See you later!",
+      "translation": "Em cũng vậy! Cảm ơn chị Kate đã giúp. Hẹn gặp lại chị sau!",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-a2-v4/finding-your-seat/audio/ben-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "row",
+      "pronunciation": "/roʊ/",
+      "meaning": "hàng ghế",
+      "example": "Look, Emma! Here is row 14.",
+      "exampleVietnamese": "Nhìn này, Emma! Hàng 14 đây rồi."
+    },
+    {
+      "word": "window seat",
+      "pronunciation": "/ˈwɪndoʊ siːt/",
+      "meaning": "ghế cạnh cửa sổ",
+      "example": "You can have the window seat.",
+      "exampleVietnamese": "Cậu ngồi ghế cạnh cửa sổ nhé."
+    },
+    {
+      "word": "aisle seat",
+      "pronunciation": "/aɪl siːt/",
+      "meaning": "ghế cạnh lối đi",
+      "example": "The aisle seat has more space for my legs.",
+      "exampleVietnamese": "Ghế cạnh lối đi có nhiều chỗ để chân hơn."
+    },
+    {
+      "word": "overhead bin",
+      "pronunciation": "/ˌoʊvərˈhed bɪn/",
+      "meaning": "ngăn hành lý phía trên",
+      "example": "You can put it in the overhead bin above your seat.",
+      "exampleVietnamese": "Anh để túi trong ngăn hành lý phía trên ghế nhé."
+    },
+    {
+      "word": "near the back",
+      "pronunciation": "/nɪr ðə bæk/",
+      "meaning": "gần phía cuối",
+      "example": "Row 14 is near the back, on your left.",
+      "exampleVietnamese": "Hàng 14 ở gần phía cuối, bên trái của anh chị."
+    },
+    {
+      "word": "too high",
+      "pronunciation": "/tuː haɪ/",
+      "meaning": "cao quá",
+      "example": "I tried, but it's too high for me.",
+      "exampleVietnamese": "Em thử rồi nhưng cao quá với em."
+    },
+    {
+      "word": "fasten",
+      "pronunciation": "/ˈfæsn/",
+      "meaning": "thắt, cài",
+      "example": "Please fasten your seat belt, because we're leaving in ten minutes.",
+      "exampleVietnamese": "Mời anh chị thắt dây an toàn vì máy bay sẽ cất cánh sau mười phút."
+    },
+    {
+      "word": "seat belt",
+      "pronunciation": "/siːt belt/",
+      "meaning": "dây an toàn",
+      "example": "Please fasten your seat belt.",
+      "exampleVietnamese": "Mời anh chị thắt dây an toàn."
+    },
+    {
+      "word": "more comfortable",
+      "pronunciation": "/mɔːr ˈkʌmftərbl/",
+      "meaning": "thoải mái hơn",
+      "example": "This seat is more comfortable than I expected.",
+      "exampleVietnamese": "Ghế này thoải mái hơn em nghĩ."
+    },
+    {
+      "word": "excited",
+      "pronunciation": "/ɪkˈsaɪtɪd/",
+      "meaning": "háo hức",
+      "example": "I'm excited, because this is our first trip together!",
+      "exampleVietnamese": "Em háo hức lắm vì đây là chuyến đi đầu tiên của hai đứa em!"
+    }
+  ]
+}

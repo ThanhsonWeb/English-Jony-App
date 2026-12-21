@@ -1,0 +1,841 @@
+{
+	"schemaVersion": 1,
+	"lessonId": "at-the-airport-v6",
+	"dialogueId": "finding-your-seat",
+	"characters": {
+		"Kate": {
+			"meaning": "Kate",
+			"role": "Tiếp viên hàng không."
+		},
+		"Emma": {
+			"meaning": "Emma",
+			"role": "Đang đi du lịch cùng Ben."
+		},
+		"Ben": {
+			"meaning": "Ben",
+			"role": "Đang đi du lịch cùng Emma."
+		}
+	},
+	"entries": {
+		"word-welcome": {
+			"word": "welcome",
+			"meaning": "chào mừng",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-on": {
+			"word": "on",
+			"meaning": "trên, ở",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-boarding": {
+			"word": "boarding",
+			"meaning": "việc lên máy bay",
+			"pos": [
+				"n"
+			]
+		},
+		"word-pass": {
+			"word": "pass",
+			"meaning": "thẻ",
+			"pos": [
+				"n"
+			]
+		},
+		"word-please": {
+			"word": "please",
+			"meaning": "làm ơn",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-here": {
+			"word": "here",
+			"meaning": "đây",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-you": {
+			"word": "you",
+			"meaning": "anh, chị, các bạn",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-are": {
+			"word": "are",
+			"meaning": "thì, là",
+			"pos": [
+				"v"
+			]
+		},
+		"word-where": {
+			"word": "where",
+			"meaning": "ở đâu",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-our": {
+			"word": "our",
+			"meaning": "của chúng ta, của bọn em",
+			"pos": [
+				"det"
+			]
+		},
+		"word-seats": {
+			"word": "seats",
+			"meaning": "ghế ngồi",
+			"pos": [
+				"n"
+			]
+		},
+		"word-row": {
+			"word": "row",
+			"meaning": "hàng ghế",
+			"pos": [
+				"n"
+			]
+		},
+		"word-is": {
+			"word": "is",
+			"meaning": "thì, là",
+			"pos": [
+				"v"
+			]
+		},
+		"word-your": {
+			"word": "your",
+			"meaning": "của anh chị",
+			"pos": [
+				"det"
+			]
+		},
+		"word-left": {
+			"word": "left",
+			"meaning": "bên trái",
+			"pos": [
+				"n"
+			]
+		},
+		"word-look": {
+			"word": "look",
+			"meaning": "nhìn",
+			"pos": [
+				"v"
+			]
+		},
+		"word-emma": {
+			"word": "emma",
+			"meaning": "Emma",
+			"pos": [
+				"n"
+			]
+		},
+		"word-great": {
+			"word": "great",
+			"meaning": "tuyệt",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-can": {
+			"word": "can",
+			"meaning": "có thể",
+			"pos": [
+				"modal"
+			]
+		},
+		"word-i": {
+			"word": "i",
+			"meaning": "tôi, em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-take": {
+			"word": "take",
+			"meaning": "lấy, mang",
+			"pos": [
+				"v"
+			]
+		},
+		"word-the": {
+			"word": "the",
+			"meaning": "(mạo từ xác định)",
+			"pos": [
+				"det"
+			]
+		},
+		"word-window": {
+			"word": "window",
+			"meaning": "cửa sổ",
+			"pos": [
+				"n"
+			]
+		},
+		"word-seat": {
+			"word": "seat",
+			"meaning": "ghế ngồi",
+			"pos": [
+				"n"
+			]
+		},
+		"word-sure": {
+			"word": "sure",
+			"meaning": "chắc chắn, được",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-like": {
+			"word": "like",
+			"meaning": "thích",
+			"pos": [
+				"v"
+			]
+		},
+		"word-aisle": {
+			"word": "aisle",
+			"meaning": "lối đi giữa các hàng ghế",
+			"pos": [
+				"n"
+			]
+		},
+		"word-excuse": {
+			"word": "excuse",
+			"meaning": "xin lỗi",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-me": {
+			"word": "me",
+			"meaning": "tôi, em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-put": {
+			"word": "put",
+			"meaning": "để, đặt",
+			"pos": [
+				"v"
+			]
+		},
+		"word-my": {
+			"word": "my",
+			"meaning": "của tôi, của em",
+			"pos": [
+				"det"
+			]
+		},
+		"word-bag": {
+			"word": "bag",
+			"meaning": "túi, hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-it": {
+			"word": "it",
+			"meaning": "nó",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-in": {
+			"word": "in",
+			"meaning": "ở, trong",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-overhead": {
+			"word": "overhead",
+			"meaning": "phía trên đầu",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-bin": {
+			"word": "bin",
+			"meaning": "ngăn hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-it's": {
+			"word": "it's",
+			"meaning": "nó là, nó ở",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-too": {
+			"word": "too",
+			"meaning": "quá, cũng",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-high": {
+			"word": "high",
+			"meaning": "cao",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-for": {
+			"word": "for",
+			"meaning": "cho",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-help": {
+			"word": "help",
+			"meaning": "giúp",
+			"pos": [
+				"v"
+			]
+		},
+		"word-of": {
+			"word": "of",
+			"meaning": "của",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-course": {
+			"word": "course",
+			"meaning": "tất nhiên",
+			"pos": [
+				"n"
+			]
+		},
+		"word-sit": {
+			"word": "sit",
+			"meaning": "ngồi",
+			"pos": [
+				"v"
+			]
+		},
+		"word-down": {
+			"word": "down",
+			"meaning": "xuống",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-we're": {
+			"word": "we're",
+			"meaning": "chúng tôi đang, bọn em đang",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-leaving": {
+			"word": "leaving",
+			"meaning": "đang cất cánh",
+			"pos": [
+				"v"
+			]
+		},
+		"word-soon": {
+			"word": "soon",
+			"meaning": "sắp",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-thank": {
+			"word": "thank",
+			"meaning": "cảm ơn",
+			"pos": [
+				"v"
+			]
+		},
+		"word-kate": {
+			"word": "kate",
+			"meaning": "Kate",
+			"pos": [
+				"n"
+			]
+		},
+		"word-see": {
+			"word": "see",
+			"meaning": "xem, thấy",
+			"pos": [
+				"v"
+			]
+		},
+		"word-later": {
+			"word": "later",
+			"meaning": "sau",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-board-2": {
+			"word": "board",
+			"meaning": "trên máy bay (on board)",
+			"pos": [
+				"n"
+			]
+		},
+		"word-do-2": {
+			"word": "do",
+			"meaning": "làm",
+			"pos": [
+				"v"
+			]
+		},
+		"phrase-boarding-pass": {
+			"word": "boarding pass",
+			"meaning": "thẻ lên máy bay",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-on-board": {
+			"word": "on board",
+			"meaning": "trên máy bay",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-here-you-are": {
+			"word": "here you are",
+			"meaning": "của anh chị đây",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-window-seat": {
+			"word": "window seat",
+			"meaning": "ghế cạnh cửa sổ",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-aisle-seat": {
+			"word": "aisle seat",
+			"meaning": "ghế cạnh lối đi",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-excuse-me": {
+			"word": "excuse me",
+			"meaning": "xin lỗi",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-overhead-bin": {
+			"word": "overhead bin",
+			"meaning": "ngăn hành lý phía trên",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-too-high": {
+			"word": "too high",
+			"meaning": "cao quá",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-of-course": {
+			"word": "of course",
+			"meaning": "tất nhiên",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-sit-down": {
+			"word": "sit down",
+			"meaning": "ngồi xuống",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-thank-you": {
+			"word": "thank you",
+			"meaning": "cảm ơn",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-see-you-later": {
+			"word": "see you later",
+			"meaning": "hẹn gặp lại",
+			"pos": [
+				"phrase"
+			]
+		}
+	},
+	"lines": {
+		"1": {
+			"speaker": "Kate",
+			"text": "Welcome on board. Boarding pass, please.",
+			"translation": "Chào mừng quý khách lên máy bay. Cho tôi xem thẻ lên máy bay.",
+			"tokens": [
+				"Welcome",
+				"on",
+				"board",
+				"Boarding",
+				"pass",
+				"please"
+			],
+			"words": [
+				"word-welcome",
+				"word-on",
+				"word-board-2",
+				"word-boarding",
+				"word-pass",
+				"word-please"
+			],
+			"phrases": [
+				{
+					"start": 1,
+					"end": 2,
+					"text": "on board",
+					"entry": "phrase-on-board"
+				},
+				{
+					"start": 3,
+					"end": 4,
+					"text": "Boarding pass",
+					"entry": "phrase-boarding-pass"
+				}
+			]
+		},
+		"2": {
+			"speaker": "Emma",
+			"text": "Here you are. Where are our seats?",
+			"translation": "Của chị đây. Ghế của bọn em ở đâu ạ?",
+			"tokens": [
+				"Here",
+				"you",
+				"are",
+				"Where",
+				"are",
+				"our",
+				"seats"
+			],
+			"words": [
+				"word-here",
+				"word-you",
+				"word-are",
+				"word-where",
+				"word-are",
+				"word-our",
+				"word-seats"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 2,
+					"text": "Here you are",
+					"entry": "phrase-here-you-are"
+				}
+			]
+		},
+		"3": {
+			"speaker": "Kate",
+			"text": "Row 14 is on your left.",
+			"translation": "Hàng 14 ở bên trái của anh chị.",
+			"tokens": [
+				"Row",
+				"is",
+				"on",
+				"your",
+				"left"
+			],
+			"words": [
+				"word-row",
+				"word-is",
+				"word-on",
+				"word-your",
+				"word-left"
+			],
+			"phrases": []
+		},
+		"4": {
+			"speaker": "Ben",
+			"text": "Look, Emma. Here is row 14.",
+			"translation": "Nhìn này, Emma. Hàng 14 đây rồi.",
+			"tokens": [
+				"Look",
+				"Emma",
+				"Here",
+				"is",
+				"row"
+			],
+			"words": [
+				"word-look",
+				"word-emma",
+				"word-here",
+				"word-is",
+				"word-row"
+			],
+			"phrases": []
+		},
+		"5": {
+			"speaker": "Emma",
+			"text": "Great! Can I take the window seat?",
+			"translation": "Tuyệt! Mình ngồi ghế cạnh cửa sổ được không?",
+			"tokens": [
+				"Great",
+				"Can",
+				"I",
+				"take",
+				"the",
+				"window",
+				"seat"
+			],
+			"words": [
+				"word-great",
+				"word-can",
+				"word-i",
+				"word-take",
+				"word-the",
+				"word-window",
+				"word-seat"
+			],
+			"phrases": [
+				{
+					"start": 5,
+					"end": 6,
+					"text": "window seat",
+					"entry": "phrase-window-seat"
+				}
+			]
+		},
+		"6": {
+			"speaker": "Ben",
+			"text": "Sure. I like the aisle seat.",
+			"translation": "Được thôi. Mình thích ghế cạnh lối đi.",
+			"tokens": [
+				"Sure",
+				"I",
+				"like",
+				"the",
+				"aisle",
+				"seat"
+			],
+			"words": [
+				"word-sure",
+				"word-i",
+				"word-like",
+				"word-the",
+				"word-aisle",
+				"word-seat"
+			],
+			"phrases": [
+				{
+					"start": 4,
+					"end": 5,
+					"text": "aisle seat",
+					"entry": "phrase-aisle-seat"
+				}
+			]
+		},
+		"7": {
+			"speaker": "Ben",
+			"text": "Excuse me. Where can I put my bag?",
+			"translation": "Xin lỗi chị. Em để túi ở đâu được ạ?",
+			"tokens": [
+				"Excuse",
+				"me",
+				"Where",
+				"can",
+				"I",
+				"put",
+				"my",
+				"bag"
+			],
+			"words": [
+				"word-excuse",
+				"word-me",
+				"word-where",
+				"word-can",
+				"word-i",
+				"word-put",
+				"word-my",
+				"word-bag"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "Excuse me",
+					"entry": "phrase-excuse-me"
+				}
+			]
+		},
+		"8": {
+			"speaker": "Kate",
+			"text": "Put it in the overhead bin, please.",
+			"translation": "Anh để túi vào ngăn hành lý phía trên nhé.",
+			"tokens": [
+				"Put",
+				"it",
+				"in",
+				"the",
+				"overhead",
+				"bin",
+				"please"
+			],
+			"words": [
+				"word-put",
+				"word-it",
+				"word-in",
+				"word-the",
+				"word-overhead",
+				"word-bin",
+				"word-please"
+			],
+			"phrases": [
+				{
+					"start": 4,
+					"end": 5,
+					"text": "overhead bin",
+					"entry": "phrase-overhead-bin"
+				}
+			]
+		},
+		"9": {
+			"speaker": "Ben",
+			"text": "It's too high for me. Can you help?",
+			"translation": "Cao quá với em. Chị giúp em được không?",
+			"tokens": [
+				"It's",
+				"too",
+				"high",
+				"for",
+				"me",
+				"Can",
+				"you",
+				"help"
+			],
+			"words": [
+				"word-it's",
+				"word-too",
+				"word-high",
+				"word-for",
+				"word-me",
+				"word-can",
+				"word-you",
+				"word-help"
+			],
+			"phrases": [
+				{
+					"start": 1,
+					"end": 2,
+					"text": "too high",
+					"entry": "phrase-too-high"
+				}
+			]
+		},
+		"10": {
+			"speaker": "Kate",
+			"text": "Of course. I can do it.",
+			"translation": "Được chứ. Để tôi làm cho.",
+			"tokens": [
+				"Of",
+				"course",
+				"I",
+				"can",
+				"do",
+				"it"
+			],
+			"words": [
+				"word-of",
+				"word-course",
+				"word-i",
+				"word-can",
+				"word-do-2",
+				"word-it"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "Of course",
+					"entry": "phrase-of-course"
+				}
+			]
+		},
+		"11": {
+			"speaker": "Kate",
+			"text": "Please sit down. We're leaving soon.",
+			"translation": "Mời anh chị ngồi xuống. Máy bay sắp cất cánh.",
+			"tokens": [
+				"Please",
+				"sit",
+				"down",
+				"We're",
+				"leaving",
+				"soon"
+			],
+			"words": [
+				"word-please",
+				"word-sit",
+				"word-down",
+				"word-we're",
+				"word-leaving",
+				"word-soon"
+			],
+			"phrases": [
+				{
+					"start": 1,
+					"end": 2,
+					"text": "sit down",
+					"entry": "phrase-sit-down"
+				}
+			]
+		},
+		"12": {
+			"speaker": "Emma",
+			"text": "Thank you, Kate. See you later!",
+			"translation": "Cảm ơn chị Kate. Hẹn gặp lại chị sau nhé!",
+			"tokens": [
+				"Thank",
+				"you",
+				"Kate",
+				"See",
+				"you",
+				"later"
+			],
+			"words": [
+				"word-thank",
+				"word-you",
+				"word-kate",
+				"word-see",
+				"word-you",
+				"word-later"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "Thank you",
+					"entry": "phrase-thank-you"
+				},
+				{
+					"start": 3,
+					"end": 5,
+					"text": "See you later",
+					"entry": "phrase-see-you-later"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,1314 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "at-the-airport-a2-v4",
+  "dialogueId": "going-through-security",
+  "characters": {
+    "Jack": {
+      "meaning": "Jack",
+      "role": "Nhân viên an ninh sân bay."
+    },
+    "Emma": {
+      "meaning": "Emma",
+      "role": "Đang đi du lịch cùng Ben."
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": "Đang đi du lịch cùng Emma."
+    }
+  },
+  "entries": {
+    "word-next": {
+      "word": "next",
+      "meaning": "tiếp theo",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-please": {
+      "word": "please",
+      "meaning": "làm ơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "tôi, em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-need": {
+      "word": "need",
+      "meaning": "cần",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "xem, thấy",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "của anh chị",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-boarding": {
+      "word": "boarding",
+      "meaning": "việc lên máy bay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-passes": {
+      "word": "passes",
+      "meaning": "thẻ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-and": {
+      "word": "and",
+      "meaning": "và",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-passports": {
+      "word": "passports",
+      "meaning": "hộ chiếu",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "đây",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "anh, chị, các bạn",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-are": {
+      "word": "are",
+      "meaning": "thì, là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "nên",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-take": {
+      "word": "take",
+      "meaning": "lấy, mang",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-my": {
+      "word": "my",
+      "meaning": "của tôi, của em",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-laptop": {
+      "word": "laptop",
+      "meaning": "máy tính xách tay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-out": {
+      "word": "out",
+      "meaning": "ra ngoài",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-of": {
+      "word": "of",
+      "meaning": "của",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "(mạo từ xác định)",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-bag": {
+      "word": "bag",
+      "meaning": "túi, hành lý",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "vâng, có",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-put": {
+      "word": "put",
+      "meaning": "để, đặt",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "nó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "ở, trong",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "một",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-tray": {
+      "word": "tray",
+      "meaning": "cái khay",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-scanner": {
+      "word": "scanner",
+      "meaning": "máy quét",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "có thể",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-clearly": {
+      "word": "clearly",
+      "meaning": "một cách rõ ràng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-okay": {
+      "word": "okay",
+      "meaning": "được",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "(trợ từ dùng để hỏi)",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-off": {
+      "word": "off",
+      "meaning": "ra, tắt",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-shoes": {
+      "word": "shoes",
+      "meaning": "giày",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-too": {
+      "word": "too",
+      "meaning": "quá, cũng",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-not": {
+      "word": "not",
+      "meaning": "không phải",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "hôm nay",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-keep": {
+      "word": "keep",
+      "meaning": "giữ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-on": {
+      "word": "on",
+      "meaning": "trên, ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "nhưng",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-jacket": {
+      "word": "jacket",
+      "meaning": "áo khoác",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-excuse": {
+      "word": "excuse",
+      "meaning": "xin lỗi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-me": {
+      "word": "me",
+      "meaning": "tôi, em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-forgot": {
+      "word": "forgot",
+      "meaning": "đã quên",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-bottle": {
+      "word": "bottle",
+      "meaning": "chai",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-water": {
+      "word": "water",
+      "meaning": "nước",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-i'm": {
+      "word": "i'm",
+      "meaning": "tôi là, tôi đang",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-sorry": {
+      "word": "sorry",
+      "meaning": "xin lỗi",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-can't": {
+      "word": "can't",
+      "meaning": "không thể, không được",
+      "pos": [
+        "modal"
+      ]
+    },
+    "word-full": {
+      "word": "full",
+      "meaning": "đầy",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-through": {
+      "word": "through",
+      "meaning": "qua",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-security": {
+      "word": "security",
+      "meaning": "an ninh",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-oh": {
+      "word": "oh",
+      "meaning": "ôi",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "đã không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "biết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-that": {
+      "word": "that",
+      "meaning": "đó, điều đó",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-drink": {
+      "word": "drink",
+      "meaning": "uống",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-now": {
+      "word": "now",
+      "meaning": "bây giờ",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-course": {
+      "word": "course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-be": {
+      "word": "be",
+      "meaning": "thì, là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-quick": {
+      "word": "quick",
+      "meaning": "nhanh",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "ở đó",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-more": {
+      "word": "more",
+      "meaning": "hơn, nhiều hơn",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-people": {
+      "word": "people",
+      "meaning": "người",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-behind": {
+      "word": "behind",
+      "meaning": "phía sau",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "cảm ơn",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-i'll": {
+      "word": "i'll",
+      "meaning": "tôi sẽ",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-finish": {
+      "word": "finish",
+      "meaning": "uống hết, làm xong",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-fast": {
+      "word": "fast",
+      "meaning": "nhanh",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "chúng tôi, bọn em",
+      "pos": [
+        "pron"
+      ]
+    },
+    "word-don't": {
+      "word": "don't",
+      "meaning": "không",
+      "pos": [
+        "aux"
+      ]
+    },
+    "word-hold": {
+      "word": "hold",
+      "meaning": "giữ, làm chậm",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-up": {
+      "word": "up",
+      "meaning": "lên",
+      "pos": [
+        "adv"
+      ]
+    },
+    "word-line": {
+      "word": "line",
+      "meaning": "hàng người xếp chờ",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-worry": {
+      "word": "worry",
+      "meaning": "lo lắng",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-this": {
+      "word": "this",
+      "meaning": "này",
+      "pos": [
+        "det"
+      ]
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "thì, là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-shorter": {
+      "word": "shorter",
+      "meaning": "ngắn hơn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "hơn",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "lúc, ở",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-check-in": {
+      "word": "check-in",
+      "meaning": "quầy làm thủ tục",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-done": {
+      "word": "done",
+      "meaning": "xong",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-was": {
+      "word": "was",
+      "meaning": "đã là",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "lớn",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-finished": {
+      "word": "finished",
+      "meaning": "đã uống hết",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-good": {
+      "word": "good",
+      "meaning": "tốt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "đi bộ",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-when": {
+      "word": "when",
+      "meaning": "khi",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-light": {
+      "word": "light",
+      "meaning": "đèn",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-green": {
+      "word": "green",
+      "meaning": "xanh lá",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "tuyệt",
+      "pos": [
+        "adj"
+      ]
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "cho",
+      "pos": [
+        "prep"
+      ]
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "giúp",
+      "pos": [
+        "v"
+      ]
+    },
+    "word-jack": {
+      "word": "jack",
+      "meaning": "Jack",
+      "pos": [
+        "n"
+      ]
+    },
+    "word-goodbye": {
+      "word": "goodbye",
+      "meaning": "tạm biệt",
+      "pos": [
+        "interj"
+      ]
+    },
+    "word-to-2": {
+      "word": "to",
+      "meaning": "(đứng trước động từ)",
+      "pos": [
+        "part"
+      ]
+    },
+    "word-so-2": {
+      "word": "so",
+      "meaning": "để",
+      "pos": [
+        "conj"
+      ]
+    },
+    "word-one-2": {
+      "word": "one",
+      "meaning": "cái đó (thay cho \"line\")",
+      "pos": [
+        "pron"
+      ]
+    },
+    "phrase-boarding-passes": {
+      "word": "boarding passes",
+      "meaning": "thẻ lên máy bay",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-here-you-are": {
+      "word": "here you are",
+      "meaning": "của anh chị đây",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-take-off": {
+      "word": "take off",
+      "meaning": "cởi ra",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-excuse-me": {
+      "word": "excuse me",
+      "meaning": "xin lỗi",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-bottle-of-water": {
+      "word": "bottle of water",
+      "meaning": "chai nước",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-of-course": {
+      "word": "of course",
+      "meaning": "tất nhiên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-be-quick": {
+      "word": "be quick",
+      "meaning": "nhanh lên",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-hold-up": {
+      "word": "hold up",
+      "meaning": "làm chậm",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-shorter-than": {
+      "word": "shorter than",
+      "meaning": "ngắn hơn",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-walk-through": {
+      "word": "walk through",
+      "meaning": "đi qua",
+      "pos": [
+        "phrase"
+      ]
+    },
+    "phrase-thanks-for": {
+      "word": "thanks for",
+      "meaning": "cảm ơn vì",
+      "pos": [
+        "phrase"
+      ]
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Jack",
+      "text": "Next, please. I need to see your boarding passes and passports.",
+      "translation": "Người tiếp theo. Tôi cần xem thẻ lên máy bay và hộ chiếu của hai bạn.",
+      "tokens": [
+        "Next",
+        "please",
+        "I",
+        "need",
+        "to",
+        "see",
+        "your",
+        "boarding",
+        "passes",
+        "and",
+        "passports"
+      ],
+      "words": [
+        "word-next",
+        "word-please",
+        "word-i",
+        "word-need",
+        "word-to-2",
+        "word-see",
+        "word-your",
+        "word-boarding",
+        "word-passes",
+        "word-and",
+        "word-passports"
+      ],
+      "phrases": [
+        {
+          "start": 7,
+          "end": 8,
+          "text": "boarding passes",
+          "entry": "phrase-boarding-passes"
+        }
+      ]
+    },
+    "2": {
+      "speaker": "Emma",
+      "text": "Here you are. Should I take my laptop out of the bag?",
+      "translation": "Của anh đây. Em có nên lấy laptop ra khỏi túi không?",
+      "tokens": [
+        "Here",
+        "you",
+        "are",
+        "Should",
+        "I",
+        "take",
+        "my",
+        "laptop",
+        "out",
+        "of",
+        "the",
+        "bag"
+      ],
+      "words": [
+        "word-here",
+        "word-you",
+        "word-are",
+        "word-should",
+        "word-i",
+        "word-take",
+        "word-my",
+        "word-laptop",
+        "word-out",
+        "word-of",
+        "word-the",
+        "word-bag"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "Here you are",
+          "entry": "phrase-here-you-are"
+        }
+      ]
+    },
+    "3": {
+      "speaker": "Jack",
+      "text": "Yes, please. Put it in a tray so the scanner can see it clearly.",
+      "translation": "Có, làm ơn. Hãy để nó vào khay để máy quét nhìn rõ.",
+      "tokens": [
+        "Yes",
+        "please",
+        "Put",
+        "it",
+        "in",
+        "a",
+        "tray",
+        "so",
+        "the",
+        "scanner",
+        "can",
+        "see",
+        "it",
+        "clearly"
+      ],
+      "words": [
+        "word-yes",
+        "word-please",
+        "word-put",
+        "word-it",
+        "word-in",
+        "word-a",
+        "word-tray",
+        "word-so-2",
+        "word-the",
+        "word-scanner",
+        "word-can",
+        "word-see",
+        "word-it",
+        "word-clearly"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Emma",
+      "text": "Okay. Do I need to take off my shoes, too?",
+      "translation": "Vâng. Em có cần cởi giày luôn không?",
+      "tokens": [
+        "Okay",
+        "Do",
+        "I",
+        "need",
+        "to",
+        "take",
+        "off",
+        "my",
+        "shoes",
+        "too"
+      ],
+      "words": [
+        "word-okay",
+        "word-do",
+        "word-i",
+        "word-need",
+        "word-to-2",
+        "word-take",
+        "word-off",
+        "word-my",
+        "word-shoes",
+        "word-too"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "take off",
+          "entry": "phrase-take-off"
+        }
+      ]
+    },
+    "5": {
+      "speaker": "Jack",
+      "text": "Not today. You can keep your shoes on, but take off your jacket.",
+      "translation": "Hôm nay thì không. Chị cứ để giày, nhưng hãy cởi áo khoác ra.",
+      "tokens": [
+        "Not",
+        "today",
+        "You",
+        "can",
+        "keep",
+        "your",
+        "shoes",
+        "on",
+        "but",
+        "take",
+        "off",
+        "your",
+        "jacket"
+      ],
+      "words": [
+        "word-not",
+        "word-today",
+        "word-you",
+        "word-can",
+        "word-keep",
+        "word-your",
+        "word-shoes",
+        "word-on",
+        "word-but",
+        "word-take",
+        "word-off",
+        "word-your",
+        "word-jacket"
+      ],
+      "phrases": [
+        {
+          "start": 9,
+          "end": 10,
+          "text": "take off",
+          "entry": "phrase-take-off"
+        }
+      ]
+    },
+    "6": {
+      "speaker": "Ben",
+      "text": "Excuse me. I forgot a bottle of water in my bag.",
+      "translation": "Xin lỗi anh. Em quên một chai nước trong túi.",
+      "tokens": [
+        "Excuse",
+        "me",
+        "I",
+        "forgot",
+        "a",
+        "bottle",
+        "of",
+        "water",
+        "in",
+        "my",
+        "bag"
+      ],
+      "words": [
+        "word-excuse",
+        "word-me",
+        "word-i",
+        "word-forgot",
+        "word-a",
+        "word-bottle",
+        "word-of",
+        "word-water",
+        "word-in",
+        "word-my",
+        "word-bag"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Excuse me",
+          "entry": "phrase-excuse-me"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "text": "bottle of water",
+          "entry": "phrase-bottle-of-water"
+        }
+      ]
+    },
+    "7": {
+      "speaker": "Jack",
+      "text": "I'm sorry, but you can't take a full bottle through security.",
+      "translation": "Tôi xin lỗi, nhưng anh không được mang chai nước đầy qua cửa an ninh.",
+      "tokens": [
+        "I'm",
+        "sorry",
+        "but",
+        "you",
+        "can't",
+        "take",
+        "a",
+        "full",
+        "bottle",
+        "through",
+        "security"
+      ],
+      "words": [
+        "word-i'm",
+        "word-sorry",
+        "word-but",
+        "word-you",
+        "word-can't",
+        "word-take",
+        "word-a",
+        "word-full",
+        "word-bottle",
+        "word-through",
+        "word-security"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "Oh, I didn't know that. Can I drink it now?",
+      "translation": "Ôi, em không biết điều đó. Em uống nó bây giờ được không?",
+      "tokens": [
+        "Oh",
+        "I",
+        "didn't",
+        "know",
+        "that",
+        "Can",
+        "I",
+        "drink",
+        "it",
+        "now"
+      ],
+      "words": [
+        "word-oh",
+        "word-i",
+        "word-didn't",
+        "word-know",
+        "word-that",
+        "word-can",
+        "word-i",
+        "word-drink",
+        "word-it",
+        "word-now"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Jack",
+      "text": "Of course, but please be quick. There are more people behind you.",
+      "translation": "Được chứ, nhưng làm ơn nhanh lên. Còn nhiều người đang đợi phía sau anh.",
+      "tokens": [
+        "Of",
+        "course",
+        "but",
+        "please",
+        "be",
+        "quick",
+        "There",
+        "are",
+        "more",
+        "people",
+        "behind",
+        "you"
+      ],
+      "words": [
+        "word-of",
+        "word-course",
+        "word-but",
+        "word-please",
+        "word-be",
+        "word-quick",
+        "word-there",
+        "word-are",
+        "word-more",
+        "word-people",
+        "word-behind",
+        "word-you"
+      ],
+      "phrases": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": "Of course",
+          "entry": "phrase-of-course"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "text": "be quick",
+          "entry": "phrase-be-quick"
+        }
+      ]
+    },
+    "10": {
+      "speaker": "Ben",
+      "text": "Thanks. I'll finish it fast, so we don't hold up the line.",
+      "translation": "Cảm ơn anh. Em sẽ uống nhanh để không làm chậm hàng.",
+      "tokens": [
+        "Thanks",
+        "I'll",
+        "finish",
+        "it",
+        "fast",
+        "so",
+        "we",
+        "don't",
+        "hold",
+        "up",
+        "the",
+        "line"
+      ],
+      "words": [
+        "word-thanks",
+        "word-i'll",
+        "word-finish",
+        "word-it",
+        "word-fast",
+        "word-so-2",
+        "word-we",
+        "word-don't",
+        "word-hold",
+        "word-up",
+        "word-the",
+        "word-line"
+      ],
+      "phrases": [
+        {
+          "start": 8,
+          "end": 9,
+          "text": "hold up",
+          "entry": "phrase-hold-up"
+        }
+      ]
+    },
+    "11": {
+      "speaker": "Emma",
+      "text": "Don't worry. This line is shorter than the one at check-in.",
+      "translation": "Đừng lo. Hàng này ngắn hơn hàng ở quầy làm thủ tục.",
+      "tokens": [
+        "Don't",
+        "worry",
+        "This",
+        "line",
+        "is",
+        "shorter",
+        "than",
+        "the",
+        "one",
+        "at",
+        "check-in"
+      ],
+      "words": [
+        "word-don't",
+        "word-worry",
+        "word-this",
+        "word-line",
+        "word-is",
+        "word-shorter",
+        "word-than",
+        "word-the",
+        "word-one-2",
+        "word-at",
+        "word-check-in"
+      ],
+      "phrases": [
+        {
+          "start": 5,
+          "end": 6,
+          "text": "shorter than",
+          "entry": "phrase-shorter-than"
+        }
+      ]
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Done! It was a big bottle, but I finished it.",
+      "translation": "Xong rồi! Chai nước lớn thật nhưng em uống hết rồi.",
+      "tokens": [
+        "Done",
+        "It",
+        "was",
+        "a",
+        "big",
+        "bottle",
+        "but",
+        "I",
+        "finished",
+        "it"
+      ],
+      "words": [
+        "word-done",
+        "word-it",
+        "word-was",
+        "word-a",
+        "word-big",
+        "word-bottle",
+        "word-but",
+        "word-i",
+        "word-finished",
+        "word-it"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Jack",
+      "text": "Good. Walk through when the light is green, please.",
+      "translation": "Tốt. Hãy đi qua khi đèn xanh nhé.",
+      "tokens": [
+        "Good",
+        "Walk",
+        "through",
+        "when",
+        "the",
+        "light",
+        "is",
+        "green",
+        "please"
+      ],
+      "words": [
+        "word-good",
+        "word-walk",
+        "word-through",
+        "word-when",
+        "word-the",
+        "word-light",
+        "word-is",
+        "word-green",
+        "word-please"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "Walk through",
+          "entry": "phrase-walk-through"
+        }
+      ]
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Great. Thanks for your help, Jack. Goodbye!",
+      "translation": "Tuyệt. Cảm ơn anh đã giúp. Tạm biệt!",
+      "tokens": [
+        "Great",
+        "Thanks",
+        "for",
+        "your",
+        "help",
+        "Jack",
+        "Goodbye"
+      ],
+      "words": [
+        "word-great",
+        "word-thanks",
+        "word-for",
+        "word-your",
+        "word-help",
+        "word-jack",
+        "word-goodbye"
+      ],
+      "phrases": [
+        {
+          "start": 1,
+          "end": 2,
+          "text": "Thanks for",
+          "entry": "phrase-thanks-for"
+        }
+      ]
+    }
+  }
+}

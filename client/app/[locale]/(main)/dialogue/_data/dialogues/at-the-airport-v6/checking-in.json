@@ -1,0 +1,1167 @@
+{
+	"metadata": {
+		"courseId": "at-the-airport-v6",
+		"dialogueId": "checking-in",
+		"title": "Làm thủ tục và gửi hành lý",
+		"level": "a1",
+		"situation": "Ben và Emma đến quầy làm thủ tục. Họ đưa hộ chiếu, gửi một túi lớn và nhận thẻ lên máy bay.",
+		"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+		"thumbnail": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Ở sân bay",
+				"en": "At the Airport"
+			},
+			"courseDescription": {
+				"vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+				"en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+			},
+			"title": {
+				"vi": "Làm thủ tục và gửi hành lý",
+				"en": "Checking In"
+			},
+			"description": {
+				"vi": "Ben và Emma đến quầy làm thủ tục. Họ đưa hộ chiếu, gửi một túi lớn và nhận thẻ lên máy bay.",
+				"en": "Ben and Emma go to the check-in desk. They show their passports, check one big bag and get their boarding passes."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Good morning. We're checking in for Chicago.",
+			"translation": "Chào buổi sáng. Bọn em đang làm thủ tục cho chuyến bay đi Chicago.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Nina",
+			"text": "Good morning. Passports, please.",
+			"translation": "Chào buổi sáng. Cho tôi xem hộ chiếu nhé.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Emma",
+			"text": "Here you are. Do you need our tickets?",
+			"translation": "Của chị đây. Chị có cần vé của bọn em không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Nina",
+			"text": "No, thank you. Do you have any bags?",
+			"translation": "Không cần, cảm ơn. Hai bạn có hành lý nào không?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "Yes, I have one big bag.",
+			"translation": "Có, em có một túi lớn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Nina",
+			"text": "Your bag is forty pounds. That's okay.",
+			"translation": "Túi của anh nặng bốn mươi pound. Như vậy là được.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Emma",
+			"text": "I have only this small bag.",
+			"translation": "Em chỉ có chiếc túi nhỏ này.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-02.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Nina",
+			"text": "That's fine. You can carry it with you.",
+			"translation": "Vậy là ổn. Chị có thể mang nó theo người.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-04.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Nina",
+			"text": "Here are your boarding passes. Gate B12.",
+			"translation": "Đây là thẻ lên máy bay của hai bạn. Cổng B12.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ben",
+			"text": "What time do we board?",
+			"translation": "Mấy giờ bọn em lên máy bay ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-03.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Nina",
+			"text": "At ten fifteen. Have a good flight!",
+			"translation": "Lúc mười giờ mười lăm. Chúc hai bạn bay vui vẻ!",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-06.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thank you very much. Goodbye!",
+			"translation": "Cảm ơn chị nhiều. Tạm biệt!",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-03.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "passport",
+			"pronunciation": "/ˈpæspɔːrt/",
+			"meaning": "hộ chiếu",
+			"example": "Passports, please.",
+			"exampleVietnamese": "Cho tôi xem hộ chiếu nhé."
+		},
+		{
+			"word": "checking in",
+			"pronunciation": "/ˈtʃekɪŋ ɪn/",
+			"meaning": "đang làm thủ tục",
+			"example": "We're checking in for Chicago.",
+			"exampleVietnamese": "Bọn em đang làm thủ tục cho chuyến bay đi Chicago."
+		},
+		{
+			"word": "bag",
+			"pronunciation": "/bæɡ/",
+			"meaning": "túi, hành lý",
+			"example": "Yes, I have one big bag.",
+			"exampleVietnamese": "Có, em có một túi lớn."
+		},
+		{
+			"word": "carry",
+			"pronunciation": "/ˈkæri/",
+			"meaning": "mang theo",
+			"example": "You can carry it with you.",
+			"exampleVietnamese": "Chị có thể mang nó theo người."
+		},
+		{
+			"word": "boarding pass",
+			"pronunciation": "/ˈbɔːrdɪŋ pæs/",
+			"meaning": "thẻ lên máy bay",
+			"example": "Here are your boarding passes.",
+			"exampleVietnamese": "Đây là thẻ lên máy bay của hai bạn."
+		},
+		{
+			"word": "gate",
+			"pronunciation": "/ɡeɪt/",
+			"meaning": "cổng lên máy bay",
+			"example": "Gate B12.",
+			"exampleVietnamese": "Cổng B12."
+		},
+		{
+			"word": "board",
+			"pronunciation": "/bɔːrd/",
+			"meaning": "lên máy bay",
+			"example": "What time do we board?",
+			"exampleVietnamese": "Mấy giờ bọn em lên máy bay ạ?"
+		},
+		{
+			"word": "flight",
+			"pronunciation": "/flaɪt/",
+			"meaning": "chuyến bay",
+			"example": "Have a good flight!",
+			"exampleVietnamese": "Chúc hai bạn bay vui vẻ!"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`checking in` = làm thủ tục ở sân bay. Việc đang diễn ra nên nói `We're checking in`."
+					],
+					"en": [
+						"`checking in` means registering at the airport. It is happening now, so we say `We're checking in`."
+					]
+				}
+			},
+			"parts": [
+				"Good morning. We're ",
+				" in for Chicago."
+			],
+			"answers": [
+				"checking"
+			],
+			"blankFeedback": [
+				"`checking in` = làm thủ tục ở sân bay. Việc đang diễn ra nên nói `We're checking in`."
+			],
+			"speaker": "Ben",
+			"transcript": "Good morning. We're checking in for Chicago.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“need” = cần. `Do you need ...?` hỏi người ta có cần món đó không.",
+						"“tickets” là vé. Có hai người nên dùng số nhiều."
+					],
+					"en": [
+						"“need” means must have. `Do you need ...?` asks if something is required.",
+						"“tickets” are the flight papers. There are two people, so it is plural."
+					]
+				}
+			},
+			"parts": [
+				"Here you are. Do you ",
+				" our ",
+				"?"
+			],
+			"answers": [
+				"need",
+				"tickets"
+			],
+			"blankFeedback": [
+				"“need” = cần. `Do you need ...?` hỏi người ta có cần món đó không.",
+				"“tickets” là vé. Có hai người nên dùng số nhiều."
+			],
+			"speaker": "Emma",
+			"transcript": "Here you are. Do you need our tickets?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "Here you are",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Nina nói `Passports, please.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Here you are.",
+				"It's forty pounds.",
+				"Your gate is B12.",
+				"Have a good flight!"
+			],
+			"answer": "Here you are.",
+			"optionFeedback": [
+				"Đúng. `Here you are.` là câu quen thuộc khi đưa giấy tờ cho người khác.",
+				"Đây là cân nặng của túi, không phải câu đưa hộ chiếu.",
+				"Cổng bay chưa được nhắc đến lúc này.",
+				"Đây là lời chúc khi tạm biệt, chưa hợp lúc này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Nina nói `Passports, please.` Câu đáp nào tự nhiên nhất?",
+					"en": "Nina says `Passports, please.` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Here you are.",
+						"en": "Here you are."
+					},
+					{
+						"vi": "It's forty pounds.",
+						"en": "It's forty pounds."
+					},
+					{
+						"vi": "Your gate is B12.",
+						"en": "Your gate is B12."
+					},
+					{
+						"vi": "Have a good flight!",
+						"en": "Have a good flight!"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `Here you are.` là câu quen thuộc khi đưa giấy tờ cho người khác.",
+						"en": "Correct. `Here you are.` is the usual phrase when you hand something over."
+					},
+					{
+						"vi": "Đây là cân nặng của túi, không phải câu đưa hộ chiếu.",
+						"en": "This is about the weight of a bag, not about handing over a passport."
+					},
+					{
+						"vi": "Cổng bay chưa được nhắc đến lúc này.",
+						"en": "The gate has not come up yet."
+					},
+					{
+						"vi": "Đây là lời chúc khi tạm biệt, chưa hợp lúc này.",
+						"en": "This is a goodbye wish. It is too early for it."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Here you are. Do you need our tickets?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 4,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`No, thank you.` là câu đáp ở đầu. Câu hỏi theo thứ tự `Do you have` + `any bags`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`No, thank you.` là câu đáp ở đầu. Câu hỏi theo thứ tự `Do you have` + `any bags`.",
+					"en": "`No, thank you.` is the short reply at the start. The question goes `Do you have` + `any bags`."
+				}
+			},
+			"words": [
+				"you.",
+				"any",
+				"thank",
+				"have",
+				"you",
+				"No,",
+				"Do",
+				"bags?"
+			],
+			"answer": "No, thank you. Do you have any bags?",
+			"speaker": "Nina",
+			"transcript": "No, thank you. Do you have any bags?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Nina hỏi `Do you have any bags?` để làm gì?",
+			"options": [
+				"Để hỏi họ muốn đi đâu",
+				"Để biết họ có hành lý cần gửi không",
+				"Để xem hộ chiếu của họ",
+				"Để hỏi giá vé"
+			],
+			"answer": "Để biết họ có hành lý cần gửi không",
+			"optionFeedback": [
+				"Họ đã nói đi Chicago rồi. Nina hỏi về hành lý.",
+				"Đúng. Nina hỏi `any bags` để biết có túi nào cần gửi không.",
+				"Nina đã xem hộ chiếu ở câu trước.",
+				"Câu này không nói về tiền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Nina hỏi `Do you have any bags?` để làm gì?",
+					"en": "Why does Nina ask `Do you have any bags?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi họ muốn đi đâu",
+						"en": "To ask where they want to go"
+					},
+					{
+						"vi": "Để biết họ có hành lý cần gửi không",
+						"en": "To find out if they have bags to check"
+					},
+					{
+						"vi": "Để xem hộ chiếu của họ",
+						"en": "To look at their passports"
+					},
+					{
+						"vi": "Để hỏi giá vé",
+						"en": "To ask the price of the tickets"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Họ đã nói đi Chicago rồi. Nina hỏi về hành lý.",
+						"en": "They already said Chicago. Nina is asking about bags."
+					},
+					{
+						"vi": "Đúng. Nina hỏi `any bags` để biết có túi nào cần gửi không.",
+						"en": "Correct. `any bags` asks if there are bags to check."
+					},
+					{
+						"vi": "Nina đã xem hộ chiếu ở câu trước.",
+						"en": "Nina asked for passports in the line before."
+					},
+					{
+						"vi": "Câu này không nói về tiền.",
+						"en": "This line is not about money."
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "No, thank you. Do you have any bags?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“have” = có. `I have` + đồ vật để nói mình đang có gì.",
+						"“bag” = túi, hành lý. `one big bag` là một túi lớn."
+					],
+					"en": [
+						"“have” means own or carry. `I have` + a thing says what you have.",
+						"“bag” is the luggage. `one big bag` means a single large bag."
+					]
+				}
+			},
+			"parts": [
+				"Yes, I ",
+				" one big ",
+				"."
+			],
+			"answers": [
+				"have",
+				"bag"
+			],
+			"blankFeedback": [
+				"“have” = có. `I have` + đồ vật để nói mình đang có gì.",
+				"“bag” = túi, hành lý. `one big bag` là một túi lớn."
+			],
+			"speaker": "Ben",
+			"transcript": "Yes, I have one big bag.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“forty” = bốn mươi, là cân nặng của túi.",
+						"“okay” = được. Túi không quá nặng nên Nina nói `That's okay`."
+					],
+					"en": [
+						"“forty” is the weight of the bag.",
+						"“okay” means fine. The bag is not too heavy, so Nina says `That's okay`."
+					]
+				}
+			},
+			"parts": [
+				"Your bag is ",
+				" pounds. That's ",
+				"."
+			],
+			"answers": [
+				"forty",
+				"okay"
+			],
+			"blankFeedback": [
+				"“forty” = bốn mươi, là cân nặng của túi.",
+				"“okay” = được. Túi không quá nặng nên Nina nói `That's okay`."
+			],
+			"speaker": "Nina",
+			"transcript": "Your bag is forty pounds. That's okay.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Túi của Ben nặng bao nhiêu?",
+			"options": [
+				"Mười pound",
+				"Hai mươi pound",
+				"Bốn mươi lăm pound",
+				"Bốn mươi pound"
+			],
+			"answer": "Bốn mươi pound",
+			"optionFeedback": [
+				"Con số này sai. Nina nói `forty pounds`.",
+				"Hai mươi là số khác. Nina nói `forty`.",
+				"Gần đúng nhưng chưa đúng. Nina nói `forty`, không phải `forty-five`.",
+				"Đúng. Nina nói `Your bag is forty pounds.`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Túi của Ben nặng bao nhiêu?",
+					"en": "How heavy is Ben's bag?"
+				},
+				"options": [
+					{
+						"vi": "Mười pound",
+						"en": "Ten pounds"
+					},
+					{
+						"vi": "Hai mươi pound",
+						"en": "Twenty pounds"
+					},
+					{
+						"vi": "Bốn mươi lăm pound",
+						"en": "Forty-five pounds"
+					},
+					{
+						"vi": "Bốn mươi pound",
+						"en": "Forty pounds"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Con số này sai. Nina nói `forty pounds`.",
+						"en": "This number is wrong. Nina says `forty pounds`."
+					},
+					{
+						"vi": "Hai mươi là số khác. Nina nói `forty`.",
+						"en": "Twenty is another number. Nina says `forty`."
+					},
+					{
+						"vi": "Gần đúng nhưng chưa đúng. Nina nói `forty`, không phải `forty-five`.",
+						"en": "Close, but Nina says `forty`, not `forty-five`."
+					},
+					{
+						"vi": "Đúng. Nina nói `Your bag is forty pounds.`",
+						"en": "Correct. Nina says `Your bag is forty pounds.`"
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "Your bag is forty pounds. That's okay.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu theo thứ tự `I have` + `only` + `this small bag`. `small` đứng trước `bag`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu theo thứ tự `I have` + `only` + `this small bag`. `small` đứng trước `bag`.",
+					"en": "The order is `I have` + `only` + `this small bag`. `small` comes before `bag`."
+				}
+			},
+			"words": [
+				"have",
+				"bag.",
+				"small",
+				"I",
+				"this",
+				"only"
+			],
+			"answer": "I have only this small bag.",
+			"speaker": "Emma",
+			"transcript": "I have only this small bag.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/emma-02.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“fine” = ổn. Nina nói chiếc túi nhỏ không có vấn đề gì.",
+						"“carry” = mang theo. `carry it with you` là tự mang nó theo người."
+					],
+					"en": [
+						"“fine” means all right. Nina says the small bag is no problem.",
+						"“carry” means to take with you. `carry it with you` means to keep it with you."
+					]
+				}
+			},
+			"parts": [
+				"That's ",
+				". You can ",
+				" it with you."
+			],
+			"answers": [
+				"fine",
+				"carry"
+			],
+			"blankFeedback": [
+				"“fine” = ổn. Nina nói chiếc túi nhỏ không có vấn đề gì.",
+				"“carry” = mang theo. `carry it with you` là tự mang nó theo người."
+			],
+			"speaker": "Nina",
+			"transcript": "That's fine. You can carry it with you.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `You ___ carry it with you.`",
+			"options": [
+				"`are`",
+				"`does`",
+				"`can`",
+				"`cans`"
+			],
+			"answer": "`can`",
+			"optionFeedback": [
+				"`are` đi với tính từ hoặc danh từ, không đi với động từ `carry`.",
+				"`does` không hợp với `You` và không có nghĩa “được phép”.",
+				"Đúng. `can` + động từ nguyên mẫu nghĩa là có thể làm gì.",
+				"`can` không thêm -s. Ta nói `can carry`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `You ___ carry it with you.`",
+					"en": "Choose the correct word: `You ___ carry it with you.`"
+				},
+				"options": [
+					{
+						"vi": "`are`",
+						"en": "`are`"
+					},
+					{
+						"vi": "`does`",
+						"en": "`does`"
+					},
+					{
+						"vi": "`can`",
+						"en": "`can`"
+					},
+					{
+						"vi": "`cans`",
+						"en": "`cans`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`are` đi với tính từ hoặc danh từ, không đi với động từ `carry`.",
+						"en": "`are` goes with adjectives or nouns, not with the verb `carry`."
+					},
+					{
+						"vi": "`does` không hợp với `You` và không có nghĩa “được phép”.",
+						"en": "`does` does not fit `You` and does not mean “is allowed”."
+					},
+					{
+						"vi": "Đúng. `can` + động từ nguyên mẫu nghĩa là có thể làm gì.",
+						"en": "Correct. `can` + base verb means able or allowed to do something."
+					},
+					{
+						"vi": "`can` không thêm -s. Ta nói `can carry`.",
+						"en": "`can` never takes -s. We say `can carry`."
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "That's fine. You can carry it with you.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`boarding pass` = thẻ lên máy bay. “boarding” là việc lên máy bay."
+					],
+					"en": [
+						"`boarding pass` is the card for getting on the plane. “boarding” is getting on."
+					]
+				}
+			},
+			"parts": [
+				"Here are your ",
+				" passes. Gate B12."
+			],
+			"answers": [
+				"boarding"
+			],
+			"blankFeedback": [
+				"`boarding pass` = thẻ lên máy bay. “boarding” là việc lên máy bay."
+			],
+			"speaker": "Nina",
+			"transcript": "Here are your boarding passes. Gate B12.",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-05.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Từ hỏi `What time` đứng đầu câu, rồi đến `do we board`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Từ hỏi `What time` đứng đầu câu, rồi đến `do we board`.",
+					"en": "The question words `What time` come first, then `do we board`."
+				}
+			},
+			"words": [
+				"time",
+				"board?",
+				"we",
+				"What",
+				"do"
+			],
+			"answer": "What time do we board?",
+			"speaker": "Ben",
+			"transcript": "What time do we board?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/ben-03.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“fifteen” = mười lăm. `ten fifteen` là 10:15.",
+						"“flight” = chuyến bay. `Have a good flight!` là lời chúc trước khi bay."
+					],
+					"en": [
+						"“fifteen” is 15. `ten fifteen` is 10:15.",
+						"“flight” is the trip by plane. `Have a good flight!` is a wish before the trip."
+					]
+				}
+			},
+			"parts": [
+				"At ten ",
+				". Have a good ",
+				"!"
+			],
+			"answers": [
+				"fifteen",
+				"flight"
+			],
+			"blankFeedback": [
+				"“fifteen” = mười lăm. `ten fifteen` là 10:15.",
+				"“flight” = chuyến bay. `Have a good flight!` là lời chúc trước khi bay."
+			],
+			"speaker": "Nina",
+			"transcript": "At ten fifteen. Have a good flight!",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-06.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben và Emma lên máy bay lúc mấy giờ?",
+			"options": [
+				"10:15",
+				"9:15",
+				"11:15",
+				"12:15"
+			],
+			"answer": "10:15",
+			"optionFeedback": [
+				"Đúng. Nina nói `At ten fifteen`, tức 10:15.",
+				"Con số này sai. Nina nói `ten fifteen`.",
+				"Con số này sai. Nina nói `ten`, không phải `eleven`.",
+				"Con số này sai. Giờ lên máy bay là 10:15."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben và Emma lên máy bay lúc mấy giờ?",
+					"en": "What time do Ben and Emma board?"
+				},
+				"options": [
+					{
+						"vi": "10:15",
+						"en": "10:15"
+					},
+					{
+						"vi": "9:15",
+						"en": "9:15"
+					},
+					{
+						"vi": "11:15",
+						"en": "11:15"
+					},
+					{
+						"vi": "12:15",
+						"en": "12:15"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Nina nói `At ten fifteen`, tức 10:15.",
+						"en": "Correct. Nina says `At ten fifteen`, which is 10:15."
+					},
+					{
+						"vi": "Con số này sai. Nina nói `ten fifteen`.",
+						"en": "This time is wrong. Nina says `ten fifteen`."
+					},
+					{
+						"vi": "Con số này sai. Nina nói `ten`, không phải `eleven`.",
+						"en": "This time is wrong. Nina says `ten`, not `eleven`."
+					},
+					{
+						"vi": "Con số này sai. Giờ lên máy bay là 10:15.",
+						"en": "This time is wrong. Boarding is at 10:15."
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "At ten fifteen. Have a good flight!",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/checking-in/audio/nina-06.mp3"
+		},
+		{
+			"id": 16,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Good morning. We're checking in for Chicago."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Nina",
+					"parts": [
+						"Good morning. Passports, please."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Emma",
+					"parts": [
+						"Here you are. Do you need our tickets?"
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Nina",
+					"parts": [
+						"No, thank you. Do you have any ",
+						{
+							"id": "1",
+							"blank": "bags"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"Yes, I have one ",
+						{
+							"id": "2",
+							"blank": "big"
+						},
+						" bag."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Nina",
+					"parts": [
+						"Your bag is forty pounds. That's okay."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Emma",
+					"parts": [
+						"I have ",
+						{
+							"id": "3",
+							"blank": "only"
+						},
+						" this small bag."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Nina",
+					"parts": [
+						"That's fine. You can carry it with you."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Nina",
+					"parts": [
+						"Here are your boarding ",
+						{
+							"id": "4",
+							"blank": "passes"
+						},
+						". Gate B12."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ben",
+					"parts": [
+						"What ",
+						{
+							"id": "5",
+							"blank": "time"
+						},
+						" do we board?"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Nina",
+					"parts": [
+						"At ten fifteen. Have a good flight!"
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you ",
+						{
+							"id": "6",
+							"blank": "very"
+						},
+						" much. Goodbye!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi có gì với Do you have",
+			"explanation": "Dùng `Do you have ...?` để hỏi ai đó có món gì không. Với đồ đếm được ở số nhiều, thêm `any`: __any bags__ (có túi nào không).",
+			"example": "No, thank you. Do you have any bags?",
+			"category": "grammar",
+			"extraExample": "Do you have any questions?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi có gì với Do you have",
+					"en": "Asking with Do you have"
+				},
+				"explanation": {
+					"vi": "Dùng `Do you have ...?` để hỏi ai đó có món gì không. Với đồ đếm được ở số nhiều, thêm `any`: __any bags__ (có túi nào không).",
+					"en": "Use `Do you have ...?` to ask if someone has something. Add `any` before plural words: __any bags__."
+				},
+				"extraExample": {
+					"vi": "Anh có câu hỏi nào không?",
+					"en": "Do you have any questions?"
+				}
+			}
+		},
+		{
+			"title": "Dùng can để nói điều được phép",
+			"explanation": "Dùng `can + động từ` để nói điều được phép hoặc làm được. Động từ sau `can` giữ nguyên, ví dụ __can carry__ chứ không nói can carries.",
+			"example": "That's fine. You can carry it with you.",
+			"category": "grammar",
+			"extraExample": "You can sit here.",
+			"localized": {
+				"title": {
+					"vi": "Dùng can để nói điều được phép",
+					"en": "Using can for what is allowed"
+				},
+				"explanation": {
+					"vi": "Dùng `can + động từ` để nói điều được phép hoặc làm được. Động từ sau `can` giữ nguyên, ví dụ __can carry__ chứ không nói can carries.",
+					"en": "Use `can + verb` for what is allowed or possible. The verb after `can` stays in its base form: __can carry__, not can carries."
+				},
+				"extraExample": {
+					"vi": "Anh có thể ngồi ở đây.",
+					"en": "You can sit here."
+				}
+			}
+		},
+		{
+			"title": "Hỏi giờ với What time",
+			"explanation": "Dùng `What time ...?` để hỏi mấy giờ việc gì xảy ra. Sau đó là `do we` + động từ: __What time do we board?__",
+			"example": "What time do we board?",
+			"category": "grammar",
+			"extraExample": "What time do we eat?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi giờ với What time",
+					"en": "Asking the time with What time"
+				},
+				"explanation": {
+					"vi": "Dùng `What time ...?` để hỏi mấy giờ việc gì xảy ra. Sau đó là `do we` + động từ: __What time do we board?__",
+					"en": "Use `What time ...?` to ask when something happens. Then add `do we` + a verb: __What time do we board?__"
+				},
+				"extraExample": {
+					"vi": "Mấy giờ mình ăn?",
+					"en": "What time do we eat?"
+				}
+			}
+		}
+	]
+}

@@ -40,6 +40,8 @@ export default function DialogueLessonPage() {
 		["grocery-store-v6", "grocery-store-a2-v4"],
 		["conan-season-1-v6", "conan-season-1-a2-v4"],
 		["naruto-season-1-v6", "naruto-season-1-a2-v4"],
+		["at-the-airport-v6", "at-the-airport-a2-v4"],
+		["arriving-in-chicago-v6", "arriving-in-chicago-a2-v4"],
 	];
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	// Phones show one line of the course description until it is tapped.
@@ -133,25 +135,25 @@ export default function DialogueLessonPage() {
 				{/* Hero */}
 				<div className="relative mx-auto mt-4 min-h-[290px] max-w-6xl overflow-hidden rounded-sm border border-app bg-hero max-sm:mt-1 max-sm:min-h-0 max-sm:border-0 max-sm:bg-transparent">
 					{/* Hero image */}
-					<div className="absolute inset-y-0 right-0 hidden w-[58%] md:block">
+					<div className="absolute inset-y-0 right-0 hidden w-1/2 md:block" style={{ maskImage: "linear-gradient(90deg, transparent, black 16%)", WebkitMaskImage: "linear-gradient(90deg, transparent, black 16%)" }}>
 						<A2MediaImage
 							src={lesson.heroImage}
 							alt={getLocalizedDialogueValue(lesson, "title", locale)}
 							fill
 							priority
-							className="object-cover object-center"
-							sizes="58vw"
+							className="object-cover object-[50%_10%]"
+							sizes="50vw"
 						/>
 
-						{/* Fade image into background */}
-						<div className="absolute inset-0 bg-gradient-to-r from-hero via-hero/60 via-30% to-transparent to-60% dark:via-hero/40 dark:via-50% dark:to-100%" />
+						{/* The edge fades with a mask, so the picture keeps its own colours (no cream layer on top) */}
+						
 					</div>
 
 					{/* Mobile background decoration */}
 					<div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent max-sm:hidden md:hidden" />
 
 					{/* Content */}
-					<div className="relative z-10 flex min-h-[290px] max-w-2xl flex-col justify-center p-6 max-sm:min-h-0 max-sm:p-0 sm:p-8">
+					<div className="relative z-10 flex min-h-[290px] max-w-xl flex-col justify-center p-6 max-sm:min-h-0 max-sm:p-0 sm:p-8">
 						<div className="flex flex-wrap items-center gap-3 max-sm:flex-nowrap max-sm:gap-2">
 							<Link href="/dialogue" aria-label={t("back")} className="-ml-2 grid h-11 w-9 shrink-0 place-items-center rounded-lg text-secondary sm:hidden">
 								<ArrowLeft size={20} aria-hidden="true" />

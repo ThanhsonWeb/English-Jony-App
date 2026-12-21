@@ -1,0 +1,238 @@
+StudyJony contextual glossary authoring — dialogue: at-the-airport-v6/going-through-security
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=at-the-airport-v6, dialogueId=going-through-security, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- at-the-airport-v6 going-through-security
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "at-the-airport-v6",
+    "dialogueId": "going-through-security",
+    "title": "Qua cửa an ninh",
+    "level": "a1",
+    "situation": "Ben và Emma xếp hàng ở cửa an ninh. Nhân viên nhắc họ bỏ đồ vào khay và Ben quên chai nước trong túi.",
+    "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+    "thumbnail": "/dialogue/at-the-airport/thumbnails/going-through-security.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Ở sân bay",
+        "en": "At the Airport"
+      },
+      "courseDescription": {
+        "vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+        "en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+      },
+      "title": {
+        "vi": "Qua cửa an ninh",
+        "en": "Going Through Security"
+      },
+      "description": {
+        "vi": "Ben và Emma xếp hàng ở cửa an ninh. Nhân viên nhắc họ bỏ đồ vào khay và Ben quên chai nước trong túi.",
+        "en": "Ben and Emma wait at the security check. The officer asks them to put things in a tray, and Ben forgets his bottle of water."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Jack",
+      "text": "Next, please. Boarding pass and passport.",
+      "translation": "Người tiếp theo. Cho tôi xem thẻ lên máy bay và hộ chiếu.",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Emma",
+      "text": "Here you are. I have a laptop.",
+      "translation": "Của anh đây. Em có một chiếc laptop.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/emma-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Jack",
+      "text": "Please put your laptop in a tray.",
+      "translation": "Chị bỏ laptop vào khay giúp tôi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "Okay. Do I take off my shoes?",
+      "translation": "Vâng. Em có phải cởi giày không?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Jack",
+      "text": "No, you don't. Keep your shoes on.",
+      "translation": "Không cần. Chị cứ để giày trên chân.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "Excuse me. I have a bottle of water.",
+      "translation": "Xin lỗi anh. Em có một chai nước.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/ben-01.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Jack",
+      "text": "Sorry, you can't take water through here.",
+      "translation": "Xin lỗi, anh không được mang nước qua đây.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "Oh, no! Can I drink it now?",
+      "translation": "Ôi, không! Em uống nó bây giờ được không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/ben-02.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Jack",
+      "text": "Yes, of course. But please be quick.",
+      "translation": "Được chứ. Nhưng anh nhanh lên nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Thanks. Can we go through now?",
+      "translation": "Cảm ơn anh. Bọn em đi qua bây giờ được chưa?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/ben-03.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Jack",
+      "text": "Yes, you can go. Have a nice trip!",
+      "translation": "Được rồi, mời hai bạn đi. Chúc chuyến đi vui vẻ!",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/jack-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Thank you. Goodbye!",
+      "translation": "Cảm ơn anh. Tạm biệt!",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport/going-through-security/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/going-through-security/audio/emma-03.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "laptop",
+      "pronunciation": "/ˈlæptɑːp/",
+      "meaning": "máy tính xách tay",
+      "example": "I have a laptop.",
+      "exampleVietnamese": "Em có một chiếc laptop."
+    },
+    {
+      "word": "tray",
+      "pronunciation": "/treɪ/",
+      "meaning": "cái khay",
+      "example": "Please put your laptop in a tray.",
+      "exampleVietnamese": "Chị bỏ laptop vào khay giúp tôi."
+    },
+    {
+      "word": "shoes",
+      "pronunciation": "/ʃuːz/",
+      "meaning": "giày",
+      "example": "Keep your shoes on.",
+      "exampleVietnamese": "Chị cứ để giày trên chân."
+    },
+    {
+      "word": "take off",
+      "pronunciation": "/teɪk ɔːf/",
+      "meaning": "cởi ra",
+      "example": "Do I take off my shoes?",
+      "exampleVietnamese": "Em có phải cởi giày không?"
+    },
+    {
+      "word": "bottle of water",
+      "pronunciation": "/ˈbɑːtl əv ˈwɔːtər/",
+      "meaning": "chai nước",
+      "example": "I have a bottle of water.",
+      "exampleVietnamese": "Em có một chai nước."
+    },
+    {
+      "word": "through",
+      "pronunciation": "/θruː/",
+      "meaning": "qua",
+      "example": "Sorry, you can't take water through here.",
+      "exampleVietnamese": "Xin lỗi, anh không được mang nước qua đây."
+    },
+    {
+      "word": "of course",
+      "pronunciation": "/əv kɔːrs/",
+      "meaning": "tất nhiên, được chứ",
+      "example": "Yes, of course.",
+      "exampleVietnamese": "Được chứ."
+    },
+    {
+      "word": "quick",
+      "pronunciation": "/kwɪk/",
+      "meaning": "nhanh",
+      "example": "But please be quick.",
+      "exampleVietnamese": "Nhưng anh nhanh lên nhé."
+    }
+  ]
+}

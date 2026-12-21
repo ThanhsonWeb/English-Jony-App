@@ -1,0 +1,47 @@
+export const words = {
+	wow: ["chà", "interj"], terminal: ["nhà ga sân bay", "n"], airport: ["sân bay", "n"], follow: ["đi theo", "v"], sign: ["biển chỉ dẫn", "n"], arrivals: ["khu đến", "n"],
+	downstairs: ["tầng dưới, xuống tầng dưới", "adv"], escalator: ["thang cuốn", "n"], way: ["lối, hướng", "n"], already: ["đã ... rồi", "adv"], little: ["một chút", "adj"], lost: ["bị lạc", "adj"],
+	grew: ["đã lớn lên", "v"], or: ["hoặc, hay", "conj"], stairs: ["cầu thang", "n"], over: ["ở (đằng kia)", "adv"], faster: ["nhanh hơn", "adj"], staff: ["nhân viên", "n"], ours: ["của bọn mình", "pron"],
+	uses: ["dùng", "v"], shops: ["các cửa hàng", "n"], end: ["cuối", "n"], told: ["đã bảo", "v"], easy: ["dễ", "adj"], battery: ["pin", "n"], low: ["sắp hết, thấp", "adj"], first: ["đầu tiên", "adj"],
+	suitcase: ["vali", "n"], suitcases: ["vali", "n"], missing: ["bị mất", "adj"], describe: ["tả, mô tả", "v"], black: ["màu đen", "adj"], red: ["màu đỏ", "adj"], blue: ["màu xanh dương", "adj"],
+	tag: ["thẻ hành lý", "n"], fill: ["điền vào", "v"], form: ["mẫu đơn", "n"], write: ["viết", "v"], hotel: ["khách sạn", "n"], address: ["địa chỉ", "n"], number: ["số", "n"],
+	sometimes: ["đôi khi", "adv"], delayed: ["bị trễ", "adj"], deliver: ["giao, chuyển đến", "v"], call: ["gọi điện", "v"], comes: ["đến, ra", "v"], come: ["đến, ra", "v"],
+	baggage: ["hành lý", "n"], claim: ["nơi nhận", "n"], six: ["sáu", "num"], wait: ["chờ", "v"], mine: ["của tôi, của anh", "pron"], yours: ["của anh, của bạn", "pron"], cart: ["xe đẩy hành lý", "n"],
+	other: ["khác", "adj"], pick: ["lấy lên", "v"], picked: ["đã lấy lên", "v"], their: ["của họ", "det"], yet: ["chưa", "adv"], stopping: ["đang dừng lại", "v"], "isn't": ["không phải", "aux"],
+	taxi: ["taxi", "n"], stand: ["bãi đỗ", "n"], us: ["bọn em, chúng tôi", "pron"], downtown: ["trung tâm thành phố", "n"], trunk: ["cốp xe", "n"], drop: ["cho xuống xe", "v"], lake: ["hồ", "n"],
+	main: ["Main (tên đường)", "n"], street: ["đường phố", "n"], short: ["ngắn", "adj"], ride: ["chuyến đi bằng xe", "n"], dollars: ["đô la", "n"], some: ["một ít, một số", "det"], traffic: ["giao thông, kẹt xe", "n"],
+	control: ["cửa kiểm tra", "n"], visa: ["visa, thị thực", "n"], visas: ["visa, thị thực", "n"], why: ["vì sao", "adv"], vacation: ["kỳ nghỉ", "n"], visit: ["thăm, chuyến thăm", "v"],
+	long: ["lâu, dài", "adj"], staying: ["đang ở lại", "v"], stay: ["ở lại", "v"], week: ["tuần", "n"], "what's": ["... là gì", "pron"], "twenty-five": ["hai mươi lăm", "num"], "twenty-two": ["hai mươi hai", "num"],
+	thirty: ["ba mươi", "num"], enjoy: ["tận hưởng, chúc vui", "v"], waited: ["đã chờ", "v"], were: ["đã là", "v"], checked: ["đã gửi (hành lý ký gửi)", "v"], wheels: ["bánh xe", "n"],
+	weighs: ["nặng (cân nặng)", "v"], day: ["ngày", "n"], days: ["ngày", "n"], clean: ["sạch", "adj"], clothes: ["quần áo", "n"], worried: ["lo lắng", "adj"], understand: ["hiểu", "v"],
+	give: ["đưa, cho", "v"], kit: ["bộ đồ dùng", "n"], toothbrush: ["bàn chải đánh răng", "n"], would: ["sẽ (lịch sự)", "modal"], will: ["sẽ", "modal"], contact: ["liên lạc với", "v"],
+	as: ["khi", "conj"], "ben's": ["của Ben", "n"], "doesn't": ["không", "aux"], work: ["hoạt động, dùng được", "v"], country: ["đất nước", "n"], "here's": ["đây là", "pron"], copy: ["bản sao", "n"],
+	safe: ["an toàn", "adj"], while: ["trong lúc", "conj"], watch: ["canh, nhìn chừng", "v"], lot: ["nhiều", "n"], same: ["giống nhau", "adj"], think: ["nghĩ", "v"], let: ["để (tôi)", "v"],
+	right: ["đúng", "adj"], still: ["vẫn", "adv"], hope: ["hy vọng", "v"], quickly: ["nhanh", "adv"], looks: ["trông có vẻ", "v"], tired: ["mệt", "adj"], going: ["đi, định", "v"],
+	train: ["tàu hoả", "n"], anyway: ["dù sao", "adv"], true: ["đúng", "adj"], landed: ["đã hạ cánh", "v"], an: ["một", "det"], hour: ["tiếng, giờ", "n"], beautiful: ["đẹp", "adj"],
+	evening: ["buổi tối", "n"], tomorrow: ["ngày mai", "adv"], fare: ["tiền cước", "n"], "i'd": ["tôi muốn", "pron"], pay: ["trả tiền", "v"], cash: ["tiền mặt", "n"], last: ["vừa rồi, trước", "adj"],
+	month: ["tháng", "n"], purpose: ["mục đích", "n"], sounds: ["nghe có vẻ", "v"], plenty: ["nhiều", "n"], return: ["khứ hồi", "adj"], visitors: ["du khách", "n"], show: ["đưa ra cho xem", "v"],
+	open: ["mở", "v"], camera: ["máy ảnh", "n"], moment: ["một lát", "n"], all: ["hết, tất cả", "det"], signs: ["biển chỉ dẫn", "n"],
+	mark: ["Mark", "n"], lisa: ["Lisa", "n"], leo: ["Leo", "n"],
+};
+export const phrases = [
+	["grew up", "lớn lên"], ["over there", "ở đằng kia"], ["not at all", "không đâu"], ["which way", "lối nào"], ["thanks a lot", "cảm ơn nhiều"], ["come on", "đi nào"], ["information desk", "quầy thông tin"],
+	["passport control", "cửa nhập cảnh"], ["baggage claim", "nơi nhận hành lý"], ["bag tag", "thẻ hành lý"], ["pick up", "lấy lên"], ["picked up", "đã lấy lên"], ["taxi stand", "bãi taxi"],
+	["drop you off", "cho bạn xuống xe"], ["fill out", "điền vào"], ["phone number", "số điện thoại"], ["airline desk", "quầy hãng hàng không"], ["as soon as", "ngay khi"],
+	["look the same", "trông giống nhau"], ["a lot of", "nhiều"], ["in a hurry", "đang vội"], ["keep the change", "giữ tiền thừa"], ["return ticket", "vé khứ hồi"], ["hotel address", "địa chỉ khách sạn"],
+	["going to", "định (làm gì)"], ["lake hotel", "khách sạn Lake"], ["main street", "đường Main"], ["plenty of", "nhiều"], ["how long", "bao lâu"], ["how much", "bao nhiêu"],
+	["welcome to", "chào mừng đến"], ["look at", "nhìn vào"], ["i'd like to", "tôi muốn"], ["want to", "muốn"], ["clean clothes", "quần áo sạch"],
+];
+export const splits = {
+	"arriving-in-chicago-a2-v4/following-the-signs": [{ line: 3, word: "to", nth: 1, suffix: 2, meaning: "(đứng trước động từ)", pos: "part" }, { line: 4, word: "that", suffix: 2, meaning: "mà (nói về cái biển)", pos: "pron" }],
+		"arriving-in-chicago-v6/getting-a-taxi": [{ line: 2, word: "take", suffix: 2, meaning: "chở", pos: "v" }],
+	"arriving-in-chicago-a2-v4/getting-a-taxi": [{ line: 4, word: "take", suffix: 2, meaning: "mất (thời gian)", pos: "v" }],
+	"arriving-in-chicago-a2-v4/a-missing-bag": [{ line: 2, word: "to", nth: 1, suffix: 2, meaning: "(đứng trước động từ)", pos: "part" }],
+};
+export const roles = {
+	Ben: "Đang đi du lịch cùng Emma.",
+	Emma: "Đang đi du lịch cùng Ben.",
+	Mark: "Nhân viên nhập cảnh ở sân bay.",
+	Lisa: "Nhân viên quầy hãng hàng không.",
+	Leo: "Tài xế taxi.",
+};

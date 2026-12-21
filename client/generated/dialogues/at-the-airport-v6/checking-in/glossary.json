@@ -1,0 +1,816 @@
+{
+	"schemaVersion": 1,
+	"lessonId": "at-the-airport-v6",
+	"dialogueId": "checking-in",
+	"characters": {
+		"Ben": {
+			"meaning": "Ben",
+			"role": "Đang đi du lịch cùng Emma."
+		},
+		"Nina": {
+			"meaning": "Nina",
+			"role": "Nhân viên làm thủ tục ở quầy sân bay."
+		},
+		"Emma": {
+			"meaning": "Emma",
+			"role": "Đang đi du lịch cùng Ben."
+		}
+	},
+	"entries": {
+		"word-good": {
+			"word": "good",
+			"meaning": "tốt",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-morning": {
+			"word": "morning",
+			"meaning": "buổi sáng",
+			"pos": [
+				"n"
+			]
+		},
+		"word-we're": {
+			"word": "we're",
+			"meaning": "chúng tôi đang, bọn em đang",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-checking": {
+			"word": "checking",
+			"meaning": "đang làm thủ tục",
+			"pos": [
+				"v"
+			]
+		},
+		"word-in": {
+			"word": "in",
+			"meaning": "ở, trong",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-for": {
+			"word": "for",
+			"meaning": "cho",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-chicago": {
+			"word": "chicago",
+			"meaning": "Chicago",
+			"pos": [
+				"n"
+			]
+		},
+		"word-passports": {
+			"word": "passports",
+			"meaning": "hộ chiếu",
+			"pos": [
+				"n"
+			]
+		},
+		"word-please": {
+			"word": "please",
+			"meaning": "làm ơn",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-here": {
+			"word": "here",
+			"meaning": "đây",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-you": {
+			"word": "you",
+			"meaning": "anh, chị, các bạn",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-are": {
+			"word": "are",
+			"meaning": "thì, là",
+			"pos": [
+				"v"
+			]
+		},
+		"word-do": {
+			"word": "do",
+			"meaning": "(trợ từ dùng để hỏi)",
+			"pos": [
+				"aux"
+			]
+		},
+		"word-need": {
+			"word": "need",
+			"meaning": "cần",
+			"pos": [
+				"v"
+			]
+		},
+		"word-our": {
+			"word": "our",
+			"meaning": "của chúng ta, của bọn em",
+			"pos": [
+				"det"
+			]
+		},
+		"word-tickets": {
+			"word": "tickets",
+			"meaning": "vé",
+			"pos": [
+				"n"
+			]
+		},
+		"word-no": {
+			"word": "no",
+			"meaning": "không",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-thank": {
+			"word": "thank",
+			"meaning": "cảm ơn",
+			"pos": [
+				"v"
+			]
+		},
+		"word-have": {
+			"word": "have",
+			"meaning": "có",
+			"pos": [
+				"v"
+			]
+		},
+		"word-any": {
+			"word": "any",
+			"meaning": "nào, bất kỳ",
+			"pos": [
+				"det"
+			]
+		},
+		"word-bags": {
+			"word": "bags",
+			"meaning": "túi, hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-yes": {
+			"word": "yes",
+			"meaning": "vâng, có",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-i": {
+			"word": "i",
+			"meaning": "tôi, em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-one": {
+			"word": "one",
+			"meaning": "một",
+			"pos": [
+				"num"
+			]
+		},
+		"word-big": {
+			"word": "big",
+			"meaning": "lớn",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-bag": {
+			"word": "bag",
+			"meaning": "túi, hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-your": {
+			"word": "your",
+			"meaning": "của anh chị",
+			"pos": [
+				"det"
+			]
+		},
+		"word-is": {
+			"word": "is",
+			"meaning": "thì, là",
+			"pos": [
+				"v"
+			]
+		},
+		"word-forty": {
+			"word": "forty",
+			"meaning": "bốn mươi",
+			"pos": [
+				"num"
+			]
+		},
+		"word-pounds": {
+			"word": "pounds",
+			"meaning": "pound (đơn vị cân nặng)",
+			"pos": [
+				"n"
+			]
+		},
+		"word-that's": {
+			"word": "that's",
+			"meaning": "đó là",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-okay": {
+			"word": "okay",
+			"meaning": "được",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-only": {
+			"word": "only",
+			"meaning": "chỉ",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-this": {
+			"word": "this",
+			"meaning": "này",
+			"pos": [
+				"det"
+			]
+		},
+		"word-small": {
+			"word": "small",
+			"meaning": "nhỏ",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-fine": {
+			"word": "fine",
+			"meaning": "ổn",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-can": {
+			"word": "can",
+			"meaning": "có thể",
+			"pos": [
+				"modal"
+			]
+		},
+		"word-carry": {
+			"word": "carry",
+			"meaning": "mang theo",
+			"pos": [
+				"v"
+			]
+		},
+		"word-it": {
+			"word": "it",
+			"meaning": "nó",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-with": {
+			"word": "with",
+			"meaning": "với, theo",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-boarding": {
+			"word": "boarding",
+			"meaning": "việc lên máy bay",
+			"pos": [
+				"n"
+			]
+		},
+		"word-passes": {
+			"word": "passes",
+			"meaning": "thẻ",
+			"pos": [
+				"n"
+			]
+		},
+		"word-gate": {
+			"word": "gate",
+			"meaning": "cổng lên máy bay",
+			"pos": [
+				"n"
+			]
+		},
+		"word-b": {
+			"word": "b",
+			"meaning": "chữ B",
+			"pos": [
+				"n"
+			]
+		},
+		"word-what": {
+			"word": "what",
+			"meaning": "gì, nào",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-time": {
+			"word": "time",
+			"meaning": "thời gian, giờ",
+			"pos": [
+				"n"
+			]
+		},
+		"word-we": {
+			"word": "we",
+			"meaning": "chúng tôi, bọn em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-board": {
+			"word": "board",
+			"meaning": "lên máy bay",
+			"pos": [
+				"v"
+			]
+		},
+		"word-at": {
+			"word": "at",
+			"meaning": "lúc, ở",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-ten": {
+			"word": "ten",
+			"meaning": "mười",
+			"pos": [
+				"num"
+			]
+		},
+		"word-fifteen": {
+			"word": "fifteen",
+			"meaning": "mười lăm",
+			"pos": [
+				"num"
+			]
+		},
+		"word-a": {
+			"word": "a",
+			"meaning": "một",
+			"pos": [
+				"det"
+			]
+		},
+		"word-flight": {
+			"word": "flight",
+			"meaning": "chuyến bay",
+			"pos": [
+				"n"
+			]
+		},
+		"word-very": {
+			"word": "very",
+			"meaning": "rất",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-much": {
+			"word": "much",
+			"meaning": "nhiều",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-goodbye": {
+			"word": "goodbye",
+			"meaning": "tạm biệt",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-have-2": {
+			"word": "have",
+			"meaning": "chúc",
+			"pos": [
+				"v"
+			]
+		},
+		"phrase-good-morning": {
+			"word": "good morning",
+			"meaning": "chào buổi sáng",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-checking-in": {
+			"word": "checking in",
+			"meaning": "đang làm thủ tục",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-here-you-are": {
+			"word": "here you are",
+			"meaning": "của anh chị đây",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-thank-you": {
+			"word": "thank you",
+			"meaning": "cảm ơn",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-boarding-passes": {
+			"word": "boarding passes",
+			"meaning": "thẻ lên máy bay",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-what-time": {
+			"word": "what time",
+			"meaning": "mấy giờ",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-have-a-good-flight": {
+			"word": "have a good flight",
+			"meaning": "chúc bay vui vẻ",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-thank-you-very-much": {
+			"word": "thank you very much",
+			"meaning": "cảm ơn rất nhiều",
+			"pos": [
+				"phrase"
+			]
+		}
+	},
+	"lines": {
+		"1": {
+			"speaker": "Ben",
+			"text": "Good morning. We're checking in for Chicago.",
+			"translation": "Chào buổi sáng. Bọn em đang làm thủ tục cho chuyến bay đi Chicago.",
+			"tokens": [
+				"Good",
+				"morning",
+				"We're",
+				"checking",
+				"in",
+				"for",
+				"Chicago"
+			],
+			"words": [
+				"word-good",
+				"word-morning",
+				"word-we're",
+				"word-checking",
+				"word-in",
+				"word-for",
+				"word-chicago"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "Good morning",
+					"entry": "phrase-good-morning"
+				},
+				{
+					"start": 3,
+					"end": 4,
+					"text": "checking in",
+					"entry": "phrase-checking-in"
+				}
+			]
+		},
+		"2": {
+			"speaker": "Nina",
+			"text": "Good morning. Passports, please.",
+			"translation": "Chào buổi sáng. Cho tôi xem hộ chiếu nhé.",
+			"tokens": [
+				"Good",
+				"morning",
+				"Passports",
+				"please"
+			],
+			"words": [
+				"word-good",
+				"word-morning",
+				"word-passports",
+				"word-please"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "Good morning",
+					"entry": "phrase-good-morning"
+				}
+			]
+		},
+		"3": {
+			"speaker": "Emma",
+			"text": "Here you are. Do you need our tickets?",
+			"translation": "Của chị đây. Chị có cần vé của bọn em không?",
+			"tokens": [
+				"Here",
+				"you",
+				"are",
+				"Do",
+				"you",
+				"need",
+				"our",
+				"tickets"
+			],
+			"words": [
+				"word-here",
+				"word-you",
+				"word-are",
+				"word-do",
+				"word-you",
+				"word-need",
+				"word-our",
+				"word-tickets"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 2,
+					"text": "Here you are",
+					"entry": "phrase-here-you-are"
+				}
+			]
+		},
+		"4": {
+			"speaker": "Nina",
+			"text": "No, thank you. Do you have any bags?",
+			"translation": "Không cần, cảm ơn. Hai bạn có hành lý nào không?",
+			"tokens": [
+				"No",
+				"thank",
+				"you",
+				"Do",
+				"you",
+				"have",
+				"any",
+				"bags"
+			],
+			"words": [
+				"word-no",
+				"word-thank",
+				"word-you",
+				"word-do",
+				"word-you",
+				"word-have",
+				"word-any",
+				"word-bags"
+			],
+			"phrases": [
+				{
+					"start": 1,
+					"end": 2,
+					"text": "thank you",
+					"entry": "phrase-thank-you"
+				}
+			]
+		},
+		"5": {
+			"speaker": "Ben",
+			"text": "Yes, I have one big bag.",
+			"translation": "Có, em có một túi lớn.",
+			"tokens": [
+				"Yes",
+				"I",
+				"have",
+				"one",
+				"big",
+				"bag"
+			],
+			"words": [
+				"word-yes",
+				"word-i",
+				"word-have",
+				"word-one",
+				"word-big",
+				"word-bag"
+			],
+			"phrases": []
+		},
+		"6": {
+			"speaker": "Nina",
+			"text": "Your bag is forty pounds. That's okay.",
+			"translation": "Túi của anh nặng bốn mươi pound. Như vậy là được.",
+			"tokens": [
+				"Your",
+				"bag",
+				"is",
+				"forty",
+				"pounds",
+				"That's",
+				"okay"
+			],
+			"words": [
+				"word-your",
+				"word-bag",
+				"word-is",
+				"word-forty",
+				"word-pounds",
+				"word-that's",
+				"word-okay"
+			],
+			"phrases": []
+		},
+		"7": {
+			"speaker": "Emma",
+			"text": "I have only this small bag.",
+			"translation": "Em chỉ có chiếc túi nhỏ này.",
+			"tokens": [
+				"I",
+				"have",
+				"only",
+				"this",
+				"small",
+				"bag"
+			],
+			"words": [
+				"word-i",
+				"word-have",
+				"word-only",
+				"word-this",
+				"word-small",
+				"word-bag"
+			],
+			"phrases": []
+		},
+		"8": {
+			"speaker": "Nina",
+			"text": "That's fine. You can carry it with you.",
+			"translation": "Vậy là ổn. Chị có thể mang nó theo người.",
+			"tokens": [
+				"That's",
+				"fine",
+				"You",
+				"can",
+				"carry",
+				"it",
+				"with",
+				"you"
+			],
+			"words": [
+				"word-that's",
+				"word-fine",
+				"word-you",
+				"word-can",
+				"word-carry",
+				"word-it",
+				"word-with",
+				"word-you"
+			],
+			"phrases": []
+		},
+		"9": {
+			"speaker": "Nina",
+			"text": "Here are your boarding passes. Gate B12.",
+			"translation": "Đây là thẻ lên máy bay của hai bạn. Cổng B12.",
+			"tokens": [
+				"Here",
+				"are",
+				"your",
+				"boarding",
+				"passes",
+				"Gate",
+				"B"
+			],
+			"words": [
+				"word-here",
+				"word-are",
+				"word-your",
+				"word-boarding",
+				"word-passes",
+				"word-gate",
+				"word-b"
+			],
+			"phrases": [
+				{
+					"start": 3,
+					"end": 4,
+					"text": "boarding passes",
+					"entry": "phrase-boarding-passes"
+				}
+			]
+		},
+		"10": {
+			"speaker": "Ben",
+			"text": "What time do we board?",
+			"translation": "Mấy giờ bọn em lên máy bay ạ?",
+			"tokens": [
+				"What",
+				"time",
+				"do",
+				"we",
+				"board"
+			],
+			"words": [
+				"word-what",
+				"word-time",
+				"word-do",
+				"word-we",
+				"word-board"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 1,
+					"text": "What time",
+					"entry": "phrase-what-time"
+				}
+			]
+		},
+		"11": {
+			"speaker": "Nina",
+			"text": "At ten fifteen. Have a good flight!",
+			"translation": "Lúc mười giờ mười lăm. Chúc hai bạn bay vui vẻ!",
+			"tokens": [
+				"At",
+				"ten",
+				"fifteen",
+				"Have",
+				"a",
+				"good",
+				"flight"
+			],
+			"words": [
+				"word-at",
+				"word-ten",
+				"word-fifteen",
+				"word-have-2",
+				"word-a",
+				"word-good",
+				"word-flight"
+			],
+			"phrases": [
+				{
+					"start": 3,
+					"end": 6,
+					"text": "Have a good flight",
+					"entry": "phrase-have-a-good-flight"
+				}
+			]
+		},
+		"12": {
+			"speaker": "Emma",
+			"text": "Thank you very much. Goodbye!",
+			"translation": "Cảm ơn chị nhiều. Tạm biệt!",
+			"tokens": [
+				"Thank",
+				"you",
+				"very",
+				"much",
+				"Goodbye"
+			],
+			"words": [
+				"word-thank",
+				"word-you",
+				"word-very",
+				"word-much",
+				"word-goodbye"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 3,
+					"text": "Thank you very much",
+					"entry": "phrase-thank-you-very-much"
+				}
+			]
+		}
+	}
+}

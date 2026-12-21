@@ -1,0 +1,1156 @@
+{
+	"metadata": {
+		"courseId": "at-the-airport-v6",
+		"dialogueId": "finding-your-seat",
+		"title": "Lên máy bay và tìm chỗ ngồi",
+		"level": "a1",
+		"situation": "Ben và Emma lên máy bay. Tiếp viên Kate chỉ hàng ghế và giúp Ben cất túi lên ngăn hành lý.",
+		"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+		"thumbnail": "/dialogue/at-the-airport-v6/thumbnails/finding-your-seat.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Ở sân bay",
+				"en": "At the Airport"
+			},
+			"courseDescription": {
+				"vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+				"en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+			},
+			"title": {
+				"vi": "Lên máy bay và tìm chỗ ngồi",
+				"en": "Finding Your Seat"
+			},
+			"description": {
+				"vi": "Ben và Emma lên máy bay. Tiếp viên Kate chỉ hàng ghế và giúp Ben cất túi lên ngăn hành lý.",
+				"en": "Ben and Emma get on the plane. The flight attendant Kate shows them their row and helps Ben with his bag."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Kate",
+			"text": "Welcome on board. Boarding pass, please.",
+			"translation": "Chào mừng quý khách lên máy bay. Cho tôi xem thẻ lên máy bay.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Emma",
+			"text": "Here you are. Where are our seats?",
+			"translation": "Của chị đây. Ghế của bọn em ở đâu ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/emma-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Kate",
+			"text": "Row 14 is on your left.",
+			"translation": "Hàng 14 ở bên trái của anh chị.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Look, Emma. Here is row 14.",
+			"translation": "Nhìn này, Emma. Hàng 14 đây rồi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-01.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Emma",
+			"text": "Great! Can I take the window seat?",
+			"translation": "Tuyệt! Mình ngồi ghế cạnh cửa sổ được không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "Sure. I like the aisle seat.",
+			"translation": "Được thôi. Mình thích ghế cạnh lối đi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Ben",
+			"text": "Excuse me. Where can I put my bag?",
+			"translation": "Xin lỗi chị. Em để túi ở đâu được ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Kate",
+			"text": "Put it in the overhead bin, please.",
+			"translation": "Anh để túi vào ngăn hành lý phía trên nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Ben",
+			"text": "It's too high for me. Can you help?",
+			"translation": "Cao quá với em. Chị giúp em được không?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-04.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Kate",
+			"text": "Of course. I can do it.",
+			"translation": "Được chứ. Để tôi làm cho.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Kate",
+			"text": "Please sit down. We're leaving soon.",
+			"translation": "Mời anh chị ngồi xuống. Máy bay sắp cất cánh.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-05.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thank you, Kate. See you later!",
+			"translation": "Cảm ơn chị Kate. Hẹn gặp lại chị sau nhé!",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/emma-03.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "seat",
+			"pronunciation": "/siːt/",
+			"meaning": "ghế ngồi",
+			"example": "Great! Can I take the window seat?",
+			"exampleVietnamese": "Tuyệt! Mình ngồi ghế cạnh cửa sổ được không?"
+		},
+		{
+			"word": "row",
+			"pronunciation": "/roʊ/",
+			"meaning": "hàng ghế",
+			"example": "Look, Emma. Here is row 14.",
+			"exampleVietnamese": "Nhìn này, Emma. Hàng 14 đây rồi."
+		},
+		{
+			"word": "window seat",
+			"pronunciation": "/ˈwɪndoʊ siːt/",
+			"meaning": "ghế cạnh cửa sổ",
+			"example": "Can I take the window seat?",
+			"exampleVietnamese": "Mình ngồi ghế cạnh cửa sổ được không?"
+		},
+		{
+			"word": "aisle",
+			"pronunciation": "/aɪl/",
+			"meaning": "lối đi giữa các hàng ghế",
+			"example": "Sure. I like the aisle seat.",
+			"exampleVietnamese": "Được thôi. Mình thích ghế cạnh lối đi."
+		},
+		{
+			"word": "overhead bin",
+			"pronunciation": "/ˌoʊvərˈhed bɪn/",
+			"meaning": "ngăn hành lý phía trên",
+			"example": "Put it in the overhead bin, please.",
+			"exampleVietnamese": "Anh để túi vào ngăn hành lý phía trên nhé."
+		},
+		{
+			"word": "too high",
+			"pronunciation": "/tuː haɪ/",
+			"meaning": "cao quá",
+			"example": "It's too high for me.",
+			"exampleVietnamese": "Cao quá với em."
+		},
+		{
+			"word": "sit down",
+			"pronunciation": "/sɪt daʊn/",
+			"meaning": "ngồi xuống",
+			"example": "Please sit down.",
+			"exampleVietnamese": "Mời anh chị ngồi xuống."
+		},
+		{
+			"word": "soon",
+			"pronunciation": "/suːn/",
+			"meaning": "sắp, chẳng bao lâu nữa",
+			"example": "We're leaving soon.",
+			"exampleVietnamese": "Máy bay sắp cất cánh."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“seats” = ghế ngồi. `our seats` là số nhiều vì có hai người."
+					],
+					"en": [
+						"“seats” are the chairs on a plane. `our seats` is plural because there are two people."
+					]
+				}
+			},
+			"parts": [
+				"Here you are. Where are our ",
+				"?"
+			],
+			"answers": [
+				"seats"
+			],
+			"blankFeedback": [
+				"“seats” = ghế ngồi. `our seats` là số nhiều vì có hai người."
+			],
+			"speaker": "Emma",
+			"transcript": "Here you are. Where are our seats?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“left” = bên trái. `on your left` là ở phía bên trái của anh chị."
+					],
+					"en": [
+						"“left” is the opposite of right. `on your left` means on your left side."
+					]
+				}
+			},
+			"parts": [
+				"Row 14 is on your ",
+				"."
+			],
+			"answers": [
+				"left"
+			],
+			"blankFeedback": [
+				"“left” = bên trái. `on your left` là ở phía bên trái của anh chị."
+			],
+			"speaker": "Kate",
+			"transcript": "Row 14 is on your left.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-02.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 4,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Look, Emma.` là câu gọi ở đầu. Câu sau theo thứ tự `Here is` + `row 14`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Look, Emma.` là câu gọi ở đầu. Câu sau theo thứ tự `Here is` + `row 14`.",
+					"en": "`Look, Emma.` is the call at the start. The next sentence goes `Here is` + `row 14`."
+				}
+			},
+			"words": [
+				"Emma.",
+				"14.",
+				"row",
+				"Look,",
+				"is",
+				"Here"
+			],
+			"answer": "Look, Emma. Here is row 14.",
+			"speaker": "Ben",
+			"transcript": "Look, Emma. Here is row 14.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“window” = cửa sổ. `the window seat` là ghế cạnh cửa sổ."
+					],
+					"en": [
+						"“window” is the glass opening. `the window seat` is the seat next to it."
+					]
+				}
+			},
+			"parts": [
+				"Great! Can I take the ",
+				" seat?"
+			],
+			"answers": [
+				"window"
+			],
+			"blankFeedback": [
+				"“window” = cửa sổ. `the window seat` là ghế cạnh cửa sổ."
+			],
+			"speaker": "Emma",
+			"transcript": "Great! Can I take the window seat?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 6,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Sure.` là câu đáp ở đầu. Câu sau theo thứ tự `I like` + `the aisle seat`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Sure.` là câu đáp ở đầu. Câu sau theo thứ tự `I like` + `the aisle seat`.",
+					"en": "`Sure.` is the reply first. The next sentence goes `I like` + `the aisle seat`."
+				}
+			},
+			"words": [
+				"I",
+				"like",
+				"seat.",
+				"aisle",
+				"Sure.",
+				"the"
+			],
+			"answer": "Sure. I like the aisle seat.",
+			"speaker": "Ben",
+			"transcript": "Sure. I like the aisle seat.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "Sure",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi `Can I take the window seat?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Sure. I like the aisle seat.",
+				"Row 14 is on your left.",
+				"Put it in the overhead bin.",
+				"We're leaving soon."
+			],
+			"answer": "Sure. I like the aisle seat.",
+			"optionFeedback": [
+				"Đúng. Ben đồng ý và nói mình thích ghế cạnh lối đi.",
+				"Đây là câu chỉ hàng ghế của Kate, không trả lời lời xin phép.",
+				"Đây là câu nói về cái túi, không liên quan đến ghế cửa sổ.",
+				"Đây là thông báo của Kate về chuyến bay, không phải lời đáp."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi `Can I take the window seat?` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma asks `Can I take the window seat?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Sure. I like the aisle seat.",
+						"en": "Sure. I like the aisle seat."
+					},
+					{
+						"vi": "Row 14 is on your left.",
+						"en": "Row 14 is on your left."
+					},
+					{
+						"vi": "Put it in the overhead bin.",
+						"en": "Put it in the overhead bin."
+					},
+					{
+						"vi": "We're leaving soon.",
+						"en": "We're leaving soon."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben đồng ý và nói mình thích ghế cạnh lối đi.",
+						"en": "Correct. Ben agrees and says he likes the aisle seat."
+					},
+					{
+						"vi": "Đây là câu chỉ hàng ghế của Kate, không trả lời lời xin phép.",
+						"en": "This is Kate's line about the row, not a reply to the request."
+					},
+					{
+						"vi": "Đây là câu nói về cái túi, không liên quan đến ghế cửa sổ.",
+						"en": "This is about the bag, not the window seat."
+					},
+					{
+						"vi": "Đây là thông báo của Kate về chuyến bay, không phải lời đáp.",
+						"en": "This is Kate's news about the flight, not a reply."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Sure. I like the aisle seat.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“put” = để, đặt. `Where can I put ...?` hỏi nơi để đồ.",
+						"“bag” = túi. `my bag` là túi của Ben."
+					],
+					"en": [
+						"“put” means place. `Where can I put ...?` asks for a place to leave something.",
+						"“bag” is what Ben carries. `my bag` is Ben's bag."
+					]
+				}
+			},
+			"parts": [
+				"Excuse me. Where can I ",
+				" my ",
+				"?"
+			],
+			"answers": [
+				"put",
+				"bag"
+			],
+			"blankFeedback": [
+				"“put” = để, đặt. `Where can I put ...?` hỏi nơi để đồ.",
+				"“bag” = túi. `my bag` là túi của Ben."
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me. Where can I put my bag?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `Where ___ I put my bag?`",
+			"options": [
+				"`is`",
+				"`are`",
+				"`can`",
+				"`does`"
+			],
+			"answer": "`can`",
+			"optionFeedback": [
+				"`is` không đi với `I` và động từ `put`.",
+				"`are` không đi với `I`. Ta nói `I am`.",
+				"Đúng. `Where can I + động từ` hỏi mình có thể làm gì ở đâu.",
+				"`does` đi với he, she, it, không đi với `I`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `Where ___ I put my bag?`",
+					"en": "Choose the correct word: `Where ___ I put my bag?`"
+				},
+				"options": [
+					{
+						"vi": "`is`",
+						"en": "`is`"
+					},
+					{
+						"vi": "`are`",
+						"en": "`are`"
+					},
+					{
+						"vi": "`can`",
+						"en": "`can`"
+					},
+					{
+						"vi": "`does`",
+						"en": "`does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`is` không đi với `I` và động từ `put`.",
+						"en": "`is` does not go with `I` and the verb `put`."
+					},
+					{
+						"vi": "`are` không đi với `I`. Ta nói `I am`.",
+						"en": "`are` does not go with `I`. We say `I am`."
+					},
+					{
+						"vi": "Đúng. `Where can I + động từ` hỏi mình có thể làm gì ở đâu.",
+						"en": "Correct. `Where can I + verb` asks where you are able to do something."
+					},
+					{
+						"vi": "`does` đi với he, she, it, không đi với `I`.",
+						"en": "`does` goes with he, she, it, not `I`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Excuse me. Where can I put my bag?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“overhead” = phía trên đầu. `overhead bin` là ngăn để hành lý phía trên ghế."
+					],
+					"en": [
+						"“overhead” means above your head. `overhead bin` is the storage box above the seats."
+					]
+				}
+			},
+			"parts": [
+				"Put it in the ",
+				" bin, please."
+			],
+			"answers": [
+				"overhead"
+			],
+			"blankFeedback": [
+				"“overhead” = phía trên đầu. `overhead bin` là ngăn để hành lý phía trên ghế."
+			],
+			"speaker": "Kate",
+			"transcript": "Put it in the overhead bin, please.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“high” = cao. `too high` là cao quá, Ben với không tới.",
+						"“help” = giúp. `Can you help?` là cách nhờ giúp đỡ lịch sự."
+					],
+					"en": [
+						"“high” means far up. `too high` means Ben cannot reach it.",
+						"“help” means assist. `Can you help?` is a polite way to ask for help."
+					]
+				}
+			},
+			"parts": [
+				"It's too ",
+				" for me. Can you ",
+				"?"
+			],
+			"answers": [
+				"high",
+				"help"
+			],
+			"blankFeedback": [
+				"“high” = cao. `too high` là cao quá, Ben với không tới.",
+				"“help” = giúp. `Can you help?` là cách nhờ giúp đỡ lịch sự."
+			],
+			"speaker": "Ben",
+			"transcript": "It's too high for me. Can you help?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `It's too high for me.` để làm gì?",
+			"options": [
+				"Để khoe mình cao",
+				"Để chê ngăn hành lý xấu",
+				"Để đổi ghế",
+				"Để nhờ Kate giúp cất túi"
+			],
+			"answer": "Để nhờ Kate giúp cất túi",
+			"optionFeedback": [
+				"Ben không nói về chiều cao của mình. Anh không với tới ngăn.",
+				"Ben không chê ngăn hành lý. Ngăn ở quá cao.",
+				"Ben không nói gì về đổi ghế.",
+				"Đúng. Sau đó Ben hỏi `Can you help?`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `It's too high for me.` để làm gì?",
+					"en": "Why does Ben say `It's too high for me.`"
+				},
+				"options": [
+					{
+						"vi": "Để khoe mình cao",
+						"en": "To say he is tall"
+					},
+					{
+						"vi": "Để chê ngăn hành lý xấu",
+						"en": "To say the bin looks bad"
+					},
+					{
+						"vi": "Để đổi ghế",
+						"en": "To change seats"
+					},
+					{
+						"vi": "Để nhờ Kate giúp cất túi",
+						"en": "To ask Kate to help with the bag"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói về chiều cao của mình. Anh không với tới ngăn.",
+						"en": "Ben is not talking about being tall. He cannot reach the bin."
+					},
+					{
+						"vi": "Ben không chê ngăn hành lý. Ngăn ở quá cao.",
+						"en": "Ben does not dislike the bin. It is too high."
+					},
+					{
+						"vi": "Ben không nói gì về đổi ghế.",
+						"en": "Ben says nothing about changing seats."
+					},
+					{
+						"vi": "Đúng. Sau đó Ben hỏi `Can you help?`",
+						"en": "Correct. Then Ben asks `Can you help?`"
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "It's too high for me. Can you help?",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/ben-04.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 10,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`Of course.` là câu đáp ở đầu. Câu sau theo thứ tự `I can` + `do it`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`Of course.` là câu đáp ở đầu. Câu sau theo thứ tự `I can` + `do it`.",
+					"en": "`Of course.` is the reply first. The next sentence goes `I can` + `do it`."
+				}
+			},
+			"words": [
+				"I",
+				"can",
+				"course.",
+				"do",
+				"it.",
+				"Of"
+			],
+			"answer": "Of course. I can do it.",
+			"speaker": "Kate",
+			"transcript": "Of course. I can do it.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Kate sẽ làm gì cho Ben?",
+			"options": [
+				"Đổi ghế cho anh",
+				"Cất túi giúp anh",
+				"Mang nước cho anh",
+				"Dẫn anh ra cổng"
+			],
+			"answer": "Cất túi giúp anh",
+			"optionFeedback": [
+				"Kate không nhắc đến chuyện đổi ghế.",
+				"Đúng. Ben nhờ giúp và Kate nói `I can do it`.",
+				"Không ai nhắc đến nước ở đoạn này.",
+				"Họ đã ở trên máy bay rồi, không còn ở cổng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Kate sẽ làm gì cho Ben?",
+					"en": "What will Kate do for Ben?"
+				},
+				"options": [
+					{
+						"vi": "Đổi ghế cho anh",
+						"en": "Change his seat"
+					},
+					{
+						"vi": "Cất túi giúp anh",
+						"en": "Put the bag away for him"
+					},
+					{
+						"vi": "Mang nước cho anh",
+						"en": "Bring him water"
+					},
+					{
+						"vi": "Dẫn anh ra cổng",
+						"en": "Take him to the gate"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Kate không nhắc đến chuyện đổi ghế.",
+						"en": "Kate does not mention changing seats."
+					},
+					{
+						"vi": "Đúng. Ben nhờ giúp và Kate nói `I can do it`.",
+						"en": "Correct. Ben asks for help and Kate says `I can do it`."
+					},
+					{
+						"vi": "Không ai nhắc đến nước ở đoạn này.",
+						"en": "Nobody mentions water here."
+					},
+					{
+						"vi": "Họ đã ở trên máy bay rồi, không còn ở cổng.",
+						"en": "They are already on the plane, not at the gate."
+					}
+				]
+			},
+			"speaker": "Kate",
+			"transcript": "Of course. I can do it.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“sit” = ngồi. `sit down` là ngồi xuống chỗ của mình.",
+						"“soon” = sắp. `leaving soon` là sắp cất cánh."
+					],
+					"en": [
+						"“sit” means take a seat. `sit down` means take your seat.",
+						"“soon” means in a short time. `leaving soon` means the plane goes in a moment."
+					]
+				}
+			},
+			"parts": [
+				"Please ",
+				" down. We're leaving ",
+				"."
+			],
+			"answers": [
+				"sit",
+				"soon"
+			],
+			"blankFeedback": [
+				"“sit” = ngồi. `sit down` là ngồi xuống chỗ của mình.",
+				"“soon” = sắp. `leaving soon` là sắp cất cánh."
+			],
+			"speaker": "Kate",
+			"transcript": "Please sit down. We're leaving soon.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-05.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Kate nói máy bay sắp làm gì?",
+			"options": [
+				"Cất cánh",
+				"Đổi cổng",
+				"Hạ cánh",
+				"Đóng cửa phòng chờ"
+			],
+			"answer": "Cất cánh",
+			"optionFeedback": [
+				"Đúng. `We're leaving soon` nghĩa là sắp cất cánh.",
+				"Cổng đổi đã xảy ra ở bài trước, không phải bây giờ.",
+				"Máy bay chưa bay nên chưa hạ cánh.",
+				"Kate không nói gì về phòng chờ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Kate nói máy bay sắp làm gì?",
+					"en": "What does Kate say the plane will do soon?"
+				},
+				"options": [
+					{
+						"vi": "Cất cánh",
+						"en": "Leave"
+					},
+					{
+						"vi": "Đổi cổng",
+						"en": "Change gates"
+					},
+					{
+						"vi": "Hạ cánh",
+						"en": "Land"
+					},
+					{
+						"vi": "Đóng cửa phòng chờ",
+						"en": "Close the waiting room"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. `We're leaving soon` nghĩa là sắp cất cánh.",
+						"en": "Correct. `We're leaving soon` means the plane is about to go."
+					},
+					{
+						"vi": "Cổng đổi đã xảy ra ở bài trước, không phải bây giờ.",
+						"en": "The gate change happened earlier, not now."
+					},
+					{
+						"vi": "Máy bay chưa bay nên chưa hạ cánh.",
+						"en": "The plane has not flown yet, so it cannot land."
+					},
+					{
+						"vi": "Kate không nói gì về phòng chờ.",
+						"en": "Kate says nothing about a waiting room."
+					}
+				]
+			},
+			"speaker": "Kate",
+			"transcript": "Please sit down. We're leaving soon.",
+			"scene": "/dialogue/at-the-airport-v6/finding-your-seat/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-your-seat/audio/kate-05.mp3"
+		},
+		{
+			"id": 16,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Kate",
+					"parts": [
+						"Welcome on ",
+						{
+							"id": "1",
+							"blank": "board"
+						},
+						". Boarding pass, please."
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Emma",
+					"parts": [
+						"Here you are. Where are our seats?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Kate",
+					"parts": [
+						"Row 14 is on your left."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Look, Emma. Here is ",
+						{
+							"id": "2",
+							"blank": "row"
+						},
+						" 14."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Emma",
+					"parts": [
+						"Great! Can I take the ",
+						{
+							"id": "3",
+							"blank": "window"
+						},
+						" seat?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"Sure. I like the ",
+						{
+							"id": "4",
+							"blank": "aisle"
+						},
+						" seat."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me. Where can I put my bag?"
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Kate",
+					"parts": [
+						"Put it in the overhead ",
+						{
+							"id": "5",
+							"blank": "bin"
+						},
+						", please."
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Ben",
+					"parts": [
+						"It's too high for me. Can you help?"
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Kate",
+					"parts": [
+						"Of ",
+						{
+							"id": "6",
+							"blank": "course"
+						},
+						". I can do it."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Kate",
+					"parts": [
+						"Please sit down. We're leaving soon."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you, Kate. See you later!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi nơi chốn với Where can I",
+			"explanation": "Dùng `Where can I + động từ` để hỏi mình có thể làm việc đó ở đâu, ví dụ __Where can I put my bag?__ Động từ sau `can I` giữ nguyên.",
+			"example": "Excuse me. Where can I put my bag?",
+			"category": "grammar",
+			"extraExample": "Where can I sit?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi nơi chốn với Where can I",
+					"en": "Asking where with Where can I"
+				},
+				"explanation": {
+					"vi": "Dùng `Where can I + động từ` để hỏi mình có thể làm việc đó ở đâu, ví dụ __Where can I put my bag?__ Động từ sau `can I` giữ nguyên.",
+					"en": "Use `Where can I + verb` to ask where you can do something, as in __Where can I put my bag?__ The verb after `can I` stays in base form."
+				},
+				"extraExample": {
+					"vi": "Em ngồi ở đâu được ạ?",
+					"en": "Where can I sit?"
+				}
+			}
+		},
+		{
+			"title": "Nhờ giúp với Can you",
+			"explanation": "Dùng `Can you + động từ` để nhờ ai làm giúp mình. Thêm `please` nếu muốn lịch sự hơn: __Can you help, please?__",
+			"example": "It's too high for me. Can you help?",
+			"category": "grammar",
+			"extraExample": "Can you open the door?",
+			"localized": {
+				"title": {
+					"vi": "Nhờ giúp với Can you",
+					"en": "Asking for help with Can you"
+				},
+				"explanation": {
+					"vi": "Dùng `Can you + động từ` để nhờ ai làm giúp mình. Thêm `please` nếu muốn lịch sự hơn: __Can you help, please?__",
+					"en": "Use `Can you + verb` to ask someone to do something. Add `please` to be more polite: __Can you help, please?__"
+				},
+				"extraExample": {
+					"vi": "Chị mở cửa giúp em được không?",
+					"en": "Can you open the door?"
+				}
+			}
+		},
+		{
+			"title": "Nói bên nào với on your left",
+			"explanation": "Dùng `on your left` hoặc `on your right` để nói bên nào. Ví dụ __Row 14 is on your left__ là hàng 14 ở bên trái của anh chị.",
+			"example": "Row 14 is on your left.",
+			"category": "grammar",
+			"extraExample": "The exit is on your right.",
+			"localized": {
+				"title": {
+					"vi": "Nói bên nào với on your left",
+					"en": "Saying which side with on your left"
+				},
+				"explanation": {
+					"vi": "Dùng `on your left` hoặc `on your right` để nói bên nào. Ví dụ __Row 14 is on your left__ là hàng 14 ở bên trái của anh chị.",
+					"en": "Use `on your left` or `on your right` to say which side. For example, __Row 14 is on your left.__"
+				},
+				"extraExample": {
+					"vi": "Lối ra ở bên phải của anh chị.",
+					"en": "The exit is on your right."
+				}
+			}
+		}
+	]
+}

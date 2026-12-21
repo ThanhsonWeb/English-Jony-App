@@ -1,0 +1,238 @@
+StudyJony contextual glossary authoring — dialogue: arriving-in-chicago-v6/getting-a-taxi
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=arriving-in-chicago-v6, dialogueId=getting-a-taxi, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- arriving-in-chicago-v6 getting-a-taxi
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "arriving-in-chicago-v6",
+    "dialogueId": "getting-a-taxi",
+    "title": "Đi taxi về khách sạn",
+    "level": "a1",
+    "situation": "Ben và Emma ra bãi taxi. Tài xế Leo chở họ vào trung tâm Chicago, nói giá tiền và cho họ xuống trước khách sạn.",
+    "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+    "thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/getting-a-taxi.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Đến Chicago",
+        "en": "Arriving in Chicago"
+      },
+      "courseDescription": {
+        "vi": "Học cách qua cửa nhập cảnh, lấy hành lý, báo mất hành lý và đi taxi về khách sạn bằng những câu tiếng Anh thật dùng được.",
+        "en": "Learn real English for passport control, collecting your bags, reporting a missing bag and taking a taxi to your hotel."
+      },
+      "title": {
+        "vi": "Đi taxi về khách sạn",
+        "en": "Getting a Taxi"
+      },
+      "description": {
+        "vi": "Ben và Emma ra bãi taxi. Tài xế Leo chở họ vào trung tâm Chicago, nói giá tiền và cho họ xuống trước khách sạn.",
+        "en": "Ben and Emma go to the taxi stand. Driver Leo takes them downtown, tells them the price and drops them at the hotel."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "Look, there's the taxi stand.",
+      "translation": "Nhìn kìa, bãi taxi ở đằng kia.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Hello. Can you take us downtown?",
+      "translation": "Chào anh. Anh chở bọn em vào trung tâm được không?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Leo",
+      "text": "Sure. Put your bag in the trunk.",
+      "translation": "Được. Bỏ túi của bạn vào cốp xe nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/leo-01.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Emma",
+      "text": "It's small. I'll keep it with me.",
+      "translation": "Nó nhỏ. Em sẽ giữ nó bên mình.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/emma-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Leo",
+      "text": "Okay. Where can I drop you off?",
+      "translation": "Được rồi. Tôi cho hai bạn xuống ở đâu?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/leo-02.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "At the Lake Hotel, on Main Street.",
+      "translation": "Ở khách sạn Lake, trên đường Main.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/ben-02.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Leo",
+      "text": "No problem. It's a short ride.",
+      "translation": "Không vấn đề gì. Chuyến đi ngắn thôi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/leo-03.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "How much is it, please?",
+      "translation": "Cho em hỏi giá bao nhiêu ạ?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/emma-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Leo",
+      "text": "About twenty dollars. There's some traffic.",
+      "translation": "Khoảng hai mươi đô. Đang có chút kẹt xe.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/leo-04.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "That's okay. We're not in a hurry.",
+      "translation": "Không sao. Bọn em không vội.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/ben-03.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Leo",
+      "text": "Here we are. Twenty dollars, please.",
+      "translation": "Đến nơi rồi. Hai mươi đô nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/leo-05.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ben",
+      "text": "Here you are. Keep the change!",
+      "translation": "Của anh đây. Anh giữ tiền thừa nhé!",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/audio/ben-04.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "taxi stand",
+      "pronunciation": "/ˈtæksi stænd/",
+      "meaning": "bãi taxi",
+      "example": "Look, there's the taxi stand.",
+      "exampleVietnamese": "Nhìn kìa, bãi taxi ở đằng kia."
+    },
+    {
+      "word": "downtown",
+      "pronunciation": "/ˌdaʊnˈtaʊn/",
+      "meaning": "trung tâm thành phố",
+      "example": "Can you take us downtown?",
+      "exampleVietnamese": "Anh chở bọn em vào trung tâm được không?"
+    },
+    {
+      "word": "trunk",
+      "pronunciation": "/trʌŋk/",
+      "meaning": "cốp xe",
+      "example": "Put your bag in the trunk.",
+      "exampleVietnamese": "Bỏ túi của bạn vào cốp xe nhé."
+    },
+    {
+      "word": "drop",
+      "pronunciation": "/drɑːp/",
+      "meaning": "cho (ai) xuống xe",
+      "example": "Where can I drop you off?",
+      "exampleVietnamese": "Tôi cho hai bạn xuống ở đâu?"
+    },
+    {
+      "word": "ride",
+      "pronunciation": "/raɪd/",
+      "meaning": "chuyến đi bằng xe",
+      "example": "It's a short ride.",
+      "exampleVietnamese": "Chuyến đi ngắn thôi."
+    },
+    {
+      "word": "How much",
+      "pronunciation": "/haʊ ˈmʌtʃ/",
+      "meaning": "bao nhiêu (tiền)",
+      "example": "How much is it, please?",
+      "exampleVietnamese": "Cho em hỏi giá bao nhiêu ạ?"
+    },
+    {
+      "word": "traffic",
+      "pronunciation": "/ˈtræfɪk/",
+      "meaning": "giao thông, kẹt xe",
+      "example": "There's some traffic.",
+      "exampleVietnamese": "Đang có chút kẹt xe."
+    },
+    {
+      "word": "change",
+      "pronunciation": "/tʃeɪndʒ/",
+      "meaning": "tiền thừa",
+      "example": "Keep the change!",
+      "exampleVietnamese": "Anh giữ tiền thừa nhé!"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+StudyJony contextual glossary authoring — dialogue: arriving-in-chicago-v6/baggage-claim
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=arriving-in-chicago-v6, dialogueId=baggage-claim, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- arriving-in-chicago-v6 baggage-claim
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "arriving-in-chicago-v6",
+    "dialogueId": "baggage-claim",
+    "title": "Chờ lấy hành lý",
+    "level": "a1",
+    "situation": "Ben và Emma chờ lấy hành lý ở băng chuyền số sáu. Ben xem thẻ hành lý nhưng vali của anh ấy mãi chưa ra.",
+    "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+    "thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/baggage-claim.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Đến Chicago",
+        "en": "Arriving in Chicago"
+      },
+      "courseDescription": {
+        "vi": "Học cách qua cửa nhập cảnh, lấy hành lý, báo mất hành lý và đi taxi về khách sạn bằng những câu tiếng Anh thật dùng được.",
+        "en": "Learn real English for passport control, collecting your bags, reporting a missing bag and taking a taxi to your hotel."
+      },
+      "title": {
+        "vi": "Chờ lấy hành lý",
+        "en": "Baggage Claim"
+      },
+      "description": {
+        "vi": "Ben và Emma chờ lấy hành lý ở băng chuyền số sáu. Ben xem thẻ hành lý nhưng vali của anh ấy mãi chưa ra.",
+        "en": "Ben and Emma wait at belt six. Ben checks bag tags, but his suitcase does not come out."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "Look, this is baggage claim.",
+      "translation": "Nhìn kìa, đây là nơi nhận hành lý.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Our flight is on belt six.",
+      "translation": "Chuyến bay của mình ở băng chuyền số sáu.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "Good. Let's wait for your suitcase.",
+      "translation": "Tốt. Mình chờ vali của cậu nhé.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "Look, a black suitcase! Is it mine?",
+      "translation": "Nhìn kìa, một vali đen! Có phải của mình không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Emma",
+      "text": "Check the bag tag. Is it yours?",
+      "translation": "Xem thẻ hành lý đi. Có phải của cậu không?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-03.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "No. Mine has a red bag tag.",
+      "translation": "Không. Vali của mình có thẻ hành lý màu đỏ.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Emma",
+      "text": "Okay. Do you want a cart?",
+      "translation": "Được rồi. Cậu có muốn lấy xe đẩy không?",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-04.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Ben",
+      "text": "Yes, please. My suitcase is heavy.",
+      "translation": "Có, làm ơn. Vali của mình nặng.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-04.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Emma",
+      "text": "Other people pick up their bags.",
+      "translation": "Những người khác đang lấy hành lý của họ.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-05.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "I don't see my suitcase yet.",
+      "translation": "Mình chưa thấy vali của mình.",
+      "practicePriority": "important",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-05.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Emma",
+      "text": "Look, the belt is stopping now.",
+      "translation": "Nhìn kìa, băng chuyền đang dừng lại rồi.",
+      "practicePriority": "simple",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/emma-06.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Ben",
+      "text": "Oh no! My suitcase isn't here.",
+      "translation": "Ôi không! Vali của mình không có ở đây.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+      "audioUrl": "/dialogue/arriving-in-chicago-v6/baggage-claim/audio/ben-06.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "baggage claim",
+      "pronunciation": "/ˈbæɡɪdʒ kleɪm/",
+      "meaning": "nơi nhận hành lý",
+      "example": "Look, this is baggage claim.",
+      "exampleVietnamese": "Nhìn kìa, đây là nơi nhận hành lý."
+    },
+    {
+      "word": "belt",
+      "pronunciation": "/belt/",
+      "meaning": "băng chuyền hành lý",
+      "example": "Our flight is on belt six.",
+      "exampleVietnamese": "Chuyến bay của mình ở băng chuyền số sáu."
+    },
+    {
+      "word": "suitcase",
+      "pronunciation": "/ˈsuːtkeɪs/",
+      "meaning": "vali",
+      "example": "Let's wait for your suitcase.",
+      "exampleVietnamese": "Mình chờ vali của anh nhé."
+    },
+    {
+      "word": "bag tag",
+      "pronunciation": "/ˈbæɡ tæɡ/",
+      "meaning": "thẻ hành lý",
+      "example": "Check the bag tag.",
+      "exampleVietnamese": "Xem thẻ hành lý đi."
+    },
+    {
+      "word": "cart",
+      "pronunciation": "/kɑːrt/",
+      "meaning": "xe đẩy hành lý",
+      "example": "Do you want a cart?",
+      "exampleVietnamese": "Anh có muốn lấy xe đẩy không?"
+    },
+    {
+      "word": "pick up",
+      "pronunciation": "/ˈpɪk ʌp/",
+      "meaning": "nhấc lên, lấy",
+      "example": "Other people pick up their bags.",
+      "exampleVietnamese": "Những người khác đang lấy hành lý của họ."
+    },
+    {
+      "word": "heavy",
+      "pronunciation": "/ˈhevi/",
+      "meaning": "nặng",
+      "example": "My suitcase is heavy.",
+      "exampleVietnamese": "Vali của anh nặng."
+    },
+    {
+      "word": "mine",
+      "pronunciation": "/maɪn/",
+      "meaning": "của tôi",
+      "example": "Is it mine?",
+      "exampleVietnamese": "Có phải của anh không?"
+    }
+  ]
+}

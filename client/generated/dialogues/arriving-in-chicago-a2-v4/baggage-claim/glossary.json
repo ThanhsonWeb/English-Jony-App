@@ -1,0 +1,1194 @@
+{
+	"schemaVersion": 1,
+	"lessonId": "arriving-in-chicago-a2-v4",
+	"dialogueId": "baggage-claim",
+	"characters": {
+		"Emma": {
+			"meaning": "Emma",
+			"role": "Đang đi du lịch cùng Ben."
+		},
+		"Ben": {
+			"meaning": "Ben",
+			"role": "Đang đi du lịch cùng Emma."
+		}
+	},
+	"entries": {
+		"word-this": {
+			"word": "this",
+			"meaning": "này",
+			"pos": [
+				"det"
+			]
+		},
+		"word-is": {
+			"word": "is",
+			"meaning": "thì, là",
+			"pos": [
+				"v"
+			]
+		},
+		"word-baggage": {
+			"word": "baggage",
+			"meaning": "hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-claim": {
+			"word": "claim",
+			"meaning": "nơi nhận",
+			"pos": [
+				"n"
+			]
+		},
+		"word-and": {
+			"word": "and",
+			"meaning": "và",
+			"pos": [
+				"conj"
+			]
+		},
+		"word-our": {
+			"word": "our",
+			"meaning": "của chúng ta, của bọn em",
+			"pos": [
+				"det"
+			]
+		},
+		"word-flight": {
+			"word": "flight",
+			"meaning": "chuyến bay",
+			"pos": [
+				"n"
+			]
+		},
+		"word-on": {
+			"word": "on",
+			"meaning": "trên, ở",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-belt": {
+			"word": "belt",
+			"meaning": "dây",
+			"pos": [
+				"n"
+			]
+		},
+		"word-six": {
+			"word": "six",
+			"meaning": "sáu",
+			"pos": [
+				"num"
+			]
+		},
+		"word-great": {
+			"word": "great",
+			"meaning": "tuyệt",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-i": {
+			"word": "i",
+			"meaning": "tôi, em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-packed": {
+			"word": "packed",
+			"meaning": "đã đóng đồ",
+			"pos": [
+				"v"
+			]
+		},
+		"word-a": {
+			"word": "a",
+			"meaning": "một",
+			"pos": [
+				"det"
+			]
+		},
+		"word-heavy": {
+			"word": "heavy",
+			"meaning": "nặng",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-suitcase": {
+			"word": "suitcase",
+			"meaning": "vali",
+			"pos": [
+				"n"
+			]
+		},
+		"word-so": {
+			"word": "so",
+			"meaning": "nên, vì vậy",
+			"pos": [
+				"conj"
+			]
+		},
+		"word-need": {
+			"word": "need",
+			"meaning": "cần",
+			"pos": [
+				"v"
+			]
+		},
+		"word-cart": {
+			"word": "cart",
+			"meaning": "xe đẩy hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-i'll": {
+			"word": "i'll",
+			"meaning": "tôi sẽ",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-get": {
+			"word": "get",
+			"meaning": "đến, đi tới",
+			"pos": [
+				"v"
+			]
+		},
+		"word-while": {
+			"word": "while",
+			"meaning": "trong lúc",
+			"pos": [
+				"conj"
+			]
+		},
+		"word-you": {
+			"word": "you",
+			"meaning": "anh, chị, các bạn",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-watch": {
+			"word": "watch",
+			"meaning": "canh, nhìn chừng",
+			"pos": [
+				"v"
+			]
+		},
+		"word-the": {
+			"word": "the",
+			"meaning": "(mạo từ xác định)",
+			"pos": [
+				"det"
+			]
+		},
+		"word-okay": {
+			"word": "okay",
+			"meaning": "được",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-my": {
+			"word": "my",
+			"meaning": "của tôi, của em",
+			"pos": [
+				"det"
+			]
+		},
+		"word-black": {
+			"word": "black",
+			"meaning": "màu đen",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-it": {
+			"word": "it",
+			"meaning": "nó",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-has": {
+			"word": "has",
+			"meaning": "có",
+			"pos": [
+				"v"
+			]
+		},
+		"word-red": {
+			"word": "red",
+			"meaning": "màu đỏ",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-bag": {
+			"word": "bag",
+			"meaning": "túi, hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-tag": {
+			"word": "tag",
+			"meaning": "thẻ hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-lot": {
+			"word": "lot",
+			"meaning": "nhiều",
+			"pos": [
+				"n"
+			]
+		},
+		"word-of": {
+			"word": "of",
+			"meaning": "của",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-suitcases": {
+			"word": "suitcases",
+			"meaning": "vali",
+			"pos": [
+				"n"
+			]
+		},
+		"word-look": {
+			"word": "look",
+			"meaning": "nhìn",
+			"pos": [
+				"v"
+			]
+		},
+		"word-same": {
+			"word": "same",
+			"meaning": "giống nhau",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-check": {
+			"word": "check",
+			"meaning": "xem, kiểm tra",
+			"pos": [
+				"v"
+			]
+		},
+		"word-wait": {
+			"word": "wait",
+			"meaning": "chờ",
+			"pos": [
+				"v"
+			]
+		},
+		"word-that": {
+			"word": "that",
+			"meaning": "đó, điều đó",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-one": {
+			"word": "one",
+			"meaning": "một",
+			"pos": [
+				"num"
+			]
+		},
+		"word-think": {
+			"word": "think",
+			"meaning": "nghĩ",
+			"pos": [
+				"v"
+			]
+		},
+		"word-it's": {
+			"word": "it's",
+			"meaning": "nó là, nó ở",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-mine": {
+			"word": "mine",
+			"meaning": "của tôi, của anh",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-let": {
+			"word": "let",
+			"meaning": "để (tôi)",
+			"pos": [
+				"v"
+			]
+		},
+		"word-me": {
+			"word": "me",
+			"meaning": "tôi, em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-see": {
+			"word": "see",
+			"meaning": "xem, thấy",
+			"pos": [
+				"v"
+			]
+		},
+		"word-blue": {
+			"word": "blue",
+			"meaning": "màu xanh dương",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-isn't": {
+			"word": "isn't",
+			"meaning": "không phải",
+			"pos": [
+				"aux"
+			]
+		},
+		"word-yours": {
+			"word": "yours",
+			"meaning": "của anh, của bạn",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-you're": {
+			"word": "you're",
+			"meaning": "anh chị đang, anh chị là",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-right": {
+			"word": "right",
+			"meaning": "đúng",
+			"pos": [
+				"adj"
+			]
+		},
+		"word-not": {
+			"word": "not",
+			"meaning": "không phải",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-many": {
+			"word": "many",
+			"meaning": "nhiều",
+			"pos": [
+				"det"
+			]
+		},
+		"word-people": {
+			"word": "people",
+			"meaning": "người",
+			"pos": [
+				"n"
+			]
+		},
+		"word-picked": {
+			"word": "picked",
+			"meaning": "đã lấy lên",
+			"pos": [
+				"v"
+			]
+		},
+		"word-up": {
+			"word": "up",
+			"meaning": "lên",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-their": {
+			"word": "their",
+			"meaning": "của họ",
+			"pos": [
+				"det"
+			]
+		},
+		"word-bags": {
+			"word": "bags",
+			"meaning": "túi, hành lý",
+			"pos": [
+				"n"
+			]
+		},
+		"word-ten": {
+			"word": "ten",
+			"meaning": "mười",
+			"pos": [
+				"num"
+			]
+		},
+		"word-minutes": {
+			"word": "minutes",
+			"meaning": "phút",
+			"pos": [
+				"n"
+			]
+		},
+		"word-ago": {
+			"word": "ago",
+			"meaning": "cách đây",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-waited": {
+			"word": "waited",
+			"meaning": "đã chờ",
+			"pos": [
+				"v"
+			]
+		},
+		"word-here": {
+			"word": "here",
+			"meaning": "đây",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-for": {
+			"word": "for",
+			"meaning": "cho",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-fifteen": {
+			"word": "fifteen",
+			"meaning": "mười lăm",
+			"pos": [
+				"num"
+			]
+		},
+		"word-but": {
+			"word": "but",
+			"meaning": "nhưng",
+			"pos": [
+				"conj"
+			]
+		},
+		"word-still": {
+			"word": "still",
+			"meaning": "vẫn",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-don't": {
+			"word": "don't",
+			"meaning": "không",
+			"pos": [
+				"aux"
+			]
+		},
+		"word-worry": {
+			"word": "worry",
+			"meaning": "lo lắng",
+			"pos": [
+				"v"
+			]
+		},
+		"word-maybe": {
+			"word": "maybe",
+			"meaning": "có thể",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-will": {
+			"word": "will",
+			"meaning": "sẽ",
+			"pos": [
+				"modal"
+			]
+		},
+		"word-come": {
+			"word": "come",
+			"meaning": "đến, ra",
+			"pos": [
+				"v"
+			]
+		},
+		"word-soon": {
+			"word": "soon",
+			"meaning": "sắp",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-sometimes": {
+			"word": "sometimes",
+			"meaning": "đôi khi",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-arrive": {
+			"word": "arrive",
+			"meaning": "đến nơi",
+			"pos": [
+				"v"
+			]
+		},
+		"word-later": {
+			"word": "later",
+			"meaning": "sau",
+			"pos": [
+				"adv"
+			]
+		},
+		"word-stopping": {
+			"word": "stopping",
+			"meaning": "đang dừng lại",
+			"pos": [
+				"v"
+			]
+		},
+		"word-finished": {
+			"word": "finished",
+			"meaning": "đã uống hết",
+			"pos": [
+				"v"
+			]
+		},
+		"word-oh": {
+			"word": "oh",
+			"meaning": "ôi",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-no": {
+			"word": "no",
+			"meaning": "không",
+			"pos": [
+				"interj"
+			]
+		},
+		"word-we": {
+			"word": "we",
+			"meaning": "chúng tôi, bọn em",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-should": {
+			"word": "should",
+			"meaning": "nên",
+			"pos": [
+				"modal"
+			]
+		},
+		"word-ask": {
+			"word": "ask",
+			"meaning": "hỏi",
+			"pos": [
+				"v"
+			]
+		},
+		"word-someone": {
+			"word": "someone",
+			"meaning": "ai đó",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-at": {
+			"word": "at",
+			"meaning": "lúc, ở",
+			"pos": [
+				"prep"
+			]
+		},
+		"word-airline": {
+			"word": "airline",
+			"meaning": "hãng hàng không",
+			"pos": [
+				"n"
+			]
+		},
+		"word-desk": {
+			"word": "desk",
+			"meaning": "quầy",
+			"pos": [
+				"n"
+			]
+		},
+		"word-hope": {
+			"word": "hope",
+			"meaning": "hy vọng",
+			"pos": [
+				"v"
+			]
+		},
+		"word-they": {
+			"word": "they",
+			"meaning": "họ",
+			"pos": [
+				"pron"
+			]
+		},
+		"word-can": {
+			"word": "can",
+			"meaning": "có thể",
+			"pos": [
+				"modal"
+			]
+		},
+		"word-find": {
+			"word": "find",
+			"meaning": "tìm thấy",
+			"pos": [
+				"v"
+			]
+		},
+		"word-quickly": {
+			"word": "quickly",
+			"meaning": "nhanh",
+			"pos": [
+				"adv"
+			]
+		},
+		"phrase-baggage-claim": {
+			"word": "baggage claim",
+			"meaning": "nơi nhận hành lý",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-bag-tag": {
+			"word": "bag tag",
+			"meaning": "thẻ hành lý",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-look-the-same": {
+			"word": "look the same",
+			"meaning": "trông giống nhau",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-a-lot-of": {
+			"word": "a lot of",
+			"meaning": "nhiều",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-picked-up": {
+			"word": "picked up",
+			"meaning": "đã lấy lên",
+			"pos": [
+				"phrase"
+			]
+		},
+		"phrase-airline-desk": {
+			"word": "airline desk",
+			"meaning": "quầy hãng hàng không",
+			"pos": [
+				"phrase"
+			]
+		}
+	},
+	"lines": {
+		"1": {
+			"speaker": "Emma",
+			"text": "This is baggage claim, and our flight is on belt six.",
+			"translation": "Đây là nơi nhận hành lý, và chuyến bay của mình ở băng chuyền số sáu.",
+			"tokens": [
+				"This",
+				"is",
+				"baggage",
+				"claim",
+				"and",
+				"our",
+				"flight",
+				"is",
+				"on",
+				"belt",
+				"six"
+			],
+			"words": [
+				"word-this",
+				"word-is",
+				"word-baggage",
+				"word-claim",
+				"word-and",
+				"word-our",
+				"word-flight",
+				"word-is",
+				"word-on",
+				"word-belt",
+				"word-six"
+			],
+			"phrases": [
+				{
+					"start": 2,
+					"end": 3,
+					"text": "baggage claim",
+					"entry": "phrase-baggage-claim"
+				}
+			]
+		},
+		"2": {
+			"speaker": "Ben",
+			"text": "Great. I packed a heavy suitcase, so I need a cart.",
+			"translation": "Tuyệt. Mình đóng một vali nặng nên cần một chiếc xe đẩy.",
+			"tokens": [
+				"Great",
+				"I",
+				"packed",
+				"a",
+				"heavy",
+				"suitcase",
+				"so",
+				"I",
+				"need",
+				"a",
+				"cart"
+			],
+			"words": [
+				"word-great",
+				"word-i",
+				"word-packed",
+				"word-a",
+				"word-heavy",
+				"word-suitcase",
+				"word-so",
+				"word-i",
+				"word-need",
+				"word-a",
+				"word-cart"
+			],
+			"phrases": []
+		},
+		"3": {
+			"speaker": "Emma",
+			"text": "I'll get a cart while you watch the belt.",
+			"translation": "Mình sẽ lấy xe đẩy trong lúc cậu canh băng chuyền.",
+			"tokens": [
+				"I'll",
+				"get",
+				"a",
+				"cart",
+				"while",
+				"you",
+				"watch",
+				"the",
+				"belt"
+			],
+			"words": [
+				"word-i'll",
+				"word-get",
+				"word-a",
+				"word-cart",
+				"word-while",
+				"word-you",
+				"word-watch",
+				"word-the",
+				"word-belt"
+			],
+			"phrases": []
+		},
+		"4": {
+			"speaker": "Ben",
+			"text": "Okay. My suitcase is black, and it has a red bag tag.",
+			"translation": "Được rồi. Vali của mình màu đen và có thẻ hành lý màu đỏ.",
+			"tokens": [
+				"Okay",
+				"My",
+				"suitcase",
+				"is",
+				"black",
+				"and",
+				"it",
+				"has",
+				"a",
+				"red",
+				"bag",
+				"tag"
+			],
+			"words": [
+				"word-okay",
+				"word-my",
+				"word-suitcase",
+				"word-is",
+				"word-black",
+				"word-and",
+				"word-it",
+				"word-has",
+				"word-a",
+				"word-red",
+				"word-bag",
+				"word-tag"
+			],
+			"phrases": [
+				{
+					"start": 10,
+					"end": 11,
+					"text": "bag tag",
+					"entry": "phrase-bag-tag"
+				}
+			]
+		},
+		"5": {
+			"speaker": "Emma",
+			"text": "A lot of black suitcases look the same, so check the tag.",
+			"translation": "Nhiều vali đen trông giống nhau, nên cậu hãy xem thẻ.",
+			"tokens": [
+				"A",
+				"lot",
+				"of",
+				"black",
+				"suitcases",
+				"look",
+				"the",
+				"same",
+				"so",
+				"check",
+				"the",
+				"tag"
+			],
+			"words": [
+				"word-a",
+				"word-lot",
+				"word-of",
+				"word-black",
+				"word-suitcases",
+				"word-look",
+				"word-the",
+				"word-same",
+				"word-so",
+				"word-check",
+				"word-the",
+				"word-tag"
+			],
+			"phrases": [
+				{
+					"start": 0,
+					"end": 2,
+					"text": "A lot of",
+					"entry": "phrase-a-lot-of"
+				},
+				{
+					"start": 5,
+					"end": 7,
+					"text": "look the same",
+					"entry": "phrase-look-the-same"
+				}
+			]
+		},
+		"6": {
+			"speaker": "Ben",
+			"text": "Wait, that one is black. I think it's mine.",
+			"translation": "Khoan, chiếc đó màu đen. Mình nghĩ nó là của mình.",
+			"tokens": [
+				"Wait",
+				"that",
+				"one",
+				"is",
+				"black",
+				"I",
+				"think",
+				"it's",
+				"mine"
+			],
+			"words": [
+				"word-wait",
+				"word-that",
+				"word-one",
+				"word-is",
+				"word-black",
+				"word-i",
+				"word-think",
+				"word-it's",
+				"word-mine"
+			],
+			"phrases": []
+		},
+		"7": {
+			"speaker": "Emma",
+			"text": "Let me see. The tag is blue, so it isn't yours.",
+			"translation": "Để mình xem. Thẻ màu xanh nên nó không phải của cậu.",
+			"tokens": [
+				"Let",
+				"me",
+				"see",
+				"The",
+				"tag",
+				"is",
+				"blue",
+				"so",
+				"it",
+				"isn't",
+				"yours"
+			],
+			"words": [
+				"word-let",
+				"word-me",
+				"word-see",
+				"word-the",
+				"word-tag",
+				"word-is",
+				"word-blue",
+				"word-so",
+				"word-it",
+				"word-isn't",
+				"word-yours"
+			],
+			"phrases": []
+		},
+		"8": {
+			"speaker": "Ben",
+			"text": "You're right. Mine has a red tag, not a blue one.",
+			"translation": "Cậu nói đúng. Vali của mình có thẻ đỏ, không phải thẻ xanh.",
+			"tokens": [
+				"You're",
+				"right",
+				"Mine",
+				"has",
+				"a",
+				"red",
+				"tag",
+				"not",
+				"a",
+				"blue",
+				"one"
+			],
+			"words": [
+				"word-you're",
+				"word-right",
+				"word-mine",
+				"word-has",
+				"word-a",
+				"word-red",
+				"word-tag",
+				"word-not",
+				"word-a",
+				"word-blue",
+				"word-one"
+			],
+			"phrases": []
+		},
+		"9": {
+			"speaker": "Emma",
+			"text": "Many people picked up their bags ten minutes ago.",
+			"translation": "Nhiều người đã lấy hành lý của họ từ mười phút trước.",
+			"tokens": [
+				"Many",
+				"people",
+				"picked",
+				"up",
+				"their",
+				"bags",
+				"ten",
+				"minutes",
+				"ago"
+			],
+			"words": [
+				"word-many",
+				"word-people",
+				"word-picked",
+				"word-up",
+				"word-their",
+				"word-bags",
+				"word-ten",
+				"word-minutes",
+				"word-ago"
+			],
+			"phrases": [
+				{
+					"start": 2,
+					"end": 3,
+					"text": "picked up",
+					"entry": "phrase-picked-up"
+				}
+			]
+		},
+		"10": {
+			"speaker": "Ben",
+			"text": "I waited here for fifteen minutes, but I still don't see mine.",
+			"translation": "Mình đã chờ ở đây mười lăm phút nhưng vẫn chưa thấy vali của mình.",
+			"tokens": [
+				"I",
+				"waited",
+				"here",
+				"for",
+				"fifteen",
+				"minutes",
+				"but",
+				"I",
+				"still",
+				"don't",
+				"see",
+				"mine"
+			],
+			"words": [
+				"word-i",
+				"word-waited",
+				"word-here",
+				"word-for",
+				"word-fifteen",
+				"word-minutes",
+				"word-but",
+				"word-i",
+				"word-still",
+				"word-don't",
+				"word-see",
+				"word-mine"
+			],
+			"phrases": []
+		},
+		"11": {
+			"speaker": "Emma",
+			"text": "Don't worry. Maybe it will come soon. Bags sometimes arrive later.",
+			"translation": "Đừng lo. Có thể nó sắp ra. Đôi khi hành lý đến muộn hơn.",
+			"tokens": [
+				"Don't",
+				"worry",
+				"Maybe",
+				"it",
+				"will",
+				"come",
+				"soon",
+				"Bags",
+				"sometimes",
+				"arrive",
+				"later"
+			],
+			"words": [
+				"word-don't",
+				"word-worry",
+				"word-maybe",
+				"word-it",
+				"word-will",
+				"word-come",
+				"word-soon",
+				"word-bags",
+				"word-sometimes",
+				"word-arrive",
+				"word-later"
+			],
+			"phrases": []
+		},
+		"12": {
+			"speaker": "Ben",
+			"text": "Look, the belt is stopping. I think it's finished.",
+			"translation": "Nhìn kìa, băng chuyền đang dừng. Mình nghĩ là hết rồi.",
+			"tokens": [
+				"Look",
+				"the",
+				"belt",
+				"is",
+				"stopping",
+				"I",
+				"think",
+				"it's",
+				"finished"
+			],
+			"words": [
+				"word-look",
+				"word-the",
+				"word-belt",
+				"word-is",
+				"word-stopping",
+				"word-i",
+				"word-think",
+				"word-it's",
+				"word-finished"
+			],
+			"phrases": []
+		},
+		"13": {
+			"speaker": "Emma",
+			"text": "Oh no. We should ask someone at the airline desk.",
+			"translation": "Ôi không. Mình nên hỏi ai đó ở quầy hãng hàng không.",
+			"tokens": [
+				"Oh",
+				"no",
+				"We",
+				"should",
+				"ask",
+				"someone",
+				"at",
+				"the",
+				"airline",
+				"desk"
+			],
+			"words": [
+				"word-oh",
+				"word-no",
+				"word-we",
+				"word-should",
+				"word-ask",
+				"word-someone",
+				"word-at",
+				"word-the",
+				"word-airline",
+				"word-desk"
+			],
+			"phrases": [
+				{
+					"start": 8,
+					"end": 9,
+					"text": "airline desk",
+					"entry": "phrase-airline-desk"
+				}
+			]
+		},
+		"14": {
+			"speaker": "Ben",
+			"text": "You're right. I hope they can find my suitcase quickly.",
+			"translation": "Cậu nói đúng. Mình hy vọng họ tìm được vali của mình nhanh.",
+			"tokens": [
+				"You're",
+				"right",
+				"I",
+				"hope",
+				"they",
+				"can",
+				"find",
+				"my",
+				"suitcase",
+				"quickly"
+			],
+			"words": [
+				"word-you're",
+				"word-right",
+				"word-i",
+				"word-hope",
+				"word-they",
+				"word-can",
+				"word-find",
+				"word-my",
+				"word-suitcase",
+				"word-quickly"
+			],
+			"phrases": []
+		}
+	}
+}

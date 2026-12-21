@@ -13,6 +13,7 @@ import {
 	GraduationCap,
 	Grid2X2,
 	LoaderCircle,
+	Plane,
 	Search,
 	Sun,
 } from "lucide-react";
@@ -26,6 +27,10 @@ import { useRouter } from "@/i18n/navigation";
 import heroStyles from "./dialogue-hero.module.css";
 const courseImages = {
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
+	"at-the-airport-v6": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
+	"at-the-airport-a2-v4": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
+	"arriving-in-chicago-v6": "/dialogue/arriving-in-chicago-v6/thumbnails/following-the-signs.webp",
+	"arriving-in-chicago-a2-v4": "/dialogue/arriving-in-chicago-v6/thumbnails/following-the-signs.webp",
 	"coffee-shop": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"greetings-and-introductions-v6": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
 	"restaurant-v6": "/dialogue/restaurant/thumbnails/restaurant.webp",
@@ -79,6 +84,8 @@ const combinedCourses = {
 	"grocery-store-v6": "grocery-store-a2-v4",
 	"conan-season-1-v6": "conan-season-1-a2-v4",
 	"naruto-season-1-v6": "naruto-season-1-a2-v4",
+	"at-the-airport-v6": "at-the-airport-a2-v4",
+	"arriving-in-chicago-v6": "arriving-in-chicago-a2-v4",
 };
 
 function getCourseImage(courseId) {
@@ -108,20 +115,22 @@ function getCourseLevelFilter(level) {
 	)?.[0];
 }
 
-// "Daily life" gathers every everyday dialogue (food, travel and the rest); stories and anime keep their own topics.
-const dialogueCategories = ["all", "daily", "anime", "story"];
+// "Daily life" gathers every everyday dialogue except travel; travel, stories and anime keep their own topics.
+const dialogueCategories = ["all", "daily", "travel", "anime", "story"];
 
-const topicCategories = ["daily", "anime", "story"];
+const topicCategories = ["daily", "travel", "anime", "story"];
 // A topic with fewer courses than this folds into "other" instead of getting its own chip. Zero keeps every topic visible.
 const MIN_CATEGORY_COURSES = 0;
 
 function matchesCategory(course, category) {
-	return category === "daily" ? course.contentType !== "story" : matchesCourseCategory(course, category);
+	if (category === "daily") return course.contentType !== "story" && !matchesCourseCategory(course, "travel");
+	return matchesCourseCategory(course, category);
 }
 
 const categoryIcons = {
 	all: Grid2X2,
 	daily: Sun,
+	travel: Plane,
 	anime: Clapperboard,
 	story: BookOpen,
 };
@@ -185,7 +194,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const [search, setSearch] = useState("");
 	const [selectedLevel, setSelectedLevel] = useState("all");
 	const [levelMenuOpen, setLevelMenuOpen] = useState(false);
-	const [selectedCategory, setSelectedCategory] = useState(dialogueCategories.includes(initialCategory) ? initialCategory : ["food", "travel", "other"].includes(initialCategory) ? "daily" : "all");
+	const [selectedCategory, setSelectedCategory] = useState(dialogueCategories.includes(initialCategory) ? initialCategory : ["food", "other"].includes(initialCategory) ? "daily" : "all");
 	const startIntentHandled = useRef(false);
 	const categoryNavRef = useRef(null);
 	const searchRef = useRef(null);

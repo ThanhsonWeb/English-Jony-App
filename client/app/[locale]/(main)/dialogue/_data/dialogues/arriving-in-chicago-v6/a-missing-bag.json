@@ -1,0 +1,1177 @@
+{
+	"metadata": {
+		"courseId": "arriving-in-chicago-v6",
+		"dialogueId": "a-missing-bag",
+		"title": "Hành lý bị lạc",
+		"level": "a1",
+		"situation": "Vali của Ben không ra. Ben đến quầy hãng hàng không, tả chiếc vali và điền đơn để nhân viên Lisa tìm giúp.",
+		"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+		"thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/a-missing-bag.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Đến Chicago",
+				"en": "Arriving in Chicago"
+			},
+			"courseDescription": {
+				"vi": "Học cách theo biển chỉ dẫn ở sân bay, lấy hành lý, báo mất hành lý và đi taxi về khách sạn bằng những câu tiếng Anh thật dùng được.",
+				"en": "Learn real English for following airport signs, collecting your bags, reporting a missing bag and taking a taxi to your hotel."
+			},
+			"title": {
+				"vi": "Hành lý bị lạc",
+				"en": "A Missing Bag"
+			},
+			"description": {
+				"vi": "Vali của Ben không ra. Ben đến quầy hãng hàng không, tả chiếc vali và điền đơn để nhân viên Lisa tìm giúp.",
+				"en": "Ben's suitcase never comes out. He goes to the airline desk, describes it and fills out a form so Lisa can find it."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Ben",
+			"text": "Excuse me. Is this the airline desk?",
+			"translation": "Xin lỗi chị. Đây có phải quầy hãng hàng không không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Lisa",
+			"text": "Yes, it is. How can I help?",
+			"translation": "Vâng, đúng vậy. Tôi giúp gì được cho anh?",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Ben",
+			"text": "My suitcase is missing. It's not here.",
+			"translation": "Vali của em bị mất. Nó không có ở đây.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Lisa",
+			"text": "I'm sorry. Please describe your suitcase.",
+			"translation": "Tôi rất tiếc. Anh hãy tả chiếc vali nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Ben",
+			"text": "It's big and black with a red tag.",
+			"translation": "Nó lớn, màu đen và có thẻ màu đỏ.",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-03.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Lisa",
+			"text": "Thank you. Please fill out this form.",
+			"translation": "Cảm ơn anh. Anh hãy điền vào mẫu đơn này.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Lisa",
+			"text": "Write your hotel address and phone number.",
+			"translation": "Anh viết địa chỉ khách sạn và số điện thoại.",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-04.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "Can you find it today?",
+			"translation": "Chị có tìm thấy nó hôm nay không?",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/emma-01.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Lisa",
+			"text": "Maybe. Sometimes a bag is delayed.",
+			"translation": "Có thể. Đôi khi hành lý đến muộn.",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-05.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Lisa",
+			"text": "We can deliver it to your hotel.",
+			"translation": "Chúng tôi có thể giao nó đến khách sạn của anh.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-06.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Ben",
+			"text": "Good. Please call me when it comes.",
+			"translation": "Tốt. Khi nó đến, chị gọi em nhé.",
+			"practicePriority": "important",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-04.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Lisa",
+			"text": "No problem. We have your number.",
+			"translation": "Không sao. Chúng tôi có số của anh rồi.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-07.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "airline desk",
+			"pronunciation": "/ˈerlaɪn desk/",
+			"meaning": "quầy hãng hàng không",
+			"example": "Is this the airline desk?",
+			"exampleVietnamese": "Đây có phải quầy hãng hàng không không?"
+		},
+		{
+			"word": "missing",
+			"pronunciation": "/ˈmɪsɪŋ/",
+			"meaning": "bị mất, không thấy",
+			"example": "My suitcase is missing.",
+			"exampleVietnamese": "Vali của em bị mất."
+		},
+		{
+			"word": "describe",
+			"pronunciation": "/dɪˈskraɪb/",
+			"meaning": "tả, mô tả",
+			"example": "Please describe your suitcase.",
+			"exampleVietnamese": "Anh hãy tả chiếc vali nhé."
+		},
+		{
+			"word": "form",
+			"pronunciation": "/fɔːrm/",
+			"meaning": "mẫu đơn",
+			"example": "Please fill out this form.",
+			"exampleVietnamese": "Anh hãy điền vào mẫu đơn này."
+		},
+		{
+			"word": "phone number",
+			"pronunciation": "/ˈfoʊn ˌnʌmbər/",
+			"meaning": "số điện thoại",
+			"example": "Write your hotel address and phone number.",
+			"exampleVietnamese": "Anh viết địa chỉ khách sạn và số điện thoại."
+		},
+		{
+			"word": "delayed",
+			"pronunciation": "/dɪˈleɪd/",
+			"meaning": "bị trễ, đến muộn",
+			"example": "Sometimes a bag is delayed.",
+			"exampleVietnamese": "Đôi khi hành lý đến muộn."
+		},
+		{
+			"word": "deliver",
+			"pronunciation": "/dɪˈlɪvər/",
+			"meaning": "giao, chuyển đến",
+			"example": "We can deliver it to your hotel.",
+			"exampleVietnamese": "Chúng tôi có thể giao nó đến khách sạn của anh."
+		},
+		{
+			"word": "call",
+			"pronunciation": "/kɔːl/",
+			"meaning": "gọi điện",
+			"example": "Please call me when it comes.",
+			"exampleVietnamese": "Khi nó đến, chị gọi em nhé."
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`Excuse me` là cách lịch sự để bắt đầu nói chuyện với người lạ.",
+						"“desk” = quầy. `airline desk` là quầy của hãng hàng không."
+					],
+					"en": [
+						"`Excuse me` is a polite way to start talking to a stranger.",
+						"“desk” is a counter. `airline desk` is the airline's counter."
+					]
+				}
+			},
+			"parts": [
+				"",
+				" me. Is this the airline ",
+				"?"
+			],
+			"answers": [
+				"Excuse",
+				"desk"
+			],
+			"blankFeedback": [
+				"`Excuse me` là cách lịch sự để bắt đầu nói chuyện với người lạ.",
+				"“desk” = quầy. `airline desk` là quầy của hãng hàng không."
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me. Is this the airline desk?",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu có hai phần: `Yes, it is.` rồi `How can I help?`",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu có hai phần: `Yes, it is.` rồi `How can I help?`",
+					"en": "The line has two parts: `Yes, it is.` and then `How can I help?`"
+				}
+			},
+			"words": [
+				"it",
+				"How",
+				"is.",
+				"I",
+				"help?",
+				"Yes,",
+				"can"
+			],
+			"answer": "Yes, it is. How can I help?",
+			"speaker": "Lisa",
+			"transcript": "Yes, it is. How can I help?",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 3,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“missing” = bị mất, không thấy đâu.",
+						"“here” = ở đây. `It's not here` nghĩa là nó không ở đây."
+					],
+					"en": [
+						"“missing” means gone and not found.",
+						"“here” means in this place. `It's not here` means it is not in this place."
+					]
+				}
+			},
+			"parts": [
+				"My suitcase is ",
+				". It's not ",
+				"."
+			],
+			"answers": [
+				"missing",
+				"here"
+			],
+			"blankFeedback": [
+				"“missing” = bị mất, không thấy đâu.",
+				"“here” = ở đây. `It's not here` nghĩa là nó không ở đây."
+			],
+			"speaker": "Ben",
+			"transcript": "My suitcase is missing. It's not here.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-02.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "My suitcase is missing",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lisa hỏi `How can I help?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Enjoy your vacation!",
+				"It's belt six.",
+				"My suitcase is missing.",
+				"Yes, please."
+			],
+			"answer": "My suitcase is missing.",
+			"optionFeedback": [
+				"Đây là lời chúc khi chia tay, không trả lời câu hỏi.",
+				"Đây là số băng chuyền, không nói vấn đề của Ben.",
+				"Đúng. Ben nói vấn đề của mình: vali bị mất.",
+				"`Yes, please.` không trả lời câu hỏi `How can I help?`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lisa hỏi `How can I help?` Câu đáp nào tự nhiên nhất?",
+					"en": "Lisa asks `How can I help?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Enjoy your vacation!",
+						"en": "Enjoy your vacation!"
+					},
+					{
+						"vi": "It's belt six.",
+						"en": "It's belt six."
+					},
+					{
+						"vi": "My suitcase is missing.",
+						"en": "My suitcase is missing."
+					},
+					{
+						"vi": "Yes, please.",
+						"en": "Yes, please."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là lời chúc khi chia tay, không trả lời câu hỏi.",
+						"en": "This is a goodbye wish, not an answer."
+					},
+					{
+						"vi": "Đây là số băng chuyền, không nói vấn đề của Ben.",
+						"en": "This is a belt number. It does not say Ben's problem."
+					},
+					{
+						"vi": "Đúng. Ben nói vấn đề của mình: vali bị mất.",
+						"en": "Correct. Ben says his problem: the suitcase is missing."
+					},
+					{
+						"vi": "`Yes, please.` không trả lời câu hỏi `How can I help?`",
+						"en": "`Yes, please.` does not answer `How can I help?`"
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "My suitcase is missing. It's not here.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`I'm sorry` = tôi rất tiếc, dùng khi nghe tin xấu.",
+						"“describe” = tả, mô tả."
+					],
+					"en": [
+						"`I'm sorry` shows you feel bad about bad news.",
+						"“describe” means to say what something looks like."
+					]
+				}
+			},
+			"parts": [
+				"I'm ",
+				". Please ",
+				" your suitcase."
+			],
+			"answers": [
+				"sorry",
+				"describe"
+			],
+			"blankFeedback": [
+				"`I'm sorry` = tôi rất tiếc, dùng khi nghe tin xấu.",
+				"“describe” = tả, mô tả."
+			],
+			"speaker": "Lisa",
+			"transcript": "I'm sorry. Please describe your suitcase.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vali của Ben trông như thế nào?",
+			"options": [
+				"Nhỏ và màu xanh",
+				"Lớn và màu trắng",
+				"Nhỏ và màu đỏ",
+				"Lớn, màu đen, có thẻ đỏ"
+			],
+			"answer": "Lớn, màu đen, có thẻ đỏ",
+			"optionFeedback": [
+				"Vali của Ben lớn và màu đen.",
+				"Màu trắng sai. Ben nói `black`.",
+				"Màu đỏ chỉ là thẻ hành lý.",
+				"Đúng. Ben nói `big and black with a red tag`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vali của Ben trông như thế nào?",
+					"en": "What does Ben's suitcase look like?"
+				},
+				"options": [
+					{
+						"vi": "Nhỏ và màu xanh",
+						"en": "Small and blue"
+					},
+					{
+						"vi": "Lớn và màu trắng",
+						"en": "Big and white"
+					},
+					{
+						"vi": "Nhỏ và màu đỏ",
+						"en": "Small and red"
+					},
+					{
+						"vi": "Lớn, màu đen, có thẻ đỏ",
+						"en": "Big and black with a red tag"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Vali của Ben lớn và màu đen.",
+						"en": "Ben's suitcase is big and black."
+					},
+					{
+						"vi": "Màu trắng sai. Ben nói `black`.",
+						"en": "White is wrong. Ben says `black`."
+					},
+					{
+						"vi": "Màu đỏ chỉ là thẻ hành lý.",
+						"en": "Red is only the tag."
+					},
+					{
+						"vi": "Đúng. Ben nói `big and black with a red tag`.",
+						"en": "Correct. Ben says `big and black with a red tag`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "It's big and black with a red tag.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 6,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`fill out` = điền vào mẫu đơn.",
+						"“form” = mẫu đơn, tờ giấy cần điền thông tin."
+					],
+					"en": [
+						"`fill out` means to write information in a paper.",
+						"“form” is a paper with spaces to write information."
+					]
+				}
+			},
+			"parts": [
+				"Thank you. Please ",
+				" out this ",
+				"."
+			],
+			"answers": [
+				"fill",
+				"form"
+			],
+			"blankFeedback": [
+				"`fill out` = điền vào mẫu đơn.",
+				"“form” = mẫu đơn, tờ giấy cần điền thông tin."
+			],
+			"speaker": "Lisa",
+			"transcript": "Thank you. Please fill out this form.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lisa đưa mẫu đơn để làm gì?",
+			"options": [
+				"Để Ben mua vé mới",
+				"Để ghi thông tin giúp tìm vali",
+				"Để Ben xin visa",
+				"Để Ben đặt phòng khách sạn"
+			],
+			"answer": "Để ghi thông tin giúp tìm vali",
+			"optionFeedback": [
+				"Đơn này không liên quan đến vé.",
+				"Đúng. Họ cần địa chỉ, số điện thoại và mô tả vali để tìm.",
+				"Visa không liên quan đến chuyện này.",
+				"Ben đã có khách sạn rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lisa đưa mẫu đơn để làm gì?",
+					"en": "Why does Lisa give Ben a form?"
+				},
+				"options": [
+					{
+						"vi": "Để Ben mua vé mới",
+						"en": "So Ben can buy a new ticket"
+					},
+					{
+						"vi": "Để ghi thông tin giúp tìm vali",
+						"en": "To write the details that help find the suitcase"
+					},
+					{
+						"vi": "Để Ben xin visa",
+						"en": "So Ben can ask for a visa"
+					},
+					{
+						"vi": "Để Ben đặt phòng khách sạn",
+						"en": "So Ben can book a hotel room"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đơn này không liên quan đến vé.",
+						"en": "The form is not about tickets."
+					},
+					{
+						"vi": "Đúng. Họ cần địa chỉ, số điện thoại và mô tả vali để tìm.",
+						"en": "Correct. They need the address, phone number and description to find it."
+					},
+					{
+						"vi": "Visa không liên quan đến chuyện này.",
+						"en": "A visa has nothing to do with this."
+					},
+					{
+						"vi": "Ben đã có khách sạn rồi.",
+						"en": "Ben already has a hotel."
+					}
+				]
+			},
+			"speaker": "Lisa",
+			"transcript": "Thank you. Please fill out this form.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-03.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“address” = địa chỉ.",
+						"`phone number` = số điện thoại."
+					],
+					"en": [
+						"“address” is where a place is.",
+						"`phone number` is the numbers you call."
+					]
+				}
+			},
+			"parts": [
+				"Write your hotel ",
+				" and phone ",
+				"."
+			],
+			"answers": [
+				"address",
+				"number"
+			],
+			"blankFeedback": [
+				"“address” = địa chỉ.",
+				"`phone number` = số điện thoại."
+			],
+			"speaker": "Lisa",
+			"transcript": "Write your hotel address and phone number.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi theo thứ tự `Can you` + `find it` + `today`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi theo thứ tự `Can you` + `find it` + `today`.",
+					"en": "The question order is `Can you` + `find it` + `today`."
+				}
+			},
+			"words": [
+				"you",
+				"today?",
+				"it",
+				"Can",
+				"find"
+			],
+			"answer": "Can you find it today?",
+			"speaker": "Emma",
+			"transcript": "Can you find it today?",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/emma-01.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“Sometimes” = đôi khi.",
+						"“delayed” = bị trễ. Hành lý đến muộn hơn dự kiến."
+					],
+					"en": [
+						"“Sometimes” means not always, but often.",
+						"“delayed” means late. The bag arrives later than expected."
+					]
+				}
+			},
+			"parts": [
+				"Maybe. ",
+				" a bag is ",
+				"."
+			],
+			"answers": [
+				"Sometimes",
+				"delayed"
+			],
+			"blankFeedback": [
+				"“Sometimes” = đôi khi.",
+				"“delayed” = bị trễ. Hành lý đến muộn hơn dự kiến."
+			],
+			"speaker": "Lisa",
+			"transcript": "Maybe. Sometimes a bag is delayed.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-05.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 10,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu theo thứ tự `We can deliver it` + `to your hotel`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu theo thứ tự `We can deliver it` + `to your hotel`.",
+					"en": "The order is `We can deliver it` + `to your hotel`."
+				}
+			},
+			"words": [
+				"can",
+				"your",
+				"hotel.",
+				"We",
+				"deliver",
+				"to",
+				"it"
+			],
+			"answer": "We can deliver it to your hotel.",
+			"speaker": "Lisa",
+			"transcript": "We can deliver it to your hotel.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-06.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Hãng hàng không có thể làm gì khi tìm thấy vali?",
+			"options": [
+				"Giao đến khách sạn của Ben",
+				"Đưa lại cho Emma ở sân bay",
+				"Gửi về nhà Ben",
+				"Đổi vali mới cho Ben"
+			],
+			"answer": "Giao đến khách sạn của Ben",
+			"optionFeedback": [
+				"Đúng. Lisa nói `We can deliver it to your hotel.`",
+				"Lisa không nói đưa cho Emma.",
+				"Lisa nói giao đến khách sạn, không phải nhà.",
+				"Lisa không nói đổi vali mới."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hãng hàng không có thể làm gì khi tìm thấy vali?",
+					"en": "What can the airline do when it finds the suitcase?"
+				},
+				"options": [
+					{
+						"vi": "Giao đến khách sạn của Ben",
+						"en": "Deliver it to Ben's hotel"
+					},
+					{
+						"vi": "Đưa lại cho Emma ở sân bay",
+						"en": "Give it to Emma at the airport"
+					},
+					{
+						"vi": "Gửi về nhà Ben",
+						"en": "Send it to Ben's home"
+					},
+					{
+						"vi": "Đổi vali mới cho Ben",
+						"en": "Give Ben a new suitcase"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Lisa nói `We can deliver it to your hotel.`",
+						"en": "Correct. Lisa says `We can deliver it to your hotel.`"
+					},
+					{
+						"vi": "Lisa không nói đưa cho Emma.",
+						"en": "Lisa does not say to give it to Emma."
+					},
+					{
+						"vi": "Lisa nói giao đến khách sạn, không phải nhà.",
+						"en": "Lisa says the hotel, not his home."
+					},
+					{
+						"vi": "Lisa không nói đổi vali mới.",
+						"en": "Lisa does not say a new suitcase."
+					}
+				]
+			},
+			"speaker": "Lisa",
+			"transcript": "We can deliver it to your hotel.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-06.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "can",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `We ___ deliver it to your hotel.`",
+			"options": [
+				"`are`",
+				"`can`",
+				"`does`",
+				"`cans`"
+			],
+			"answer": "`can`",
+			"optionFeedback": [
+				"`are` không đi với động từ `deliver` ở đây.",
+				"Đúng. `can` + động từ nguyên mẫu nghĩa là có thể làm gì.",
+				"`does` không hợp với `We` và không có nghĩa “có thể”.",
+				"`can` không thêm -s."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `We ___ deliver it to your hotel.`",
+					"en": "Choose the correct word: `We ___ deliver it to your hotel.`"
+				},
+				"options": [
+					{
+						"vi": "`are`",
+						"en": "`are`"
+					},
+					{
+						"vi": "`can`",
+						"en": "`can`"
+					},
+					{
+						"vi": "`does`",
+						"en": "`does`"
+					},
+					{
+						"vi": "`cans`",
+						"en": "`cans`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`are` không đi với động từ `deliver` ở đây.",
+						"en": "`are` does not go with the verb `deliver` here."
+					},
+					{
+						"vi": "Đúng. `can` + động từ nguyên mẫu nghĩa là có thể làm gì.",
+						"en": "Correct. `can` + base verb means able to do something."
+					},
+					{
+						"vi": "`does` không hợp với `We` và không có nghĩa “có thể”.",
+						"en": "`does` does not fit `We` and does not mean “able to”."
+					},
+					{
+						"vi": "`can` không thêm -s.",
+						"en": "`can` never takes -s."
+					}
+				]
+			},
+			"speaker": "Lisa",
+			"transcript": "We can deliver it to your hotel.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/lisa-06.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“call” = gọi điện.",
+						"“comes” = đến. `when it comes` = khi nó đến."
+					],
+					"en": [
+						"“call” means to phone someone.",
+						"“comes” means arrives. `when it comes` means when it arrives."
+					]
+				}
+			},
+			"parts": [
+				"Good. Please ",
+				" me when it ",
+				"."
+			],
+			"answers": [
+				"call",
+				"comes"
+			],
+			"blankFeedback": [
+				"“call” = gọi điện.",
+				"“comes” = đến. `when it comes` = khi nó đến."
+			],
+			"speaker": "Ben",
+			"transcript": "Good. Please call me when it comes.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-v6/a-missing-bag/audio/ben-04.mp3"
+		},
+		{
+			"id": 16,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me. Is this the ",
+						{
+							"id": "1",
+							"blank": "airline"
+						},
+						" desk?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Lisa",
+					"parts": [
+						"Yes, it is. How can I help?"
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Ben",
+					"parts": [
+						"My ",
+						{
+							"id": "2",
+							"blank": "suitcase"
+						},
+						" is missing. It's not here."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Lisa",
+					"parts": [
+						"I'm sorry. Please describe your suitcase."
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Ben",
+					"parts": [
+						"It's big and ",
+						{
+							"id": "3",
+							"blank": "black"
+						},
+						" with a red tag."
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Lisa",
+					"parts": [
+						"Thank you. Please fill out this form."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Lisa",
+					"parts": [
+						"Write your hotel address and phone number."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"Can you find it today?"
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Lisa",
+					"parts": [
+						"Maybe. Sometimes a bag is delayed."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Lisa",
+					"parts": [
+						"We can ",
+						{
+							"id": "4",
+							"blank": "deliver"
+						},
+						" it to your hotel."
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Ben",
+					"parts": [
+						"Good. Please call me ",
+						{
+							"id": "5",
+							"blank": "when"
+						},
+						" it comes."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Lisa",
+					"parts": [
+						"No problem. We have your ",
+						{
+							"id": "6",
+							"blank": "number"
+						},
+						"."
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Nói điều có thể làm với can",
+			"explanation": "Dùng `can + động từ` để nói điều mình có thể làm. Động từ sau `can` giữ nguyên, ví dụ __can deliver__.",
+			"example": "We can deliver it to your hotel.",
+			"category": "grammar",
+			"extraExample": "I can help you.",
+			"localized": {
+				"title": {
+					"vi": "Nói điều có thể làm với can",
+					"en": "Saying what is possible with can"
+				},
+				"explanation": {
+					"vi": "Dùng `can + động từ` để nói điều mình có thể làm. Động từ sau `can` giữ nguyên, ví dụ __can deliver__.",
+					"en": "Use `can + verb` for what you are able to do. The verb after `can` stays in base form, as in __can deliver__."
+				},
+				"extraExample": {
+					"vi": "Tôi có thể giúp bạn.",
+					"en": "I can help you."
+				}
+			}
+		},
+		{
+			"title": "Nhờ lịch sự với Please",
+			"explanation": "Dùng `Please + động từ` để nhờ ai làm gì một cách lịch sự. Động từ giữ nguyên, ví dụ __Please fill out__.",
+			"example": "Thank you. Please fill out this form.",
+			"category": "grammar",
+			"extraExample": "Please sit down.",
+			"localized": {
+				"title": {
+					"vi": "Nhờ lịch sự với Please",
+					"en": "Polite requests with Please"
+				},
+				"explanation": {
+					"vi": "Dùng `Please + động từ` để nhờ ai làm gì một cách lịch sự. Động từ giữ nguyên, ví dụ __Please fill out__.",
+					"en": "Use `Please + verb` to ask someone politely to do something. The verb stays in base form, as in __Please fill out__."
+				},
+				"extraExample": {
+					"vi": "Mời bạn ngồi.",
+					"en": "Please sit down."
+				}
+			}
+		},
+		{
+			"title": "Hỏi có thể làm gì với Can you",
+			"explanation": "Dùng `Can you + động từ ...?` để hỏi ai có thể làm gì không, ví dụ __Can you find it today?__",
+			"example": "Can you find it today?",
+			"category": "grammar",
+			"extraExample": "Can you help me?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi có thể làm gì với Can you",
+					"en": "Asking with Can you"
+				},
+				"explanation": {
+					"vi": "Dùng `Can you + động từ ...?` để hỏi ai có thể làm gì không, ví dụ __Can you find it today?__",
+					"en": "Use `Can you + verb ...?` to ask if someone is able to do something, as in __Can you find it today?__"
+				},
+				"extraExample": {
+					"vi": "Bạn giúp tôi được không?",
+					"en": "Can you help me?"
+				}
+			}
+		}
+	]
+}

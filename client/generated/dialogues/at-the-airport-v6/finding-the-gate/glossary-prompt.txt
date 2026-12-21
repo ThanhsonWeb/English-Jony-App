@@ -1,0 +1,238 @@
+StudyJony contextual glossary authoring — dialogue: at-the-airport-v6/finding-the-gate
+
+Codex must author meanings offline after the English draft and Vietnamese translations are final.
+Read every line and its translation. Save a separate glossary.json beside draft.json.
+Use the existing schemaVersion 1 glossary and the prepared glossary-template.json.
+Keep lessonId=at-the-airport-v6, dialogueId=finding-the-gate, source line IDs, exact text,
+translation, speaker, tokens, and zero-based word positions unchanged.
+
+Review EVERY word occurrence, not only usefulWords. Write short, natural Vietnamese
+meanings, usually 1–5 words. Never blindly copy a dictionary's first sense.
+Reuse shared entries only when the English word, Vietnamese sense and POS agree;
+split references for repeated words with different senses or grammatical roles.
+Each word entry has word (lowercase English token), meaning and pos (array).
+Optional pron is an IPA array: use trustworthy surface-form IPA, never a lemma's
+IPA for an inflected word or one word's IPA for a whole phrase. Omit unknown IPA.
+Keep useful grammar explanations in optional note fields, hidden in the popup.
+Use a short grammar label when there is no direct Vietnamese translation.
+Identify names as proper names. Do not translate character names as ordinary words.
+
+Preserve individual word entries even inside expressions. Add useful phrase entries
+with pos:["phrase"] and inclusive spans {start,end,text,entry}. Phrase text must
+exactly match the source span, contain at least two words, and never cross punctuation.
+Review usefulWords as candidates; do not force every adjacent word into a phrase.
+Each line has words (entry IDs in token order) and phrases (span array).
+Each character has meaning (name), role and optional note.
+
+Use the English sentence AND its existing Vietnamese translation to select senses.
+Check natural Vietnamese, phrase boundaries, individual meanings, POS and IPA.
+Flag uncertain senses in optional notes for human review; validation is not proof
+of translation accuracy. Never modify an approved glossary automatically.
+No runtime translation API, build-time translation API or dictionary-based meaning generator.
+
+After authoring, run:
+npm run glossary:check -- at-the-airport-v6 finding-the-gate
+Then the existing dialogue:build command validates again before any promotion.
+
+Final source (all lines and useful expressions):
+{
+  "metadata": {
+    "courseId": "at-the-airport-v6",
+    "dialogueId": "finding-the-gate",
+    "title": "Tìm cổng lên máy bay",
+    "level": "a1",
+    "situation": "Ben và Emma nhìn bảng chuyến bay nhưng thấy cổng đã đổi. Họ hỏi nhân viên quầy thông tin và biết đường đến cổng mới.",
+    "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+    "thumbnail": "/dialogue/at-the-airport/thumbnails/finding-the-gate.webp",
+    "a1ContentRulesVersion": 6,
+    "localizationVersion": 1,
+    "teachesContractions": [],
+    "localized": {
+      "courseTitle": {
+        "vi": "Ở sân bay",
+        "en": "At the Airport"
+      },
+      "courseDescription": {
+        "vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+        "en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+      },
+      "title": {
+        "vi": "Tìm cổng lên máy bay",
+        "en": "Finding the Gate"
+      },
+      "description": {
+        "vi": "Ben và Emma nhìn bảng chuyến bay nhưng thấy cổng đã đổi. Họ hỏi nhân viên quầy thông tin và biết đường đến cổng mới.",
+        "en": "Ben and Emma check the flight screen and see the gate has changed. They ask the information desk and learn the way to the new gate."
+      }
+    },
+    "contextualGlossaryVersion": 1
+  },
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "Emma",
+      "text": "Let's check the screen. Where is our flight?",
+      "translation": "Mình xem bảng thông tin nhé. Chuyến bay của mình ở đâu?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-01.mp3"
+    },
+    {
+      "id": 2,
+      "speaker": "Ben",
+      "text": "Look! It says gate C7, not B12.",
+      "translation": "Nhìn kìa! Bảng ghi cổng C7, không phải B12.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-01.mp3"
+    },
+    {
+      "id": 3,
+      "speaker": "Emma",
+      "text": "That's strange. Let's ask someone.",
+      "translation": "Lạ thật. Mình hỏi ai đó đi.",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-02.mp3"
+    },
+    {
+      "id": 4,
+      "speaker": "Ben",
+      "text": "Excuse me. Is this the information desk?",
+      "translation": "Xin lỗi chị. Đây có phải quầy thông tin không ạ?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-02.mp3"
+    },
+    {
+      "id": 5,
+      "speaker": "Sara",
+      "text": "Yes, it is. How can I help?",
+      "translation": "Đúng vậy. Tôi giúp gì được cho anh chị?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-01.mp3"
+    },
+    {
+      "id": 6,
+      "speaker": "Ben",
+      "text": "Our boarding pass says gate B12.",
+      "translation": "Thẻ lên máy bay của bọn em ghi cổng B12.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-03.mp3"
+    },
+    {
+      "id": 7,
+      "speaker": "Sara",
+      "text": "There's a gate change. It's C7 now.",
+      "translation": "Cổng đã đổi rồi. Bây giờ là C7.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-02.mp3"
+    },
+    {
+      "id": 8,
+      "speaker": "Emma",
+      "text": "Where is gate C7, please?",
+      "translation": "Cho em hỏi, cổng C7 ở đâu ạ?",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-03.mp3"
+    },
+    {
+      "id": 9,
+      "speaker": "Sara",
+      "text": "Go straight, then turn left at the café.",
+      "translation": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê.",
+      "practicePriority": "veryImportant",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-03.mp3"
+    },
+    {
+      "id": 10,
+      "speaker": "Ben",
+      "text": "Is it far from here?",
+      "translation": "Từ đây có xa không ạ?",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-04.mp3"
+    },
+    {
+      "id": 11,
+      "speaker": "Sara",
+      "text": "No, it's only five minutes.",
+      "translation": "Không xa. Chỉ năm phút thôi.",
+      "practicePriority": "important",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-04.mp3"
+    },
+    {
+      "id": 12,
+      "speaker": "Emma",
+      "text": "Thank you. Goodbye!",
+      "translation": "Cảm ơn chị. Tạm biệt!",
+      "practicePriority": "simple",
+      "scene": "/dialogue/at-the-airport/finding-the-gate/bg.webp",
+      "audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-04.mp3"
+    }
+  ],
+  "usefulWords": [
+    {
+      "word": "screen",
+      "pronunciation": "/skriːn/",
+      "meaning": "màn hình, bảng thông tin",
+      "example": "Let's check the screen.",
+      "exampleVietnamese": "Mình xem bảng thông tin nhé."
+    },
+    {
+      "word": "strange",
+      "pronunciation": "/streɪndʒ/",
+      "meaning": "lạ, kỳ lạ",
+      "example": "That's strange.",
+      "exampleVietnamese": "Lạ thật."
+    },
+    {
+      "word": "information desk",
+      "pronunciation": "/ˌɪnfərˈmeɪʃn desk/",
+      "meaning": "quầy thông tin",
+      "example": "Is this the information desk?",
+      "exampleVietnamese": "Đây có phải quầy thông tin không ạ?"
+    },
+    {
+      "word": "How can I help?",
+      "pronunciation": "/haʊ kæn aɪ help/",
+      "meaning": "Tôi giúp gì được cho anh chị?",
+      "example": "Yes, it is. How can I help?",
+      "exampleVietnamese": "Đúng vậy. Tôi giúp gì được cho anh chị?"
+    },
+    {
+      "word": "gate change",
+      "pronunciation": "/ɡeɪt tʃeɪndʒ/",
+      "meaning": "việc đổi cổng",
+      "example": "There's a gate change.",
+      "exampleVietnamese": "Cổng đã đổi rồi."
+    },
+    {
+      "word": "go straight",
+      "pronunciation": "/ɡoʊ streɪt/",
+      "meaning": "đi thẳng",
+      "example": "Go straight, then turn left at the café.",
+      "exampleVietnamese": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê."
+    },
+    {
+      "word": "turn left",
+      "pronunciation": "/tɜːrn left/",
+      "meaning": "rẽ trái",
+      "example": "Go straight, then turn left at the café.",
+      "exampleVietnamese": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê."
+    },
+    {
+      "word": "far",
+      "pronunciation": "/fɑːr/",
+      "meaning": "xa",
+      "example": "Is it far from here?",
+      "exampleVietnamese": "Từ đây có xa không ạ?"
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+{
+	"metadata": {
+		"courseId": "at-the-airport-v6",
+		"dialogueId": "finding-the-gate",
+		"title": "Tìm cổng lên máy bay",
+		"level": "a1",
+		"situation": "Ben và Emma nhìn bảng chuyến bay nhưng thấy cổng đã đổi. Họ hỏi nhân viên quầy thông tin và biết đường đến cổng mới.",
+		"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+		"thumbnail": "/dialogue/at-the-airport-v6/thumbnails/finding-the-gate.webp",
+		"a1ContentRulesVersion": 6,
+		"localizationVersion": 1,
+		"teachesContractions": [],
+		"localized": {
+			"courseTitle": {
+				"vi": "Ở sân bay",
+				"en": "At the Airport"
+			},
+			"courseDescription": {
+				"vi": "Học cách làm thủ tục, qua cửa an ninh, tìm cổng và lên máy bay bằng những câu tiếng Anh thật dùng được.",
+				"en": "Learn real English for checking in, going through security, finding your gate and boarding a plane."
+			},
+			"title": {
+				"vi": "Tìm cổng lên máy bay",
+				"en": "Finding the Gate"
+			},
+			"description": {
+				"vi": "Ben và Emma nhìn bảng chuyến bay nhưng thấy cổng đã đổi. Họ hỏi nhân viên quầy thông tin và biết đường đến cổng mới.",
+				"en": "Ben and Emma check the flight screen and see the gate has changed. They ask the information desk and learn the way to the new gate."
+			}
+		},
+		"contextualGlossaryVersion": 1
+	},
+	"dialogue": [
+		{
+			"id": 1,
+			"speaker": "Emma",
+			"text": "Let's check the screen. Where is our flight?",
+			"translation": "Mình xem bảng thông tin nhé. Chuyến bay của mình ở đâu?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"speaker": "Ben",
+			"text": "Look! It says gate C7, not B12.",
+			"translation": "Nhìn kìa! Bảng ghi cổng C7, không phải B12.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"speaker": "Emma",
+			"text": "That's strange. Let's ask someone.",
+			"translation": "Lạ thật. Mình hỏi ai đó đi.",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-02.mp3"
+		},
+		{
+			"id": 4,
+			"speaker": "Ben",
+			"text": "Excuse me. Is this the information desk?",
+			"translation": "Xin lỗi chị. Đây có phải quầy thông tin không ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"speaker": "Sara",
+			"text": "Yes, it is. How can I help?",
+			"translation": "Đúng vậy. Tôi giúp gì được cho anh chị?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-01.mp3"
+		},
+		{
+			"id": 6,
+			"speaker": "Ben",
+			"text": "Our boarding pass says gate B12.",
+			"translation": "Thẻ lên máy bay của bọn em ghi cổng B12.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-03.mp3"
+		},
+		{
+			"id": 7,
+			"speaker": "Sara",
+			"text": "There's a gate change. It's C7 now.",
+			"translation": "Cổng đã đổi rồi. Bây giờ là C7.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-02.mp3"
+		},
+		{
+			"id": 8,
+			"speaker": "Emma",
+			"text": "Where is gate C7, please?",
+			"translation": "Cho em hỏi, cổng C7 ở đâu ạ?",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-03.mp3"
+		},
+		{
+			"id": 9,
+			"speaker": "Sara",
+			"text": "Go straight, then turn left at the café.",
+			"translation": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê.",
+			"practicePriority": "veryImportant",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-03.mp3"
+		},
+		{
+			"id": 10,
+			"speaker": "Ben",
+			"text": "Is it far from here?",
+			"translation": "Từ đây có xa không ạ?",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-04.mp3"
+		},
+		{
+			"id": 11,
+			"speaker": "Sara",
+			"text": "No, it's only five minutes.",
+			"translation": "Không xa. Chỉ năm phút thôi.",
+			"practicePriority": "important",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-04.mp3"
+		},
+		{
+			"id": 12,
+			"speaker": "Emma",
+			"text": "Thank you. Goodbye!",
+			"translation": "Cảm ơn chị. Tạm biệt!",
+			"practicePriority": "simple",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-04.mp3"
+		}
+	],
+	"usefulWords": [
+		{
+			"word": "screen",
+			"pronunciation": "/skriːn/",
+			"meaning": "màn hình, bảng thông tin",
+			"example": "Let's check the screen.",
+			"exampleVietnamese": "Mình xem bảng thông tin nhé."
+		},
+		{
+			"word": "strange",
+			"pronunciation": "/streɪndʒ/",
+			"meaning": "lạ, kỳ lạ",
+			"example": "That's strange.",
+			"exampleVietnamese": "Lạ thật."
+		},
+		{
+			"word": "information desk",
+			"pronunciation": "/ˌɪnfərˈmeɪʃn desk/",
+			"meaning": "quầy thông tin",
+			"example": "Is this the information desk?",
+			"exampleVietnamese": "Đây có phải quầy thông tin không ạ?"
+		},
+		{
+			"word": "How can I help?",
+			"pronunciation": "/haʊ kæn aɪ help/",
+			"meaning": "Tôi giúp gì được cho anh chị?",
+			"example": "Yes, it is. How can I help?",
+			"exampleVietnamese": "Đúng vậy. Tôi giúp gì được cho anh chị?"
+		},
+		{
+			"word": "gate change",
+			"pronunciation": "/ɡeɪt tʃeɪndʒ/",
+			"meaning": "việc đổi cổng",
+			"example": "There's a gate change.",
+			"exampleVietnamese": "Cổng đã đổi rồi."
+		},
+		{
+			"word": "go straight",
+			"pronunciation": "/ɡoʊ streɪt/",
+			"meaning": "đi thẳng",
+			"example": "Go straight, then turn left at the café.",
+			"exampleVietnamese": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê."
+		},
+		{
+			"word": "turn left",
+			"pronunciation": "/tɜːrn left/",
+			"meaning": "rẽ trái",
+			"example": "Go straight, then turn left at the café.",
+			"exampleVietnamese": "Anh chị đi thẳng, rồi rẽ trái ở quán cà phê."
+		},
+		{
+			"word": "far",
+			"pronunciation": "/fɑːr/",
+			"meaning": "xa",
+			"example": "Is it far from here?",
+			"exampleVietnamese": "Từ đây có xa không ạ?"
+		}
+	],
+	"tasks": [
+		{
+			"id": 1,
+			"dialogueLineId": 1,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“check” = xem, kiểm tra. `Let's check the screen` là rủ nhau xem bảng.",
+						"“flight” = chuyến bay. `Where is our flight?` hỏi chuyến bay ở đâu trên bảng."
+					],
+					"en": [
+						"“check” means look to be sure. `Let's check the screen` suggests looking at it together.",
+						"“flight” is the trip by plane. `Where is our flight?` asks where it is on the board."
+					]
+				}
+			},
+			"parts": [
+				"Let's ",
+				" the screen. Where is our ",
+				"?"
+			],
+			"answers": [
+				"check",
+				"flight"
+			],
+			"blankFeedback": [
+				"“check” = xem, kiểm tra. `Let's check the screen` là rủ nhau xem bảng.",
+				"“flight” = chuyến bay. `Where is our flight?` hỏi chuyến bay ở đâu trên bảng."
+			],
+			"speaker": "Emma",
+			"transcript": "Let's check the screen. Where is our flight?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-01.mp3"
+		},
+		{
+			"id": 2,
+			"dialogueLineId": 2,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“says” = ghi. `It says gate C7` nghĩa là bảng ghi cổng C7.",
+						"“not” = không phải. `C7, not B12` là C7 chứ không phải B12."
+					],
+					"en": [
+						"“says” means shows in writing. `It says gate C7` means the screen shows C7.",
+						"“not” shows a contrast. `C7, not B12` means C7 and not B12."
+					]
+				}
+			},
+			"parts": [
+				"Look! It ",
+				" gate C7, ",
+				" B12."
+			],
+			"answers": [
+				"says",
+				"not"
+			],
+			"blankFeedback": [
+				"“says” = ghi. `It says gate C7` nghĩa là bảng ghi cổng C7.",
+				"“not” = không phải. `C7, not B12` là C7 chứ không phải B12."
+			],
+			"speaker": "Ben",
+			"transcript": "Look! It says gate C7, not B12.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Bảng chuyến bay cho thấy điều gì?",
+			"options": [
+				"Chuyến bay bị hủy",
+				"Cổng B12 vẫn như cũ",
+				"Cổng mới là C7",
+				"Chuyến bay đi sớm"
+			],
+			"answer": "Cổng mới là C7",
+			"optionFeedback": [
+				"Bảng không nói chuyến bay bị hủy.",
+				"Bảng ghi `C7, not B12`, nên cổng B12 đã đổi.",
+				"Đúng. Ben đọc `It says gate C7`.",
+				"Không có thông tin về giờ bay sớm hơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Bảng chuyến bay cho thấy điều gì?",
+					"en": "What does the screen show?"
+				},
+				"options": [
+					{
+						"vi": "Chuyến bay bị hủy",
+						"en": "The flight is cancelled"
+					},
+					{
+						"vi": "Cổng B12 vẫn như cũ",
+						"en": "Gate B12 is the same"
+					},
+					{
+						"vi": "Cổng mới là C7",
+						"en": "The new gate is C7"
+					},
+					{
+						"vi": "Chuyến bay đi sớm",
+						"en": "The flight is early"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Bảng không nói chuyến bay bị hủy.",
+						"en": "The screen does not say the flight is cancelled."
+					},
+					{
+						"vi": "Bảng ghi `C7, not B12`, nên cổng B12 đã đổi.",
+						"en": "The screen says `C7, not B12`, so B12 has changed."
+					},
+					{
+						"vi": "Đúng. Ben đọc `It says gate C7`.",
+						"en": "Correct. Ben reads `It says gate C7`."
+					},
+					{
+						"vi": "Không có thông tin về giờ bay sớm hơn.",
+						"en": "Nothing says the flight is earlier."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Look! It says gate C7, not B12.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "`That's strange.` là câu cảm nghĩ ở đầu. Lời rủ theo thứ tự `Let's` + `ask` + `someone`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "`That's strange.` là câu cảm nghĩ ở đầu. Lời rủ theo thứ tự `Let's` + `ask` + `someone`.",
+					"en": "`That's strange.` is the reaction first. The suggestion goes `Let's` + `ask` + `someone`."
+				}
+			},
+			"words": [
+				"strange.",
+				"Let's",
+				"someone.",
+				"That's",
+				"ask"
+			],
+			"answer": "That's strange. Let's ask someone.",
+			"speaker": "Emma",
+			"transcript": "That's strange. Let's ask someone.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 4,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`information desk` = quầy thông tin, nơi hỏi mọi chuyện ở sân bay."
+					],
+					"en": [
+						"`information desk` is where you ask questions in the airport."
+					]
+				}
+			},
+			"parts": [
+				"Excuse me. Is this the ",
+				" desk?"
+			],
+			"answers": [
+				"information"
+			],
+			"blankFeedback": [
+				"`information desk` = quầy thông tin, nơi hỏi mọi chuyện ở sân bay."
+			],
+			"speaker": "Ben",
+			"transcript": "Excuse me. Is this the information desk?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 5,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`How can I help?` = Tôi giúp gì được cho anh chị? Nhân viên hay hỏi câu này."
+					],
+					"en": [
+						"`How can I help?` is what staff say to offer help."
+					]
+				}
+			},
+			"parts": [
+				"Yes, it is. How can I ",
+				"?"
+			],
+			"answers": [
+				"help"
+			],
+			"blankFeedback": [
+				"`How can I help?` = Tôi giúp gì được cho anh chị? Nhân viên hay hỏi câu này."
+			],
+			"speaker": "Sara",
+			"transcript": "Yes, it is. How can I help?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-01.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"mcCategory": "usage",
+			"mcTarget": "Our boarding pass says gate B12",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sara nói `How can I help?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Our boarding pass says gate B12.",
+				"Yes, it is.",
+				"It's only five minutes.",
+				"Go straight, then turn left."
+			],
+			"answer": "Our boarding pass says gate B12.",
+			"optionFeedback": [
+				"Đúng. Ben nói điều mình cần hỏi.",
+				"`Yes, it is.` là câu đáp cho câu hỏi Yes/No, không hợp ở đây.",
+				"Đây là câu nói về thời gian đi bộ, chưa ai hỏi.",
+				"Đây là câu chỉ đường của Sara, không phải lời đáp của Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sara nói `How can I help?` Câu đáp nào tự nhiên nhất?",
+					"en": "Sara says `How can I help?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Our boarding pass says gate B12.",
+						"en": "Our boarding pass says gate B12."
+					},
+					{
+						"vi": "Yes, it is.",
+						"en": "Yes, it is."
+					},
+					{
+						"vi": "It's only five minutes.",
+						"en": "It's only five minutes."
+					},
+					{
+						"vi": "Go straight, then turn left.",
+						"en": "Go straight, then turn left."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói điều mình cần hỏi.",
+						"en": "Correct. Ben says what he needs help with."
+					},
+					{
+						"vi": "`Yes, it is.` là câu đáp cho câu hỏi Yes/No, không hợp ở đây.",
+						"en": "`Yes, it is.` answers a yes/no question, so it does not fit."
+					},
+					{
+						"vi": "Đây là câu nói về thời gian đi bộ, chưa ai hỏi.",
+						"en": "This is about walking time, and nobody asked yet."
+					},
+					{
+						"vi": "Đây là câu chỉ đường của Sara, không phải lời đáp của Ben.",
+						"en": "This is Sara's direction, not Ben's reply."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Our boarding pass says gate B12.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 7,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“change” = thay đổi. `a gate change` là việc đổi cổng."
+					],
+					"en": [
+						"“change” means something is different now. `a gate change` is a new gate."
+					]
+				}
+			},
+			"parts": [
+				"There's a gate ",
+				". It's C7 now."
+			],
+			"answers": [
+				"change"
+			],
+			"blankFeedback": [
+				"“change” = thay đổi. `a gate change` là việc đổi cổng."
+			],
+			"speaker": "Sara",
+			"transcript": "There's a gate change. It's C7 now.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-02.mp3"
+		},
+		{
+			"id": 9,
+			"dialogueLineId": 8,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi nơi chốn bắt đầu bằng `Where is`, rồi đến `gate C7`, và `please` ở cuối.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi nơi chốn bắt đầu bằng `Where is`, rồi đến `gate C7`, và `please` ở cuối.",
+					"en": "A place question starts with `Where is`, then `gate C7`, and `please` goes last."
+				}
+			},
+			"words": [
+				"is",
+				"gate",
+				"C7,",
+				"Where",
+				"please?"
+			],
+			"answer": "Where is gate C7, please?",
+			"speaker": "Emma",
+			"transcript": "Where is gate C7, please?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/emma-03.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 9,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“straight” = thẳng. `Go straight` là cứ đi thẳng.",
+						"“left” = bên trái. `turn left` là rẽ trái."
+					],
+					"en": [
+						"“straight” means without turning. `Go straight` means keep going ahead.",
+						"“left” is the opposite of right. `turn left` means turn to that side."
+					]
+				}
+			},
+			"parts": [
+				"Go ",
+				", then turn ",
+				" at the café."
+			],
+			"answers": [
+				"straight",
+				"left"
+			],
+			"blankFeedback": [
+				"“straight” = thẳng. `Go straight` là cứ đi thẳng.",
+				"“left” = bên trái. `turn left` là rẽ trái."
+			],
+			"speaker": "Sara",
+			"transcript": "Go straight, then turn left at the café.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-03.mp3"
+		},
+		{
+			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sara nói `Go straight, then turn left` để làm gì?",
+			"options": [
+				"Để chỉ đường đến cổng C7",
+				"Để hỏi họ đi đâu",
+				"Để nói chuyến bay đã bay",
+				"Để mời họ ăn ở quán cà phê"
+			],
+			"answer": "Để chỉ đường đến cổng C7",
+			"optionFeedback": [
+				"Đúng. Emma hỏi cổng C7 ở đâu và Sara chỉ đường.",
+				"Họ đã nói mình cần đến cổng nào rồi.",
+				"Không ai nói chuyến bay đã bay.",
+				"Quán cà phê chỉ là mốc để rẽ trái."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sara nói `Go straight, then turn left` để làm gì?",
+					"en": "Why does Sara say `Go straight, then turn left`?"
+				},
+				"options": [
+					{
+						"vi": "Để chỉ đường đến cổng C7",
+						"en": "To show the way to gate C7"
+					},
+					{
+						"vi": "Để hỏi họ đi đâu",
+						"en": "To ask where they are going"
+					},
+					{
+						"vi": "Để nói chuyến bay đã bay",
+						"en": "To say the flight has left"
+					},
+					{
+						"vi": "Để mời họ ăn ở quán cà phê",
+						"en": "To invite them to eat at the café"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma hỏi cổng C7 ở đâu và Sara chỉ đường.",
+						"en": "Correct. Emma asks where gate C7 is and Sara gives directions."
+					},
+					{
+						"vi": "Họ đã nói mình cần đến cổng nào rồi.",
+						"en": "They have already said which gate they need."
+					},
+					{
+						"vi": "Không ai nói chuyến bay đã bay.",
+						"en": "Nobody says the flight has left."
+					},
+					{
+						"vi": "Quán cà phê chỉ là mốc để rẽ trái.",
+						"en": "The café is only a landmark for turning left."
+					}
+				]
+			},
+			"speaker": "Sara",
+			"transcript": "Go straight, then turn left at the café.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-03.mp3"
+		},
+		{
+			"id": 12,
+			"dialogueLineId": 10,
+			"type": "arrangeWords",
+			"instruction": "Sắp xếp các từ thành câu đúng.",
+			"explanation": "Câu hỏi `Is it far` đứng trước, rồi đến `from here`.",
+			"localized": {
+				"title": {
+					"vi": "Sắp xếp câu",
+					"en": "Arrange the words"
+				},
+				"instruction": {
+					"vi": "Sắp xếp các từ thành câu đúng.",
+					"en": "Put the words in the correct order."
+				},
+				"explanation": {
+					"vi": "Câu hỏi `Is it far` đứng trước, rồi đến `from here`.",
+					"en": "The question `Is it far` comes first, then `from here`."
+				}
+			},
+			"words": [
+				"it",
+				"here?",
+				"far",
+				"Is",
+				"from"
+			],
+			"answer": "Is it far from here?",
+			"speaker": "Ben",
+			"transcript": "Is it far from here?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"mcCategory": "grammar",
+			"mcTarget": "Is",
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"question": "Chọn từ đúng: `___ it far from here?`",
+			"options": [
+				"`Are`",
+				"`Is`",
+				"`Do`",
+				"`Does`"
+			],
+			"answer": "`Is`",
+			"optionFeedback": [
+				"`Are` dùng với you, we, they, không dùng với `it`.",
+				"Đúng. Với `it`, câu hỏi bắt đầu bằng `Is`.",
+				"`Do` đi với động từ thường như `have`, không đi với `far`.",
+				"`Does` đi với động từ thường, không đi với `far`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chọn từ đúng: `___ it far from here?`",
+					"en": "Choose the correct word: `___ it far from here?`"
+				},
+				"options": [
+					{
+						"vi": "`Are`",
+						"en": "`Are`"
+					},
+					{
+						"vi": "`Is`",
+						"en": "`Is`"
+					},
+					{
+						"vi": "`Do`",
+						"en": "`Do`"
+					},
+					{
+						"vi": "`Does`",
+						"en": "`Does`"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "`Are` dùng với you, we, they, không dùng với `it`.",
+						"en": "`Are` goes with you, we, they, not with `it`."
+					},
+					{
+						"vi": "Đúng. Với `it`, câu hỏi bắt đầu bằng `Is`.",
+						"en": "Correct. With `it`, the question starts with `Is`."
+					},
+					{
+						"vi": "`Do` đi với động từ thường như `have`, không đi với `far`.",
+						"en": "`Do` goes with action verbs like `have`, not with `far`."
+					},
+					{
+						"vi": "`Does` đi với động từ thường, không đi với `far`.",
+						"en": "`Does` goes with action verbs, not with `far`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Is it far from here?",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/ben-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 11,
+			"type": "fillBlank",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe câu thoại và điền từ còn thiếu.",
+					"en": "Listen to the line and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"“minutes” = phút. `five minutes` là đi bộ khoảng năm phút."
+					],
+					"en": [
+						"“minutes” measures time. `five minutes` is a short walk."
+					]
+				}
+			},
+			"parts": [
+				"No, it's only five ",
+				"."
+			],
+			"answers": [
+				"minutes"
+			],
+			"blankFeedback": [
+				"“minutes” = phút. `five minutes` là đi bộ khoảng năm phút."
+			],
+			"speaker": "Sara",
+			"transcript": "No, it's only five minutes.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-04.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"mcCategory": "comprehension",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cổng C7 cách chỗ họ đứng bao xa?",
+			"options": [
+				"Khoảng mười phút",
+				"Khoảng nửa giờ",
+				"Ngay cạnh quầy",
+				"Khoảng năm phút"
+			],
+			"answer": "Khoảng năm phút",
+			"optionFeedback": [
+				"Sara nói năm phút, không phải mười phút.",
+				"Cổng gần hơn thế nhiều. Chỉ năm phút.",
+				"Sara bảo phải đi thẳng rồi rẽ, nên cổng không ngay cạnh quầy.",
+				"Đúng. Sara nói `it's only five minutes`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cổng C7 cách chỗ họ đứng bao xa?",
+					"en": "How far is gate C7?"
+				},
+				"options": [
+					{
+						"vi": "Khoảng mười phút",
+						"en": "About ten minutes"
+					},
+					{
+						"vi": "Khoảng nửa giờ",
+						"en": "About half an hour"
+					},
+					{
+						"vi": "Ngay cạnh quầy",
+						"en": "Right next to the desk"
+					},
+					{
+						"vi": "Khoảng năm phút",
+						"en": "About five minutes"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sara nói năm phút, không phải mười phút.",
+						"en": "Sara says five minutes, not ten."
+					},
+					{
+						"vi": "Cổng gần hơn thế nhiều. Chỉ năm phút.",
+						"en": "The gate is much closer. It is only five minutes."
+					},
+					{
+						"vi": "Sara bảo phải đi thẳng rồi rẽ, nên cổng không ngay cạnh quầy.",
+						"en": "Sara says to go straight and turn, so it is not right next to the desk."
+					},
+					{
+						"vi": "Đúng. Sara nói `it's only five minutes`.",
+						"en": "Correct. Sara says `it's only five minutes`."
+					}
+				]
+			},
+			"speaker": "Sara",
+			"transcript": "No, it's only five minutes.",
+			"scene": "/dialogue/at-the-airport-v6/finding-the-gate/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-v6/finding-the-gate/audio/sara-04.mp3"
+		},
+		{
+			"id": 16,
+			"type": "dialogueCloze",
+			"localized": {
+				"title": {
+					"vi": "Ôn tập hội thoại",
+					"en": "Review the dialogue"
+				},
+				"instruction": {
+					"vi": "Hoàn thành các chỗ trống trong hội thoại.",
+					"en": "Complete the blanks in the dialogue."
+				}
+			},
+			"lines": [
+				{
+					"dialogueLineId": 1,
+					"speaker": "Emma",
+					"parts": [
+						"Let's check the ",
+						{
+							"id": "1",
+							"blank": "screen"
+						},
+						". Where is our flight?"
+					]
+				},
+				{
+					"dialogueLineId": 2,
+					"speaker": "Ben",
+					"parts": [
+						"Look! It says gate C7, not B12."
+					]
+				},
+				{
+					"dialogueLineId": 3,
+					"speaker": "Emma",
+					"parts": [
+						"That's ",
+						{
+							"id": "2",
+							"blank": "strange"
+						},
+						". Let's ask someone."
+					]
+				},
+				{
+					"dialogueLineId": 4,
+					"speaker": "Ben",
+					"parts": [
+						"Excuse me. Is this the information desk?"
+					]
+				},
+				{
+					"dialogueLineId": 5,
+					"speaker": "Sara",
+					"parts": [
+						"Yes, it is. How can I help?"
+					]
+				},
+				{
+					"dialogueLineId": 6,
+					"speaker": "Ben",
+					"parts": [
+						"Our ",
+						{
+							"id": "3",
+							"blank": "boarding"
+						},
+						" pass says gate B12."
+					]
+				},
+				{
+					"dialogueLineId": 7,
+					"speaker": "Sara",
+					"parts": [
+						"There's a gate change. It's C7 now."
+					]
+				},
+				{
+					"dialogueLineId": 8,
+					"speaker": "Emma",
+					"parts": [
+						"Where is gate C7, ",
+						{
+							"id": "4",
+							"blank": "please"
+						},
+						"?"
+					]
+				},
+				{
+					"dialogueLineId": 9,
+					"speaker": "Sara",
+					"parts": [
+						"Go straight, then turn left at the ",
+						{
+							"id": "5",
+							"blank": "café"
+						},
+						"."
+					]
+				},
+				{
+					"dialogueLineId": 10,
+					"speaker": "Ben",
+					"parts": [
+						"Is it far from here?"
+					]
+				},
+				{
+					"dialogueLineId": 11,
+					"speaker": "Sara",
+					"parts": [
+						"No, it's ",
+						{
+							"id": "6",
+							"blank": "only"
+						},
+						" five minutes."
+					]
+				},
+				{
+					"dialogueLineId": 12,
+					"speaker": "Emma",
+					"parts": [
+						"Thank you. Goodbye!"
+					]
+				}
+			]
+		}
+	],
+	"grammarNotes": [
+		{
+			"title": "Hỏi với Is it ...?",
+			"explanation": "Dùng `Is it ...?` để hỏi một điều có đúng không, ví dụ __Is it far?__ (có xa không?). Trả lời ngắn là __Yes, it is__ hoặc __No, it isn't__.",
+			"example": "Is it far from here?",
+			"category": "grammar",
+			"extraExample": "Is it open today?",
+			"localized": {
+				"title": {
+					"vi": "Hỏi với Is it ...?",
+					"en": "Questions with Is it"
+				},
+				"explanation": {
+					"vi": "Dùng `Is it ...?` để hỏi một điều có đúng không, ví dụ __Is it far?__ (có xa không?). Trả lời ngắn là __Yes, it is__ hoặc __No, it isn't__.",
+					"en": "Use `Is it ...?` to ask if something is true, such as __Is it far?__ A short answer is __Yes, it is__ or __No, it isn't__."
+				},
+				"extraExample": {
+					"vi": "Hôm nay nó có mở cửa không?",
+					"en": "Is it open today?"
+				}
+			}
+		},
+		{
+			"title": "Chỉ đường bằng câu mệnh lệnh",
+			"explanation": "Khi chỉ đường, bắt đầu câu bằng động từ: `Go straight`, `Turn left`. Không cần nói `you` ở đầu câu.",
+			"example": "Go straight, then turn left at the café.",
+			"category": "grammar",
+			"extraExample": "Turn right at the shop.",
+			"localized": {
+				"title": {
+					"vi": "Chỉ đường bằng câu mệnh lệnh",
+					"en": "Giving directions"
+				},
+				"explanation": {
+					"vi": "Khi chỉ đường, bắt đầu câu bằng động từ: `Go straight`, `Turn left`. Không cần nói `you` ở đầu câu.",
+					"en": "When you give directions, start with the verb: `Go straight`, `Turn left`. You do not need `you` at the start."
+				},
+				"extraExample": {
+					"vi": "Rẽ phải ở cửa hàng.",
+					"en": "Turn right at the shop."
+				}
+			}
+		},
+		{
+			"title": "Dùng There's để nói có gì",
+			"explanation": "`There's` + một thứ để nói có gì đó, ví dụ __There's a gate change__. Nếu có nhiều thứ thì dùng `There are`.",
+			"example": "There's a gate change. It's C7 now.",
+			"category": "grammar",
+			"extraExample": "There's a bag on the chair.",
+			"localized": {
+				"title": {
+					"vi": "Dùng There's để nói có gì",
+					"en": "Using There's to say something exists"
+				},
+				"explanation": {
+					"vi": "`There's` + một thứ để nói có gì đó, ví dụ __There's a gate change__. Nếu có nhiều thứ thì dùng `There are`.",
+					"en": "`There's` + one thing says something exists, as in __There's a gate change__. For many things, use `There are`."
+				},
+				"extraExample": {
+					"vi": "Có một cái túi trên ghế.",
+					"en": "There's a bag on the chair."
+				}
+			}
+		}
+	]
+}

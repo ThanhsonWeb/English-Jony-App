@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "at-the-airport-a2-v4",
+  "dialogueId": "finding-the-gate",
+  "characters": {
+    "Emma": {
+      "meaning": "Emma",
+      "role": ""
+    },
+    "Ben": {
+      "meaning": "Ben",
+      "role": ""
+    },
+    "Sara": {
+      "meaning": "Sara",
+      "role": ""
+    }
+  },
+  "entries": {
+    "word-our": {
+      "word": "our",
+      "meaning": "",
+      "pos": []
+    },
+    "word-flight": {
+      "word": "flight",
+      "meaning": "",
+      "pos": []
+    },
+    "word-leaves": {
+      "word": "leaves",
+      "meaning": "",
+      "pos": []
+    },
+    "word-at": {
+      "word": "at",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ten": {
+      "word": "ten",
+      "meaning": "",
+      "pos": []
+    },
+    "word-forty-five": {
+      "word": "forty-five",
+      "meaning": "",
+      "pos": []
+    },
+    "word-so": {
+      "word": "so",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we": {
+      "word": "we",
+      "meaning": "",
+      "pos": []
+    },
+    "word-should": {
+      "word": "should",
+      "meaning": "",
+      "pos": []
+    },
+    "word-check": {
+      "word": "check",
+      "meaning": "",
+      "pos": []
+    },
+    "word-the": {
+      "word": "the",
+      "meaning": "",
+      "pos": []
+    },
+    "word-screen": {
+      "word": "screen",
+      "meaning": "",
+      "pos": []
+    },
+    "word-look": {
+      "word": "look",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it": {
+      "word": "it",
+      "meaning": "",
+      "pos": []
+    },
+    "word-says": {
+      "word": "says",
+      "meaning": "",
+      "pos": []
+    },
+    "word-gate": {
+      "word": "gate",
+      "meaning": "",
+      "pos": []
+    },
+    "word-c": {
+      "word": "c",
+      "meaning": "",
+      "pos": []
+    },
+    "word-but": {
+      "word": "but",
+      "meaning": "",
+      "pos": []
+    },
+    "word-boarding": {
+      "word": "boarding",
+      "meaning": "",
+      "pos": []
+    },
+    "word-passes": {
+      "word": "passes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-say": {
+      "word": "say",
+      "meaning": "",
+      "pos": []
+    },
+    "word-b": {
+      "word": "b",
+      "meaning": "",
+      "pos": []
+    },
+    "word-that's": {
+      "word": "that's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-odd": {
+      "word": "odd",
+      "meaning": "",
+      "pos": []
+    },
+    "word-didn't": {
+      "word": "didn't",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hear": {
+      "word": "hear",
+      "meaning": "",
+      "pos": []
+    },
+    "word-any": {
+      "word": "any",
+      "meaning": "",
+      "pos": []
+    },
+    "word-announcement": {
+      "word": "announcement",
+      "meaning": "",
+      "pos": []
+    },
+    "word-about": {
+      "word": "about",
+      "meaning": "",
+      "pos": []
+    },
+    "word-a": {
+      "word": "a",
+      "meaning": "",
+      "pos": []
+    },
+    "word-change": {
+      "word": "change",
+      "meaning": "",
+      "pos": []
+    },
+    "word-let's": {
+      "word": "let's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ask": {
+      "word": "ask",
+      "meaning": "",
+      "pos": []
+    },
+    "word-information": {
+      "word": "information",
+      "meaning": "",
+      "pos": []
+    },
+    "word-desk": {
+      "word": "desk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-maybe": {
+      "word": "maybe",
+      "meaning": "",
+      "pos": []
+    },
+    "word-they": {
+      "word": "they",
+      "meaning": "",
+      "pos": []
+    },
+    "word-know": {
+      "word": "know",
+      "meaning": "",
+      "pos": []
+    },
+    "word-what": {
+      "word": "what",
+      "meaning": "",
+      "pos": []
+    },
+    "word-happened": {
+      "word": "happened",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hello": {
+      "word": "hello",
+      "meaning": "",
+      "pos": []
+    },
+    "word-how": {
+      "word": "how",
+      "meaning": "",
+      "pos": []
+    },
+    "word-can": {
+      "word": "can",
+      "meaning": "",
+      "pos": []
+    },
+    "word-i": {
+      "word": "i",
+      "meaning": "",
+      "pos": []
+    },
+    "word-help": {
+      "word": "help",
+      "meaning": "",
+      "pos": []
+    },
+    "word-you": {
+      "word": "you",
+      "meaning": "",
+      "pos": []
+    },
+    "word-today": {
+      "word": "today",
+      "meaning": "",
+      "pos": []
+    },
+    "word-pass": {
+      "word": "pass",
+      "meaning": "",
+      "pos": []
+    },
+    "word-shows": {
+      "word": "shows",
+      "meaning": "",
+      "pos": []
+    },
+    "word-yes": {
+      "word": "yes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-airline": {
+      "word": "airline",
+      "meaning": "",
+      "pos": []
+    },
+    "word-changed": {
+      "word": "changed",
+      "meaning": "",
+      "pos": []
+    },
+    "word-twenty": {
+      "word": "twenty",
+      "meaning": "",
+      "pos": []
+    },
+    "word-minutes": {
+      "word": "minutes",
+      "meaning": "",
+      "pos": []
+    },
+    "word-ago": {
+      "word": "ago",
+      "meaning": "",
+      "pos": []
+    },
+    "word-see": {
+      "word": "see",
+      "meaning": "",
+      "pos": []
+    },
+    "word-is": {
+      "word": "is",
+      "meaning": "",
+      "pos": []
+    },
+    "word-far": {
+      "word": "far",
+      "meaning": "",
+      "pos": []
+    },
+    "word-from": {
+      "word": "from",
+      "meaning": "",
+      "pos": []
+    },
+    "word-here": {
+      "word": "here",
+      "meaning": "",
+      "pos": []
+    },
+    "word-it's": {
+      "word": "it's",
+      "meaning": "",
+      "pos": []
+    },
+    "word-farther": {
+      "word": "farther",
+      "meaning": "",
+      "pos": []
+    },
+    "word-than": {
+      "word": "than",
+      "meaning": "",
+      "pos": []
+    },
+    "word-walk": {
+      "word": "walk",
+      "meaning": "",
+      "pos": []
+    },
+    "word-there": {
+      "word": "there",
+      "meaning": "",
+      "pos": []
+    },
+    "word-in": {
+      "word": "in",
+      "meaning": "",
+      "pos": []
+    },
+    "word-fine": {
+      "word": "fine",
+      "meaning": "",
+      "pos": []
+    },
+    "word-do": {
+      "word": "do",
+      "meaning": "",
+      "pos": []
+    },
+    "word-get": {
+      "word": "get",
+      "meaning": "",
+      "pos": []
+    },
+    "word-go": {
+      "word": "go",
+      "meaning": "",
+      "pos": []
+    },
+    "word-straight": {
+      "word": "straight",
+      "meaning": "",
+      "pos": []
+    },
+    "word-past": {
+      "word": "past",
+      "meaning": "",
+      "pos": []
+    },
+    "word-café": {
+      "word": "café",
+      "meaning": "",
+      "pos": []
+    },
+    "word-then": {
+      "word": "then",
+      "meaning": "",
+      "pos": []
+    },
+    "word-turn": {
+      "word": "turn",
+      "meaning": "",
+      "pos": []
+    },
+    "word-left": {
+      "word": "left",
+      "meaning": "",
+      "pos": []
+    },
+    "word-big": {
+      "word": "big",
+      "meaning": "",
+      "pos": []
+    },
+    "word-clock": {
+      "word": "clock",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thanks": {
+      "word": "thanks",
+      "meaning": "",
+      "pos": []
+    },
+    "word-if": {
+      "word": "if",
+      "meaning": "",
+      "pos": []
+    },
+    "word-hurry": {
+      "word": "hurry",
+      "meaning": "",
+      "pos": []
+    },
+    "word-we'll": {
+      "word": "we'll",
+      "meaning": "",
+      "pos": []
+    },
+    "word-arrive": {
+      "word": "arrive",
+      "meaning": "",
+      "pos": []
+    },
+    "word-before": {
+      "word": "before",
+      "meaning": "",
+      "pos": []
+    },
+    "word-starts": {
+      "word": "starts",
+      "meaning": "",
+      "pos": []
+    },
+    "word-have": {
+      "word": "have",
+      "meaning": "",
+      "pos": []
+    },
+    "word-enough": {
+      "word": "enough",
+      "meaning": "",
+      "pos": []
+    },
+    "word-time": {
+      "word": "time",
+      "meaning": "",
+      "pos": []
+    },
+    "word-because": {
+      "word": "because",
+      "meaning": "",
+      "pos": []
+    },
+    "word-great": {
+      "word": "great",
+      "meaning": "",
+      "pos": []
+    },
+    "word-thank": {
+      "word": "thank",
+      "meaning": "",
+      "pos": []
+    },
+    "word-very": {
+      "word": "very",
+      "meaning": "",
+      "pos": []
+    },
+    "word-much": {
+      "word": "much",
+      "meaning": "",
+      "pos": []
+    },
+    "word-for": {
+      "word": "for",
+      "meaning": "",
+      "pos": []
+    },
+    "word-your": {
+      "word": "your",
+      "meaning": "",
+      "pos": []
+    },
+    "word-goodbye": {
+      "word": "goodbye",
+      "meaning": "",
+      "pos": []
+    }
+  },
+  "lines": {
+    "1": {
+      "speaker": "Emma",
+      "text": "Our flight leaves at ten forty-five, so we should check the screen.",
+      "translation": "Chuyến bay của mình cất cánh lúc mười giờ bốn mươi lăm, nên mình nên xem bảng thông tin.",
+      "tokens": [
+        "Our",
+        "flight",
+        "leaves",
+        "at",
+        "ten",
+        "forty-five",
+        "so",
+        "we",
+        "should",
+        "check",
+        "the",
+        "screen"
+      ],
+      "words": [
+        "word-our",
+        "word-flight",
+        "word-leaves",
+        "word-at",
+        "word-ten",
+        "word-forty-five",
+        "word-so",
+        "word-we",
+        "word-should",
+        "word-check",
+        "word-the",
+        "word-screen"
+      ],
+      "phrases": []
+    },
+    "2": {
+      "speaker": "Ben",
+      "text": "Look! It says gate C7, but our boarding passes say B12.",
+      "translation": "Nhìn kìa! Bảng ghi cổng C7, nhưng thẻ lên máy bay của mình ghi B12.",
+      "tokens": [
+        "Look",
+        "It",
+        "says",
+        "gate",
+        "C",
+        "but",
+        "our",
+        "boarding",
+        "passes",
+        "say",
+        "B"
+      ],
+      "words": [
+        "word-look",
+        "word-it",
+        "word-says",
+        "word-gate",
+        "word-c",
+        "word-but",
+        "word-our",
+        "word-boarding",
+        "word-passes",
+        "word-say",
+        "word-b"
+      ],
+      "phrases": []
+    },
+    "3": {
+      "speaker": "Emma",
+      "text": "That's odd. We didn't hear any announcement about a change.",
+      "translation": "Lạ thật. Mình đâu có nghe thông báo nào về việc đổi cổng.",
+      "tokens": [
+        "That's",
+        "odd",
+        "We",
+        "didn't",
+        "hear",
+        "any",
+        "announcement",
+        "about",
+        "a",
+        "change"
+      ],
+      "words": [
+        "word-that's",
+        "word-odd",
+        "word-we",
+        "word-didn't",
+        "word-hear",
+        "word-any",
+        "word-announcement",
+        "word-about",
+        "word-a",
+        "word-change"
+      ],
+      "phrases": []
+    },
+    "4": {
+      "speaker": "Ben",
+      "text": "Let's ask at the information desk. Maybe they know what happened.",
+      "translation": "Mình hỏi ở quầy thông tin đi. Có thể họ biết chuyện gì đã xảy ra.",
+      "tokens": [
+        "Let's",
+        "ask",
+        "at",
+        "the",
+        "information",
+        "desk",
+        "Maybe",
+        "they",
+        "know",
+        "what",
+        "happened"
+      ],
+      "words": [
+        "word-let's",
+        "word-ask",
+        "word-at",
+        "word-the",
+        "word-information",
+        "word-desk",
+        "word-maybe",
+        "word-they",
+        "word-know",
+        "word-what",
+        "word-happened"
+      ],
+      "phrases": []
+    },
+    "5": {
+      "speaker": "Sara",
+      "text": "Hello! How can I help you today?",
+      "translation": "Xin chào! Hôm nay tôi giúp gì được cho anh chị?",
+      "tokens": [
+        "Hello",
+        "How",
+        "can",
+        "I",
+        "help",
+        "you",
+        "today"
+      ],
+      "words": [
+        "word-hello",
+        "word-how",
+        "word-can",
+        "word-i",
+        "word-help",
+        "word-you",
+        "word-today"
+      ],
+      "phrases": []
+    },
+    "6": {
+      "speaker": "Emma",
+      "text": "Our boarding pass says B12, but the screen shows C7.",
+      "translation": "Thẻ lên máy bay của bọn em ghi B12, nhưng bảng thông tin lại ghi C7.",
+      "tokens": [
+        "Our",
+        "boarding",
+        "pass",
+        "says",
+        "B",
+        "but",
+        "the",
+        "screen",
+        "shows",
+        "C"
+      ],
+      "words": [
+        "word-our",
+        "word-boarding",
+        "word-pass",
+        "word-says",
+        "word-b",
+        "word-but",
+        "word-the",
+        "word-screen",
+        "word-shows",
+        "word-c"
+      ],
+      "phrases": []
+    },
+    "7": {
+      "speaker": "Sara",
+      "text": "Yes, the airline changed the gate about twenty minutes ago.",
+      "translation": "Vâng, hãng bay đã đổi cổng cách đây khoảng hai mươi phút.",
+      "tokens": [
+        "Yes",
+        "the",
+        "airline",
+        "changed",
+        "the",
+        "gate",
+        "about",
+        "twenty",
+        "minutes",
+        "ago"
+      ],
+      "words": [
+        "word-yes",
+        "word-the",
+        "word-airline",
+        "word-changed",
+        "word-the",
+        "word-gate",
+        "word-about",
+        "word-twenty",
+        "word-minutes",
+        "word-ago"
+      ],
+      "phrases": []
+    },
+    "8": {
+      "speaker": "Ben",
+      "text": "I see. Is gate C7 far from here?",
+      "translation": "Em hiểu rồi. Cổng C7 có xa chỗ này không ạ?",
+      "tokens": [
+        "I",
+        "see",
+        "Is",
+        "gate",
+        "C",
+        "far",
+        "from",
+        "here"
+      ],
+      "words": [
+        "word-i",
+        "word-see",
+        "word-is",
+        "word-gate",
+        "word-c",
+        "word-far",
+        "word-from",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "9": {
+      "speaker": "Sara",
+      "text": "It's farther than B12, but you can walk there in ten minutes.",
+      "translation": "Xa hơn cổng B12, nhưng anh chị đi bộ khoảng mười phút là tới.",
+      "tokens": [
+        "It's",
+        "farther",
+        "than",
+        "B",
+        "but",
+        "you",
+        "can",
+        "walk",
+        "there",
+        "in",
+        "ten",
+        "minutes"
+      ],
+      "words": [
+        "word-it's",
+        "word-farther",
+        "word-than",
+        "word-b",
+        "word-but",
+        "word-you",
+        "word-can",
+        "word-walk",
+        "word-there",
+        "word-in",
+        "word-ten",
+        "word-minutes"
+      ],
+      "phrases": []
+    },
+    "10": {
+      "speaker": "Emma",
+      "text": "That's fine. How do we get there from here?",
+      "translation": "Vậy cũng được. Từ đây bọn em đi đến đó bằng cách nào ạ?",
+      "tokens": [
+        "That's",
+        "fine",
+        "How",
+        "do",
+        "we",
+        "get",
+        "there",
+        "from",
+        "here"
+      ],
+      "words": [
+        "word-that's",
+        "word-fine",
+        "word-how",
+        "word-do",
+        "word-we",
+        "word-get",
+        "word-there",
+        "word-from",
+        "word-here"
+      ],
+      "phrases": []
+    },
+    "11": {
+      "speaker": "Sara",
+      "text": "Go straight past the café, then turn left at the big clock.",
+      "translation": "Đi thẳng qua quán cà phê, rồi rẽ trái ở chỗ chiếc đồng hồ lớn.",
+      "tokens": [
+        "Go",
+        "straight",
+        "past",
+        "the",
+        "café",
+        "then",
+        "turn",
+        "left",
+        "at",
+        "the",
+        "big",
+        "clock"
+      ],
+      "words": [
+        "word-go",
+        "word-straight",
+        "word-past",
+        "word-the",
+        "word-café",
+        "word-then",
+        "word-turn",
+        "word-left",
+        "word-at",
+        "word-the",
+        "word-big",
+        "word-clock"
+      ],
+      "phrases": []
+    },
+    "12": {
+      "speaker": "Ben",
+      "text": "Thanks. If we hurry, we'll arrive before boarding starts.",
+      "translation": "Cảm ơn chị. Nếu bọn em đi nhanh, bọn em sẽ đến trước giờ lên máy bay.",
+      "tokens": [
+        "Thanks",
+        "If",
+        "we",
+        "hurry",
+        "we'll",
+        "arrive",
+        "before",
+        "boarding",
+        "starts"
+      ],
+      "words": [
+        "word-thanks",
+        "word-if",
+        "word-we",
+        "word-hurry",
+        "word-we'll",
+        "word-arrive",
+        "word-before",
+        "word-boarding",
+        "word-starts"
+      ],
+      "phrases": []
+    },
+    "13": {
+      "speaker": "Sara",
+      "text": "You have enough time because boarding starts in twenty minutes.",
+      "translation": "Anh chị có đủ thời gian vì còn hai mươi phút nữa mới lên máy bay.",
+      "tokens": [
+        "You",
+        "have",
+        "enough",
+        "time",
+        "because",
+        "boarding",
+        "starts",
+        "in",
+        "twenty",
+        "minutes"
+      ],
+      "words": [
+        "word-you",
+        "word-have",
+        "word-enough",
+        "word-time",
+        "word-because",
+        "word-boarding",
+        "word-starts",
+        "word-in",
+        "word-twenty",
+        "word-minutes"
+      ],
+      "phrases": []
+    },
+    "14": {
+      "speaker": "Emma",
+      "text": "Great. Thank you very much for your help. Goodbye!",
+      "translation": "Tuyệt. Cảm ơn chị rất nhiều đã giúp. Tạm biệt!",
+      "tokens": [
+        "Great",
+        "Thank",
+        "you",
+        "very",
+        "much",
+        "for",
+        "your",
+        "help",
+        "Goodbye"
+      ],
+      "words": [
+        "word-great",
+        "word-thank",
+        "word-you",
+        "word-very",
+        "word-much",
+        "word-for",
+        "word-your",
+        "word-help",
+        "word-goodbye"
+      ],
+      "phrases": []
+    }
+  }
+}

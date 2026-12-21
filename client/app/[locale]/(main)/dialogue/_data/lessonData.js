@@ -42,6 +42,10 @@ import coffeeShopV6Course from "./courses/coffee-shop-v6";
 import coffeeShopA2V4Course from "./courses/coffee-shop-a2-v4";
 import groceryStoreV6Course from "./courses/grocery-store-v6";
 import groceryStoreA2V4Course from "./courses/grocery-store-a2-v4";
+import atTheAirportA2V4Course from "./courses/at-the-airport-a2-v4";
+import atTheAirportV6Course from "./courses/at-the-airport-v6";
+import arrivingInChicagoV6Course from "./courses/arriving-in-chicago-v6";
+import arrivingInChicagoA2V4Course from "./courses/arriving-in-chicago-a2-v4";
 
 export const lessonData = {
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
@@ -72,6 +76,10 @@ export const lessonData = {
    [tenA2V4Course.id]: withDialogueLocalization(tenA2V4Course),
    [lieA2V4Course.id]: withDialogueLocalization(lieA2V4Course),
    [surpriseA2V4Course.id]: withDialogueLocalization(surpriseA2V4Course),
+   [atTheAirportV6Course.id]: withDialogueLocalization(atTheAirportV6Course),
+   [atTheAirportA2V4Course.id]: withDialogueLocalization(atTheAirportA2V4Course),
+   [arrivingInChicagoV6Course.id]: withDialogueLocalization(arrivingInChicagoV6Course),
+   [arrivingInChicagoA2V4Course.id]: withDialogueLocalization(arrivingInChicagoA2V4Course),
    // Replaced by the v6/v4 courses above. Kept so old links and saved progress still open.
    [coffeeShopCourse.id]: withDialogueLocalization(coffeeShopCourse),
    [coffeeShopA2Course.id]: withDialogueLocalization(coffeeShopA2Course),
