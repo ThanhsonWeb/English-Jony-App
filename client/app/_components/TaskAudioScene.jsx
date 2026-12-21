@@ -46,6 +46,12 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	const [showFinishedCaptionBackground, setShowFinishedCaptionBackground] =
 		useState(false);
 	const playbackRateRef = useRef(playbackRate);
+	// A task may play 2-3 dialogue lines in a row (task.clips); otherwise just its own line.
+	const [clipIndex, setClipIndex] = useState(0);
+	const playClipRef = useRef(null);
+	const clips = task.clips;
+	const clip = clips?.[clipIndex] ?? { audioUrl: task.audioUrl, transcript: task.transcript,
+		translation: task.translation, character: task.character, line: dialogueLine };
 
 	useEffect(() => {
 		if (!showSpeedMenu) return;
@@ -61,15 +67,15 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		if (audioRef.current) audioRef.current.playbackRate = playbackRate;
 	}, [playbackRate]);
 
-	const characterImage = task.character?.image;
+	const characterImage = clip.character?.image;
 	const hasScene = Boolean(task.scene);
-	const hasAudio = Boolean(task.audioUrl);
+	const hasAudio = Boolean(clip.audioUrl);
 
 	const characterDirectory = characterImage
 		? characterImage.slice(0, characterImage.lastIndexOf("/") + 1)
 		: "";
 
-	const isMaria = task.character?.name?.toLowerCase() === "maria";
+	const isMaria = clip.character?.name?.toLowerCase() === "maria";
 	const canBlink = Boolean(isMaria && characterImage);
 	const eyesClosed = canBlink
 		? `${characterDirectory}eyes-closed.png`
@@ -110,9 +116,29 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		};
 	}, [canBlink]);
 
+	// The new clip only has its audio source after React renders, so play it from the effect below.
+	function goToClip(index, delay) {
+		playClipRef.current = delay;
+		setClipIndex(index);
+		setSelectedLookup(null);
+		setShowCharacter(true);
+		setIsAudioFinished(false);
+		setShowFinishedCaptionBackground(false);
+		setIsPlaying(true);
+	}
+
+	useEffect(() => {
+		const delay = playClipRef.current;
+		if (delay === null) return;
+		playClipRef.current = null;
+		void playbackRef.current?.play(delay);
+	}, [clipIndex]);
+
 	async function startSpeaking() {
 		const audio = audioRef.current;
 		if (!audio) return;
+
+		if (clipIndex > 0 && audio.ended) return goToClip(0, 0);
 
 		const delay = showCharacter ? 0 : 450;
 		setShowCharacter(true);
@@ -144,6 +170,8 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	async function replayAudio() {
 		const audio = audioRef.current;
 		if (!audio) return;
+
+		if (clipIndex > 0) return goToClip(0, 0);
 
 		audio.currentTime = 0;
 		audio.playbackRate = playbackRateRef.current;
@@ -185,7 +213,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	}
 
 	function handleTranslate() {
-		if (!task.translation) return;
+		if (!clip.translation) return;
 
 		setShowTranslation((current) => !current);
 	}
@@ -236,8 +264,8 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	}, [selectedLookup, showSubtitleText]);
 
 	function handleSubtitleWordClick(clickedWordIndex, event) {
-		const line = dialogueLine?.text === task.transcript
-			? dialogueLine : { text: task.transcript };
+		const line = clip.line?.text === clip.transcript
+			? clip.line : { text: clip.transcript };
 		const lookup = findLessonLookup({ lessonId, dialogueId, line, clickedWordIndex });
 		if (!lookup) { setSelectedLookup(null); return; }
 		const bounds = event.currentTarget.getBoundingClientRect();
@@ -269,7 +297,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 					{hasScene && (
 						<A2MediaImage
 							src={task.scene}
-							alt={t("sceneAlt", { character: task.character?.name || t("sceneCharacter") })}
+							alt={t("sceneAlt", { character: clip.character?.name || t("sceneCharacter") })}
 							fill
 							priority
 							quality={DIALOGUE_IMAGE_QUALITY}
@@ -290,7 +318,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 							{/* Original character */}
 							<Image
 								src={characterImage}
-								alt={task.character.name}
+								alt={clip.character.name}
 								fill
 								priority
 								quality={DIALOGUE_IMAGE_QUALITY}
@@ -318,18 +346,18 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 						<div className="sj-caption-panel absolute inset-x-0 bottom-0 z-20 bg-black/55 px-4 py-3 text-center backdrop-blur-md sm:px-6">
 							<div key={showSubtitleText ? "visible" : "hidden"} className={showSubtitleText ? "sj-caption-text" : "invisible"}>
 								<p className="dialogue-subtitle-speaker text-sm font-bold">
-									{task.character?.name}
+									{clip.character?.name}
 								</p>
 
 								<p className="dialogue-subtitle-text mt-1 text-sm font-medium text-white sm:text-lg">
-									{lessonId && dialogueId && task.transcript
-										? renderSubtitleTokens(task.transcript, handleSubtitleWordClick, selectedLookup)
-										: task.transcript}
+									{lessonId && dialogueId && clip.transcript
+										? renderSubtitleTokens(clip.transcript, handleSubtitleWordClick, selectedLookup)
+										: clip.transcript}
 								</p>
 
-								{showTranslation && task.translation && (
+								{showTranslation && clip.translation && (
 									<p className="dialogue-subtitle-translation sj-caption-text mt-2 text-sm">
-										{task.translation}
+										{clip.translation}
 									</p>
 								)}
 							</div>
@@ -340,7 +368,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 				{hasAudio && (
 					<audio
 						ref={audioRef}
-						src={task.audioUrl}
+						src={clip.audioUrl}
 						preload="metadata"
 					onError={() => playbackRef.current?.handleError()}
 						onLoadedMetadata={(event) => {
@@ -353,6 +381,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 						}}
 						onPause={() => setIsPlaying(false)}
 						onEnded={() => {
+							if (clips && clipIndex < clips.length - 1) return goToClip(clipIndex + 1, 300);
 							playbackRef.current?.finish();
 							setIsPlaying(false);
 							setIsAudioFinished(true);
@@ -455,7 +484,9 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 			</div>
 			<DialogueWordPopup lookup={showSubtitleText ? selectedLookup : null}
 				popupRef={dictionaryPopupRef} onPronounce={pronounceLookup}
-				onSwitch={(switchTo) => setSelectedLookup((current) => ({ ...current, ...switchTo }))} />
+				onSwitch={(switchTo) => setSelectedLookup((current) => ({ ...current, ...switchTo }))}
+				example={{ english: clip.transcript, vietnamese: clip.translation }}
+				source={{ lessonId, dialogueId }} />
 		</div>
 	);
 });

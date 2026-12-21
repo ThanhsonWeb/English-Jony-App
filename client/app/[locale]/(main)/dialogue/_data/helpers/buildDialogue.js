@@ -81,6 +81,15 @@ export function buildGeneratedDialogueTasks(draft, characterImages) {
 				instructionGrammar: task.showGrammarBeforeQuestion ? findGrammarNoteForTask(draft, task) : undefined,
 			};
 
+			// Questions that need context play several lines in a row, each with its own speaker.
+			if (task.playLineIds?.length > 1) {
+				sharedFields.clips = task.playLineIds.map((lineId) => {
+					const line = draft.dialogue.find((item) => String(item.id) === String(lineId));
+					return { audioUrl: line.audioUrl, transcript: line.text, translation: line.translation, line,
+						character: { name: line.speaker, image: characterImages[line.speaker] } };
+				});
+			}
+
 			if (task.type !== "fillBlank") return sharedFields;
 			if (
 				(Array.isArray(task.parts) && Array.isArray(task.answers)) ||

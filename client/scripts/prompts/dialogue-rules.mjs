@@ -71,6 +71,13 @@ export const structureRules = Object.freeze({
 	a2V4MinConnectorLines: 3,
 	a2V4Connectors: ["because", "so", "when", "but", "if"],
 	a2V4MinGrammarForms: 2,
+	// A2 v5 (future courses): how many blanks across a lesson may hide a 2-3 word phrase.
+	a2V5PhraseBlanksRange: { min: 1, max: 4 },
+	// A2 v5 quiz: fewer questions, mostly on lines without blanks.
+	a2V5MultipleChoiceRange: { min: 6, max: 8 },
+	a2V5QuizTypeRanges: { comprehension: [2, 4], intent: [1, 2], grammar: [1, 1], response: [1, 2] },
+	a2V5EnglishOptionMaxWords: 10,
+	a2V5PlayLinesRange: { min: 2, max: 3 },
 	boilerplateFeedbackPatterns: [
 		"dùng để diễn đạt",
 		"phù hợp với tình huống",

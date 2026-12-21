@@ -447,6 +447,45 @@ function validateDialogueClozeTask(
 	});
 }
 
+// A2 v5 quiz: never re-ask a blanked line on its own, keep English options short and not copied from the subtitle.
+function validateA2V5Quiz(tasks, dialogueLines, errors) {
+	const lineById = new Map(dialogueLines.map((line) => [line.id, line]));
+	const fillIndex = new Map();
+	tasks.forEach((task, index) => { if (task?.type === "fillBlank") fillIndex.set(task.dialogueLineId, index); });
+	const { a2V5PlayLinesRange: playRange, a2V5EnglishOptionMaxWords: maxWords } = structureRules;
+
+	tasks.forEach((task, index) => {
+		if (task?.type !== "multipleChoice") {
+			if (task?.playLineIds !== undefined) errors.push(`Task ${task.id}: only multipleChoice may use playLineIds.`);
+			return;
+		}
+		const label = `Task ${task.id}`;
+		const ids = task.playLineIds;
+		if (ids !== undefined) {
+			if (!Array.isArray(ids) || ids.length < playRange.min || ids.length > playRange.max ||
+				ids.some((id, i) => !lineById.has(id) || (i > 0 && id !== ids[i - 1] + 1))) {
+				errors.push(`${label}: playLineIds must be ${playRange.min}-${playRange.max} consecutive dialogue lines.`);
+				return;
+			}
+			if (!ids.includes(task.dialogueLineId)) errors.push(`${label}: playLineIds must include dialogueLineId ${task.dialogueLineId}.`);
+			for (const id of ids) {
+				if (fillIndex.get(id) > index) errors.push(`${label}: line ${id} is played before its Fill Blank task and would give away the answer.`);
+			}
+		} else if (fillIndex.has(task.dialogueLineId)) {
+			errors.push(`${label}: A2 v5 does not quiz a single line that already has a Fill Blank task (line ${task.dialogueLineId}).`);
+		}
+		if (/^\s*`[^`\s]+`\s+là gì\s*\?/iu.test(String(task.question || ""))) errors.push(`${label}: A2 v5 does not ask for the meaning of a single word.`);
+		if (task.quizType !== "grammar" && task.quizType !== "response") return;
+		for (const option of task.localized?.options || []) {
+			if (option?.vi !== option?.en) errors.push(`${label}: A2 v5 ${task.quizType} options must be English in both locales.`);
+			else if (countDialogueWords(option.en) > maxWords) errors.push(`${label}: A2 v5 English options may have at most ${maxWords} words: "${option.en}".`);
+		}
+		const heard = (ids ?? [task.dialogueLineId]).map((id) => normalizeText(lineById.get(id)?.text)).join(" ");
+		const answer = normalizeText(task.answer);
+		if (answer && ` ${heard} `.includes(` ${answer} `)) errors.push(`${label}: the answer can be copied from the subtitle.`);
+	});
+}
+
 export function validateDialogue(data, options = {}) {
 	const usefulWordsRange = options.usefulWords || structureRules.usefulWords;
 
@@ -465,6 +504,8 @@ export function validateDialogue(data, options = {}) {
 	// A1 v6 / A2 v4 build on v5 / v2-v3 with shorter lessons and arrangeWords.
 	const strictA1V6Rules = isA1 && Number(data?.metadata?.a1ContentRulesVersion) >= 6;
 	const strictA2V4Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 4;
+	// A2 v5 (future courses): on top of v4, a lesson may hide a short phrase (2-3 words) in a few blanks.
+	const strictA2V5Rules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 5;
 	const a2BlankQualityRules = isA2 && Number(data?.metadata?.a2ContentRulesVersion) >= 3;
 	const v6V4Rules = strictA1V6Rules || strictA2V4Rules;
 	const versionLabel = strictA1V6Rules ? "A1 v6" : strictA2V4Rules ? "A2 v4" : strictA1V5Rules ? "A1 v5" : "A2 v2";
@@ -763,7 +804,7 @@ const dialogueById = new Map();
 				if (!example || !tasks.some(task => String(task.transcript || "").trim().toLowerCase() === example)) errors.push(`A2 v1 grammar note example must match a task transcript: ${note.example || "(missing)"}.`);
 				if (strictA2V2Rules) {
 					const linked = tasks.filter(task => String(task.transcript || "").trim().toLowerCase() === example && ["fillBlank", "multipleChoice", ...(strictA2V4Rules ? ["arrangeWords"] : [])].includes(task.type));
- if (linked.length < 2) errors.push(`A2 v2 grammar note example must match at least two practice tasks: ${note.example || "(missing)"}.`);
+ if (linked.length < (strictA2V5Rules ? 1 : 2)) errors.push(`A2 v2 grammar note example must match at least two practice tasks: ${note.example || "(missing)"}.`);
 				}
 			}
 		}
@@ -816,7 +857,7 @@ const finalTask = tasks.at(-1);
 		if (v6V4Rules) {
 			const prefix = strictA1V6Rules ? "a1V6" : "a2V4";
 			for (const [name, count, key] of [["fillBlank", fillBlankCount, "FillBlankTaskRange"], ["arrangeWords", arrangeWordsTasks.length, "ArrangeWordsRange"], ["multipleChoice", multipleChoiceCount, "MultipleChoiceRange"]]) {
-				const range = structureRules[prefix + key];
+				const range = strictA2V5Rules && name === "multipleChoice" ? structureRules.a2V5MultipleChoiceRange : structureRules[prefix + key];
 				if (count < range.min || count > range.max) errors.push(`${versionLabel} requires ${range.min}-${range.max} ${name} tasks; found ${count}.`);
 			}
 		} else if (strictA1V5Rules && (fillBlankCount !== 10 || multipleChoiceCount !== 5)) errors.push(`A1 v5 requires 10 fillBlank and 5 multipleChoice tasks; found ${fillBlankCount} and ${multipleChoiceCount}.`);
@@ -829,7 +870,7 @@ const finalTask = tasks.at(-1);
 				if (task.quizType === "grammar" && task.showGrammarBeforeQuestion !== true) errors.push(`Task ${task.id}: grammar quiz requires showGrammarBeforeQuestion: true.`);
 				if (task.showGrammarBeforeQuestion === true && task.quizType !== "grammar") errors.push(`Task ${task.id}: showGrammarBeforeQuestion is reserved for grammar quizzes.`);
 			}
-			const expected = strictA1V6Rules ? { comprehension: [1,2], intent: [1,1], grammar: [1,1], response: [1,1] } : strictA2V4Rules ? { comprehension: [2,3], intent: [1,2], grammar: [1,2], response: [1,2] } : strictA1V5Rules ? { comprehension: [2,2], intent: [1,1], grammar: [1,1], response: [1,1] } : { comprehension: [3,3], intent: [2,3], grammar: [2,2], response: [2,2] };
+			const expected = strictA2V5Rules ? structureRules.a2V5QuizTypeRanges : strictA1V6Rules ? { comprehension: [1,2], intent: [1,1], grammar: [1,1], response: [1,1] } : strictA2V4Rules ? { comprehension: [2,3], intent: [1,2], grammar: [1,2], response: [1,2] } : strictA1V5Rules ? { comprehension: [2,2], intent: [1,1], grammar: [1,1], response: [1,1] } : { comprehension: [3,3], intent: [2,3], grammar: [2,2], response: [2,2] };
 			for (const [type, [min,max]] of Object.entries(expected)) if (counts[type] < min || counts[type] > max) errors.push(`${versionLabel} requires ${min === max ? min : `${min}-${max}`} ${type} quiz questions; found ${counts[type]}.`);
 			const required = strictA1V5Rules || strictA2V4Rules ? 1 : 2;
 			const grammarTasks = multipleChoiceTasks.filter(task => task.showGrammarBeforeQuestion === true);
@@ -845,6 +886,19 @@ const finalTask = tasks.at(-1);
 				`Fill Blank should be the main practice type; found ${fillBlankCount} Fill Blank and ${multipleChoiceCount} Multiple Choice tasks.`,
 			);
 		}
+
+		if (strictA2V5Rules) {
+			const phraseBlanks = tasks
+				.filter((task) => task?.type === "fillBlank" && Array.isArray(task.answers))
+				.flatMap((task) => task.answers)
+				.filter((answer) => typeof answer === "string" && /\s/u.test(answer.trim())).length;
+			if (phraseBlanks < structureRules.a2V5PhraseBlanksRange.min || phraseBlanks > structureRules.a2V5PhraseBlanksRange.max) {
+				errors.push(`A2 v5 needs ${structureRules.a2V5PhraseBlanksRange.min}-${structureRules.a2V5PhraseBlanksRange.max} phrase blanks (2-3 words) across the Fill Blank tasks; found ${phraseBlanks}.`);
+			}
+		}
+
+		if (strictA2V5Rules) validateA2V5Quiz(tasks, dialogueLines || [], errors);
+		else if (tasks.some((task) => task?.playLineIds !== undefined)) errors.push("playLineIds needs a2ContentRulesVersion 5.");
 
 		const fillBlankTasksPerLine = new Map();
 		const arrangeWordsLines = new Set();
@@ -1057,7 +1111,11 @@ const finalTask = tasks.at(-1);
 					);
 					if (a2BlankQualityRules && hasValidAnswers && hasValidParts) {
 						if (task.answers.some(answer => /['’]/u.test(answer))) errors.push(`${taskLabel}: A2 v3 must not blank apostrophes or contractions.`);
-						if (task.answers.some(answer => !/^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u.test(answer))) errors.push(`${taskLabel}: A2 v3 answers must each be one word without punctuation.`);
+						const a2AnswerPattern = strictA2V5Rules
+							? /^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*(?: [\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*){0,2}$/u
+							: /^[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u;
+						if (task.answers.some(answer => !a2AnswerPattern.test(answer))) errors.push(`${taskLabel}: ${strictA2V5Rules ? "A2 v5 answers must each be one word or a phrase of at most 3 words, without punctuation" : "A2 v3 answers must each be one word without punctuation"}.`);
+						if (strictA2V5Rules && task.answers.filter(answer => /\s/u.test(answer)).length > 1) errors.push(`${taskLabel}: A2 v5 allows at most one phrase blank per Fill Blank task.`);
 						if (task.answers.filter(answer => structureRules.a2V3ShortFunctionWords.includes(answer.toLowerCase())).length > 1) errors.push(`${taskLabel}: A2 v3 allows at most one short function word.`);
 						if (task.answers.some(answer => structureRules.a2V3AdditionalProtectedFoods.some(food => [food, `${food}s`, `${food}es`].includes(answer.toLowerCase())))) errors.push(`${taskLabel}: A2 v3 must not blank protected food or drink names.`);
 						let adjacentPairs = 0;
@@ -1067,7 +1125,7 @@ const finalTask = tasks.at(-1);
 					if ((strictA1V5Rules || strictA2V2Rules) && hasValidAnswers) {
 						for (const answer of task.answers) {
 							const word = answer.trim().toLowerCase();
-							if (structureRules.protectedFoodDrinkWords.some(name => word === name || word === `${name}s` || word === `${name}es`)) {
+							if (word.split(/\s+/u).some(token => structureRules.protectedFoodDrinkWords.some(name => token === name || token === `${name}s` || token === `${name}es`))) {
 								errors.push(`${taskLabel}: Fill Blank must not hide protected food or drink name "${answer}".`);
 							}
 						}
@@ -1100,7 +1158,7 @@ const finalTask = tasks.at(-1);
 						});
 					}
 					if (strictA1V4Rules && hasValidAnswers && task.answers.some(answer => /\s/u.test(answer))) errors.push(`${taskLabel}: A1 v4 answers must be single words.`);
-					if (strictA2V2Rules && hasValidAnswers && task.answers.some(answer => /\s/u.test(answer))) errors.push(`${taskLabel}: A2 v2 answers must be single words.`);
+					if (strictA2V2Rules && !strictA2V5Rules && hasValidAnswers && task.answers.some(answer => /\s/u.test(answer))) errors.push(`${taskLabel}: A2 v2 answers must be single words.`);
 					if (strictA2V2Rules) {
 						const validFeedback = values => Array.isArray(values) && values.length === blankCount && values.every(value => typeof value === "string" && value.trim());
 						if (!validFeedback(task.blankFeedback) || !validFeedback(task.localized?.blankFeedback?.vi) || !validFeedback(task.localized?.blankFeedback?.en) || task.blankFeedback?.some((value, i) => value !== task.localized?.blankFeedback?.vi?.[i])) errors.push(`${taskLabel}: A2 v2 requires matching blankFeedback and localized vi/en feedback for every blank.`);
