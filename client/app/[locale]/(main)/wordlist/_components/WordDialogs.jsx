@@ -1,10 +1,10 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, Languages, Loader2, Pencil, Plus, Quote, Volume2, X } from "lucide-react";
+import { BookOpen, Folder, Languages, Loader2, Pencil, Plus, Quote, Volume2, X } from "lucide-react";
 import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 import styles from "../wordlist.module.css";
 
-export function WordDialog({ word, onClose, onSave, t }) {
+export function WordDialog({ word, onClose, onSave, t, categoryOptions = [], defaultCategory = "" }) {
 	const dialog = useRef(null);
 	const englishInput = useRef(null);
 	const { play } = useWordPronunciation();
@@ -17,6 +17,9 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		example: word?.example || "",
 		exampleVietnamese: word?.exampleVietnamese || "",
 	});
+	// Topic for a word the learner adds: starts as the topic they are viewing. Lesson words keep their lesson's topic.
+	const canPickCategory = !word?.source?.lessonId && categoryOptions.length > 0;
+	const [category, setCategory] = useState(word ? word.category || "" : defaultCategory);
 	const [lookupState, setLookupState] = useState("idle");
 	const [lookupRequest, setLookupRequest] = useState(0);
 	const [ipaOpen, setIpaOpen] = useState(false);
@@ -141,6 +144,9 @@ export function WordDialog({ word, onClose, onSave, t }) {
 	const english = fields.english.trim();
 	const canSave = Boolean(english && fields.vietnamese.trim());
 	const showExample = exampleOpen || Boolean(fields.example);
+	// Values the dictionary filled in (not typed by the learner) get a small tag so it is clear they can be edited.
+	const meaningAuto = !word && Boolean(fields.vietnamese) && !manuallyEdited.current.vietnamese;
+	const exampleAuto = !word && Boolean(fields.example) && !manuallyEdited.current.example;
 	function playWord() {
 		// The stored audio only matches the word it was saved with.
 		play({ english, audioUrl: english === word?.english?.trim() ? word.audioUrl : undefined });
@@ -150,6 +156,7 @@ export function WordDialog({ word, onClose, onSave, t }) {
 		if (busy) return;
 		const body = { ...fields };
 		for (const key of Object.keys(body)) body[key] = body[key].trim();
+		if (canPickCategory) body.category = category || null;
 		if (!body.english || !body.vietnamese) return;
 		setBusy(true);
 		setError("");
@@ -226,7 +233,7 @@ export function WordDialog({ word, onClose, onSave, t }) {
 				</div>
 				<div className={styles.wordCard} data-accent="meaning">
 				<label className={styles.field}>
-					<span className={styles.fieldIcon} aria-hidden="true"><Languages size={15} /></span>{t("vietnameseMeaning")}
+					<span className={styles.fieldIcon} aria-hidden="true"><Languages size={15} /></span>{t("vietnameseMeaning")}{meaningAuto && <em className={styles.autoTag}>{t("autoFilled")}</em>}
 					<input name="vietnamese" value={fields.vietnamese} placeholder={t("meaningPlaceholder")} onChange={changeField} required maxLength={500} disabled={busy} autoComplete="off" />
 				</label>
 				</div>
@@ -234,12 +241,8 @@ export function WordDialog({ word, onClose, onSave, t }) {
 				{showExample ? (
 					<>
 					<label className={styles.field}>
-						<span className={styles.fieldIcon} aria-hidden="true"><Quote size={15} /></span>{t("example")} <small>({t("optional")})</small>
+						<span className={styles.fieldIcon} aria-hidden="true"><Quote size={15} /></span>{t("example")} <small>({t("optional")})</small>{exampleAuto && <em className={styles.autoTag}>{t("autoFilled")}</em>}
 						<textarea name="example" value={fields.example} placeholder={t("examplePlaceholder")} onChange={(event) => { setExampleOpen(true); changeField(event); }} maxLength={2000} disabled={busy} rows={2} autoFocus={exampleOpen && !fields.example} />
-					</label>
-					<label className={styles.field}>
-						<span className={styles.fieldIcon} aria-hidden="true"><Languages size={15} /></span>{t("exampleVietnamese")} <small>({t("optional")})</small>
-						<textarea name="exampleVietnamese" value={fields.exampleVietnamese} placeholder={t("exampleVietnamesePlaceholder")} onChange={changeField} maxLength={2000} disabled={busy} rows={2} />
 					</label>
 					</>
 				) : (
@@ -248,7 +251,18 @@ export function WordDialog({ word, onClose, onSave, t }) {
 					</button>
 				)}
 				</div>
+				{canPickCategory && (
+					<label className={styles.categoryPick}>
+						<Folder size={15} aria-hidden="true" />
+						{t("saveInto")}
+						<select value={category} onChange={(event) => setCategory(event.target.value)} disabled={busy}>
+							<option value="">{t("customWords")}</option>
+							{categoryOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+						</select>
+					</label>
+				)}
 				{error && <p role="alert">{error}</p>}
+					{!canSave && !busy && <p className={styles.saveHint}>{t("saveHint")}</p>}
 				<div className={styles.dialogActions}>
 					<button
 						type="button"

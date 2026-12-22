@@ -4,7 +4,8 @@ import { getCourseCategory, matchesCourseCategory } from "./dialogue/catalogueCa
 
 export function sourceKey(word) {
 	const source = word.source;
-	if (!source?.lessonId) return "custom";
+	// A word the learner added themselves sits in the topic they picked, or in "my words" when none.
+	if (!source?.lessonId) return word.category || "custom";
 	const course = lessonData[source.lessonId];
 	if (!course) return "other";
 	// Same grouping as the dialogue catalogue: every dialogue that is not about travel belongs to "daily life".

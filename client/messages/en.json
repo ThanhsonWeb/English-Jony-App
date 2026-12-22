@@ -357,7 +357,7 @@
 		},
 		"topicFilter": "Topic",
 		"allTopics": "All topics",
-		"customWords": "Custom words",
+		"customWords": "My words",
 		"title": "Vocabulary notebook",
 		"subtitle": "Save, review, and remember a little more every day ✨",
 		"reviewNow": "Start reviewing",
@@ -462,6 +462,9 @@
 		"addIpa": "Add IPA",
 		"editIpa": "Edit IPA",
 		"addExample": "Add example",
+		"autoFilled": "Auto-suggested · editable",
+		"saveHint": "Enter a word and its Vietnamese meaning to save.",
+		"saveInto": "Save to",
 		"retryLookup": "Try again",
 		"deleteError": "Could not delete the word. Please try again.",
 		"deleteTitle": "Delete “{word}”?",
@@ -482,7 +485,10 @@
 		"noDueWords": "No words are due for review yet.",
 		"noDueWordsDescription": "You are all caught up for today, or you can review all your words freely.",
 		"noResultsDescription": "Try changing your search or filters to find words.",
-		"viewAllWords": "View all words ({count})"
+		"viewAllWords": "View all words ({count})",
+		"viewTopicWords": "View {count} words in this topic",
+		"noTopicStatusWords": "No \"{status}\" words in {topic} yet.",
+		"noTopicStatusDescription": "The words in this topic have a different status. View the whole topic or pick another status."
 	},
 	"Navigation": {
 		"mobileLabel": "Mobile navigation",

@@ -23,7 +23,17 @@ import {
 	MessageCircle,
 	MoreVertical,
 	Languages,
+	Grid2X2,
+	Sun,
+	Plane,
+	Clapperboard,
+	Briefcase,
+	Utensils,
+	Folder,
 } from "lucide-react";
+
+// One icon per topic, matching the dialogue catalogue where a topic exists there.
+const topicIcons = { all: Grid2X2, daily: Sun, travel: Plane, anime: Clapperboard, story: BookOpen, office: Briefcase, food: Utensils, custom: Pencil, other: Folder };
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import {
@@ -107,8 +117,8 @@ function StatusFilter({ value, onChange, t, options }) {
 				aria-haspopup="listbox"
 				aria-label={t("topicFilter")}
 			>
-				<Filter aria-hidden="true" size={18} />
-				<strong>{options.find(option => option.value === value)?.label || t("allTopics")}</strong>
+				{(() => { const TopicIcon = topicIcons[value] || Filter; return <TopicIcon aria-hidden="true" size={18} />; })()}
+				<strong>{options.find(option => option.value === value)?.label || t("allTopics")}{value !== "all" && <em>{options.find(option => option.value === value)?.count}</em>}</strong>
 				<ChevronDown
 					aria-hidden="true"
 					size={17}
@@ -121,7 +131,9 @@ function StatusFilter({ value, onChange, t, options }) {
 					role="listbox"
 					aria-label={t("topicFilter")}
 				>
-					{options.map(({ value: status, label }) => (
+					{options.map(({ value: status, label, count }) => {
+						const TopicIcon = topicIcons[status] || Filter;
+						return (
 						<button
 							type="button"
 							role="option"
@@ -132,10 +144,12 @@ function StatusFilter({ value, onChange, t, options }) {
 								setIsOpen(false);
 							}}
 						>
+							<TopicIcon aria-hidden="true" size={17} className={styles.topicIcon} />
 							<span>{label}</span>
-							{value === status && <Check aria-hidden="true" size={16} />}
+							{count !== undefined && <em>{count}</em>}
 						</button>
-					))}
+						);
+					})}
 				</div>
 			)}
 		</div>
@@ -229,6 +243,7 @@ export default function WordlistPage() {
 	const practiceRef = useRef(null);
 	const practiceDialogRef = useRef(null);
 	const [page, setPage] = useState(1);
+	const [justAddedId, setJustAddedId] = useState(null);
 	useEffect(() => {
 		const dialog = practiceDialogRef.current;
 		if (!dialog) return;
@@ -250,6 +265,11 @@ export default function WordlistPage() {
 	const totalWords = counts.all;
 	const activeFilter = resolveWordlistFilter(searchParams.get("status"), counts, loading);
 	const [selectedSource, setSelectedSource] = useState("all");
+	// Status numbers follow the chosen topic, so a count never promises words that the topic filter hides.
+	const scopedWords = selectedSource === "all" ? words : words.filter((word) => sourceKey(word) === selectedSource);
+	const scopedCounts = selectedSource === "all" ? counts : Object.fromEntries(
+		statuses.map((status) => [status, status === "all" ? scopedWords.length : scopedWords.filter((word) => matchesWordStatus(word, status, now)).length]),
+	);
 	// Phones scroll the filter row sideways, so keep the selected filter in view.
 	const filtersRef = useRef(null);
 	useEffect(() => {
@@ -269,8 +289,12 @@ export default function WordlistPage() {
 	}
 	const sourceOptions = [{ value: "all", label: t("allTopics") }, ...Array.from(sourceGroups, ([key, group]) => {
 		const title = key === "custom" ? t("customWords") : tDialogue.has(`categories.${key}`) ? tDialogue(`categories.${key}`) : key;
-		return { value: key, label: `${title} (${group.count})` };
+		return { value: key, label: title, count: group.count };
 	})];
+	// Topics a learner can file their own words under (lesson-only groups like "other" are left out).
+	const categoryOptions = ["daily", "travel", "story", "anime", "office", "food"]
+		.filter((key) => tDialogue.has(`categories.${key}`))
+		.map((key) => ({ value: key, label: tDialogue(`categories.${key}`) }));
 	const reviewFilters = { status: activeFilter, ...(selectedSource === "custom" ? { sourceType: "custom" } : selectedSource !== "all" ? { category: selectedSource } : {}) };
 	const explicitFilters = searchParams.has("status") || selectedSource !== "all";
 	const selectedReviewWords = explicitFilters ? selectFilteredReviewWords(words, {}, reviewFilters) : null;
@@ -288,7 +312,8 @@ export default function WordlistPage() {
 			[word.english, word.vietnamese, word.example, word.exampleVietnamese, word.pronunciation].some(
 				(value) => value?.toLocaleLowerCase().includes(query),
 			),
-	).sort((a, b) => statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]
+	).sort((a, b) => (b._id === justAddedId) - (a._id === justAddedId)
+		|| statusPriority[getWordStatus(a, now)] - statusPriority[getWordStatus(b, now)]
 		// Within the same status the newest words come first, so just-saved words are on top.
 		|| String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
 	const pages = Math.max(1, Math.ceil(filtered.length / WORDS_PER_PAGE));
@@ -301,8 +326,15 @@ export default function WordlistPage() {
 	const visible = filtered.slice((currentPage - 1) * WORDS_PER_PAGE, currentPage * WORDS_PER_PAGE);
 	async function saveWord(body) {
 		const word = editor.word;
-		await mutateVocabulary({ userId, id: word?._id, method: word ? "PATCH" : "POST", body,
+		// Only words the learner added themselves carry a picked topic; lesson words keep their lesson's topic.
+		if (word?.source?.lessonId) delete body.category;
+		const saved = await mutateVocabulary({ userId, id: word?._id, method: word ? "PATCH" : "POST", body,
 			topicId: word?.topic?._id || word?.topic });
+		// Show a word that was just added at the very top, so the learner sees it was saved.
+		if (!word && saved?._id) {
+			setJustAddedId(saved._id);
+			setPage(1);
+		}
 	}
 	// The switch flips at once; it goes back and shows a notice if the save fails.
 	async function toggleMastered(word) {
@@ -367,11 +399,11 @@ export default function WordlistPage() {
 					{(user || loading) && (
 						<div className={styles.stats}>
 							{[
-								["learning", counts.learning, GraduationCap, "learning"],
-								["mastered", counts.mastered, CheckCircle2, "mastered"],
-								["dueToday", counts.review, CalendarDays, "review"],
+								["learning", scopedCounts.learning, GraduationCap, "learning"],
+								["mastered", scopedCounts.mastered, CheckCircle2, "mastered"],
+								["dueToday", scopedCounts.review, CalendarDays, "review"],
 							].map(([label, count, Icon, filter]) => (
-								<button type="button" key={label} className={styles.stat} aria-pressed={activeFilter === filter} onClick={() => setFilter(filter)}>
+								<button type="button" key={label} className={styles.stat} style={!loading && !error && user && count === 0 ? { opacity: 0.55 } : undefined} aria-pressed={activeFilter === filter} onClick={() => setFilter(filter)}>
 									<svg className={styles.statWave} data-wave={label} viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
 										<path d="M0 90C45 90 40 60 95 55S150 5 220 25V90Z" fill="currentColor" fillOpacity=".10" stroke="currentColor" strokeOpacity=".25" />
 									</svg>
@@ -421,7 +453,7 @@ export default function WordlistPage() {
 									<button key={status} type="button" aria-pressed={activeFilter === status}
 										onClick={() => { setFilter(status); setPage(1); }}>
 										{t(status)}
-										<span className={styles.filterCount}>{counts[status]}</span>
+										<span className={styles.filterCount}>{scopedCounts[status]}</span>
 									</button>
 								))}
 							</div>
@@ -532,10 +564,21 @@ export default function WordlistPage() {
 						) : !filtered.length ? (
 							<div className={`${styles.empty} ${styles.filteredEmpty}`} role="status">
 								<span className={styles.filteredEmptyIcon}><Sparkles size={24} aria-hidden="true" /></span>
-								<h2>{t(activeFilter === "review" && !query ? "noDueWords" : "noResults")}</h2>
-								<p>{t(activeFilter === "review" && !query ? "noDueWordsDescription" : "noResultsDescription")}</p>
+								{selectedSource !== "all" && activeFilter !== "all" && !query ? (
+									<>
+										<h2>{t("noTopicStatusWords", { status: t(activeFilter), topic: sourceOptions.find((option) => option.value === selectedSource)?.label || "" })}</h2>
+										<p>{t("noTopicStatusDescription")}</p>
+									</>
+								) : (
+									<>
+										<h2>{t(activeFilter === "review" && !query ? "noDueWords" : "noResults")}</h2>
+										<p>{t(activeFilter === "review" && !query ? "noDueWordsDescription" : "noResultsDescription")}</p>
+									</>
+								)}
 								<div className={styles.filteredEmptyActions}>
-									<button className={styles.secondary} onClick={() => { setSearch(""); setFilter("all"); setSelectedSource("all"); }}>{t("clear")}</button>
+									{selectedSource !== "all" && activeFilter !== "all" && !query
+										? <button className={styles.secondary} onClick={() => { setFilter("all"); setPage(1); }}>{t("viewTopicWords", { count: scopedWords.length })}</button>
+										: <button className={styles.secondary} onClick={() => { setSearch(""); setFilter("all"); setSelectedSource("all"); }}>{t("clear")}</button>}
 									<button className={styles.primary} onClick={() => { setSearch(""); setFilter("all"); setSelectedSource("all"); }}>{t("viewAllWords", { count: totalWords })}</button>
 								</div>
 							</div>
@@ -674,6 +717,8 @@ export default function WordlistPage() {
 					t={t}
 					onClose={() => setEditor(null)}
 					onSave={saveWord}
+					categoryOptions={categoryOptions}
+					defaultCategory={categoryOptions.some((option) => option.value === selectedSource) ? selectedSource : ""}
 				/>
 			)}
 			{deletedWord !== null && (

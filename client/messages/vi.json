@@ -357,7 +357,7 @@
 		},
 		"topicFilter": "Chủ đề",
 		"allTopics": "Tất cả chủ đề",
-		"customWords": "Từ tự thêm",
+		"customWords": "Từ của tôi",
 		"title": "Sổ tay từ vựng",
 		"subtitle": "Lưu từ, ôn tập và ghi nhớ mỗi ngày ✨",
 		"reviewNow": "Bắt đầu ôn tập",
@@ -462,6 +462,9 @@
 		"addIpa": "Thêm phiên âm",
 		"editIpa": "Sửa phiên âm",
 		"addExample": "Thêm ví dụ",
+		"autoFilled": "Tự gợi ý · có thể sửa",
+		"saveHint": "Nhập từ và nghĩa tiếng Việt để lưu.",
+		"saveInto": "Lưu vào",
 		"retryLookup": "Thử lại",
 		"deleteError": "Không thể xóa từ. Vui lòng thử lại.",
 		"deleteTitle": "Xóa “{word}”?",
@@ -482,7 +485,10 @@
 		"noDueWords": "Chưa có từ nào đến hạn ôn tập.",
 		"noDueWordsDescription": "Bạn đã hoàn thành tốt mục tiêu hôm nay, hoặc hãy chọn xem tất cả từ vựng để ôn tập tự do.",
 		"noResultsDescription": "Hãy thử thay đổi từ khóa hoặc bộ lọc để tìm từ vựng.",
-		"viewAllWords": "Xem tất cả từ ({count})"
+		"viewAllWords": "Xem tất cả từ ({count})",
+		"viewTopicWords": "Xem {count} từ của topic này",
+		"noTopicStatusWords": "Chưa có từ nào \"{status}\" trong topic {topic}.",
+		"noTopicStatusDescription": "Các từ của topic này đang ở trạng thái khác. Hãy xem cả topic hoặc chọn trạng thái khác."
 	},
 	"Navigation": {
 		"desktopLabel": "\u0110i\u1ec1u h\u01b0\u1edbng ch\u00ednh",

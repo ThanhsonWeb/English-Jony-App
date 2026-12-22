@@ -179,7 +179,8 @@
 .toolbar .search { flex: 0 1 330px; min-width: 190px; }
 .statusFilter {
 	position: relative;
-	flex: 0 0 180px;
+	flex: 0 0 auto;
+	min-width: 210px;
 	min-height: 52px;
 }
 .statusTrigger {
@@ -205,6 +206,7 @@
 .statusTrigger > svg:first-child { color: var(--sj-brand-text); }
 .statusTrigger strong {
 	flex: 1;
+	white-space: nowrap;
 	font-weight: 650;
 	text-align: left;
 }
@@ -212,6 +214,10 @@
 	color: var(--sj-text-muted);
 	transition: transform 0.15s;
 }
+.statusTrigger strong em, .statusMenu button em { margin-left: 6px; color: var(--sj-text-muted); font-style: normal; font-weight: 500; }
+.statusMenu button em { margin-left: auto; }
+.statusMenu button span { white-space: nowrap; }
+.topicIcon { flex: none; color: var(--sj-brand-text); }
 .chevronOpen { transform: rotate(180deg); }
 .statusMenu {
 	position: absolute;
@@ -229,7 +235,7 @@
 .statusMenu button {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
+	justify-content: flex-start;
 	gap: 12px;
 	width: 100%;
 	padding: 10px 11px;
@@ -992,15 +998,23 @@
 	background: linear-gradient(135deg, color-mix(in srgb, var(--sj-primary) 9%, var(--sj-elevated)), var(--sj-elevated) 50%, color-mix(in srgb, #a78bfa 11%, var(--sj-elevated)));
 	font-family: "Be Vietnam Pro", var(--font-be-vietnam-pro), sans-serif;
 }
+.dialog.wordDialog { scrollbar-width: none; }
+.dialog.wordDialog::-webkit-scrollbar { display: none; }
 .wordDialog .dialogHeading { align-items: flex-start; margin-bottom: 20px; }
 .wordDialog h2 { margin: 10px 0 0; font-size: clamp(26px, 6vw, 32px); line-height: 1.2; }
 .wordDialog .dialogHeading p { margin-top: 4px; }
 .wordDialog .dialogClose { flex: none; width: 42px; height: 42px; border-color: var(--sj-border); border-radius: 50%; }
 .wordChip { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--sj-primary-soft); color: var(--sj-brand-text); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-.wordCard { margin-top: 12px; padding: 14px; border: 1px solid var(--sj-border); border-radius: 16px; background: var(--sj-surface); }
+.wordCard { margin-top: 16px; }
 .wordCard > .field:first-child { margin-top: 0; }
 .wordDialog .field label,
 .wordDialog label.field { font-size: 14px; font-weight: 650; }
+.wordDialog .fieldIcon { display: none; }
+.categoryPick { display: flex; align-items: center; gap: 8px; margin-top: 18px; color: var(--sj-text-secondary); font-size: 13px; }
+.categoryPick svg { color: var(--sj-brand-text); }
+.categoryPick select { padding: 4px 8px; border: 1px solid var(--sj-border); border-radius: 8px; background: var(--sj-input); color: var(--sj-brand-text); font-size: 13px; font-weight: 650; cursor: pointer; }
+.autoTag { margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--sj-primary-soft); color: var(--sj-brand-text); font-size: 11px; font-style: normal; font-weight: 600; }
+.saveHint { margin: 12px 0 0; color: var(--sj-text-muted); font-size: 13px; text-align: right; }
 .fieldIcon { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; vertical-align: middle; border-radius: 9px; border: 1px solid var(--sj-border); background: var(--sj-input); color: var(--sj-text-secondary); }
 .wordDialog .field input:focus,
 .wordDialog .field textarea:focus { border-color: var(--sj-text-secondary); }
@@ -1297,6 +1311,7 @@
 	.toolbar .search { flex: 1 1 0; min-width: 0; }
 	.search input { height: 48px; }
 	.toolbar .statusFilter { flex: 0 0 50px; min-height: 50px; }
+	.statusFilter { min-width: 0; }
 	.statusTrigger { justify-content: center; min-height: 50px; padding: 0; }
 	.statusTrigger strong, .statusTrigger > svg:last-child { display: none; }
 	.statusTrigger[data-filtered="true"] { border-color: var(--sj-primary); background: var(--sj-primary-soft); }
