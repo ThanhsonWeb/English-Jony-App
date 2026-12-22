@@ -30,6 +30,12 @@ const vocabSchema = new mongoose.Schema({
 		},
 	},
 
+	// Notebook topic chosen by the learner for a word they added themselves (words saved from a lesson use their lesson's topic).
+	category: {
+		type: String,
+		enum: ["daily", "travel", "anime", "story", "office", "food"],
+	},
+
 	english: {
 		type: String,
 		required: true,

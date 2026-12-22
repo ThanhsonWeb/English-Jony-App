@@ -118,6 +118,22 @@ test("editable text, learned status, owned topic reassignment and clearing a top
 	assert.equal((await Vocab.findById(word.id)).topic, null);
 });
 
+test("a notebook category can be set on create, changed, cleared, and unknown values are rejected", async () => {
+	const created = await request("", "POST", { english: "breakfast", vietnamese: "bua sang", category: "daily" });
+	assert.equal(created.status, 201);
+	const id = (await created.json()).data.newVocab._id;
+	assert.equal((await Vocab.findById(id)).category, "daily");
+	assert.equal((await request(`/${id}`, "PATCH", { category: "travel" })).status, 200);
+	assert.equal((await Vocab.findById(id)).category, "travel");
+	for (const value of ["unknown", 5, { $ne: null }]) {
+		assert.equal((await request(`/${id}`, "PATCH", { category: value })).status, 400);
+		assert.equal((await Vocab.findById(id)).category, "travel");
+	}
+	assert.equal((await request("", "POST", { english: "taxi", vietnamese: "xe taxi", category: "nope" })).status, 400);
+	assert.equal((await request(`/${id}`, "PATCH", { category: null })).status, 200);
+	assert.equal((await Vocab.findById(id)).category, undefined);
+});
+
 test("foreign, nonexistent and malformed topics are rejected without changing the word", async () => {
 	const before = await Vocab.findById(word.id).lean();
 	for (const value of [otherTopic.id, new mongoose.Types.ObjectId().toString(), "not-an-id", "", { $ne: null }]) {

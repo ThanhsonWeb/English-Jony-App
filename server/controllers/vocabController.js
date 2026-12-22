@@ -17,6 +17,16 @@ const isOwnedTopic = async (topic, userId, session) => topic === null || (
 	mongoose.isObjectIdOrHexString(topic) && await Topic.exists({ _id: topic, user: userId }).session(session)
 );
 
+const VOCAB_CATEGORIES = ["daily", "travel", "anime", "story", "office", "food"];
+// Reads an optional notebook topic: a known name sets it, null or "" clears it, anything else is rejected.
+function readCategory(body) {
+	if (!Object.hasOwn(body, "category")) return {};
+	const value = body.category;
+	if (value === null || value === "") return { clear: true };
+	if (typeof value !== "string" || !VOCAB_CATEGORIES.includes(value)) return { invalid: true };
+	return { value };
+}
+
 const normalizeVocabularyText = value => typeof value === "string"
 	? value.normalize("NFC").trim().replace(/\s+/gu, " ").toLowerCase() : "";
 
@@ -71,6 +81,9 @@ exports.updateVocab = catchAsync(async (req, res, next) => {
 	if (Object.hasOwn(updates, "status") && typeof updates.status !== "boolean") {
 		return next(new AppError("status must be true or false", 400));
 	}
+	const category = readCategory(req.body);
+	if (category.invalid) return next(new AppError("Invalid category", 400));
+	if (category.value) updates.category = category.value;
 	const updatedVocab = await mongoose.connection.transaction(async session => {
 		await fenceActiveAccountWrite(req.user.id, session);
 		if (updates.status === true) {
@@ -89,7 +102,7 @@ exports.updateVocab = catchAsync(async (req, res, next) => {
 		}
 		return Vocab.findOneAndUpdate(
 			{ _id: req.params.id, user: req.user.id },
-			{ $set: updates },
+			{ $set: updates, ...(category.clear ? { $unset: { category: 1 } } : {}) },
 			{ new: true, runValidators: true, session },
 		);
 	}, ACCOUNT_WRITE_TRANSACTION_OPTIONS);
@@ -121,6 +134,9 @@ exports.createNewVocab = catchAsync(async (req, res, next) => {
 		}
 		fields.source = { type: "dialogue", lessonId: source.lessonId.trim(), dialogueId: source.dialogueId.trim() };
 	}
+	const category = readCategory(req.body);
+	if (category.invalid) return next(new AppError("Invalid category", 400));
+	if (category.value) fields.category = category.value;
 	// Review history, timestamps and provenance use server/model defaults only.
 	const newVocab = await mongoose.connection.transaction(async session => {
 		await fenceActiveAccountWrite(req.user.id, session);
