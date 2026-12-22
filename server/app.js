@@ -9,6 +9,7 @@ const dialogueProgressRouter = require("./routes/dialogueProgressRoutes.js");
 const leaderboardRouter = require("./routes/leaderboardRoutes.js");
 const feedbackRouter = require("./routes/feedbackRoutes.js");
 const adminFeedbackRouter = require("./routes/adminFeedbackRoutes.js");
+const speechRouter = require("./routes/speechRoutes.js");
 const AppError = require("./utils/appError.js");
 const globalErrorHandler = require("./controllers/errorController.js");
 const helmet = require("helmet");
@@ -77,6 +78,7 @@ app.use("/api/v1/study-activities", studyActivityRoutes);
 app.use("/api/v1/dialogue-progress", dialogueProgressRouter);
 app.use("/api/v1/leaderboard", apiLimiter, leaderboardRouter);
 app.use("/api/v1/feedback", feedbackRouter);
+app.use("/api/v1/speech", speechRouter);
 app.use("/api/v1/admin/feedback", apiLimiter, adminFeedbackRouter);
 // Route doesn't exist
 app.all("/*splat", (req, res, next) => {
