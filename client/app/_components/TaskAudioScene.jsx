@@ -291,7 +291,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 
 	return (
 		<div>
-			<div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-950">
+			<div className="overflow-hidden rounded-2xl border border-b-4 border-slate-800 bg-slate-950">
 				{/* Scene */}
 				<div className="sj-scene-media relative aspect-[4/3] overflow-hidden max-sm:aspect-[2/1]">
 					{hasScene && (

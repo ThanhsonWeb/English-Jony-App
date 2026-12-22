@@ -1,0 +1,368 @@
+"use client";
+
+import Image from "next/image";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square } from "lucide-react";
+import { Link, usePathname } from "@/i18n/navigation";
+import A2MediaImage from "@/app/_components/A2MediaImage";
+import { useAuth } from "@/app/_contexts/AuthContext";
+import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
+import { scoreSpeaking } from "@/app/_lib/speakingScore.mjs";
+
+const MAX_RECORDING_MS = 12000;
+const MAX_ATTEMPTS = 3;
+const RECORDER_TYPES = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+
+function pickRecorderType() {
+	if (typeof MediaRecorder === "undefined") return null;
+	return RECORDER_TYPES.find((type) => MediaRecorder.isTypeSupported(type)) ?? "";
+}
+
+// One sentence at a time: hear the model, say it, see which words were right.
+export default function SpeakingPractice({ lines, scene, characters = {}, dialogueTitle, exercisesHref, onClose }) {
+	const tAll = useTranslations("DialogueFeature");
+	const t = useTranslations("DialogueFeature.speaking");
+	const locale = useLocale();
+	const pathname = usePathname();
+	const { user, loading: authLoading } = useAuth();
+	const sentences = lines.filter((line) => line.text?.trim());
+	const [index, setIndex] = useState(0);
+	const [phase, setPhase] = useState("idle"); // idle | recording | checking | result
+	const [result, setResult] = useState(null);
+	const [heard, setHeard] = useState("");
+	const [attempts, setAttempts] = useState(0);
+	const [error, setError] = useState("");
+	const [showText, setShowText] = useState(true);
+	const [showTranslation, setShowTranslation] = useState(false);
+	// Per sentence: true passed, false skipped, undefined not done yet. Drives the segmented progress bar.
+	const [outcomes, setOutcomes] = useState([]);
+	const [finished, setFinished] = useState(false);
+	const [countdown, setCountdown] = useState(false);
+	// The character shows up with each new sentence and steps away once the model line has been played.
+	const [characterVisible, setCharacterVisible] = useState(true);
+	const [isExitOpen, setIsExitOpen] = useState(false);
+	const keepButtonRef = useRef(null);
+	const recorder = useRef(null);
+	const stream = useRef(null);
+	const stopTimer = useRef(null);
+	const audio = useRef(null);
+	const actionRef = useRef(null);
+	const line = sentences[index];
+	const passedCount = outcomes.filter(Boolean).length;
+
+	useEffect(() => {
+		if (!isExitOpen) return;
+		keepButtonRef.current?.focus();
+		const onKeyDown = (event) => { if (event.key === "Escape") setIsExitOpen(false); };
+		window.addEventListener("keydown", onKeyDown);
+		return () => window.removeEventListener("keydown", onKeyDown);
+	}, [isExitOpen]);
+
+	const releaseMic = useCallback(() => {
+		clearTimeout(stopTimer.current);
+		stream.current?.getTracks().forEach((track) => track.stop());
+		stream.current = null;
+	}, []);
+	useEffect(() => () => {
+		releaseMic();
+		audio.current?.pause();
+	}, [releaseMic]);
+
+	function playModel() {
+		if (!line?.audioUrl) return;
+		audio.current?.pause();
+		audio.current = new Audio(line.audioUrl);
+		const current = audio.current;
+		current.onended = () => setCharacterVisible(false);
+		current.play().then(() => setCharacterVisible(true)).catch(() => {});
+	}
+
+	// Every new sentence starts by playing the model line on its own (the browser may block the very first one).
+	const modelUrl = line?.audioUrl;
+	useEffect(() => {
+		if (!modelUrl || finished) return;
+		audio.current?.pause();
+		const current = new Audio(modelUrl);
+		audio.current = current;
+		current.onended = () => setCharacterVisible(false);
+		current.play().catch(() => {});
+	}, [modelUrl, index, finished]);
+
+	async function send(blob) {
+		setPhase("checking");
+		try {
+			const response = await fetch("/api/v1/speech/transcribe", {
+				method: "POST",
+				credentials: "include",
+				headers: { "Content-Type": blob.type || "audio/webm" },
+				body: blob,
+			});
+			if (!response.ok) {
+				const code = (await response.json().catch(() => null))?.code;
+				setError(response.status === 429 || code === "speechDailyLimit" ? "tooMany" : response.status === 503 ? "unavailable" : response.status === 401 ? "login" : "failed");
+				setPhase("idle");
+				return;
+			}
+			const text = (await response.json()).data?.text ?? "";
+			const score = scoreSpeaking(line.text, text);
+			setHeard(text);
+			setResult(score);
+			setAttempts((count) => count + 1);
+			if (score.passed) setOutcomes((current) => Object.assign([...current], { [index]: true }));
+			setPhase("result");
+		} catch {
+			setError("failed");
+			setPhase("idle");
+		}
+	}
+
+	async function startRecording() {
+		setError("");
+		if (!user) { setError("login"); return; }
+		const type = pickRecorderType();
+		if (type === null || !navigator.mediaDevices?.getUserMedia) {
+			setError("unsupported");
+			return;
+		}
+		audio.current?.pause();
+		try {
+			stream.current = await navigator.mediaDevices.getUserMedia({ audio: true });
+		} catch {
+			setError("micDenied");
+			return;
+		}
+		const chunks = [];
+		const media = new MediaRecorder(stream.current, type ? { mimeType: type } : undefined);
+		recorder.current = media;
+		media.ondataavailable = (event) => { if (event.data.size) chunks.push(event.data); };
+		media.onstop = () => {
+			releaseMic();
+			setCountdown(false);
+			const blob = new Blob(chunks, { type: media.mimeType || type || "audio/webm" });
+			if (blob.size === 0) { setPhase("idle"); setError("failed"); return; }
+			send(blob);
+		};
+		media.start();
+		setPhase("recording");
+		// Start the time bar on the next frame so its width transition actually runs.
+		requestAnimationFrame(() => setCountdown(true));
+		stopTimer.current = setTimeout(() => media.state === "recording" && media.stop(), MAX_RECORDING_MS);
+	}
+
+	function stopRecording() {
+		if (recorder.current?.state === "recording") recorder.current.stop();
+	}
+
+	function resetLine() {
+		setCharacterVisible(true);
+		setPhase("idle");
+		setResult(null);
+		setHeard("");
+		setAttempts(0);
+		setError("");
+	}
+	function goNext() {
+		setOutcomes((current) => (current[index] ? current : Object.assign([...current], { [index]: false })));
+		if (index + 1 >= sentences.length) { setFinished(true); return; }
+		setIndex(index + 1);
+		resetLine();
+	}
+	function goTo(target) {
+		if (target < 0 || target >= sentences.length || phase === "recording" || phase === "checking") return;
+		setIndex(target);
+		resetLine();
+	}
+	function restart() {
+		setIndex(0);
+		setOutcomes([]);
+		setFinished(false);
+		resetLine();
+	}
+
+	// Same shortcuts as the other exercises: Ctrl replays the model, Enter does the main action.
+	useDialogueShortcuts({ onEnter: () => { if (!isExitOpen) actionRef.current?.click(); }, onReplay: playModel });
+
+	if (!line) return null;
+
+	const total = sentences.length;
+	const shell = "px-4 py-3 max-sm:py-2 text-white sm:px-8";
+
+	const header = (
+		<header className="pb-4 pt-3 max-sm:pb-3">
+			<div className="flex min-w-0 items-center gap-3">
+				<button type="button" onClick={() => setIsExitOpen(true)} className="-ml-2 inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-lg px-2 text-sm font-semibold text-secondary transition hover:bg-surface-muted hover:text-main">
+					<ArrowLeft size={18} aria-hidden="true" />{tAll("exit")}
+				</button>
+				<div className="flex min-w-0 items-center gap-2 text-sm sm:text-base">
+					<MessagesSquare size={20} className="shrink-0 text-muted" aria-hidden="true" />
+					<span className="truncate font-bold text-main">{dialogueTitle}</span>
+				</div>
+				{exercisesHref && (
+					<Link href={exercisesHref} className="ml-auto inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border-2 border-b-4 border-primary/40 bg-primary-soft px-3.5 text-sm font-semibold text-brand-text transition duration-150 hover:-translate-y-0.5 hover:bg-hover active:translate-y-0 active:scale-95 motion-reduce:transform-none">
+						<ClipboardList size={17} aria-hidden="true" /><span className="max-sm:sr-only">{t("doExercises")}</span>
+					</Link>
+				)}
+			</div>
+		</header>
+	);
+
+
+	const exitDialog = isExitOpen && (
+		<div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setIsExitOpen(false); }}>
+			<section role="dialog" aria-modal="true" aria-labelledby="exit-speaking-title" aria-describedby="exit-speaking-description" className="max-h-[95dvh] w-full max-w-xl overflow-y-auto text-main">
+				<Image src="/practice-leave-boy-cat-2.png" alt="" width={1507} height={1044} className="relative z-10 mx-auto -mb-8 h-[clamp(7rem,23dvh,12rem)] w-auto object-contain sm:-mb-10" />
+				<div className="relative rounded-3xl border border-app bg-surface px-6 pb-7 pt-12 shadow-xl sm:px-10 sm:pb-9 sm:pt-14">
+					<button type="button" onClick={() => setIsExitOpen(false)} aria-label={tAll("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
+					<h2 id="exit-speaking-title" className="sr-only">{tAll("leaveLesson")}</h2>
+					<p id="exit-speaking-description" className="text-center text-base leading-relaxed text-main">{tAll("leaveConfirmation")}</p>
+					<div className="mx-auto mt-6 flex w-full max-w-xs flex-col gap-3">
+						<button ref={keepButtonRef} type="button" onClick={() => setIsExitOpen(false)} className="min-h-12 cursor-pointer rounded-full bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{tAll("keepLearning")}</button>
+						<button type="button" onClick={onClose} className="min-h-12 cursor-pointer rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{tAll("exit")}</button>
+					</div>
+				</div>
+			</section>
+		</div>
+	);
+
+	if (finished) {
+		return (
+			<div className={shell}>
+				<div className="mx-auto max-w-7xl">
+					{header}
+					{exitDialog}
+					<div className="mx-auto mt-8 max-w-xl rounded-lg border-2 border-slate-600 bg-slate-900/60 p-8 text-center">
+						<p className="text-5xl" aria-hidden="true">{passedCount === total ? "🏆" : "🎉"}</p>
+						<h2 className="mt-4 text-2xl font-bold">{t("doneTitle")}</h2>
+						<p className="mt-2 text-slate-400">{t("doneSummary", { passed: passedCount, total })}</p>
+						<div className="mx-auto mt-5 h-2.5 max-w-xs overflow-hidden rounded-full bg-slate-700/60">
+							<div className="h-full rounded-full bg-emerald-500" style={{ width: `${(passedCount / total) * 100}%` }} />
+						</div>
+						<div className="mt-7 flex flex-wrap justify-center gap-3">
+							<button type="button" onClick={restart} className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-600 px-6 py-3 font-semibold transition hover:bg-white/5"><RotateCcw size={18} aria-hidden="true" />{t("practiceAgain")}</button>
+							{exercisesHref ? <Link href={exercisesHref} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"><ClipboardList size={18} aria-hidden="true" />{t("doExercises")}</Link> : null}
+							<button type="button" onClick={onClose} className={exercisesHref ? "cursor-pointer rounded-xl border border-slate-600 px-6 py-3 font-semibold transition hover:bg-white/5" : "cursor-pointer rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"}>{t("back")}</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		);
+	}
+
+	const passed = result?.passed;
+	const outOfTries = phase === "result" && !passed && attempts >= MAX_ATTEMPTS;
+	const sentenceVisible = showText || phase === "result";
+	const translation = locale === "vi" ? line.translation : "";
+	const sceneUrl = line.scene || scene;
+	const speakerImage = characters[line.speaker];
+	const words = result?.words ?? line.text.split(/\s+/).filter(Boolean).map((word) => ({ word }));
+	const isLast = index + 1 >= total;
+
+	// One big button drives the whole line: speak, stop, try again, then next.
+	let action;
+	if (phase === "result" && (passed || outOfTries)) action = { mode: "next", label: isLast ? t("finish") : outOfTries ? t("skip") : t("next"), icon: null };
+	else if (phase === "result") action = { mode: "retry", label: t("retry"), icon: Mic };
+	else if (phase === "recording") action = { mode: "stop", label: t("recording"), icon: Square, recording: true };
+	else if (phase === "checking") action = { mode: "wait", label: t("checking"), icon: LoaderCircle, busy: true };
+	else action = { mode: "speak", label: t("tapToSpeak"), icon: Mic };
+	const ActionIcon = action.icon;
+	function runAction() {
+		if (action.mode === "next") goNext();
+		else if (action.mode === "retry") { setPhase("idle"); setResult(null); }
+		else if (action.mode === "stop") stopRecording();
+		else if (action.mode === "speak") startRecording();
+	}
+
+	return (
+		<div className={shell}>
+			<div className="mx-auto max-w-7xl">
+				{header}
+				{exitDialog}
+				<div className="grid gap-2 sm:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+					<div>
+						<div className="overflow-hidden rounded-2xl border border-b-4 border-slate-800 bg-slate-950">
+							<div className="relative aspect-[4/3] w-full bg-slate-900">
+								{sceneUrl && <A2MediaImage src={sceneUrl} alt="" fill priority sizes="(min-width: 1024px) 40vw, 100vw" aria-hidden="true" className="object-cover" />}
+								{speakerImage && <span key={index} aria-hidden={!characterVisible} className={`absolute inset-x-0 bottom-0 flex h-[92%] justify-center ${characterVisible ? "sj-char-in" : "sj-char-out pointer-events-none"}`}><Image src={speakerImage} alt={line.speaker} width={400} height={520} sizes="260px" className="h-full w-auto object-contain drop-shadow-2xl" /></span>}
+							</div>
+							<div className="flex items-center justify-between bg-slate-950 px-4 py-3 max-sm:px-3 max-sm:py-1.5">
+								<div className="flex items-center gap-3">
+									{line.audioUrl && (
+										<button type="button" onClick={playModel} aria-label={t("listenModel")} title={t("listenModel")} className="flex h-10 w-10 max-sm:h-9 max-sm:w-9 cursor-pointer items-center justify-center rounded-full bg-white text-slate-950 transition hover:bg-slate-200">
+											<Play size={18} fill="currentColor" aria-hidden="true" />
+										</button>
+									)}
+									<span className="text-sm font-semibold text-slate-300">{t("listenModel")}</span>
+								</div>
+								{line.speaker && <span className="text-sm font-semibold text-slate-400">{line.speaker}</span>}
+							</div>
+						</div>
+						<div className="mt-2 hidden flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-secondary opacity-60 sm:flex">
+							<span><kbd className="font-mono font-semibold text-main">Ctrl</kbd> {tAll("replayShortcut")}</span>
+							<span><kbd className="font-mono font-semibold text-main">↵ Enter</kbd> {t("enterShortcut")}</span>
+						</div>
+					</div>
+
+					<div>
+						<nav className="mb-4 grid w-full grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3 max-sm:mb-1 max-sm:grid-cols-[2rem_1fr_2rem]" aria-label={tAll("exerciseNavigation")}>
+							<button type="button" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label={tAll("previousExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsLeft size={18} className="transition-transform duration-150 group-enabled:group-hover:-translate-x-0.5 motion-reduce:transform-none" /></button>
+							<p className="text-center text-base font-semibold text-main">{t("progress", { current: index + 1, total })}</p>
+							<button type="button" onClick={() => goTo(index + 1)} disabled={isLast} aria-label={tAll("nextExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsRight size={18} className="transition-transform duration-150 group-enabled:group-hover:translate-x-0.5 motion-reduce:transform-none" /></button>
+						</nav>
+
+						<div className="mt-2 flex items-center justify-between gap-3">
+							<p className="text-slate-400">{t("instruction")}</p>
+							<div className="flex shrink-0 gap-4 text-sm font-semibold">
+								<button type="button" role="switch" aria-checked={showText} onClick={() => setShowText((value) => !value)} className="group inline-flex cursor-pointer items-center gap-2 rounded-lg py-1 text-slate-300 transition hover:text-white">{t("sentenceLabel")}<span className={`relative h-6 w-10 rounded-full transition-colors duration-200 ${showText ? "bg-primary" : "bg-slate-600"}`}><span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 motion-reduce:transition-none ${showText ? "translate-x-4" : ""}`} /></span></button>
+								{translation && <button type="button" role="switch" aria-checked={showTranslation} onClick={() => setShowTranslation((value) => !value)} className="group inline-flex cursor-pointer items-center gap-2 rounded-lg py-1 text-slate-300 transition hover:text-white">{t("translationLabel")}<span className={`relative h-6 w-10 rounded-full transition-colors duration-200 ${showTranslation ? "bg-primary" : "bg-slate-600"}`}><span className={`absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 motion-reduce:transition-none ${showTranslation ? "translate-x-4" : ""}`} /></span></button>}
+							</div>
+						</div>
+
+						<div className="mt-4 min-w-0 rounded-2xl border-2 border-b-[6px] border-slate-600 bg-slate-900/60 p-6 max-sm:mt-2 max-sm:p-4 sm:mt-6">
+							{sentenceVisible ? (
+								<p className="text-xl leading-relaxed sm:text-2xl">
+									{words.map((item, i) => (
+										<span key={i} className={`mr-2 inline-block ${phase === "result" ? (item.ok ? "text-emerald-400" : "text-red-400 underline decoration-red-400/60 underline-offset-4") : ""}`}>{item.word}</span>
+									))}
+								</p>
+							) : <p className="text-2xl tracking-[0.3em] text-slate-500">• • • • •</p>}
+							{showTranslation && translation && <p className="mt-3 text-base leading-relaxed text-slate-400">({translation})</p>}
+						</div>
+
+						<div className="min-h-[3.5rem]" role="status" aria-live="polite">
+							{phase === "result" && (
+								<div className="mt-3">
+									<p className={`flex items-center gap-2 text-base font-semibold ${passed ? "text-green-500" : "text-red-400"}`}>
+										{passed ? <CircleCheck size={17} aria-hidden="true" /> : <CircleX size={17} aria-hidden="true" />}
+										{passed ? t("correct") : t("tryAgain")}
+										<span className="font-medium text-slate-400">· {t("accuracy", { percent: Math.round(result.accuracy * 100) })}</span>
+									</p>
+									<p className="mt-1.5 text-sm text-slate-400">{result.heardAnything ? t("youSaid", { text: heard }) : t("nothingHeard")}</p>
+								</div>
+							)}
+							{phase === "recording" && <div className="mt-4 h-1 w-full max-w-xs overflow-hidden rounded-full bg-slate-700/60" aria-hidden="true"><div className="h-full rounded-full bg-red-500" style={{ width: countdown ? "100%" : "0%", transition: `width ${MAX_RECORDING_MS}ms linear` }} /></div>}
+							{error && (
+								<p className="mt-3 flex items-center gap-2 text-base text-red-400"><CircleX size={15} aria-hidden="true" />
+									{error === "login" ? <>{t("loginNeeded")} <Link href={`/login?returnTo=${encodeURIComponent(pathname)}`} className="font-semibold underline underline-offset-4">{t("login")}</Link></> : t(error)}
+								</p>
+							)}
+						</div>
+
+						<div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+							{phase === "result" && !passed && !outOfTries && attempts >= 2 && <button type="button" onClick={goNext} className="cursor-pointer rounded-xl px-4 py-3 font-semibold text-slate-400 transition hover:bg-white/5 hover:text-white">{t("skip")}</button>}
+							<button
+								ref={actionRef}
+								type="button"
+								onClick={runAction}
+								disabled={action.busy || authLoading}
+								className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-6 py-3 font-semibold transition duration-150 disabled:cursor-wait disabled:opacity-60 ${action.recording ? "bg-red-600 hover:bg-red-500" : "bg-blue-600 hover:bg-blue-500 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 motion-reduce:transform-none"}`}
+							>
+								{ActionIcon && <ActionIcon size={18} className={action.busy ? "animate-spin" : ""} aria-hidden="true" />}{action.label}
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	);
+}

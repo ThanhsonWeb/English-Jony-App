@@ -267,7 +267,7 @@ export default function DialogueLessonPage() {
 							return (
 								<div
 									key={dialogue.id}
-									className="group relative rounded-2xl border border-slate-800 bg-slate-900/50 transition duration-200 hover:border-slate-600 hover:bg-slate-800/40 hover:shadow-lg hover:shadow-black/20 motion-safe:hover:-translate-y-0.5"
+									className="group relative rounded-2xl border border-b-4 border-slate-800 bg-slate-900/50 transition duration-200 hover:border-slate-600 hover:bg-slate-800/40 hover:shadow-lg hover:shadow-black/20 motion-safe:hover:-translate-y-0.5"
 								>
 									<div className="flex items-center gap-1 pr-3 sm:gap-2">
 								<Link
@@ -315,7 +315,7 @@ export default function DialogueLessonPage() {
 
 									</Link>
 										{dialogue.tasks.length > 0 && (
-											<button type="button" aria-expanded={isOpen} aria-label={`${t("taskList")}: ${getLocalizedDialogueValue(dialogue, "title", locale)}`} onClick={() => setOpenDialogueIds((ids) => (ids.includes(dialogue.id) ? ids.filter((id) => id !== dialogue.id) : [...ids, dialogue.id]))} className={`inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-xl border px-3 text-sm font-semibold transition min-w-10 justify-center gap-1.5 max-sm:px-0 ${isOpen ? "border-slate-500 bg-slate-800 text-white" : "border-slate-700 text-secondary"} hover:border-slate-500 hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}>
+											<button type="button" aria-expanded={isOpen} aria-label={`${t("taskList")}: ${getLocalizedDialogueValue(dialogue, "title", locale)}`} onClick={() => setOpenDialogueIds((ids) => (ids.includes(dialogue.id) ? ids.filter((id) => id !== dialogue.id) : [...ids, dialogue.id]))} className={`inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-b-4 px-3 text-sm font-semibold transition min-w-10 justify-center gap-1.5 max-sm:px-0 ${isOpen ? "border-slate-500 bg-slate-800 text-white" : "border-slate-700 text-secondary"} hover:border-slate-500 hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}>
 												<ListChecks size={17} aria-hidden="true" className="sm:hidden" />
 												<span className="sr-only">{t("taskList")}</span>
 												<span className={`text-sm font-medium max-sm:hidden ${statusTone}`}>{hasConfirmedProgress && completedCount > 0 ? t("tasksProgress", { completed: completedCount, total: totalTasks }) : t("taskCountOnly", { total: totalTasks })}</span>
@@ -326,7 +326,7 @@ export default function DialogueLessonPage() {
 									{isOpen && dialogue.tasks.length > 0 && (
 										<div className="flex flex-wrap items-center gap-2 border-t border-slate-800 px-4 py-3 max-sm:grid max-sm:grid-cols-6 max-sm:gap-1.5 max-sm:px-3">
 											{hasListen && (
-												<Link href={listenHref} className={`flex h-10 items-center justify-center gap-1.5 rounded-lg border ${lesson.level?.toLowerCase() === "a2" ? "border-violet-500/40 bg-violet-500/10 text-violet-700 hover:border-violet-500 dark:text-violet-300" : "border-primary/40 bg-primary-soft text-brand-text hover:border-primary"} px-3 text-sm font-semibold transition max-sm:col-span-full max-sm:h-10 max-sm:px-2.5`}>
+												<Link href={listenHref} className={`flex h-10 items-center justify-center gap-1.5 rounded-lg border border-b-4 ${lesson.level?.toLowerCase() === "a2" ? "border-violet-500/40 bg-violet-500/10 text-violet-700 hover:border-violet-500 dark:text-violet-300" : "border-primary/40 bg-primary-soft text-brand-text hover:border-primary"} px-3 text-sm font-semibold transition max-sm:col-span-full max-sm:h-10 max-sm:px-2.5`}>
 												<Headphones size={16} aria-hidden="true" />
 												{t("listenShort")}
 											</Link>
@@ -336,7 +336,7 @@ export default function DialogueLessonPage() {
 												const isCurrent = isInProgress && currentTask?.id === task.id;
 												const label = t("exerciseNumber", { number: task.id });
 												return (
-													<Link key={task.id} href={taskHref(task)} aria-label={isTaskCompleted ? `✓ ${label}` : label} title={label} className={`flex h-10 w-10 items-center justify-center rounded-lg border text-sm font-semibold transition max-sm:h-10 max-sm:w-full ${isTaskCompleted ? "border-green-500/40 bg-green-500/10 text-green-400 hover:bg-green-500/20" : isCurrent ? "border-emerald-400 bg-emerald-500/10 text-emerald-300 ring-1 ring-emerald-400/30 hover:bg-emerald-500/20" : "border-slate-700 bg-slate-950/40 text-slate-400 hover:border-slate-600 hover:text-white"}`}>
+													<Link key={task.id} href={taskHref(task)} aria-label={isTaskCompleted ? `✓ ${label}` : label} title={label} className={`flex h-10 w-10 items-center justify-center rounded-lg border border-b-4 text-sm font-semibold transition max-sm:h-10 max-sm:w-full ${isTaskCompleted ? "border-green-500/40 bg-green-500/10 text-green-400 hover:bg-green-500/20" : isCurrent ? "border-emerald-400 bg-emerald-500/10 text-emerald-300 ring-1 ring-emerald-400/30 hover:bg-emerald-500/20" : "border-slate-700 bg-slate-950/40 text-slate-400 hover:border-slate-600 hover:text-white"}`}>
 														{isTaskCompleted ? "✓" : task.id}
 													</Link>
 												);

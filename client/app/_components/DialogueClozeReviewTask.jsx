@@ -381,7 +381,7 @@ function DialogueClozeReviewTask({
 							</div>
 							<div className="mt-3 flex max-h-32 flex-wrap gap-2 overflow-y-auto lg:max-h-72 max-sm:mt-0 max-sm:max-h-[30dvh] max-sm:justify-center max-sm:gap-1.5">
 								{wordBank.map((item) => {
-									const chip = "min-h-11 rounded-lg border border-slate-700 bg-slate-950/40 px-4 py-2 text-lg font-medium text-slate-200 max-sm:px-3 max-sm:text-base";
+									const chip = "min-h-11 rounded-lg border border-b-4 border-slate-700 bg-slate-950/40 px-4 py-2 text-lg font-medium text-slate-200 max-sm:px-3 max-sm:text-base";
 									return tapToFill ? (
 										<button key={item.id} type="button" disabled={isComplete || spentWords.has(item.id)} onClick={() => placeWord(item.word)} className={`${chip} cursor-pointer disabled:cursor-default disabled:opacity-30`}>
 											{item.word}

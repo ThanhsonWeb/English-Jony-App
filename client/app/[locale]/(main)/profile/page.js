@@ -300,7 +300,7 @@ function Page() {
 									type="button"
 									onClick={handleUpdateName}
 									disabled={isSavingName}
-									className="mx-auto mt-8 block max-w-full rounded-2xl bg-blue-900 px-16 py-3 font-semibold text-white transition hover:bg-blue-800 disabled:opacity-60"
+									className="mx-auto mt-8 block max-w-full rounded-2xl border-b-4 border-black/25 bg-blue-900 px-16 py-3 font-semibold text-white transition hover:bg-blue-800 disabled:opacity-60"
 								>
 									{t(isSavingName ? "savingName" : "save")}
 								</button>
@@ -379,7 +379,7 @@ function Page() {
 								setDeletionError("");
 								setIsDeletionDialogOpen(true);
 							}}
-							className="rounded-xl border border-red-700 px-4 py-2 font-semibold text-red-200 transition hover:bg-red-950/60"
+							className="rounded-xl border border-b-4 border-red-700 px-4 py-2 font-semibold text-red-200 transition hover:bg-red-950/60"
 						>
 							{t("deleteAccountButton")}
 						</button>
@@ -428,8 +428,8 @@ function Page() {
 							</label>
 							{deletionError && <p role="alert" className="text-sm text-red-300">{deletionError}</p>}
 							<div className="flex flex-col-reverse gap-3 pt-2 sm:flex-row sm:justify-end">
-								<button type="button" onClick={() => setIsDeletionDialogOpen(false)} disabled={isSubmittingDeletion} className="rounded-xl border border-slate-700 px-4 py-3 font-semibold text-slate-200 transition hover:bg-slate-800 disabled:opacity-60">{t("cancel")}</button>
-								<button type="submit" disabled={isSubmittingDeletion || !deletionPassword || !isAccountDeletionConfirmationValid(deletionConfirmation)} className="rounded-xl bg-red-700 px-4 py-3 font-semibold text-white transition hover:bg-red-600 disabled:cursor-not-allowed disabled:opacity-50">{t(isSubmittingDeletion ? "deletionSubmitting" : "confirmDeleteAccount")}</button>
+								<button type="button" onClick={() => setIsDeletionDialogOpen(false)} disabled={isSubmittingDeletion} className="rounded-xl border border-b-4 border-slate-700 px-4 py-3 font-semibold text-slate-200 transition hover:bg-slate-800 disabled:opacity-60">{t("cancel")}</button>
+								<button type="submit" disabled={isSubmittingDeletion || !deletionPassword || !isAccountDeletionConfirmationValid(deletionConfirmation)} className="rounded-xl border-b-4 border-black/25 bg-red-700 px-4 py-3 font-semibold text-white transition hover:bg-red-600 disabled:cursor-not-allowed disabled:opacity-50">{t(isSubmittingDeletion ? "deletionSubmitting" : "confirmDeleteAccount")}</button>
 							</div>
 						</form>
 					</div>

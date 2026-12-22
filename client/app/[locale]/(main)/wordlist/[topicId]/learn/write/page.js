@@ -333,7 +333,7 @@ export default function WriteReviewPage() {
 		>
 
 			<form onSubmit={handleSubmit} className={lastFeedback ? "pb-52 sm:pb-44" : ""} onClickCapture={() => { if (correctFeedback.pending) correctFeedback.advance(); }}>
-				<div className="relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 max-sm:p-4 sm:p-10">
+				<div className="relative overflow-hidden rounded-[28px] border border-b-[6px] border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-6 max-sm:p-4 sm:p-10">
 						<div className="relative">
 							<p className="text-sm font-semibold text-brand-text">
 								{t("writing.vietnameseMeaning")}
@@ -361,7 +361,7 @@ export default function WriteReviewPage() {
 								autoCapitalize="none"
 								autoCorrect="off"
 								placeholder={t("writing.placeholder")}
-								className={`mt-2 w-full rounded-2xl border bg-input px-5 py-4 max-sm:py-3 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${lastFeedback?.type === "wrong" ? "border-red-500/60" : lastFeedback?.type === "correct" ? "border-emerald-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
+								className={`mt-2 w-full rounded-2xl border border-b-4 bg-input px-5 py-4 max-sm:py-3 text-xl font-semibold text-main outline-none transition placeholder:font-normal placeholder:text-muted focus:ring-4 sm:px-6 sm:py-5 sm:text-2xl ${lastFeedback?.type === "wrong" ? "border-red-500/60" : lastFeedback?.type === "correct" ? "border-emerald-500/60" : "border-app focus:border-primary focus:ring-primary/15"}`}
 							/>
 							{lastFeedback?.type === "wrong" && <p className="mt-3 text-lg font-semibold text-emerald-300" aria-hidden="true">✓ {t("quiz.correctAnswer", { answer: currentWord.english })}</p>}
 							{showHint && !waitingForContinue && <p className="mt-2 text-sm tracking-wider text-amber-300" aria-live="polite">{currentWord.english.replace(/[\p{L}\p{N}]+/gu, (part) => Array.from(part).map((character, index) => index === 0 ? character : "_").join(" "))}</p>}

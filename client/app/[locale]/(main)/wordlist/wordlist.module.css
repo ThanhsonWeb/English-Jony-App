@@ -1464,3 +1464,22 @@
 .deletedToast svg { flex-shrink: 0; color: var(--sj-success); }
 @keyframes deletedToastIn { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .deletedToast { animation: none; } }
+
+/* Thick bottom edge on the main controls and cards, to match the exercise pages. */
+.page .secondary,
+.page .addButton,
+.practiceGrid .reviewMode {
+	border-bottom-width: 4px;
+}
+
+/* Same thick bottom edge on the add / edit / delete popups. */
+.dialog .secondary {
+	border-bottom-width: 4px;
+}
+
+/* The practice mode cards sit on a dark glass panel, so tint their thick edge with each mode colour to keep it visible. */
+.practiceGrid .reviewMode {
+	border-bottom-width: 5px;
+	border-bottom-color: color-mix(in srgb, var(--mode-accent) 38%, rgba(255, 255, 255, 0.12));
+}
+.practiceGrid .reviewModeDisabled { border-bottom-color: rgba(255, 255, 255, 0.12); }

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ChevronsLeft, ChevronsRight, MessagesSquare, X } from "lucide-react";
+import { ArrowLeft, ChevronsLeft, ChevronsRight, Mic, MessagesSquare, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "@/i18n/navigation";
@@ -13,6 +13,7 @@ export default function DialogueExerciseHeader({
 	lessonTitle,
 	dialogueTitle,
 	compact = false,
+	speakingHref,
 }) {
 	const router = useRouter();
 	const t = useTranslations("DialogueFeature");
@@ -34,7 +35,7 @@ export default function DialogueExerciseHeader({
 
 	return (
 		<>
-			<header className={`w-full px-4 pb-3 max-sm:pb-1 sm:px-8 ${compact ? "pt-4" : "pt-6"} max-sm:pt-2`}>
+			<header className={`w-full px-4 pb-4 max-sm:pb-3 sm:px-8 ${compact ? "pt-4" : "pt-6"} max-sm:pt-2`}>
 				<div className="mx-auto max-w-7xl">
 				<div className="flex min-w-0 items-center gap-3">
 				<button
@@ -51,6 +52,11 @@ export default function DialogueExerciseHeader({
 					<span className="hidden text-muted">/</span>
 					<span className="truncate font-bold text-main">{dialogueTitle}</span>
 				</div>
+				{speakingHref && (
+					<DialogueProgressLink href={speakingHref} requireSave={false} aria-label={t("speaking.open")} title={t("speaking.open")} className="ml-auto inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-full border-2 border-b-4 border-primary/40 bg-primary-soft px-3.5 text-sm font-semibold text-brand-text transition duration-150 hover:-translate-y-0.5 hover:bg-hover active:translate-y-0 active:scale-95 motion-reduce:transform-none">
+						<Mic size={17} aria-hidden="true" /><span className="max-sm:hidden">{t("speaking.open")}</span>
+					</DialogueProgressLink>
+				)}
 				</div>
 				</div>
 			</header>
@@ -88,7 +94,7 @@ export default function DialogueExerciseHeader({
 								ref={continueButtonRef}
 								type="button"
 								onClick={() => setIsExitOpen(false)}
-								className="min-h-12 cursor-pointer rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
+								className="min-h-12 cursor-pointer rounded-full bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"
 							>
 								{t("keepLearning")}
 							</button>
@@ -163,12 +169,12 @@ export function DialogueTaskNavigation({
 					href={taskHref(previousTask.id)}
 					aria-label={t("previousExercise")}
 					data-task-nav="prev"
-					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
+					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary group transition duration-150 hover:-translate-y-0.5 hover:border-primary hover:bg-hover hover:text-primary hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none`}
 				>
-					<ChevronsLeft size={18} />
+					<ChevronsLeft size={18} className="group-hover:-translate-x-0.5 transition-transform duration-150 motion-reduce:transform-none" />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsLeft size={18} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsLeft size={18} /></span>
 			)}
 
 			<span className={`${compact ? "text-xs sm:text-sm" : "text-base"} whitespace-nowrap text-center font-semibold text-main`}>
@@ -182,12 +188,12 @@ export function DialogueTaskNavigation({
 					onFocus={() => void preloadTaskImages(nextTask)}
 					aria-label={t("nextExercise")}
 					data-task-nav="next"
-					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary hover:text-primary`}
+					className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary group transition duration-150 hover:-translate-y-0.5 hover:border-primary hover:bg-hover hover:text-primary hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none`}
 				>
-					<ChevronsRight size={18} />
+					<ChevronsRight size={18} className="group-hover:translate-x-0.5 transition-transform duration-150 motion-reduce:transform-none" />
 				</DialogueProgressLink>
 			) : (
-				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-full border border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsRight size={18} /></span>
+				<span className={`${compact ? "h-8 w-8" : "h-10 w-10 max-sm:h-8 max-sm:w-8"} flex items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary opacity-30`} aria-hidden="true"><ChevronsRight size={18} /></span>
 			)}
 		</nav>
 	);

@@ -206,7 +206,7 @@ function FillBlankTask({
 	}
 
 	function getInputBorderColor(index) {
-		if (review) return "rgba(148, 163, 184, 0.55)";
+		if (review) return "#22c55e";
 		if (blankResults[index] === "correct") return "#22c55e";
 		if (blankResults[index] === "wrong") return "#ef4444";
 		return undefined; // Untouched blanks use the class colours: muted, brand colour on focus.
@@ -271,12 +271,15 @@ function FillBlankTask({
 							nextTask={nextTask}
 							totalTasks={totalTasks}
 						/>
-						<div className="mt-2 flex items-center justify-between gap-3">
-							<p className="text-slate-400">{task.instruction || t("fillBlankFallback")}</p>
-						</div>
-						{review && <p role="status" className="mt-3 font-semibold text-emerald-400">{t("completedCorrectAnswers")}</p>}
+						{review ? (
+							<p role="status" className="mt-2 flex items-center gap-2 text-sm font-semibold text-emerald-400"><CircleCheck size={16} aria-hidden="true" />{t("completedCorrectAnswers")}</p>
+						) : (
+							<div className="mt-2 flex items-center justify-between gap-3">
+								<p className="text-slate-400">{task.instruction || t("fillBlankFallback")}</p>
+							</div>
+						)}
 
-						<div className="mt-4 min-w-0 rounded-lg border-2 border-slate-600 bg-slate-900/60 p-4 max-sm:mt-2 max-sm:p-2.5 sm:mt-6 sm:p-6">
+						<div className="mt-4 min-w-0 rounded-2xl border-2 border-b-[6px] border-slate-600 bg-slate-900/60 p-4 max-sm:mt-2 max-sm:p-2.5 sm:mt-6 sm:p-6">
 							<p className="min-w-0 max-w-full whitespace-normal break-words text-lg leading-10 max-sm:leading-9">
 								{isMultiBlank ? (
 									task.parts.map((part, index) => (

@@ -11,6 +11,7 @@ import {
 	Check,
 	LoaderCircle,
 	LogIn,
+	Mic,
 	Volume2,
 	X,
 } from "lucide-react";
@@ -38,6 +39,7 @@ export default function DialogueUsefulWords({
 	completionMessage,
 	celebrate = false,
 	nextDialogue,
+	speakingHref,
 }) {
 	const router = useRouter();
 	const t = useTranslations("DialogueFeature");
@@ -82,9 +84,9 @@ export default function DialogueUsefulWords({
 	const nextDialogueAction = nextDialogue && (
 		<Link
 			href={nextDialogue.href}
-		className="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2 text-center font-semibold text-brand-text transition hover:bg-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current max-sm:text-sm max-sm:leading-5 lg:whitespace-nowrap"
+		className="group inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-xl px-4 py-2 text-center font-semibold text-brand-text transition hover:bg-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current max-sm:text-sm max-sm:leading-5 lg:whitespace-nowrap"
 		>
-			{t("nextDialogue", { title: nextDialogue.title })} <ArrowRight size={18} aria-hidden="true" />
+			{t("nextDialogue", { title: nextDialogue.title })} <ArrowRight size={18} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" />
 		</Link>
 	);
 
@@ -286,7 +288,7 @@ export default function DialogueUsefulWords({
 									onClick={() => toggleWord(item)}
 									disabled={isSaved || isSaving}
 									aria-pressed={isSaved || isSelected}
-									className={`grid min-h-16 w-full cursor-pointer grid-cols-[24px_minmax(0,1fr)] items-center gap-x-3 gap-y-1 rounded-xl border px-3 py-2.5 pr-14 text-left transition max-sm:flex max-sm:min-h-14 max-sm:flex-wrap max-sm:items-baseline max-sm:content-center max-sm:gap-x-2 max-sm:gap-y-0 max-sm:py-2 max-sm:pl-12 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 md:grid-cols-[28px_minmax(0,0.9fr)_minmax(110px,0.45fr)_minmax(0,1.1fr)] md:gap-x-4 md:px-5 md:pr-14 ${
+									className={`grid min-h-16 w-full cursor-pointer grid-cols-[24px_minmax(0,1fr)] items-center gap-x-3 gap-y-1 rounded-xl border border-b-4 px-3 py-2.5 pr-14 text-left transition max-sm:flex max-sm:min-h-14 max-sm:flex-wrap max-sm:items-baseline max-sm:content-center max-sm:gap-x-2 max-sm:gap-y-0 max-sm:py-2 max-sm:pl-12 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 md:grid-cols-[28px_minmax(0,0.9fr)_minmax(110px,0.45fr)_minmax(0,1.1fr)] md:gap-x-4 md:px-5 md:pr-14 ${
 										isSaved
 											? "cursor-default border-success/20 bg-success-soft"
 											: isSelected
@@ -376,6 +378,11 @@ export default function DialogueUsefulWords({
 							t(savedCount !== null || allWordsSaved ? "continue" : "continueWithoutSaving")
 						)}
 					</button>
+					{speakingHref && (
+						<Link href={speakingHref} className="mt-1 flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-b-4 border-app px-4 py-2.5 text-sm font-semibold text-brand-text transition duration-150 hover:-translate-y-0.5 hover:bg-hover active:translate-y-0 active:scale-95 motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50">
+							<Mic size={18} aria-hidden="true" />{t("speaking.practiceThis")}
+						</Link>
+					)}
 					<div className={`mt-1 grid items-center gap-1 ${nextDialogue ? "grid-cols-2 sm:flex sm:justify-center sm:gap-6" : ""} lg:mt-0 lg:flex lg:items-center lg:justify-center lg:gap-6`}>
 						<button
 							type="button"

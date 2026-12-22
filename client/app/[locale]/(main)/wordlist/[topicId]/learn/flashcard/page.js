@@ -256,7 +256,7 @@ function Page() {
 						aria-pressed={showAnswer}
 						aria-label={t(showAnswer ? "flashcard.flipBack" : "flashcard.reveal")}
 						onClick={() => { if (showAnswer) dispatchQuestionState({ type: "reveal", value: false }); else revealCard(); }}
-		className={`${styles.card} ${showAnswer ? styles.flipped : ""} relative w-full select-none rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface text-center shadow-md shadow-primary/10 transition-colors hover:border-primary/50 hover:shadow-lg hover:shadow-primary/15`}
+		className={`${styles.card} ${showAnswer ? styles.flipped : ""} relative w-full select-none rounded-[28px] border border-b-[6px] border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface text-center shadow-md shadow-primary/10 transition-colors hover:border-primary/50 hover:shadow-lg hover:shadow-primary/15`}
 					>
 			<span className={`${styles.flipper} ${showAnswer ? styles.flipperFlipped : ""}`} data-visible-face={showAnswer ? "back" : "front"}>
 			<span className={`${styles.face} ${styles.front} px-5 py-8 sm:px-10 sm:py-10`} aria-hidden={showAnswer}>
@@ -311,7 +311,7 @@ function Page() {
 							onClick={() => handleAnswer(0)}
 							className="
 							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
-							rounded-xl border border-red-500/20
+							rounded-xl border border-b-4 border-red-500/20
 							bg-red-500/5
 							px-2 py-3
 							text-red-400
@@ -333,7 +333,7 @@ function Page() {
 							onClick={() => handleAnswer(1)}
 							className="
 							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
-							rounded-xl border border-orange-500/20
+							rounded-xl border border-b-4 border-orange-500/20
 							bg-orange-500/5
 							px-2 py-3
 							text-orange-400
@@ -353,7 +353,7 @@ function Page() {
 							onClick={() => handleAnswer(2)}
 							className="
 							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
-							rounded-xl border border-primary/20
+							rounded-xl border border-b-4 border-primary/20
 							bg-primary-soft
 							px-2 py-3
 							text-brand-text
@@ -375,7 +375,7 @@ function Page() {
 							onClick={() => handleAnswer(3)}
 							className="
 							relative flex min-w-0 cursor-pointer flex-col items-center justify-center
-							rounded-xl border border-emerald-500/20
+							rounded-xl border border-b-4 border-emerald-500/20
 							bg-emerald-500/5
 							px-2 py-3
 							text-emerald-400

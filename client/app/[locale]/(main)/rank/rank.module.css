@@ -567,3 +567,9 @@
 .guestInvite img { width: 100%; height: auto; margin: -4px 0 6px; }
 .guestInvite p { margin: 6px 0 4px; color: var(--sj-text-secondary); font-size: 13px; line-height: 1.5; }
 .guestInviteLink { margin-top: 10px; color: var(--sj-brand-text); font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Thick bottom edge on the buttons people press: the practice call-to-action, "show more" and "retry". */
+
+.loadMore button,
+.statusMessage button { border-bottom-width: 4px; }
+.studyAction:active { transform: translateY(2px); }

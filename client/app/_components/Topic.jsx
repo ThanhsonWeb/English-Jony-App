@@ -215,7 +215,7 @@ function Topic({ topic, onDelete, onFix, words }) {
 									router.push(`/wordlist/${topic._id}`);
 								}}
 								className="
-									flex items-center gap-2
+									group/study flex items-center gap-2
 									rounded-lg bg-blue-600
 									px-4 py-2
 									text-sm font-semibold text-white
@@ -226,7 +226,7 @@ function Topic({ topic, onDelete, onFix, words }) {
 								"
 							>
 								{t("study")}
-								<ArrowRight className="h-4 w-4" />
+								<ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover/study:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover/study:translate-x-0" />
 							</button>
 						</div>
 					</div>

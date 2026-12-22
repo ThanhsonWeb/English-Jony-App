@@ -94,7 +94,7 @@ function MultipleChoiceTask({
 						{locale === "en" && !task.localizedOptions && <p className="mt-2 text-sm text-secondary">{t("vietnameseChoices")}</p>}
 
 						{task.context && (
-							<div className="mt-4 max-sm:mt-2 rounded-xl border border-app bg-surface px-5 py-4 max-sm:px-4 max-sm:py-2.5">
+							<div className="mt-4 max-sm:mt-2 rounded-xl border border-b-4 border-app bg-surface px-5 py-4 max-sm:px-4 max-sm:py-2.5">
 								<p className="text-sm text-secondary">{t("inDialogue")}</p>
 								<p className="mt-2 max-sm:mt-1 text-lg font-medium text-main">
 									“{task.context}”
@@ -102,7 +102,7 @@ function MultipleChoiceTask({
 							</div>
 						)}
 
-						<div className="mt-6 max-sm:mt-3 overflow-hidden rounded-xl border border-app">
+						<div className="mt-6 max-sm:mt-3 overflow-hidden rounded-2xl border border-b-[6px] border-app">
 							{task.options.map((option, optionIndex) => {
 								const isSelected = review ? option === task.answer : selected === option;
 								const isCorrectAnswer =
@@ -183,7 +183,7 @@ function MultipleChoiceTask({
 							{/* The hint sits by the Check button, closed, so it never pushes the question or choices around. */}
 							{!result && !review && task.showGrammarBeforeQuestion && task.instructionGrammar && (
 								<>
-									<button type="button" onClick={() => setShowHint((current) => !current)} aria-expanded={showHint} className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary transition hover:border-primary/40 hover:bg-primary/10">
+									<button type="button" onClick={() => setShowHint((current) => !current)} aria-expanded={showHint} className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-b-4 border-primary/20 bg-primary/5 px-3 py-2 text-sm font-semibold text-primary transition hover:border-primary/40 hover:bg-primary/10">
 										💡 {t("hint")}
 									</button>
 									{showHint && <div className="order-3 w-full"><GrammarHint grammar={task.instructionGrammar} locale={locale} /></div>}
@@ -192,14 +192,14 @@ function MultipleChoiceTask({
 							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} autoOpen={hadWrong} hideTip={result !== "wrong"} /></div>}
 							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-3 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-2 max-sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
 								{review ? (
-									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="max-sm:w-full max-sm:justify-center inline-flex rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
+									<DialogueProgressLink ref={actionRef} requireSave={false} href={nextTask ? `/dialogue/${lessonId}/${dialogueId}/${nextTask.id}` : completionHref || `/dialogue/${lessonId}`} className="max-sm:w-full max-sm:justify-center inline-flex rounded-xl border-b-4 border-black/25 bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none">{t("continue")}</DialogueProgressLink>
 								) : result === "correct" ? (
 									<button
 										ref={actionRef}
 										type="button"
 										onClick={() => autoAdvance.continue()}
 										disabled={!autoAdvance.canContinue}
-										className="max-sm:w-full max-sm:justify-center sj-next-ready rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+										className="max-sm:w-full max-sm:justify-center sj-next-ready rounded-xl border-b-4 border-black/25 bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 									>
 										{t("continue")}
 									</button>
@@ -209,7 +209,7 @@ function MultipleChoiceTask({
 									type="button"
 									onClick={checkAnswer}
 									disabled={!selected}
-									className="max-sm:w-full max-sm:justify-center rounded-xl bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="max-sm:w-full max-sm:justify-center rounded-xl border-b-4 border-black/25 bg-violet-600 px-6 py-3 font-semibold text-white hover:bg-violet-500 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 									</button>

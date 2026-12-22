@@ -383,7 +383,7 @@ export default function QuizReviewPage() {
 		>
 
 			<form ref={formRef} onSubmit={handleSubmit} onClickCapture={event => { if (correctFeedback.pending && !event.target.closest("button")) correctFeedback.advance(); }} className={lastFeedback ? "pb-52 sm:pb-44" : ""}>
-				<div className="quiz-review-card relative overflow-hidden rounded-[28px] border border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-5 max-sm:p-4 sm:p-8">
+				<div className="quiz-review-card relative overflow-hidden rounded-[28px] border border-b-[6px] border-primary/30 bg-gradient-to-br from-surface via-surface-muted to-surface p-5 max-sm:p-4 sm:p-8">
 						<div className="relative">
 							<button type="button" onClick={playWord} aria-label={t("flashcard.playAudio", { word: currentQuestion.listening && !lastFeedback ? t("quiz.audioWord") : currentQuestion.word.english })} className={`${currentQuestion.listening && !lastFeedback ? "mx-auto mb-4 flex h-24 w-24 items-center justify-center" : "absolute right-0 top-0"} rounded-full bg-primary-soft p-3 text-brand-text transition hover:bg-primary/20 focus-visible:outline-2 focus-visible:outline-brand-text`}><Volume2 size={currentQuestion.listening && !lastFeedback ? 44 : 20} aria-hidden="true" /></button>
 							<p className="text-center text-sm font-semibold text-brand-text">

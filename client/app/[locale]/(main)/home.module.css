@@ -176,3 +176,11 @@
 .heroDescription strong[data-kind="save"] { color: color-mix(in srgb, #2f7df6 72%, var(--sj-text)); }
 .heroDescription strong[data-kind="practise"] { color: color-mix(in srgb, #8b5cf6 72%, var(--sj-text)); }
 .heroDescription strong[data-kind="rank"] { color: color-mix(in srgb, #e08a00 72%, var(--sj-text)); }
+
+/* Thick bottom edge on the two call-to-action buttons. */
+.secondary { border-bottom-width: 4px; }
+
+/* Arrows inside the call-to-action links slide a little to the right on hover. */
+.primary svg, .viewAll svg { transition: transform .2s ease; }
+.primary:hover svg, .viewAll:hover svg { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { .primary svg, .viewAll svg { transition: none; } .primary:hover svg, .viewAll:hover svg { transform: none; } }

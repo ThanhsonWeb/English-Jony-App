@@ -857,3 +857,32 @@ html:is([data-theme="light"], [data-theme="cream"]) .dialogue-word-popup {
 		display: none;
 	}
 }
+
+@keyframes sj-char-in {
+	from { opacity: 0; transform: translateY(24px) scale(0.96); }
+	to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes sj-char-out {
+	from { opacity: 1; transform: translateY(0) scale(1); }
+	to { opacity: 0; transform: translateY(24px) scale(0.96); }
+}
+
+.sj-char-in { animation: sj-char-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.sj-char-out { animation: sj-char-out 0.45s ease-in both; }
+
+@media (prefers-reduced-motion: reduce) {
+	.sj-char-in { animation: none; }
+	.sj-char-out { animation: none; opacity: 0; }
+}
+
+/* Every clickable button shows the hand cursor, so a forgotten cursor-pointer never leaves one without. Utilities such as cursor-default or cursor-wait still win because they live in a later layer. */
+@layer base {
+	button:not(:disabled),
+	[role="button"]:not([aria-disabled="true"]),
+	summary,
+	select:not(:disabled) {
+		cursor: pointer;
+	}
+}
+

@@ -4,6 +4,7 @@ import { useParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import DialoguePlayer from "@/app/_components/DialoguePlayer";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
+import { isSpeakingEnabled } from "@/app/_lib/speakingEnabled";
 import { lessonData } from "../../_data/lessonData";
 
 export default function DialogueListeningPage() {
@@ -18,13 +19,14 @@ export default function DialogueListeningPage() {
 	}
 
 	return (
-
+		<>
 			<DialoguePlayer
 				task={{ ...dialogue, title: getLocalizedDialogueValue(dialogue, "title", locale), description: getLocalizedDialogueValue(dialogue, "description", locale) }}
 				lessonId={lessonId}
 				dialogueId={dialogueId}
 				nextTask={dialogue.tasks[0]}
+				speakingHref={isSpeakingEnabled(lessonId) ? `/dialogue/${lessonId}/${dialogueId}/speaking` : undefined}
 			/>
-
+		</>
 	);
 }

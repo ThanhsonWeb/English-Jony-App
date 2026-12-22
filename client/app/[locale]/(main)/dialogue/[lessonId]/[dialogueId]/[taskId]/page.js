@@ -15,6 +15,7 @@ import ArrangeWordsTask from "@/app/_components/ArrangeWordsTask";
 import DialogueClozeReviewTask from "@/app/_components/DialogueClozeReviewTask";
 import DialogueReviewTask from "@/app/_components/DialogueReviewTask";
 import DialogueExerciseHeader from "@/app/_components/DialogueExerciseHeader";
+import { isSpeakingEnabled } from "@/app/_lib/speakingEnabled";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { DialogueProgressProvider, useDialogueProgressSave } from "@/app/_components/DialogueProgressSave";
 import { fetchLessonProgress } from "@/app/_lib/useStudyResources";
@@ -181,6 +182,7 @@ export default function DialogueTaskPage() {
 		}}>
 			<DialogueExerciseHeader
 				compact={task.type === "dialogueCloze"}
+				speakingHref={isSpeakingEnabled(lessonId) ? `/dialogue/${lessonId}/${dialogueId}/speaking` : undefined}
 				lessonId={lessonId}
 				lessonTitle={getLocalizedDialogueValue(lesson, "title", locale)}
 				dialogueTitle={getLocalizedDialogueValue(dialogue, "title", locale)}

@@ -7,6 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 
 import DialogueUsefulWords from "@/app/_components/DialogueUsefulWords";
+import { isSpeakingEnabled } from "@/app/_lib/speakingEnabled";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useLessonProgressResource } from "@/app/_lib/useStudyResources";
 import { lessonData } from "../../../_data/lessonData";
@@ -78,6 +79,7 @@ export default function DialogueUsefulWordsPage() {
 			dialogueTitle={getLocalizedDialogueValue(dialogue, "title", locale)}
 			completionMessage={completionMessage}
 			celebrate={completionRequested}
+			speakingHref={isSpeakingEnabled(lessonId) ? `/dialogue/${lessonId}/${dialogueId}/speaking` : undefined}
 			nextDialogue={completionMessage && nextDialogue ? {
 				href: `/dialogue/${lessonId}/${nextDialogue.id}`,
 				title: getLocalizedDialogueValue(nextDialogue, "title", locale),

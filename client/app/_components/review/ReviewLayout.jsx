@@ -10,7 +10,7 @@ import { playCelebrationSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 export function SfxToggleButton({ muted, onToggle }) {
 	const t = useTranslations("WordlistReview.quiz");
 	const label = t(muted ? "unmuteSfx" : "muteSfx");
-	return <button type="button" onClick={onToggle} aria-label={label} title={label} aria-pressed={!muted} className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-app bg-surface transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text ${muted ? "text-secondary" : "text-brand-text"}`}>{muted ? <BellOff size={20} /> : <BellRing size={20} />}</button>;
+	return <button type="button" onClick={onToggle} aria-label={label} title={label} aria-pressed={!muted} className={`cursor-pointer flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-b-4 border-app bg-surface transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text focus-visible:outline-2 focus-visible:outline-brand-text ${muted ? "text-secondary" : "text-brand-text"}`}>{muted ? <BellOff size={20} /> : <BellRing size={20} />}</button>;
 }
 
 export function ReviewShell({
@@ -58,7 +58,7 @@ export function ReviewShell({
 							type="button"
 							onClick={() => started ? setConfirming(true) : onBack()}
 							aria-label={t("back")}
-							className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-app bg-surface text-secondary transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text"
+							className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition hover:border-primary/50 hover:bg-primary-soft hover:text-brand-text"
 						>
 							<ArrowLeft size={21} />
 						</button>
@@ -109,7 +109,7 @@ export function ReviewShell({
 					<button type="button" onClick={() => setConfirming(false)} aria-label={t("keepLearning")} className="absolute right-4 top-4 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full bg-surface-muted text-secondary hover:text-main focus-visible:outline-2 focus-visible:outline-brand-text"><X size={22} /></button>
 					<h2 id="review-leave-title" className="sr-only">{t("leaveTitle")}</h2>
 					<p id="review-leave-description" className="text-center text-base leading-relaxed text-main">{t(saveFailed ? "leaveFailed" : savePending ? "leavePending" : "leaveDescription", { count: remaining ?? Math.max(0, total - current + 1) })}</p>
-					<div className="mx-auto mt-6 flex w-full max-w-xs flex-col gap-3"><button type="button" autoFocus onClick={() => setConfirming(false)} className="min-h-12 cursor-pointer rounded-full border-b-4 border-black/15 bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("keepLearning")}</button><button type="button" onClick={onBack} className="min-h-12 cursor-pointer rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("leaveAction")}</button></div>
+					<div className="mx-auto mt-6 flex w-full max-w-xs flex-col gap-3"><button type="button" autoFocus onClick={() => setConfirming(false)} className="min-h-12 cursor-pointer rounded-full bg-primary px-5 py-3 font-bold text-white hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("keepLearning")}</button><button type="button" onClick={onBack} className="min-h-12 cursor-pointer rounded-full border border-b-4 border-app bg-surface px-5 py-3 font-bold text-main hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("leaveAction")}</button></div>
 					</div>
 				</dialog>
 			</div>
@@ -179,11 +179,11 @@ export function ReviewCompletion({
 						</p>
 					)}
 
-					<button type="button" onClick={primaryAction} className="mx-auto mt-5 block min-h-11 w-full max-w-sm rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{primaryLabel}</button>
-					{onContinue && onRetry && <button type="button" onClick={onContinue} className="mx-auto mt-2 block min-h-11 w-full max-w-sm rounded-xl border border-primary/40 bg-transparent px-4 py-3 font-semibold text-brand-text transition hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("continueReview")}</button>}
+					<button type="button" onClick={primaryAction} className="cursor-pointer mx-auto mt-5 block min-h-11 w-full max-w-sm rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{primaryLabel}</button>
+					{onContinue && onRetry && <button type="button" onClick={onContinue} className="cursor-pointer mx-auto mt-2 block min-h-11 w-full max-w-sm rounded-xl border border-b-4 border-primary/40 bg-transparent px-4 py-3 font-semibold text-brand-text transition hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("continueReview")}</button>}
 					<div className="mt-2 flex flex-wrap items-center justify-center gap-x-5">
-						{(onContinue || onRetry) && <button type="button" onClick={onBack} className="min-h-11 text-sm font-medium text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{t("back")}</button>}
-						<button type="button" onClick={onRestart} className="flex min-h-11 items-center gap-1.5 text-sm text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text"><RotateCcw size={14} aria-hidden="true" />{t(recallRate != null ? "restartAll" : "restartAllQuestions")}</button>
+						{(onContinue || onRetry) && <button type="button" onClick={onBack} className="cursor-pointer min-h-11 text-sm font-medium text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{t("back")}</button>}
+						<button type="button" onClick={onRestart} className="cursor-pointer flex min-h-11 items-center gap-1.5 text-sm text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text"><RotateCcw size={14} aria-hidden="true" />{t(recallRate != null ? "restartAll" : "restartAllQuestions")}</button>
 					</div>
 				</div>
 			</section>
@@ -205,12 +205,12 @@ export function ReviewStatus({ icon, title, message, onBack, actionLabel, onActi
 					{onAction && <button
 						type="button"
 						onClick={onAction}
-						className="mt-7 w-full rounded-xl bg-primary px-5 py-3.5 font-semibold text-white transition hover:bg-primary-hover active:scale-[0.98]"
+						className="cursor-pointer mt-7 w-full rounded-xl bg-primary px-5 py-3.5 font-semibold text-white transition hover:bg-primary-hover active:scale-[0.98]"
 					>{actionLabel}</button>}
 					<button
 						type="button"
 						onClick={onBack}
-						className={`w-full rounded-xl px-5 py-3.5 font-semibold transition active:scale-[0.98] ${onAction ? "mt-3 border border-primary/40 text-brand-text hover:bg-primary-soft" : "mt-7 bg-primary text-white hover:bg-primary-hover"}`}
+						className={`cursor-pointer w-full rounded-xl px-5 py-3.5 font-semibold transition active:scale-[0.98] ${onAction ? "mt-3 border border-primary/40 text-brand-text hover:bg-primary-soft" : "mt-7 bg-primary text-white hover:bg-primary-hover"}`}
 					>
 						{t("back")}
 					</button>

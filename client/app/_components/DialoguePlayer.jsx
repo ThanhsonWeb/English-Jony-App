@@ -5,7 +5,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import Image from "next/image";
 import A2MediaImage from "./A2MediaImage";
 import { a2LocalFallback } from "../_lib/dialogue/a2R2Media.mjs";
-import { Languages, ArrowLeft, ArrowRight } from "lucide-react";
+import { Languages, ArrowLeft, ArrowRight, Mic } from "lucide-react";
 import { findLessonLookup } from "@/app/_lib/dictionary/findLessonLookup";
 import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
 import { useTranslations } from "next-intl";
@@ -47,6 +47,7 @@ export default function DialoguePlayer({
 	lessonId,
 	dialogueId,
 	nextTask,
+	speakingHref,
 }) {
 	const t = useTranslations("DialogueFeature");
 	const pathname = usePathname();
@@ -776,6 +777,12 @@ export default function DialoguePlayer({
 										<Captions size={26} />
 									</button>
 
+									{speakingHref && (
+										<Link href={speakingHref} aria-label={t("speaking.open")} title={t("speaking.open")} className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-slate-400 transition hover:bg-white/10 hover:text-white md:h-11 md:w-11">
+											<Mic size={22} aria-hidden="true" />
+										</Link>
+									)}
+
 									<p className="text-xs text-slate-400 max-sm:hidden">
 										{currentLine + 1} / {task.dialogue.length}
 									</p>
@@ -885,7 +892,7 @@ export default function DialoguePlayer({
 								href={continueTask ? `/dialogue/${lessonId}/${dialogueId}/${continueTask.id}` : `/dialogue/${lessonId}`}
 								onPointerEnter={() => { if (continueTask) void preloadTaskImages(continueTask, task.scene); }}
 								onFocus={() => { if (continueTask) void preloadTaskImages(continueTask, task.scene); }}
-								className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-6 py-3 font-semibold text-white shadow-md shadow-emerald-600/25 transition duration-200 hover:-translate-y-0.5 hover:bg-emerald-500 hover:shadow-lg hover:shadow-emerald-500/40 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-auto"
+								className="group inline-flex w-full items-center justify-center gap-2 rounded-xl border-b-4 border-black/25 bg-emerald-600 px-6 py-3 font-semibold text-white shadow-md shadow-emerald-600/25 transition duration-200 hover:-translate-y-0.5 hover:bg-emerald-500 hover:shadow-lg hover:shadow-emerald-500/40 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-auto"
 							>
 								{continueTask ? t("continueToPractice") : t("completeDialogue")}
 								<ArrowRight size={18} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" />

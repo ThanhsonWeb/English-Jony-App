@@ -42,7 +42,7 @@ function StudyHeatmap() {
 
 	return (
 		<div className="mt-6">
-			<div className="rounded-2xl border border-slate-800 bg-slate-900/30 p-4 max-sm:p-3 sm:p-6">
+			<div className="rounded-2xl border border-b-4 border-slate-800 bg-slate-900/30 p-4 max-sm:p-3 sm:p-6">
 				<h2 className="text-lg font-semibold text-white sm:text-xl">
 					<span className="max-sm:hidden">{t("activity")}</span>
 					<span className="text-base sm:hidden">{t("activityShort")}</span>

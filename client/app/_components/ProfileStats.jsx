@@ -54,13 +54,13 @@ export default function ProfileStats() {
 	return (
 		<section aria-label={t("statsLabel")} className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 max-sm:gap-2">
 			{stats.map(({ key, label, Icon, tone, value }) => (
-				<div key={key} className="flex min-w-0 items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/60 p-4 max-sm:gap-2.5 max-sm:p-3">
+				<div key={key} className="flex min-w-0 items-center gap-4 rounded-2xl border border-b-4 border-slate-800 bg-slate-900/60 px-5 py-5 max-sm:gap-2.5 max-sm:p-3">
 					<span aria-hidden="true" className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl max-sm:h-9 max-sm:w-9 ${tone}`}>
 						<Icon size={20} />
 					</span>
 					<div className="min-w-0">
 						<p className="truncate text-xl font-bold leading-tight text-white max-sm:text-lg">{value ?? "—"}</p>
-						<p className="truncate text-xs text-slate-400">{label}</p>
+						<p className="mt-1 truncate text-xs text-slate-400">{label}</p>
 					</div>
 				</div>
 			))}

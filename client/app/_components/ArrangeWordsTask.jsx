@@ -277,7 +277,7 @@ function ArrangeWordsTask({
 							{task.instruction || t("arrangeWordsFallback")}
 						</p>
 
-						<div className={`mt-4 min-h-[4.5rem] max-sm:min-h-14 rounded-lg border-2 sm:mt-6 border-slate-600 bg-slate-900/60 p-4 max-sm:p-3 sm:p-6`}>
+						<div className={`mt-4 min-h-[4.5rem] max-sm:min-h-14 rounded-2xl border-2 border-b-[6px] sm:mt-6 border-slate-600 bg-slate-900/60 p-4 max-sm:p-3 sm:p-6`}>
 							{selectedWords.length === 0 ? (
 								<p className="text-sm text-slate-500">{t("chooseWordsPrompt")}</p>
 							) : (
@@ -297,7 +297,7 @@ function ArrangeWordsTask({
 											onPointerCancel={endDrag}
 											data-arrow-keys
 											onKeyDown={(event) => moveWithKeyboard(event, index)}
-											className={`touch-none select-none rounded-xl border border-primary/60 bg-primary/15 px-4 py-2 max-sm:px-3 max-sm:py-1 max-sm:text-base sm:text-lg font-medium text-main transition duration-150 hover:bg-primary/25 ${result === "correct" ? "" : "hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 motion-reduce:transform-none"} ${result === "correct" ? "" : "cursor-grab active:cursor-grabbing"} ${drag?.id === tile.id ? "opacity-30" : ""}`}
+											className={`touch-none select-none rounded-xl border border-b-4 border-primary/60 bg-primary/15 px-4 py-2 max-sm:px-3 max-sm:py-1 max-sm:text-base sm:text-lg font-medium text-main transition duration-150 hover:bg-primary/25 ${result === "correct" ? "" : "hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 motion-reduce:transform-none"} ${result === "correct" ? "" : "cursor-grab active:cursor-grabbing"} ${drag?.id === tile.id ? "opacity-30" : ""}`}
 										>
 											{tile.word}
 										</button>
@@ -318,7 +318,7 @@ function ArrangeWordsTask({
 									type="button"
 									disabled={result === "correct"}
 									onClick={() => selectWord(tile, index)}
-									className="cursor-pointer rounded-xl border border-slate-700 bg-slate-900 px-4 py-2 max-sm:px-3 max-sm:py-1 max-sm:text-base sm:text-lg text-slate-200 transition duration-150 hover:-translate-y-0.5 hover:border-blue-500 hover:text-white hover:shadow-lg hover:shadow-black/25 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
+									className="cursor-pointer rounded-xl border border-b-4 border-slate-700 bg-slate-900 px-4 py-2 max-sm:px-3 max-sm:py-1 max-sm:text-base sm:text-lg text-slate-200 transition duration-150 hover:-translate-y-0.5 hover:border-blue-500 hover:text-white hover:shadow-lg hover:shadow-black/25 active:translate-y-0 active:scale-95 motion-reduce:transform-none"
 								>
 									{tile.word}
 								</button>
@@ -375,7 +375,7 @@ function ArrangeWordsTask({
 									type="button"
 									onClick={checkAnswer}
 									disabled={selectedWords.length === 0}
-									className="max-sm:w-full max-sm:justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:bg-slate-800 disabled:text-slate-500 cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
+									className="max-sm:w-full max-sm:justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold hover:bg-blue-500 disabled:cursor-not-allowed disabled:border-app disabled:bg-surface-muted disabled:text-muted cursor-pointer transition duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 disabled:hover:translate-y-0 disabled:hover:shadow-none motion-reduce:transform-none"
 								>
 									{t("check")}
 								</button>
