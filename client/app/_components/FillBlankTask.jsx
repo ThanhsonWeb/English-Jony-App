@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useLayoutEffect, useRef, useState } from "react";
 import DialogueShortcutHint from "./DialogueShortcutHint";
 import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
 import GrammarNote from "./GrammarNote";
@@ -16,13 +16,17 @@ function getExpectedAnswers(task) {
 	return Array.isArray(task.answers) ? task.answers : [task.answer];
 }
 
-function getInputWidth(expectedAnswer) {
-	const answerLength = String(expectedAnswer ?? "").trim().length;
-	// Sized so the answer plus its dotted hint (one dash per missing letter) always fits inside the box.
-	const hintWidth = `calc(${Math.max(answerLength, 3)} * 0.66em + 1.5rem)`;
+function getInputWidth(expectedAnswer, typedValue = "") {
+	const answerLength = Math.max(String(expectedAnswer ?? "").trim().length, 3);
+	const typedLength = String(typedValue ?? "").length;
+	// Typed letters take their real width; only the letters still missing take the wider dotted-hint width.
+	// Extra 0.75rem keeps room for the caret after the last letter so the text never scrolls inside the box.
+	const missing = Math.max(answerLength - typedLength, 0);
+	const hintWidth = `calc(${typedLength} * 0.7em + ${missing} * 0.76em + 2rem)`;
 
 	return `clamp(64px, ${hintWidth}, 280px)`;
 }
+
 
 // Shows what the learner typed followed by one dot for every letter still missing.
 // The words a grammar note teaches are marked __like this__ in its explanation.
@@ -51,16 +55,33 @@ function keepCaretAtEnd(event) {
 }
 
 function BlankSlot({ value, expected, children }) {
+	const wrapRef = useRef(null);
+	const hintRef = useRef(null);
+	const typedRef = useRef(null);
+	const widestRef = useRef(0);
 	const typed = String(value ?? "");
 	// One dash per missing letter; a phrase keeps its gaps between words (e.g. "___ ___").
 	const hint = String(expected ?? "").trim().slice(typed.length).replace(/\S/gu, "_");
 
+	// Reserve the real width of the dashes on the right of the input, so the typed letters sit centred in the rest and the caret lands exactly on the first dash.
+	useLayoutEffect(() => {
+		const input = wrapRef.current?.querySelector("input");
+		if (!input) return;
+		const hintWidth = hintRef.current?.getBoundingClientRect().width ?? 0;
+		const typedWidth = typedRef.current?.getBoundingClientRect().width ?? 0;
+		input.style.paddingRight = `calc(${hintWidth}px + 0.375rem)`;
+		// Never narrower than the typed letters + dashes + padding + a little room for the caret, so nothing is clipped.
+		// Only ever grows, so the box keeps its size while the learner types instead of shrinking letter by letter.
+		widestRef.current = Math.max(widestRef.current, typedWidth + hintWidth);
+		input.style.minWidth = `calc(${widestRef.current}px + 1.5rem + 4px)`;
+	}, [hint, typed]);
+
 	return (
-		<span className="relative mx-1.5 my-1.5 inline-block max-w-[calc(100%-0.75rem)] align-baseline">
+		<span ref={wrapRef} className="relative mx-1.5 my-1.5 inline-block max-w-[calc(100%-0.75rem)] align-baseline">
 			{children}
-			<span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border-2 border-transparent px-2.5 leading-snug tracking-wide text-white">
-				{typed}
-				<span className="tracking-[0.06em] text-slate-500/60">{hint}</span>
+			<span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center overflow-hidden whitespace-pre border-2 justify-center border-transparent px-1.5 leading-snug tracking-wide text-white">
+				<span ref={typedRef} className="text-transparent">{typed}</span>
+				<span ref={hintRef} className="relative top-[0.2em] tracking-[0.22em] text-slate-500/60">{hint}</span>
 			</span>
 		</span>
 	);
@@ -91,6 +112,10 @@ function FillBlankTask({
 	);
 	const [result, setResult] = useState(null);
 	const [hadWrong, setHadWrong] = useState(false);
+	// 1st miss: just "not quite"; 2nd: first-letter hint; 3rd (or the button): show the answer.
+	const [wrongCount, setWrongCount] = useState(0);
+	const [showAnswer, setShowAnswer] = useState(false);
+	const revealAnswer = showAnswer || wrongCount >= 3;
 	const [blankResults, setBlankResults] = useState(() => expectedAnswers.map(() => null));
 	const firstWrongBlankIndex = blankResults.findIndex((value) => value === "wrong");
 	const firstWrongFeedback = Array.isArray(blankFeedback) ? blankFeedback[firstWrongBlankIndex] : undefined;
@@ -156,6 +181,7 @@ function FillBlankTask({
 
 		setResult(isCorrect ? "correct" : "wrong");
 		if (!isCorrect) {
+			setWrongCount((count) => count + 1);
 			const keywords = getGrammarKeywords(task.grammar);
 			const missedGrammarWord = expectedAnswers.some((expectedAnswer, index) =>
 				!fillBlankAnswersMatch(answerValues[index] || "", expectedAnswer)
@@ -284,7 +310,7 @@ function FillBlankTask({
 														boxShadow: "none",
 																		transition: review ? "none" : undefined,
 													}}
-														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-2.5 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
+														className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-1.5 py-2 max-sm:py-1 leading-snug text-center tracking-wide text-white outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
 												/>
 												</BlankSlot>
 											)}
@@ -316,7 +342,7 @@ function FillBlankTask({
 												boxShadow: "none",
 															transition: review ? "none" : undefined,
 											}}
-										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-2.5 py-2 max-sm:py-1 text-left leading-snug tracking-wide text-transparent outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
+										className={`block rounded-md border-2 border-slate-500/50 bg-transparent px-1.5 py-2 max-sm:py-1 leading-snug text-center tracking-wide text-white outline-none transition-[border-color] focus:-m-px focus:border-[3px] focus:border-[var(--sj-primary)] focus:shadow-none focus:outline-none focus:ring-0 focus-visible:outline-none ${review ? "cursor-default caret-transparent" : "caret-[var(--sj-text)]"}`}
 										/>
 										</BlankSlot>{" "}
 										{task.sentenceAfter || ""}
@@ -347,7 +373,9 @@ function FillBlankTask({
 
 						{result === "wrong" && (
 							<div className="mt-3" role="status"><p className="flex items-center gap-2 text-base text-red-400"><CircleX size={15} aria-hidden="true" />{t("fillBlankListenAgain")}</p>
-								{firstWrongBlankIndex >= 0 && <p data-answer-sentence className="mt-2 text-base leading-relaxed text-slate-700 dark:text-slate-200">{(isMultiBlank ? task.parts : [task.sentenceBefore ? `${task.sentenceBefore} ` : "", task.sentenceAfter ? ` ${task.sentenceAfter}` : ""]).map((part, index) => <Fragment key={index}>{part}{index < expectedAnswers.length && <span className={index === firstWrongBlankIndex ? "font-bold text-emerald-600 underline decoration-emerald-500/60 underline-offset-4 dark:text-emerald-400" : isWrongAnswer(index) ? "text-rose-500/80 dark:text-rose-300/80" : undefined}>{index === firstWrongBlankIndex || blankResults[index] === "correct" ? expectedAnswers[index] : answerValues[index]?.trim() || "____"}</span>}</Fragment>)}</p>}
+								{firstWrongBlankIndex >= 0 && !revealAnswer && wrongCount === 2 && <p className="mt-2 text-base text-slate-700 dark:text-slate-200">💡 {t("fillBlankHint", { letter: String(expectedAnswers[firstWrongBlankIndex] ?? "").trim().charAt(0) })}</p>}
+								{firstWrongBlankIndex >= 0 && !revealAnswer && <button type="button" onClick={() => setShowAnswer(true)} className="mt-2 cursor-pointer text-sm font-semibold text-emerald-600 underline underline-offset-4 dark:text-emerald-400">{t("fillBlankShowAnswer")}</button>}
+								{firstWrongBlankIndex >= 0 && revealAnswer && <p data-answer-sentence className="mt-2 text-base leading-relaxed text-slate-700 dark:text-slate-200">{(isMultiBlank ? task.parts : [task.sentenceBefore ? `${task.sentenceBefore} ` : "", task.sentenceAfter ? ` ${task.sentenceAfter}` : ""]).map((part, index) => <Fragment key={index}>{part}{index < expectedAnswers.length && <span className={index === firstWrongBlankIndex ? "font-bold text-emerald-600 underline decoration-emerald-500/60 underline-offset-4 dark:text-emerald-400" : isWrongAnswer(index) ? "text-rose-500/80 dark:text-rose-300/80" : undefined}>{index === firstWrongBlankIndex || blankResults[index] === "correct" ? expectedAnswers[index] : answerValues[index]?.trim() || "____"}</span>}</Fragment>)}</p>}
 								{firstWrongBlankIndex >= 0 && !revealsLaterAnswer && isUsefulBlankFeedback(firstWrongFeedback) && <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">{firstWrongFeedback}</p>}
 							</div>
 						)}
@@ -356,7 +384,7 @@ function FillBlankTask({
 							{result === "correct" && <div className="mt-5 max-sm:hidden"><p className="font-semibold text-green-600 dark:text-green-400">{t("correct")}</p>{locale === "vi" && typeof lineTranslation === "string" && lineTranslation.trim() && <p className="mt-1.5 text-lg leading-relaxed text-emerald-900/90 dark:text-emerald-100/90">{lineTranslation}</p>}</div>}
 						</div>
 						<div className="mt-4 flex flex-wrap items-start justify-between gap-4 max-sm:contents">
-							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} hideTip={result !== "wrong"} /></div>}
+							{(result || review) && <div className="max-sm:mt-4 sm:contents"><GrammarNote grammar={task.grammar} compact autoOpen={hadWrong} hideTip /></div>}
 							<div className="ml-auto shrink-0 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-4 max-sm:mt-3 max-sm:flex max-sm:flex-col max-sm:gap-2 max-sm:border-t max-sm:border-app max-sm:bg-page max-sm:px-4 max-sm:py-2 max-sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
 								{result === "correct" && (
 									<div className="sm:hidden">
