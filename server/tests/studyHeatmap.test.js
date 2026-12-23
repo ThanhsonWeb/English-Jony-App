@@ -81,7 +81,7 @@ for (const source of ["vocabulary", "dialogue", "story", "mixed", "none"]) test(
 	if (active) { assert.equal(activities[0].count, legacyCount); assert.equal(activities[0].hasQualifiedStudy, true); }
 	const streak = (await getStudyStreaks([user._id])).get(user.id);
 	assert.equal(streak.streakDays, active ? 1 : 0);
-	const expectedXp = { vocabulary: 2, dialogue: 10, story: 10, mixed: 22, none: 0 }[source];
+	const expectedXp = { vocabulary: 5, dialogue: 20, story: 20, mixed: 45, none: 0 }[source];
 	assert.equal((await User.findById(user.id)).totalXp, expectedXp);
 });
 test("legacy vocabulary counts remain visible without promoting them to qualified streak activity", async () => {

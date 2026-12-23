@@ -98,10 +98,10 @@ async function assertState(taskIds, totalXp, eventCount) {
 	assert.equal(await XPEvent.countDocuments({ user: user._id }), eventCount);
 }
 
-test("first completion preserves the progress response and awards exactly 10 XP", async () => {
+test("first completion preserves the progress response and awards exactly 20 XP", async () => {
 	const data = success(await complete());
 	assert.deepEqual(data.progress.completedTaskIds, ["1"]);
-	assert.deepEqual(data.xp, { awarded: 10, total: 10, reason: "awarded" });
+	assert.deepEqual(data.xp, { awarded: 20, total: 20, reason: "awarded" });
 	const event = await XPEvent.findOne().lean();
 	assert.equal(event.awardKey, "dialogue:asking-for-directions:finding-a-cafe:1");
 	assert.equal(event.sourceType, "dialogue_task");
@@ -109,14 +109,14 @@ test("first completion preserves the progress response and awards exactly 10 XP"
 	const activity = await StudyActivity.findOne().lean();
 	assert.deepEqual(event.earnedAt, activity.firstStudyAt);
 	assert.equal(event.dayKey, activity.date);
-	await assertState(["1"], 10, 1);
+	await assertState(["1"], 20, 1);
 });
 
 test("duplicate submission returns zero without duplicating the task ID", async () => {
 	success(await complete());
 	const retry = success(await complete());
-	assert.deepEqual(retry.xp, { awarded: 0, total: 10, reason: "already_completed" });
-	await assertState(["1"], 10, 1);
+	assert.deepEqual(retry.xp, { awarded: 0, total: 20, reason: "already_completed" });
+	await assertState(["1"], 20, 1);
 });
 
 test("a lost success response can be retried through the shared client controller without duplicate progress or XP", async () => {
@@ -130,28 +130,28 @@ test("a lost success response can be retried through the shared client controlle
 	}, { onSaved: () => savedEvents += 1 });
 	assert.equal(await controller.save(), false);
 	assert.equal(controller.getSnapshot().status, "error");
-	await assertState(["1"], 10, 1);
+	await assertState(["1"], 20, 1);
 	const results = await Promise.all(Array.from({ length: 12 }, () => controller.save()));
 	assert.ok(results.every(Boolean));
 	assert.equal(requests, 2);
 	assert.equal(savedEvents, 1);
-	await assertState(["1"], 10, 1);
+	await assertState(["1"], 20, 1);
 });
 
 test("Story task completion shares the same retry-safe progress and XP contract", async () => {
 	const ids = require("../data/dialogueTaskCatalogue.json").find(([lessonId]) => lessonId === "ten-minutes-a-day");
 	assert.ok(ids);
 	const [lessonId, dialogueId, taskId] = ids;
-	assert.equal(success(await complete(taskId, { lessonId, dialogueId })).xp.awarded, 10);
+	assert.equal(success(await complete(taskId, { lessonId, dialogueId })).xp.awarded, 20);
 	assert.equal(success(await complete(taskId, { lessonId, dialogueId })).xp.awarded, 0);
-	await assertState([taskId], 10, 1);
+	await assertState([taskId], 20, 1);
 });
 
 test("replaying an earlier task after completing another task gives zero XP", async () => {
 	success(await complete("1"));
 	success(await complete("2"));
-	assert.deepEqual(success(await complete("1")).xp, { awarded: 0, total: 20, reason: "already_completed" });
-	await assertState(["1", "2"], 20, 2);
+	assert.deepEqual(success(await complete("1")).xp, { awarded: 0, total: 40, reason: "already_completed" });
+	await assertState(["1", "2"], 40, 2);
 });
 
 test("legacy completion without an XP event does not receive a replay reward", async () => {
@@ -159,24 +159,24 @@ test("legacy completion without an XP event does not receive a replay reward", a
 	assert.deepEqual(success(await complete()).xp, { awarded: 0, total: 0, reason: "already_completed" });
 	await assertState(["1"], 0, 0);
 	success(await complete("2"));
-	await assertState(["1", "2"], 10, 1);
+	await assertState(["1", "2"], 20, 1);
 });
 
 test("concurrent duplicate HTTP requests create one progress record and one award", async () => {
 	const results = (await Promise.all(Array.from({ length: 12 }, () => complete()))).map(success);
-	assert.equal(results.reduce((sum, result) => sum + result.xp.awarded, 0), 10);
+	assert.equal(results.reduce((sum, result) => sum + result.xp.awarded, 0), 20);
 	assert.equal(results.filter(result => result.xp.reason === "awarded").length, 1);
 	assert.equal(results.filter(result => result.xp.reason === "already_completed").length, 11);
 	assert.equal(await DialogueProgress.countDocuments(), 1);
 	assert.equal(await StudyActivity.countDocuments({ hasQualifiedStudy: true }), 1);
 	assert.equal((await StudyActivity.findOne()).count, 0);
-	await assertState(["1"], 10, 1);
+	await assertState(["1"], 20, 1);
 });
 
 test("concurrent different tasks retain every completed ID and reward", async () => {
 	const tasks = ["1", "2", "3", "4"];
 	(await Promise.all(tasks.map(task => complete(task)))).forEach(success);
-	await assertState(tasks, 40, 4);
+	await assertState(tasks, 80, 4);
 });
 
 test("a completion already holding the account fence commits before deletion", async () => {
@@ -206,7 +206,7 @@ test("a completion already holding the account fence commits before deletion", a
 		const response = await completion;
 		await deletion;
 		assert.equal(response.status, 200);
-		assert.deepEqual(response.body.data.xp, { awarded: 10, total: 10, reason: "awarded" });
+		assert.deepEqual(response.body.data.xp, { awarded: 20, total: 20, reason: "awarded" });
 		assert.deepEqual(order, ["completion", "deletion"]);
 		assert.equal(await DialogueProgress.countDocuments({ user: user._id }), 1);
 		assert.equal(await XPEvent.countDocuments({ user: user._id }), 1);
@@ -271,15 +271,15 @@ test("failed XP write rolls back progress and the event; retry can still earn XP
 	assert.equal(await StudyActivity.countDocuments(), 0);
 	assert.equal((await DialogueAttempt.findById(proof.attemptId)).consumedAt, undefined);
 	assert.equal((await User.findById(user.id).select("+accountWriteFence")).accountWriteFence, fenceBefore);
-	assert.equal(success(await sendProof(ids, proof)).xp.awarded, 10);
-	await assertState(["1"], 10, 1);
+	assert.equal(success(await sendProof(ids, proof)).xp.awarded, 20);
+	await assertState(["1"], 20, 1);
 });
 
 test("the authenticated user and server amount override submitted reward fields", async () => {
 	const other = await User.create({ name: "Other Learner", email: "other@example.com", googleId: "other-test" });
 	const data = success(await complete("1", { body: { userId: other.id, amount: 999, totalXp: 999, awardKey: "fake" } }));
-	assert.equal(data.xp.awarded, 10);
-	await assertState(["1"], 10, 1);
+	assert.equal(data.xp.awarded, 20);
+	await assertState(["1"], 20, 1);
 	assert.equal((await User.findById(other.id)).totalXp, 0);
 });
 
@@ -303,7 +303,7 @@ test("unknown task IDs and mismatched catalogue IDs cannot save progress, qualif
 	assert.equal(await XPEvent.countDocuments(), 0);
 	assert.equal(await StudyActivity.countDocuments(), 0);
 	assert.equal((await User.findById(user._id)).totalXp, 0);
-	assert.equal(success(await complete()).xp.awarded, 10);
+	assert.equal(success(await complete()).xp.awarded, 20);
 });
 
 test("legacy increments and visits never qualify; zero-XP replay does and preserves count", async () => {

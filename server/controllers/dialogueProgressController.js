@@ -54,6 +54,8 @@ exports.getLatestProgress = catchAsync(async (req, res, next) => {
 });
 
 // PATCH /api/v1/dialogue-progress/:lessonId/:dialogueId/tasks/:taskId
+const DIALOGUE_TASK_XP = 20;
+
 exports.completeTask = catchAsync(async (req, res, next) => {
 	checkProgressAccount(req);
 	const { lessonId, dialogueId, taskId } = req.params;
@@ -86,12 +88,19 @@ exports.completeTask = catchAsync(async (req, res, next) => {
 					return { progress, xp: { awarded: 0, total: user.totalXp ?? 0, reason: "already_completed" } };
 				}
 
+				// An award made under an older reward amount still counts; it is never paid twice.
+				if (await XPEvent.exists({ user: req.user._id, awardKey }).session(session)) {
+					const user = await User.findById(req.user._id).select("totalXp").session(session).lean();
+					if (!user) throw new AppError("User not found", 404);
+					return { progress, xp: { awarded: 0, total: user.totalXp ?? 0, reason: "already_awarded" } };
+				}
+
 				const xp = await awardXp({
 					userId: req.user._id,
 					awardKey,
 					sourceType: "dialogue_task",
 					sourceId: [lessonId, dialogueId, taskId].map(encodeURIComponent).join("/"),
-					amount: 10,
+					amount: DIALOGUE_TASK_XP,
 				}, { session, now: studiedAt });
 				return { progress, xp: { awarded: xp.awarded, total: xp.totalXp, reason: xp.reason } };
 			}, { readPreference: "primary", readConcern: { level: "snapshot" }, writeConcern: { w: "majority" } });

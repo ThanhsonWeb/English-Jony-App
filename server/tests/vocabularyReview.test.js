@@ -51,7 +51,7 @@ test("topic-free notebook words support the existing review and XP flow", async 
 	const saved = (await response.json()).data.newVocab;
 	assert.equal(saved.topic, undefined);
 	const result = await review({ mode: "writing", answer: "global word" }, saved);
-	assert.equal(result.xp.awarded, 5);
+	assert.equal(result.xp.awarded, 10);
 	assert.equal(result.updatedVocab.reviewCount, 1);
 	assert.equal((await StudyActivity.findOne()).hasQualifiedStudy, true);
 	assert.equal((await Vocab.findById(word._id)).topic.toString(), word.topic.toString());
@@ -85,22 +85,22 @@ test("all review modes use the same schedule for correct and incorrect outcomes"
 
 test("correct writing/quiz award five, flashcard ratings award two; scheduling stays compatible", async () => {
 	const result = await review(writing);
-	assert.deepEqual(result.xp, { awarded: 5, total: 5, reason: "awarded" });
+	assert.deepEqual(result.xp, { awarded: 10, total: 10, reason: "awarded" });
 	assert.equal(result.updatedVocab.learningLevel, 2);
 	assert.equal(result.updatedVocab.reviewCount, 1);
 	assert.equal(result.updatedVocab.nextReview.toISOString(), "2026-09-21T17:00:00.000Z"); // 00:00 on 22 Sep in Vietnam
-	assert.equal((await review(quiz, await makeWord("quiz"))).xp.awarded, 5);
+	assert.equal((await review(quiz, await makeWord("quiz"))).xp.awarded, 10);
 	for (const rating of ["hard", "medium", "easy"]) {
-		assert.equal((await review({ mode: "flashcard", rating }, await makeWord(rating))).xp.awarded, 2);
+		assert.equal((await review({ mode: "flashcard", rating }, await makeWord(rating))).xp.awarded, 5);
 	}
 });
 test("cross-mode and same-day duplicates share the first reward, including duplicate word records", async () => {
-	assert.equal((await review(flashcard)).xp.awarded, 2);
+	assert.equal((await review(flashcard)).xp.awarded, 5);
 	for (const input of [flashcard, quiz, writing]) assert.equal((await review(input)).xp.reason, "already_awarded");
 	const copy = await makeWord(" HELLO ");
 	assert.equal((await review(writing, copy)).xp.awarded, 0);
 	assert.equal(await XPEvent.countDocuments(), 1);
-	assert.equal((await User.findById(user._id)).totalXp, 2);
+	assert.equal((await User.findById(user._id)).totalXp, 5);
 	assert.equal(stableWordKey("  Take   OFF "), stableWordKey("take off"));
 });
 test("incorrect and Again award zero but qualify for study, without consuming the word reward", async () => {
@@ -113,7 +113,7 @@ test("incorrect and Again award zero but qualify for study, without consuming th
 	}
 	assert.equal(await XPEvent.countDocuments(), 0);
 	assert.equal((await StudyActivity.findOne()).hasQualifiedStudy, true);
-	assert.equal((await review(writing)).xp.awarded, 5);
+	assert.equal((await review(writing)).xp.awarded, 10);
 });
 
 for (const [mode, correct, incorrect] of [
@@ -210,7 +210,7 @@ test("legacy database records retain retry detection without mistaking untouched
 });
 test("practice reviews preserve progress and still qualify for study and daily-limited XP", async () => {
 	const before = await Vocab.findById(word._id).lean();
-	assert.equal((await review({ ...writing, practice: true })).xp.awarded, 5);
+	assert.equal((await review({ ...writing, practice: true })).xp.awarded, 10);
 	assert.equal((await review({ ...writing, practice: true })).xp.awarded, 0);
 	assert.deepEqual(await Vocab.findById(word._id).lean(), before);
 	assert.equal((await StudyActivity.findOne()).count, 0);
@@ -220,19 +220,19 @@ test("daily cap is safe under concurrent distinct-word reviews; dialogue XP is e
 	for (let i = 0; i < 19; i++) await review(quiz, await makeWord(`seed-${i}`));
 	const words = await Promise.all(Array.from({ length: 8 }, (_, i) => makeWord(`race-${i}`)));
 	const results = await Promise.all(words.map(w => review({ ...quiz, practice: true }, w)));
-	assert.equal(results.reduce((sum, result) => sum + result.xp.awarded, 0), 5);
+	assert.equal(results.reduce((sum, result) => sum + result.xp.awarded, 0), 10);
 	assert.equal(results.filter(result => result.xp.reason === "daily_cap").length, 7);
-	assert.equal((await User.findById(user._id)).totalXp, 200);
+	assert.equal((await User.findById(user._id)).totalXp, 300);
 	assert.equal(await XPEvent.countDocuments({ sourceType: "vocabulary_review" }), 20);
-	assert.equal((await review(quiz, words[0], new Date("2026-09-19T17:00:00Z"))).xp.awarded, 5);
+	assert.equal((await review(quiz, words[0], new Date("2026-09-19T17:00:00Z"))).xp.awarded, 10);
 });
 test("cap skips rewards that cannot fit and still saves progress; smaller rewards may fill remaining XP", async () => {
-	for (let i = 0; i < 49; i++) await review(flashcard, await makeWord(`flash-${i}`));
+	for (let i = 0; i < 39; i++) await review(flashcard, await makeWord(`flash-${i}`));
 	const blocked = await review(writing);
 	assert.equal(blocked.xp.reason, "daily_cap");
 	assert.equal(blocked.updatedVocab.reviewCount, 1);
-	assert.equal((await review(flashcard)).xp.awarded, 2);
-	assert.equal((await User.findById(user._id)).totalXp, 100);
+	assert.equal((await review(flashcard)).xp.awarded, 5);
+	assert.equal((await User.findById(user._id)).totalXp, 200);
 });
 test("concurrent cross-mode reviews award only once", async () => {
 	const results = await Promise.all([flashcard, quiz, writing, writing].map(input => review(input)));
@@ -243,11 +243,11 @@ test("concurrent cross-mode reviews award only once", async () => {
 test("replaying one review identity concurrently records one review and one KN award", async () => {
 	const submission = { ...writing, reviewId: randomUUID() };
 	const results = await Promise.all([review(submission), review(submission)]);
-	assert.equal(results.filter(result => result.xp.awarded === 5).length, 1);
+	assert.equal(results.filter(result => result.xp.awarded === 10).length, 1);
 	assert.equal(results.filter(result => result.xp.reason === "review_replayed").length, 1);
 	assert.equal(await VocabularyReviewEvent.countDocuments(), 1);
 	assert.equal(await XPEvent.countDocuments(), 1);
-	assert.equal((await User.findById(user._id)).totalXp, 5);
+	assert.equal((await User.findById(user._id)).totalXp, 10);
 	assert.equal((await Vocab.findById(word._id)).reviewCount, 1);
 	assert.equal((await StudyActivity.findOne()).count, 1);
 });
@@ -290,7 +290,7 @@ test("an in-flight vocabulary review commits before a racing deletion transition
 		release();
 		const result = await reviewPromise;
 		await deletion;
-		assert.equal(result.xp.awarded, 5);
+		assert.equal(result.xp.awarded, 10);
 		assert.deepEqual(order, ["review", "deletion"]);
 		assert.equal((await Vocab.findById(word._id)).reviewCount, 1);
 		assert.equal(await VocabularyReviewEvent.countDocuments(), 1);
@@ -329,9 +329,9 @@ test("a vocabulary review racing behind a committed deletion is rejected without
 test("Vietnam midnight resets word eligibility and earnedAt/dayKey agree", async () => {
 	const before = new Date("2026-09-19T16:59:59.999Z");
 	const after = new Date("2026-09-19T17:00:00Z");
-	assert.equal((await review(writing, word, before)).xp.awarded, 5);
+	assert.equal((await review(writing, word, before)).xp.awarded, 10);
 	assert.equal((await review(quiz, word, before)).xp.awarded, 0);
-	assert.equal((await review(writing, word, after)).xp.awarded, 5);
+	assert.equal((await review(writing, word, after)).xp.awarded, 10);
 	const events = await XPEvent.find().sort("earnedAt").lean();
 	assert.deepEqual(events.map(event => event.dayKey), ["2026-09-19", "2026-09-20"]);
 	assert.deepEqual(events.map(event => event.earnedAt), [before, after]);
@@ -351,7 +351,7 @@ test("failure rolls back review, qualification, XP and account fence; the same r
 	assert.equal(await XPEvent.countDocuments(), 0);
 	assert.equal(await VocabularyReviewEvent.countDocuments(), 0);
 	assert.equal((await User.findById(user.id).select("+accountWriteFence")).accountWriteFence, 0);
-	assert.equal((await review(submission)).xp.awarded, 5);
+	assert.equal((await review(submission)).xp.awarded, 10);
 });
 test("HTTP requires ownership and valid review input; generic GET/PATCH never earn XP", async () => {
 	async function request(path, method, body, auth = token) {
@@ -373,7 +373,7 @@ test("HTTP requires ownership and valid review input; generic GET/PATCH never ea
 	assert.equal(await StudyActivity.countDocuments(), 0);
 	const response = await request(`/${word.id}/review`, "POST", { ...writing, amount: 999, earnedAt: "2020-01-01" });
 	assert.equal(response.status, 200);
-	assert.equal((await response.json()).data.xp.awarded, 5);
+	assert.equal((await response.json()).data.xp.awarded, 10);
 });
 
 test("a correct answer before the due day keeps the schedule and streak; a wrong one still resets", async () => {

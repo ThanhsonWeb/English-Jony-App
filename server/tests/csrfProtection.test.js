@@ -129,9 +129,9 @@ test("production theme save requires the configured frontend origin and the matc
 test("trusted frontend requests still record activity, review/SRS XP and Dialogue/Story progress", async () => {
 	assert.equal((await request("/study-activities", "POST")).status, 405);
 	const review = await request(`/vocab/${word.id}/review`, "POST", { mode: "writing", answer: "water", reviewId: randomUUID() });
-	assert.equal(review.status, 200); assert.equal(review.body.data.updatedVocab.reviewCount, 1); assert.equal(review.body.data.xp.awarded, 5);
+	assert.equal(review.status, 200); assert.equal(review.body.data.updatedVocab.reviewCount, 1); assert.equal(review.body.data.xp.awarded, 10);
 	for (const path of ["/dialogue-progress/asking-for-directions/finding-a-cafe/tasks/1", "/dialogue-progress/ten-minutes-a-day/the-old-book/tasks/1"]) {
-		assert.equal((await request(path, "PATCH", await completionFor(owner.id, idsFromPath(path)))).body.data.xp.awarded, 10);
+		assert.equal((await request(path, "PATCH", await completionFor(owner.id, idsFromPath(path)))).body.data.xp.awarded, 20);
 		assert.equal((await request(path, "PATCH", await completionFor(owner.id, idsFromPath(path)))).body.data.xp.awarded, 0);
 	}
 	assert.equal(await XPEvent.countDocuments(), 3);

@@ -7,8 +7,8 @@ const { markQualifiedStudy, vietnamDay } = require("./studyStreak");
 const { fillBlankAnswersMatch } = require("../utils/fillBlankAnswer");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
 
-const SPEAKING_XP = 5;
-const SPEAKING_DAILY_XP_CAP = 100;
+const SPEAKING_XP = 10;
+const SPEAKING_DAILY_XP_CAP = 200;
 const PASS_RATIO = 0.8;
 const MAX_TARGET_LENGTH = 300;
 

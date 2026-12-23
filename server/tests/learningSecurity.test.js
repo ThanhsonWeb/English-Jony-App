@@ -62,8 +62,8 @@ const limited = response => { assert.equal(response.status, 429); assert.equal(r
 test("normal Dialogue/Story reads, writes, replay and activity preserve XP, streak and heatmap semantics", async () => {
 	assert.equal((await request("/dialogue-progress/asking-for-directions")).status, 200);
 	assert.equal((await request("/dialogue-progress/ten-minutes-a-day")).status, 200);
-	assert.equal((await request(dialogue, "PATCH")).body.data.xp.awarded, 10);
-	assert.equal((await request(story, "PATCH")).body.data.xp.awarded, 10);
+	assert.equal((await request(dialogue, "PATCH")).body.data.xp.awarded, 20);
+	assert.equal((await request(story, "PATCH")).body.data.xp.awarded, 20);
 	assert.equal((await request(story, "PATCH")).body.data.xp.awarded, 0);
 	assert.equal((await request("/study-activities", "POST")).status, 405);
 	const activities = (await request("/study-activities")).body.data.activities;
@@ -72,7 +72,7 @@ test("normal Dialogue/Story reads, writes, replay and activity preserve XP, stre
 	assert.equal(buildStudyHeatmapDays(activities).filter(day => day.level > 0).length, 1);
 	assert.equal((await getStudyStreaks([userA._id])).get(userA.id).streakDays, 1);
 	assert.equal(await XPEvent.countDocuments({ user: userA.id }), 2);
-	assert.equal((await User.findById(userA.id)).totalXp, 20);
+	assert.equal((await User.findById(userA.id)).totalXp, 40);
 	assert.equal((await request("/dialogue-progress/latest", "GET", { token: tokenB })).body.data.progress, null);
 });
 
@@ -85,7 +85,7 @@ test("shared user write quota blocks altered task IDs, payloads and activity wit
 	limited(await request("/study-activities", "POST", { headers: { "X-Forwarded-For": "203.0.113.5" } }));
 	assert.equal((await request("/dialogue-progress/latest")).status, 200);
 	assert.equal(await XPEvent.countDocuments({ user: userA.id }), 2);
-	assert.equal((await User.findById(userA.id)).totalXp, 20);
+	assert.equal((await User.findById(userA.id)).totalXp, 40);
 	assert.equal((await StudyActivity.findOne({ user: userA.id })).count, 0);
 	assert.equal((await request(story, "PATCH", { token: tokenB })).status, 200, "Another user behind the same peer can study");
 });
@@ -119,11 +119,11 @@ test("read exhaustion does not stop legitimate completion; failed tasks still sp
 
 test("429 save failure can safely retry after window expiry without duplicate XP or streak days", async () => {
 	resetLimits({ windowMs: 1000, writeUser: 1 });
-	assert.equal((await request(dialogue, "PATCH")).body.data.xp.awarded, 10);
+	assert.equal((await request(dialogue, "PATCH")).body.data.xp.awarded, 20);
 	limited(await request(dialogue, "PATCH"));
 	await new Promise(resolve => setTimeout(resolve, 1100));
 	assert.equal((await request(dialogue, "PATCH")).body.data.xp.awarded, 0);
 	assert.equal(await XPEvent.countDocuments(), 1); assert.equal(await StudyActivity.countDocuments(), 1);
 	assert.deepEqual((await DialogueProgress.findOne()).completedTaskIds, ["1"]);
-	assert.equal((await User.findById(userA.id)).totalXp, 10);
+	assert.equal((await User.findById(userA.id)).totalXp, 20);
 });

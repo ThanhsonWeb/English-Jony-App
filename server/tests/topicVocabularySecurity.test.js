@@ -403,7 +403,7 @@ for (const mode of ["flashcard", "quiz", "writing"]) test(`${mode}: API-created 
 	const first = await reviewVocabulary(owner._id, saved._id, correct, { now });
 	assert.equal(first.correct, true);
 	assert.equal(first.updatedVocab.reviewCount, 1);
-	assert.equal(first.xp.awarded, mode === "flashcard" ? 2 : 5);
+	assert.equal(first.xp.awarded, mode === "flashcard" ? 5 : 10);
 	const forgottenAt = new Date(now.getTime() + 60000);
 	const forgotten = await reviewVocabulary(owner._id, saved._id, incorrect, { now: forgottenAt });
 	saved = forgotten.updatedVocab;

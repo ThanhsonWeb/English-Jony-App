@@ -142,8 +142,8 @@ async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}
 							{ $match: { user: new mongoose.Types.ObjectId(userId), sourceType: "vocabulary_review", dayKey } },
 							{ $group: { _id: null, total: { $sum: "$amount" } } },
 						]).session(session);
-						const amount = mode === "flashcard" ? 2 : 5;
-						if ((daily?.total ?? 0) + amount > 100) xp.reason = "daily_cap";
+						const amount = mode === "flashcard" ? 5 : 10;
+						if ((daily?.total ?? 0) + amount > 200) xp.reason = "daily_cap";
 						else {
 							const awarded = await awardXp({ userId, awardKey, sourceType: "vocabulary_review", sourceId: key, amount }, { session, now });
 							xp = { awarded: awarded.awarded, total: awarded.totalXp, reason: awarded.reason };

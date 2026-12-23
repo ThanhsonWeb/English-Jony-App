@@ -77,7 +77,7 @@ test("genuine review commits one activity and SRS update; concurrent/lost-respon
 	const input = { mode: "writing", answer: "apple", reviewId: randomUUID() };
 	const results = await Promise.all(Array.from({ length: 5 }, () => request(`/vocab/${word.id}/review`, "POST", input)));
 	results.forEach(result => assert.equal(result.status, 200, JSON.stringify(result.body)));
-	assert.equal(results.reduce((sum, result) => sum + result.body.data.xp.awarded, 0), 5);
+	assert.equal(results.reduce((sum, result) => sum + result.body.data.xp.awarded, 0), 10);
 	assert.equal((await Vocab.findById(word.id)).reviewCount, 1);
 	assert.equal((await StudyActivity.findOne()).count, 1);
 	assert.equal(await ReviewEvent.countDocuments(), 1);
@@ -140,14 +140,14 @@ test("attempts bind user/task; wrong answers cannot consume or qualify", async (
 	assert.equal((await request(pathFor(dialogue), "PATCH", { ...proof, answers: ["wrong"] })).status, 400);
 	assert.equal((await DialogueAttempt.findById(proof.attemptId)).consumedAt, undefined);
 	assert.equal(await StudyActivity.countDocuments(), 0);
-	assert.equal((await request(pathFor(dialogue), "PATCH", proof)).body.data.xp.awarded, 10);
+	assert.equal((await request(pathFor(dialogue), "PATCH", proof)).body.data.xp.awarded, 20);
 });
 
 for (const [label, ids] of [["Dialogue", dialogue], ["Story", ["ten-minutes-a-day", "the-old-book", "1"]]]) test(`${label}: correct completion/retries/replays keep fixed rewards and zero legacy vocabulary count`, async () => {
 	const proof = { ...await completionFor(user.id, ids), amount: 9999999, totalXp: 9999999, user: other.id };
 	const results = await Promise.all(Array.from({ length: 4 }, () => request(pathFor(ids), "PATCH", proof)));
 	results.forEach(result => assert.equal(result.status, 200, JSON.stringify(result.body)));
-	assert.equal(results.reduce((sum, result) => sum + result.body.data.xp.awarded, 0), 10);
+	assert.equal(results.reduce((sum, result) => sum + result.body.data.xp.awarded, 0), 20);
 	assert.equal((await StudyActivity.findOne()).count, 0); assert.equal((await StudyActivity.findOne()).hasQualifiedStudy, true);
 	assert.equal((await User.findById(other.id)).totalXp, 0);
 	const replay = await request(pathFor(ids), "PATCH", await completionFor(user.id, ids));
@@ -160,7 +160,7 @@ test("failed reward transaction leaves attempt unconsumed so Retry works", async
 	assert.equal((await request(pathFor(dialogue), "PATCH", proof)).status, 500); stub.mock.restore();
 	assert.equal((await DialogueAttempt.findById(proof.attemptId)).consumedAt, undefined);
 	assert.equal(await DialogueProgress.countDocuments(), 0); assert.equal(await StudyActivity.countDocuments(), 0);
-	assert.equal((await request(pathFor(dialogue), "PATCH", proof)).body.data.xp.awarded, 10);
+	assert.equal((await request(pathFor(dialogue), "PATCH", proof)).body.data.xp.awarded, 20);
 });
 
 test("unknown/inactive tasks cannot even start an attempt", async () => {
