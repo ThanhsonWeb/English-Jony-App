@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square } from "lucide-react";
+import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, Check, TriangleAlert, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import A2MediaImage from "@/app/_components/A2MediaImage";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -20,7 +20,7 @@ function pickRecorderType() {
 }
 
 // One sentence at a time: hear the model, say it, see which words were right.
-export default function SpeakingPractice({ lines, scene, characters = {}, dialogueTitle, exercisesHref, onClose }) {
+export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, characters = {}, dialogueTitle, exercisesHref, onClose }) {
 	const tAll = useTranslations("DialogueFeature");
 	const t = useTranslations("DialogueFeature.speaking");
 	const locale = useLocale();
@@ -37,6 +37,8 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 	const [showTranslation, setShowTranslation] = useState(false);
 	// Per sentence: true passed, false skipped, undefined not done yet. Drives the segmented progress bar.
 	const [outcomes, setOutcomes] = useState([]);
+	// XP the server gave for each sentence (only a first pass counts).
+	const [xpByLine, setXpByLine] = useState({});
 	const [finished, setFinished] = useState(false);
 	const [countdown, setCountdown] = useState(false);
 	// The character shows up with each new sentence and steps away once the model line has been played.
@@ -50,6 +52,7 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 	const actionRef = useRef(null);
 	const line = sentences[index];
 	const passedCount = outcomes.filter(Boolean).length;
+	const totalXp = Object.values(xpByLine).reduce((sum, value) => sum + value, 0);
 
 	useEffect(() => {
 		if (!isExitOpen) return;
@@ -92,7 +95,7 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 	async function send(blob) {
 		setPhase("checking");
 		try {
-			const response = await fetch("/api/v1/speech/transcribe", {
+			const response = await fetch(`/api/v1/speech/transcribe?${new URLSearchParams({ lessonId, dialogueId, line: String(index), target: line.text })}`, {
 				method: "POST",
 				credentials: "include",
 				headers: { "Content-Type": blob.type || "audio/webm" },
@@ -104,7 +107,9 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 				setPhase("idle");
 				return;
 			}
-			const text = (await response.json()).data?.text ?? "";
+			const data = (await response.json()).data;
+			const text = data?.text ?? "";
+			if (data?.xp?.awarded > 0) setXpByLine((current) => ({ ...current, [index]: data.xp.awarded }));
 			const score = scoreSpeaking(line.text, text);
 			setHeard(text);
 			setResult(score);
@@ -235,6 +240,7 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 						<p className="text-5xl" aria-hidden="true">{passedCount === total ? "🏆" : "🎉"}</p>
 						<h2 className="mt-4 text-2xl font-bold">{t("doneTitle")}</h2>
 						<p className="mt-2 text-slate-400">{t("doneSummary", { passed: passedCount, total })}</p>
+						{totalXp > 0 && <p className="mt-3 text-lg font-bold text-amber-400">{t("xpTotal", { xp: totalXp })}</p>}
 						<div className="mx-auto mt-5 h-2.5 max-w-xs overflow-hidden rounded-full bg-slate-700/60">
 							<div className="h-full rounded-full bg-emerald-500" style={{ width: `${(passedCount / total) * 100}%` }} />
 						</div>
@@ -320,11 +326,20 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 
 						<div className="mt-4 min-w-0 rounded-2xl border-2 border-b-[6px] border-slate-600 bg-slate-900/60 p-6 max-sm:mt-2 max-sm:p-4 sm:mt-6">
 							{sentenceVisible ? (
-								<p className="text-xl leading-relaxed sm:text-2xl">
-									{words.map((item, i) => (
-										<span key={i} className={`mr-2 inline-block ${phase === "result" ? (item.ok ? "text-emerald-400" : "text-red-400 underline decoration-red-400/60 underline-offset-4") : ""}`}>{item.word}</span>
-									))}
-								</p>
+								phase === "result" ? (
+									<p className="flex flex-wrap gap-2 text-lg font-semibold sm:text-xl">
+										{words.map((item, i) => (
+											<span key={i} className={`inline-flex items-center gap-1.5 rounded-xl border border-b-4 px-3 py-1.5 ${item.ok ? "border-emerald-500/60 bg-emerald-500/10 text-emerald-400" : "border-amber-500/60 bg-amber-500/10 text-amber-400"}`}>
+												{item.word}
+												{item.ok ? <Check size={16} aria-label={t("wordOk")} /> : <TriangleAlert size={16} aria-label={t("wordMissed")} />}
+											</span>
+										))}
+									</p>
+								) : (
+									<p className="text-xl leading-relaxed sm:text-2xl">
+										{words.map((item, i) => <span key={i} className="mr-2 inline-block">{item.word}</span>)}
+									</p>
+								)
 							) : <p className="text-2xl tracking-[0.3em] text-slate-500">• • • • •</p>}
 							{showTranslation && translation && <p className="mt-3 text-base leading-relaxed text-slate-400">({translation})</p>}
 						</div>
@@ -335,9 +350,15 @@ export default function SpeakingPractice({ lines, scene, characters = {}, dialog
 									<p className={`flex items-center gap-2 text-base font-semibold ${passed ? "text-green-500" : "text-red-400"}`}>
 										{passed ? <CircleCheck size={17} aria-hidden="true" /> : <CircleX size={17} aria-hidden="true" />}
 										{passed ? t("correct") : t("tryAgain")}
-										<span className="font-medium text-slate-400">· {t("accuracy", { percent: Math.round(result.accuracy * 100) })}</span>
+										<span className="font-medium text-slate-400">· {t("wordsCorrect", { correct: result.words.filter((item) => item.ok).length, total: result.words.length })}</span>
+										{passed && xpByLine[index] > 0 && <span className="rounded-full bg-amber-400/15 px-2 py-0.5 text-sm font-bold text-amber-400">{t("xpGained", { xp: xpByLine[index] })}</span>}
 									</p>
-									<p className="mt-1.5 text-sm text-slate-400">{result.heardAnything ? t("youSaid", { text: heard }) : t("nothingHeard")}</p>
+									{result.heardAnything ? (
+										<div className="mt-3 rounded-2xl border border-b-4 border-slate-600 bg-slate-900/60 px-4 py-3">
+											<p className="text-xs text-slate-400">{t("youSaidLabel")}</p>
+											<p className="mt-1 italic text-slate-200">“{heard}”</p>
+										</div>
+									) : <p className="mt-1.5 text-sm text-slate-400">{t("nothingHeard")}</p>}
 								</div>
 							)}
 							{phase === "recording" && <div className="mt-4 h-1 w-full max-w-xs overflow-hidden rounded-full bg-slate-700/60" aria-hidden="true"><div className="h-full rounded-full bg-red-500" style={{ width: countdown ? "100%" : "0%", transition: `width ${MAX_RECORDING_MS}ms linear` }} /></div>}

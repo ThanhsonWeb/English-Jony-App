@@ -4,7 +4,7 @@ const xpEventSchema = new mongoose.Schema(
 	{
 		user: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true, immutable: true },
 		awardKey: { type: String, required: true, trim: true, maxlength: 300, immutable: true },
-		sourceType: { type: String, enum: ["dialogue_task", "vocabulary_review"], required: true, immutable: true },
+		sourceType: { type: String, enum: ["dialogue_task", "vocabulary_review", "speaking_practice"], required: true, immutable: true },
 		sourceId: { type: String, required: true, trim: true, maxlength: 300, immutable: true },
 		attemptId: { type: mongoose.Schema.Types.ObjectId, immutable: true },
 		amount: {

@@ -17,7 +17,7 @@ function validateInput({ userId, awardKey, sourceType, sourceId, amount, ruleVer
 			throw xpError("XP_INVALID_INPUT", "awardKey and sourceId must contain 1 to 300 characters");
 		}
 	}
-	if (!["dialogue_task", "vocabulary_review"].includes(sourceType) ||
+	if (!["dialogue_task", "vocabulary_review", "speaking_practice"].includes(sourceType) ||
 		!Number.isSafeInteger(amount) || amount <= 0 ||
 		!Number.isSafeInteger(ruleVersion) || ruleVersion <= 0) {
 		throw xpError("XP_INVALID_INPUT", "A supported source and positive integer amount/ruleVersion are required");

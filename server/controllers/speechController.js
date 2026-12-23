@@ -1,6 +1,7 @@
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const speech = require("../services/speechTranscription");
+const { parseSpeakingQuery, awardSpeakingXp } = require("../services/speakingXp");
 
 // Replaceable in tests so no real provider call (and no real key) is needed.
 const provider = { transcribeAudio: (...args) => speech.transcribeAudio(...args) };
@@ -26,5 +27,15 @@ exports.transcribeSpeech = catchAsync(async (req, res, next) => {
 		}
 		return res.status(502).json({ status: "error", code: "speechFailed", message: "Could not understand the recording. Please try again." });
 	}
-	res.status(200).json({ status: "success", data: { text } });
+	// Optional: the client names the sentence it was practising, so the server can judge it and give XP.
+	const sentence = parseSpeakingQuery(req.query);
+	let xp;
+	if (sentence) {
+		try {
+			xp = await awardSpeakingXp(req.user._id, sentence, text);
+		} catch {
+			xp = { awarded: 0, reason: "error" };
+		}
+	}
+	res.status(200).json({ status: "success", data: { text, ...(xp ? { xp } : {}) } });
 });

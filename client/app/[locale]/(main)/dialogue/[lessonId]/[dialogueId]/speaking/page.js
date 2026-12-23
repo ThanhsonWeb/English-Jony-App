@@ -19,5 +19,5 @@ export default function DialogueSpeakingPage() {
 		return <div className="p-8 text-white">{t("dialogueNotFound")}</div>;
 	}
 
-	return <SpeakingPractice lines={dialogue.dialogue} scene={dialogue.scene} characters={dialogue.characters} exercisesHref={dialogue.tasks?.[0] ? `/dialogue/${lessonId}/${dialogueId}/${dialogue.tasks[0].id}` : undefined} dialogueTitle={getLocalizedDialogueValue(dialogue, "title", locale)} onClose={() => router.push(`/dialogue/${lessonId}/${dialogueId}`)} />;
+	return <SpeakingPractice lessonId={lessonId} dialogueId={dialogueId} lines={dialogue.dialogue} scene={dialogue.scene} characters={dialogue.characters} exercisesHref={dialogue.tasks?.[0] ? `/dialogue/${lessonId}/${dialogueId}/${dialogue.tasks[0].id}` : undefined} dialogueTitle={getLocalizedDialogueValue(dialogue, "title", locale)} onClose={() => router.push(`/dialogue/${lessonId}/${dialogueId}`)} />;
 }

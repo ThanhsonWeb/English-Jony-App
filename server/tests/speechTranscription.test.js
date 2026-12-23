@@ -109,3 +109,38 @@ test("the provider request carries the key, forces English and sends no expected
 	assert.equal(call.form.get("prompt"), null);
 	assert.equal(call.form.get("file").name, "speech.mp4");
 });
+
+const XPEvent = require("../models/xpEventModel");
+const q = (line, target = "Next, please. Boarding pass and passport.") =>
+	new URLSearchParams({ lessonId: "at-the-airport-v6", dialogueId: "d1", line: String(line), target }).toString();
+const sendFor = (query, body = Buffer.from("audio")) => fetch(`${url}?${query}`, {
+	method: "POST",
+	headers: { "Content-Type": "audio/webm", Authorization: `Bearer ${token}` },
+	body,
+});
+
+test("a passed sentence gives 5 XP once; a repeat or a miss gives none", async () => {
+	speechController.provider.transcribeAudio = async () => "Next please boarding pass and passport";
+	const first = await (await sendFor(q(0))).json();
+	assert.equal(first.data.xp.awarded, 5);
+	const again = await (await sendFor(q(0))).json();
+	assert.equal(again.data.xp.awarded, 0);
+	assert.equal(again.data.xp.reason, "already_awarded");
+
+	speechController.provider.transcribeAudio = async () => "borrowing bears a password";
+	const miss = await (await sendFor(q(1))).json();
+	assert.equal(miss.data.xp.awarded, 0);
+	assert.equal(await XPEvent.countDocuments({ sourceType: "speaking_practice" }), 1);
+});
+
+test("the daily speaking XP stops at 100", async () => {
+	const { awardSpeakingXp } = require("../services/speakingXp");
+	const user = await User.create({ name: "Cap", email: "cap@example.com", googleId: "speech-cap" });
+	const results = [];
+	for (let line = 0; line < 22; line += 1) {
+		results.push(await awardSpeakingXp(user._id, { lessonId: "l", dialogueId: "d", index: line, target: "Hello there" }, "hello there"));
+	}
+	assert.equal(results.filter(r => r.awarded === 5).length, 20);
+	assert.equal(results[20].reason, "daily_cap");
+	assert.equal((await User.findById(user._id)).totalXp, 100);
+});

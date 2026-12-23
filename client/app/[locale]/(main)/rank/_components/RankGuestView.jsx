@@ -165,7 +165,7 @@ export default function RankGuestView({ t }) {
 						<section className={`${styles.sideCard} ${styles.pointsCard}`} data-open="true" aria-labelledby="rank-guest-points-title">
 							<h2 id="rank-guest-points-title">{t("pointsGuideTitle")}</h2>
 							<ul className={styles.pointsGuide}>
-								{[["pointsDialogue", 10], ["pointsQuiz", 5], ["pointsFlashcard", 2]].map(([key, points]) => <li key={key}><span>{t(key)}</span><strong className={styles.pointsBadge}>{t("pointsBadge", { points })}</strong></li>)}
+								{[["pointsDialogue", 10], ["pointsQuiz", 5], ["pointsFlashcard", 2], ["pointsSpeaking", 5]].map(([key, points]) => <li key={key}><span>{t(key)}</span><strong className={styles.pointsBadge}>{t("pointsBadge", { points })}</strong></li>)}
 							</ul>
 							<p className={styles.pointsNote}>{t("pointsLimit")}</p>
 						</section>
