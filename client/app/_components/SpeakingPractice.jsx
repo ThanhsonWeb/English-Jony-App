@@ -41,6 +41,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const [xpByLine, setXpByLine] = useState({});
 	const [finished, setFinished] = useState(false);
 	const [countdown, setCountdown] = useState(false);
+	const [seconds, setSeconds] = useState(0);
 	// The character shows up with each new sentence and steps away once the model line has been played.
 	const [characterVisible, setCharacterVisible] = useState(true);
 	const [isExitOpen, setIsExitOpen] = useState(false);
@@ -67,6 +68,14 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 		stream.current?.getTracks().forEach((track) => track.stop());
 		stream.current = null;
 	}, []);
+	// Whole seconds spoken so far, shown next to the time bar while recording.
+	useEffect(() => {
+		if (phase !== "recording") return undefined;
+		const started = Date.now();
+		const timer = setInterval(() => setSeconds(Math.min(MAX_RECORDING_MS / 1000, Math.floor((Date.now() - started) / 1000))), 250);
+		return () => clearInterval(timer);
+	}, [phase]);
+
 	useEffect(() => () => {
 		releaseMic();
 		audio.current?.pause();
@@ -149,6 +158,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 			send(blob);
 		};
 		media.start();
+		setSeconds(0);
 		setPhase("recording");
 		// Start the time bar on the next frame so its width transition actually runs.
 		requestAnimationFrame(() => setCountdown(true));
@@ -361,7 +371,12 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 									) : <p className="mt-1.5 text-sm text-slate-400">{t("nothingHeard")}</p>}
 								</div>
 							)}
-							{phase === "recording" && <div className="mt-4 h-1 w-full max-w-xs overflow-hidden rounded-full bg-slate-700/60" aria-hidden="true"><div className="h-full rounded-full bg-red-500" style={{ width: countdown ? "100%" : "0%", transition: `width ${MAX_RECORDING_MS}ms linear` }} /></div>}
+							{phase === "recording" && (
+								<div className="mx-auto mt-5 w-full max-w-md text-center" aria-hidden="true">
+									<p className="mb-2 text-base font-bold tabular-nums text-main">{seconds}s / {MAX_RECORDING_MS / 1000}s</p>
+									<div className="h-3 w-full overflow-hidden rounded-full bg-emerald-500/15"><div className="h-full rounded-full bg-emerald-500" style={{ width: countdown ? "100%" : "0%", transition: `width ${MAX_RECORDING_MS}ms linear` }} /></div>
+								</div>
+							)}
 							{error && (
 								<p className="mt-3 flex items-center gap-2 text-base text-red-400"><CircleX size={15} aria-hidden="true" />
 									{error === "login" ? <>{t("loginNeeded")} <Link href={`/login?returnTo=${encodeURIComponent(pathname)}`} className="font-semibold underline underline-offset-4">{t("login")}</Link></> : t(error)}
@@ -376,7 +391,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 								type="button"
 								onClick={runAction}
 								disabled={action.busy || authLoading}
-								className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-6 py-3 font-semibold transition duration-150 disabled:cursor-wait disabled:opacity-60 ${action.recording ? "bg-red-600 hover:bg-red-500" : "bg-blue-600 hover:bg-blue-500 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 motion-reduce:transform-none"}`}
+								className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-6 py-3 font-semibold transition duration-150 disabled:cursor-wait disabled:opacity-60 ${action.recording ? "border-b-4 border-red-800 bg-red-600 hover:bg-red-500" : "bg-blue-600 hover:bg-blue-500 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/25 active:translate-y-0 motion-reduce:transform-none"}`}
 							>
 								{ActionIcon && <ActionIcon size={18} className={action.busy ? "animate-spin" : ""} aria-hidden="true" />}{action.label}
 							</button>
