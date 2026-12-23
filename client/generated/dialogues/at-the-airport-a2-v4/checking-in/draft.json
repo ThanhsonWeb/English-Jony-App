@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma đến quầy làm thủ tục. Họ đưa hộ chiếu, gửi một túi lớn và nhận thẻ lên máy bay.",
 		"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
 		"thumbnail": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,12 +246,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`checking in` = làm thủ tục. “checking” ở thì hiện tại tiếp diễn vì việc đang diễn ra.",
+						"`checking in` = làm thủ tục ở sân bay. Dạng `-ing` vì việc đang diễn ra ngay lúc này.",
 						"“ten” là giờ trong `ten forty-five`, tức 10:45.",
 						"“flight” = chuyến bay. `the ten forty-five flight` là chuyến bay lúc 10:45."
 					],
 					"en": [
-						"`checking in` means registering at the airport. “checking” shows it is happening now.",
+						"`checking in` means registering at the airport. The `-ing` form shows it is happening now.",
 						"“ten” is the hour in `ten forty-five`, which is 10:45.",
 						"“flight” is a trip by plane. `the ten forty-five flight` leaves at 10:45."
 					]
@@ -259,17 +259,17 @@
 			},
 			"parts": [
 				"Good morning. We're ",
-				" in for the ",
+				" for the ",
 				" forty-five ",
 				" to Chicago."
 			],
 			"answers": [
-				"checking",
+				"checking in",
 				"ten",
 				"flight"
 			],
 			"blankFeedback": [
-				"`checking in` = làm thủ tục. “checking” ở thì hiện tại tiếp diễn vì việc đang diễn ra.",
+				"`checking in` = làm thủ tục ở sân bay. Dạng `-ing` vì việc đang diễn ra ngay lúc này.",
 				"“ten” là giờ trong `ten forty-five`, tức 10:45.",
 				"“flight” = chuyến bay. `the ten forty-five flight` là chuyến bay lúc 10:45."
 			],
@@ -280,6 +280,85 @@
 		},
 		{
 			"id": 2,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Ben và Emma đang làm gì ở quầy?",
+			"options": [
+				"Mua vé cho chuyến bay đi Chicago",
+				"Làm thủ tục cho chuyến bay đi Chicago",
+				"Hỏi đường đến cổng lên máy bay",
+				"Đổi giờ chuyến bay"
+			],
+			"answer": "Làm thủ tục cho chuyến bay đi Chicago",
+			"optionFeedback": [
+				"Họ đã có vé rồi, vé nằm trong điện thoại.",
+				"Đúng. Ben nói họ đang làm thủ tục cho chuyến bay đi Chicago.",
+				"Họ chưa hỏi đường, họ mới đến quầy.",
+				"Không ai nói về việc đổi giờ bay."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben và Emma đang làm gì ở quầy?",
+					"en": "What are Ben and Emma doing at the desk?"
+				},
+				"options": [
+					{
+						"vi": "Mua vé cho chuyến bay đi Chicago",
+						"en": "Buying tickets for the flight to Chicago"
+					},
+					{
+						"vi": "Làm thủ tục cho chuyến bay đi Chicago",
+						"en": "Checking in for the flight to Chicago"
+					},
+					{
+						"vi": "Hỏi đường đến cổng lên máy bay",
+						"en": "Asking the way to the gate"
+					},
+					{
+						"vi": "Đổi giờ chuyến bay",
+						"en": "Changing the flight time"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Họ đã có vé rồi, vé nằm trong điện thoại.",
+						"en": "They already have tickets, on the phone."
+					},
+					{
+						"vi": "Đúng. Ben nói họ đang làm thủ tục cho chuyến bay đi Chicago.",
+						"en": "Correct. Ben says they are checking in for the flight to Chicago."
+					},
+					{
+						"vi": "Họ chưa hỏi đường, họ mới đến quầy.",
+						"en": "They have not asked for directions, they have just arrived at the desk."
+					},
+					{
+						"vi": "Không ai nói về việc đổi giờ bay.",
+						"en": "Nobody talks about changing the flight time."
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "Good morning. Could I see your passports, please?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-01.mp3"
+		},
+		{
+			"id": 3,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -321,81 +400,6 @@
 				"“because” = vì. Nó nối lý do với việc Emma không in vé.",
 				"“phone” = điện thoại, nơi lưu vé điện tử."
 			],
-			"speaker": "Emma",
-			"transcript": "Here they are. I didn't print my ticket because it's on my phone.",
-			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
-			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/emma-01.mp3"
-		},
-		{
-			"id": 3,
-			"dialogueLineId": 3,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Nina nói `Could I see your passports, please?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"It's forty-eight pounds.",
-				"Here they are.",
-				"Boarding starts at ten fifteen.",
-				"Thank you for your help."
-			],
-			"answer": "Here they are.",
-			"optionFeedback": [
-				"Đây là cân nặng của túi, không phải câu đưa hộ chiếu.",
-				"Đúng. `Here they are.` là câu quen thuộc khi đưa giấy tờ.",
-				"Giờ lên máy bay chưa được hỏi lúc này.",
-				"Đây là lời cảm ơn khi kết thúc, chưa hợp lúc này."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Nina nói `Could I see your passports, please?` Câu đáp nào tự nhiên nhất?",
-					"en": "Nina says `Could I see your passports, please?` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "It's forty-eight pounds.",
-						"en": "It's forty-eight pounds."
-					},
-					{
-						"vi": "Here they are.",
-						"en": "Here they are."
-					},
-					{
-						"vi": "Boarding starts at ten fifteen.",
-						"en": "Boarding starts at ten fifteen."
-					},
-					{
-						"vi": "Thank you for your help.",
-						"en": "Thank you for your help."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là cân nặng của túi, không phải câu đưa hộ chiếu.",
-						"en": "This is the weight of a bag, not a reply about passports."
-					},
-					{
-						"vi": "Đúng. `Here they are.` là câu quen thuộc khi đưa giấy tờ.",
-						"en": "Correct. `Here they are.` is the usual reply when you hand over documents."
-					},
-					{
-						"vi": "Giờ lên máy bay chưa được hỏi lúc này.",
-						"en": "Nobody has asked about boarding time yet."
-					},
-					{
-						"vi": "Đây là lời cảm ơn khi kết thúc, chưa hợp lúc này.",
-						"en": "This is a thank-you for the end, too early now."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "Here they are. I didn't print my ticket because it's on my phone.",
 			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
@@ -451,6 +455,85 @@
 		},
 		{
 			"id": 5,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Nina nói `How many bags do you want to check?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Just one, please.",
+				"Here they are.",
+				"Gate B12, please.",
+				"It's on my phone."
+			],
+			"answer": "Just one, please.",
+			"optionFeedback": [
+				"Đúng. Nina hỏi số túi, nên trả lời bằng một con số.",
+				"Câu này dùng khi đưa giấy tờ, còn Nina đang hỏi về túi.",
+				"Chưa ai hỏi về cổng lên máy bay.",
+				"Câu này nói về cái vé, không trả lời số túi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Nina nói `How many bags do you want to check?` Câu đáp nào tự nhiên nhất?",
+					"en": "Nina says `How many bags do you want to check?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Just one, please.",
+						"en": "Just one, please."
+					},
+					{
+						"vi": "Here they are.",
+						"en": "Here they are."
+					},
+					{
+						"vi": "Gate B12, please.",
+						"en": "Gate B12, please."
+					},
+					{
+						"vi": "It's on my phone.",
+						"en": "It's on my phone."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Nina hỏi số túi, nên trả lời bằng một con số.",
+						"en": "Correct. Nina asks how many bags, so a number is the natural answer."
+					},
+					{
+						"vi": "Câu này dùng khi đưa giấy tờ, còn Nina đang hỏi về túi.",
+						"en": "This is for handing over documents, but Nina asks about bags."
+					},
+					{
+						"vi": "Chưa ai hỏi về cổng lên máy bay.",
+						"en": "Nobody has asked about the gate."
+					},
+					{
+						"vi": "Câu này nói về cái vé, không trả lời số túi.",
+						"en": "This is about the ticket, not the number of bags."
+					}
+				]
+			},
+			"speaker": "Nina",
+			"transcript": "That's fine. How many bags do you want to check?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-02.mp3"
+		},
+		{
+			"id": 6,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -498,7 +581,7 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -546,11 +629,15 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-03.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
 			"question": "Túi của Ben có nặng quá giới hạn không?",
 			"options": [
 				"Có, nặng hơn năm mươi pound",
@@ -621,72 +708,24 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-03.mp3"
 		},
 		{
-			"id": 8,
-			"dialogueLineId": 8,
-			"type": "fillBlank",
-			"instruction": "Nghe và điền các từ còn thiếu.",
-			"localized": {
-				"title": {
-					"vi": "Điền từ còn thiếu",
-					"en": "Fill in the blanks"
-				},
-				"instruction": {
-					"vi": "Nghe và điền các từ còn thiếu.",
-					"en": "Listen and fill in the missing words."
-				},
-				"blankFeedback": {
-					"vi": [
-						"`small enough` = đủ nhỏ. “enough” đứng sau tính chất: small enough.",
-						"“should” = nên. Nina đưa ra lời khuyên, không phải lệnh.",
-						"“laptop” = máy tính xách tay. Nên giữ nó bên mình khi bay."
-					],
-					"en": [
-						"`small enough` means small enough to take on. “enough” comes after the word it describes.",
-						"“should” gives advice, not an order.",
-						"“laptop” is the computer Emma should keep with her."
-					]
-				}
-			},
-			"parts": [
-				"Yes, it's small ",
-				". You ",
-				" keep your ",
-				" with you."
-			],
-			"answers": [
-				"enough",
-				"should",
-				"laptop"
-			],
-			"blankFeedback": [
-				"`small enough` = đủ nhỏ. “enough” đứng sau tính chất: small enough.",
-				"“should” = nên. Nina đưa ra lời khuyên, không phải lệnh.",
-				"“laptop” = máy tính xách tay. Nên giữ nó bên mình khi bay."
-			],
-			"speaker": "Nina",
-			"transcript": "Yes, it's small enough. You should keep your laptop with you.",
-			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
-			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-04.mp3"
-		},
-		{
 			"id": 9,
-			"dialogueLineId": 8,
+			"dialogueLineId": 7,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Nina nói `You should keep your laptop with you.` để làm gì?",
+			"question": "Emma hỏi `Can I take it on the plane?` để làm gì?",
 			"options": [
-				"Để khuyên Emma giữ laptop bên người",
-				"Để bảo Emma gửi laptop",
-				"Để hỏi giá chiếc laptop",
-				"Để từ chối cho Emma lên máy bay"
+				"Để xin phép mang túi nhỏ lên máy bay",
+				"Để hỏi túi nặng bao nhiêu",
+				"Để nhờ gửi túi nhỏ xuống hầm hàng",
+				"Để hỏi giờ máy bay cất cánh"
 			],
-			"answer": "Để khuyên Emma giữ laptop bên người",
+			"answer": "Để xin phép mang túi nhỏ lên máy bay",
 			"optionFeedback": [
-				"Đúng. `should` là lời khuyên, và `keep ... with you` là giữ bên người.",
-				"Nina nói ngược lại, là giữ laptop bên mình.",
-				"Câu này không nói về giá.",
-				"Nina vừa nói túi đủ nhỏ để mang lên máy bay."
+				"Đúng. `take it on the plane` là mang lên máy bay, nên Emma đang xin phép.",
+				"Emma không hỏi về cân nặng.",
+				"Emma muốn giữ túi bên mình, không muốn gửi.",
+				"Câu này không hỏi về giờ bay."
 			],
 			"localized": {
 				"title": {
@@ -698,53 +737,101 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Nina nói `You should keep your laptop with you.` để làm gì?",
-					"en": "Why does Nina say `You should keep your laptop with you.`"
+					"vi": "Emma hỏi `Can I take it on the plane?` để làm gì?",
+					"en": "Why does Emma ask `Can I take it on the plane?`"
 				},
 				"options": [
 					{
-						"vi": "Để khuyên Emma giữ laptop bên người",
-						"en": "To advise Emma to keep her laptop with her"
+						"vi": "Để xin phép mang túi nhỏ lên máy bay",
+						"en": "To ask if she can take the small bag on board"
 					},
 					{
-						"vi": "Để bảo Emma gửi laptop",
-						"en": "To tell Emma to check her laptop"
+						"vi": "Để hỏi túi nặng bao nhiêu",
+						"en": "To ask how heavy the bag is"
 					},
 					{
-						"vi": "Để hỏi giá chiếc laptop",
-						"en": "To ask the price of the laptop"
+						"vi": "Để nhờ gửi túi nhỏ xuống hầm hàng",
+						"en": "To ask to check the small bag in"
 					},
 					{
-						"vi": "Để từ chối cho Emma lên máy bay",
-						"en": "To refuse to let Emma board"
+						"vi": "Để hỏi giờ máy bay cất cánh",
+						"en": "To ask when the plane leaves"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `should` là lời khuyên, và `keep ... with you` là giữ bên người.",
-						"en": "Correct. `should` gives advice, and `keep ... with you` means keep it close."
+						"vi": "Đúng. `take it on the plane` là mang lên máy bay, nên Emma đang xin phép.",
+						"en": "Correct. `take it on the plane` means carry it on board, so Emma is asking permission."
 					},
 					{
-						"vi": "Nina nói ngược lại, là giữ laptop bên mình.",
-						"en": "Nina says the opposite: keep it with you."
+						"vi": "Emma không hỏi về cân nặng.",
+						"en": "Emma does not ask about weight."
 					},
 					{
-						"vi": "Câu này không nói về giá.",
-						"en": "This line is not about price."
+						"vi": "Emma muốn giữ túi bên mình, không muốn gửi.",
+						"en": "Emma wants to keep the bag with her, not check it."
 					},
 					{
-						"vi": "Nina vừa nói túi đủ nhỏ để mang lên máy bay.",
-						"en": "Nina has just said the bag is small enough to take on."
+						"vi": "Câu này không hỏi về giờ bay.",
+						"en": "This line is not about the flight time."
 					}
 				]
 			},
+			"speaker": "Emma",
+			"transcript": "I'm carrying only this small bag. Can I take it on the plane?",
+			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
+			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/emma-02.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "fillBlank",
+			"instruction": "Nghe và điền các từ còn thiếu.",
+			"localized": {
+				"title": {
+					"vi": "Điền từ còn thiếu",
+					"en": "Fill in the blanks"
+				},
+				"instruction": {
+					"vi": "Nghe và điền các từ còn thiếu.",
+					"en": "Listen and fill in the missing words."
+				},
+				"blankFeedback": {
+					"vi": [
+						"`small enough` = đủ nhỏ. “enough” đứng sau tính từ mà nó bổ nghĩa.",
+						"“should” = nên. Nina đưa ra lời khuyên, không phải lệnh.",
+						"“laptop” = máy tính xách tay. Nên giữ nó bên mình khi bay."
+					],
+					"en": [
+						"`small enough` means small enough to take on. “enough” comes after the word it describes.",
+						"“should” gives advice, not an order.",
+						"“laptop” is the computer Emma should keep with her."
+					]
+				}
+			},
+			"parts": [
+				"Yes, it's ",
+				". You ",
+				" keep your ",
+				" with you."
+			],
+			"answers": [
+				"small enough",
+				"should",
+				"laptop"
+			],
+			"blankFeedback": [
+				"`small enough` = đủ nhỏ. “enough” đứng sau tính từ mà nó bổ nghĩa.",
+				"“should” = nên. Nina đưa ra lời khuyên, không phải lệnh.",
+				"“laptop” = máy tính xách tay. Nên giữ nó bên mình khi bay."
+			],
 			"speaker": "Nina",
 			"transcript": "Yes, it's small enough. You should keep your laptop with you.",
 			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -759,26 +846,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`boarding pass` = thẻ lên máy bay. “boarding” là việc lên máy bay.",
+						"`boarding passes` = các thẻ lên máy bay. Nina đưa hai thẻ nên dùng số nhiều.",
 						"“seats” = ghế. `You're in seats 14A and 14B` là hai chỗ ngồi của họ."
 					],
 					"en": [
-						"`boarding pass` is the card for getting on the plane.",
+						"`boarding passes` are the cards for getting on the plane. There are two, so it is plural.",
 						"“seats” are the places to sit. `You're in seats 14A and 14B` are their places."
 					]
 				}
 			},
 			"parts": [
 				"Here are your ",
-				" passes. You're in ",
+				". You're in ",
 				" 14A and 14B."
 			],
 			"answers": [
-				"boarding",
+				"boarding passes",
 				"seats"
 			],
 			"blankFeedback": [
-				"`boarding pass` = thẻ lên máy bay. “boarding” là việc lên máy bay.",
+				"`boarding passes` = các thẻ lên máy bay. Nina đưa hai thẻ nên dùng số nhiều.",
 				"“seats” = ghế. `You're in seats 14A and 14B` là hai chỗ ngồi của họ."
 			],
 			"speaker": "Nina",
@@ -787,11 +874,15 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-05.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
 			"question": "Ben và Emma ngồi ở chỗ nào?",
 			"options": [
 				"Ghế 12A và 12B",
@@ -862,7 +953,7 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-05.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -910,81 +1001,6 @@
 			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/emma-03.mp3"
 		},
 		{
-			"id": 13,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn cụm đúng: `Which gate do we ___ go to?`",
-			"options": [
-				"`has to`",
-				"`have to`",
-				"`having to`",
-				"`had to`"
-			],
-			"answer": "`have to`",
-			"optionFeedback": [
-				"`has to` dùng với he, she, it, không dùng với `we`.",
-				"Đúng. Sau `do we`, ta dùng `have to` + động từ.",
-				"`having to` không dùng sau `do we`.",
-				"`had to` là quá khứ, còn `do we` là hiện tại."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn cụm đúng: `Which gate do we ___ go to?`",
-					"en": "Choose the correct phrase: `Which gate do we ___ go to?`"
-				},
-				"options": [
-					{
-						"vi": "`has to`",
-						"en": "`has to`"
-					},
-					{
-						"vi": "`have to`",
-						"en": "`have to`"
-					},
-					{
-						"vi": "`having to`",
-						"en": "`having to`"
-					},
-					{
-						"vi": "`had to`",
-						"en": "`had to`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`has to` dùng với he, she, it, không dùng với `we`.",
-						"en": "`has to` is for he, she, it, not for `we`."
-					},
-					{
-						"vi": "Đúng. Sau `do we`, ta dùng `have to` + động từ.",
-						"en": "Correct. After `do we`, we use `have to` + a verb."
-					},
-					{
-						"vi": "`having to` không dùng sau `do we`.",
-						"en": "`having to` does not follow `do we`."
-					},
-					{
-						"vi": "`had to` là quá khứ, còn `do we` là hiện tại.",
-						"en": "`had to` is past, but `do we` is present."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "Great. Which gate do we have to go to?",
-			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
-			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/emma-03.mp3"
-		},
-		{
 			"id": 14,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
@@ -1002,30 +1018,30 @@
 					"vi": [
 						"“starts” có -s vì chủ ngữ `Boarding` là số ít.",
 						"“fifteen” = mười lăm. `ten fifteen` là 10:15.",
-						"“early” = sớm. `arrive early` là đến sớm hơn giờ lên máy bay."
+						"`arrive early` = đến sớm, tức là đến trước giờ lên máy bay."
 					],
 					"en": [
 						"“starts” takes -s because `Boarding` is singular.",
 						"“fifteen” is 15. `ten fifteen` is 10:15.",
-						"“early” means before the time. `arrive early` means come before boarding."
+						"`arrive early` means come before the time, before boarding starts."
 					]
 				}
 			},
 			"parts": [
 				"Gate B12. Boarding ",
 				" at ten ",
-				", so please arrive ",
+				", so please ",
 				"."
 			],
 			"answers": [
 				"starts",
 				"fifteen",
-				"early"
+				"arrive early"
 			],
 			"blankFeedback": [
 				"“starts” có -s vì chủ ngữ `Boarding` là số ít.",
 				"“fifteen” = mười lăm. `ten fifteen` là 10:15.",
-				"“early” = sớm. `arrive early` là đến sớm hơn giờ lên máy bay."
+				"`arrive early` = đến sớm, tức là đến trước giờ lên máy bay."
 			],
 			"speaker": "Nina",
 			"transcript": "Gate B12. Boarding starts at ten fifteen, so please arrive early.",
@@ -1036,21 +1052,25 @@
 			"id": 15,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Việc lên máy bay bắt đầu lúc mấy giờ?",
-			"options": [
-				"10:15",
-				"10:45",
-				"9:15",
-				"11:15"
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "10:15",
+			"question": "Nina nói `please arrive early` để làm gì?",
+			"options": [
+				"Để nhắc hai bạn đến cổng trước giờ lên máy bay",
+				"Để báo máy bay sẽ đến sớm",
+				"Để hỏi họ có đến muộn không",
+				"Để đổi cổng lên máy bay"
+			],
+			"answer": "Để nhắc hai bạn đến cổng trước giờ lên máy bay",
 			"optionFeedback": [
-				"Đúng. Nina nói `Boarding starts at ten fifteen`.",
-				"10:45 là giờ bay, không phải giờ lên máy bay.",
-				"Con số này sai. Nina nói `ten fifteen`.",
-				"Con số này sai. Giờ lên máy bay là 10:15."
+				"Đúng. Lên máy bay bắt đầu lúc 10:15, nên Nina nhắc đến sớm.",
+				"Nina không nói về giờ máy bay hạ cánh.",
+				"Nina không hỏi họ có muộn không, chỉ nhắc đến sớm.",
+				"Cổng vẫn là B12, Nina không đổi cổng."
 			],
 			"localized": {
 				"title": {
@@ -1062,43 +1082,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Việc lên máy bay bắt đầu lúc mấy giờ?",
-					"en": "What time does boarding start?"
+					"vi": "Nina nói `please arrive early` để làm gì?",
+					"en": "Why does Nina say `please arrive early`?"
 				},
 				"options": [
 					{
-						"vi": "10:15",
-						"en": "10:15"
+						"vi": "Để nhắc hai bạn đến cổng trước giờ lên máy bay",
+						"en": "To remind them to reach the gate before boarding"
 					},
 					{
-						"vi": "10:45",
-						"en": "10:45"
+						"vi": "Để báo máy bay sẽ đến sớm",
+						"en": "To say the plane will land early"
 					},
 					{
-						"vi": "9:15",
-						"en": "9:15"
+						"vi": "Để hỏi họ có đến muộn không",
+						"en": "To ask if they are late"
 					},
 					{
-						"vi": "11:15",
-						"en": "11:15"
+						"vi": "Để đổi cổng lên máy bay",
+						"en": "To change the boarding gate"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Nina nói `Boarding starts at ten fifteen`.",
-						"en": "Correct. Nina says `Boarding starts at ten fifteen`."
+						"vi": "Đúng. Lên máy bay bắt đầu lúc 10:15, nên Nina nhắc đến sớm.",
+						"en": "Correct. Boarding starts at 10:15, so Nina asks them to come early."
 					},
 					{
-						"vi": "10:45 là giờ bay, không phải giờ lên máy bay.",
-						"en": "10:45 is the flight time, not boarding time."
+						"vi": "Nina không nói về giờ máy bay hạ cánh.",
+						"en": "Nina does not talk about the landing time."
 					},
 					{
-						"vi": "Con số này sai. Nina nói `ten fifteen`.",
-						"en": "This time is wrong. Nina says `ten fifteen`."
+						"vi": "Nina không hỏi họ có muộn không, chỉ nhắc đến sớm.",
+						"en": "Nina does not ask if they are late, she asks them to be early."
 					},
 					{
-						"vi": "Con số này sai. Giờ lên máy bay là 10:15.",
-						"en": "This time is wrong. Boarding is at 10:15."
+						"vi": "Cổng vẫn là B12, Nina không đổi cổng.",
+						"en": "The gate stays B12, Nina does not change it."
 					}
 				]
 			},
@@ -1161,6 +1181,10 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
+			"playLineIds": [
+				11,
+				12
+			],
 			"question": "Chọn từ đúng: `If the gate changes, we ___ check the screen.`",
 			"options": [
 				"`did`",
@@ -1173,7 +1197,7 @@
 				"`did` là quá khứ, còn câu này nói về việc có thể xảy ra sau này.",
 				"`were` không đi với động từ `check` ở đây.",
 				"`are check` không đúng ngữ pháp.",
-				"Đúng. `If` + hiện tại đơn, rồi `will` + động từ cho kế hoạch sau đó."
+				"Đúng. `If` + hiện tại đơn, rồi `will` + động từ cho việc sẽ làm."
 			],
 			"localized": {
 				"title": {
@@ -1220,8 +1244,8 @@
 						"en": "`are check` is not correct grammar."
 					},
 					{
-						"vi": "Đúng. `If` + hiện tại đơn, rồi `will` + động từ cho kế hoạch sau đó.",
-						"en": "Correct. `If` + present simple, then `will` + verb for the result."
+						"vi": "Đúng. `If` + hiện tại đơn, rồi `will` + động từ cho việc sẽ làm.",
+						"en": "Correct. `If` + present simple, then `will` + verb for what you will do."
 					}
 				]
 			},
@@ -1232,7 +1256,7 @@
 		},
 		{
 			"id": 18,
-			"dialogueLineId": 14,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
@@ -1300,10 +1324,10 @@
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "Thank you for your help. Goodbye!",
+			"speaker": "Nina",
+			"transcript": "Good idea. Have a great flight to Chicago!",
 			"scene": "/dialogue/at-the-airport-v6/checking-in/bg.webp",
-			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/emma-04.mp3"
+			"audioUrl": "/dialogue/at-the-airport-a2-v4/checking-in/audio/nina-07.mp3"
 		},
 		{
 			"id": 19,

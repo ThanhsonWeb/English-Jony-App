@@ -49,6 +49,10 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	// A task may play 2-3 dialogue lines in a row (task.clips); otherwise just its own line.
 	const [clipIndex, setClipIndex] = useState(0);
 	const playClipRef = useRef(null);
+	// When the next clip has another speaker, the old character fades out while the new one slides in.
+	const [leavingCharacter, setLeavingCharacter] = useState(null);
+	const [animateEnter, setAnimateEnter] = useState(false);
+	const leaveTimer = useRef(null);
 	const clips = task.clips;
 	const clip = clips?.[clipIndex] ?? { audioUrl: task.audioUrl, transcript: task.transcript,
 		translation: task.translation, character: task.character, line: dialogueLine };
@@ -80,6 +84,14 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	const eyesClosed = canBlink
 		? `${characterDirectory}eyes-closed.png`
 		: null;
+
+	// Load every speaker of a multi-line task up front so a change of character never waits for an image.
+	useEffect(() => {
+		for (const item of clips ?? []) {
+			if (item.character?.image) void preloadDialogueImage(item.character.image, CHARACTER_IMAGE_SIZES);
+		}
+		return () => window.clearTimeout(leaveTimer.current);
+	}, [clips]);
 
 	// Preload blink image
 	useEffect(() => {
@@ -118,6 +130,15 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 
 	// The new clip only has its audio source after React renders, so play it from the effect below.
 	function goToClip(index, delay) {
+		const nextImage = clips?.[index]?.character?.image;
+		if (characterImage && nextImage && nextImage !== characterImage) {
+			setLeavingCharacter({ image: characterImage, name: clip.character?.name });
+			setAnimateEnter(true);
+			window.clearTimeout(leaveTimer.current);
+			leaveTimer.current = window.setTimeout(() => setLeavingCharacter(null), 450);
+			// The new speaker only slides in once the old one has gone, and the voice waits for it.
+			delay = Math.max(delay, 850);
+		}
 		playClipRef.current = delay;
 		setClipIndex(index);
 		setSelectedLookup(null);
@@ -315,16 +336,30 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 									: "translate-y-8 opacity-0 max-sm:translate-y-0 max-sm:opacity-100"
 							}`}
 						>
-							{/* Original character */}
-							<Image
-								src={characterImage}
-								alt={clip.character.name}
-								fill
-								priority
-								quality={DIALOGUE_IMAGE_QUALITY}
-								className="object-contain object-bottom"
-								sizes={CHARACTER_IMAGE_SIZES}
-							/>
+							{leavingCharacter && (
+								<div className="sj-char-out pointer-events-none absolute inset-0" aria-hidden="true">
+									<Image
+										src={leavingCharacter.image}
+										alt=""
+										fill
+										quality={DIALOGUE_IMAGE_QUALITY}
+										className="object-contain object-bottom"
+										sizes={CHARACTER_IMAGE_SIZES}
+									/>
+								</div>
+							)}
+							{/* Original character; a new speaker remounts it so it slides in */}
+							<div key={characterImage} className={`absolute inset-0 ${animateEnter ? "sj-char-in" : ""}`} style={animateEnter ? { animationDelay: "0.4s" } : undefined}>
+								<Image
+									src={characterImage}
+									alt={clip.character.name}
+									fill
+									priority
+									quality={DIALOGUE_IMAGE_QUALITY}
+									className="object-contain object-bottom"
+									sizes={CHARACTER_IMAGE_SIZES}
+								/>
+							</div>
 
 							{/* Closed-eye overlay */}
 							{canBlink && isBlinking && (

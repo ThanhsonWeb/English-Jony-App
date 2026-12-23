@@ -11065,7 +11065,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"checking",
+			"checking in",
 			"ten",
 			"flight"
 		]
@@ -11078,8 +11078,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"boarding",
-			"seats"
+			"small enough",
+			"should",
+			"laptop"
 		]
 	},
 	{
@@ -11087,6 +11088,18 @@
 			"at-the-airport-a2-v4",
 			"checking-in",
 			"11"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"boarding passes",
+			"seats"
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"checking-in",
+			"12"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -11097,7 +11110,7 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"checking-in",
-			"12"
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -11110,24 +11123,13 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"checking-in",
-			"13"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"checking-in",
 			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"starts",
 			"fifteen",
-			"early"
+			"arrive early"
 		]
 	},
 	{
@@ -11201,11 +11203,9 @@
 			"checking-in",
 			"2"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"print",
-			"because",
-			"phone"
+			1
 		]
 	},
 	{
@@ -11214,9 +11214,11 @@
 			"checking-in",
 			"3"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"print",
+			"because",
+			"phone"
 		]
 	},
 	{
@@ -11238,6 +11240,17 @@
 			"checking-in",
 			"5"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"checking-in",
+			"6"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"packed",
@@ -11249,7 +11262,7 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"checking-in",
-			"6"
+			"7"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -11262,24 +11275,11 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"checking-in",
-			"7"
+			"8"
 		],
 		"type": "multipleChoice",
 		"answers": [
 			2
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"checking-in",
-			"8"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"enough",
-			"should",
-			"laptop"
 		]
 	},
 	{
@@ -11312,11 +11312,9 @@
 			"finding-the-gate",
 			"10"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"but",
-			"walk",
-			"minutes"
+			2
 		]
 	},
 	{
@@ -11325,9 +11323,11 @@
 			"finding-the-gate",
 			"11"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"farther than",
+			"walk",
+			"minutes"
 		]
 	},
 	{
@@ -11353,7 +11353,7 @@
 		"answers": [
 			"straight",
 			"past",
-			"turn"
+			"turn left"
 		]
 	},
 	{
@@ -11364,7 +11364,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -11399,7 +11399,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"enough",
+			"enough time",
 			"because",
 			"twenty"
 		]
@@ -11412,7 +11412,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
@@ -11444,7 +11444,7 @@
 		"answers": [
 			"says",
 			"but",
-			"boarding"
+			"boarding passes"
 		]
 	},
 	{
@@ -11488,6 +11488,28 @@
 			"finding-the-gate",
 			"6"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"finding-the-gate",
+			"7"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"finding-the-gate",
+			"8"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"pass",
@@ -11499,35 +11521,13 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-the-gate",
-			"7"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"finding-the-gate",
-			"8"
+			"9"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"airline",
 			"changed",
 			"ago"
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"finding-the-gate",
-			"9"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
 		]
 	},
 	{
@@ -11549,9 +11549,10 @@
 			"finding-your-seat",
 			"10"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"put",
+			"overhead bin"
 		]
 	},
 	{
@@ -11559,6 +11560,17 @@
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
 			"11"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"finding-your-seat",
+			"12"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -11571,18 +11583,18 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
-			"12"
+			"13"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -11595,7 +11607,7 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -11606,7 +11618,7 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -11619,23 +11631,12 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"finding-your-seat",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"finding-your-seat",
 			"17"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"fasten",
-			"because",
+			"seat belt",
 			"minutes"
 		]
 	},
@@ -11647,7 +11648,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -11689,8 +11690,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"near",
-			"back",
+			"near the back",
 			"left"
 		]
 	},
@@ -11715,7 +11715,7 @@
 		"answers": [
 			"row",
 			"have",
-			"window"
+			"window seat"
 		]
 	},
 	{
@@ -11748,11 +11748,9 @@
 			"finding-your-seat",
 			"8"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"tell",
-			"should",
-			"put"
+			2
 		]
 	},
 	{
@@ -11763,9 +11761,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"put",
-			"overhead",
-			"above"
+			"tell",
+			"should",
+			"put"
 		]
 	},
 	{
@@ -11787,17 +11785,6 @@
 			"going-through-security",
 			"10"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"going-through-security",
-			"11"
-		],
 		"type": "fillBlank",
 		"answers": [
 			"quick",
@@ -11809,7 +11796,31 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"going-through-security",
+			"11"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"going-through-security",
 			"12"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"finish",
+			"fast",
+			"hold up"
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"going-through-security",
+			"13"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -11820,24 +11831,13 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"going-through-security",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"finish",
-			"fast",
-			"hold"
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"going-through-security",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
+			"worry",
+			"line",
+			"one"
 		]
 	},
 	{
@@ -11846,11 +11846,9 @@
 			"going-through-security",
 			"15"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"worry",
-			"line",
-			"one"
+			0
 		]
 	},
 	{
@@ -11885,7 +11883,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -11914,17 +11912,6 @@
 			"going-through-security",
 			"2"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"at-the-airport-a2-v4",
-			"going-through-security",
-			"3"
-		],
 		"type": "fillBlank",
 		"answers": [
 			"tray",
@@ -11936,12 +11923,23 @@
 		"ids": [
 			"at-the-airport-a2-v4",
 			"going-through-security",
+			"3"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"at-the-airport-a2-v4",
+			"going-through-security",
 			"4"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"keep",
-			"but",
+			"take off",
 			"jacket"
 		]
 	},
@@ -11965,8 +11963,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"forgot",
-			"bottle",
-			"water"
+			"bottle of water"
 		]
 	},
 	{
@@ -11978,7 +11975,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"but",
-			"full",
+			"full bottle",
 			"security"
 		]
 	},
