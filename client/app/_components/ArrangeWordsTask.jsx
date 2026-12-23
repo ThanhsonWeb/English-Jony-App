@@ -260,7 +260,7 @@ function ArrangeWordsTask({
 					}`}
 				>
 					{hasMedia && (
-						<div><TaskAudioScene ref={audioSceneRef} key={task.audioUrl} task={task} />
+						<div><TaskAudioScene ref={audioSceneRef} key={task.audioUrl} task={task} autoPlay />
 							<DialogueShortcutHint belowPlayer /></div>
 					)}
 

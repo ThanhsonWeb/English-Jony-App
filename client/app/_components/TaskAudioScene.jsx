@@ -296,7 +296,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		const lookup = findLessonLookup({ lessonId, dialogueId, line, clickedWordIndex });
 		if (!lookup) { setSelectedLookup(null); return; }
 		const bounds = event.currentTarget.getBoundingClientRect();
-		const popupWidth = 256;
+		const popupWidth = 192;
 		setSelectedLookup({ ...lookup, phraseLookup: lookup.wordLookup ? lookup : null,
 			isMobile: window.innerWidth < 640,
 			position: {
@@ -523,7 +523,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 					</div>
 				</div>
 			</div>
-			<DialogueWordPopup lookup={showSubtitleText ? selectedLookup : null}
+			<DialogueWordPopup compact lookup={showSubtitleText ? selectedLookup : null}
 				popupRef={dictionaryPopupRef} onPronounce={pronounceLookup}
 				onSwitch={(switchTo) => setSelectedLookup((current) => ({ ...current, ...switchTo }))}
 				example={{ english: clip.transcript, vietnamese: clip.translation }}

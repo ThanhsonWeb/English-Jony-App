@@ -56,18 +56,3 @@ test("every generated Multiple Choice question has an English version", () => {
 		}
 	}
 });
-test("legacy office and camping Multiple Choice questions have English coverage", () => {
-	const office = readFileSync(join(root, "app/[locale]/(main)/dialogue/_data/courses/office-introduction.js"), "utf8");
-	const officeIds = ["meeting-tom", "meet-coworkers", "talk-about-work", "lunch-break"];
-	for (const [index, id] of officeIds.entries()) {
-		const start = office.indexOf(`id: "${id}"`);
-		const end = index + 1 < officeIds.length ? office.indexOf(`id: "${officeIds[index + 1]}"`) : office.length;
-		const count = [...office.slice(start, end).matchAll(/type:\s*"multipleChoice"/g)].length;
-		assert.equal(englishMcQuestions["office-introduction"][id].length, count, id);
-	}
-	for (const id of ["arriving-at-the-campsite", "setting-up-the-tent", "cooking-dinner", "talking-by-the-campfire"]) {
-		const source = readFileSync(join(root, `app/[locale]/(main)/dialogue/_data/dialogues/weekend-camping/${id}.js`), "utf8");
-		const count = [...source.matchAll(/(?:"type"|type):\s*"multipleChoice"/g)].length;
-		assert.equal(englishMcQuestions["weekend-camping"][id].length, count, id);
-	}
-});

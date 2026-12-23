@@ -11,26 +11,6 @@ const englishMetadata = {
 			"checking-out": ["Checking out", "Ben checks out, reviews his bill, and thanks the staff before leaving."],
 		},
 	},
-	"office-introduction": {
-		title: "First day at the office",
-		description: "Maria meets Tom on her first day at work. Learn to introduce yourself and talk with people at the office.",
-		dialogues: {
-			"meeting-tom": ["Maria meets Tom", "Maria gets to know Tom on her first day at the company."],
-			"meet-coworkers": ["Meeting new coworkers", "Maria introduces Tom to Anna, a teammate."],
-			"talk-about-work": ["Talking about work", "Anna and Tom talk about their jobs and tasks."],
-			"lunch-break": ["Lunch break", "Maria and Tom eat lunch and chat."],
-		},
-	},
-	"weekend-camping": {
-		title: "Weekend camping",
-		description: "Follow Leo and Mia on a weekend camping trip and learn English through everyday situations.",
-		dialogues: {
-			"arriving-at-the-campsite": ["Arriving at the campsite", "Leo and Mia arrive at the campsite and find a good place to pitch their tent."],
-		"setting-up-the-tent": ["Setting up the tent", "Leo and Mia put up their tent together at the campsite."],
-			"cooking-dinner": ["Cooking dinner", "Leo and Mia cook dinner beside the campfire."],
-			"talking-by-the-campfire": ["Talking by the campfire", "Leo and Mia relax by the campfire and talk about their day and plans for tomorrow."],
-		},
-	},
 	"asking-for-directions": {
 		title: "Asking for directions",
 		description: "Learn to ask for and give directions in everyday situations.",

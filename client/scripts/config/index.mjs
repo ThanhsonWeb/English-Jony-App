@@ -24,7 +24,6 @@ import everydayPlans from "./dialogues/everyday-plans.mjs";
 import groceryStore from "./dialogues/grocery-store.mjs";
 import restaurant from "./dialogues/restaurant.mjs";
 import walkInThePark from "./dialogues/walk-in-the-park.mjs";
-import weekendCamping from "./dialogues/weekend-camping.mjs";
 import tenMinutesADay from "./stories/ten-minutes-a-day.mjs";
 import tenA2V4 from "./stories/ten-minutes-a-day-a2-v4.mjs";
 import tenV6 from "./stories/ten-minutes-a-day-v6.mjs";
@@ -46,7 +45,6 @@ import narutoSeason1 from "./anime/naruto-season-1.mjs";
 import conanSeason1 from "./anime/conan-season-1.mjs";
 
 export const dialogueCourseConfigs = [
-	weekendCamping,
 	askingForDirections,
 	coffeeShop,
 	coffeeShopA2,

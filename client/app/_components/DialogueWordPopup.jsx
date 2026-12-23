@@ -14,7 +14,7 @@ const normalizeWord = (value = "") => value.trim().toLocaleLowerCase("en");
 
 // example: { english, vietnamese } is the dialogue line being heard, saved as the word's example sentence.
 // source: { lessonId, dialogueId } tells the notebook which dialogue the word came from.
-export default function DialogueWordPopup({ lookup, popupRef, onPronounce, onSwitch, example, source }) {
+export default function DialogueWordPopup({ lookup, popupRef, onPronounce, onSwitch, example, source, compact = false }) {
 	const t = useTranslations("DialogueFeature");
 	const { user, loading: authLoading, captureSession, isCurrentSession } = useAuth();
 	const userId = user?._id || user?.id;
@@ -71,12 +71,12 @@ export default function DialogueWordPopup({ lookup, popupRef, onPronounce, onSwi
 			aria-label={t("meaningOf", { word: lookup.result.text })}
 			className={lookup.isMobile
 				? "dialogue-word-popup fixed inset-x-3 bottom-3 z-[100] rounded-2xl border border-stone-200 bg-[#FFFDF9] px-3.5 py-3 text-left text-sm text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl"
-				: `dialogue-word-popup fixed z-[100] w-64 max-sm:w-52 rounded-xl border border-stone-200 bg-[#FFFDF9] px-3.5 py-3 max-sm:px-2.5 max-sm:py-2 text-left text-sm max-sm:text-[13px] text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl ${lookup.position.opensAbove ? "-translate-y-full" : ""}`}
+				: `dialogue-word-popup fixed z-[100] ${compact ? "w-48 max-sm:w-48 rounded-lg px-2.5 py-2 text-[13px]" : "w-64 max-sm:w-52 rounded-xl px-3.5 py-3 max-sm:px-2.5 max-sm:py-2 text-sm max-sm:text-[13px]"} border border-stone-200 bg-[#FFFDF9] text-left text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl ${lookup.position.opensAbove ? "-translate-y-full" : ""}`}
 			style={lookup.isMobile ? undefined : { left: lookup.position.left, top: lookup.position.top }}
 		>
 			<div className="flex flex-wrap items-center gap-x-2 gap-y-1">
 				<div className="flex items-center gap-1.5">
-					<strong className="text-base max-sm:text-[15px] text-white">{lookup.result.text}</strong>
+					<strong className={`text-white ${compact ? "text-[15px]" : "text-base max-sm:text-[15px]"}`}>{lookup.result.text}</strong>
 					<button type="button" onClick={onPronounce}
 						aria-label={t("pronounceWord", { word: lookup.result.text })}
 						className="inline-flex h-7 w-7 max-sm:h-6 max-sm:w-6 cursor-pointer items-center justify-center rounded-full text-cyan-300 transition hover:bg-cyan-400/15 hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70">
@@ -87,8 +87,8 @@ export default function DialogueWordPopup({ lookup, popupRef, onPronounce, onSwi
 				{lookup.result.pron?.length > 0 && <span className="text-slate-400 sm:hidden">{lookup.result.pron.join(", ")}</span>}
 			</div>
 			{lookup.result.pron?.length > 0 && <p className="mt-1 text-slate-300 max-sm:hidden">{lookup.result.pron.join(", ")}</p>}
-			<p className="mt-2 max-sm:mt-1 leading-relaxed text-slate-200">{lookup.result.displayMeaning}</p>
-			<div className="mt-2.5 flex items-center justify-between gap-3">
+			<p className={`${compact ? "mt-1" : "mt-2 max-sm:mt-1"} leading-relaxed text-slate-200`}>{lookup.result.displayMeaning}</p>
+			<div className={`${compact ? "mt-1.5" : "mt-2.5"} flex items-center justify-between gap-3`}>
 				<div className="min-w-0">
 					{switchTo && <button type="button" data-dictionary-switch="true"
 						aria-label={t("meaningOf", { word: switchTo.result.text })}

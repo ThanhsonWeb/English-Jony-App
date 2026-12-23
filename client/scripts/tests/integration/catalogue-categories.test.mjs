@@ -37,7 +37,6 @@ test("existing Dialogue memberships are preserved", () => {
 	const memberships = {
 		"coffee-shop": ["food"], "grocery-store": ["food"], "restaurant": ["food"],
 		"asking-for-directions": ["travel"], "at-a-hotel": ["travel"],
-		"office-introduction": ["office"], "weekend-camping": ["travel"],
 	};
 	for (const [id, expected] of Object.entries(memberships)) {
 		for (const category of ["office", "travel", "food", "anime", "story"]) assert.equal(matchesCourseCategory({ id }, category), expected.includes(category), `${id}/${category}`);

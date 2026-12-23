@@ -1,7 +1,6 @@
 // Legacy Dialogue courses keep their existing categories until they declare metadata.
 const legacyDialogueCategories = {
-	office: ["office-introduction"],
-	travel: ["at-a-hotel", "asking-for-directions", "weekend-camping", "asking-for-directions-v6", "asking-for-directions-a2-v4"],
+	travel: ["at-a-hotel", "asking-for-directions", "asking-for-directions-v6", "asking-for-directions-a2-v4"],
 	food: ["coffee-shop", "grocery-store", "restaurant", "coffee-shop-v6", "coffee-shop-a2-v4", "grocery-store-v6", "grocery-store-a2-v4", "restaurant-v6", "restaurant-a2-v4"],
 };
 

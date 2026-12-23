@@ -51,9 +51,6 @@ const courseImages = {
 	"coffee-shop-v6": "/dialogue/coffee-shop/thumbnails/coffee-shop.webp",
 	"grocery-store-v6": "/dialogue/grocery-store/thumbnails/grocery-store.webp",
 	"greetings-and-introductions": "/dialogue/greetings-and-introductions/thumbnails/greetings-and-introductions.webp",
-	"office-introduction":
-		"/dialogue/office-introduction/thumbnails/office-introduction.webp",
-	"weekend-camping": "/dialogue/weekend-camping/thumbnails/weekend-camping.webp",
 
 	"asking-for-directions":
 		"/dialogue/asking-for-directions/thumbnails/asking-for-direction.webp",

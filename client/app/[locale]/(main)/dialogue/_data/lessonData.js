@@ -2,9 +2,7 @@ import askingForDirectionsCourse from "./courses/asking-for-directions";
 import atAHotelCourse from "./courses/at-a-hotel";
 import coffeeShopCourse from "./courses/coffee-shop";
 import groceryStoreCourse from "./courses/grocery-store";
-import officeIntroductionCourse from "./courses/office-introduction";
 import restaurantCourse from "./courses/restaurant";
-import weekendCampingCourse from "./courses/weekend-camping";
 import { withDialogueLocalization } from "@/app/_lib/dialogue/localization";
 import walkInTheParkCourse from "./courses/walk-in-the-park";
 // Story courses share this registry; their course modules import data from _data/stories.
@@ -49,8 +47,6 @@ import arrivingInChicagoA2V4Course from "./courses/arriving-in-chicago-a2-v4";
 
 export const lessonData = {
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
-   // [officeIntroductionCourse.id]: withDialogueLocalization(officeIntroductionCourse),
-   // [weekendCampingCourse.id]: withDialogueLocalization(weekendCampingCourse),
    [directionsV6Course.id]: withDialogueLocalization(directionsV6Course),
    [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
    [groceryStoreV6Course.id]: withDialogueLocalization(groceryStoreV6Course),
