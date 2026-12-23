@@ -7,7 +7,7 @@
 		"situation": "Mì của Ben bị nguội nên Alex mang đi hâm lại và tặng món tráng miệng. Hai bạn khen quán phục vụ tốt.",
 		"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
 		"thumbnail": "/dialogue/restaurant/thumbnails/during-the-meal.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Alex hỏi về điều gì?",
-			"options": [
-				"Giá món ăn",
-				"Món ăn thế nào",
-				"Giờ đóng cửa",
-				"Đường về nhà"
-			],
-			"answer": "Món ăn thế nào",
-			"optionFeedback": [
-				"Alex không nói về giá.",
-				"Đúng. `How is your meal?`",
-				"Không ai nhắc giờ đóng cửa.",
-				"Alex không hỏi vậy."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Alex hỏi về điều gì?",
-					"en": "What does Alex ask about?"
-				},
-				"options": [
-					{
-						"vi": "Giá món ăn",
-						"en": "The price"
-					},
-					{
-						"vi": "Món ăn thế nào",
-						"en": "How the meal is"
-					},
-					{
-						"vi": "Giờ đóng cửa",
-						"en": "Closing time"
-					},
-					{
-						"vi": "Đường về nhà",
-						"en": "The way home"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Alex không nói về giá.",
-						"en": "Alex does not mention price."
-					},
-					{
-						"vi": "Đúng. `How is your meal?`",
-						"en": "Correct. Alex asks about the meal."
-					},
-					{
-						"vi": "Không ai nhắc giờ đóng cửa.",
-						"en": "Nobody mentions it."
-					},
-					{
-						"vi": "Alex không hỏi vậy.",
-						"en": "Alex does not ask that."
-					}
-				]
-			},
-			"speaker": "Alex",
-			"transcript": "How is your meal? Do you need anything else right now?",
-			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/alex-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/ben-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để gọi thêm mì",
-				"Để khen mì nóng",
-				"Để báo mì bị nguội",
-				"Để đòi hóa đơn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để báo mì bị nguội",
+			"question": "Ben thấy món mì thế nào?",
+			"options": [
+				"Quá mặn",
+				"Rất đắt",
+				"Ngon nhưng hơi nguội",
+				"Rất cay"
+			],
+			"answer": "Ngon nhưng hơi nguội",
 			"optionFeedback": [
-				"Ben không gọi thêm.",
-				"Ben nói nguội.",
-				"Đúng. `my pasta is a bit cold`.",
-				"Hai bạn đang ăn."
+				"Ben không nói mặn.",
+				"Ben không nói về giá.",
+				"Đúng. Ben nói `It's delicious, but I think my pasta is a bit cold`.",
+				"Ben không nói cay."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Ben thấy món mì thế nào?",
+					"en": "How does Ben find the pasta?"
 				},
 				"options": [
 					{
-						"vi": "Để gọi thêm mì",
-						"en": "To order more pasta"
+						"vi": "Quá mặn",
+						"en": "Too salty"
 					},
 					{
-						"vi": "Để khen mì nóng",
-						"en": "To say it is very hot"
+						"vi": "Rất đắt",
+						"en": "Very expensive"
 					},
 					{
-						"vi": "Để báo mì bị nguội",
-						"en": "To say the pasta is cold"
+						"vi": "Ngon nhưng hơi nguội",
+						"en": "Delicious but a bit cold"
 					},
 					{
-						"vi": "Để đòi hóa đơn",
-						"en": "To ask for the bill"
+						"vi": "Rất cay",
+						"en": "Very spicy"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben không gọi thêm.",
-						"en": "Ben does not order more."
+						"vi": "Ben không nói mặn.",
+						"en": "Ben does not say salty."
 					},
 					{
-						"vi": "Ben nói nguội.",
-						"en": "Ben says it is cold."
+						"vi": "Ben không nói về giá.",
+						"en": "Ben does not mention price."
 					},
 					{
-						"vi": "Đúng. `my pasta is a bit cold`.",
-						"en": "Correct. The pasta is cold."
+						"vi": "Đúng. Ben nói `It's delicious, but I think my pasta is a bit cold`.",
+						"en": "Correct. Ben says `It's delicious, but I think my pasta is a bit cold`."
 					},
 					{
-						"vi": "Hai bạn đang ăn.",
-						"en": "They are still eating."
+						"vi": "Ben không nói cay.",
+						"en": "Ben does not say spicy."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/ben-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -493,32 +422,106 @@
 				"blankFeedback": {
 					"vi": [
 						"“sorry” = xin lỗi.",
-						"`take it back` = mang trở lại.",
-						"`heat up` = hâm nóng."
+						"`take it back` = mang món về lại. Alex sẽ mang mì về bếp."
 					],
 					"en": [
 						"“sorry” apologises.",
-						"`take it back` means return it.",
-						"`heat up` makes it hot."
+						"`take it back` means bring it to the kitchen again. Alex will return the pasta."
 					]
 				}
 			},
 			"parts": [
 				"I'm ",
 				" about that. I'll ",
-				" it back and ",
-				" it up."
+				" and heat it up."
 			],
 			"answers": [
 				"sorry",
-				"take",
-				"heat"
+				"take it back"
 			],
 			"blankFeedback": [
 				"“sorry” = xin lỗi.",
-				"`take it back` = mang trở lại.",
-				"`heat up` = hâm nóng."
+				"`take it back` = mang món về lại. Alex sẽ mang mì về bếp."
 			],
+			"speaker": "Alex",
+			"transcript": "I'm sorry about that. I'll take it back and heat it up.",
+			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/alex-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Alex sẽ làm gì với món mì?",
+			"options": [
+				"Mang đi hâm nóng lại",
+				"Đổi sang món khác",
+				"Bỏ vào thùng rác",
+				"Tính thêm tiền"
+			],
+			"answer": "Mang đi hâm nóng lại",
+			"optionFeedback": [
+				"Đúng. Alex nói `I'll take it back and heat it up`.",
+				"Alex không nói đổi món.",
+				"Alex không bỏ món ăn.",
+				"Alex không tính thêm tiền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex sẽ làm gì với món mì?",
+					"en": "What will Alex do with the pasta?"
+				},
+				"options": [
+					{
+						"vi": "Mang đi hâm nóng lại",
+						"en": "Take it back and heat it up"
+					},
+					{
+						"vi": "Đổi sang món khác",
+						"en": "Change it for another dish"
+					},
+					{
+						"vi": "Bỏ vào thùng rác",
+						"en": "Throw it away"
+					},
+					{
+						"vi": "Tính thêm tiền",
+						"en": "Charge extra money"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Alex nói `I'll take it back and heat it up`.",
+						"en": "Correct. Alex says `I'll take it back and heat it up`."
+					},
+					{
+						"vi": "Alex không nói đổi món.",
+						"en": "Alex does not say to change it."
+					},
+					{
+						"vi": "Alex không bỏ món ăn.",
+						"en": "Alex does not throw it away."
+					},
+					{
+						"vi": "Alex không tính thêm tiền.",
+						"en": "Alex does not charge more."
+					}
+				]
+			},
 			"speaker": "Alex",
 			"transcript": "I'm sorry about that. I'll take it back and heat it up.",
 			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
@@ -574,23 +577,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Trong lúc chờ, Ben có thể ăn gì?",
+			"question": "Ben hỏi `Did you enjoy it as much as you expected?` để làm gì?",
 			"options": [
-				"Salad của Emma",
-				"Bánh mì",
-				"Súp",
-				"Món tráng miệng"
+				"Để gọi thêm món",
+				"Để xin lỗi Emma",
+				"Để nhờ Emma trả tiền",
+				"Để biết món salad của Emma có ngon không"
 			],
-			"answer": "Salad của Emma",
+			"answer": "Để biết món salad của Emma có ngon không",
 			"optionFeedback": [
-				"Đúng. `eat some of my salad`.",
-				"Emma không nói bánh mì.",
-				"Không có súp.",
-				"Tráng miệng đến sau."
+				"Ben không gọi món ở câu này.",
+				"Ben không xin lỗi.",
+				"Ben không nhắc đến tiền.",
+				"Đúng. Ben quan tâm xem Emma có hài lòng không."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +605,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Trong lúc chờ, Ben có thể ăn gì?",
-					"en": "What can Ben eat while waiting?"
+					"vi": "Ben hỏi `Did you enjoy it as much as you expected?` để làm gì?",
+					"en": "Why does Ben ask `Did you enjoy it as much as you expected?`"
 				},
 				"options": [
 					{
-						"vi": "Salad của Emma",
-						"en": "Emma's salad"
+						"vi": "Để gọi thêm món",
+						"en": "To order more food"
 					},
 					{
-						"vi": "Bánh mì",
-						"en": "Bread"
+						"vi": "Để xin lỗi Emma",
+						"en": "To say sorry to Emma"
 					},
 					{
-						"vi": "Súp",
-						"en": "Soup"
+						"vi": "Để nhờ Emma trả tiền",
+						"en": "To ask Emma to pay"
 					},
 					{
-						"vi": "Món tráng miệng",
-						"en": "Dessert"
+						"vi": "Để biết món salad của Emma có ngon không",
+						"en": "To find out if Emma liked her salad"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `eat some of my salad`.",
-						"en": "Correct. Emma's salad."
+						"vi": "Ben không gọi món ở câu này.",
+						"en": "Ben does not order here."
 					},
 					{
-						"vi": "Emma không nói bánh mì.",
-						"en": "Emma does not mention bread."
+						"vi": "Ben không xin lỗi.",
+						"en": "Ben does not apologize."
 					},
 					{
-						"vi": "Không có súp.",
-						"en": "There is no soup."
+						"vi": "Ben không nhắc đến tiền.",
+						"en": "Ben does not mention money."
 					},
 					{
-						"vi": "Tráng miệng đến sau.",
-						"en": "Dessert comes later."
+						"vi": "Đúng. Ben quan tâm xem Emma có hài lòng không.",
+						"en": "Correct. Ben cares if Emma was pleased."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "Thank you. You can eat some of my salad while you wait.",
+			"speaker": "Ben",
+			"transcript": "That's nice. Did you enjoy it as much as you expected?",
 			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/emma-01.mp3"
+			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/ben-02.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `It's much ___ than before.`",
-			"options": [
-				"`more hot`",
-				"`hoter`",
-				"`hottest`",
-				"`hotter`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`hotter`",
+			"question": "Chọn từ đúng: `Today is ___ than yesterday.`",
+			"options": [
+				"`warm`",
+				"`warmer`",
+				"`warmest`",
+				"`more warm`"
+			],
+			"answer": "`warmer`",
 			"optionFeedback": [
-				"Từ ngắn như hot không dùng `more`.",
-				"Phải gấp đôi chữ t.",
-				"`hottest` là “nóng nhất”.",
-				"Đúng. `hot` gấp đôi chữ t rồi thêm `-er`."
+				"`warm` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `warmer than`.",
+				"`warmest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như warm không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `It's much ___ than before.`",
-					"en": "Choose the correct word: `It's much ___ than before.`"
+					"vi": "Chọn từ đúng: `Today is ___ than yesterday.`",
+					"en": "Choose the correct word: `Today is ___ than yesterday.`"
 				},
 				"options": [
 					{
-						"vi": "`more hot`",
-						"en": "`more hot`"
+						"vi": "`warm`",
+						"en": "`warm`"
 					},
 					{
-						"vi": "`hoter`",
-						"en": "`hoter`"
+						"vi": "`warmer`",
+						"en": "`warmer`"
 					},
 					{
-						"vi": "`hottest`",
-						"en": "`hottest`"
+						"vi": "`warmest`",
+						"en": "`warmest`"
 					},
 					{
-						"vi": "`hotter`",
-						"en": "`hotter`"
+						"vi": "`more warm`",
+						"en": "`more warm`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như hot không dùng `more`.",
-						"en": "A short word like hot does not use `more`."
+						"vi": "`warm` là dạng gốc, chưa so sánh.",
+						"en": "`warm` is the base form, not a comparison."
 					},
 					{
-						"vi": "Phải gấp đôi chữ t.",
-						"en": "Double the t."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `warmer than`.",
+						"en": "Correct. Short words add -er to compare: `warmer than`."
 					},
 					{
-						"vi": "`hottest` là “nóng nhất”.",
-						"en": "`hottest` is for more than two."
+						"vi": "`warmest` là so sánh nhất, không đi với `than`.",
+						"en": "`warmest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `hot` gấp đôi chữ t rồi thêm `-er`.",
-						"en": "Correct. `hot` doubles the t and adds `-er`."
+						"vi": "Từ ngắn như warm không dùng `more`.",
+						"en": "Short words like warm do not use `more`."
 					}
 				]
 			},
@@ -835,30 +842,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“Could” dùng để nhờ lịch sự.",
-						"“more” = thêm.",
+						"`some more` = thêm một ít. Ben xin thêm khăn giấy.",
 						"“when” = khi."
 					],
 					"en": [
 						"“Could” asks politely.",
-						"“more” means extra.",
+						"`some more` means an extra amount. Ben asks for extra napkins.",
 						"“when” tells the time."
 					]
 				}
 			},
 			"parts": [
 				"Perfect. ",
-				" we also have some ",
+				" we also have ",
 				" napkins ",
 				" you're free?"
 			],
 			"answers": [
 				"Could",
-				"more",
+				"some more",
 				"when"
 			],
 			"blankFeedback": [
 				"“Could” dùng để nhờ lịch sự.",
-				"“more” = thêm.",
+				"`some more` = thêm một ít. Ben xin thêm khăn giấy.",
 				"“when” = khi."
 			],
 			"speaker": "Ben",
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Ben xin thêm thứ gì?",
+			"options": [
+				"Thêm nước",
+				"Thêm bánh mì",
+				"Thêm sốt",
+				"Thêm khăn giấy"
+			],
+			"answer": "Thêm khăn giấy",
+			"optionFeedback": [
+				"Ben không xin nước.",
+				"Ben không xin bánh mì.",
+				"Ben không xin sốt.",
+				"Đúng. Ben nói `some more napkins`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben xin thêm thứ gì?",
+					"en": "What does Ben ask for?"
+				},
+				"options": [
+					{
+						"vi": "Thêm nước",
+						"en": "More water"
+					},
+					{
+						"vi": "Thêm bánh mì",
+						"en": "More bread"
+					},
+					{
+						"vi": "Thêm sốt",
+						"en": "More sauce"
+					},
+					{
+						"vi": "Thêm khăn giấy",
+						"en": "More napkins"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không xin nước.",
+						"en": "Ben does not ask for water."
+					},
+					{
+						"vi": "Ben không xin bánh mì.",
+						"en": "Ben does not ask for bread."
+					},
+					{
+						"vi": "Ben không xin sốt.",
+						"en": "Ben does not ask for sauce."
+					},
+					{
+						"vi": "Đúng. Ben nói `some more napkins`.",
+						"en": "Correct. Ben says `some more napkins`."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Perfect. Could we also have some more napkins when you're free?",
+			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/ben-03.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -883,12 +969,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“bring” = mang đến.",
-						"“free” = miễn phí.",
+						"`free dessert` = món tráng miệng miễn phí. Alex tặng để xin lỗi.",
 						"“trouble” = sự phiền."
 					],
 					"en": [
 						"“bring” means carry here.",
-						"“free” means no money.",
+						"`free dessert` is a sweet dish with no charge. Alex gives it to say sorry.",
 						"“trouble” is a problem caused."
 					]
 				}
@@ -896,17 +982,17 @@
 			"parts": [
 				"Of course. I'll ",
 				" them with a ",
-				" dessert for your ",
+				" for your ",
 				"."
 			],
 			"answers": [
 				"bring",
-				"free",
+				"free dessert",
 				"trouble"
 			],
 			"blankFeedback": [
 				"“bring” = mang đến.",
-				"“free” = miễn phí.",
+				"`free dessert` = món tráng miệng miễn phí. Alex tặng để xin lỗi.",
 				"“trouble” = sự phiền."
 			],
 			"speaker": "Alex",
@@ -915,7 +1001,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/alex-04.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,30 +1016,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“do” = làm.",
+						"`have to` = phải. `don't have to` = không cần phải.",
 						"“but” = nhưng.",
 						"“kind” = tốt bụng."
 					],
 					"en": [
-						"“do” means make an action.",
+						"`have to` means must. `don't have to` means it is not needed.",
 						"“but” adds a different idea.",
 						"“kind” means nice to others."
 					]
 				}
 			},
 			"parts": [
-				"You don't have to ",
-				" that, ",
+				"You don't ",
+				" do that, ",
 				" it's very ",
 				" of you."
 			],
 			"answers": [
-				"do",
+				"have to",
 				"but",
 				"kind"
 			],
 			"blankFeedback": [
-				"“do” = làm.",
+				"`have to` = phải. `don't have to` = không cần phải.",
 				"“but” = nhưng.",
 				"“kind” = tốt bụng."
 			],
@@ -963,24 +1049,28 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/emma-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You don't ___ to do that.`",
-			"options": [
-				"`has`",
-				"`have`",
-				"`having`",
-				"`had`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`have`",
+			"question": "Emma nói `You don't have to do that, but it's very kind of you` để làm gì?",
+			"options": [
+				"Để từ chối ăn tráng miệng",
+				"Để lịch sự nói không cần nhưng cảm ơn",
+				"Để hỏi giá món tráng miệng",
+				"Để phàn nàn về dịch vụ"
+			],
+			"answer": "Để lịch sự nói không cần nhưng cảm ơn",
 			"optionFeedback": [
-				"Sau `don't` dùng `have`.",
-				"Đúng. `don't have to` = không cần phải.",
-				"Sau `don't` dùng động từ gốc.",
-				"`don't had` là sai."
+				"Emma không từ chối, cô cảm ơn.",
+				"Đúng. Emma vừa khách sáo vừa cảm ơn.",
+				"Món tráng miệng miễn phí.",
+				"Emma không phàn nàn."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1082,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You don't ___ to do that.`",
-					"en": "Choose the correct word: `You don't ___ to do that.`"
+					"vi": "Emma nói `You don't have to do that, but it's very kind of you` để làm gì?",
+					"en": "Why does Emma say `You don't have to do that, but it's very kind of you`?"
 				},
 				"options": [
 					{
-						"vi": "`has`",
-						"en": "`has`"
+						"vi": "Để từ chối ăn tráng miệng",
+						"en": "To refuse the dessert"
 					},
 					{
-						"vi": "`have`",
-						"en": "`have`"
+						"vi": "Để lịch sự nói không cần nhưng cảm ơn",
+						"en": "To say politely it is not needed, but thank you"
 					},
 					{
-						"vi": "`having`",
-						"en": "`having`"
+						"vi": "Để hỏi giá món tráng miệng",
+						"en": "To ask the price of dessert"
 					},
 					{
-						"vi": "`had`",
-						"en": "`had`"
+						"vi": "Để phàn nàn về dịch vụ",
+						"en": "To complain about service"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `don't` dùng `have`.",
-						"en": "Use `have` after `don't`."
+						"vi": "Emma không từ chối, cô cảm ơn.",
+						"en": "Emma does not refuse, she thanks Alex."
 					},
 					{
-						"vi": "Đúng. `don't have to` = không cần phải.",
-						"en": "Correct. `don't have to` means it is not needed."
+						"vi": "Đúng. Emma vừa khách sáo vừa cảm ơn.",
+						"en": "Correct. Emma is polite and grateful."
 					},
 					{
-						"vi": "Sau `don't` dùng động từ gốc.",
-						"en": "Use the base verb after `don't`."
+						"vi": "Món tráng miệng miễn phí.",
+						"en": "The dessert is free."
 					},
 					{
-						"vi": "`don't had` là sai.",
-						"en": "`don't had` is wrong."
+						"vi": "Emma không phàn nàn.",
+						"en": "Emma is not complaining."
 					}
 				]
 			},
@@ -1038,7 +1128,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/emma-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1176,24 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/alex-05.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You don't have to do that, but it's very kind of you.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"My pasta is a bit cold.",
-				"Do you need anything else?",
-				"It's our pleasure, because you waited so politely for your food.",
-				"The vegetables were fresh."
-			],
-			"answer": "It's our pleasure, because you waited so politely for your food.",
-			"optionFeedback": [
-				"Đây là lời lúc trước.",
-				"Không đáp lời cảm ơn.",
-				"Đúng. Alex đáp lại lời cảm ơn.",
-				"Câu này nói về rau."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You don't have to do that, but it's very kind of you.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You don't have to do that, but it's very kind of you.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "My pasta is a bit cold.",
-						"en": "My pasta is a bit cold."
-					},
-					{
-						"vi": "Do you need anything else?",
-						"en": "Do you need anything else?"
-					},
-					{
-						"vi": "It's our pleasure, because you waited so politely for your food.",
-						"en": "It's our pleasure, because you waited so politely for your food."
-					},
-					{
-						"vi": "The vegetables were fresh.",
-						"en": "The vegetables were fresh."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là lời lúc trước.",
-						"en": "This was said earlier."
-					},
-					{
-						"vi": "Không đáp lời cảm ơn.",
-						"en": "This does not answer the thanks."
-					},
-					{
-						"vi": "Đúng. Alex đáp lại lời cảm ơn.",
-						"en": "Correct. Alex answers the thanks."
-					},
-					{
-						"vi": "Câu này nói về rau.",
-						"en": "This is about vegetables."
-					}
-				]
-			},
-			"speaker": "Alex",
-			"transcript": "It's our pleasure, because you waited so politely for your food.",
-			"scene": "/dialogue/restaurant/during-the-meal/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/during-the-meal/audio/alex-05.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
+			"question": "Ben nói `We'll come again if we're near here.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để phàn nàn",
-				"Để hỏi địa chỉ",
-				"Để đặt bàn tối nay",
-				"Để khen quán và hứa ghé lại"
+				"Thank you. We hope to see you.",
+				"The pasta is cold.",
+				"Please bring more napkins.",
+				"I'll take it back now."
 			],
-			"answer": "Để khen quán và hứa ghé lại",
+			"answer": "Thank you. We hope to see you.",
 			"optionFeedback": [
-				"Ben đang khen.",
-				"Ben không hỏi địa chỉ.",
-				"Hai bạn đang ngồi ăn rồi.",
-				"Đúng. `The service is excellent`."
+				"Đúng. Alex cảm ơn và mong gặp lại.",
+				"Câu này nói về món mì nguội.",
+				"Câu này là lời xin khăn giấy.",
+				"Câu này nói về việc mang món đi."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1205,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Ben nói `We'll come again if we're near here.` Câu đáp nào hợp nhất?",
+					"en": "Ben says `We'll come again if we're near here.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để phàn nàn",
-						"en": "To complain"
+						"vi": "Thank you. We hope to see you.",
+						"en": "Thank you. We hope to see you."
 					},
 					{
-						"vi": "Để hỏi địa chỉ",
-						"en": "To ask the address"
+						"vi": "The pasta is cold.",
+						"en": "The pasta is cold."
 					},
 					{
-						"vi": "Để đặt bàn tối nay",
-						"en": "To book a table tonight"
+						"vi": "Please bring more napkins.",
+						"en": "Please bring more napkins."
 					},
 					{
-						"vi": "Để khen quán và hứa ghé lại",
-						"en": "To praise the service and plan to return"
+						"vi": "I'll take it back now.",
+						"en": "I'll take it back now."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben đang khen.",
-						"en": "Ben is praising."
+						"vi": "Đúng. Alex cảm ơn và mong gặp lại.",
+						"en": "Correct. Alex thanks them and hopes to see them again."
 					},
 					{
-						"vi": "Ben không hỏi địa chỉ.",
-						"en": "Ben does not ask."
+						"vi": "Câu này nói về món mì nguội.",
+						"en": "This is about the cold pasta."
 					},
 					{
-						"vi": "Hai bạn đang ngồi ăn rồi.",
-						"en": "They are already here."
+						"vi": "Câu này là lời xin khăn giấy.",
+						"en": "This is a request for napkins."
 					},
 					{
-						"vi": "Đúng. `The service is excellent`.",
-						"en": "Correct. Ben praises the service."
+						"vi": "Câu này nói về việc mang món đi.",
+						"en": "This is about taking the dish back."
 					}
 				]
 			},
@@ -1287,21 +1302,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Alex nói `I'm glad to hear that. I'll tell the kitchen you liked everything.` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma hy vọng nhà bếp sẽ có gì?",
 			"options": [
-				"Please do. We hope they have a quiet night after this.",
-				"It's delicious, but it's cold.",
-				"Could we have more napkins?",
-				"You don't have to do that."
+				"Nhiều khách hơn",
+				"Thêm tiền thưởng",
+				"Một buổi tối yên tĩnh",
+				"Một thực đơn mới"
 			],
-			"answer": "Please do. We hope they have a quiet night after this.",
+			"answer": "Một buổi tối yên tĩnh",
 			"optionFeedback": [
-				"Đúng. Emma đồng ý và chúc bếp.",
-				"Mì đã được hâm nóng rồi.",
-				"Câu này đã hỏi rồi.",
-				"Câu này nói về món tặng."
+				"Emma không nói về khách.",
+				"Emma không nói về tiền thưởng.",
+				"Đúng. Emma nói `a quiet night after this`.",
+				"Emma không nhắc thực đơn mới."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1328,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Alex nói `I'm glad to hear that. I'll tell the kitchen you liked everything.` Câu đáp nào tự nhiên nhất?",
-					"en": "Alex says `I'm glad to hear that. I'll tell the kitchen you liked everything.` Which reply sounds most natural?"
+					"vi": "Emma hy vọng nhà bếp sẽ có gì?",
+					"en": "What does Emma hope the kitchen will have?"
 				},
 				"options": [
 					{
-						"vi": "Please do. We hope they have a quiet night after this.",
-						"en": "Please do. We hope they have a quiet night after this."
+						"vi": "Nhiều khách hơn",
+						"en": "More customers"
 					},
 					{
-						"vi": "It's delicious, but it's cold.",
-						"en": "It's delicious, but it's cold."
+						"vi": "Thêm tiền thưởng",
+						"en": "More tips"
 					},
 					{
-						"vi": "Could we have more napkins?",
-						"en": "Could we have more napkins?"
+						"vi": "Một buổi tối yên tĩnh",
+						"en": "A quiet night"
 					},
 					{
-						"vi": "You don't have to do that.",
-						"en": "You don't have to do that."
+						"vi": "Một thực đơn mới",
+						"en": "A new menu"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma đồng ý và chúc bếp.",
-						"en": "Correct. Emma agrees and wishes them well."
+						"vi": "Emma không nói về khách.",
+						"en": "Emma does not mention customers."
 					},
 					{
-						"vi": "Mì đã được hâm nóng rồi.",
-						"en": "The pasta is hot now."
+						"vi": "Emma không nói về tiền thưởng.",
+						"en": "Emma does not mention tips."
 					},
 					{
-						"vi": "Câu này đã hỏi rồi.",
-						"en": "They asked this already."
+						"vi": "Đúng. Emma nói `a quiet night after this`.",
+						"en": "Correct. Emma says `a quiet night after this`."
 					},
 					{
-						"vi": "Câu này nói về món tặng.",
-						"en": "This is about the free dessert."
+						"vi": "Emma không nhắc thực đơn mới.",
+						"en": "Emma does not mention a new menu."
 					}
 				]
 			},

@@ -7,7 +7,7 @@
 		"situation": "Emma hỏi nước sốt có hạt không trước khi gọi. Ben gọi mì Ý ít phô mai và hai ly nước chanh.",
 		"scene": "/dialogue/restaurant/ordering-food/bg.webp",
 		"thumbnail": "/dialogue/restaurant/thumbnails/ordering-food.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -248,30 +248,30 @@
 					"vi": [
 						"“ready” = sẵn sàng.",
 						"“or” = hay, hoặc.",
-						"“time” = thời gian."
+						"`more time` = thêm thời gian. Alex hỏi họ cần thêm thời gian chọn món không."
 					],
 					"en": [
 						"“ready” means prepared.",
 						"“or” gives a choice.",
-						"“time” is needed to choose."
+						"`more time` means extra time. Alex asks if they need longer to choose."
 					]
 				}
 			},
 			"parts": [
 				"Are you ",
-				" to order, ",
-				" do you need more ",
+				" to ",
+				"der, or do you need ",
 				"?"
 			],
 			"answers": [
 				"ready",
 				"or",
-				"time"
+				"more time"
 			],
 			"blankFeedback": [
 				"“ready” = sẵn sàng.",
 				"“or” = hay, hoặc.",
-				"“time” = thời gian."
+				"`more time` = thêm thời gian. Alex hỏi họ cần thêm thời gian chọn món không."
 			],
 			"speaker": "Alex",
 			"transcript": "Are you ready to order, or do you need more time?",
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Alex hỏi điều gì?",
-			"options": [
-				"Khách ăn có ngon không",
-				"Khách gọi món được chưa",
-				"Khách muốn trả tiền chưa",
-				"Khách có đặt bàn không"
-			],
-			"answer": "Khách gọi món được chưa",
-			"optionFeedback": [
-				"Món chưa ra.",
-				"Đúng. `Are you ready to order…?`",
-				"Chưa ai nhắc trả tiền.",
-				"Hai bạn đã ngồi vào bàn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Alex hỏi điều gì?",
-					"en": "What does Alex ask?"
-				},
-				"options": [
-					{
-						"vi": "Khách ăn có ngon không",
-						"en": "If the food is good"
-					},
-					{
-						"vi": "Khách gọi món được chưa",
-						"en": "If they are ready to order"
-					},
-					{
-						"vi": "Khách muốn trả tiền chưa",
-						"en": "If they want to pay"
-					},
-					{
-						"vi": "Khách có đặt bàn không",
-						"en": "If they booked"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Món chưa ra.",
-						"en": "The food has not come."
-					},
-					{
-						"vi": "Đúng. `Are you ready to order…?`",
-						"en": "Correct. Alex asks if they are ready."
-					},
-					{
-						"vi": "Chưa ai nhắc trả tiền.",
-						"en": "Nobody mentions paying."
-					},
-					{
-						"vi": "Hai bạn đã ngồi vào bàn.",
-						"en": "They are already seated."
-					}
-				]
-			},
-			"speaker": "Alex",
-			"transcript": "Are you ready to order, or do you need more time?",
-			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để xin thêm thời gian",
-				"Để trả lại món",
-				"Để hỏi về nước sốt trước khi gọi",
-				"Để hỏi giá"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để hỏi về nước sốt trước khi gọi",
+			"question": "Emma muốn hỏi về gì trước khi gọi món?",
+			"options": [
+				"Giá món ăn",
+				"Giờ đóng cửa",
+				"Chỗ ngồi",
+				"Nước sốt"
+			],
+			"answer": "Nước sốt",
 			"optionFeedback": [
-				"Emma nói đã sẵn sàng.",
-				"Món chưa ra.",
-				"Đúng. Emma cần hỏi trước.",
-				"Emma không hỏi giá."
+				"Emma không hỏi giá.",
+				"Emma không hỏi giờ đóng cửa.",
+				"Emma không hỏi về chỗ ngồi.",
+				"Đúng. Emma nói `a question about the sauce`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma muốn hỏi về gì trước khi gọi món?",
+					"en": "What does Emma want to ask about before ordering?"
 				},
 				"options": [
 					{
-						"vi": "Để xin thêm thời gian",
-						"en": "To ask for more time"
+						"vi": "Giá món ăn",
+						"en": "The price of the food"
 					},
 					{
-						"vi": "Để trả lại món",
-						"en": "To send food back"
+						"vi": "Giờ đóng cửa",
+						"en": "The closing time"
 					},
 					{
-						"vi": "Để hỏi về nước sốt trước khi gọi",
-						"en": "To ask about the sauce before ordering"
+						"vi": "Chỗ ngồi",
+						"en": "The seats"
 					},
 					{
-						"vi": "Để hỏi giá",
-						"en": "To ask the price"
+						"vi": "Nước sốt",
+						"en": "The sauce"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma nói đã sẵn sàng.",
-						"en": "Emma says they are ready."
-					},
-					{
-						"vi": "Món chưa ra.",
-						"en": "No food has come."
-					},
-					{
-						"vi": "Đúng. Emma cần hỏi trước.",
-						"en": "Correct. She needs to check first."
-					},
-					{
 						"vi": "Emma không hỏi giá.",
 						"en": "Emma does not ask the price."
+					},
+					{
+						"vi": "Emma không hỏi giờ đóng cửa.",
+						"en": "Emma does not ask closing time."
+					},
+					{
+						"vi": "Emma không hỏi về chỗ ngồi.",
+						"en": "Emma does not ask about seats."
+					},
+					{
+						"vi": "Đúng. Emma nói `a question about the sauce`.",
+						"en": "Correct. Emma says `a question about the sauce`."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,28 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/emma-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Emma không ăn hạt?",
-			"options": [
-				"Vì ăn vào sẽ bị mệt",
-				"Vì không thích vị",
-				"Vì hạt đắt",
-				"Vì đang ăn chay"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Vì ăn vào sẽ bị mệt",
+			"question": "Emma hỏi `Does it have nuts?` để làm gì?",
+			"options": [
+				"Để khen món ăn",
+				"Để kiểm tra nước sốt có an toàn cho mình không",
+				"Để hỏi giá hạt",
+				"Để đổi món cho Ben"
+			],
+			"answer": "Để kiểm tra nước sốt có an toàn cho mình không",
 			"optionFeedback": [
-				"Đúng. `they make me sick`.",
-				"Emma nói bị mệt.",
-				"Không ai nói giá.",
-				"Emma gọi salad gà."
+				"Emma không khen món ăn.",
+				"Đúng. Emma không ăn được hạt nên phải hỏi.",
+				"Emma không hỏi giá.",
+				"Emma hỏi cho chính mình."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Emma không ăn hạt?",
-					"en": "Why can't Emma eat nuts?"
+					"vi": "Emma hỏi `Does it have nuts?` để làm gì?",
+					"en": "Why does Emma ask `Does it have nuts?`"
 				},
 				"options": [
 					{
-						"vi": "Vì ăn vào sẽ bị mệt",
-						"en": "Because nuts make Emma sick"
+						"vi": "Để khen món ăn",
+						"en": "To praise the food"
 					},
 					{
-						"vi": "Vì không thích vị",
-						"en": "Because Emma dislikes the taste"
+						"vi": "Để kiểm tra nước sốt có an toàn cho mình không",
+						"en": "To check the sauce is safe for her"
 					},
 					{
-						"vi": "Vì hạt đắt",
-						"en": "Because nuts are expensive"
+						"vi": "Để hỏi giá hạt",
+						"en": "To ask the price of nuts"
 					},
 					{
-						"vi": "Vì đang ăn chay",
-						"en": "Because Emma is vegetarian"
+						"vi": "Để đổi món cho Ben",
+						"en": "To change Ben's dish"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `they make me sick`.",
-						"en": "Correct. Nuts make Emma sick."
+						"vi": "Emma không khen món ăn.",
+						"en": "Emma is not praising the food."
 					},
 					{
-						"vi": "Emma nói bị mệt.",
-						"en": "Emma says they cause sickness."
+						"vi": "Đúng. Emma không ăn được hạt nên phải hỏi.",
+						"en": "Correct. Emma cannot eat nuts, so she asks."
 					},
 					{
-						"vi": "Không ai nói giá.",
-						"en": "Nobody mentions price."
+						"vi": "Emma không hỏi giá.",
+						"en": "Emma does not ask a price."
 					},
 					{
-						"vi": "Emma gọi salad gà.",
-						"en": "Emma orders chicken."
+						"vi": "Emma hỏi cho chính mình.",
+						"en": "Emma asks for herself."
 					}
 				]
 			},
@@ -646,6 +579,81 @@
 			"transcript": "Does it have nuts? I can't eat them because they make me sick.",
 			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Loại nước sốt nào an toàn cho Emma?",
+			"options": [
+				"Sốt xanh",
+				"Sốt kem",
+				"Sốt cà chua",
+				"Không loại nào"
+			],
+			"answer": "Sốt cà chua",
+			"optionFeedback": [
+				"Sốt xanh có hạt.",
+				"Alex không nhắc sốt kem.",
+				"Đúng. Alex nói `the tomato one is completely safe`.",
+				"Có một loại an toàn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Loại nước sốt nào an toàn cho Emma?",
+					"en": "Which sauce is safe for Emma?"
+				},
+				"options": [
+					{
+						"vi": "Sốt xanh",
+						"en": "The green sauce"
+					},
+					{
+						"vi": "Sốt kem",
+						"en": "The cream sauce"
+					},
+					{
+						"vi": "Sốt cà chua",
+						"en": "The tomato sauce"
+					},
+					{
+						"vi": "Không loại nào",
+						"en": "None of them"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sốt xanh có hạt.",
+						"en": "The green sauce has nuts."
+					},
+					{
+						"vi": "Alex không nhắc sốt kem.",
+						"en": "Alex does not mention cream sauce."
+					},
+					{
+						"vi": "Đúng. Alex nói `the tomato one is completely safe`.",
+						"en": "Correct. Alex says `the tomato one is completely safe`."
+					},
+					{
+						"vi": "Có một loại an toàn.",
+						"en": "One of them is safe."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "The green sauce does, but the tomato one is completely safe.",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `That sauce is ___ than the green one.`",
-			"options": [
-				"`more sweet`",
-				"`sweetest`",
-				"`sweet`",
-				"`sweeter`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`sweeter`",
+			"question": "Chọn từ đúng: `This soup is ___ than that soup.`",
+			"options": [
+				"`saltier`",
+				"`salty`",
+				"`saltiest`",
+				"`more salty`"
+			],
+			"answer": "`saltier`",
 			"optionFeedback": [
-				"Từ ngắn như sweet không dùng `more`.",
-				"`sweetest` là “ngọt nhất”.",
-				"Có `than` thì phải dùng `sweeter`.",
-				"Đúng. `sweet` thêm `-er` = ngọt hơn."
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `saltier than`.",
+				"`salty` là dạng gốc, chưa so sánh.",
+				"`saltiest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như salty không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `That sauce is ___ than the green one.`",
-					"en": "Choose the correct word: `That sauce is ___ than the green one.`"
+					"vi": "Chọn từ đúng: `This soup is ___ than that soup.`",
+					"en": "Choose the correct word: `This soup is ___ than that soup.`"
 				},
 				"options": [
 					{
-						"vi": "`more sweet`",
-						"en": "`more sweet`"
+						"vi": "`saltier`",
+						"en": "`saltier`"
 					},
 					{
-						"vi": "`sweetest`",
-						"en": "`sweetest`"
+						"vi": "`salty`",
+						"en": "`salty`"
 					},
 					{
-						"vi": "`sweet`",
-						"en": "`sweet`"
+						"vi": "`saltiest`",
+						"en": "`saltiest`"
 					},
 					{
-						"vi": "`sweeter`",
-						"en": "`sweeter`"
+						"vi": "`more salty`",
+						"en": "`more salty`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như sweet không dùng `more`.",
-						"en": "A short word like sweet does not use `more`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `saltier than`.",
+						"en": "Correct. Short words add -er to compare: `saltier than`."
 					},
 					{
-						"vi": "`sweetest` là “ngọt nhất”.",
-						"en": "`sweetest` is for more than two."
+						"vi": "`salty` là dạng gốc, chưa so sánh.",
+						"en": "`salty` is the base form, not a comparison."
 					},
 					{
-						"vi": "Có `than` thì phải dùng `sweeter`.",
-						"en": "With `than`, use `sweeter`."
+						"vi": "`saltiest` là so sánh nhất, không đi với `than`.",
+						"en": "`saltiest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `sweet` thêm `-er` = ngọt hơn.",
-						"en": "Correct. `sweet` adds `-er`."
+						"vi": "Từ ngắn như salty không dùng `more`.",
+						"en": "Short words like salty do not use `more`."
 					}
 				]
 			},
@@ -835,31 +847,26 @@
 				"blankFeedback": {
 					"vi": [
 						"`Can I get` = cho mình.",
-						"“without” = không có, đừng kèm.",
-						"“much” = nhiều."
+						"`too much` = quá nhiều. Ben không muốn quá nhiều phô mai."
 					],
 					"en": [
 						"“get” is used to order.",
-						"“without” means not including.",
-						"“much” means a large amount."
+						"`too much` means more than he wants. Ben does not want a lot of cheese."
 					]
 				}
 			},
 			"parts": [
 				"Can I ",
-				" the mushroom pasta, but ",
-				" too ",
+				" the mushroom pasta, but without ",
 				" cheese?"
 			],
 			"answers": [
 				"get",
-				"without",
-				"much"
+				"too much"
 			],
 			"blankFeedback": [
 				"`Can I get` = cho mình.",
-				"“without” = không có, đừng kèm.",
-				"“much” = nhiều."
+				"`too much` = quá nhiều. Ben không muốn quá nhiều phô mai."
 			],
 			"speaker": "Ben",
 			"transcript": "Can I get the mushroom pasta, but without too much cheese?",
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Ben muốn gọi món gì?",
+			"options": [
+				"Salad gà",
+				"Mì nấm, ít phô mai",
+				"Bít tết",
+				"Súp cà chua"
+			],
+			"answer": "Mì nấm, ít phô mai",
+			"optionFeedback": [
+				"Salad gà là món của Emma.",
+				"Đúng. Ben nói `the mushroom pasta, but without too much cheese`.",
+				"Ben không gọi bít tết.",
+				"Ben không gọi súp."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben muốn gọi món gì?",
+					"en": "What does Ben want to order?"
+				},
+				"options": [
+					{
+						"vi": "Salad gà",
+						"en": "Chicken salad"
+					},
+					{
+						"vi": "Mì nấm, ít phô mai",
+						"en": "Mushroom pasta with less cheese"
+					},
+					{
+						"vi": "Bít tết",
+						"en": "A steak"
+					},
+					{
+						"vi": "Súp cà chua",
+						"en": "Tomato soup"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Salad gà là món của Emma.",
+						"en": "The chicken salad is Emma's."
+					},
+					{
+						"vi": "Đúng. Ben nói `the mushroom pasta, but without too much cheese`.",
+						"en": "Correct. Ben says `the mushroom pasta, but without too much cheese`."
+					},
+					{
+						"vi": "Ben không gọi bít tết.",
+						"en": "Ben does not order steak."
+					},
+					{
+						"vi": "Ben không gọi súp.",
+						"en": "Ben does not order soup."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Can I get the mushroom pasta, but without too much cheese?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/ben-01.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -882,12 +968,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“Would” dùng để mời lịch sự.",
+						"`Would you like` = bạn có muốn... không. Đây là cách mời lịch sự.",
 						"“while” = trong lúc.",
 						"“prepares” = chuẩn bị, làm."
 					],
 					"en": [
-						"“Would” makes a polite offer.",
+						"`Would you like` is a polite way to offer something.",
 						"“while” means at the same time.",
 						"“prepares” means makes ready."
 					]
@@ -895,17 +981,17 @@
 			},
 			"parts": [
 				"Sure. ",
-				" you like a drink ",
+				" a drink ",
 				" the kitchen ",
 				" your food?"
 			],
 			"answers": [
-				"Would",
+				"Would you like",
 				"while",
 				"prepares"
 			],
 			"blankFeedback": [
-				"“Would” dùng để mời lịch sự.",
+				"`Would you like` = bạn có muốn... không. Đây là cách mời lịch sự.",
 				"“while” = trong lúc.",
 				"“prepares” = chuẩn bị, làm."
 			],
@@ -915,7 +1001,86 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Alex hỏi `Would you like a drink while the kitchen prepares your food?` Câu đáp nào hợp nhất?",
+			"options": [
+				"The sauce has no nuts.",
+				"Twenty minutes is fine.",
+				"I skipped lunch today.",
+				"Yes, please. I'd like a cold drink."
+			],
+			"answer": "Yes, please. I'd like a cold drink.",
+			"optionFeedback": [
+				"Câu này nói về nước sốt.",
+				"Câu này nói về thời gian chờ.",
+				"Câu này nói về bữa trưa.",
+				"Đúng. Câu này trả lời đúng lời mời."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex hỏi `Would you like a drink while the kitchen prepares your food?` Câu đáp nào hợp nhất?",
+					"en": "Alex asks `Would you like a drink while the kitchen prepares your food?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "The sauce has no nuts.",
+						"en": "The sauce has no nuts."
+					},
+					{
+						"vi": "Twenty minutes is fine.",
+						"en": "Twenty minutes is fine."
+					},
+					{
+						"vi": "I skipped lunch today.",
+						"en": "I skipped lunch today."
+					},
+					{
+						"vi": "Yes, please. I'd like a cold drink.",
+						"en": "Yes, please. I'd like a cold drink."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về nước sốt.",
+						"en": "This is about the sauce."
+					},
+					{
+						"vi": "Câu này nói về thời gian chờ.",
+						"en": "This is about waiting time."
+					},
+					{
+						"vi": "Câu này nói về bữa trưa.",
+						"en": "This is about lunch."
+					},
+					{
+						"vi": "Đúng. Câu này trả lời đúng lời mời.",
+						"en": "Correct. This answers the offer."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Sure. Would you like a drink while the kitchen prepares your food?",
+			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
+			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-05.mp3"
+		},
+		{
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,82 +1128,7 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/ben-02.mp3"
 		},
 		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `We ___ try the lemon juice.`",
-			"options": [
-				"`could to`",
-				"`could`",
-				"`coulds`",
-				"`could trying`"
-			],
-			"answer": "`could`",
-			"optionFeedback": [
-				"Sau `could` không thêm `to`.",
-				"Đúng. `could + động từ` dùng để gợi ý.",
-				"`could` không thêm -s.",
-				"Sau `could` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `We ___ try the lemon juice.`",
-					"en": "Choose the correct word: `We ___ try the lemon juice.`"
-				},
-				"options": [
-					{
-						"vi": "`could to`",
-						"en": "`could to`"
-					},
-					{
-						"vi": "`could`",
-						"en": "`could`"
-					},
-					{
-						"vi": "`coulds`",
-						"en": "`coulds`"
-					},
-					{
-						"vi": "`could trying`",
-						"en": "`could trying`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `could` không thêm `to`.",
-						"en": "Do not add `to` after `could`."
-					},
-					{
-						"vi": "Đúng. `could + động từ` dùng để gợi ý.",
-						"en": "Correct. `could + verb` suggests an idea."
-					},
-					{
-						"vi": "`could` không thêm -s.",
-						"en": "`could` never takes -s."
-					},
-					{
-						"vi": "Sau `could` dùng động từ gốc.",
-						"en": "Use the base verb after `could`."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "We could try the lemon juice if it isn't too sour.",
-			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/ben-02.mp3"
-		},
-		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1053,30 +1143,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`a little` = hơi, một chút.",
+						"`a little` = hơi. Nước chanh hơi chua.",
 						"“so” = nên.",
 						"“add” = thêm vào."
 					],
 					"en": [
-						"`a little` means not much.",
+						"`a little` means slightly. The lemon juice is slightly sour.",
 						"“so” shows a result.",
 						"“add” means put in."
 					]
 				}
 			},
 			"parts": [
-				"It's a ",
-				" sour, ",
-				" I can ",
+				"It's ",
+				" ",
+				"ur, so I can ",
 				" some honey for you."
 			],
 			"answers": [
-				"little",
+				"a little",
 				"so",
 				"add"
 			],
 			"blankFeedback": [
-				"`a little` = hơi, một chút.",
+				"`a little` = hơi. Nước chanh hơi chua.",
 				"“so” = nên.",
 				"“add” = thêm vào."
 			],
@@ -1086,24 +1176,28 @@
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-06.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `We could try the lemon juice if it isn't too sour.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"The green sauce has nuts.",
-				"We're ready to order.",
-				"It's a little sour, so I can add some honey for you.",
-				"It's sweeter than that."
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "It's a little sour, so I can add some honey for you.",
+			"question": "Alex nói `I can add some honey for you` để làm gì?",
+			"options": [
+				"Để tăng giá nước chanh",
+				"Để từ chối làm nước chanh",
+				"Để làm nước chanh bớt chua",
+				"Để hỏi Ben thích gì"
+			],
+			"answer": "Để làm nước chanh bớt chua",
 			"optionFeedback": [
-				"Câu này nói về nước sốt.",
-				"Hai bạn đang gọi món rồi.",
-				"Đúng. Alex đề nghị thêm mật ong.",
-				"Câu này không rõ về nước chanh."
+				"Alex không nói về giá.",
+				"Alex sẵn lòng làm.",
+				"Đúng. Mật ong giúp nước chanh ngọt hơn.",
+				"Alex đang đưa giải pháp, không hỏi."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1209,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `We could try the lemon juice if it isn't too sour.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `We could try the lemon juice if it isn't too sour.` Which reply sounds most natural?"
+					"vi": "Alex nói `I can add some honey for you` để làm gì?",
+					"en": "Why does Alex say `I can add some honey for you`?"
 				},
 				"options": [
 					{
-						"vi": "The green sauce has nuts.",
-						"en": "The green sauce has nuts."
+						"vi": "Để tăng giá nước chanh",
+						"en": "To raise the lemon juice price"
 					},
 					{
-						"vi": "We're ready to order.",
-						"en": "We're ready to order."
+						"vi": "Để từ chối làm nước chanh",
+						"en": "To refuse to make it"
 					},
 					{
-						"vi": "It's a little sour, so I can add some honey for you.",
-						"en": "It's a little sour, so I can add some honey for you."
+						"vi": "Để làm nước chanh bớt chua",
+						"en": "To make the lemon juice less sour"
 					},
 					{
-						"vi": "It's sweeter than that.",
-						"en": "It's sweeter than that."
+						"vi": "Để hỏi Ben thích gì",
+						"en": "To ask what Ben likes"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói về nước sốt.",
-						"en": "This is about the sauce."
+						"vi": "Alex không nói về giá.",
+						"en": "Alex does not talk about price."
 					},
 					{
-						"vi": "Hai bạn đang gọi món rồi.",
-						"en": "They are already ordering."
+						"vi": "Alex sẵn lòng làm.",
+						"en": "Alex is happy to make it."
 					},
 					{
-						"vi": "Đúng. Alex đề nghị thêm mật ong.",
-						"en": "Correct. Alex offers honey."
+						"vi": "Đúng. Mật ong giúp nước chanh ngọt hơn.",
+						"en": "Correct. Honey makes it sweeter."
 					},
 					{
-						"vi": "Câu này không rõ về nước chanh.",
-						"en": "This does not answer about the juice."
+						"vi": "Alex đang đưa giải pháp, không hỏi.",
+						"en": "Alex gives a solution, not a question."
 					}
 				]
 			},
@@ -1159,81 +1253,6 @@
 			"transcript": "It's a little sour, so I can add some honey for you.",
 			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
 			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/alex-06.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để từ chối đồ uống",
-				"Để xin về sớm",
-				"Để hỏi đường",
-				"Để đồng ý và gọi hai ly"
-			],
-			"answer": "Để đồng ý và gọi hai ly",
-			"optionFeedback": [
-				"Ben gọi hai ly.",
-				"Ben không định về.",
-				"Ben không hỏi đường.",
-				"Đúng. `two glasses then`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
-				},
-				"options": [
-					{
-						"vi": "Để từ chối đồ uống",
-						"en": "To refuse a drink"
-					},
-					{
-						"vi": "Để xin về sớm",
-						"en": "To leave early"
-					},
-					{
-						"vi": "Để hỏi đường",
-						"en": "To ask the way"
-					},
-					{
-						"vi": "Để đồng ý và gọi hai ly",
-						"en": "To agree and order two glasses"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben gọi hai ly.",
-						"en": "Ben orders two."
-					},
-					{
-						"vi": "Ben không định về.",
-						"en": "Ben is not leaving."
-					},
-					{
-						"vi": "Ben không hỏi đường.",
-						"en": "Ben does not ask the way."
-					},
-					{
-						"vi": "Đúng. `two glasses then`.",
-						"en": "Correct. Ben orders two."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Great, two glasses then. We've walked a lot and we're thirsty.",
-			"scene": "/dialogue/restaurant/ordering-food/bg.webp",
-			"audioUrl": "/dialogue/restaurant-a2-v4/ordering-food/audio/ben-03.mp3"
 		},
 		{
 			"id": 18,
@@ -1287,21 +1306,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Alex nói `Your meals will take about twenty minutes because we're busy tonight.` Câu đáp nào tự nhiên nhất?",
+			"question": "Vì sao Emma không vội?",
 			"options": [
-				"That's fine. We have plenty of time, so there's no rush.",
-				"Does it have nuts?",
-				"Two glasses, please.",
-				"We need more time to choose."
+				"Họ có nhiều thời gian",
+				"Họ vừa ăn xong",
+				"Họ không đói",
+				"Họ sẽ đi ngay"
 			],
-			"answer": "That's fine. We have plenty of time, so there's no rush.",
+			"answer": "Họ có nhiều thời gian",
 			"optionFeedback": [
-				"Đúng. Emma nói không vội.",
-				"Câu này hỏi về sốt.",
-				"Đồ uống gọi rồi.",
-				"Hai bạn chọn xong rồi."
+				"Đúng. Emma nói `We have plenty of time`.",
+				"Họ chưa nhận món.",
+				"Họ đang khát và muốn ăn.",
+				"Họ chưa ăn."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1332,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Alex nói `Your meals will take about twenty minutes because we're busy tonight.` Câu đáp nào tự nhiên nhất?",
-					"en": "Alex says `Your meals will take about twenty minutes because we're busy tonight.` Which reply sounds most natural?"
+					"vi": "Vì sao Emma không vội?",
+					"en": "Why is Emma in no hurry?"
 				},
 				"options": [
 					{
-						"vi": "That's fine. We have plenty of time, so there's no rush.",
-						"en": "That's fine. We have plenty of time, so there's no rush."
+						"vi": "Họ có nhiều thời gian",
+						"en": "They have plenty of time"
 					},
 					{
-						"vi": "Does it have nuts?",
-						"en": "Does it have nuts?"
+						"vi": "Họ vừa ăn xong",
+						"en": "They have just eaten"
 					},
 					{
-						"vi": "Two glasses, please.",
-						"en": "Two glasses, please."
+						"vi": "Họ không đói",
+						"en": "They are not hungry"
 					},
 					{
-						"vi": "We need more time to choose.",
-						"en": "We need more time to choose."
+						"vi": "Họ sẽ đi ngay",
+						"en": "They are leaving soon"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma nói không vội.",
-						"en": "Correct. Emma says they can wait."
+						"vi": "Đúng. Emma nói `We have plenty of time`.",
+						"en": "Correct. Emma says `We have plenty of time`."
 					},
 					{
-						"vi": "Câu này hỏi về sốt.",
-						"en": "This asks about the sauce."
+						"vi": "Họ chưa nhận món.",
+						"en": "They have not got their food yet."
 					},
 					{
-						"vi": "Đồ uống gọi rồi.",
-						"en": "Drinks are already ordered."
+						"vi": "Họ đang khát và muốn ăn.",
+						"en": "They want food and drinks."
 					},
 					{
-						"vi": "Hai bạn chọn xong rồi.",
-						"en": "They have already chosen."
+						"vi": "Họ chưa ăn.",
+						"en": "They have not eaten yet."
 					}
 				]
 			},

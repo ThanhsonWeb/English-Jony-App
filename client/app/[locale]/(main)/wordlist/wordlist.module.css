@@ -1025,8 +1025,6 @@
 	.heroHeader .statIcon { width: 32px; height: 32px; }
 }
 @media (max-width: 1199px) {
-	.toolbar { flex-wrap: wrap; }
-	.toolbar .search { flex-basis: 100%; }
 	.addButton { margin-left: 0; }
 	.statusFilter { flex: 1; }
 	.heroHeader .stats { max-width: 760px; }
@@ -1126,7 +1124,7 @@
 	.stat strong {
 		font-size: 26px;
 	}
-	.toolbar { gap: 12px; }
+	.toolbar { flex-wrap: wrap; gap: 12px; }
 	.toolbar .search { flex-basis: 100%; }
 	.search { border-radius: 17px; background: var(--sj-input); box-shadow: 0 3px 10px color-mix(in srgb, var(--sj-shadow-color) 28%, transparent); }
 	.search input { height: 55px; }

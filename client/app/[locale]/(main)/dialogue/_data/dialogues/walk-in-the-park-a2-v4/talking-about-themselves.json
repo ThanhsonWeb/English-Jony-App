@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma kể về sở thích hồi nhỏ và bây giờ, rồi rủ nhau tập vẽ bên hồ.",
 		"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
 		"thumbnail": "/dialogue/walk-in-the-park/thumbnails/talking-about-themselves.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,31 +246,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“What” = gì.",
-						"“doing” = làm (sau like).",
+						"`like doing` = thích làm. Ben hỏi Emma hồi nhỏ thích làm gì.",
 						"“child” = đứa trẻ, hồi nhỏ."
 					],
 					"en": [
-						"“What” asks about a thing.",
-						"“doing” follows `like`.",
+						"`like doing` means enjoy. Ben asks what Emma enjoyed as a child.",
 						"“child” is a young person."
 					]
 				}
 			},
 			"parts": [
-				"",
-				" did you like ",
+				"What did you ",
 				" when you were a ",
 				"?"
 			],
 			"answers": [
-				"What",
-				"doing",
+				"like doing",
 				"child"
 			],
 			"blankFeedback": [
-				"“What” = gì.",
-				"“doing” = làm (sau like).",
+				"`like doing` = thích làm. Ben hỏi Emma hồi nhỏ thích làm gì.",
 				"“child” = đứa trẻ, hồi nhỏ."
 			],
 			"speaker": "Ben",
@@ -280,81 +275,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben muốn biết điều gì?",
-			"options": [
-				"Nghề của Emma",
-				"Sở thích hồi nhỏ của Emma",
-				"Nhà Emma ở đâu",
-				"Emma thích ăn gì"
-			],
-			"answer": "Sở thích hồi nhỏ của Emma",
-			"optionFeedback": [
-				"Ben đã biết nghề của Emma.",
-				"Đúng. `when you were a child`.",
-				"Ben không hỏi nhà.",
-				"Câu này không hỏi đồ ăn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben muốn biết điều gì?",
-					"en": "What does Ben want to know?"
-				},
-				"options": [
-					{
-						"vi": "Nghề của Emma",
-						"en": "Emma's job"
-					},
-					{
-						"vi": "Sở thích hồi nhỏ của Emma",
-						"en": "Emma's childhood hobbies"
-					},
-					{
-						"vi": "Nhà Emma ở đâu",
-						"en": "Where Emma lives"
-					},
-					{
-						"vi": "Emma thích ăn gì",
-						"en": "What Emma likes to eat"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben đã biết nghề của Emma.",
-						"en": "He knows her job."
-					},
-					{
-						"vi": "Đúng. `when you were a child`.",
-						"en": "Correct. Her childhood hobbies."
-					},
-					{
-						"vi": "Ben không hỏi nhà.",
-						"en": "He does not ask that."
-					},
-					{
-						"vi": "Câu này không hỏi đồ ăn.",
-						"en": "This is not about food."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "What did you like doing when you were a child?",
-			"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +322,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để rủ Ben đạp xe hôm nay",
-				"Để hỏi mượn xe",
-				"Để trả lời và giải thích lý do",
-				"Để chê thị trấn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để trả lời và giải thích lý do",
+			"question": "Hồi nhỏ Emma thích làm gì?",
+			"options": [
+				"Chơi bóng đá",
+				"Vẽ tranh",
+				"Nấu ăn",
+				"Đạp xe"
+			],
+			"answer": "Đạp xe",
 			"optionFeedback": [
-				"Emma đang kể chuyện cũ.",
-				"Emma không mượn xe.",
-				"Đúng. Mê đạp xe vì đường vắng.",
-				"Emma không chê."
+				"Bóng đá là sở thích của Ben.",
+				"Emma mới vẽ gần đây.",
+				"Emma không nói nấu ăn.",
+				"Đúng. Emma nói `I loved riding my bike`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Hồi nhỏ Emma thích làm gì?",
+					"en": "What did Emma like doing as a child?"
 				},
 				"options": [
 					{
-						"vi": "Để rủ Ben đạp xe hôm nay",
-						"en": "To cycle today"
+						"vi": "Chơi bóng đá",
+						"en": "Playing football"
 					},
 					{
-						"vi": "Để hỏi mượn xe",
-						"en": "To borrow a bike"
+						"vi": "Vẽ tranh",
+						"en": "Painting"
 					},
 					{
-						"vi": "Để trả lời và giải thích lý do",
-						"en": "To answer and give a reason"
+						"vi": "Nấu ăn",
+						"en": "Cooking"
 					},
 					{
-						"vi": "Để chê thị trấn",
-						"en": "To criticise her town"
+						"vi": "Đạp xe",
+						"en": "Riding her bike"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma đang kể chuyện cũ.",
-						"en": "She is talking about the past."
+						"vi": "Bóng đá là sở thích của Ben.",
+						"en": "Football is Ben's hobby."
 					},
 					{
-						"vi": "Emma không mượn xe.",
-						"en": "She borrows nothing."
+						"vi": "Emma mới vẽ gần đây.",
+						"en": "Emma started painting recently."
 					},
 					{
-						"vi": "Đúng. Mê đạp xe vì đường vắng.",
-						"en": "Correct. She answers and explains."
+						"vi": "Emma không nói nấu ăn.",
+						"en": "Emma does not mention cooking."
 					},
 					{
-						"vi": "Emma không chê.",
-						"en": "She does not criticise."
+						"vi": "Đúng. Emma nói `I loved riding my bike`.",
+						"en": "Correct. Emma says `I loved riding my bike`."
 					}
 				]
 			},
@@ -477,7 +401,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,6 +449,85 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-02.mp3"
 		},
 		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Hồi nhỏ Ben chơi môn gì?",
+			"options": [
+				"Bóng rổ",
+				"Bóng đá",
+				"Bơi lội",
+				"Tennis"
+			],
+			"answer": "Bóng đá",
+			"optionFeedback": [
+				"Ben không nói bóng rổ.",
+				"Đúng. Ben nói `I played football`.",
+				"Ben không nói bơi lội.",
+				"Ben không nói tennis."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hồi nhỏ Ben chơi môn gì?",
+					"en": "What sport did Ben play as a child?"
+				},
+				"options": [
+					{
+						"vi": "Bóng rổ",
+						"en": "Basketball"
+					},
+					{
+						"vi": "Bóng đá",
+						"en": "Football"
+					},
+					{
+						"vi": "Bơi lội",
+						"en": "Swimming"
+					},
+					{
+						"vi": "Tennis",
+						"en": "Tennis"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói bóng rổ.",
+						"en": "Ben does not say basketball."
+					},
+					{
+						"vi": "Đúng. Ben nói `I played football`.",
+						"en": "Correct. Ben says `I played football`."
+					},
+					{
+						"vi": "Ben không nói bơi lội.",
+						"en": "Ben does not say swimming."
+					},
+					{
+						"vi": "Ben không nói tennis.",
+						"en": "Ben does not say tennis."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I played football, but I was never very good at it.",
+			"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-02.mp3"
+		},
+		{
 			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
@@ -542,30 +545,30 @@
 					"vi": [
 						"“still” = vẫn còn.",
 						"“or” = hay.",
-						"“ago” = cách đây."
+						"`long time ago` = từ rất lâu rồi. Emma hỏi Ben bỏ chơi từ bao giờ."
 					],
 					"en": [
 						"“still” means even now.",
 						"“or” gives a choice.",
-						"“ago” means before now."
+						"`long time ago` means many years back. Emma asks when Ben stopped."
 					]
 				}
 			},
 			"parts": [
 				"Do you ",
 				" play, ",
-				" did you stop a long time ",
+				" did you stop a ",
 				"?"
 			],
 			"answers": [
 				"still",
 				"or",
-				"ago"
+				"long time ago"
 			],
 			"blankFeedback": [
 				"“still” = vẫn còn.",
 				"“or” = hay.",
-				"“ago” = cách đây."
+				"`long time ago` = từ rất lâu rồi. Emma hỏi Ben bỏ chơi từ bao giờ."
 			],
 			"speaker": "Emma",
 			"transcript": "Do you still play, or did you stop a long time ago?",
@@ -574,23 +577,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi Ben điều gì?",
+			"question": "Ben nói `I stopped when I started work` để làm gì?",
 			"options": [
-				"Còn chơi bóng không",
-				"Thích đội nào",
-				"Chơi giỏi không",
-				"Chơi ở đâu"
+				"Để khoe công việc mới",
+				"Để hỏi Emma có việc không",
+				"Để giải thích vì sao anh ấy không chơi nữa",
+				"Để nhờ Emma tìm việc"
 			],
-			"answer": "Còn chơi bóng không",
+			"answer": "Để giải thích vì sao anh ấy không chơi nữa",
 			"optionFeedback": [
-				"Đúng. `Do you still play…?`",
-				"Emma không hỏi đội.",
-				"Ben đã nói không giỏi.",
-				"Emma không hỏi nơi."
+				"Ben không khoe.",
+				"Ben không hỏi Emma.",
+				"Đúng. Công việc khiến Ben bỏ chơi bóng.",
+				"Ben không nhờ tìm việc."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +605,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi Ben điều gì?",
-					"en": "What does Emma ask Ben?"
+					"vi": "Ben nói `I stopped when I started work` để làm gì?",
+					"en": "Why does Ben say `I stopped when I started work`?"
 				},
 				"options": [
 					{
-						"vi": "Còn chơi bóng không",
-						"en": "If he still plays"
+						"vi": "Để khoe công việc mới",
+						"en": "To show off his new job"
 					},
 					{
-						"vi": "Thích đội nào",
-						"en": "Which team he likes"
+						"vi": "Để hỏi Emma có việc không",
+						"en": "To ask if Emma has a job"
 					},
 					{
-						"vi": "Chơi giỏi không",
-						"en": "If he is good"
+						"vi": "Để giải thích vì sao anh ấy không chơi nữa",
+						"en": "To explain why he no longer plays"
 					},
 					{
-						"vi": "Chơi ở đâu",
-						"en": "Where he plays"
+						"vi": "Để nhờ Emma tìm việc",
+						"en": "To ask Emma to find work"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `Do you still play…?`",
-						"en": "Correct. If he still plays."
+						"vi": "Ben không khoe.",
+						"en": "Ben is not bragging."
 					},
 					{
-						"vi": "Emma không hỏi đội.",
-						"en": "She does not ask about teams."
+						"vi": "Ben không hỏi Emma.",
+						"en": "Ben does not ask Emma."
 					},
 					{
-						"vi": "Ben đã nói không giỏi.",
-						"en": "He already answered that."
+						"vi": "Đúng. Công việc khiến Ben bỏ chơi bóng.",
+						"en": "Correct. Work made Ben stop playing."
 					},
 					{
-						"vi": "Emma không hỏi nơi.",
-						"en": "She does not ask where."
+						"vi": "Ben không nhờ tìm việc.",
+						"en": "Ben does not ask for a job."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "Do you still play, or did you stop a long time ago?",
+			"speaker": "Ben",
+			"transcript": "I stopped when I started work, so now I just watch it.",
 			"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-02.mp3"
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn cụm đúng: `Painting sounds ___ than watching football.`",
-			"options": [
-				"`interestinger`",
-				"`most interesting`",
-				"`more interest`",
-				"`more interesting`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more interesting`",
+			"question": "Chọn từ đúng: `This book is ___ than that book.`",
+			"options": [
+				"`more difficult`",
+				"`difficulter`",
+				"`most difficult`",
+				"`difficult`"
+			],
+			"answer": "`more difficult`",
 			"optionFeedback": [
-				"Từ dài không thêm `-er`.",
-				"`most` là so sánh nhất.",
-				"Cần tính từ `interesting`.",
-				"Đúng. Từ dài như interesting dùng `more`."
+				"Đúng. Từ dài thêm `more` để so sánh hơn: `more difficult than`.",
+				"Từ dài như difficult không thêm -er.",
+				"`most difficult` là so sánh nhất, không đi với `than`.",
+				"`difficult` là dạng gốc, chưa so sánh."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn cụm đúng: `Painting sounds ___ than watching football.`",
-					"en": "Choose the correct words: `Painting sounds ___ than watching football.`"
+					"vi": "Chọn từ đúng: `This book is ___ than that book.`",
+					"en": "Choose the correct word: `This book is ___ than that book.`"
 				},
 				"options": [
 					{
-						"vi": "`interestinger`",
-						"en": "`interestinger`"
+						"vi": "`more difficult`",
+						"en": "`more difficult`"
 					},
 					{
-						"vi": "`most interesting`",
-						"en": "`most interesting`"
+						"vi": "`difficulter`",
+						"en": "`difficulter`"
 					},
 					{
-						"vi": "`more interest`",
-						"en": "`more interest`"
+						"vi": "`most difficult`",
+						"en": "`most difficult`"
 					},
 					{
-						"vi": "`more interesting`",
-						"en": "`more interesting`"
+						"vi": "`difficult`",
+						"en": "`difficult`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ dài không thêm `-er`.",
-						"en": "Long words do not add `-er`."
+						"vi": "Đúng. Từ dài thêm `more` để so sánh hơn: `more difficult than`.",
+						"en": "Correct. Long words use `more`: `more difficult than`."
 					},
 					{
-						"vi": "`most` là so sánh nhất.",
-						"en": "`most` is the superlative."
+						"vi": "Từ dài như difficult không thêm -er.",
+						"en": "Long words like difficult do not take -er."
 					},
 					{
-						"vi": "Cần tính từ `interesting`.",
-						"en": "Use the adjective `interesting`."
+						"vi": "`most difficult` là so sánh nhất, không đi với `than`.",
+						"en": "`most difficult` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. Từ dài như interesting dùng `more`.",
-						"en": "Correct. A long word like interesting uses `more`."
+						"vi": "`difficult` là dạng gốc, chưa so sánh.",
+						"en": "`difficult` is the base form, not a comparison."
 					}
 				]
 			},
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Vẽ tranh giúp Emma điều gì?",
+			"options": [
+				"Giúp cô ấy kiếm tiền",
+				"Giúp cô ấy thư giãn sau một ngày dài",
+				"Giúp cô ấy ngủ sớm",
+				"Giúp cô ấy học tiếng Anh"
+			],
+			"answer": "Giúp cô ấy thư giãn sau một ngày dài",
+			"optionFeedback": [
+				"Emma không nói về tiền.",
+				"Đúng. Emma nói `It helps me relax`.",
+				"Emma không nói về ngủ.",
+				"Emma không nói về tiếng Anh."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vẽ tranh giúp Emma điều gì?",
+					"en": "What does painting do for Emma?"
+				},
+				"options": [
+					{
+						"vi": "Giúp cô ấy kiếm tiền",
+						"en": "It helps her earn money"
+					},
+					{
+						"vi": "Giúp cô ấy thư giãn sau một ngày dài",
+						"en": "It helps her relax after a long day"
+					},
+					{
+						"vi": "Giúp cô ấy ngủ sớm",
+						"en": "It helps her sleep early"
+					},
+					{
+						"vi": "Giúp cô ấy học tiếng Anh",
+						"en": "It helps her learn English"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không nói về tiền.",
+						"en": "Emma does not mention money."
+					},
+					{
+						"vi": "Đúng. Emma nói `It helps me relax`.",
+						"en": "Correct. Emma says `It helps me relax`."
+					},
+					{
+						"vi": "Emma không nói về ngủ.",
+						"en": "Emma does not mention sleep."
+					},
+					{
+						"vi": "Emma không nói về tiếng Anh.",
+						"en": "Emma does not mention English."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It helps me relax, especially after I have a long day.",
+			"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -884,30 +970,30 @@
 					"vi": [
 						"“Could” dùng để nhờ lịch sự.",
 						"“show” = cho xem.",
-						"`some time` = lúc nào đó."
+						"`some time` = lúc nào đó. Ben muốn xem tranh vào một dịp nào đó."
 					],
 					"en": [
 						"“Could” asks politely.",
 						"“show” means let someone see.",
-						"`some time` means one day."
+						"`some time` means on some day. Ben wants to see a picture one day."
 					]
 				}
 			},
 			"parts": [
 				"",
 				" you ",
-				" me one of your pictures some ",
+				" me one of your pictures ",
 				"?"
 			],
 			"answers": [
 				"Could",
 				"show",
-				"time"
+				"some time"
 			],
 			"blankFeedback": [
 				"“Could” dùng để nhờ lịch sự.",
 				"“show” = cho xem.",
-				"`some time` = lúc nào đó."
+				"`some time` = lúc nào đó. Ben muốn xem tranh vào một dịp nào đó."
 			],
 			"speaker": "Ben",
 			"transcript": "Could you show me one of your pictures some time?",
@@ -915,7 +1001,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1049,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ laugh.` (đừng cười nha)",
-			"options": [
-				"`shouldn't to`",
-				"`shouldn't`",
-				"`don't should`",
-				"`shouldn't laughing`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`shouldn't`",
+			"question": "Emma nói `you shouldn't laugh if the trees look like broccoli` để làm gì?",
+			"options": [
+				"Để khoe tranh đẹp",
+				"Để hỏi Ben thích rau gì",
+				"Để từ chối cho xem tranh",
+				"Để đùa rằng tranh của cô ấy chưa đẹp"
+			],
+			"answer": "Để đùa rằng tranh của cô ấy chưa đẹp",
 			"optionFeedback": [
-				"Sau `shouldn't` không thêm `to`.",
-				"Đúng. `shouldn't + động từ` = không nên.",
-				"`should` không đi với `don't`.",
-				"Sau `shouldn't` dùng động từ gốc."
+				"Emma nói tranh của mình trông lạ.",
+				"Emma không hỏi về rau.",
+				"Emma đồng ý cho xem.",
+				"Đúng. Emma nói đùa về tay nghề của mình."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1082,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ laugh.` (đừng cười nha)",
-					"en": "Choose the correct word: `You ___ laugh.` (please do not)"
+					"vi": "Emma nói `you shouldn't laugh if the trees look like broccoli` để làm gì?",
+					"en": "Why does Emma say `you shouldn't laugh if the trees look like broccoli`?"
 				},
 				"options": [
 					{
-						"vi": "`shouldn't to`",
-						"en": "`shouldn't to`"
+						"vi": "Để khoe tranh đẹp",
+						"en": "To say her pictures are beautiful"
 					},
 					{
-						"vi": "`shouldn't`",
-						"en": "`shouldn't`"
+						"vi": "Để hỏi Ben thích rau gì",
+						"en": "To ask which vegetable Ben likes"
 					},
 					{
-						"vi": "`don't should`",
-						"en": "`don't should`"
+						"vi": "Để từ chối cho xem tranh",
+						"en": "To refuse to show them"
 					},
 					{
-						"vi": "`shouldn't laughing`",
-						"en": "`shouldn't laughing`"
+						"vi": "Để đùa rằng tranh của cô ấy chưa đẹp",
+						"en": "To joke that her pictures are not good yet"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `shouldn't` không thêm `to`.",
-						"en": "Do not add `to` after `shouldn't`."
+						"vi": "Emma nói tranh của mình trông lạ.",
+						"en": "Emma says her pictures look strange."
 					},
 					{
-						"vi": "Đúng. `shouldn't + động từ` = không nên.",
-						"en": "Correct. `shouldn't + verb` means it is not a good idea."
+						"vi": "Emma không hỏi về rau.",
+						"en": "Emma does not ask about vegetables."
 					},
 					{
-						"vi": "`should` không đi với `don't`.",
-						"en": "`should` does not take `don't`."
+						"vi": "Emma đồng ý cho xem.",
+						"en": "Emma agrees to show them."
 					},
 					{
-						"vi": "Sau `shouldn't` dùng động từ gốc.",
-						"en": "Use the base verb."
+						"vi": "Đúng. Emma nói đùa về tay nghề của mình.",
+						"en": "Correct. Emma jokes about her skill."
 					}
 				]
 			},
@@ -1038,7 +1128,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1176,24 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Sure, but you shouldn't laugh if the trees look like broccoli.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I played football.",
-				"What did you like doing?",
-				"I promise I won't. I can't even draw a simple house.",
-				"It helps me relax."
-			],
-			"answer": "I promise I won't. I can't even draw a simple house.",
-			"optionFeedback": [
-				"Câu này nói về đá bóng.",
-				"Đây là câu hỏi đầu bài.",
-				"Đúng. Ben hứa và tự nhận vẽ dở hơn.",
-				"Đây là lời Emma."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `Sure, but you shouldn't laugh if the trees look like broccoli.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `Sure, but you shouldn't laugh if the trees look like broccoli.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I played football.",
-						"en": "I played football."
-					},
-					{
-						"vi": "What did you like doing?",
-						"en": "What did you like doing?"
-					},
-					{
-						"vi": "I promise I won't. I can't even draw a simple house.",
-						"en": "I promise I won't. I can't even draw a simple house."
-					},
-					{
-						"vi": "It helps me relax.",
-						"en": "It helps me relax."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về đá bóng.",
-						"en": "This is about football."
-					},
-					{
-						"vi": "Đây là câu hỏi đầu bài.",
-						"en": "This is the opening question."
-					},
-					{
-						"vi": "Đúng. Ben hứa và tự nhận vẽ dở hơn.",
-						"en": "Correct. He promises."
-					},
-					{
-						"vi": "Đây là lời Emma.",
-						"en": "That is Emma's line."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "I promise I won't. I can't even draw a simple house.",
-			"scene": "/dialogue/walk-in-the-park/talking-about-themselves/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/talking-about-themselves/audio/ben-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
+			"question": "Emma nói `We could paint by the lake when the weather is cooler.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để rủ đi bơi",
-				"Để than trời nóng",
-				"Để bán tranh",
-				"Để rủ Ben vẽ chung"
+				"I stopped a long time ago.",
+				"I played football as a child.",
+				"Great idea. I'd love to try.",
+				"Your pictures look strange."
 			],
-			"answer": "Để rủ Ben vẽ chung",
+			"answer": "Great idea. I'd love to try.",
 			"optionFeedback": [
-				"Emma rủ vẽ.",
-				"Emma đang gợi ý.",
-				"Emma không bán gì.",
-				"Đúng. `We could paint…` là gợi ý."
+				"Câu này nói về bóng đá.",
+				"Câu này nói về thời thơ ấu.",
+				"Đúng. Ben vui vẻ nhận lời.",
+				"Câu này thiếu lịch sự."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1205,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma nói `We could paint by the lake when the weather is cooler.` Câu đáp nào hợp nhất?",
+					"en": "Emma says `We could paint by the lake when the weather is cooler.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để rủ đi bơi",
-						"en": "To suggest swimming"
+						"vi": "I stopped a long time ago.",
+						"en": "I stopped a long time ago."
 					},
 					{
-						"vi": "Để than trời nóng",
-						"en": "To complain about heat"
+						"vi": "I played football as a child.",
+						"en": "I played football as a child."
 					},
 					{
-						"vi": "Để bán tranh",
-						"en": "To sell a picture"
+						"vi": "Great idea. I'd love to try.",
+						"en": "Great idea. I'd love to try."
 					},
 					{
-						"vi": "Để rủ Ben vẽ chung",
-						"en": "To suggest painting together"
+						"vi": "Your pictures look strange.",
+						"en": "Your pictures look strange."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma rủ vẽ.",
-						"en": "She suggests painting."
+						"vi": "Câu này nói về bóng đá.",
+						"en": "This is about football."
 					},
 					{
-						"vi": "Emma đang gợi ý.",
-						"en": "She is making a suggestion."
+						"vi": "Câu này nói về thời thơ ấu.",
+						"en": "This is about childhood."
 					},
 					{
-						"vi": "Emma không bán gì.",
-						"en": "She is not selling."
+						"vi": "Đúng. Ben vui vẻ nhận lời.",
+						"en": "Correct. Ben happily agrees."
 					},
 					{
-						"vi": "Đúng. `We could paint…` là gợi ý.",
-						"en": "Correct. She suggests it."
+						"vi": "Câu này thiếu lịch sự.",
+						"en": "This is rude."
 					}
 				]
 			},
@@ -1252,31 +1267,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“fun” = vui.",
-						"“need” = cần.",
-						"“borrow” = mượn."
+						"`need to` = cần phải. Ben cần mượn cọ."
 					],
 					"en": [
 						"“fun” means enjoyable.",
-						"“need” means must have.",
-						"“borrow” means use and give back."
+						"`need to` means must have. Ben must borrow a brush."
 					]
 				}
 			},
 			"parts": [
 				"That sounds ",
 				", but I'll ",
-				" to ",
-				" a brush."
+				" borrow a brush."
 			],
 			"answers": [
 				"fun",
-				"need",
-				"borrow"
+				"need to"
 			],
 			"blankFeedback": [
 				"“fun” = vui.",
-				"“need” = cần.",
-				"“borrow” = mượn."
+				"`need to` = cần phải. Ben cần mượn cọ."
 			],
 			"speaker": "Ben",
 			"transcript": "That sounds fun, but I'll need to borrow a brush.",
@@ -1287,21 +1297,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `That sounds fun, but I'll need to borrow a brush.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben sẽ dùng cây cọ nào?",
 			"options": [
-				"No problem. I have two, so you can use the bigger one.",
-				"I loved riding my bike.",
-				"I promise I won't.",
-				"My pictures look strange."
+				"Cây lớn hơn",
+				"Cây nhỏ hơn",
+				"Cây mới mua",
+				"Cây của anh ấy"
 			],
-			"answer": "No problem. I have two, so you can use the bigger one.",
+			"answer": "Cây lớn hơn",
 			"optionFeedback": [
-				"Đúng. Emma cho Ben mượn cọ.",
-				"Câu này nói về xe đạp.",
-				"Đây là lời Ben.",
-				"Không đáp lời mượn cọ."
+				"Đúng. Emma nói `you can use the bigger one`.",
+				"Emma nói cây lớn hơn.",
+				"Ben mượn, không mua.",
+				"Ben cần mượn vì chưa có."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1323,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `That sounds fun, but I'll need to borrow a brush.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `That sounds fun, but I'll need to borrow a brush.` Which reply sounds most natural?"
+					"vi": "Ben sẽ dùng cây cọ nào?",
+					"en": "Which brush will Ben use?"
 				},
 				"options": [
 					{
-						"vi": "No problem. I have two, so you can use the bigger one.",
-						"en": "No problem. I have two, so you can use the bigger one."
+						"vi": "Cây lớn hơn",
+						"en": "The bigger one"
 					},
 					{
-						"vi": "I loved riding my bike.",
-						"en": "I loved riding my bike."
+						"vi": "Cây nhỏ hơn",
+						"en": "The smaller one"
 					},
 					{
-						"vi": "I promise I won't.",
-						"en": "I promise I won't."
+						"vi": "Cây mới mua",
+						"en": "A new one he buys"
 					},
 					{
-						"vi": "My pictures look strange.",
-						"en": "My pictures look strange."
+						"vi": "Cây của anh ấy",
+						"en": "His own brush"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma cho Ben mượn cọ.",
-						"en": "Correct. She lends him a brush."
+						"vi": "Đúng. Emma nói `you can use the bigger one`.",
+						"en": "Correct. Emma says `you can use the bigger one`."
 					},
 					{
-						"vi": "Câu này nói về xe đạp.",
-						"en": "This is about bikes."
+						"vi": "Emma nói cây lớn hơn.",
+						"en": "Emma says the bigger one."
 					},
 					{
-						"vi": "Đây là lời Ben.",
-						"en": "That is Ben's line."
+						"vi": "Ben mượn, không mua.",
+						"en": "Ben borrows, not buys."
 					},
 					{
-						"vi": "Không đáp lời mượn cọ.",
-						"en": "This does not answer."
+						"vi": "Ben cần mượn vì chưa có.",
+						"en": "Ben needs to borrow one."
 					}
 				]
 			},

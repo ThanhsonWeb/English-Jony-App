@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma chờ lấy hành lý ở băng chuyền số sáu. Ben kiểm tra thẻ hành lý nhưng vali của anh ấy mãi chưa ra.",
 		"scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
 		"thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/baggage-claim.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,12 +246,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`baggage claim` = nơi nhận hành lý sau chuyến bay.",
+						"`baggage claim` = khu nhận hành lý. Hai từ đi cùng nhau như một cụm.",
 						"“flight” = chuyến bay.",
 						"“belt” = băng chuyền chở hành lý."
 					],
 					"en": [
-						"`baggage claim` is where you collect bags after a flight.",
+						"`baggage claim` is the area where you collect bags. The two words work as one phrase.",
 						"“flight” is the trip by plane.",
 						"“belt” is the moving belt that carries bags."
 					]
@@ -259,17 +259,17 @@
 			},
 			"parts": [
 				"This is ",
-				" claim, and our ",
+				", and our ",
 				" is on ",
 				" six."
 			],
 			"answers": [
-				"baggage",
+				"baggage claim",
 				"flight",
 				"belt"
 			],
 			"blankFeedback": [
-				"`baggage claim` = nơi nhận hành lý sau chuyến bay.",
+				"`baggage claim` = khu nhận hành lý. Hai từ đi cùng nhau như một cụm.",
 				"“flight” = chuyến bay.",
 				"“belt” = băng chuyền chở hành lý."
 			],
@@ -328,6 +328,85 @@
 		},
 		{
 			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Ben cần gì ở khu nhận hành lý?",
+			"options": [
+				"Một cái túi mới",
+				"Một chiếc xe đẩy",
+				"Một tấm vé máy bay",
+				"Một chiếc taxi"
+			],
+			"answer": "Một chiếc xe đẩy",
+			"optionFeedback": [
+				"Ben không nói cần túi mới.",
+				"Đúng. Ben nói `I need a cart` vì vali rất nặng.",
+				"Họ đã đến nơi, không cần vé nữa.",
+				"Họ chưa ra khỏi khu nhận hành lý."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben cần gì ở khu nhận hành lý?",
+					"en": "What does Ben need at baggage claim?"
+				},
+				"options": [
+					{
+						"vi": "Một cái túi mới",
+						"en": "A new bag"
+					},
+					{
+						"vi": "Một chiếc xe đẩy",
+						"en": "A cart"
+					},
+					{
+						"vi": "Một tấm vé máy bay",
+						"en": "A plane ticket"
+					},
+					{
+						"vi": "Một chiếc taxi",
+						"en": "A taxi"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói cần túi mới.",
+						"en": "Ben does not say he needs a new bag."
+					},
+					{
+						"vi": "Đúng. Ben nói `I need a cart` vì vali rất nặng.",
+						"en": "Correct. Ben says `I need a cart` because his suitcase is heavy."
+					},
+					{
+						"vi": "Họ đã đến nơi, không cần vé nữa.",
+						"en": "They have arrived, so no ticket is needed."
+					},
+					{
+						"vi": "Họ chưa ra khỏi khu nhận hành lý.",
+						"en": "They have not left baggage claim yet."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Great. I packed a heavy suitcase, so I need a cart.",
+			"scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -375,7 +454,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-02.mp3"
 		},
 		{
-			"id": 4,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -391,31 +470,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“black” = màu đen, màu của vali.",
-						"“red” = màu đỏ, màu của thẻ hành lý.",
-						"`bag tag` = thẻ gắn trên hành lý."
+						"`bag tag` = thẻ hành lý dán trên vali. Hai từ đi cùng nhau như một cụm."
 					],
 					"en": [
 						"“black” is the color of the suitcase.",
-						"“red” is the color of the bag tag.",
-						"`bag tag` is the label on a bag."
+						"`bag tag` is the label on a suitcase. The two words work as one phrase."
 					]
 				}
 			},
 			"parts": [
 				"Okay. My suitcase is ",
-				", and it has a ",
-				" bag ",
+				", and it has a red ",
 				"."
 			],
 			"answers": [
 				"black",
-				"red",
-				"tag"
+				"bag tag"
 			],
 			"blankFeedback": [
 				"“black” = màu đen, màu của vali.",
-				"“red” = màu đỏ, màu của thẻ hành lý.",
-				"`bag tag` = thẻ gắn trên hành lý."
+				"`bag tag` = thẻ hành lý dán trên vali. Hai từ đi cùng nhau như một cụm."
 			],
 			"speaker": "Ben",
 			"transcript": "Okay. My suitcase is black, and it has a red bag tag.",
@@ -423,24 +497,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vali của Ben trông như thế nào?",
-			"options": [
-				"Màu đen và có thẻ đỏ",
-				"Màu đỏ và có thẻ đen",
-				"Màu xanh và có thẻ đỏ",
-				"Màu đen và có thẻ xanh"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Màu đen và có thẻ đỏ",
+			"question": "Vali của Ben trông thế nào?",
+			"options": [
+				"Màu đỏ, có thẻ hành lý màu đen",
+				"Màu xanh, có thẻ hành lý màu đỏ",
+				"Màu đen, không có thẻ",
+				"Màu đen, có thẻ hành lý màu đỏ"
+			],
+			"answer": "Màu đen, có thẻ hành lý màu đỏ",
 			"optionFeedback": [
-				"Đúng. Ben nói `black, and it has a red bag tag`.",
-				"Ben nói vali màu đen, thẻ màu đỏ, không phải ngược lại.",
-				"Vali màu đen, không phải xanh.",
-				"Thẻ của Ben màu đỏ. Thẻ xanh là của chiếc vali khác."
+				"Màu sắc bị đảo ngược so với lời Ben nói.",
+				"Màu thẻ này sai, thẻ của Ben màu đỏ.",
+				"Ben có nhắc đến thẻ hành lý.",
+				"Đúng. Ben nói vali màu đen và có thẻ đỏ."
 			],
 			"localized": {
 				"title": {
@@ -452,43 +530,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vali của Ben trông như thế nào?",
+					"vi": "Vali của Ben trông thế nào?",
 					"en": "What does Ben's suitcase look like?"
 				},
 				"options": [
 					{
-						"vi": "Màu đen và có thẻ đỏ",
-						"en": "Black with a red tag"
+						"vi": "Màu đỏ, có thẻ hành lý màu đen",
+						"en": "Red, with a black bag tag"
 					},
 					{
-						"vi": "Màu đỏ và có thẻ đen",
-						"en": "Red with a black tag"
+						"vi": "Màu xanh, có thẻ hành lý màu đỏ",
+						"en": "Blue, with a red bag tag"
 					},
 					{
-						"vi": "Màu xanh và có thẻ đỏ",
-						"en": "Blue with a red tag"
+						"vi": "Màu đen, không có thẻ",
+						"en": "Black, with no tag"
 					},
 					{
-						"vi": "Màu đen và có thẻ xanh",
-						"en": "Black with a blue tag"
+						"vi": "Màu đen, có thẻ hành lý màu đỏ",
+						"en": "Black, with a red bag tag"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ben nói `black, and it has a red bag tag`.",
-						"en": "Correct. Ben says `black, and it has a red bag tag`."
+						"vi": "Màu sắc bị đảo ngược so với lời Ben nói.",
+						"en": "The colors are reversed from what Ben says."
 					},
 					{
-						"vi": "Ben nói vali màu đen, thẻ màu đỏ, không phải ngược lại.",
-						"en": "Ben says the suitcase is black and the tag red, not the other way."
+						"vi": "Màu thẻ này sai, thẻ của Ben màu đỏ.",
+						"en": "This tag color is wrong, Ben's tag is red."
 					},
 					{
-						"vi": "Vali màu đen, không phải xanh.",
-						"en": "The suitcase is black, not blue."
+						"vi": "Ben có nhắc đến thẻ hành lý.",
+						"en": "Ben does mention a bag tag."
 					},
 					{
-						"vi": "Thẻ của Ben màu đỏ. Thẻ xanh là của chiếc vali khác.",
-						"en": "Ben's tag is red. The blue tag is on the other suitcase."
+						"vi": "Đúng. Ben nói vali màu đen và có thẻ đỏ.",
+						"en": "Correct. Ben says the suitcase is black with a red tag."
 					}
 				]
 			},
@@ -498,7 +576,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -546,24 +624,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-03.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 5,
+			"id": 8,
+			"dialogueLineId": 6,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Emma bảo Ben xem thẻ hành lý?",
-			"options": [
-				"Để biết giá của vali",
-				"Để tìm cổng lên máy bay",
-				"Vì nhiều vali đen trông giống nhau",
-				"Để gọi nhân viên"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "Vì nhiều vali đen trông giống nhau",
+			"question": "Ben nói `I think it's mine.` để làm gì?",
+			"options": [
+				"Để nói mình nghĩ chiếc vali đen đó là của mình",
+				"Để nhờ Emma lấy vali giúp",
+				"Để hỏi giờ máy bay hạ cánh",
+				"Để phàn nàn về băng chuyền"
+			],
+			"answer": "Để nói mình nghĩ chiếc vali đen đó là của mình",
 			"optionFeedback": [
-				"Thẻ hành lý không cho biết giá.",
-				"Họ đang ở nơi nhận hành lý, không phải ở cổng.",
-				"Đúng. Nhiều vali đen giống nhau nên cần xem thẻ để biết của ai.",
-				"Emma không gọi nhân viên ở lúc này."
+				"Đúng. Ben thấy một vali màu đen và nghĩ đó là vali của mình.",
+				"Ben không nhờ Emma lấy giúp.",
+				"Câu này không hỏi về giờ bay.",
+				"Ben không phàn nàn."
 			],
 			"localized": {
 				"title": {
@@ -575,53 +657,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Emma bảo Ben xem thẻ hành lý?",
-					"en": "Why does Emma tell Ben to check the tag?"
+					"vi": "Ben nói `I think it's mine.` để làm gì?",
+					"en": "Why does Ben say `I think it's mine.`?"
 				},
 				"options": [
 					{
-						"vi": "Để biết giá của vali",
-						"en": "To know the price of the suitcase"
+						"vi": "Để nói mình nghĩ chiếc vali đen đó là của mình",
+						"en": "To say he thinks the black suitcase is his"
 					},
 					{
-						"vi": "Để tìm cổng lên máy bay",
-						"en": "To find the gate"
+						"vi": "Để nhờ Emma lấy vali giúp",
+						"en": "To ask Emma to get the suitcase"
 					},
 					{
-						"vi": "Vì nhiều vali đen trông giống nhau",
-						"en": "Because many black suitcases look the same"
+						"vi": "Để hỏi giờ máy bay hạ cánh",
+						"en": "To ask when the plane landed"
 					},
 					{
-						"vi": "Để gọi nhân viên",
-						"en": "To call staff"
+						"vi": "Để phàn nàn về băng chuyền",
+						"en": "To complain about the belt"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Thẻ hành lý không cho biết giá.",
-						"en": "A bag tag does not show a price."
+						"vi": "Đúng. Ben thấy một vali màu đen và nghĩ đó là vali của mình.",
+						"en": "Correct. Ben sees a black suitcase and thinks it is his."
 					},
 					{
-						"vi": "Họ đang ở nơi nhận hành lý, không phải ở cổng.",
-						"en": "They are at baggage claim, not at a gate."
+						"vi": "Ben không nhờ Emma lấy giúp.",
+						"en": "Ben does not ask Emma to fetch it."
 					},
 					{
-						"vi": "Đúng. Nhiều vali đen giống nhau nên cần xem thẻ để biết của ai.",
-						"en": "Correct. Many black suitcases look alike, so the tag shows whose it is."
+						"vi": "Câu này không hỏi về giờ bay.",
+						"en": "This line is not about the flight time."
 					},
 					{
-						"vi": "Emma không gọi nhân viên ở lúc này.",
-						"en": "Emma does not call staff at this point."
+						"vi": "Ben không phàn nàn.",
+						"en": "Ben is not complaining."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "A lot of black suitcases look the same, so check the tag.",
+			"speaker": "Ben",
+			"transcript": "Wait, that one is black. I think it's mine.",
 			"scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-03.mp3"
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -669,24 +751,24 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-04.mp3"
 		},
 		{
-			"id": 9,
-			"dialogueLineId": 7,
+			"id": 10,
+			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao chiếc vali đen đó không phải của Ben?",
+			"question": "Ben nói `Mine has a red tag, not a blue one.` Câu đáp nào tự nhiên nhất?",
 			"options": [
-				"Nó quá nhỏ",
-				"Nó quá nặng",
-				"Nó màu trắng",
-				"Thẻ của nó màu xanh"
+				"Here is my cart.",
+				"Flight 52 uses belt six.",
+				"Okay. Let's keep looking.",
+				"It weighs forty-eight pounds."
 			],
-			"answer": "Thẻ của nó màu xanh",
+			"answer": "Okay. Let's keep looking.",
 			"optionFeedback": [
-				"Emma không nói về kích thước.",
-				"Emma không nói về cân nặng.",
-				"Chiếc vali màu đen, không phải trắng.",
-				"Đúng. Emma nói `The tag is blue`, còn thẻ của Ben màu đỏ."
+				"Cái xe đẩy không giúp tìm vali.",
+				"Câu này nói về chuyến bay, không đáp lại Ben.",
+				"Đúng. Emma đồng ý và rủ nhau tìm tiếp.",
+				"Câu này nói về cân nặng, không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -698,53 +780,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao chiếc vali đen đó không phải của Ben?",
-					"en": "Why is that black suitcase not Ben's?"
+					"vi": "Ben nói `Mine has a red tag, not a blue one.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `Mine has a red tag, not a blue one.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "Nó quá nhỏ",
-						"en": "It is too small"
+						"vi": "Here is my cart.",
+						"en": "Here is my cart."
 					},
 					{
-						"vi": "Nó quá nặng",
-						"en": "It is too heavy"
+						"vi": "Flight 52 uses belt six.",
+						"en": "Flight 52 uses belt six."
 					},
 					{
-						"vi": "Nó màu trắng",
-						"en": "It is white"
+						"vi": "Okay. Let's keep looking.",
+						"en": "Okay. Let's keep looking."
 					},
 					{
-						"vi": "Thẻ của nó màu xanh",
-						"en": "Its tag is blue"
+						"vi": "It weighs forty-eight pounds.",
+						"en": "It weighs forty-eight pounds."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không nói về kích thước.",
-						"en": "Emma does not talk about size."
+						"vi": "Cái xe đẩy không giúp tìm vali.",
+						"en": "The cart does not help find the suitcase."
 					},
 					{
-						"vi": "Emma không nói về cân nặng.",
-						"en": "Emma does not talk about weight."
+						"vi": "Câu này nói về chuyến bay, không đáp lại Ben.",
+						"en": "This is about the flight, not a reply to Ben."
 					},
 					{
-						"vi": "Chiếc vali màu đen, không phải trắng.",
-						"en": "The suitcase is black, not white."
+						"vi": "Đúng. Emma đồng ý và rủ nhau tìm tiếp.",
+						"en": "Correct. Emma agrees and suggests looking further."
 					},
 					{
-						"vi": "Đúng. Emma nói `The tag is blue`, còn thẻ của Ben màu đỏ.",
-						"en": "Correct. Emma says `The tag is blue`, but Ben's tag is red."
+						"vi": "Câu này nói về cân nặng, không liên quan.",
+						"en": "This is about weight, not related."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "Let me see. The tag is blue, so it isn't yours.",
+			"speaker": "Ben",
+			"transcript": "You're right. Mine has a red tag, not a blue one.",
 			"scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-04.mp3"
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -759,31 +841,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“people” = người, nhiều người.",
-						"“picked” là quá khứ của pick: `picked up` = đã lấy lên.",
+						"`picked up` là quá khứ của `pick up` = lấy đi. Nó nói về việc đã xảy ra.",
 						"“ago” = trước đây. `ten minutes ago` là mười phút trước."
 					],
 					"en": [
-						"“people” means many persons.",
-						"“picked” is the past of pick: `picked up` means took.",
+						"`picked up` is the past of `pick up`, meaning collected. It tells about something finished.",
 						"“ago” means in the past. `ten minutes ago` is ten minutes before now."
 					]
 				}
 			},
 			"parts": [
-				"Many ",
-				" ",
-				" up their bags ten minutes ",
+				"Many people ",
+				" their bags ten minutes ",
 				"."
 			],
 			"answers": [
-				"people",
-				"picked",
+				"picked up",
 				"ago"
 			],
 			"blankFeedback": [
-				"“people” = người, nhiều người.",
-				"“picked” là quá khứ của pick: `picked up` = đã lấy lên.",
+				"`picked up` là quá khứ của `pick up` = lấy đi. Nó nói về việc đã xảy ra.",
 				"“ago” = trước đây. `ten minutes ago` là mười phút trước."
 			],
 			"speaker": "Emma",
@@ -792,24 +869,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-05.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Many people picked up their bags ten minutes ___.`",
-			"options": [
-				"`before`",
-				"`ago`",
-				"`last`",
-				"`since`"
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "`ago`",
+			"question": "Chọn từ đúng: `Ben ___ at the belt fifteen minutes ago.`",
+			"options": [
+				"`wait`",
+				"`waits`",
+				"`waited`",
+				"`waiting`"
+			],
+			"answer": "`waited`",
 			"optionFeedback": [
-				"`before` không đứng cuối câu sau `ten minutes` như vậy.",
-				"Đúng. `ten minutes ago` = mười phút trước, dùng với quá khứ đơn.",
-				"`last` dùng trước danh từ, như `last week`.",
-				"`since` không dùng với quá khứ đơn theo cách này."
+				"`wait` là dạng gốc, không nói về việc đã xảy ra.",
+				"`waits` là hiện tại, không đi với `ago`.",
+				"Đúng. Với `ago`, ta dùng quá khứ đơn: `waited`.",
+				"`waiting` cần có `is` hoặc `was` đi kèm."
 			],
 			"localized": {
 				"title": {
@@ -821,43 +902,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Many people picked up their bags ten minutes ___.`",
-					"en": "Choose the correct word: `Many people picked up their bags ten minutes ___.`"
+					"vi": "Chọn từ đúng: `Ben ___ at the belt fifteen minutes ago.`",
+					"en": "Choose the correct word: `Ben ___ at the belt fifteen minutes ago.`"
 				},
 				"options": [
 					{
-						"vi": "`before`",
-						"en": "`before`"
+						"vi": "`wait`",
+						"en": "`wait`"
 					},
 					{
-						"vi": "`ago`",
-						"en": "`ago`"
+						"vi": "`waits`",
+						"en": "`waits`"
 					},
 					{
-						"vi": "`last`",
-						"en": "`last`"
+						"vi": "`waited`",
+						"en": "`waited`"
 					},
 					{
-						"vi": "`since`",
-						"en": "`since`"
+						"vi": "`waiting`",
+						"en": "`waiting`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`before` không đứng cuối câu sau `ten minutes` như vậy.",
-						"en": "`before` does not end the phrase after `ten minutes` like this."
+						"vi": "`wait` là dạng gốc, không nói về việc đã xảy ra.",
+						"en": "`wait` is the base form and does not show it is finished."
 					},
 					{
-						"vi": "Đúng. `ten minutes ago` = mười phút trước, dùng với quá khứ đơn.",
-						"en": "Correct. `ten minutes ago` goes with the past simple."
+						"vi": "`waits` là hiện tại, không đi với `ago`.",
+						"en": "`waits` is present and does not go with `ago`."
 					},
 					{
-						"vi": "`last` dùng trước danh từ, như `last week`.",
-						"en": "`last` goes before a noun, as in `last week`."
+						"vi": "Đúng. Với `ago`, ta dùng quá khứ đơn: `waited`.",
+						"en": "Correct. With `ago`, we use the past simple: `waited`."
 					},
 					{
-						"vi": "`since` không dùng với quá khứ đơn theo cách này.",
-						"en": "`since` does not work this way with the past simple."
+						"vi": "`waiting` cần có `is` hoặc `was` đi kèm.",
+						"en": "`waiting` needs `is` or `was` with it."
 					}
 				]
 			},
@@ -867,7 +948,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/emma-05.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,24 +996,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
-			"dialogueLineId": 10,
+			"id": 14,
+			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben đã chờ bao lâu?",
+			"playLineIds": [
+				10,
+				11
+			],
+			"question": "Ben đã đợi ở băng chuyền bao lâu?",
 			"options": [
-				"Năm phút",
-				"Mười phút",
 				"Mười lăm phút",
-				"Hai mươi phút"
+				"Mười phút",
+				"Một giờ",
+				"Năm phút"
 			],
 			"answer": "Mười lăm phút",
 			"optionFeedback": [
-				"Con số này sai. Ben nói `fifteen minutes`.",
-				"Mười phút là thời gian người khác đã lấy hành lý, không phải thời gian Ben chờ.",
 				"Đúng. Ben nói `I waited here for fifteen minutes`.",
-				"Con số này sai. Ben nói `fifteen minutes`."
+				"Mười phút là thời gian những người khác đã lấy xong hành lý.",
+				"Ben không đợi lâu đến vậy.",
+				"Con số này sai, là mười lăm phút."
 			],
 			"localized": {
 				"title": {
@@ -944,118 +1029,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben đã chờ bao lâu?",
-					"en": "How long did Ben wait?"
+					"vi": "Ben đã đợi ở băng chuyền bao lâu?",
+					"en": "How long did Ben wait at the belt?"
 				},
 				"options": [
 					{
-						"vi": "Năm phút",
-						"en": "Five minutes"
+						"vi": "Mười lăm phút",
+						"en": "Fifteen minutes"
 					},
 					{
 						"vi": "Mười phút",
 						"en": "Ten minutes"
 					},
 					{
-						"vi": "Mười lăm phút",
-						"en": "Fifteen minutes"
+						"vi": "Một giờ",
+						"en": "One hour"
 					},
 					{
-						"vi": "Hai mươi phút",
-						"en": "Twenty minutes"
+						"vi": "Năm phút",
+						"en": "Five minutes"
 					}
 				],
 				"optionFeedback": [
-					{
-						"vi": "Con số này sai. Ben nói `fifteen minutes`.",
-						"en": "This is wrong. Ben says `fifteen minutes`."
-					},
-					{
-						"vi": "Mười phút là thời gian người khác đã lấy hành lý, không phải thời gian Ben chờ.",
-						"en": "Ten minutes is how long ago others took bags, not Ben's waiting time."
-					},
 					{
 						"vi": "Đúng. Ben nói `I waited here for fifteen minutes`.",
 						"en": "Correct. Ben says `I waited here for fifteen minutes`."
 					},
 					{
-						"vi": "Con số này sai. Ben nói `fifteen minutes`.",
-						"en": "This is wrong. Ben says `fifteen minutes`."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "I waited here for fifteen minutes, but I still don't see mine.",
-			"scene": "/dialogue/arriving-in-chicago-v6/baggage-claim/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/baggage-claim/audio/ben-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `I waited here for fifteen minutes, but I still don't see mine.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Here they are.",
-				"It's a red tag.",
-				"Don't worry. Maybe it will come soon.",
-				"Next, please."
-			],
-			"answer": "Don't worry. Maybe it will come soon.",
-			"optionFeedback": [
-				"`Here they are.` dùng khi đưa giấy tờ.",
-				"Câu này không an ủi Ben.",
-				"Đúng. Emma an ủi Ben và nói vali có thể sắp ra.",
-				"`Next, please.` là câu của nhân viên."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói `I waited here for fifteen minutes, but I still don't see mine.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `I waited here for fifteen minutes, but I still don't see mine.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Here they are.",
-						"en": "Here they are."
+						"vi": "Mười phút là thời gian những người khác đã lấy xong hành lý.",
+						"en": "Ten minutes is when the other people took their bags."
 					},
 					{
-						"vi": "It's a red tag.",
-						"en": "It's a red tag."
+						"vi": "Ben không đợi lâu đến vậy.",
+						"en": "Ben did not wait that long."
 					},
 					{
-						"vi": "Don't worry. Maybe it will come soon.",
-						"en": "Don't worry. Maybe it will come soon."
-					},
-					{
-						"vi": "Next, please.",
-						"en": "Next, please."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`Here they are.` dùng khi đưa giấy tờ.",
-						"en": "`Here they are.` is for handing over papers."
-					},
-					{
-						"vi": "Câu này không an ủi Ben.",
-						"en": "This does not comfort Ben."
-					},
-					{
-						"vi": "Đúng. Emma an ủi Ben và nói vali có thể sắp ra.",
-						"en": "Correct. Emma comforts Ben and says the suitcase may come soon."
-					},
-					{
-						"vi": "`Next, please.` là câu của nhân viên.",
-						"en": "`Next, please.` is what staff say."
+						"vi": "Con số này sai, là mười lăm phút.",
+						"en": "This number is wrong, it is fifteen minutes."
 					}
 				]
 			},
@@ -1130,30 +1140,30 @@
 					"vi": [
 						"`should` = nên. Emma đưa ra lời khuyên.",
 						"“someone” = ai đó.",
-						"“desk” = quầy. `airline desk` là quầy của hãng hàng không."
+						"`airline desk` = quầy của hãng bay. Hai từ đi cùng nhau như một cụm."
 					],
 					"en": [
 						"`should` gives advice.",
 						"“someone” means a person we do not name.",
-						"“desk” is a counter. `airline desk` is the airline's counter."
+						"`airline desk` is the counter of the airline. The two words work as one phrase."
 					]
 				}
 			},
 			"parts": [
 				"Oh no. We ",
 				" ask ",
-				" at the airline ",
+				" at the ",
 				"."
 			],
 			"answers": [
 				"should",
 				"someone",
-				"desk"
+				"airline desk"
 			],
 			"blankFeedback": [
 				"`should` = nên. Emma đưa ra lời khuyên.",
 				"“someone” = ai đó.",
-				"“desk” = quầy. `airline desk` là quầy của hãng hàng không."
+				"`airline desk` = quầy của hãng bay. Hai từ đi cùng nhau như một cụm."
 			],
 			"speaker": "Emma",
 			"transcript": "Oh no. We should ask someone at the airline desk.",
@@ -1164,21 +1174,25 @@
 			"id": 17,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `We ___ ask someone at the airline desk.`",
-			"options": [
-				"`did`",
-				"`are`",
-				"`should`",
-				"`shoulds`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "`should`",
+			"question": "Emma nói `We should ask someone at the airline desk.` để làm gì?",
+			"options": [
+				"Để mua vé máy bay mới",
+				"Để hỏi đường ra cửa",
+				"Để đổi chỗ ngồi",
+				"Để gợi ý nhờ nhân viên hãng bay giúp tìm vali"
+			],
+			"answer": "Để gợi ý nhờ nhân viên hãng bay giúp tìm vali",
 			"optionFeedback": [
-				"`did` không đi với động từ nguyên mẫu như thế này để cho lời khuyên.",
-				"`are ask` không đúng ngữ pháp.",
-				"Đúng. `should + động từ` dùng để cho lời khuyên.",
-				"`should` không thêm -s."
+				"Emma không nói về việc mua vé.",
+				"Họ chưa định ra khỏi sân bay.",
+				"Chuyện chỗ ngồi đã qua rồi.",
+				"Đúng. Băng chuyền đã dừng nhưng vali chưa thấy, nên Emma khuyên hỏi nhân viên."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1204,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `We ___ ask someone at the airline desk.`",
-					"en": "Choose the correct word: `We ___ ask someone at the airline desk.`"
+					"vi": "Emma nói `We should ask someone at the airline desk.` để làm gì?",
+					"en": "Why does Emma say `We should ask someone at the airline desk.`?"
 				},
 				"options": [
 					{
-						"vi": "`did`",
-						"en": "`did`"
+						"vi": "Để mua vé máy bay mới",
+						"en": "To buy a new ticket"
 					},
 					{
-						"vi": "`are`",
-						"en": "`are`"
+						"vi": "Để hỏi đường ra cửa",
+						"en": "To ask the way out"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để đổi chỗ ngồi",
+						"en": "To change seats"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để gợi ý nhờ nhân viên hãng bay giúp tìm vali",
+						"en": "To suggest asking airline staff to find the suitcase"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`did` không đi với động từ nguyên mẫu như thế này để cho lời khuyên.",
-						"en": "`did` does not give advice like this."
+						"vi": "Emma không nói về việc mua vé.",
+						"en": "Emma does not talk about buying tickets."
 					},
 					{
-						"vi": "`are ask` không đúng ngữ pháp.",
-						"en": "`are ask` is not correct grammar."
+						"vi": "Họ chưa định ra khỏi sân bay.",
+						"en": "They are not leaving yet."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để cho lời khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Chuyện chỗ ngồi đã qua rồi.",
+						"en": "Seats are no longer a topic."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Đúng. Băng chuyền đã dừng nhưng vali chưa thấy, nên Emma khuyên hỏi nhân viên.",
+						"en": "Correct. The belt has stopped and the suitcase is not there, so Emma advises asking staff."
 					}
 				]
 			},
@@ -1241,19 +1255,19 @@
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `We should ask someone at the airline desk.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben nói `I hope they can find my suitcase quickly.` Câu đáp nào tự nhiên nhất?",
 			"options": [
-				"It's belt six.",
-				"You're right. I hope they can find my suitcase quickly.",
-				"I packed a heavy suitcase.",
-				"Here you are."
+				"Here is my cart.",
+				"Me too. Let's go to the desk now.",
+				"The tag is blue.",
+				"It was ten minutes ago."
 			],
-			"answer": "You're right. I hope they can find my suitcase quickly.",
+			"answer": "Me too. Let's go to the desk now.",
 			"optionFeedback": [
-				"Đây là số băng chuyền, không đáp lại lời đề nghị.",
-				"Đúng. Ben đồng ý và hy vọng họ tìm được vali.",
-				"Câu này không đáp lại lời đề nghị.",
-				"`Here you are.` dùng khi đưa đồ."
+				"Cái xe đẩy không giúp tìm vali.",
+				"Đúng. Emma đồng ý và rủ Ben đến quầy ngay.",
+				"Thẻ xanh là của vali khác, không trả lời Ben.",
+				"Câu này không đáp lại lời hy vọng của Ben."
 			],
 			"localized": {
 				"title": {
@@ -1265,43 +1279,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `We should ask someone at the airline desk.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `We should ask someone at the airline desk.` Which reply sounds most natural?"
+					"vi": "Ben nói `I hope they can find my suitcase quickly.` Câu đáp nào tự nhiên nhất?",
+					"en": "Ben says `I hope they can find my suitcase quickly.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "It's belt six.",
-						"en": "It's belt six."
+						"vi": "Here is my cart.",
+						"en": "Here is my cart."
 					},
 					{
-						"vi": "You're right. I hope they can find my suitcase quickly.",
-						"en": "You're right. I hope they can find my suitcase quickly."
+						"vi": "Me too. Let's go to the desk now.",
+						"en": "Me too. Let's go to the desk now."
 					},
 					{
-						"vi": "I packed a heavy suitcase.",
-						"en": "I packed a heavy suitcase."
+						"vi": "The tag is blue.",
+						"en": "The tag is blue."
 					},
 					{
-						"vi": "Here you are.",
-						"en": "Here you are."
+						"vi": "It was ten minutes ago.",
+						"en": "It was ten minutes ago."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là số băng chuyền, không đáp lại lời đề nghị.",
-						"en": "This is a belt number, not a reply to the idea."
+						"vi": "Cái xe đẩy không giúp tìm vali.",
+						"en": "The cart will not help find the suitcase."
 					},
 					{
-						"vi": "Đúng. Ben đồng ý và hy vọng họ tìm được vali.",
-						"en": "Correct. Ben agrees and hopes they can find the suitcase."
+						"vi": "Đúng. Emma đồng ý và rủ Ben đến quầy ngay.",
+						"en": "Correct. Emma agrees and suggests going to the desk."
 					},
 					{
-						"vi": "Câu này không đáp lại lời đề nghị.",
-						"en": "This does not reply to the idea."
+						"vi": "Thẻ xanh là của vali khác, không trả lời Ben.",
+						"en": "A blue tag belongs to another bag and does not answer Ben."
 					},
 					{
-						"vi": "`Here you are.` dùng khi đưa đồ.",
-						"en": "`Here you are.` is for handing something over."
+						"vi": "Câu này không đáp lại lời hy vọng của Ben.",
+						"en": "This does not answer Ben's hope."
 					}
 				]
 			},

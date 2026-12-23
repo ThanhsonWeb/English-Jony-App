@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma so sánh hai loại phô mai, đọc nhãn rồi chọn cà chua. Emma đi hỏi về bánh mì tươi trong lúc Ben chờ với giỏ hàng.",
 		"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
 		"thumbnail": "/dialogue/grocery-store/thumbnails/choosing-food.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -247,30 +247,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“but” = nhưng. Nối hai ý: trông ngon nhưng chưa chọn được.",
-						"“decide” = quyết định, chọn. `can't decide` = chưa chọn được.",
+						"`which one` = cái nào. Emma chưa biết chọn miếng phô mai nào.",
 						"“buy” = mua. `which one to buy` = nên mua loại nào."
 					],
 					"en": [
 						"“but” joins two ideas: they look good, but she cannot choose.",
-						"“decide” means to choose.",
+						"`which one` asks about a choice. Emma cannot pick a cheese.",
 						"“buy” means to get with money: `which one to buy`."
 					]
 				}
 			},
 			"parts": [
 				"These two cheeses look good, ",
-				" I can't ",
-				" which one to ",
+				" I can't decide ",
+				" to ",
 				"."
 			],
 			"answers": [
 				"but",
-				"decide",
+				"which one",
 				"buy"
 			],
 			"blankFeedback": [
 				"“but” = nhưng. Nối hai ý: trông ngon nhưng chưa chọn được.",
-				"“decide” = quyết định, chọn. `can't decide` = chưa chọn được.",
+				"`which one` = cái nào. Emma chưa biết chọn miếng phô mai nào.",
 				"“buy” = mua. `which one to buy` = nên mua loại nào."
 			],
 			"speaker": "Emma",
@@ -330,21 +330,25 @@
 			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để hỏi giá phô mai",
-				"Để từ chối mua phô mai",
-				"Để so sánh hai loại phô mai",
-				"Để nhờ nhân viên giúp"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để so sánh hai loại phô mai",
+			"question": "Miếng phô mai lớn khác miếng nhỏ thế nào?",
+			"options": [
+				"Rẻ hơn và nhạt hơn",
+				"Đắt hơn nhưng vị đậm hơn",
+				"Nhỏ hơn và tươi hơn",
+				"Giống hệt miếng nhỏ"
+			],
+			"answer": "Đắt hơn nhưng vị đậm hơn",
 			"optionFeedback": [
-				"Ben không hỏi giá. Anh so sánh hai loại.",
-				"Ben không từ chối. Họ vẫn đang chọn.",
-				"Đúng. Ben nói loại to đắt hơn và vị đậm hơn.",
-				"Trong câu này không có nhân viên."
+				"Ben nói miếng lớn đắt hơn.",
+				"Đúng. Ben nói `more expensive, but it has a stronger taste`.",
+				"Miếng nhỏ mới là miếng tươi hơn.",
+				"Hai miếng khác nhau."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Miếng phô mai lớn khác miếng nhỏ thế nào?",
+					"en": "How is the big cheese different?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi giá phô mai",
-						"en": "To ask the price of the cheese"
+						"vi": "Rẻ hơn và nhạt hơn",
+						"en": "Cheaper and milder"
 					},
 					{
-						"vi": "Để từ chối mua phô mai",
-						"en": "To refuse to buy cheese"
+						"vi": "Đắt hơn nhưng vị đậm hơn",
+						"en": "More expensive but stronger in taste"
 					},
 					{
-						"vi": "Để so sánh hai loại phô mai",
-						"en": "To compare the two cheeses"
+						"vi": "Nhỏ hơn và tươi hơn",
+						"en": "Smaller and fresher"
 					},
 					{
-						"vi": "Để nhờ nhân viên giúp",
-						"en": "To ask a worker for help"
+						"vi": "Giống hệt miếng nhỏ",
+						"en": "The same as the small one"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben không hỏi giá. Anh so sánh hai loại.",
-						"en": "Ben does not ask a price. He compares the two."
+						"vi": "Ben nói miếng lớn đắt hơn.",
+						"en": "Ben says the big one costs more."
 					},
 					{
-						"vi": "Ben không từ chối. Họ vẫn đang chọn.",
-						"en": "Ben does not refuse. They are still choosing."
+						"vi": "Đúng. Ben nói `more expensive, but it has a stronger taste`.",
+						"en": "Correct. Ben says `more expensive, but it has a stronger taste`."
 					},
 					{
-						"vi": "Đúng. Ben nói loại to đắt hơn và vị đậm hơn.",
-						"en": "Correct. Ben says the big one costs more and tastes stronger."
+						"vi": "Miếng nhỏ mới là miếng tươi hơn.",
+						"en": "The small one is the fresher one."
 					},
 					{
-						"vi": "Trong câu này không có nhân viên.",
-						"en": "There is no worker in this line."
+						"vi": "Hai miếng khác nhau.",
+						"en": "They are different."
 					}
 				]
 			},
@@ -451,6 +455,85 @@
 		},
 		{
 			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Nhãn nói gì về miếng phô mai nhỏ?",
+			"options": [
+				"Nó rẻ hơn",
+				"Nó cũ hơn",
+				"Nó đậm vị hơn",
+				"Nó tươi hơn"
+			],
+			"answer": "Nó tươi hơn",
+			"optionFeedback": [
+				"Nhãn không nói về giá.",
+				"Nhãn nói tươi hơn, không phải cũ hơn.",
+				"Miếng lớn mới có vị đậm hơn.",
+				"Đúng. Emma đọc `the small one is fresher`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Nhãn nói gì về miếng phô mai nhỏ?",
+					"en": "What does the label say about the small cheese?"
+				},
+				"options": [
+					{
+						"vi": "Nó rẻ hơn",
+						"en": "It is cheaper"
+					},
+					{
+						"vi": "Nó cũ hơn",
+						"en": "It is older"
+					},
+					{
+						"vi": "Nó đậm vị hơn",
+						"en": "It has a stronger taste"
+					},
+					{
+						"vi": "Nó tươi hơn",
+						"en": "It is fresher"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Nhãn không nói về giá.",
+						"en": "The label does not mention price."
+					},
+					{
+						"vi": "Nhãn nói tươi hơn, không phải cũ hơn.",
+						"en": "The label says fresher, not older."
+					},
+					{
+						"vi": "Miếng lớn mới có vị đậm hơn.",
+						"en": "The big one has a stronger taste."
+					},
+					{
+						"vi": "Đúng. Emma đọc `the small one is fresher`.",
+						"en": "Correct. Emma reads `the small one is fresher`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Let me read the label first. It says the small one is fresher.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-02.mp3"
+		},
+		{
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -467,30 +550,30 @@
 					"vi": [
 						"“take” = lấy. `take the small one` = lấy loại nhỏ.",
 						"“because” = vì. Từ này giải thích lý do.",
-						"`a little` = một ít. Dùng cho thứ không đếm được."
+						"`a little` = một ít. Họ chỉ cần một lượng nhỏ."
 					],
 					"en": [
 						"“take” means to choose and get it.",
 						"“because” gives a reason.",
-						"`a little` means a small amount."
+						"`a little` means a small amount. They only need a small amount."
 					]
 				}
 			},
 			"parts": [
 				"Then we should ",
 				" the small one, ",
-				" we only need a ",
+				" we only need ",
 				"."
 			],
 			"answers": [
 				"take",
 				"because",
-				"little"
+				"a little"
 			],
 			"blankFeedback": [
 				"“take” = lấy. `take the small one` = lấy loại nhỏ.",
 				"“because” = vì. Từ này giải thích lý do.",
-				"`a little` = một ít. Dùng cho thứ không đếm được."
+				"`a little` = một ít. Họ chỉ cần một lượng nhỏ."
 			],
 			"speaker": "Ben",
 			"transcript": "Then we should take the small one, because we only need a little.",
@@ -498,24 +581,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Then we ___ take the small one.`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`should taking`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "`should`",
+			"question": "Ben nói `because we only need a little` để làm gì?",
+			"options": [
+				"Để giải thích vì sao chọn miếng nhỏ",
+				"Để hỏi giá miếng nhỏ",
+				"Để từ chối mua phô mai",
+				"Để nhờ Emma chọn rau"
+			],
+			"answer": "Để giải thích vì sao chọn miếng nhỏ",
 			"optionFeedback": [
-				"Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc, không thêm -ing."
+				"Đúng. Họ chỉ cần ít nên lấy miếng nhỏ.",
+				"Ben không hỏi giá.",
+				"Ben vẫn mua phô mai.",
+				"Ben chưa nói về rau ở câu này."
 			],
 			"localized": {
 				"title": {
@@ -527,43 +614,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Then we ___ take the small one.`",
-					"en": "Choose the correct word: `Then we ___ take the small one.`"
+					"vi": "Ben nói `because we only need a little` để làm gì?",
+					"en": "Why does Ben say `because we only need a little`?"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để giải thích vì sao chọn miếng nhỏ",
+						"en": "To explain why they take the small one"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để hỏi giá miếng nhỏ",
+						"en": "To ask the price of the small one"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để từ chối mua phô mai",
+						"en": "To refuse to buy cheese"
 					},
 					{
-						"vi": "`should taking`",
-						"en": "`should taking`"
+						"vi": "Để nhờ Emma chọn rau",
+						"en": "To ask Emma to choose vegetables"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
-						"en": "Correct. `should + verb` makes a friendly suggestion."
+						"vi": "Đúng. Họ chỉ cần ít nên lấy miếng nhỏ.",
+						"en": "Correct. They need little, so they take the small one."
 					},
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Ben không hỏi giá.",
+						"en": "Ben does not ask the price."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Ben vẫn mua phô mai.",
+						"en": "Ben still buys cheese."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc, không thêm -ing.",
-						"en": "After `should`, use the base verb without -ing."
+						"vi": "Ben chưa nói về rau ở câu này.",
+						"en": "Ben does not talk about vegetables here."
 					}
 				]
 			},
@@ -573,7 +660,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -588,108 +675,28 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“bought” là quá khứ của buy: tuần trước họ đã mua.",
-						"“much” = nhiều. `too much` = quá nhiều.",
+						"`too much` = quá nhiều. Tuần trước họ mua quá nhiều.",
 						"“threw” là quá khứ của throw. `threw away` = bỏ đi."
 					],
 					"en": [
-						"“bought” is the past of buy.",
-						"“much” means a lot: `too much`.",
+						"`too much` means more than needed. Last week they bought more than needed.",
 						"“threw” is the past of throw. `threw away` means put in the trash."
 					]
 				}
 			},
 			"parts": [
-				"Good point. Last week we ",
-				" too ",
+				"Good point. Last week we bought ",
 				" and ",
 				" some away."
 			],
 			"answers": [
-				"bought",
-				"much",
+				"too much",
 				"threw"
 			],
 			"blankFeedback": [
-				"“bought” là quá khứ của buy: tuần trước họ đã mua.",
-				"“much” = nhiều. `too much` = quá nhiều.",
+				"`too much` = quá nhiều. Tuần trước họ mua quá nhiều.",
 				"“threw” là quá khứ của throw. `threw away` = bỏ đi."
 			],
-			"speaker": "Emma",
-			"transcript": "Good point. Last week we bought too much and threw some away.",
-			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-03.mp3"
-		},
-		{
-			"id": 8,
-			"dialogueLineId": 5,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao tuần trước họ phải bỏ đồ ăn?",
-			"options": [
-				"Vì đồ ăn bị hỏng",
-				"Vì nhân viên làm rơi",
-				"Vì họ không thích",
-				"Vì họ đã mua quá nhiều"
-			],
-			"answer": "Vì họ đã mua quá nhiều",
-			"optionFeedback": [
-				"Emma không nói đồ ăn bị hỏng.",
-				"Không có nhân viên trong đoạn này.",
-				"Emma không nói về sở thích.",
-				"Đúng. Emma nói `we bought too much`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao tuần trước họ phải bỏ đồ ăn?",
-					"en": "Why did they throw food away last week?"
-				},
-				"options": [
-					{
-						"vi": "Vì đồ ăn bị hỏng",
-						"en": "Because the food was bad"
-					},
-					{
-						"vi": "Vì nhân viên làm rơi",
-						"en": "Because a worker dropped it"
-					},
-					{
-						"vi": "Vì họ không thích",
-						"en": "Because they did not like it"
-					},
-					{
-						"vi": "Vì họ đã mua quá nhiều",
-						"en": "Because they bought too much"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không nói đồ ăn bị hỏng.",
-						"en": "Emma does not say the food was bad."
-					},
-					{
-						"vi": "Không có nhân viên trong đoạn này.",
-						"en": "There is no worker in this part."
-					},
-					{
-						"vi": "Emma không nói về sở thích.",
-						"en": "Emma does not talk about taste."
-					},
-					{
-						"vi": "Đúng. Emma nói `we bought too much`.",
-						"en": "Correct. Emma says `we bought too much`."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "Good point. Last week we bought too much and threw some away.",
 			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
@@ -797,19 +804,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The red ones look ___.`",
-			"options": [
-				"`softer`",
-				"`more soft`",
-				"`softest`",
-				"`most soft`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more soft`",
+			"question": "Chọn từ đúng: `This chair is ___ than that chair.`",
+			"options": [
+				"`clean`",
+				"`cleanest`",
+				"`cleaner`",
+				"`more clean`"
+			],
+			"answer": "`cleaner`",
 			"optionFeedback": [
-				"Đúng. Từ ngắn như soft thêm `-er` để nói “mềm hơn”.",
-				"Từ ngắn như soft không dùng `more`. Hãy thêm `-er`.",
-				"`softest` là “mềm nhất”. Ở đây chỉ so hai loại.",
-				"Cách nói này không đúng. Dùng `softer`."
+				"`clean` là dạng gốc, chưa so sánh.",
+				"`cleanest` là so sánh nhất, không đi với `than`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `cleaner than`.",
+				"Từ ngắn như clean không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -821,43 +832,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The red ones look ___.`",
-					"en": "Choose the correct word: `The red ones look ___.`"
+					"vi": "Chọn từ đúng: `This chair is ___ than that chair.`",
+					"en": "Choose the correct word: `This chair is ___ than that chair.`"
 				},
 				"options": [
 					{
-						"vi": "`softer`",
-						"en": "`softer`"
+						"vi": "`clean`",
+						"en": "`clean`"
 					},
 					{
-						"vi": "`more soft`",
-						"en": "`more soft`"
+						"vi": "`cleanest`",
+						"en": "`cleanest`"
 					},
 					{
-						"vi": "`softest`",
-						"en": "`softest`"
+						"vi": "`cleaner`",
+						"en": "`cleaner`"
 					},
 					{
-						"vi": "`most soft`",
-						"en": "`most soft`"
+						"vi": "`more clean`",
+						"en": "`more clean`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Từ ngắn như soft thêm `-er` để nói “mềm hơn”.",
-						"en": "Correct. A short word like soft adds `-er` to mean “softer”."
+						"vi": "`clean` là dạng gốc, chưa so sánh.",
+						"en": "`clean` is the base form, not a comparison."
 					},
 					{
-						"vi": "Từ ngắn như soft không dùng `more`. Hãy thêm `-er`.",
-						"en": "A short word like soft does not use `more`. Add `-er`."
+						"vi": "`cleanest` là so sánh nhất, không đi với `than`.",
+						"en": "`cleanest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "`softest` là “mềm nhất”. Ở đây chỉ so hai loại.",
-						"en": "`softest` means the softest of all. Here we compare two kinds."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `cleaner than`.",
+						"en": "Correct. Short words add -er to compare: `cleaner than`."
 					},
 					{
-						"vi": "Cách nói này không đúng. Dùng `softer`.",
-						"en": "This is not correct. Use `softer`."
+						"vi": "Từ ngắn như clean không dùng `more`.",
+						"en": "Short words like clean do not use `more`."
 					}
 				]
 			},
@@ -916,23 +927,27 @@
 		},
 		{
 			"id": 13,
-			"dialogueLineId": 9,
+			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `I'll take six red ones, so we can make a salad tonight.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"That sounds nice. Do we need any lettuce or cucumbers as well?",
-				"The bread came out an hour ago.",
-				"I can't decide which one to buy.",
-				"Let me read the label first."
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "That sounds nice. Do we need any lettuce or cucumbers as well?",
+			"question": "Ben sẽ mua gì cho bữa tối nay?",
+			"options": [
+				"Sáu quả cà chua đỏ để làm salad",
+				"Hai ổ bánh mì",
+				"Một ít phô mai lớn",
+				"Một túi rau diếp"
+			],
+			"answer": "Sáu quả cà chua đỏ để làm salad",
 			"optionFeedback": [
-				"Đúng. Emma thấy ý hay và hỏi thêm về rau khác.",
-				"Câu này nói về bánh mì, chưa hợp lúc này.",
-				"Đây là câu về phô mai lúc trước.",
-				"Đây là câu về nhãn phô mai, không đáp lại Ben."
+				"Đúng. Ben nói `I'll take six red ones`.",
+				"Bánh mì họ mua sau.",
+				"Họ chọn miếng nhỏ.",
+				"Họ đã có đủ rau diếp ở nhà."
 			],
 			"localized": {
 				"title": {
@@ -944,43 +959,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `I'll take six red ones, so we can make a salad tonight.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `I'll take six red ones, so we can make a salad tonight.` Which reply sounds most natural?"
+					"vi": "Ben sẽ mua gì cho bữa tối nay?",
+					"en": "What will Ben buy for tonight?"
 				},
 				"options": [
 					{
-						"vi": "That sounds nice. Do we need any lettuce or cucumbers as well?",
-						"en": "That sounds nice. Do we need any lettuce or cucumbers as well?"
+						"vi": "Sáu quả cà chua đỏ để làm salad",
+						"en": "Six red tomatoes for a salad"
 					},
 					{
-						"vi": "The bread came out an hour ago.",
-						"en": "The bread came out an hour ago."
+						"vi": "Hai ổ bánh mì",
+						"en": "Two loaves of bread"
 					},
 					{
-						"vi": "I can't decide which one to buy.",
-						"en": "I can't decide which one to buy."
+						"vi": "Một ít phô mai lớn",
+						"en": "Some big cheese"
 					},
 					{
-						"vi": "Let me read the label first.",
-						"en": "Let me read the label first."
+						"vi": "Một túi rau diếp",
+						"en": "A bag of lettuce"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma thấy ý hay và hỏi thêm về rau khác.",
-						"en": "Correct. Emma likes the idea and asks about other vegetables."
+						"vi": "Đúng. Ben nói `I'll take six red ones`.",
+						"en": "Correct. Ben says `I'll take six red ones`."
 					},
 					{
-						"vi": "Câu này nói về bánh mì, chưa hợp lúc này.",
-						"en": "This is about bread and does not fit yet."
+						"vi": "Bánh mì họ mua sau.",
+						"en": "They buy bread later."
 					},
 					{
-						"vi": "Đây là câu về phô mai lúc trước.",
-						"en": "This is the earlier line about cheese."
+						"vi": "Họ chọn miếng nhỏ.",
+						"en": "They choose the small cheese."
 					},
 					{
-						"vi": "Đây là câu về nhãn phô mai, không đáp lại Ben.",
-						"en": "This is about the cheese label, not a reply to Ben."
+						"vi": "Họ đã có đủ rau diếp ở nhà.",
+						"en": "They have enough lettuce at home."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I'll take six red ones, so we can make a salad tonight.",
+			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-04.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi `Do we need any lettuce or cucumbers?` để làm gì?",
+			"options": [
+				"Để hỏi giá rau",
+				"Để nhờ Ben nấu ăn",
+				"Để kiểm tra có cần mua thêm rau không",
+				"Để than phiền về rau"
+			],
+			"answer": "Để kiểm tra có cần mua thêm rau không",
+			"optionFeedback": [
+				"Emma không hỏi giá.",
+				"Emma không nhờ nấu ăn.",
+				"Đúng. Emma muốn biết có thiếu rau không.",
+				"Emma không phàn nàn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi `Do we need any lettuce or cucumbers?` để làm gì?",
+					"en": "Why does Emma ask `Do we need any lettuce or cucumbers?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá rau",
+						"en": "To ask vegetable prices"
+					},
+					{
+						"vi": "Để nhờ Ben nấu ăn",
+						"en": "To ask Ben to cook"
+					},
+					{
+						"vi": "Để kiểm tra có cần mua thêm rau không",
+						"en": "To check if they need more vegetables"
+					},
+					{
+						"vi": "Để than phiền về rau",
+						"en": "To complain about vegetables"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không hỏi giá.",
+						"en": "Emma does not ask the price."
+					},
+					{
+						"vi": "Emma không nhờ nấu ăn.",
+						"en": "Emma does not ask Ben to cook."
+					},
+					{
+						"vi": "Đúng. Emma muốn biết có thiếu rau không.",
+						"en": "Correct. Emma wants to know if something is missing."
+					},
+					{
+						"vi": "Emma không phàn nàn.",
+						"en": "Emma is not complaining."
 					}
 				]
 			},
@@ -990,7 +1080,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1038,99 +1128,24 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-05.mp3"
 		},
 		{
-			"id": 15,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben nghĩ họ không cần mua thêm rau?",
-			"options": [
-				"Vì rau quá đắt",
-				"Vì Ben không thích rau",
-				"Vì nhà đã còn ít rau từ hôm qua",
-				"Vì siêu thị hết rau"
-			],
-			"answer": "Vì nhà đã còn ít rau từ hôm qua",
-			"optionFeedback": [
-				"Ben không nói về giá rau.",
-				"Ben không nói về sở thích.",
-				"Đúng. Ben nói `We had some yesterday`.",
-				"Không ai nói siêu thị hết rau."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Ben nghĩ họ không cần mua thêm rau?",
-					"en": "Why does Ben think they do not need more vegetables?"
-				},
-				"options": [
-					{
-						"vi": "Vì rau quá đắt",
-						"en": "Because vegetables are too expensive"
-					},
-					{
-						"vi": "Vì Ben không thích rau",
-						"en": "Because Ben does not like vegetables"
-					},
-					{
-						"vi": "Vì nhà đã còn ít rau từ hôm qua",
-						"en": "Because they still have some from yesterday"
-					},
-					{
-						"vi": "Vì siêu thị hết rau",
-						"en": "Because the store has no vegetables"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không nói về giá rau.",
-						"en": "Ben does not talk about the price."
-					},
-					{
-						"vi": "Ben không nói về sở thích.",
-						"en": "Ben does not say what he likes."
-					},
-					{
-						"vi": "Đúng. Ben nói `We had some yesterday`.",
-						"en": "Correct. Ben says `We had some yesterday`."
-					},
-					{
-						"vi": "Không ai nói siêu thị hết rau.",
-						"en": "Nobody says the store has none."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "We had some yesterday, so I think we have enough at home.",
-			"scene": "/dialogue/grocery-store/choosing-food/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/choosing-food/audio/ben-05.mp3"
-		},
-		{
 			"id": 16,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `I'll ask the worker` để làm gì?",
+			"question": "Emma nói `I'll ask the worker if the bread is fresh today.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để hỏi giá phô mai",
-				"Để biết bánh mì có tươi không",
-				"Để trả lại cà chua",
-				"Để nhờ nhân viên mang giỏ"
+				"The tomatoes are still hard.",
+				"We bought too much last week.",
+				"I need two cucumbers.",
+				"Sure. I'll hold the basket."
 			],
-			"answer": "Để biết bánh mì có tươi không",
+			"answer": "Sure. I'll hold the basket.",
 			"optionFeedback": [
-				"Emma hỏi về bánh mì, không phải phô mai.",
-				"Đúng. Emma sẽ hỏi nhân viên về bánh mì.",
-				"Emma không nói trả lại.",
-				"Emma chỉ hỏi về bánh mì."
+				"Câu này nói về cà chua.",
+				"Câu này nói về tuần trước.",
+				"Câu này nói về dưa leo, không liên quan.",
+				"Đúng. Ben đồng ý và giữ giỏ giúp."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1157,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `I'll ask the worker` để làm gì?",
-					"en": "Why does Emma say `I'll ask the worker`?"
+					"vi": "Emma nói `I'll ask the worker if the bread is fresh today.` Câu đáp nào hợp nhất?",
+					"en": "Emma says `I'll ask the worker if the bread is fresh today.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi giá phô mai",
-						"en": "To ask the price of cheese"
+						"vi": "The tomatoes are still hard.",
+						"en": "The tomatoes are still hard."
 					},
 					{
-						"vi": "Để biết bánh mì có tươi không",
-						"en": "To find out if the bread is fresh"
+						"vi": "We bought too much last week.",
+						"en": "We bought too much last week."
 					},
 					{
-						"vi": "Để trả lại cà chua",
-						"en": "To return the tomatoes"
+						"vi": "I need two cucumbers.",
+						"en": "I need two cucumbers."
 					},
 					{
-						"vi": "Để nhờ nhân viên mang giỏ",
-						"en": "To ask the worker to carry the basket"
+						"vi": "Sure. I'll hold the basket.",
+						"en": "Sure. I'll hold the basket."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma hỏi về bánh mì, không phải phô mai.",
-						"en": "Emma asks about bread, not cheese."
+						"vi": "Câu này nói về cà chua.",
+						"en": "This is about tomatoes."
 					},
 					{
-						"vi": "Đúng. Emma sẽ hỏi nhân viên về bánh mì.",
-						"en": "Correct. Emma will ask a worker about the bread."
+						"vi": "Câu này nói về tuần trước.",
+						"en": "This is about last week."
 					},
 					{
-						"vi": "Emma không nói trả lại.",
-						"en": "Emma does not talk about returning."
+						"vi": "Câu này nói về dưa leo, không liên quan.",
+						"en": "This is about cucumbers, not related."
 					},
 					{
-						"vi": "Emma chỉ hỏi về bánh mì.",
-						"en": "Emma only asks about the bread."
+						"vi": "Đúng. Ben đồng ý và giữ giỏ giúp.",
+						"en": "Correct. Ben agrees and holds the basket."
 					}
 				]
 			},
@@ -1252,12 +1267,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“said” là quá khứ của say: nhân viên đã nói.",
-						"“came” là quá khứ của come. `came out` = vừa ra khỏi.",
+						"`came out` = vừa ra khỏi. Bánh mì vừa ra khỏi lò.",
 						"“hour” = một giờ đồng hồ. `an hour ago` = một giờ trước."
 					],
 					"en": [
 						"“said” is the past of say.",
-						"“came” is the past of come: `came out`.",
+						"`came out` means left the oven. The bread just left the oven.",
 						"“hour” is sixty minutes: `an hour ago`."
 					]
 				}
@@ -1265,17 +1280,17 @@
 			"parts": [
 				"The worker ",
 				" the bread ",
-				" out of the oven an ",
+				" of the oven an ",
 				" ago."
 			],
 			"answers": [
 				"said",
-				"came",
+				"came out",
 				"hour"
 			],
 			"blankFeedback": [
 				"“said” là quá khứ của say: nhân viên đã nói.",
-				"“came” là quá khứ của come. `came out` = vừa ra khỏi.",
+				"`came out` = vừa ra khỏi. Bánh mì vừa ra khỏi lò.",
 				"“hour” = một giờ đồng hồ. `an hour ago` = một giờ trước."
 			],
 			"speaker": "Emma",
@@ -1287,21 +1302,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `The worker said the bread came out of the oven an hour ago.` Câu đáp nào tự nhiên nhất?",
+			"question": "Họ sẽ mua mấy ổ bánh mì?",
 			"options": [
-				"I'll wait here with the basket.",
-				"We had some yesterday.",
-				"The big one is more expensive.",
-				"Wonderful. Let's take two loaves and go to the checkout."
+				"Một ổ",
+				"Hai ổ",
+				"Ba ổ",
+				"Sáu ổ"
 			],
-			"answer": "Wonderful. Let's take two loaves and go to the checkout.",
+			"answer": "Hai ổ",
 			"optionFeedback": [
-				"Đây là lời Ben nói trước đó.",
-				"Câu này nói về rau, không đáp lại ý của Emma.",
-				"Đây là câu về phô mai lúc trước.",
-				"Đúng. Bánh mì còn nóng nên Ben muốn lấy hai ổ."
+				"Ben không nói một ổ.",
+				"Đúng. Ben nói `Let's take two loaves`.",
+				"Ben không nói ba ổ.",
+				"Sáu là số cà chua."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1328,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `The worker said the bread came out of the oven an hour ago.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `The worker said the bread came out of the oven an hour ago.` Which reply sounds most natural?"
+					"vi": "Họ sẽ mua mấy ổ bánh mì?",
+					"en": "How many loaves of bread will they buy?"
 				},
 				"options": [
 					{
-						"vi": "I'll wait here with the basket.",
-						"en": "I'll wait here with the basket."
+						"vi": "Một ổ",
+						"en": "One loaf"
 					},
 					{
-						"vi": "We had some yesterday.",
-						"en": "We had some yesterday."
+						"vi": "Hai ổ",
+						"en": "Two loaves"
 					},
 					{
-						"vi": "The big one is more expensive.",
-						"en": "The big one is more expensive."
+						"vi": "Ba ổ",
+						"en": "Three loaves"
 					},
 					{
-						"vi": "Wonderful. Let's take two loaves and go to the checkout.",
-						"en": "Wonderful. Let's take two loaves and go to the checkout."
+						"vi": "Sáu ổ",
+						"en": "Six loaves"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là lời Ben nói trước đó.",
-						"en": "This is what Ben said before."
+						"vi": "Ben không nói một ổ.",
+						"en": "Ben does not say one."
 					},
 					{
-						"vi": "Câu này nói về rau, không đáp lại ý của Emma.",
-						"en": "This is about vegetables, not a reply to Emma."
+						"vi": "Đúng. Ben nói `Let's take two loaves`.",
+						"en": "Correct. Ben says `Let's take two loaves`."
 					},
 					{
-						"vi": "Đây là câu về phô mai lúc trước.",
-						"en": "This is the earlier line about cheese."
+						"vi": "Ben không nói ba ổ.",
+						"en": "Ben does not say three."
 					},
 					{
-						"vi": "Đúng. Bánh mì còn nóng nên Ben muốn lấy hai ổ.",
-						"en": "Correct. The bread is fresh, so Ben wants two loaves."
+						"vi": "Sáu là số cà chua.",
+						"en": "Six is the number of tomatoes."
 					}
 				]
 			},

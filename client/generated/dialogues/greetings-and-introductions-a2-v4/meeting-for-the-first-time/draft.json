@@ -7,7 +7,7 @@
 		"situation": "Emma mới vào lớp tiếng Tây Ban Nha buổi tối nên còn hơi ngại. Ben chào đón, trò chuyện và giới thiệu Emma với cả lớp.",
 		"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
 		"thumbnail": "/dialogue/greetings-and-introductions/thumbnails/meeting-for-the-first-time.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Emma đến đây?",
-			"options": [
-				"Để tìm việc làm",
-				"Để học tiếng Tây Ban Nha",
-				"Để dạy một lớp học",
-				"Để gặp gia đình"
-			],
-			"answer": "Để học tiếng Tây Ban Nha",
-			"optionFeedback": [
-				"Emma không nói về việc làm.",
-				"Đúng. `because I want to learn Spanish`.",
-				"Emma không đến để dạy.",
-				"Emma nói về việc học."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Emma đến đây?",
-					"en": "Why did Emma come here?"
-				},
-				"options": [
-					{
-						"vi": "Để tìm việc làm",
-						"en": "To find a job"
-					},
-					{
-						"vi": "Để học tiếng Tây Ban Nha",
-						"en": "To learn Spanish"
-					},
-					{
-						"vi": "Để dạy một lớp học",
-						"en": "To teach a class"
-					},
-					{
-						"vi": "Để gặp gia đình",
-						"en": "To meet family"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không nói về việc làm.",
-						"en": "Emma does not mention a job."
-					},
-					{
-						"vi": "Đúng. `because I want to learn Spanish`.",
-						"en": "Correct. Emma wants to learn Spanish."
-					},
-					{
-						"vi": "Emma không đến để dạy.",
-						"en": "She did not come to teach."
-					},
-					{
-						"vi": "Emma nói về việc học.",
-						"en": "Emma talks about learning."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "Hi, I'm Emma. I came here because I want to learn Spanish.",
-			"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để mời Emma về",
-				"Để hỏi Emma cần gì",
-				"Để chào đón và giới thiệu mình",
-				"Để xin lỗi vì đến muộn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để chào đón và giới thiệu mình",
+			"question": "Vì sao Emma đến lớp này?",
+			"options": [
+				"Để dạy tiếng Anh",
+				"Để học tiếng Tây Ban Nha",
+				"Để gặp giáo viên cũ",
+				"Để tìm việc làm"
+			],
+			"answer": "Để học tiếng Tây Ban Nha",
 			"optionFeedback": [
-				"Ben đang chào đón.",
-				"Đây không phải câu hỏi.",
-				"Đúng. Ben chào mừng rồi nói mình là ai.",
-				"Ben không xin lỗi."
+				"Emma đến để học, không phải để dạy.",
+				"Đúng. Emma nói `I want to learn Spanish`.",
+				"Emma không nói về giáo viên cũ.",
+				"Emma không nhắc đến việc làm."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Vì sao Emma đến lớp này?",
+					"en": "Why did Emma come to this class?"
 				},
 				"options": [
 					{
-						"vi": "Để mời Emma về",
-						"en": "To ask Emma to leave"
+						"vi": "Để dạy tiếng Anh",
+						"en": "To teach English"
 					},
 					{
-						"vi": "Để hỏi Emma cần gì",
-						"en": "To ask what Emma needs"
+						"vi": "Để học tiếng Tây Ban Nha",
+						"en": "To learn Spanish"
 					},
 					{
-						"vi": "Để chào đón và giới thiệu mình",
-						"en": "To welcome Emma and introduce himself"
+						"vi": "Để gặp giáo viên cũ",
+						"en": "To meet an old teacher"
 					},
 					{
-						"vi": "Để xin lỗi vì đến muộn",
-						"en": "To say sorry for being late"
+						"vi": "Để tìm việc làm",
+						"en": "To find a job"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben đang chào đón.",
-						"en": "Ben is welcoming her."
+						"vi": "Emma đến để học, không phải để dạy.",
+						"en": "Emma comes to learn, not to teach."
 					},
 					{
-						"vi": "Đây không phải câu hỏi.",
-						"en": "This is not a question."
+						"vi": "Đúng. Emma nói `I want to learn Spanish`.",
+						"en": "Correct. Emma says `I want to learn Spanish`."
 					},
 					{
-						"vi": "Đúng. Ben chào mừng rồi nói mình là ai.",
-						"en": "Correct. Ben welcomes Emma and says who they are."
+						"vi": "Emma không nói về giáo viên cũ.",
+						"en": "Emma does not mention an old teacher."
 					},
 					{
-						"vi": "Ben không xin lỗi.",
-						"en": "Ben does not apologise."
+						"vi": "Emma không nhắc đến việc làm.",
+						"en": "Emma does not mention a job."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -493,31 +422,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“meet” = gặp.",
-						"“every” = mỗi.",
-						"“week” = tuần."
+						"`every week` = mỗi tuần. Emma hỏi Ben có đến lớp thường xuyên không."
 					],
 					"en": [
 						"“meet” means see for the first time.",
-						"“every” means each one.",
-						"“week” is seven days."
+						"`every week` means once a week, again and again. Emma asks how often Ben comes."
 					]
 				}
 			},
 			"parts": [
 				"Nice to ",
 				" you. Do you come here ",
-				" ",
 				"?"
 			],
 			"answers": [
 				"meet",
-				"every",
-				"week"
+				"every week"
 			],
 			"blankFeedback": [
 				"“meet” = gặp.",
-				"“every” = mỗi.",
-				"“week” = tuần."
+				"`every week` = mỗi tuần. Emma hỏi Ben có đến lớp thường xuyên không."
 			],
 			"speaker": "Emma",
 			"transcript": "Nice to meet you. Do you come here every week?",
@@ -525,7 +449,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -541,30 +465,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“joined” là quá khứ của join: đã tham gia.",
-						"“month” = tháng. `last month` = tháng trước.",
+						"`last month` = tháng trước. Ben vào lớp từ tháng trước.",
 						"“time” = thời gian."
 					],
 					"en": [
 						"“joined” is the past of join.",
-						"“month” is about thirty days.",
+						"`last month` means the month before this one. Ben joined then.",
 						"“time” is needed to do things."
 					]
 				}
 			},
 			"parts": [
 				"Yes, I ",
-				" the class last ",
+				" the class ",
 				" when I had more ",
 				"."
 			],
 			"answers": [
 				"joined",
-				"month",
+				"last month",
 				"time"
 			],
 			"blankFeedback": [
 				"“joined” là quá khứ của join: đã tham gia.",
-				"“month” = tháng. `last month` = tháng trước.",
+				"`last month` = tháng trước. Ben vào lớp từ tháng trước.",
 				"“time” = thời gian."
 			],
 			"speaker": "Ben",
@@ -573,24 +497,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben vào lớp khi nào?",
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Ben vào lớp này khi nào?",
 			"options": [
-				"Tháng trước",
+				"Hôm qua",
 				"Hai tháng trước",
-				"Tuần trước",
-				"Tối nay"
+				"Năm ngoái",
+				"Tháng trước"
 			],
 			"answer": "Tháng trước",
 			"optionFeedback": [
-				"Đúng. `I joined the class last month`.",
-				"Đó là lúc Emma chuyển đến.",
-				"Ben nói `last month`.",
-				"Ben đã ở đây lâu rồi."
+				"Ben không nói hôm qua.",
+				"Hai tháng trước là lúc Emma chuyển đến.",
+				"Ben không nói năm ngoái.",
+				"Đúng. Ben nói `I joined the class last month`."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +530,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben vào lớp khi nào?",
+					"vi": "Ben vào lớp này khi nào?",
 					"en": "When did Ben join the class?"
 				},
 				"options": [
 					{
-						"vi": "Tháng trước",
-						"en": "Last month"
+						"vi": "Hôm qua",
+						"en": "Yesterday"
 					},
 					{
 						"vi": "Hai tháng trước",
 						"en": "Two months ago"
 					},
 					{
-						"vi": "Tuần trước",
-						"en": "Last week"
+						"vi": "Năm ngoái",
+						"en": "Last year"
 					},
 					{
-						"vi": "Tối nay",
-						"en": "Tonight"
+						"vi": "Tháng trước",
+						"en": "Last month"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `I joined the class last month`.",
-						"en": "Correct. Ben joined last month."
+						"vi": "Ben không nói hôm qua.",
+						"en": "Ben does not say yesterday."
 					},
 					{
-						"vi": "Đó là lúc Emma chuyển đến.",
-						"en": "That is when Emma moved."
+						"vi": "Hai tháng trước là lúc Emma chuyển đến.",
+						"en": "Two months ago is when Emma moved here."
 					},
 					{
-						"vi": "Ben nói `last month`.",
-						"en": "Ben says `last month`."
+						"vi": "Ben không nói năm ngoái.",
+						"en": "Ben does not say last year."
 					},
 					{
-						"vi": "Ben đã ở đây lâu rồi.",
-						"en": "Ben has been here longer."
+						"vi": "Đúng. Ben nói `I joined the class last month`.",
+						"en": "Correct. Ben says `I joined the class last month`."
 					}
 				]
 			},
@@ -646,6 +574,81 @@
 			"transcript": "Yes, I joined the class last month when I had more time.",
 			"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `everything is still new` để làm gì?",
+			"options": [
+				"Để giải thích mình mới đến nên còn lạ",
+				"Để khoe ngôi nhà mới",
+				"Để hỏi giá đồ mới",
+				"Để nhờ Ben mua đồ"
+			],
+			"answer": "Để giải thích mình mới đến nên còn lạ",
+			"optionFeedback": [
+				"Đúng. Emma mới chuyển đến nên mọi thứ còn xa lạ.",
+				"Emma không nói về nhà mới.",
+				"Emma không hỏi giá.",
+				"Emma không nhờ Ben mua đồ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `everything is still new` để làm gì?",
+					"en": "Why does Emma say `everything is still new`?"
+				},
+				"options": [
+					{
+						"vi": "Để giải thích mình mới đến nên còn lạ",
+						"en": "To explain she is new here"
+					},
+					{
+						"vi": "Để khoe ngôi nhà mới",
+						"en": "To show off her new house"
+					},
+					{
+						"vi": "Để hỏi giá đồ mới",
+						"en": "To ask the price of new things"
+					},
+					{
+						"vi": "Để nhờ Ben mua đồ",
+						"en": "To ask Ben to buy things"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma mới chuyển đến nên mọi thứ còn xa lạ.",
+						"en": "Correct. Emma moved recently, so everything feels strange."
+					},
+					{
+						"vi": "Emma không nói về nhà mới.",
+						"en": "Emma does not talk about a new house."
+					},
+					{
+						"vi": "Emma không hỏi giá.",
+						"en": "Emma does not ask a price."
+					},
+					{
+						"vi": "Emma không nhờ Ben mua đồ.",
+						"en": "Emma does not ask Ben to buy anything."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "I moved here two months ago, so everything is still new.",
+			"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Da Nang is ___ than this town.`",
-			"options": [
-				"`more warm`",
-				"`warmest`",
-				"`warm`",
-				"`warmer`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`warmer`",
+			"question": "Chọn từ đúng: `This room is ___ than that room.`",
+			"options": [
+				"`dark`",
+				"`more dark`",
+				"`darker`",
+				"`darkest`"
+			],
+			"answer": "`darker`",
 			"optionFeedback": [
-				"Từ ngắn như warm không dùng `more`.",
-				"`warmest` là “ấm nhất”.",
-				"Có `than` thì phải dùng `warmer`.",
-				"Đúng. Từ ngắn như warm thêm `-er` để nói “ấm hơn”."
+				"`dark` là dạng gốc, chưa so sánh.",
+				"Từ ngắn như dark không dùng `more`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `darker than`.",
+				"`darkest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Da Nang is ___ than this town.`",
-					"en": "Choose the correct word: `Da Nang is ___ than this town.`"
+					"vi": "Chọn từ đúng: `This room is ___ than that room.`",
+					"en": "Choose the correct word: `This room is ___ than that room.`"
 				},
 				"options": [
 					{
-						"vi": "`more warm`",
-						"en": "`more warm`"
+						"vi": "`dark`",
+						"en": "`dark`"
 					},
 					{
-						"vi": "`warmest`",
-						"en": "`warmest`"
+						"vi": "`more dark`",
+						"en": "`more dark`"
 					},
 					{
-						"vi": "`warm`",
-						"en": "`warm`"
+						"vi": "`darker`",
+						"en": "`darker`"
 					},
 					{
-						"vi": "`warmer`",
-						"en": "`warmer`"
+						"vi": "`darkest`",
+						"en": "`darkest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như warm không dùng `more`.",
-						"en": "A short word like warm does not use `more`."
+						"vi": "`dark` là dạng gốc, chưa so sánh.",
+						"en": "`dark` is the base form, not a comparison."
 					},
 					{
-						"vi": "`warmest` là “ấm nhất”.",
-						"en": "`warmest` is for more than two."
+						"vi": "Từ ngắn như dark không dùng `more`.",
+						"en": "Short words like dark do not use `more`."
 					},
 					{
-						"vi": "Có `than` thì phải dùng `warmer`.",
-						"en": "With `than`, use `warmer`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `darker than`.",
+						"en": "Correct. Short words add -er to compare: `darker than`."
 					},
 					{
-						"vi": "Đúng. Từ ngắn như warm thêm `-er` để nói “ấm hơn”.",
-						"en": "Correct. A short word like warm adds `-er`."
+						"vi": "`darkest` là so sánh nhất, không đi với `than`.",
+						"en": "`darkest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Vì sao Emma sẽ thích lớp này?",
+			"options": [
+				"Vì giáo viên rất thân thiện",
+				"Vì lớp học rất gần nhà",
+				"Vì lớp học miễn phí",
+				"Vì lớp học rất ít người"
+			],
+			"answer": "Vì giáo viên rất thân thiện",
+			"optionFeedback": [
+				"Đúng. Ben nói `the teacher is very friendly`.",
+				"Ben không nói về khoảng cách.",
+				"Ben không nói về học phí.",
+				"Ben không nói về số người."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Emma sẽ thích lớp này?",
+					"en": "Why will Emma like this class?"
+				},
+				"options": [
+					{
+						"vi": "Vì giáo viên rất thân thiện",
+						"en": "Because the teacher is very friendly"
+					},
+					{
+						"vi": "Vì lớp học rất gần nhà",
+						"en": "Because the class is near her home"
+					},
+					{
+						"vi": "Vì lớp học miễn phí",
+						"en": "Because the class is free"
+					},
+					{
+						"vi": "Vì lớp học rất ít người",
+						"en": "Because the class is very small"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `the teacher is very friendly`.",
+						"en": "Correct. Ben says `the teacher is very friendly`."
+					},
+					{
+						"vi": "Ben không nói về khoảng cách.",
+						"en": "Ben does not talk about distance."
+					},
+					{
+						"vi": "Ben không nói về học phí.",
+						"en": "Ben does not talk about the fee."
+					},
+					{
+						"vi": "Ben không nói về số người.",
+						"en": "Ben does not talk about class size."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "You will like this class because the teacher is very friendly.",
+			"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -883,30 +969,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“good” = tốt.",
-						"“nervous” = hồi hộp.",
+						"`a little` = một chút. Emma hơi lo khi mới vào lớp.",
 						"“walked” là quá khứ của walk: đã bước."
 					],
 					"en": [
 						"“good” means fine.",
-						"“nervous” means a bit afraid.",
+						"`a little` means not much. Emma was slightly nervous.",
 						"“walked” is the past of walk."
 					]
 				}
 			},
 			"parts": [
 				"That's ",
-				". I was a little ",
-				" when I ",
+				". I was ",
+				" nervous when I ",
 				" in."
 			],
 			"answers": [
 				"good",
-				"nervous",
+				"a little",
 				"walked"
 			],
 			"blankFeedback": [
 				"“good” = tốt.",
-				"“nervous” = hồi hộp.",
+				"`a little` = một chút. Emma hơi lo khi mới vào lớp.",
 				"“walked” là quá khứ của walk: đã bước."
 			],
 			"speaker": "Emma",
@@ -915,7 +1001,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1049,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ meet my classmates.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should meeting`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Ben nói `You should meet my classmates` để làm gì?",
+			"options": [
+				"Để khoe bạn học giỏi",
+				"Để nhờ Emma giúp bạn",
+				"Để khuyến khích Emma làm quen bạn mới",
+				"Để nói lớp quá đông"
+			],
+			"answer": "Để khuyến khích Emma làm quen bạn mới",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should + động từ` dùng để khuyên.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Ben không nói về việc học giỏi.",
+				"Ben không nhờ Emma giúp.",
+				"Đúng. Ben muốn Emma làm quen với mọi người.",
+				"Ben không nói lớp đông."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1082,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ meet my classmates.`",
-					"en": "Choose the correct word: `You ___ meet my classmates.`"
+					"vi": "Ben nói `You should meet my classmates` để làm gì?",
+					"en": "Why does Ben say `You should meet my classmates`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để khoe bạn học giỏi",
+						"en": "To show his classmates are smart"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để nhờ Emma giúp bạn",
+						"en": "To ask Emma to help them"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để khuyến khích Emma làm quen bạn mới",
+						"en": "To encourage Emma to meet new people"
 					},
 					{
-						"vi": "`should meeting`",
-						"en": "`should meeting`"
+						"vi": "Để nói lớp quá đông",
+						"en": "To say the class is too crowded"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Ben không nói về việc học giỏi.",
+						"en": "Ben does not talk about being smart."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Ben không nhờ Emma giúp.",
+						"en": "Ben does not ask Emma for help."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Đúng. Ben muốn Emma làm quen với mọi người.",
+						"en": "Correct. Ben wants Emma to meet everyone."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Ben không nói lớp đông.",
+						"en": "Ben does not say the class is crowded."
 					}
 				]
 			},
@@ -1038,7 +1128,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/ben-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1053,30 +1143,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`would love to` = rất muốn.",
+						"`would love to` = rất muốn. Đây là cách nhận lời lịch sự.",
 						"“but” = nhưng.",
 						"“yet” = (chưa) tới lúc này."
 					],
 					"en": [
-						"`would love to` means really want to.",
+						"`would love to` means very much want to. It is a polite yes.",
 						"“but” joins two different ideas.",
 						"“yet” means until now."
 					]
 				}
 			},
 			"parts": [
-				"I would ",
-				" to, ",
+				"I ",
+				", ",
 				" my Spanish isn't very good ",
 				"."
 			],
 			"answers": [
-				"love",
+				"would love to",
 				"but",
 				"yet"
 			],
 			"blankFeedback": [
-				"`would love to` = rất muốn.",
+				"`would love to` = rất muốn. Đây là cách nhận lời lịch sự.",
 				"“but” = nhưng.",
 				"“yet” = (chưa) tới lúc này."
 			],
@@ -1086,99 +1176,24 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `You should meet my classmates, because they love helping new students.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I lived in Da Nang.",
-				"Do you come here every week?",
-				"I would love to, but my Spanish isn't very good yet.",
-				"I'm Emma."
-			],
-			"answer": "I would love to, but my Spanish isn't very good yet.",
-			"optionFeedback": [
-				"Câu này trả lời về quê.",
-				"Đây là câu hỏi lúc trước.",
-				"Đúng. Emma muốn nhưng còn ngại tiếng Tây Ban Nha.",
-				"Ben đã biết tên Emma."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói `You should meet my classmates, because they love helping new students.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `You should meet my classmates, because they love helping new students.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I lived in Da Nang.",
-						"en": "I lived in Da Nang."
-					},
-					{
-						"vi": "Do you come here every week?",
-						"en": "Do you come here every week?"
-					},
-					{
-						"vi": "I would love to, but my Spanish isn't very good yet.",
-						"en": "I would love to, but my Spanish isn't very good yet."
-					},
-					{
-						"vi": "I'm Emma.",
-						"en": "I'm Emma."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này trả lời về quê.",
-						"en": "This answers about home."
-					},
-					{
-						"vi": "Đây là câu hỏi lúc trước.",
-						"en": "This is an earlier question."
-					},
-					{
-						"vi": "Đúng. Emma muốn nhưng còn ngại tiếng Tây Ban Nha.",
-						"en": "Correct. Emma wants to but worries about Spanish."
-					},
-					{
-						"vi": "Ben đã biết tên Emma.",
-						"en": "Ben already knows her name."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "I would love to, but my Spanish isn't very good yet.",
-			"scene": "/dialogue/greetings-and-introductions/meeting-for-the-first-time/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/meeting-for-the-first-time/audio/emma-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
+			"question": "Ben nói họ có thể làm gì cùng nhau?",
 			"options": [
-				"Để chê tiếng Tây Ban Nha của Emma",
-				"Để nhờ Emma dạy tiếng Việt",
-				"Để kết thúc cuộc nói chuyện",
-				"Để Emma bớt lo"
+				"Đi ăn tối",
+				"Học bài ở nhà",
+				"Đi dạo công viên",
+				"Luyện tập"
 			],
-			"answer": "Để Emma bớt lo",
+			"answer": "Luyện tập",
 			"optionFeedback": [
-				"Ben không chê gì.",
-				"Ben không nhờ gì.",
-				"Ben vẫn muốn nói tiếp.",
-				"Đúng. `Don't worry` là trấn an."
+				"Ben không nhắc đến bữa tối.",
+				"Ben không nói về học ở nhà.",
+				"Không ai nhắc đến công viên.",
+				"Đúng. Ben nói `we can practice together`."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1205,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Ben nói họ có thể làm gì cùng nhau?",
+					"en": "What does Ben say they can do together?"
 				},
 				"options": [
 					{
-						"vi": "Để chê tiếng Tây Ban Nha của Emma",
-						"en": "To criticise her Spanish"
+						"vi": "Đi ăn tối",
+						"en": "Have dinner"
 					},
 					{
-						"vi": "Để nhờ Emma dạy tiếng Việt",
-						"en": "To ask for Vietnamese lessons"
+						"vi": "Học bài ở nhà",
+						"en": "Study at home"
 					},
 					{
-						"vi": "Để kết thúc cuộc nói chuyện",
-						"en": "To end the talk"
+						"vi": "Đi dạo công viên",
+						"en": "Walk in the park"
 					},
 					{
-						"vi": "Để Emma bớt lo",
-						"en": "To make Emma feel less worried"
+						"vi": "Luyện tập",
+						"en": "Practice"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben không chê gì.",
-						"en": "Ben does not criticise."
+						"vi": "Ben không nhắc đến bữa tối.",
+						"en": "Ben does not mention dinner."
 					},
 					{
-						"vi": "Ben không nhờ gì.",
-						"en": "Ben does not ask for anything."
+						"vi": "Ben không nói về học ở nhà.",
+						"en": "Ben does not mention studying at home."
 					},
 					{
-						"vi": "Ben vẫn muốn nói tiếp.",
-						"en": "Ben wants to keep talking."
+						"vi": "Không ai nhắc đến công viên.",
+						"en": "Nobody mentions a park."
 					},
 					{
-						"vi": "Đúng. `Don't worry` là trấn an.",
-						"en": "Correct. `Don't worry` comforts her."
+						"vi": "Đúng. Ben nói `we can practice together`.",
+						"en": "Correct. Ben says `we can practice together`."
 					}
 				]
 			},
@@ -1289,19 +1304,19 @@
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Thank you. That makes me feel much better about tonight.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben nói `I'll introduce you to everyone before class starts.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Come on, then. I'll introduce you to everyone before class starts.",
-				"Where did you live before?",
 				"I joined last month.",
-				"My Spanish isn't good."
+				"Thanks. I feel ready now.",
+				"The teacher is very kind.",
+				"I live near the window."
 			],
-			"answer": "Come on, then. I'll introduce you to everyone before class starts.",
+			"answer": "Thanks. I feel ready now.",
 			"optionFeedback": [
-				"Đúng. Ben dẫn Emma đi làm quen.",
-				"Ben đã hỏi câu này rồi.",
-				"Câu này không đáp lời cảm ơn.",
-				"Đây là nỗi lo của Emma."
+				"Câu này nói về lúc vào lớp, không đáp lại.",
+				"Đúng. Emma cảm ơn và sẵn sàng làm quen.",
+				"Câu này nói về giáo viên.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1328,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `Thank you. That makes me feel much better about tonight.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `Thank you. That makes me feel much better about tonight.` Which reply sounds most natural?"
+					"vi": "Ben nói `I'll introduce you to everyone before class starts.` Câu đáp nào hợp nhất?",
+					"en": "Ben says `I'll introduce you to everyone before class starts.` Which reply fits best?"
 				},
 				"options": [
-					{
-						"vi": "Come on, then. I'll introduce you to everyone before class starts.",
-						"en": "Come on, then. I'll introduce you to everyone before class starts."
-					},
-					{
-						"vi": "Where did you live before?",
-						"en": "Where did you live before?"
-					},
 					{
 						"vi": "I joined last month.",
 						"en": "I joined last month."
 					},
 					{
-						"vi": "My Spanish isn't good.",
-						"en": "My Spanish isn't good."
+						"vi": "Thanks. I feel ready now.",
+						"en": "Thanks. I feel ready now."
+					},
+					{
+						"vi": "The teacher is very kind.",
+						"en": "The teacher is very kind."
+					},
+					{
+						"vi": "I live near the window.",
+						"en": "I live near the window."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ben dẫn Emma đi làm quen.",
-						"en": "Correct. Ben takes Emma to meet people."
+						"vi": "Câu này nói về lúc vào lớp, không đáp lại.",
+						"en": "This is about joining, not a reply."
 					},
 					{
-						"vi": "Ben đã hỏi câu này rồi.",
-						"en": "Ben asked this already."
+						"vi": "Đúng. Emma cảm ơn và sẵn sàng làm quen.",
+						"en": "Correct. Emma thanks him and is ready to meet people."
 					},
 					{
-						"vi": "Câu này không đáp lời cảm ơn.",
-						"en": "This does not answer the thanks."
+						"vi": "Câu này nói về giáo viên.",
+						"en": "This is about the teacher."
 					},
 					{
-						"vi": "Đây là nỗi lo của Emma.",
-						"en": "That is Emma's worry."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},

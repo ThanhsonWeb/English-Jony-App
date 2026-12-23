@@ -7,7 +7,7 @@
 		"situation": "Ben ăn trưa ít nên đói. Ben và Emma so sánh các loại bánh, hỏi về bánh không có hạt rồi chọn bánh quy.",
 		"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
 		"thumbnail": "/dialogue/coffee-shop/thumbnails/choosing-a-snack.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben đói?",
-			"options": [
-				"Vì dậy muộn",
-				"Vì trưa nay ăn ít",
-				"Vì vừa chạy bộ",
-				"Vì chờ đồ uống lâu"
-			],
-			"answer": "Vì trưa nay ăn ít",
-			"optionFeedback": [
-				"Ben không nói dậy muộn.",
-				"Đúng. Ben nói `I didn't eat much at lunch`.",
-				"Không ai nói về chạy bộ.",
-				"Ben đói từ trước đó."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Ben đói?",
-					"en": "Why is Ben hungry?"
-				},
-				"options": [
-					{
-						"vi": "Vì dậy muộn",
-						"en": "Because he got up late"
-					},
-					{
-						"vi": "Vì trưa nay ăn ít",
-						"en": "Because he did not eat much at lunch"
-					},
-					{
-						"vi": "Vì vừa chạy bộ",
-						"en": "Because he just ran"
-					},
-					{
-						"vi": "Vì chờ đồ uống lâu",
-						"en": "Because the drinks are slow"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không nói dậy muộn.",
-						"en": "Ben does not say that."
-					},
-					{
-						"vi": "Đúng. Ben nói `I didn't eat much at lunch`.",
-						"en": "Correct. Ben did not eat much at lunch."
-					},
-					{
-						"vi": "Không ai nói về chạy bộ.",
-						"en": "Nobody talks about running."
-					},
-					{
-						"vi": "Ben đói từ trước đó.",
-						"en": "He was hungry before that."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "I didn't eat much at lunch, so I'm really hungry now.",
-			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -371,12 +296,12 @@
 					"vi": [
 						"`we could` = mình có thể. Dùng để gợi ý.",
 						"“share” = ăn chung, chia nhau.",
-						"“wait” = chờ."
+						"`wait for` = chờ cái gì. Họ chờ đồ uống."
 					],
 					"en": [
 						"`we could` makes a suggestion.",
 						"“share” means eat together.",
-						"“wait” means stay until something comes."
+						"`wait for` means stay until something comes. They wait for their drinks."
 					]
 				}
 			},
@@ -384,17 +309,17 @@
 				"We ",
 				" ",
 				" something sweet while we ",
-				" for our drinks."
+				" our drinks."
 			],
 			"answers": [
 				"could",
 				"share",
-				"wait"
+				"wait for"
 			],
 			"blankFeedback": [
 				"`we could` = mình có thể. Dùng để gợi ý.",
 				"“share” = ăn chung, chia nhau.",
-				"“wait” = chờ."
+				"`wait for` = chờ cái gì. Họ chờ đồ uống."
 			],
 			"speaker": "Emma",
 			"transcript": "We could share something sweet while we wait for our drinks.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để hỏi giá đồ uống",
-				"Để từ chối ăn",
-				"Để gợi ý ăn chung món ngọt",
-				"Để phàn nàn chờ lâu"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để gợi ý ăn chung món ngọt",
+			"question": "Emma đề nghị làm gì?",
+			"options": [
+				"Về nhà ăn tối",
+				"Chia nhau một món ngọt",
+				"Gọi thêm cà phê",
+				"Đợi đến trưa"
+			],
+			"answer": "Chia nhau một món ngọt",
 			"optionFeedback": [
-				"Emma không hỏi giá.",
-				"Emma đang rủ ăn.",
-				"Đúng. `We could share…` là lời gợi ý.",
-				"Emma không phàn nàn."
+				"Emma không nói về ăn tối ở nhà.",
+				"Đúng. Emma nói `We could share something sweet`.",
+				"Emma không nói về cà phê.",
+				"Ben đói ngay bây giờ, không phải đợi đến trưa."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma đề nghị làm gì?",
+					"en": "What does Emma suggest?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi giá đồ uống",
-						"en": "To ask the drink price"
+						"vi": "Về nhà ăn tối",
+						"en": "Go home for dinner"
 					},
 					{
-						"vi": "Để từ chối ăn",
-						"en": "To refuse food"
+						"vi": "Chia nhau một món ngọt",
+						"en": "Share something sweet"
 					},
 					{
-						"vi": "Để gợi ý ăn chung món ngọt",
-						"en": "To suggest sharing something sweet"
+						"vi": "Gọi thêm cà phê",
+						"en": "Order more coffee"
 					},
 					{
-						"vi": "Để phàn nàn chờ lâu",
-						"en": "To complain about waiting"
+						"vi": "Đợi đến trưa",
+						"en": "Wait until lunch"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không hỏi giá.",
-						"en": "Emma does not ask a price."
+						"vi": "Emma không nói về ăn tối ở nhà.",
+						"en": "Emma does not talk about dinner at home."
 					},
 					{
-						"vi": "Emma đang rủ ăn.",
-						"en": "Emma is inviting Ben to eat."
+						"vi": "Đúng. Emma nói `We could share something sweet`.",
+						"en": "Correct. Emma says `We could share something sweet`."
 					},
 					{
-						"vi": "Đúng. `We could share…` là lời gợi ý.",
-						"en": "Correct. `We could share` is a suggestion."
+						"vi": "Emma không nói về cà phê.",
+						"en": "Emma does not talk about coffee."
 					},
 					{
-						"vi": "Emma không phàn nàn.",
-						"en": "Emma does not complain."
+						"vi": "Ben đói ngay bây giờ, không phải đợi đến trưa.",
+						"en": "Ben is hungry now, not at lunch."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -519,6 +448,85 @@
 				"“baked” là quá khứ của bake: đã nướng.",
 				"“early” = sớm."
 			],
+			"speaker": "Ben",
+			"transcript": "Good idea. They baked these muffins early this morning.",
+			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Những chiếc muffin được nướng khi nào?",
+			"options": [
+				"Tối hôm qua",
+				"Tuần trước",
+				"Lúc nửa đêm",
+				"Sáng sớm nay"
+			],
+			"answer": "Sáng sớm nay",
+			"optionFeedback": [
+				"Ben nói sáng nay, không phải tối qua.",
+				"Tuần trước là lúc Emma thử bánh chuối.",
+				"Không ai nhắc đến nửa đêm.",
+				"Đúng. Ben nói `early this morning`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Những chiếc muffin được nướng khi nào?",
+					"en": "When were the muffins baked?"
+				},
+				"options": [
+					{
+						"vi": "Tối hôm qua",
+						"en": "Last night"
+					},
+					{
+						"vi": "Tuần trước",
+						"en": "Last week"
+					},
+					{
+						"vi": "Lúc nửa đêm",
+						"en": "At midnight"
+					},
+					{
+						"vi": "Sáng sớm nay",
+						"en": "Early this morning"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben nói sáng nay, không phải tối qua.",
+						"en": "Ben says this morning, not last night."
+					},
+					{
+						"vi": "Tuần trước là lúc Emma thử bánh chuối.",
+						"en": "Last week is when Emma tried the banana one."
+					},
+					{
+						"vi": "Không ai nhắc đến nửa đêm.",
+						"en": "Nobody mentions midnight."
+					},
+					{
+						"vi": "Đúng. Ben nói `early this morning`.",
+						"en": "Correct. Ben says `early this morning`."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "Good idea. They baked these muffins early this morning.",
 			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
@@ -573,19 +581,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The chocolate one looks ___ than the banana one.`",
-			"options": [
-				"`bigger`",
-				"`more big`",
-				"`biggest`",
-				"`big`"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "`bigger`",
+			"question": "Chọn từ đúng: `This cup is ___ than that cup.`",
+			"options": [
+				"`smaller`",
+				"`small`",
+				"`smallest`",
+				"`more small`"
+			],
+			"answer": "`smaller`",
 			"optionFeedback": [
-				"Đúng. Từ ngắn như big thêm `-er` để nói “to hơn”.",
-				"Từ ngắn như big không dùng `more`.",
-				"`biggest` là “to nhất”. Ở đây so hai cái.",
-				"Có `than` thì phải dùng `bigger`."
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `smaller than`.",
+				"`small` là dạng gốc, chưa so sánh.",
+				"`smallest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như small không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -597,43 +609,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The chocolate one looks ___ than the banana one.`",
-					"en": "Choose the correct word: `The chocolate one looks ___ than the banana one.`"
+					"vi": "Chọn từ đúng: `This cup is ___ than that cup.`",
+					"en": "Choose the correct word: `This cup is ___ than that cup.`"
 				},
 				"options": [
 					{
-						"vi": "`bigger`",
-						"en": "`bigger`"
+						"vi": "`smaller`",
+						"en": "`smaller`"
 					},
 					{
-						"vi": "`more big`",
-						"en": "`more big`"
+						"vi": "`small`",
+						"en": "`small`"
 					},
 					{
-						"vi": "`biggest`",
-						"en": "`biggest`"
+						"vi": "`smallest`",
+						"en": "`smallest`"
 					},
 					{
-						"vi": "`big`",
-						"en": "`big`"
+						"vi": "`more small`",
+						"en": "`more small`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Từ ngắn như big thêm `-er` để nói “to hơn”.",
-						"en": "Correct. A short word like big adds `-er`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `smaller than`.",
+						"en": "Correct. Short words add -er to compare: `smaller than`."
 					},
 					{
-						"vi": "Từ ngắn như big không dùng `more`.",
-						"en": "A short word like big does not use `more`."
+						"vi": "`small` là dạng gốc, chưa so sánh.",
+						"en": "`small` is the base form, not a comparison."
 					},
 					{
-						"vi": "`biggest` là “to nhất”. Ở đây so hai cái.",
-						"en": "`biggest` is for more than two."
+						"vi": "`smallest` là so sánh nhất, không đi với `than`.",
+						"en": "`smallest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Có `than` thì phải dùng `bigger`.",
-						"en": "With `than`, use `bigger`."
+						"vi": "Từ ngắn như small không dùng `more`.",
+						"en": "Short words like small do not use `more`."
 					}
 				]
 			},
@@ -659,31 +671,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“also” = cũng.",
-						"“costs” = có giá.",
-						"“more” = hơn, nhiều hơn."
+						"`a little more` = đắt hơn một chút. Ben nói bánh sô-cô-la hơi đắt hơn."
 					],
 					"en": [
 						"“also” means too.",
-						"“costs” tells the price.",
-						"“more” means a bigger amount."
+						"`a little more` means a bit higher. Ben says the chocolate one costs slightly more."
 					]
 				}
 			},
 			"parts": [
 				"It does, but it ",
-				" ",
-				" a little ",
+				" costs ",
 				" money."
 			],
 			"answers": [
 				"also",
-				"costs",
-				"more"
+				"a little more"
 			],
 			"blankFeedback": [
 				"“also” = cũng.",
-				"“costs” = có giá.",
-				"“more” = hơn, nhiều hơn."
+				"`a little more` = đắt hơn một chút. Ben nói bánh sô-cô-la hơi đắt hơn."
 			],
 			"speaker": "Ben",
 			"transcript": "It does, but it also costs a little more money.",
@@ -692,6 +699,85 @@
 		},
 		{
 			"id": 9,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				4,
+				5
+			],
+			"question": "Ben nói `it also costs a little more money` để làm gì?",
+			"options": [
+				"Để nói bánh chuối đã hết",
+				"Để nói anh không có tiền",
+				"Để nói bánh sô-cô-la hơi đắt hơn",
+				"Để từ chối ăn bánh"
+			],
+			"answer": "Để nói bánh sô-cô-la hơi đắt hơn",
+			"optionFeedback": [
+				"Ben không nói bánh chuối hết.",
+				"Ben không nói mình hết tiền.",
+				"Đúng. Ben so sánh giá của hai loại bánh.",
+				"Ben vẫn muốn ăn bánh."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `it also costs a little more money` để làm gì?",
+					"en": "Why does Ben say `it also costs a little more money`?"
+				},
+				"options": [
+					{
+						"vi": "Để nói bánh chuối đã hết",
+						"en": "To say the banana one is sold out"
+					},
+					{
+						"vi": "Để nói anh không có tiền",
+						"en": "To say he has no money"
+					},
+					{
+						"vi": "Để nói bánh sô-cô-la hơi đắt hơn",
+						"en": "To say the chocolate one is a bit more expensive"
+					},
+					{
+						"vi": "Để từ chối ăn bánh",
+						"en": "To refuse to eat a muffin"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói bánh chuối hết.",
+						"en": "Ben does not say the banana one is gone."
+					},
+					{
+						"vi": "Ben không nói mình hết tiền.",
+						"en": "Ben does not say he has no money."
+					},
+					{
+						"vi": "Đúng. Ben so sánh giá của hai loại bánh.",
+						"en": "Correct. Ben compares the prices of the two muffins."
+					},
+					{
+						"vi": "Ben vẫn muốn ăn bánh.",
+						"en": "Ben still wants a snack."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "It does, but it also costs a little more money.",
+			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-03.mp3"
+		},
+		{
+			"id": 10,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -707,107 +793,32 @@
 				"blankFeedback": {
 					"vi": [
 						"“tried” là quá khứ của try: đã ăn thử.",
-						"“week” = tuần. `last week` = tuần trước.",
+						"`last week` = tuần trước. Emma đã thử bánh chuối tuần trước.",
 						"“delicious” = rất ngon."
 					],
 					"en": [
 						"“tried” is the past of try.",
-						"“week” is seven days: `last week`.",
+						"`last week` means the week before this one. Emma tried the banana muffin then.",
 						"“delicious” means very tasty."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" the banana muffin last ",
+				" the banana muffin ",
 				", and it was ",
 				"."
 			],
 			"answers": [
 				"tried",
-				"week",
+				"last week",
 				"delicious"
 			],
 			"blankFeedback": [
 				"“tried” là quá khứ của try: đã ăn thử.",
-				"“week” = tuần. `last week` = tuần trước.",
+				"`last week` = tuần trước. Emma đã thử bánh chuối tuần trước.",
 				"“delicious” = rất ngon."
 			],
-			"speaker": "Emma",
-			"transcript": "I tried the banana muffin last week, and it was delicious.",
-			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/emma-03.mp3"
-		},
-		{
-			"id": 10,
-			"dialogueLineId": 6,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma thấy bánh chuối thế nào?",
-			"options": [
-				"Quá ngọt",
-				"Hơi khô",
-				"Quá đắt",
-				"Rất ngon"
-			],
-			"answer": "Rất ngon",
-			"optionFeedback": [
-				"Emma không chê quá ngọt.",
-				"Không ai nói bánh khô.",
-				"Giá đắt hơn là nói về bánh sô-cô-la.",
-				"Đúng. Emma nói `it was delicious`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma thấy bánh chuối thế nào?",
-					"en": "What did Emma think of the banana muffin?"
-				},
-				"options": [
-					{
-						"vi": "Quá ngọt",
-						"en": "Too sweet"
-					},
-					{
-						"vi": "Hơi khô",
-						"en": "A bit dry"
-					},
-					{
-						"vi": "Quá đắt",
-						"en": "Too expensive"
-					},
-					{
-						"vi": "Rất ngon",
-						"en": "Delicious"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không chê quá ngọt.",
-						"en": "Emma does not say that."
-					},
-					{
-						"vi": "Không ai nói bánh khô.",
-						"en": "Nobody says it was dry."
-					},
-					{
-						"vi": "Giá đắt hơn là nói về bánh sô-cô-la.",
-						"en": "The higher price is about the chocolate one."
-					},
-					{
-						"vi": "Đúng. Emma nói `it was delicious`.",
-						"en": "Correct. Emma says it was delicious."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "I tried the banana muffin last week, and it was delicious.",
 			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
@@ -830,26 +841,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“try” = thử.",
-						"`for a change` = cho khác đi."
+						"`for a change` = để đổi món cho khác. Họ muốn thử loại mới."
 					],
 					"en": [
 						"“try” means test something.",
-						"`for a change` means to do something different."
+						"`for a change` means to do something different. They want to try a new kind."
 					]
 				}
 			},
 			"parts": [
 				"Then we should ",
-				" the chocolate one for a ",
+				" the chocolate one ",
 				"."
 			],
 			"answers": [
 				"try",
-				"change"
+				"for a change"
 			],
 			"blankFeedback": [
 				"“try” = thử.",
-				"`for a change` = cho khác đi."
+				"`for a change` = để đổi món cho khác. Họ muốn thử loại mới."
 			],
 			"speaker": "Ben",
 			"transcript": "Then we should try the chocolate one for a change.",
@@ -858,98 +869,23 @@
 		},
 		{
 			"id": 12,
-			"dialogueLineId": 7,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Then we ___ try the chocolate one.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should trying`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should + động từ` dùng để gợi ý.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `Then we ___ try the chocolate one.`",
-					"en": "Choose the correct word: `Then we ___ try the chocolate one.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should trying`",
-						"en": "`should trying`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should + động từ` dùng để gợi ý.",
-						"en": "Correct. `should + verb` makes a suggestion."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Then we should try the chocolate one for a change.",
-			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-04.mp3"
-		},
-		{
-			"id": 13,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi `anything without nuts` để làm gì?",
+			"question": "Vì sao Emma hỏi về món không có hạt?",
 			"options": [
-				"Vì món có hạt đắt hơn",
-				"Vì quán hết hạt",
-				"Vì Ben không thích hạt",
-				"Vì Emma không ăn được hạt"
+				"Cô ấy không ăn được hạt",
+				"Cô ấy không thích muffin",
+				"Cô ấy muốn món rẻ hơn",
+				"Cô ấy muốn mang về nhà"
 			],
-			"answer": "Vì Emma không ăn được hạt",
+			"answer": "Cô ấy không ăn được hạt",
 			"optionFeedback": [
-				"Emma không nói về giá.",
-				"Không ai nói quán hết hạt.",
-				"Người không ăn được là Emma.",
-				"Đúng. Emma nói `I can't eat them`."
+				"Đúng. Emma nói `I can't eat them`.",
+				"Emma không nói ghét muffin.",
+				"Emma không nhắc đến giá ở câu này.",
+				"Emma không nói về mang về nhà ở câu này."
 			],
 			"localized": {
 				"title": {
@@ -961,43 +897,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi `anything without nuts` để làm gì?",
-					"en": "Why does Emma ask for `anything without nuts`?"
+					"vi": "Vì sao Emma hỏi về món không có hạt?",
+					"en": "Why does Emma ask for something without nuts?"
 				},
 				"options": [
 					{
-						"vi": "Vì món có hạt đắt hơn",
-						"en": "Because nuts cost more"
+						"vi": "Cô ấy không ăn được hạt",
+						"en": "She cannot eat nuts"
 					},
 					{
-						"vi": "Vì quán hết hạt",
-						"en": "Because the café has no nuts"
+						"vi": "Cô ấy không thích muffin",
+						"en": "She does not like muffins"
 					},
 					{
-						"vi": "Vì Ben không thích hạt",
-						"en": "Because Ben dislikes nuts"
+						"vi": "Cô ấy muốn món rẻ hơn",
+						"en": "She wants something cheaper"
 					},
 					{
-						"vi": "Vì Emma không ăn được hạt",
-						"en": "Because she cannot eat nuts"
+						"vi": "Cô ấy muốn mang về nhà",
+						"en": "She wants to take it home"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không nói về giá.",
-						"en": "Emma does not talk about price."
-					},
-					{
-						"vi": "Không ai nói quán hết hạt.",
-						"en": "Nobody says that."
-					},
-					{
-						"vi": "Người không ăn được là Emma.",
-						"en": "It is Emma who cannot eat them."
-					},
-					{
 						"vi": "Đúng. Emma nói `I can't eat them`.",
-						"en": "Correct. Emma cannot eat nuts."
+						"en": "Correct. Emma says `I can't eat them`."
+					},
+					{
+						"vi": "Emma không nói ghét muffin.",
+						"en": "Emma does not say she dislikes muffins."
+					},
+					{
+						"vi": "Emma không nhắc đến giá ở câu này.",
+						"en": "Emma does not mention price here."
+					},
+					{
+						"vi": "Emma không nói về mang về nhà ở câu này.",
+						"en": "Emma does not talk about taking it home here."
 					}
 				]
 			},
@@ -1007,7 +943,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/emma-04.mp3"
 		},
 		{
-			"id": 14,
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1049,6 +985,85 @@
 				"“counter” = quầy.",
 				"“safe” = an toàn, ăn được."
 			],
+			"speaker": "Ben",
+			"transcript": "I asked the man at the counter, and these cookies are safe.",
+			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Ben nói `these cookies are safe` để làm gì?",
+			"options": [
+				"Để khoe quán sạch sẽ",
+				"Để hỏi giá bánh quy",
+				"Để báo Emma có thể ăn bánh quy",
+				"Để gọi nhân viên lại"
+			],
+			"answer": "Để báo Emma có thể ăn bánh quy",
+			"optionFeedback": [
+				"Ben nói về hạt, không phải sự sạch sẽ.",
+				"Ben không hỏi giá.",
+				"Đúng. Bánh quy không có hạt nên Emma ăn được.",
+				"Ben đã hỏi người ở quầy xong rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `these cookies are safe` để làm gì?",
+					"en": "Why does Ben say `these cookies are safe`?"
+				},
+				"options": [
+					{
+						"vi": "Để khoe quán sạch sẽ",
+						"en": "To show the shop is clean"
+					},
+					{
+						"vi": "Để hỏi giá bánh quy",
+						"en": "To ask the price of the cookies"
+					},
+					{
+						"vi": "Để báo Emma có thể ăn bánh quy",
+						"en": "To tell Emma she can eat the cookies"
+					},
+					{
+						"vi": "Để gọi nhân viên lại",
+						"en": "To call the worker over"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben nói về hạt, không phải sự sạch sẽ.",
+						"en": "Ben talks about nuts, not cleanliness."
+					},
+					{
+						"vi": "Ben không hỏi giá.",
+						"en": "Ben does not ask the price."
+					},
+					{
+						"vi": "Đúng. Bánh quy không có hạt nên Emma ăn được.",
+						"en": "Correct. The cookies have no nuts, so Emma can eat them."
+					},
+					{
+						"vi": "Ben đã hỏi người ở quầy xong rồi.",
+						"en": "Ben has already asked the man at the counter."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "I asked the man at the counter, and these cookies are safe.",
 			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
@@ -1152,6 +1167,81 @@
 		},
 		{
 			"id": 17,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi `Should we get some napkins too?` Câu đáp nào hợp nhất?",
+			"options": [
+				"I tried the banana one.",
+				"It costs ten dollars.",
+				"They baked it this morning.",
+				"Yes, please. Let's get two."
+			],
+			"answer": "Yes, please. Let's get two.",
+			"optionFeedback": [
+				"Câu này nói về bánh chuối, không đáp lại câu hỏi.",
+				"Câu này nói về giá tiền.",
+				"Câu này nói về lúc nướng bánh.",
+				"Đúng. Ben đồng ý lấy khăn giấy."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi `Should we get some napkins too?` Câu đáp nào hợp nhất?",
+					"en": "Emma asks `Should we get some napkins too?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "I tried the banana one.",
+						"en": "I tried the banana one."
+					},
+					{
+						"vi": "It costs ten dollars.",
+						"en": "It costs ten dollars."
+					},
+					{
+						"vi": "They baked it this morning.",
+						"en": "They baked it this morning."
+					},
+					{
+						"vi": "Yes, please. Let's get two.",
+						"en": "Yes, please. Let's get two."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về bánh chuối, không đáp lại câu hỏi.",
+						"en": "This is about the banana muffin, not an answer."
+					},
+					{
+						"vi": "Câu này nói về giá tiền.",
+						"en": "This is about the price."
+					},
+					{
+						"vi": "Câu này nói về lúc nướng bánh.",
+						"en": "This is about when it was baked."
+					},
+					{
+						"vi": "Đúng. Ben đồng ý lấy khăn giấy.",
+						"en": "Correct. Ben agrees to get napkins."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "That's a good plan. Should we get some napkins too?",
+			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/emma-06.mp3"
+		},
+		{
+			"id": 18,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1199,99 +1289,24 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-07.mp3"
 		},
 		{
-			"id": 18,
-			"dialogueLineId": 13,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Should we get some napkins too?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I didn't eat much at lunch.",
-				"It does, but it costs more.",
-				"Yes, please. Last time I dropped crumbs all over the table.",
-				"These cookies are safe."
-			],
-			"answer": "Yes, please. Last time I dropped crumbs all over the table.",
-			"optionFeedback": [
-				"Đây là câu mở đầu, không trả lời.",
-				"Câu này nói về giá bánh.",
-				"Đúng. Ben đồng ý và nói lý do.",
-				"Câu này nói về bánh quy không có hạt."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `Should we get some napkins too?` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `Should we get some napkins too?` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I didn't eat much at lunch.",
-						"en": "I didn't eat much at lunch."
-					},
-					{
-						"vi": "It does, but it costs more.",
-						"en": "It does, but it costs more."
-					},
-					{
-						"vi": "Yes, please. Last time I dropped crumbs all over the table.",
-						"en": "Yes, please. Last time I dropped crumbs all over the table."
-					},
-					{
-						"vi": "These cookies are safe.",
-						"en": "These cookies are safe."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là câu mở đầu, không trả lời.",
-						"en": "This is the opening line."
-					},
-					{
-						"vi": "Câu này nói về giá bánh.",
-						"en": "This is about the price."
-					},
-					{
-						"vi": "Đúng. Ben đồng ý và nói lý do.",
-						"en": "Correct. Ben agrees and gives a reason."
-					},
-					{
-						"vi": "Câu này nói về bánh quy không có hạt.",
-						"en": "This is about the cookies."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Yes, please. Last time I dropped crumbs all over the table.",
-			"scene": "/dialogue/coffee-shop/choosing-a-snack/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/choosing-a-snack/audio/ben-07.mp3"
-		},
-		{
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Last time I dropped crumbs all over the table.` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma sẽ làm gì trong lúc Ben trả tiền?",
 			"options": [
-				"Okay. I'll grab some while you pay for the food.",
-				"We could share something sweet.",
-				"The chocolate one looks bigger.",
-				"I tried the banana muffin."
+				"Gọi thêm đồ uống",
+				"Lấy một ít khăn giấy",
+				"Ra ngoài đi dạo",
+				"Tìm một bàn khác"
 			],
-			"answer": "Okay. I'll grab some while you pay for the food.",
+			"answer": "Lấy một ít khăn giấy",
 			"optionFeedback": [
-				"Đúng. Emma sẽ đi lấy khăn giấy.",
-				"Đây là lời gợi ý lúc đầu.",
-				"Câu này so sánh bánh.",
-				"Đây là chuyện tuần trước."
+				"Emma không nói về đồ uống.",
+				"Đúng. Emma nói `I'll grab some while you pay`.",
+				"Đi dạo là chuyện sau khi mua đồ.",
+				"Không ai nhắc đến đổi bàn."
 			],
 			"localized": {
 				"title": {
@@ -1303,43 +1318,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Last time I dropped crumbs all over the table.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Last time I dropped crumbs all over the table.` Which reply sounds most natural?"
+					"vi": "Emma sẽ làm gì trong lúc Ben trả tiền?",
+					"en": "What will Emma do while Ben pays?"
 				},
 				"options": [
 					{
-						"vi": "Okay. I'll grab some while you pay for the food.",
-						"en": "Okay. I'll grab some while you pay for the food."
+						"vi": "Gọi thêm đồ uống",
+						"en": "Order more drinks"
 					},
 					{
-						"vi": "We could share something sweet.",
-						"en": "We could share something sweet."
+						"vi": "Lấy một ít khăn giấy",
+						"en": "Get some napkins"
 					},
 					{
-						"vi": "The chocolate one looks bigger.",
-						"en": "The chocolate one looks bigger."
+						"vi": "Ra ngoài đi dạo",
+						"en": "Go for a walk"
 					},
 					{
-						"vi": "I tried the banana muffin.",
-						"en": "I tried the banana muffin."
+						"vi": "Tìm một bàn khác",
+						"en": "Find another table"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma sẽ đi lấy khăn giấy.",
-						"en": "Correct. Emma will get napkins."
+						"vi": "Emma không nói về đồ uống.",
+						"en": "Emma does not talk about drinks."
 					},
 					{
-						"vi": "Đây là lời gợi ý lúc đầu.",
-						"en": "This is the earlier suggestion."
+						"vi": "Đúng. Emma nói `I'll grab some while you pay`.",
+						"en": "Correct. Emma says `I'll grab some while you pay`."
 					},
 					{
-						"vi": "Câu này so sánh bánh.",
-						"en": "This compares the cakes."
+						"vi": "Đi dạo là chuyện sau khi mua đồ.",
+						"en": "The walk is for later."
 					},
 					{
-						"vi": "Đây là chuyện tuần trước.",
-						"en": "This is about last week."
+						"vi": "Không ai nhắc đến đổi bàn.",
+						"en": "Nobody mentions another table."
 					}
 				]
 			},

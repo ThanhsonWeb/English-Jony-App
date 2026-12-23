@@ -7,7 +7,7 @@
 		"situation": "Lúc hoàng hôn bên hồ, Ben và Emma hẹn đi chợ ẩm thực thứ Bảy và tính sẵn phương án khi trời mưa.",
 		"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
 		"thumbnail": "/dialogue/walk-in-the-park/thumbnails/weekend-plans.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,12 +246,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`going down` = đang lặn.",
+						"`going down` = đang lặn. Mặt trời đang lặn nên trời sắp tối.",
 						"“should” = nên.",
 						"“soon” = sớm."
 					],
 					"en": [
-						"`going down` means setting.",
+						"`going down` means setting. The sun is setting, so it will be dark soon.",
 						"“should” says what is best.",
 						"“soon” means in a short time."
 					]
@@ -259,17 +259,17 @@
 			},
 			"parts": [
 				"The sun is ",
-				" down, so we ",
+				", so we ",
 				" head home ",
 				"."
 			],
 			"answers": [
-				"going",
+				"going down",
 				"should",
 				"soon"
 			],
 			"blankFeedback": [
-				"`going down` = đang lặn.",
+				"`going down` = đang lặn. Mặt trời đang lặn nên trời sắp tối.",
 				"“should” = nên.",
 				"“soon” = sớm."
 			],
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Emma muốn về sớm?",
-			"options": [
-				"Vì trời sắp mưa",
-				"Vì bị đau chân",
-				"Vì mặt trời đang lặn",
-				"Vì có khách đến nhà"
-			],
-			"answer": "Vì mặt trời đang lặn",
-			"optionFeedback": [
-				"Emma không nói mưa lúc này.",
-				"Chuyện giày là nói sau.",
-				"Đúng. `The sun is going down`.",
-				"Không ai nhắc khách."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Emma muốn về sớm?",
-					"en": "Why does Emma want to head home?"
-				},
-				"options": [
-					{
-						"vi": "Vì trời sắp mưa",
-						"en": "Because it will rain"
-					},
-					{
-						"vi": "Vì bị đau chân",
-						"en": "Because her feet hurt"
-					},
-					{
-						"vi": "Vì mặt trời đang lặn",
-						"en": "Because the sun is going down"
-					},
-					{
-						"vi": "Vì có khách đến nhà",
-						"en": "Because of guests"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không nói mưa lúc này.",
-						"en": "She does not say rain now."
-					},
-					{
-						"vi": "Chuyện giày là nói sau.",
-						"en": "The shoes come up later."
-					},
-					{
-						"vi": "Đúng. `The sun is going down`.",
-						"en": "Correct. It is getting dark."
-					},
-					{
-						"vi": "Không ai nhắc khách.",
-						"en": "Nobody mentions guests."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "The sun is going down, so we should head home soon.",
-			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/emma-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để rủ nán lại ngắm cảnh",
-				"Để giục về ngay",
-				"Để xin chụp ảnh Emma",
-				"Để hỏi giờ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để rủ nán lại ngắm cảnh",
+			"question": "Vì sao Ben muốn ở lại thêm?",
+			"options": [
+				"Anh ấy đang chờ bạn",
+				"Hoàng hôn rất đẹp",
+				"Anh ấy chưa muốn về nhà làm việc",
+				"Trời đang mưa"
+			],
+			"answer": "Hoàng hôn rất đẹp",
 			"optionFeedback": [
-				"Đúng. `Let's stay a few more minutes`.",
-				"Ben muốn ở lại.",
-				"Ben không nói chụp ảnh.",
-				"Câu này không hỏi giờ."
+				"Ben không nói chờ bạn.",
+				"Đúng. Ben nói `This sunset is amazing`.",
+				"Ben không nói lý do đó.",
+				"Trời không mưa."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Vì sao Ben muốn ở lại thêm?",
+					"en": "Why does Ben want to stay longer?"
 				},
 				"options": [
 					{
-						"vi": "Để rủ nán lại ngắm cảnh",
-						"en": "To stay a little longer"
+						"vi": "Anh ấy đang chờ bạn",
+						"en": "He is waiting for a friend"
 					},
 					{
-						"vi": "Để giục về ngay",
-						"en": "To leave at once"
+						"vi": "Hoàng hôn rất đẹp",
+						"en": "The sunset is amazing"
 					},
 					{
-						"vi": "Để xin chụp ảnh Emma",
-						"en": "To photograph Emma"
+						"vi": "Anh ấy chưa muốn về nhà làm việc",
+						"en": "He does not want to do housework"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Trời đang mưa",
+						"en": "It is raining"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `Let's stay a few more minutes`.",
-						"en": "Correct. He wants to stay."
+						"vi": "Ben không nói chờ bạn.",
+						"en": "Ben does not say he waits for a friend."
 					},
 					{
-						"vi": "Ben muốn ở lại.",
-						"en": "He wants to stay."
+						"vi": "Đúng. Ben nói `This sunset is amazing`.",
+						"en": "Correct. Ben says `This sunset is amazing`."
 					},
 					{
-						"vi": "Ben không nói chụp ảnh.",
-						"en": "He does not mention photos."
+						"vi": "Ben không nói lý do đó.",
+						"en": "Ben does not give that reason."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
+						"vi": "Trời không mưa.",
+						"en": "It is not raining."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/emma-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,24 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-02.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 4,
+			"id": 6,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben đã định làm gì hôm thứ Bảy?",
+			"question": "Chợ thực phẩm mở cửa lúc mấy giờ?",
 			"options": [
-				"Đi làm",
-				"Đi thăm họ hàng",
-				"Đi bơi",
-				"Dọn căn hộ"
+				"Lúc tám giờ",
+				"Lúc chín giờ",
+				"Lúc mười một giờ",
+				"Lúc mười giờ"
 			],
-			"answer": "Dọn căn hộ",
+			"answer": "Lúc mười giờ",
 			"optionFeedback": [
-				"Ben nói dọn nhà.",
-				"Không ai nhắc họ hàng.",
-				"Ben không nói bơi.",
-				"Đúng. `clean my flat`."
+				"Emma không nói tám giờ.",
+				"Emma không nói chín giờ.",
+				"Emma không nói mười một giờ.",
+				"Đúng. Emma nói `opens at ten`."
 			],
 			"localized": {
 				"title": {
@@ -602,53 +531,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben đã định làm gì hôm thứ Bảy?",
-					"en": "What was Ben going to do on Saturday?"
+					"vi": "Chợ thực phẩm mở cửa lúc mấy giờ?",
+					"en": "What time does the food market open?"
 				},
 				"options": [
 					{
-						"vi": "Đi làm",
-						"en": "Go to work"
+						"vi": "Lúc tám giờ",
+						"en": "At eight"
 					},
 					{
-						"vi": "Đi thăm họ hàng",
-						"en": "Visit family"
+						"vi": "Lúc chín giờ",
+						"en": "At nine"
 					},
 					{
-						"vi": "Đi bơi",
-						"en": "Go swimming"
+						"vi": "Lúc mười một giờ",
+						"en": "At eleven"
 					},
 					{
-						"vi": "Dọn căn hộ",
-						"en": "Clean his flat"
+						"vi": "Lúc mười giờ",
+						"en": "At ten"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben nói dọn nhà.",
-						"en": "He says cleaning."
+						"vi": "Emma không nói tám giờ.",
+						"en": "Emma does not say eight."
 					},
 					{
-						"vi": "Không ai nhắc họ hàng.",
-						"en": "Nobody mentions family."
+						"vi": "Emma không nói chín giờ.",
+						"en": "Emma does not say nine."
 					},
 					{
-						"vi": "Ben không nói bơi.",
-						"en": "He does not mention swimming."
+						"vi": "Emma không nói mười một giờ.",
+						"en": "Emma does not say eleven."
 					},
 					{
-						"vi": "Đúng. `clean my flat`.",
-						"en": "Correct. Clean his flat."
+						"vi": "Đúng. Emma nói `opens at ten`.",
+						"en": "Correct. Emma says `opens at ten`."
 					}
 				]
 			},
-			"speaker": "Ben",
-			"transcript": "I was going to clean my flat, but that can wait.",
+			"speaker": "Emma",
+			"transcript": "There's a food market by the lake that opens at ten.",
 			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-02.mp3"
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/emma-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -690,6 +619,85 @@
 				"“saw” là quá khứ của see.",
 				"“spring” = mùa xuân."
 			],
+			"speaker": "Ben",
+			"transcript": "Is it the same market that we saw last spring?",
+			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Ben hỏi `Is it the same market that we saw last spring?` để làm gì?",
+			"options": [
+				"Để chắc đó là cái chợ họ từng thấy",
+				"Để hỏi giá ở chợ",
+				"Để từ chối đi chợ",
+				"Để hỏi đường đến chợ"
+			],
+			"answer": "Để chắc đó là cái chợ họ từng thấy",
+			"optionFeedback": [
+				"Đúng. Ben nhớ đã thấy một cái chợ vào mùa xuân.",
+				"Ben không hỏi giá.",
+				"Ben không từ chối.",
+				"Ben không hỏi đường."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben hỏi `Is it the same market that we saw last spring?` để làm gì?",
+					"en": "Why does Ben ask `Is it the same market that we saw last spring?`"
+				},
+				"options": [
+					{
+						"vi": "Để chắc đó là cái chợ họ từng thấy",
+						"en": "To check it is the market they saw before"
+					},
+					{
+						"vi": "Để hỏi giá ở chợ",
+						"en": "To ask prices at the market"
+					},
+					{
+						"vi": "Để từ chối đi chợ",
+						"en": "To refuse to go"
+					},
+					{
+						"vi": "Để hỏi đường đến chợ",
+						"en": "To ask the way to it"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nhớ đã thấy một cái chợ vào mùa xuân.",
+						"en": "Correct. Ben remembers seeing a market in spring."
+					},
+					{
+						"vi": "Ben không hỏi giá.",
+						"en": "Ben does not ask prices."
+					},
+					{
+						"vi": "Ben không từ chối.",
+						"en": "Ben does not refuse."
+					},
+					{
+						"vi": "Ben không hỏi đường.",
+						"en": "Ben does not ask directions."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "Is it the same market that we saw last spring?",
 			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `It's ___ than before.`",
-			"options": [
-				"`more big`",
-				"`bigger`",
-				"`biger`",
-				"`biggest`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`bigger`",
+			"question": "Chọn từ đúng: `This road is ___ than that road.`",
+			"options": [
+				"`long`",
+				"`longest`",
+				"`longer`",
+				"`more long`"
+			],
+			"answer": "`longer`",
 			"optionFeedback": [
-				"Từ ngắn như big không dùng `more`.",
-				"Đúng. `big` gấp đôi g rồi thêm `-er`.",
-				"Phải gấp đôi chữ g.",
-				"`biggest` là “to nhất”."
+				"`long` là dạng gốc, chưa so sánh.",
+				"`longest` là so sánh nhất, không đi với `than`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `longer than`.",
+				"Từ ngắn như long không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `It's ___ than before.`",
-					"en": "Choose the correct word: `It's ___ than before.`"
+					"vi": "Chọn từ đúng: `This road is ___ than that road.`",
+					"en": "Choose the correct word: `This road is ___ than that road.`"
 				},
 				"options": [
 					{
-						"vi": "`more big`",
-						"en": "`more big`"
+						"vi": "`long`",
+						"en": "`long`"
 					},
 					{
-						"vi": "`bigger`",
-						"en": "`bigger`"
+						"vi": "`longest`",
+						"en": "`longest`"
 					},
 					{
-						"vi": "`biger`",
-						"en": "`biger`"
+						"vi": "`longer`",
+						"en": "`longer`"
 					},
 					{
-						"vi": "`biggest`",
-						"en": "`biggest`"
+						"vi": "`more long`",
+						"en": "`more long`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như big không dùng `more`.",
-						"en": "A short word like big does not use `more`."
+						"vi": "`long` là dạng gốc, chưa so sánh.",
+						"en": "`long` is the base form, not a comparison."
 					},
 					{
-						"vi": "Đúng. `big` gấp đôi g rồi thêm `-er`.",
-						"en": "Correct. `big` doubles the g and adds `-er`."
+						"vi": "`longest` là so sánh nhất, không đi với `than`.",
+						"en": "`longest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Phải gấp đôi chữ g.",
-						"en": "Double the g."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `longer than`.",
+						"en": "Correct. Short words add -er to compare: `longer than`."
 					},
 					{
-						"vi": "`biggest` là “to nhất”.",
-						"en": "`biggest` is for more than two."
+						"vi": "Từ ngắn như long không dùng `more`.",
+						"en": "Short words like long do not use `more`."
 					}
 				]
 			},
@@ -836,30 +848,30 @@
 					"vi": [
 						"“great” = hay, tuyệt.",
 						"“if” = nếu.",
-						"“laundry” = đồ giặt."
+						"`finish my laundry` = giặt xong quần áo. Ben sẽ đến nếu xong việc đó."
 					],
 					"en": [
 						"“great” means very good.",
 						"“if” sets a condition.",
-						"“laundry” is clothes to wash."
+						"`finish my laundry` means complete washing clothes. Ben comes if he is done."
 					]
 				}
 			},
 			"parts": [
 				"That sounds ",
 				". I'll come ",
-				" I finish my ",
+				" I ",
 				" early."
 			],
 			"answers": [
 				"great",
 				"if",
-				"laundry"
+				"finish my laundry"
 			],
 			"blankFeedback": [
 				"“great” = hay, tuyệt.",
 				"“if” = nếu.",
-				"“laundry” = đồ giặt."
+				"`finish my laundry` = giặt xong quần áo. Ben sẽ đến nếu xong việc đó."
 			],
 			"speaker": "Ben",
 			"transcript": "That sounds great. I'll come if I finish my laundry early.",
@@ -883,30 +895,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“meet” = gặp.",
-						"“where” = nơi mà.",
+						"`main gate` = cổng chính. Họ hẹn gặp ở cổng chính.",
 						"“buses” = xe buýt."
 					],
 					"en": [
 						"“meet” means come together.",
-						"“where” points to a place.",
+						"`main gate` is the big entrance. They plan to meet there.",
 						"“buses” carry many people."
 					]
 				}
 			},
 			"parts": [
 				"We can ",
-				" at the main gate, ",
-				" the ",
+				" at the ",
+				", where the ",
 				" stop."
 			],
 			"answers": [
 				"meet",
-				"where",
+				"main gate",
 				"buses"
 			],
 			"blankFeedback": [
 				"“meet” = gặp.",
-				"“where” = nơi mà.",
+				"`main gate` = cổng chính. Họ hẹn gặp ở cổng chính.",
 				"“buses” = xe buýt."
 			],
 			"speaker": "Emma",
@@ -916,6 +928,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Họ sẽ gặp nhau ở đâu?",
+			"options": [
+				"Ở cổng chính, nơi xe buýt dừng",
+				"Ở bảo tàng",
+				"Ở nhà Ben",
+				"Ở hồ"
+			],
+			"answer": "Ở cổng chính, nơi xe buýt dừng",
+			"optionFeedback": [
+				"Đúng. Emma nói `meet at the main gate`.",
+				"Bảo tàng là kế hoạch nếu trời mưa.",
+				"Họ không gặp ở nhà Ben.",
+				"Chợ ở gần hồ, nhưng họ gặp ở cổng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Họ sẽ gặp nhau ở đâu?",
+					"en": "Where will they meet?"
+				},
+				"options": [
+					{
+						"vi": "Ở cổng chính, nơi xe buýt dừng",
+						"en": "At the main gate, where the buses stop"
+					},
+					{
+						"vi": "Ở bảo tàng",
+						"en": "At the museum"
+					},
+					{
+						"vi": "Ở nhà Ben",
+						"en": "At Ben's flat"
+					},
+					{
+						"vi": "Ở hồ",
+						"en": "At the lake"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma nói `meet at the main gate`.",
+						"en": "Correct. Emma says `meet at the main gate`."
+					},
+					{
+						"vi": "Bảo tàng là kế hoạch nếu trời mưa.",
+						"en": "The museum is the rainy-day plan."
+					},
+					{
+						"vi": "Họ không gặp ở nhà Ben.",
+						"en": "They do not meet at Ben's."
+					},
+					{
+						"vi": "Chợ ở gần hồ, nhưng họ gặp ở cổng.",
+						"en": "The market is by the lake, but they meet at the gate."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "We can meet at the main gate, where the buses stop.",
+			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1054,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ wear comfortable shoes.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should`",
-				"`should wearing`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Ben nói `You should wear comfortable shoes` để làm gì?",
+			"options": [
+				"Để khoe đôi giày mới",
+				"Để hỏi giá giày",
+				"Để khuyên Emma mang giày dễ chịu vì sẽ đi bộ nhiều",
+				"Để nhờ Emma mua giày"
+			],
+			"answer": "Để khuyên Emma mang giày dễ chịu vì sẽ đi bộ nhiều",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Đúng. `should + động từ` = nên làm.",
-				"Sau `should` dùng động từ gốc."
+				"Ben không khoe giày.",
+				"Ben không hỏi giá.",
+				"Đúng. Họ sẽ đi bộ nhiều.",
+				"Ben không nhờ mua giày."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ wear comfortable shoes.`",
-					"en": "Choose the correct word: `You ___ wear comfortable shoes.`"
+					"vi": "Ben nói `You should wear comfortable shoes` để làm gì?",
+					"en": "Why does Ben say `You should wear comfortable shoes`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để khoe đôi giày mới",
+						"en": "To show off new shoes"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để hỏi giá giày",
+						"en": "To ask the price of shoes"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để khuyên Emma mang giày dễ chịu vì sẽ đi bộ nhiều",
+						"en": "To advise Emma to wear comfy shoes for the walking"
 					},
 					{
-						"vi": "`should wearing`",
-						"en": "`should wearing`"
+						"vi": "Để nhờ Emma mua giày",
+						"en": "To ask Emma to buy shoes"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Ben không khoe giày.",
+						"en": "Ben is not showing off shoes."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Ben không hỏi giá.",
+						"en": "Ben does not ask a price."
 					},
 					{
-						"vi": "Đúng. `should + động từ` = nên làm.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Đúng. Họ sẽ đi bộ nhiều.",
+						"en": "Correct. They will walk a lot."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Ben không nhờ mua giày.",
+						"en": "Ben does not ask her to buy any."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/ben-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1055,106 +1150,31 @@
 					"vi": [
 						"“new” = mới.",
 						"“hurt” = làm đau.",
-						"“when” = khi."
+						"`stand too long` = đứng quá lâu. Giày mới làm chân Emma đau."
 					],
 					"en": [
 						"“new” means not old.",
 						"“hurt” means cause pain.",
-						"“when” tells the time."
+						"`stand too long` means stay on your feet too much. The new shoes hurt then."
 					]
 				}
 			},
 			"parts": [
 				"Good point. My ",
 				" ones ",
-				" ",
-				" I stand too long."
+				" when I ",
+				"."
 			],
 			"answers": [
 				"new",
 				"hurt",
-				"when"
+				"stand too long"
 			],
 			"blankFeedback": [
 				"“new” = mới.",
 				"“hurt” = làm đau.",
-				"“when” = khi."
+				"`stand too long` = đứng quá lâu. Giày mới làm chân Emma đau."
 			],
-			"speaker": "Emma",
-			"transcript": "Good point. My new ones hurt when I stand too long.",
-			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/weekend-plans/audio/emma-06.mp3"
-		},
-		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `You should wear comfortable shoes, because we'll walk a lot.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"It opens at ten.",
-				"The sunset is amazing.",
-				"I'll finish my laundry.",
-				"Good point. My new ones hurt when I stand too long."
-			],
-			"answer": "Good point. My new ones hurt when I stand too long.",
-			"optionFeedback": [
-				"Câu này nói giờ mở cửa.",
-				"Không liên quan đến giày.",
-				"Đây là việc của Ben.",
-				"Đúng. Emma đồng ý và kể giày mới đau."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói `You should wear comfortable shoes, because we'll walk a lot.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `You should wear comfortable shoes, because we'll walk a lot.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "It opens at ten.",
-						"en": "It opens at ten."
-					},
-					{
-						"vi": "The sunset is amazing.",
-						"en": "The sunset is amazing."
-					},
-					{
-						"vi": "I'll finish my laundry.",
-						"en": "I'll finish my laundry."
-					},
-					{
-						"vi": "Good point. My new ones hurt when I stand too long.",
-						"en": "Good point. My new ones hurt when I stand too long."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói giờ mở cửa.",
-						"en": "This is about opening time."
-					},
-					{
-						"vi": "Không liên quan đến giày.",
-						"en": "This is not about shoes."
-					},
-					{
-						"vi": "Đây là việc của Ben.",
-						"en": "That is Ben's task."
-					},
-					{
-						"vi": "Đúng. Emma đồng ý và kể giày mới đau.",
-						"en": "Correct. She agrees."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "Good point. My new ones hurt when I stand too long.",
 			"scene": "/dialogue/walk-in-the-park/weekend-plans/bg.webp",
@@ -1164,21 +1184,21 @@
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
+			"question": "Ben nói `If it rains, we can go to the museum instead.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để đưa phương án khi trời mưa",
-				"Để hủy cuộc hẹn",
-				"Để khoe đã đến bảo tàng",
-				"Để hỏi giá vé"
+				"My new shoes hurt.",
+				"It opens at ten.",
+				"I need to do laundry.",
+				"Good plan. That sounds fun too."
 			],
-			"answer": "Để đưa phương án khi trời mưa",
+			"answer": "Good plan. That sounds fun too.",
 			"optionFeedback": [
-				"Đúng. Mưa thì đi bảo tàng.",
-				"Ben vẫn muốn gặp.",
-				"Ben nói chuyện sắp tới.",
-				"Câu này không hỏi giá."
+				"Câu này nói về giày.",
+				"Câu này nói về giờ mở chợ.",
+				"Câu này nói về việc giặt đồ.",
+				"Đúng. Emma đồng ý với kế hoạch dự phòng."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Ben nói `If it rains, we can go to the museum instead.` Câu đáp nào hợp nhất?",
+					"en": "Ben says `If it rains, we can go to the museum instead.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để đưa phương án khi trời mưa",
-						"en": "To give a plan for rain"
+						"vi": "My new shoes hurt.",
+						"en": "My new shoes hurt."
 					},
 					{
-						"vi": "Để hủy cuộc hẹn",
-						"en": "To cancel"
+						"vi": "It opens at ten.",
+						"en": "It opens at ten."
 					},
 					{
-						"vi": "Để khoe đã đến bảo tàng",
-						"en": "To say he visited the museum"
+						"vi": "I need to do laundry.",
+						"en": "I need to do laundry."
 					},
 					{
-						"vi": "Để hỏi giá vé",
-						"en": "To ask ticket prices"
+						"vi": "Good plan. That sounds fun too.",
+						"en": "Good plan. That sounds fun too."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mưa thì đi bảo tàng.",
-						"en": "Correct. The museum is the backup."
+						"vi": "Câu này nói về giày.",
+						"en": "This is about shoes."
 					},
 					{
-						"vi": "Ben vẫn muốn gặp.",
-						"en": "He still wants to meet."
+						"vi": "Câu này nói về giờ mở chợ.",
+						"en": "This is about the market time."
 					},
 					{
-						"vi": "Ben nói chuyện sắp tới.",
-						"en": "He talks about the future."
+						"vi": "Câu này nói về việc giặt đồ.",
+						"en": "This is about laundry."
 					},
 					{
-						"vi": "Câu này không hỏi giá.",
-						"en": "This is not about price."
+						"vi": "Đúng. Emma đồng ý với kế hoạch dự phòng.",
+						"en": "Correct. Emma likes the backup plan."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Perfect. I'll check the weather tonight and send you a message.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben chúc Emma điều gì?",
 			"options": [
-				"Is it the same market?",
-				"Great. Have a safe walk home, and sleep well tonight.",
-				"We should head home.",
-				"I was going to clean."
+				"Một chuyến đi vui",
+				"Đi bộ về an toàn và ngủ ngon",
+				"Một cuối tuần bận rộn",
+				"Một buổi sáng đẹp trời"
 			],
-			"answer": "Great. Have a safe walk home, and sleep well tonight.",
+			"answer": "Đi bộ về an toàn và ngủ ngon",
 			"optionFeedback": [
-				"Câu này hỏi rồi.",
-				"Đúng. Ben chào và chúc về an toàn.",
-				"Đây là lời Emma.",
-				"Câu này nói về việc nhà."
+				"Ben không nói về chuyến đi.",
+				"Đúng. Ben nói `Have a safe walk home, and sleep well tonight`.",
+				"Ben không nói bận rộn.",
+				"Bây giờ là buổi tối."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `Perfect. I'll check the weather tonight and send you a message.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `Perfect. I'll check the weather tonight and send you a message.` Which reply sounds most natural?"
+					"vi": "Ben chúc Emma điều gì?",
+					"en": "What does Ben wish Emma?"
 				},
 				"options": [
 					{
-						"vi": "Is it the same market?",
-						"en": "Is it the same market?"
+						"vi": "Một chuyến đi vui",
+						"en": "A fun trip"
 					},
 					{
-						"vi": "Great. Have a safe walk home, and sleep well tonight.",
-						"en": "Great. Have a safe walk home, and sleep well tonight."
+						"vi": "Đi bộ về an toàn và ngủ ngon",
+						"en": "A safe walk home and good sleep"
 					},
 					{
-						"vi": "We should head home.",
-						"en": "We should head home."
+						"vi": "Một cuối tuần bận rộn",
+						"en": "A busy weekend"
 					},
 					{
-						"vi": "I was going to clean.",
-						"en": "I was going to clean."
+						"vi": "Một buổi sáng đẹp trời",
+						"en": "A nice morning"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này hỏi rồi.",
-						"en": "He asked already."
+						"vi": "Ben không nói về chuyến đi.",
+						"en": "Ben does not mention a trip."
 					},
 					{
-						"vi": "Đúng. Ben chào và chúc về an toàn.",
-						"en": "Correct. He says goodbye."
+						"vi": "Đúng. Ben nói `Have a safe walk home, and sleep well tonight`.",
+						"en": "Correct. Ben says `Have a safe walk home, and sleep well tonight`."
 					},
 					{
-						"vi": "Đây là lời Emma.",
-						"en": "That is Emma's line."
+						"vi": "Ben không nói bận rộn.",
+						"en": "Ben does not say busy."
 					},
 					{
-						"vi": "Câu này nói về việc nhà.",
-						"en": "This is about chores."
+						"vi": "Bây giờ là buổi tối.",
+						"en": "It is evening."
 					}
 				]
 			},

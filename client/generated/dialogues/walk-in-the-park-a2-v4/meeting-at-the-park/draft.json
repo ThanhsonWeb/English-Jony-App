@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma bất ngờ gặp nhau ở công viên. Trời nóng nên hai bạn đi lối ven hồ cho mát.",
 		"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
 		"thumbnail": "/dialogue/walk-in-the-park/thumbnails/meeting-at-the-park.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben cảm thấy thế nào khi gặp Emma?",
-			"options": [
-				"Tức giận",
-				"Bất ngờ",
-				"Buồn chán",
-				"Lo lắng"
-			],
-			"answer": "Bất ngờ",
-			"optionFeedback": [
-				"Ben không giận.",
-				"Đúng. `I didn't expect to see you`.",
-				"Ben không nói chán.",
-				"Ben chỉ ngạc nhiên."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben cảm thấy thế nào khi gặp Emma?",
-					"en": "How does Ben feel when he sees Emma?"
-				},
-				"options": [
-					{
-						"vi": "Tức giận",
-						"en": "Angry"
-					},
-					{
-						"vi": "Bất ngờ",
-						"en": "Surprised"
-					},
-					{
-						"vi": "Buồn chán",
-						"en": "Bored"
-					},
-					{
-						"vi": "Lo lắng",
-						"en": "Worried"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không giận.",
-						"en": "He is not angry."
-					},
-					{
-						"vi": "Đúng. `I didn't expect to see you`.",
-						"en": "Correct. He did not expect her."
-					},
-					{
-						"vi": "Ben không nói chán.",
-						"en": "He does not say that."
-					},
-					{
-						"vi": "Ben chỉ ngạc nhiên.",
-						"en": "He is only surprised."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Emma, is that you? I didn't expect to see you here.",
-			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để xin Ben đi về",
-				"Để mời Ben đến lớp",
-				"Để giải thích vì sao mình ở đây",
-				"Để than lớp khó"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giải thích vì sao mình ở đây",
+			"question": "Vì sao Emma đến công viên?",
+			"options": [
+				"Để gặp bạn bè",
+				"Để chụp ảnh",
+				"Vì lớp học kết thúc sớm nên cô ấy ra hít thở",
+				"Để chạy bộ"
+			],
+			"answer": "Vì lớp học kết thúc sớm nên cô ấy ra hít thở",
 			"optionFeedback": [
-				"Emma không bảo Ben về.",
-				"Emma không mời.",
-				"Đúng. Tan lớp sớm nên ra công viên.",
-				"Emma không than."
+				"Emma không biết Ben sẽ ở đây.",
+				"Chụp ảnh là chuyện cuối bài.",
+				"Đúng. Emma nói `I finished class early, so I came for some air`.",
+				"Emma không nói đi chạy bộ."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Vì sao Emma đến công viên?",
+					"en": "Why did Emma come to the park?"
 				},
 				"options": [
 					{
-						"vi": "Để xin Ben đi về",
-						"en": "To ask Ben to leave"
+						"vi": "Để gặp bạn bè",
+						"en": "To meet friends"
 					},
 					{
-						"vi": "Để mời Ben đến lớp",
-						"en": "To invite Ben to class"
+						"vi": "Để chụp ảnh",
+						"en": "To take photos"
 					},
 					{
-						"vi": "Để giải thích vì sao mình ở đây",
-						"en": "To explain why she is there"
+						"vi": "Vì lớp học kết thúc sớm nên cô ấy ra hít thở",
+						"en": "Her class finished early, so she came for air"
 					},
 					{
-						"vi": "Để than lớp khó",
-						"en": "To complain about class"
+						"vi": "Để chạy bộ",
+						"en": "To go running"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không bảo Ben về.",
-						"en": "She does not ask that."
+						"vi": "Emma không biết Ben sẽ ở đây.",
+						"en": "Emma did not expect Ben."
 					},
 					{
-						"vi": "Emma không mời.",
-						"en": "She does not invite him."
+						"vi": "Chụp ảnh là chuyện cuối bài.",
+						"en": "Photos come at the end."
 					},
 					{
-						"vi": "Đúng. Tan lớp sớm nên ra công viên.",
-						"en": "Correct. She finished class early."
+						"vi": "Đúng. Emma nói `I finished class early, so I came for some air`.",
+						"en": "Correct. Emma says `I finished class early, so I came for some air`."
 					},
 					{
-						"vi": "Emma không than.",
-						"en": "She does not complain."
+						"vi": "Emma không nói đi chạy bộ.",
+						"en": "Emma does not say running."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -492,33 +421,107 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“every” = mỗi.",
 						"“because” = vì.",
-						"“relax” = thư giãn."
+						"`helps me relax` = giúp tôi thư giãn. Ben đến công viên để nghỉ ngơi."
 					],
 					"en": [
-						"“every” means each one.",
 						"“because” gives a reason.",
-						"“relax” means rest and feel calm."
+						"`helps me relax` means makes me calm. Ben comes to the park to rest."
 					]
 				}
 			},
 			"parts": [
-				"I come here ",
-				" Friday ",
-				" it helps me ",
+				"I come here every Friday ",
+				" it ",
 				"."
 			],
 			"answers": [
-				"every",
 				"because",
-				"relax"
+				"helps me relax"
 			],
 			"blankFeedback": [
-				"“every” = mỗi.",
 				"“because” = vì.",
-				"“relax” = thư giãn."
+				"`helps me relax` = giúp tôi thư giãn. Ben đến công viên để nghỉ ngơi."
 			],
+			"speaker": "Ben",
+			"transcript": "I come here every Friday because it helps me relax.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Vì sao Ben đến công viên mỗi thứ Sáu?",
+			"options": [
+				"Vì nó giúp anh ấy thư giãn",
+				"Vì anh ấy làm việc ở đó",
+				"Vì anh ấy tập thể thao",
+				"Vì anh ấy gặp hàng xóm"
+			],
+			"answer": "Vì nó giúp anh ấy thư giãn",
+			"optionFeedback": [
+				"Đúng. Ben nói `it helps me relax`.",
+				"Ben không làm việc ở công viên.",
+				"Ben không nói về thể thao.",
+				"Gặp hàng xóm là để ăn tối sau đó."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ben đến công viên mỗi thứ Sáu?",
+					"en": "Why does Ben come to the park every Friday?"
+				},
+				"options": [
+					{
+						"vi": "Vì nó giúp anh ấy thư giãn",
+						"en": "It helps him relax"
+					},
+					{
+						"vi": "Vì anh ấy làm việc ở đó",
+						"en": "He works there"
+					},
+					{
+						"vi": "Vì anh ấy tập thể thao",
+						"en": "He does sports there"
+					},
+					{
+						"vi": "Vì anh ấy gặp hàng xóm",
+						"en": "He meets his neighbor"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `it helps me relax`.",
+						"en": "Correct. Ben says `it helps me relax`."
+					},
+					{
+						"vi": "Ben không làm việc ở công viên.",
+						"en": "Ben does not work there."
+					},
+					{
+						"vi": "Ben không nói về thể thao.",
+						"en": "Ben does not mention sports."
+					},
+					{
+						"vi": "Gặp hàng xóm là để ăn tối sau đó.",
+						"en": "The neighbor is for dinner later."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "I come here every Friday because it helps me relax.",
 			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
@@ -574,23 +577,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Công viên khác đường phố thế nào?",
+			"question": "Ben hỏi `Did you walk here, or did you take the bus?` để làm gì?",
 			"options": [
-				"Yên tĩnh hơn nhiều",
-				"Đông hơn",
-				"Nóng hơn",
-				"Nhỏ hơn"
+				"Để hỏi giờ xe buýt",
+				"Để nhờ Emma đi xe buýt",
+				"Để xin đi nhờ xe",
+				"Để biết Emma đến bằng cách nào"
 			],
-			"answer": "Yên tĩnh hơn nhiều",
+			"answer": "Để biết Emma đến bằng cách nào",
 			"optionFeedback": [
-				"Đúng. `much quieter than the streets`.",
-				"Emma nói `quieter`.",
-				"Emma đang nói về sự yên tĩnh.",
-				"Không ai so kích thước."
+				"Ben không hỏi giờ xe buýt.",
+				"Ben không nhờ đi xe buýt.",
+				"Ben không xin đi nhờ.",
+				"Đúng. Ben tò mò cách Emma đến công viên."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +605,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Công viên khác đường phố thế nào?",
-					"en": "How is the park different from the streets?"
+					"vi": "Ben hỏi `Did you walk here, or did you take the bus?` để làm gì?",
+					"en": "Why does Ben ask `Did you walk here, or did you take the bus?`"
 				},
 				"options": [
 					{
-						"vi": "Yên tĩnh hơn nhiều",
-						"en": "Much quieter"
+						"vi": "Để hỏi giờ xe buýt",
+						"en": "To ask the bus time"
 					},
 					{
-						"vi": "Đông hơn",
-						"en": "Busier"
+						"vi": "Để nhờ Emma đi xe buýt",
+						"en": "To ask Emma to take the bus"
 					},
 					{
-						"vi": "Nóng hơn",
-						"en": "Hotter"
+						"vi": "Để xin đi nhờ xe",
+						"en": "To ask for a ride"
 					},
 					{
-						"vi": "Nhỏ hơn",
-						"en": "Smaller"
+						"vi": "Để biết Emma đến bằng cách nào",
+						"en": "To know how Emma came"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `much quieter than the streets`.",
-						"en": "Correct. Much quieter."
+						"vi": "Ben không hỏi giờ xe buýt.",
+						"en": "Ben does not ask the bus time."
 					},
 					{
-						"vi": "Emma nói `quieter`.",
-						"en": "She says `quieter`."
+						"vi": "Ben không nhờ đi xe buýt.",
+						"en": "Ben does not ask her to take it."
 					},
 					{
-						"vi": "Emma đang nói về sự yên tĩnh.",
-						"en": "She is talking about quiet."
+						"vi": "Ben không xin đi nhờ.",
+						"en": "Ben does not ask for a ride."
 					},
 					{
-						"vi": "Không ai so kích thước.",
-						"en": "Nobody compares size."
+						"vi": "Đúng. Ben tò mò cách Emma đến công viên.",
+						"en": "Correct. Ben is curious how Emma got there."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "I can see why. It's much quieter than the streets outside.",
+			"speaker": "Ben",
+			"transcript": "Did you walk here, or did you take the bus?",
 			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-02.mp3"
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The path by the lake is ___ than this one.`",
-			"options": [
-				"`more cool`",
-				"`coolest`",
-				"`cool`",
-				"`cooler`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`cooler`",
+			"question": "Chọn từ đúng: `This cup is ___ than that cup.`",
+			"options": [
+				"`small`",
+				"`smaller`",
+				"`smallest`",
+				"`more small`"
+			],
+			"answer": "`smaller`",
 			"optionFeedback": [
-				"Từ ngắn như cool không dùng `more`.",
-				"`coolest` là “mát nhất”.",
-				"Có `than` thì phải dùng `cooler`.",
-				"Đúng. `cool` thêm `-er` = mát hơn."
+				"`small` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `smaller than`.",
+				"`smallest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như small không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The path by the lake is ___ than this one.`",
-					"en": "Choose the correct word: `The path by the lake is ___ than this one.`"
+					"vi": "Chọn từ đúng: `This cup is ___ than that cup.`",
+					"en": "Choose the correct word: `This cup is ___ than that cup.`"
 				},
 				"options": [
 					{
-						"vi": "`more cool`",
-						"en": "`more cool`"
+						"vi": "`small`",
+						"en": "`small`"
 					},
 					{
-						"vi": "`coolest`",
-						"en": "`coolest`"
+						"vi": "`smaller`",
+						"en": "`smaller`"
 					},
 					{
-						"vi": "`cool`",
-						"en": "`cool`"
+						"vi": "`smallest`",
+						"en": "`smallest`"
 					},
 					{
-						"vi": "`cooler`",
-						"en": "`cooler`"
+						"vi": "`more small`",
+						"en": "`more small`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như cool không dùng `more`.",
-						"en": "A short word like cool does not use `more`."
+						"vi": "`small` là dạng gốc, chưa so sánh.",
+						"en": "`small` is the base form, not a comparison."
 					},
 					{
-						"vi": "`coolest` là “mát nhất”.",
-						"en": "`coolest` is for more than two."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `smaller than`.",
+						"en": "Correct. Short words add -er to compare: `smaller than`."
 					},
 					{
-						"vi": "Có `than` thì phải dùng `cooler`.",
-						"en": "With `than`, use `cooler`."
+						"vi": "`smallest` là so sánh nhất, không đi với `than`.",
+						"en": "`smallest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `cool` thêm `-er` = mát hơn.",
-						"en": "Correct. `cool` adds `-er`."
+						"vi": "Từ ngắn như small không dùng `more`.",
+						"en": "Short words like small do not use `more`."
 					}
 				]
 			},
@@ -836,30 +843,30 @@
 					"vi": [
 						"“go” = đi.",
 						"“if” = nếu.",
-						"`in a hurry` = đang vội."
+						"`in a hurry` = đang vội. `not in a hurry` = không vội."
 					],
 					"en": [
 						"“go” means move.",
 						"“if” sets a condition.",
-						"`in a hurry` means you must be quick."
+						"`in a hurry` means rushing. `not in a hurry` means there is time."
 					]
 				}
 			},
 			"parts": [
 				"Let's ",
 				" that way ",
-				" you're not in a ",
+				" you're not ",
 				"."
 			],
 			"answers": [
 				"go",
 				"if",
-				"hurry"
+				"in a hurry"
 			],
 			"blankFeedback": [
 				"“go” = đi.",
 				"“if” = nếu.",
-				"`in a hurry` = đang vội."
+				"`in a hurry` = đang vội. `not in a hurry` = không vội."
 			],
 			"speaker": "Emma",
 			"transcript": "Let's go that way if you're not in a hurry.",
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Họ quyết định đi lối nào?",
+			"options": [
+				"Đường ra cổng",
+				"Đường qua nhà hàng",
+				"Đường quay lại lớp học",
+				"Đường ven hồ, mát hơn"
+			],
+			"answer": "Đường ven hồ, mát hơn",
+			"optionFeedback": [
+				"Họ không nói về cổng.",
+				"Họ không nhắc nhà hàng.",
+				"Họ không quay lại lớp.",
+				"Đúng. Ben nói đường ven hồ mát hơn và Emma đồng ý."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Họ quyết định đi lối nào?",
+					"en": "Which way do they decide to go?"
+				},
+				"options": [
+					{
+						"vi": "Đường ra cổng",
+						"en": "The path to the gate"
+					},
+					{
+						"vi": "Đường qua nhà hàng",
+						"en": "The path past the restaurant"
+					},
+					{
+						"vi": "Đường quay lại lớp học",
+						"en": "The way back to class"
+					},
+					{
+						"vi": "Đường ven hồ, mát hơn",
+						"en": "The path by the lake, which is cooler"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Họ không nói về cổng.",
+						"en": "They do not mention the gate."
+					},
+					{
+						"vi": "Họ không nhắc nhà hàng.",
+						"en": "They do not mention a restaurant."
+					},
+					{
+						"vi": "Họ không quay lại lớp.",
+						"en": "They do not go back to class."
+					},
+					{
+						"vi": "Đúng. Ben nói đường ven hồ mát hơn và Emma đồng ý.",
+						"en": "Correct. Ben says the lake path is cooler and Emma agrees."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Let's go that way if you're not in a hurry.",
+			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
+			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -882,12 +968,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`plenty of` = nhiều, dư.",
+						"`plenty of` = rất nhiều. Ben còn rất nhiều thời gian.",
 						"“before” = trước khi.",
 						"“dinner” = bữa tối."
 					],
 					"en": [
-						"`plenty of` means more than enough.",
+						"`plenty of` means a lot. Ben has lots of time.",
 						"“before” means earlier than.",
 						"“dinner” is the evening meal."
 					]
@@ -895,17 +981,17 @@
 			},
 			"parts": [
 				"I have ",
-				" of time ",
+				" time ",
 				" I meet my neighbor for ",
 				"."
 			],
 			"answers": [
-				"plenty",
+				"plenty of",
 				"before",
 				"dinner"
 			],
 			"blankFeedback": [
-				"`plenty of` = nhiều, dư.",
+				"`plenty of` = rất nhiều. Ben còn rất nhiều thời gian.",
 				"“before” = trước khi.",
 				"“dinner” = bữa tối."
 			],
@@ -915,7 +1001,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1049,28 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ drink some water.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should drinking`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Emma nói `You should drink some water` để làm gì?",
+			"options": [
+				"Để hỏi giá nước",
+				"Để khuyên Ben uống nước vì mặt anh ấy đỏ",
+				"Để mời Ben đi ăn",
+				"Để nhờ Ben mua nước"
+			],
+			"answer": "Để khuyên Ben uống nước vì mặt anh ấy đỏ",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should + động từ` = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Emma không hỏi giá.",
+				"Đúng. Emma lo cho Ben.",
+				"Emma không mời ăn.",
+				"Emma không nhờ mua nước."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1082,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ drink some water.`",
-					"en": "Choose the correct word: `You ___ drink some water.`"
+					"vi": "Emma nói `You should drink some water` để làm gì?",
+					"en": "Why does Emma say `You should drink some water`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để hỏi giá nước",
+						"en": "To ask the price of water"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để khuyên Ben uống nước vì mặt anh ấy đỏ",
+						"en": "To advise Ben to drink because his face is red"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để mời Ben đi ăn",
+						"en": "To invite Ben to eat"
 					},
 					{
-						"vi": "`should drinking`",
-						"en": "`should drinking`"
+						"vi": "Để nhờ Ben mua nước",
+						"en": "To ask Ben to buy water"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Emma không hỏi giá.",
+						"en": "Emma does not ask a price."
 					},
 					{
-						"vi": "Đúng. `should + động từ` = nên làm.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Đúng. Emma lo cho Ben.",
+						"en": "Correct. Emma is worried about Ben."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Emma không mời ăn.",
+						"en": "Emma does not invite him to eat."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Emma không nhờ mua nước.",
+						"en": "Emma does not ask him to buy it."
 					}
 				]
 			},
@@ -1038,7 +1128,7 @@
 			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1053,108 +1143,28 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“ran” là quá khứ của run: đã chạy.",
-						"“when” = lúc.",
+						"`a little` = một chút. Ben chạy một chút nên mặt đỏ.",
 						"“time” = giờ."
 					],
 					"en": [
-						"“ran” is the past of run.",
-						"“when” tells the time.",
+						"`a little` means a bit. Ben ran a bit, so his face is red.",
 						"“time” is what a clock shows."
 					]
 				}
 			},
 			"parts": [
-				"I ",
-				" a little ",
-				" I saw the ",
+				"I ran ",
+				" when I saw the ",
 				" on my phone."
 			],
 			"answers": [
-				"ran",
-				"when",
+				"a little",
 				"time"
 			],
 			"blankFeedback": [
-				"“ran” là quá khứ của run: đã chạy.",
-				"“when” = lúc.",
+				"`a little` = một chút. Ben chạy một chút nên mặt đỏ.",
 				"“time” = giờ."
 			],
-			"speaker": "Ben",
-			"transcript": "I ran a little when I saw the time on my phone.",
-			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
-			"audioUrl": "/dialogue/walk-in-the-park-a2-v4/meeting-at-the-park/audio/ben-06.mp3"
-		},
-		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You should drink some water, because your face looks red.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I come here every Friday.",
-				"It's quieter here.",
-				"I ran a little when I saw the time on my phone.",
-				"Did you take the bus?"
-			],
-			"answer": "I ran a little when I saw the time on my phone.",
-			"optionFeedback": [
-				"Câu này nói về thói quen.",
-				"Không liên quan đến mặt đỏ.",
-				"Đúng. Ben giải thích vì sao mặt đỏ.",
-				"Đây là câu hỏi lúc trước."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You should drink some water, because your face looks red.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You should drink some water, because your face looks red.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I come here every Friday.",
-						"en": "I come here every Friday."
-					},
-					{
-						"vi": "It's quieter here.",
-						"en": "It's quieter here."
-					},
-					{
-						"vi": "I ran a little when I saw the time on my phone.",
-						"en": "I ran a little when I saw the time on my phone."
-					},
-					{
-						"vi": "Did you take the bus?",
-						"en": "Did you take the bus?"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về thói quen.",
-						"en": "This is about habits."
-					},
-					{
-						"vi": "Không liên quan đến mặt đỏ.",
-						"en": "This is not about his face."
-					},
-					{
-						"vi": "Đúng. Ben giải thích vì sao mặt đỏ.",
-						"en": "Correct. He explains why his face is red."
-					},
-					{
-						"vi": "Đây là câu hỏi lúc trước.",
-						"en": "This is an earlier question."
-					}
-				]
-			},
 			"speaker": "Ben",
 			"transcript": "I ran a little when I saw the time on my phone.",
 			"scene": "/dialogue/walk-in-the-park/meeting-at-the-park/bg.webp",
@@ -1164,21 +1174,21 @@
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
+			"question": "Emma nói `we'll walk slowly so you can catch your breath.` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để giục Ben đi nhanh",
-				"Để chia tay",
-				"Để hỏi giờ",
-				"Để Ben được nghỉ lấy hơi"
+				"Thank you. That helps a lot.",
+				"I walked here today.",
+				"The lake is cooler.",
+				"I'll take a picture now."
 			],
-			"answer": "Để Ben được nghỉ lấy hơi",
+			"answer": "Thank you. That helps a lot.",
 			"optionFeedback": [
-				"Emma nói đi chậm.",
-				"Emma đi cùng Ben.",
-				"Câu này không hỏi giờ.",
-				"Đúng. Đi chậm cho Ben thở."
+				"Đúng. Ben cảm ơn vì được đi chậm.",
+				"Câu này nói về lúc đến.",
+				"Câu này nói về hồ.",
+				"Câu này không đáp lại Emma."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1200,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma nói `we'll walk slowly so you can catch your breath.` Câu đáp nào hợp nhất?",
+					"en": "Emma says `we'll walk slowly so you can catch your breath.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để giục Ben đi nhanh",
-						"en": "To make Ben hurry"
+						"vi": "Thank you. That helps a lot.",
+						"en": "Thank you. That helps a lot."
 					},
 					{
-						"vi": "Để chia tay",
-						"en": "To say goodbye"
+						"vi": "I walked here today.",
+						"en": "I walked here today."
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "The lake is cooler.",
+						"en": "The lake is cooler."
 					},
 					{
-						"vi": "Để Ben được nghỉ lấy hơi",
-						"en": "To let Ben get his breath back"
+						"vi": "I'll take a picture now.",
+						"en": "I'll take a picture now."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma nói đi chậm.",
-						"en": "She says slowly."
+						"vi": "Đúng. Ben cảm ơn vì được đi chậm.",
+						"en": "Correct. Ben thanks her for walking slowly."
 					},
 					{
-						"vi": "Emma đi cùng Ben.",
-						"en": "She walks with him."
+						"vi": "Câu này nói về lúc đến.",
+						"en": "This is about coming here."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
+						"vi": "Câu này nói về hồ.",
+						"en": "This is about the lake."
 					},
 					{
-						"vi": "Đúng. Đi chậm cho Ben thở.",
-						"en": "Correct. They walk slowly."
+						"vi": "Câu này không đáp lại Emma.",
+						"en": "This does not answer Emma."
 					}
 				]
 			},
@@ -1287,21 +1297,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Thanks. Look at those flowers near the bench. They're lovely.` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma sẽ làm gì trước khi ánh sáng thay đổi?",
 			"options": [
-				"They are. I'll take a picture before the light changes.",
-				"I walked here.",
-				"Let's go that way.",
-				"I finished class early."
+				"Về nhà",
+				"Uống nước",
+				"Chụp một tấm ảnh",
+				"Gọi điện cho bạn"
 			],
-			"answer": "They are. I'll take a picture before the light changes.",
+			"answer": "Chụp một tấm ảnh",
 			"optionFeedback": [
-				"Đúng. Emma đồng ý và muốn chụp ảnh.",
-				"Câu này trả lời cách đi.",
-				"Hai bạn đang đi lối đó rồi.",
-				"Đây là câu lúc đầu."
+				"Emma chưa về nhà.",
+				"Ben là người cần uống nước.",
+				"Đúng. Emma nói `I'll take a picture`.",
+				"Emma không nói gọi điện."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1323,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Thanks. Look at those flowers near the bench. They're lovely.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Thanks. Look at those flowers near the bench. They're lovely.` Which reply sounds most natural?"
+					"vi": "Emma sẽ làm gì trước khi ánh sáng thay đổi?",
+					"en": "What will Emma do before the light changes?"
 				},
 				"options": [
 					{
-						"vi": "They are. I'll take a picture before the light changes.",
-						"en": "They are. I'll take a picture before the light changes."
+						"vi": "Về nhà",
+						"en": "Go home"
 					},
 					{
-						"vi": "I walked here.",
-						"en": "I walked here."
+						"vi": "Uống nước",
+						"en": "Drink water"
 					},
 					{
-						"vi": "Let's go that way.",
-						"en": "Let's go that way."
+						"vi": "Chụp một tấm ảnh",
+						"en": "Take a picture"
 					},
 					{
-						"vi": "I finished class early.",
-						"en": "I finished class early."
+						"vi": "Gọi điện cho bạn",
+						"en": "Call a friend"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma đồng ý và muốn chụp ảnh.",
-						"en": "Correct. She agrees and takes a photo."
+						"vi": "Emma chưa về nhà.",
+						"en": "Emma is not going home yet."
 					},
 					{
-						"vi": "Câu này trả lời cách đi.",
-						"en": "This answers how she came."
+						"vi": "Ben là người cần uống nước.",
+						"en": "Ben is the one who needs water."
 					},
 					{
-						"vi": "Hai bạn đang đi lối đó rồi.",
-						"en": "They are already going."
+						"vi": "Đúng. Emma nói `I'll take a picture`.",
+						"en": "Correct. Emma says `I'll take a picture`."
 					},
 					{
-						"vi": "Đây là câu lúc đầu.",
-						"en": "This was said at the start."
+						"vi": "Emma không nói gọi điện.",
+						"en": "Emma does not mention a call."
 					}
 				]
 			},

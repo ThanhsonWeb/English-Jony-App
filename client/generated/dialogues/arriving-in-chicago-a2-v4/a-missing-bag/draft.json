@@ -7,7 +7,7 @@
 		"situation": "Vali của Ben không ra. Ben đến quầy hãng hàng không, tả chiếc vali và điền đơn để nhân viên Lisa tìm giúp.",
 		"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
 		"thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/a-missing-bag.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben gặp vấn đề gì?",
-			"options": [
-				"Anh ấy làm mất vé",
-				"Vali của anh ấy bị mất",
-				"Anh ấy bị lỡ chuyến bay",
-				"Anh ấy quên hộ chiếu"
-			],
-			"answer": "Vali của anh ấy bị mất",
-			"optionFeedback": [
-				"Ben không nói về vé.",
-				"Đúng. Ben nói `my suitcase is missing`.",
-				"Ben đã đến Chicago rồi.",
-				"Ben đã qua nhập cảnh rồi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben gặp vấn đề gì?",
-					"en": "What is Ben's problem?"
-				},
-				"options": [
-					{
-						"vi": "Anh ấy làm mất vé",
-						"en": "He lost his ticket"
-					},
-					{
-						"vi": "Vali của anh ấy bị mất",
-						"en": "His suitcase is missing"
-					},
-					{
-						"vi": "Anh ấy bị lỡ chuyến bay",
-						"en": "He missed his flight"
-					},
-					{
-						"vi": "Anh ấy quên hộ chiếu",
-						"en": "He forgot his passport"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không nói về vé.",
-						"en": "Ben does not talk about a ticket."
-					},
-					{
-						"vi": "Đúng. Ben nói `my suitcase is missing`.",
-						"en": "Correct. Ben says `my suitcase is missing`."
-					},
-					{
-						"vi": "Ben đã đến Chicago rồi.",
-						"en": "Ben has already arrived in Chicago."
-					},
-					{
-						"vi": "Ben đã qua nhập cảnh rồi.",
-						"en": "Ben has already passed passport control."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Excuse me. I waited at belt six, but my suitcase is missing.",
-			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -396,6 +321,85 @@
 				"“hear” = nghe thấy.",
 				"“flight” = chuyến bay."
 			],
+			"speaker": "Lisa",
+			"transcript": "I'm sorry to hear that. Which flight were you on?",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Vấn đề của Ben là gì?",
+			"options": [
+				"Anh ấy lỡ chuyến bay",
+				"Anh ấy mất hộ chiếu",
+				"Vali của anh ấy bị mất",
+				"Anh ấy bị lạc đường"
+			],
+			"answer": "Vali của anh ấy bị mất",
+			"optionFeedback": [
+				"Họ đã đến Chicago rồi.",
+				"Ben không nhắc đến hộ chiếu.",
+				"Đúng. Ben nói `my suitcase is missing`.",
+				"Ben đang ở khu nhận hành lý."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vấn đề của Ben là gì?",
+					"en": "What is Ben's problem?"
+				},
+				"options": [
+					{
+						"vi": "Anh ấy lỡ chuyến bay",
+						"en": "He missed his flight"
+					},
+					{
+						"vi": "Anh ấy mất hộ chiếu",
+						"en": "He lost his passport"
+					},
+					{
+						"vi": "Vali của anh ấy bị mất",
+						"en": "His suitcase is missing"
+					},
+					{
+						"vi": "Anh ấy bị lạc đường",
+						"en": "He is lost"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Họ đã đến Chicago rồi.",
+						"en": "They have already arrived in Chicago."
+					},
+					{
+						"vi": "Ben không nhắc đến hộ chiếu.",
+						"en": "Ben does not mention a passport."
+					},
+					{
+						"vi": "Đúng. Ben nói `my suitcase is missing`.",
+						"en": "Correct. Ben says `my suitcase is missing`."
+					},
+					{
+						"vi": "Ben đang ở khu nhận hành lý.",
+						"en": "Ben is at baggage claim."
+					}
+				]
+			},
 			"speaker": "Lisa",
 			"transcript": "I'm sorry to hear that. Which flight were you on?",
 			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
@@ -451,81 +455,6 @@
 		},
 		{
 			"id": 5,
-			"dialogueLineId": 3,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Lisa hỏi `Which flight were you on?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Here they are.",
-				"Flight 52. I checked one big black suitcase with a red tag.",
-				"It's belt six.",
-				"Enjoy your vacation!"
-			],
-			"answer": "Flight 52. I checked one big black suitcase with a red tag.",
-			"optionFeedback": [
-				"`Here they are.` dùng khi đưa giấy tờ.",
-				"Đúng. Ben nói số chuyến bay và tả vali.",
-				"Lisa không hỏi về băng chuyền.",
-				"Đây là lời chúc khi chia tay."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Lisa hỏi `Which flight were you on?` Câu đáp nào tự nhiên nhất?",
-					"en": "Lisa asks `Which flight were you on?` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Here they are.",
-						"en": "Here they are."
-					},
-					{
-						"vi": "Flight 52. I checked one big black suitcase with a red tag.",
-						"en": "Flight 52. I checked one big black suitcase with a red tag."
-					},
-					{
-						"vi": "It's belt six.",
-						"en": "It's belt six."
-					},
-					{
-						"vi": "Enjoy your vacation!",
-						"en": "Enjoy your vacation!"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`Here they are.` dùng khi đưa giấy tờ.",
-						"en": "`Here they are.` is for handing over papers."
-					},
-					{
-						"vi": "Đúng. Ben nói số chuyến bay và tả vali.",
-						"en": "Correct. Ben gives the flight number and describes the suitcase."
-					},
-					{
-						"vi": "Lisa không hỏi về băng chuyền.",
-						"en": "Lisa is not asking about the belt."
-					},
-					{
-						"vi": "Đây là lời chúc khi chia tay.",
-						"en": "This is a goodbye wish."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Flight 52. I checked one big black suitcase with a red tag.",
-			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/ben-02.mp3"
-		},
-		{
-			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -541,12 +470,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“describe” = tả, mô tả.",
-						"`fill out` = điền vào.",
+						"`fill out` = điền vào. `fill out this form` là điền vào tờ đơn này.",
 						"“form” = mẫu đơn."
 					],
 					"en": [
 						"“describe” means say what something looks like.",
-						"`fill out` means write information in.",
+						"`fill out` means complete. `fill out this form` means complete this form.",
 						"“form” is a paper with spaces to write in."
 					]
 				}
@@ -554,17 +483,17 @@
 			"parts": [
 				"Thank you. Please ",
 				" it, and ",
-				" out this ",
+				" this ",
 				"."
 			],
 			"answers": [
 				"describe",
-				"fill",
+				"fill out",
 				"form"
 			],
 			"blankFeedback": [
 				"“describe” = tả, mô tả.",
-				"`fill out` = điền vào.",
+				"`fill out` = điền vào. `fill out this form` là điền vào tờ đơn này.",
 				"“form” = mẫu đơn."
 			],
 			"speaker": "Lisa",
@@ -573,24 +502,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Lisa bảo Ben tả vali và điền đơn?",
-			"options": [
-				"Để hãng bay có thông tin tìm vali",
-				"Để Ben mua vali mới",
-				"Để Ben đổi chuyến bay",
-				"Để Emma đi cùng Ben"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Để hãng bay có thông tin tìm vali",
+			"question": "Lisa nói `fill out this form` để làm gì?",
+			"options": [
+				"Để Ben ghi thông tin về chiếc vali bị mất",
+				"Để Ben mua vé mới",
+				"Để Ben xin hoàn tiền vé",
+				"Để Ben đăng ký khách sạn"
+			],
+			"answer": "Để Ben ghi thông tin về chiếc vali bị mất",
 			"optionFeedback": [
-				"Đúng. Mô tả và mẫu đơn giúp hãng bay tìm chiếc vali.",
-				"Lisa không bán vali.",
-				"Chuyện đổi chuyến bay không được nhắc đến.",
-				"Điều này không liên quan đến Emma."
+				"Đúng. Mẫu đơn giúp hãng bay tìm vali.",
+				"Lisa không nói về vé.",
+				"Lisa không nói về hoàn tiền.",
+				"Khách sạn đã có rồi."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Lisa bảo Ben tả vali và điền đơn?",
-					"en": "Why does Lisa ask Ben to describe the suitcase and fill out a form?"
+					"vi": "Lisa nói `fill out this form` để làm gì?",
+					"en": "Why does Lisa say `fill out this form`?"
 				},
 				"options": [
 					{
-						"vi": "Để hãng bay có thông tin tìm vali",
-						"en": "So the airline has the details to find it"
+						"vi": "Để Ben ghi thông tin về chiếc vali bị mất",
+						"en": "So Ben writes down the details of the lost suitcase"
 					},
 					{
-						"vi": "Để Ben mua vali mới",
-						"en": "So Ben can buy a new suitcase"
+						"vi": "Để Ben mua vé mới",
+						"en": "So Ben buys a new ticket"
 					},
 					{
-						"vi": "Để Ben đổi chuyến bay",
-						"en": "So Ben can change his flight"
+						"vi": "Để Ben xin hoàn tiền vé",
+						"en": "So Ben asks for a refund"
 					},
 					{
-						"vi": "Để Emma đi cùng Ben",
-						"en": "So Emma can go with Ben"
+						"vi": "Để Ben đăng ký khách sạn",
+						"en": "So Ben books a hotel"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mô tả và mẫu đơn giúp hãng bay tìm chiếc vali.",
-						"en": "Correct. The description and form help the airline find the suitcase."
+						"vi": "Đúng. Mẫu đơn giúp hãng bay tìm vali.",
+						"en": "Correct. The form helps the airline find the suitcase."
 					},
 					{
-						"vi": "Lisa không bán vali.",
-						"en": "Lisa does not sell suitcases."
+						"vi": "Lisa không nói về vé.",
+						"en": "Lisa does not talk about tickets."
 					},
 					{
-						"vi": "Chuyện đổi chuyến bay không được nhắc đến.",
-						"en": "Changing flights is not mentioned."
+						"vi": "Lisa không nói về hoàn tiền.",
+						"en": "Lisa does not mention a refund."
 					},
 					{
-						"vi": "Điều này không liên quan đến Emma.",
-						"en": "This has nothing to do with Emma."
+						"vi": "Khách sạn đã có rồi.",
+						"en": "The hotel is already booked."
 					}
 				]
 			},
@@ -648,24 +581,24 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vali của Ben nặng bao nhiêu?",
+			"question": "Vali của Ben có đặc điểm gì?",
 			"options": [
-				"Bốn mươi pound",
-				"Năm mươi pound",
-				"Bốn mươi lăm pound",
-				"Bốn mươi tám pound"
+				"Nhỏ, màu đỏ và không có bánh xe",
+				"Lớn, màu xanh và có bánh xe",
+				"Nhỏ, màu đen và nhẹ",
+				"Lớn, màu đen và có bánh xe"
 			],
-			"answer": "Bốn mươi tám pound",
+			"answer": "Lớn, màu đen và có bánh xe",
 			"optionFeedback": [
-				"Gần đúng nhưng chưa đúng. Ben nói `forty-eight`.",
-				"Năm mươi là giới hạn, không phải cân nặng của vali.",
-				"Con số này sai. Ben nói `forty-eight`.",
-				"Đúng. Ben nói `It weighs forty-eight pounds.`"
+				"Vali của Ben lớn và màu đen.",
+				"Màu xanh không đúng, vali màu đen.",
+				"Vali nặng bốn mươi tám pound, không nhẹ.",
+				"Đúng. Ben nói `a big black suitcase with wheels`."
 			],
 			"localized": {
 				"title": {
@@ -677,43 +610,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vali của Ben nặng bao nhiêu?",
-					"en": "How heavy is Ben's suitcase?"
+					"vi": "Vali của Ben có đặc điểm gì?",
+					"en": "What is Ben's suitcase like?"
 				},
 				"options": [
 					{
-						"vi": "Bốn mươi pound",
-						"en": "Forty pounds"
+						"vi": "Nhỏ, màu đỏ và không có bánh xe",
+						"en": "Small, red and with no wheels"
 					},
 					{
-						"vi": "Năm mươi pound",
-						"en": "Fifty pounds"
+						"vi": "Lớn, màu xanh và có bánh xe",
+						"en": "Big, blue and with wheels"
 					},
 					{
-						"vi": "Bốn mươi lăm pound",
-						"en": "Forty-five pounds"
+						"vi": "Nhỏ, màu đen và nhẹ",
+						"en": "Small, black and light"
 					},
 					{
-						"vi": "Bốn mươi tám pound",
-						"en": "Forty-eight pounds"
+						"vi": "Lớn, màu đen và có bánh xe",
+						"en": "Big, black and with wheels"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Gần đúng nhưng chưa đúng. Ben nói `forty-eight`.",
-						"en": "Close, but Ben says `forty-eight`."
+						"vi": "Vali của Ben lớn và màu đen.",
+						"en": "Ben's suitcase is big and black."
 					},
 					{
-						"vi": "Năm mươi là giới hạn, không phải cân nặng của vali.",
-						"en": "Fifty is the limit, not the weight of the suitcase."
+						"vi": "Màu xanh không đúng, vali màu đen.",
+						"en": "Blue is wrong, the suitcase is black."
 					},
 					{
-						"vi": "Con số này sai. Ben nói `forty-eight`.",
-						"en": "This is wrong. Ben says `forty-eight`."
+						"vi": "Vali nặng bốn mươi tám pound, không nhẹ.",
+						"en": "The suitcase weighs forty-eight pounds, so it is not light."
 					},
 					{
-						"vi": "Đúng. Ben nói `It weighs forty-eight pounds.`",
-						"en": "Correct. Ben says `It weighs forty-eight pounds.`"
+						"vi": "Đúng. Ben nói `a big black suitcase with wheels`.",
+						"en": "Correct. Ben says `a big black suitcase with wheels`."
 					}
 				]
 			},
@@ -723,7 +656,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/ben-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -739,12 +672,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“address” = địa chỉ.",
-						"`phone number` = số điện thoại.",
+						"`phone number` = số điện thoại. Hai từ đi cùng nhau như một cụm.",
 						"“form” = mẫu đơn."
 					],
 					"en": [
 						"“address” is where a place is.",
-						"`phone number` is the number you call.",
+						"`phone number` is the number you call. The two words work as one phrase.",
 						"“form” is the paper Ben fills out."
 					]
 				}
@@ -752,17 +685,17 @@
 			"parts": [
 				"Write your hotel ",
 				" and ",
-				" number on the ",
+				" on the ",
 				" too."
 			],
 			"answers": [
 				"address",
-				"phone",
+				"phone number",
 				"form"
 			],
 			"blankFeedback": [
 				"“address” = địa chỉ.",
-				"`phone number` = số điện thoại.",
+				"`phone number` = số điện thoại. Hai từ đi cùng nhau như một cụm.",
 				"“form” = mẫu đơn."
 			],
 			"speaker": "Lisa",
@@ -771,7 +704,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-03.mp3"
 		},
 		{
-			"id": 10,
+			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -819,24 +752,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/emma-01.mp3"
 		},
 		{
-			"id": 11,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn dạng đúng: `If you ___ it today, can you deliver it to the hotel?`",
-			"options": [
-				"`will find`",
-				"`found`",
-				"`find`",
-				"`finding`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`find`",
+			"question": "Chọn từ đúng: `If it ___ tomorrow, we will stay home.`",
+			"options": [
+				"`will rain`",
+				"`rains`",
+				"`rained`",
+				"`raining`"
+			],
+			"answer": "`rains`",
 			"optionFeedback": [
-				"Sau `If`, ta không dùng `will` để nói về tương lai.",
-				"`found` là quá khứ, còn câu này nói về hôm nay, tương lai gần.",
-				"Đúng. `If` + hiện tại đơn, rồi mới đến điều sẽ làm.",
-				"`finding` không dùng sau `If you` trong câu này."
+				"Sau `If` không dùng `will`.",
+				"Đúng. Sau `If`, ta dùng hiện tại đơn: `If it rains`.",
+				"`rained` là quá khứ, còn đây là chuyện ngày mai.",
+				"`raining` cần thêm `is` mới đúng."
 			],
 			"localized": {
 				"title": {
@@ -848,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn dạng đúng: `If you ___ it today, can you deliver it to the hotel?`",
-					"en": "Choose the correct form: `If you ___ it today, can you deliver it to the hotel?`"
+					"vi": "Chọn từ đúng: `If it ___ tomorrow, we will stay home.`",
+					"en": "Choose the correct word: `If it ___ tomorrow, we will stay home.`"
 				},
 				"options": [
 					{
-						"vi": "`will find`",
-						"en": "`will find`"
+						"vi": "`will rain`",
+						"en": "`will rain`"
 					},
 					{
-						"vi": "`found`",
-						"en": "`found`"
+						"vi": "`rains`",
+						"en": "`rains`"
 					},
 					{
-						"vi": "`find`",
-						"en": "`find`"
+						"vi": "`rained`",
+						"en": "`rained`"
 					},
 					{
-						"vi": "`finding`",
-						"en": "`finding`"
+						"vi": "`raining`",
+						"en": "`raining`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `If`, ta không dùng `will` để nói về tương lai.",
-						"en": "After `If`, we do not use `will` for the future."
+						"vi": "Sau `If` không dùng `will`.",
+						"en": "We do not use `will` right after `If`."
 					},
 					{
-						"vi": "`found` là quá khứ, còn câu này nói về hôm nay, tương lai gần.",
-						"en": "`found` is past, but this is about today, the near future."
+						"vi": "Đúng. Sau `If`, ta dùng hiện tại đơn: `If it rains`.",
+						"en": "Correct. After `If`, we use the present simple: `If it rains`."
 					},
 					{
-						"vi": "Đúng. `If` + hiện tại đơn, rồi mới đến điều sẽ làm.",
-						"en": "Correct. `If` + present simple, then what to do."
+						"vi": "`rained` là quá khứ, còn đây là chuyện ngày mai.",
+						"en": "`rained` is past, but this is about tomorrow."
 					},
 					{
-						"vi": "`finding` không dùng sau `If you` trong câu này.",
-						"en": "`finding` does not follow `If you` here."
+						"vi": "`raining` cần thêm `is` mới đúng.",
+						"en": "`raining` needs `is` to be correct."
 					}
 				]
 			},
@@ -894,7 +831,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/emma-01.mp3"
 		},
 		{
-			"id": 12,
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -942,6 +879,85 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-04.mp3"
 		},
 		{
+			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Nếu tìm thấy vali, hãng bay sẽ làm gì?",
+			"options": [
+				"Giữ vali ở sân bay",
+				"Giao vali đến khách sạn",
+				"Gửi vali về nhà Ben",
+				"Gửi vali sang nước khác"
+			],
+			"answer": "Giao vali đến khách sạn",
+			"optionFeedback": [
+				"Lisa nói có thể giao đến khách sạn.",
+				"Đúng. Lisa nói `we can deliver it`.",
+				"Ben đang ở khách sạn, không phải ở nhà.",
+				"Lisa không nói điều này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Nếu tìm thấy vali, hãng bay sẽ làm gì?",
+					"en": "What will the airline do if they find the suitcase?"
+				},
+				"options": [
+					{
+						"vi": "Giữ vali ở sân bay",
+						"en": "Keep it at the airport"
+					},
+					{
+						"vi": "Giao vali đến khách sạn",
+						"en": "Deliver it to the hotel"
+					},
+					{
+						"vi": "Gửi vali về nhà Ben",
+						"en": "Send it to Ben's home"
+					},
+					{
+						"vi": "Gửi vali sang nước khác",
+						"en": "Send it to another country"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Lisa nói có thể giao đến khách sạn.",
+						"en": "Lisa says they can deliver it to the hotel."
+					},
+					{
+						"vi": "Đúng. Lisa nói `we can deliver it`.",
+						"en": "Correct. Lisa says `we can deliver it`."
+					},
+					{
+						"vi": "Ben đang ở khách sạn, không phải ở nhà.",
+						"en": "Ben is at a hotel, not at home."
+					},
+					{
+						"vi": "Lisa không nói điều này.",
+						"en": "Lisa does not say this."
+					}
+				]
+			},
+			"speaker": "Lisa",
+			"transcript": "Yes, we can deliver it. Sometimes a bag is delayed for a day.",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-04.mp3"
+		},
+		{
 			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
@@ -958,12 +974,12 @@
 				"blankFeedback": {
 					"vi": [
 						"`don't have` = không có.",
-						"“clean” = sạch.",
+						"`clean clothes` = quần áo sạch. Hai từ đi cùng nhau như một cụm.",
 						"“worried” = lo lắng."
 					],
 					"en": [
 						"`don't have` means do not own.",
-						"“clean” means not dirty.",
+						"`clean clothes` means fresh clothes to wear. The two words work as one phrase.",
 						"“worried” means afraid something bad will happen."
 					]
 				}
@@ -971,17 +987,17 @@
 			"parts": [
 				"Oh no. I don't ",
 				" any ",
-				" clothes, so I'm ",
+				", so I'm ",
 				"."
 			],
 			"answers": [
 				"have",
-				"clean",
+				"clean clothes",
 				"worried"
 			],
 			"blankFeedback": [
 				"`don't have` = không có.",
-				"“clean” = sạch.",
+				"`clean clothes` = quần áo sạch. Hai từ đi cùng nhau như một cụm.",
 				"“worried” = lo lắng."
 			],
 			"speaker": "Ben",
@@ -993,21 +1009,25 @@
 			"id": 14,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lisa đề nghị giúp Ben điều gì?",
-			"options": [
-				"Một vali mới",
-				"Một phòng khách sạn",
-				"Một bộ đồ dùng nhỏ",
-				"Một chiếc taxi"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "Một bộ đồ dùng nhỏ",
+			"question": "Lisa nói `I can give you a small kit with a toothbrush.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Here is my suitcase.",
+				"I waited at belt six.",
+				"It weighs forty-eight pounds.",
+				"That would help. Thank you."
+			],
+			"answer": "That would help. Thank you.",
 			"optionFeedback": [
-				"Lisa không đưa vali mới.",
-				"Lisa không nói về phòng khách sạn.",
-				"Đúng. Lisa nói `a small kit with a toothbrush`.",
-				"Lisa không nói về taxi."
+				"Vali vẫn đang bị mất.",
+				"Câu này không đáp lại lời đề nghị.",
+				"Câu này không liên quan đến bộ đồ dùng.",
+				"Đúng. Ben cảm ơn vì được giúp."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1039,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lisa đề nghị giúp Ben điều gì?",
-					"en": "What does Lisa offer Ben?"
+					"vi": "Lisa nói `I can give you a small kit with a toothbrush.` Câu đáp nào tự nhiên nhất?",
+					"en": "Lisa says `I can give you a small kit with a toothbrush.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "Một vali mới",
-						"en": "A new suitcase"
+						"vi": "Here is my suitcase.",
+						"en": "Here is my suitcase."
 					},
 					{
-						"vi": "Một phòng khách sạn",
-						"en": "A hotel room"
+						"vi": "I waited at belt six.",
+						"en": "I waited at belt six."
 					},
 					{
-						"vi": "Một bộ đồ dùng nhỏ",
-						"en": "A small kit"
+						"vi": "It weighs forty-eight pounds.",
+						"en": "It weighs forty-eight pounds."
 					},
 					{
-						"vi": "Một chiếc taxi",
-						"en": "A taxi"
+						"vi": "That would help. Thank you.",
+						"en": "That would help. Thank you."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lisa không đưa vali mới.",
-						"en": "Lisa does not offer a new suitcase."
+						"vi": "Vali vẫn đang bị mất.",
+						"en": "The suitcase is still missing."
 					},
 					{
-						"vi": "Lisa không nói về phòng khách sạn.",
-						"en": "Lisa does not talk about a hotel room."
+						"vi": "Câu này không đáp lại lời đề nghị.",
+						"en": "This does not answer the offer."
 					},
 					{
-						"vi": "Đúng. Lisa nói `a small kit with a toothbrush`.",
-						"en": "Correct. Lisa says `a small kit with a toothbrush`."
+						"vi": "Câu này không liên quan đến bộ đồ dùng.",
+						"en": "This has nothing to do with the kit."
 					},
 					{
-						"vi": "Lisa không nói về taxi.",
-						"en": "Lisa does not talk about a taxi."
+						"vi": "Đúng. Ben cảm ơn vì được giúp.",
+						"en": "Correct. Ben thanks her for the help."
 					}
 				]
 			},
@@ -1066,6 +1086,81 @@
 		},
 		{
 			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben hỏi `How will you contact me?` để làm gì?",
+			"options": [
+				"Để biết hãng bay sẽ báo tin cho anh bằng cách nào",
+				"Để xin số điện thoại của Lisa",
+				"Để hỏi giờ giao vali",
+				"Để nhờ gọi taxi"
+			],
+			"answer": "Để biết hãng bay sẽ báo tin cho anh bằng cách nào",
+			"optionFeedback": [
+				"Đúng. Ben muốn biết họ sẽ liên lạc khi tìm thấy vali.",
+				"Ben hỏi cách họ liên lạc với anh, không xin số của Lisa.",
+				"Câu hỏi này nói về cách liên lạc.",
+				"Không ai nhắc đến taxi lúc này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben hỏi `How will you contact me?` để làm gì?",
+					"en": "Why does Ben ask `How will you contact me?`"
+				},
+				"options": [
+					{
+						"vi": "Để biết hãng bay sẽ báo tin cho anh bằng cách nào",
+						"en": "To know how the airline will give him news"
+					},
+					{
+						"vi": "Để xin số điện thoại của Lisa",
+						"en": "To ask for Lisa's phone number"
+					},
+					{
+						"vi": "Để hỏi giờ giao vali",
+						"en": "To ask when the suitcase comes"
+					},
+					{
+						"vi": "Để nhờ gọi taxi",
+						"en": "To ask for a taxi"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben muốn biết họ sẽ liên lạc khi tìm thấy vali.",
+						"en": "Correct. Ben wants to know how they will reach him when they find it."
+					},
+					{
+						"vi": "Ben hỏi cách họ liên lạc với anh, không xin số của Lisa.",
+						"en": "Ben asks how they will reach him, not for Lisa's number."
+					},
+					{
+						"vi": "Câu hỏi này nói về cách liên lạc.",
+						"en": "The question is about how they contact him."
+					},
+					{
+						"vi": "Không ai nhắc đến taxi lúc này.",
+						"en": "Nobody talks about a taxi now."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "That would help. Thank you. How will you contact me?",
+			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/ben-05.mp3"
+		},
+		{
+			"id": 16,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1081,107 +1176,32 @@
 				"blankFeedback": {
 					"vi": [
 						"“call” giữ nguyên sau `We'll`: `We'll call`.",
-						"`as soon as` = ngay khi.",
+						"`as soon as` = ngay khi. `call you as soon as we find it` là gọi ngay khi tìm thấy.",
 						"“find” giữ nguyên sau `as soon as we`, dù nói về tương lai."
 					],
 					"en": [
 						"“call” stays in base form after `We'll`: `We'll call`.",
-						"`as soon as` means right when.",
+						"`as soon as` means right when. `call you as soon as we find it` means call right after finding it.",
 						"“find” stays in the present form after `as soon as we`, even for the future."
 					]
 				}
 			},
 			"parts": [
 				"We'll ",
-				" you as ",
-				" as we ",
+				" you ",
+				" we ",
 				" your suitcase."
 			],
 			"answers": [
 				"call",
-				"soon",
+				"as soon as",
 				"find"
 			],
 			"blankFeedback": [
 				"“call” giữ nguyên sau `We'll`: `We'll call`.",
-				"`as soon as` = ngay khi.",
+				"`as soon as` = ngay khi. `call you as soon as we find it` là gọi ngay khi tìm thấy.",
 				"“find” giữ nguyên sau `as soon as we`, dù nói về tương lai."
 			],
-			"speaker": "Lisa",
-			"transcript": "We'll call you as soon as we find your suitcase.",
-			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-06.mp3"
-		},
-		{
-			"id": 16,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn dạng đúng: `We'll call you as soon as we ___ your suitcase.`",
-			"options": [
-				"`finds`",
-				"`find`",
-				"`will find`",
-				"`found`"
-			],
-			"answer": "`find`",
-			"optionFeedback": [
-				"`finds` không đi với `we`.",
-				"Đúng. Sau `as soon as we`, ta dùng hiện tại đơn dù nói về tương lai.",
-				"Sau `as soon as`, ta không dùng `will`.",
-				"`found` là quá khứ, còn việc này chưa xảy ra."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn dạng đúng: `We'll call you as soon as we ___ your suitcase.`",
-					"en": "Choose the correct form: `We'll call you as soon as we ___ your suitcase.`"
-				},
-				"options": [
-					{
-						"vi": "`finds`",
-						"en": "`finds`"
-					},
-					{
-						"vi": "`find`",
-						"en": "`find`"
-					},
-					{
-						"vi": "`will find`",
-						"en": "`will find`"
-					},
-					{
-						"vi": "`found`",
-						"en": "`found`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`finds` không đi với `we`.",
-						"en": "`finds` does not go with `we`."
-					},
-					{
-						"vi": "Đúng. Sau `as soon as we`, ta dùng hiện tại đơn dù nói về tương lai.",
-						"en": "Correct. After `as soon as we`, we use the present simple even for the future."
-					},
-					{
-						"vi": "Sau `as soon as`, ta không dùng `will`.",
-						"en": "After `as soon as`, we do not use `will`."
-					},
-					{
-						"vi": "`found` là quá khứ, còn việc này chưa xảy ra.",
-						"en": "`found` is past, but this has not happened yet."
-					}
-				]
-			},
 			"speaker": "Lisa",
 			"transcript": "We'll call you as soon as we find your suitcase.",
 			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
@@ -1237,23 +1257,27 @@
 		},
 		{
 			"id": 18,
-			"dialogueLineId": 14,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				12,
+				13
+			],
 			"question": "Emma nói `Please call Ben's phone, because my battery is low.` Câu đáp nào tự nhiên nhất?",
 			"options": [
-				"Flight 52.",
-				"It's forty-eight pounds.",
-				"You should fill out this form.",
-				"No problem. Here's a copy of the form. Keep it safe."
+				"It's a big black suitcase.",
+				"Here is the hotel.",
+				"No problem. I'll call Ben.",
+				"Yes, it weighs forty-eight pounds."
 			],
-			"answer": "No problem. Here's a copy of the form. Keep it safe.",
+			"answer": "No problem. I'll call Ben.",
 			"optionFeedback": [
-				"Đây là số chuyến bay, không trả lời Emma.",
-				"Đây là cân nặng của vali, không trả lời Emma.",
-				"Ben đã điền đơn rồi.",
-				"Đúng. Lisa đồng ý và đưa bản sao mẫu đơn."
+				"Câu này nói về vali, không đáp lại lời nhờ.",
+				"Câu này không liên quan đến lời nhờ gọi điện.",
+				"Đúng. Lisa đồng ý gọi vào điện thoại của Ben.",
+				"Câu này nói về cân nặng, không đáp lại."
 			],
 			"localized": {
 				"title": {
@@ -1270,45 +1294,45 @@
 				},
 				"options": [
 					{
-						"vi": "Flight 52.",
-						"en": "Flight 52."
+						"vi": "It's a big black suitcase.",
+						"en": "It's a big black suitcase."
 					},
 					{
-						"vi": "It's forty-eight pounds.",
-						"en": "It's forty-eight pounds."
+						"vi": "Here is the hotel.",
+						"en": "Here is the hotel."
 					},
 					{
-						"vi": "You should fill out this form.",
-						"en": "You should fill out this form."
+						"vi": "No problem. I'll call Ben.",
+						"en": "No problem. I'll call Ben."
 					},
 					{
-						"vi": "No problem. Here's a copy of the form. Keep it safe.",
-						"en": "No problem. Here's a copy of the form. Keep it safe."
+						"vi": "Yes, it weighs forty-eight pounds.",
+						"en": "Yes, it weighs forty-eight pounds."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là số chuyến bay, không trả lời Emma.",
-						"en": "This is a flight number, not a reply to Emma."
+						"vi": "Câu này nói về vali, không đáp lại lời nhờ.",
+						"en": "This is about the suitcase, not the request."
 					},
 					{
-						"vi": "Đây là cân nặng của vali, không trả lời Emma.",
-						"en": "This is the weight of the suitcase, not a reply to Emma."
+						"vi": "Câu này không liên quan đến lời nhờ gọi điện.",
+						"en": "This does not match the request to call."
 					},
 					{
-						"vi": "Ben đã điền đơn rồi.",
-						"en": "Ben is already filling out the form."
+						"vi": "Đúng. Lisa đồng ý gọi vào điện thoại của Ben.",
+						"en": "Correct. Lisa agrees to call Ben's phone."
 					},
 					{
-						"vi": "Đúng. Lisa đồng ý và đưa bản sao mẫu đơn.",
-						"en": "Correct. Lisa agrees and gives a copy of the form."
+						"vi": "Câu này nói về cân nặng, không đáp lại.",
+						"en": "This is about weight, not a reply."
 					}
 				]
 			},
-			"speaker": "Lisa",
-			"transcript": "No problem. Here's a copy of the form. Keep it safe.",
+			"speaker": "Emma",
+			"transcript": "Please call Ben's phone, because my battery is low.",
 			"scene": "/dialogue/arriving-in-chicago-v6/a-missing-bag/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/lisa-07.mp3"
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/a-missing-bag/audio/emma-02.mp3"
 		},
 		{
 			"id": 19,

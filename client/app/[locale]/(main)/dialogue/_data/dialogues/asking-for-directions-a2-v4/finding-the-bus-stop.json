@@ -7,7 +7,7 @@
 		"situation": "Ben bị lạc và phải đến trung tâm trước giờ học. Emma chỉ Ben bắt đúng xe buýt.",
 		"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
 		"thumbnail": "/dialogue/asking-for-directions/thumbnails/finding-the-bus-stop.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben gặp chuyện gì?",
-			"options": [
-				"Mất ví",
-				"Bị lạc đường",
-				"Trễ tàu",
-				"Quên mang tiền"
-			],
-			"answer": "Bị lạc đường",
-			"optionFeedback": [
-				"Ben bị lạc, không mất ví.",
-				"Đúng. `I'm completely lost`.",
-				"Ben không nói về tàu.",
-				"Ben không nói về tiền."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben gặp chuyện gì?",
-					"en": "What is Ben's problem?"
-				},
-				"options": [
-					{
-						"vi": "Mất ví",
-						"en": "He lost his wallet"
-					},
-					{
-						"vi": "Bị lạc đường",
-						"en": "He is lost"
-					},
-					{
-						"vi": "Trễ tàu",
-						"en": "He missed a train"
-					},
-					{
-						"vi": "Quên mang tiền",
-						"en": "He has no money"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben bị lạc, không mất ví.",
-						"en": "He is lost, not robbed."
-					},
-					{
-						"vi": "Đúng. `I'm completely lost`.",
-						"en": "Correct. He is lost."
-					},
-					{
-						"vi": "Ben không nói về tàu.",
-						"en": "He does not mention a train."
-					},
-					{
-						"vi": "Ben không nói về tiền.",
-						"en": "He does not mention money."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Excuse me, could you help me? I think I'm completely lost.",
-			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
-			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,82 +327,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 2,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để từ chối giúp",
-				"Để nhờ Ben giúp",
-				"Để nhận lời giúp và hỏi điểm đến",
-				"Để rủ Ben đi học"
-			],
-			"answer": "Để nhận lời giúp và hỏi điểm đến",
-			"optionFeedback": [
-				"Emma nói `Sure`.",
-				"Ben mới là người cần giúp.",
-				"Đúng. Emma nhận lời rồi hỏi đi đâu.",
-				"Emma không rủ."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
-				},
-				"options": [
-					{
-						"vi": "Để từ chối giúp",
-						"en": "To refuse to help"
-					},
-					{
-						"vi": "Để nhờ Ben giúp",
-						"en": "To ask for help"
-					},
-					{
-						"vi": "Để nhận lời giúp và hỏi điểm đến",
-						"en": "To agree to help and ask where"
-					},
-					{
-						"vi": "Để rủ Ben đi học",
-						"en": "To invite him to class"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma nói `Sure`.",
-						"en": "She says `Sure`."
-					},
-					{
-						"vi": "Ben mới là người cần giúp.",
-						"en": "Ben needs the help."
-					},
-					{
-						"vi": "Đúng. Emma nhận lời rồi hỏi đi đâu.",
-						"en": "Correct. She agrees and asks."
-					},
-					{
-						"vi": "Emma không rủ.",
-						"en": "She does not invite him."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "Sure, I can try. Where do you need to go today?",
-			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
-			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-01.mp3"
-		},
-		{
-			"id": 5,
+			"id": 3,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -493,30 +343,30 @@
 				"blankFeedback": {
 					"vi": [
 						"`have to` = phải.",
-						"“before” = trước khi.",
+						"`town center` = trung tâm thị trấn. Hai từ đi cùng nhau như một cụm.",
 						"“class” = lớp học."
 					],
 					"en": [
 						"`have to` means must.",
-						"“before” means earlier than.",
+						"`town center` is the middle of a town. The two words work as one phrase.",
 						"“class” is a lesson."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" to get to the town center ",
-				" my ",
+				" to get to the ",
+				" before my ",
 				" starts."
 			],
 			"answers": [
 				"have",
-				"before",
+				"town center",
 				"class"
 			],
 			"blankFeedback": [
 				"`have to` = phải.",
-				"“before” = trước khi.",
+				"`town center` = trung tâm thị trấn. Hai từ đi cùng nhau như một cụm.",
 				"“class” = lớp học."
 			],
 			"speaker": "Ben",
@@ -525,7 +375,86 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Ben cần đến đâu và trước lúc nào?",
+			"options": [
+				"Thư viện, sau giờ học",
+				"Nhà ga, trước buổi tối",
+				"Trung tâm thị trấn, trước giờ học",
+				"Siêu thị, sau bữa trưa"
+			],
+			"answer": "Trung tâm thị trấn, trước giờ học",
+			"optionFeedback": [
+				"Thư viện là nơi xuống xe, không phải nơi cần đến đầu tiên.",
+				"Ben không nhắc đến nhà ga.",
+				"Đúng. Ben nói `to the town center before my class starts`.",
+				"Ben không nhắc đến siêu thị."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben cần đến đâu và trước lúc nào?",
+					"en": "Where does Ben need to go, and by when?"
+				},
+				"options": [
+					{
+						"vi": "Thư viện, sau giờ học",
+						"en": "The library, after class"
+					},
+					{
+						"vi": "Nhà ga, trước buổi tối",
+						"en": "The station, before evening"
+					},
+					{
+						"vi": "Trung tâm thị trấn, trước giờ học",
+						"en": "The town center, before class"
+					},
+					{
+						"vi": "Siêu thị, sau bữa trưa",
+						"en": "The supermarket, after lunch"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Thư viện là nơi xuống xe, không phải nơi cần đến đầu tiên.",
+						"en": "The library is where he gets off, not his goal."
+					},
+					{
+						"vi": "Ben không nhắc đến nhà ga.",
+						"en": "Ben does not mention a station."
+					},
+					{
+						"vi": "Đúng. Ben nói `to the town center before my class starts`.",
+						"en": "Correct. Ben says `to the town center before my class starts`."
+					},
+					{
+						"vi": "Ben không nhắc đến siêu thị.",
+						"en": "Ben does not mention a supermarket."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I have to get to the town center before my class starts.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-02.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -541,30 +470,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“should” = nên.",
-						"“take” = bắt, đi (xe).",
+						"`number four` = số bốn. Dùng để gọi tên tuyến xe buýt.",
 						"“stop” = trạm dừng."
 					],
 					"en": [
 						"“should” gives advice.",
-						"“take” is used for buses.",
+						"`number four` names the bus line.",
 						"“stop” is where the bus waits."
 					]
 				}
 			},
 			"parts": [
 				"Then you ",
-				" ",
-				" the number four bus from this ",
+				" take the ",
+				" bus from this ",
 				"."
 			],
 			"answers": [
 				"should",
-				"take",
+				"number four",
 				"stop"
 			],
 			"blankFeedback": [
 				"“should” = nên.",
-				"“take” = bắt, đi (xe).",
+				"`number four` = số bốn. Dùng để gọi tên tuyến xe buýt.",
 				"“stop” = trạm dừng."
 			],
 			"speaker": "Emma",
@@ -573,24 +502,28 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nên bắt xe số mấy?",
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Emma bảo Ben đi xe buýt số mấy?",
 			"options": [
 				"Xe số bốn",
 				"Xe số hai",
-				"Xe số mười",
-				"Xe số bốn mươi"
+				"Xe số mười bốn",
+				"Xe số chín"
 			],
 			"answer": "Xe số bốn",
 			"optionFeedback": [
-				"Đúng. `the number four bus`.",
-				"Emma nói `four`.",
-				"`ten` là số phút.",
-				"`forty` là thời gian đi bộ."
+				"Đúng. Emma nói `the number four bus`.",
+				"Con số này sai, là số bốn.",
+				"Con số này sai, là số bốn.",
+				"Con số này sai, là số bốn."
 			],
 			"localized": {
 				"title": {
@@ -602,8 +535,8 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nên bắt xe số mấy?",
-					"en": "Which bus should Ben take?"
+					"vi": "Emma bảo Ben đi xe buýt số mấy?",
+					"en": "Which bus does Emma tell Ben to take?"
 				},
 				"options": [
 					{
@@ -615,30 +548,30 @@
 						"en": "Number two"
 					},
 					{
-						"vi": "Xe số mười",
-						"en": "Number ten"
+						"vi": "Xe số mười bốn",
+						"en": "Number fourteen"
 					},
 					{
-						"vi": "Xe số bốn mươi",
-						"en": "Number forty"
+						"vi": "Xe số chín",
+						"en": "Number nine"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `the number four bus`.",
-						"en": "Correct. Number four."
+						"vi": "Đúng. Emma nói `the number four bus`.",
+						"en": "Correct. Emma says `the number four bus`."
 					},
 					{
-						"vi": "Emma nói `four`.",
-						"en": "She says `four`."
+						"vi": "Con số này sai, là số bốn.",
+						"en": "This number is wrong, it is four."
 					},
 					{
-						"vi": "`ten` là số phút.",
-						"en": "`ten` is the minutes."
+						"vi": "Con số này sai, là số bốn.",
+						"en": "This number is wrong, it is four."
 					},
 					{
-						"vi": "`forty` là thời gian đi bộ.",
-						"en": "`forty` is the walking time."
+						"vi": "Con số này sai, là số bốn.",
+						"en": "This number is wrong, it is four."
 					}
 				]
 			},
@@ -646,6 +579,81 @@
 			"transcript": "Then you should take the number four bus from this stop.",
 			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `no bus stopped there` để làm gì?",
+			"options": [
+				"Để phàn nàn về tài xế",
+				"Để hỏi giờ xe chạy",
+				"Để từ chối đi xe buýt",
+				"Để giải thích vì sao anh chưa lên được xe"
+			],
+			"answer": "Để giải thích vì sao anh chưa lên được xe",
+			"optionFeedback": [
+				"Ben không phàn nàn về tài xế.",
+				"Câu này không hỏi giờ xe.",
+				"Ben vẫn muốn đi xe buýt.",
+				"Đúng. Ben chờ ở bên kia đường nhưng không có xe nào dừng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `no bus stopped there` để làm gì?",
+					"en": "Why does Ben say `no bus stopped there`?"
+				},
+				"options": [
+					{
+						"vi": "Để phàn nàn về tài xế",
+						"en": "To complain about the driver"
+					},
+					{
+						"vi": "Để hỏi giờ xe chạy",
+						"en": "To ask when buses run"
+					},
+					{
+						"vi": "Để từ chối đi xe buýt",
+						"en": "To refuse to take a bus"
+					},
+					{
+						"vi": "Để giải thích vì sao anh chưa lên được xe",
+						"en": "To explain why he has not got on a bus"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không phàn nàn về tài xế.",
+						"en": "Ben does not complain about a driver."
+					},
+					{
+						"vi": "Câu này không hỏi giờ xe.",
+						"en": "This line does not ask about times."
+					},
+					{
+						"vi": "Ben vẫn muốn đi xe buýt.",
+						"en": "Ben still wants to take the bus."
+					},
+					{
+						"vi": "Đúng. Ben chờ ở bên kia đường nhưng không có xe nào dừng.",
+						"en": "Correct. Ben waited across the street but no bus stopped."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I waited across the street, but no bus stopped there.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Is the bus ___ than walking?`",
-			"options": [
-				"`more fast`",
-				"`fastest`",
-				"`fast`",
-				"`faster`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`faster`",
+			"question": "Chọn từ đúng: `The bus is ___ than the train.`",
+			"options": [
+				"`slow`",
+				"`slower`",
+				"`more slow`",
+				"`slowest`"
+			],
+			"answer": "`slower`",
 			"optionFeedback": [
-				"Từ ngắn như fast không dùng `more`.",
-				"`fastest` là “nhanh nhất”.",
-				"Có `than` thì phải dùng `faster`.",
-				"Đúng. `fast` thêm `-er` = nhanh hơn."
+				"`slow` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `slower than`.",
+				"Từ ngắn như slow không dùng `more`.",
+				"`slowest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Is the bus ___ than walking?`",
-					"en": "Choose the correct word: `Is the bus ___ than walking?`"
+					"vi": "Chọn từ đúng: `The bus is ___ than the train.`",
+					"en": "Choose the correct word: `The bus is ___ than the train.`"
 				},
 				"options": [
 					{
-						"vi": "`more fast`",
-						"en": "`more fast`"
+						"vi": "`slow`",
+						"en": "`slow`"
 					},
 					{
-						"vi": "`fastest`",
-						"en": "`fastest`"
+						"vi": "`slower`",
+						"en": "`slower`"
 					},
 					{
-						"vi": "`fast`",
-						"en": "`fast`"
+						"vi": "`more slow`",
+						"en": "`more slow`"
 					},
 					{
-						"vi": "`faster`",
-						"en": "`faster`"
+						"vi": "`slowest`",
+						"en": "`slowest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như fast không dùng `more`.",
-						"en": "A short word like fast does not use `more`."
+						"vi": "`slow` là dạng gốc, chưa so sánh.",
+						"en": "`slow` is the base form, not a comparison."
 					},
 					{
-						"vi": "`fastest` là “nhanh nhất”.",
-						"en": "`fastest` is for more than two."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `slower than`.",
+						"en": "Correct. Short words add -er to compare: `slower than`."
 					},
 					{
-						"vi": "Có `than` thì phải dùng `faster`.",
-						"en": "With `than`, use `faster`."
+						"vi": "Từ ngắn như slow không dùng `more`.",
+						"en": "Short words like slow do not use `more`."
 					},
 					{
-						"vi": "Đúng. `fast` thêm `-er` = nhanh hơn.",
-						"en": "Correct. `fast` adds `-er`."
+						"vi": "`slowest` là so sánh nhất, không đi với `than`.",
+						"en": "`slowest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -836,30 +848,30 @@
 					"vi": [
 						"“much” = nhiều, nhấn mạnh so sánh.",
 						"“because” = vì.",
-						"“takes” = mất (thời gian)."
+						"`forty minutes` = bốn mươi phút. Cụm này nói thời gian đi bộ."
 					],
 					"en": [
 						"“much” makes a comparison stronger.",
 						"“because” gives a reason.",
-						"“takes” is used with time."
+						"`forty minutes` is how long the walk takes."
 					]
 				}
 			},
 			"parts": [
 				"The bus is ",
 				" faster, ",
-				" walking ",
-				" about forty minutes."
+				" walking takes about ",
+				"."
 			],
 			"answers": [
 				"much",
 				"because",
-				"takes"
+				"forty minutes"
 			],
 			"blankFeedback": [
 				"“much” = nhiều, nhấn mạnh so sánh.",
 				"“because” = vì.",
-				"“takes” = mất (thời gian)."
+				"`forty minutes` = bốn mươi phút. Cụm này nói thời gian đi bộ."
 			],
 			"speaker": "Emma",
 			"transcript": "The bus is much faster, because walking takes about forty minutes.",
@@ -868,6 +880,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Đi bộ đến trung tâm mất khoảng bao lâu?",
+			"options": [
+				"Khoảng bốn phút",
+				"Khoảng bốn mươi phút",
+				"Khoảng bốn giờ",
+				"Khoảng mười phút"
+			],
+			"answer": "Khoảng bốn mươi phút",
+			"optionFeedback": [
+				"Con số này quá ngắn.",
+				"Đúng. Emma nói `walking takes about forty minutes`.",
+				"Con số này quá dài.",
+				"Mười phút là thời gian giữa hai chuyến xe."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Đi bộ đến trung tâm mất khoảng bao lâu?",
+					"en": "How long does walking to the center take?"
+				},
+				"options": [
+					{
+						"vi": "Khoảng bốn phút",
+						"en": "About four minutes"
+					},
+					{
+						"vi": "Khoảng bốn mươi phút",
+						"en": "About forty minutes"
+					},
+					{
+						"vi": "Khoảng bốn giờ",
+						"en": "About four hours"
+					},
+					{
+						"vi": "Khoảng mười phút",
+						"en": "About ten minutes"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Con số này quá ngắn.",
+						"en": "This is far too short."
+					},
+					{
+						"vi": "Đúng. Emma nói `walking takes about forty minutes`.",
+						"en": "Correct. Emma says `walking takes about forty minutes`."
+					},
+					{
+						"vi": "Con số này quá dài.",
+						"en": "This is far too long."
+					},
+					{
+						"vi": "Mười phút là thời gian giữa hai chuyến xe.",
+						"en": "Ten minutes is how often the bus comes."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "The bus is much faster, because walking takes about forty minutes.",
+			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,7 +1006,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1054,28 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ check the map on the wall.`",
-			"options": [
-				"`could to`",
-				"`could`",
-				"`coulds`",
-				"`could checking`"
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`could`",
+			"question": "Emma nói `You could check the map on the wall if you're not sure.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"I waited across the street.",
+				"It is closed last week.",
+				"Get off at the library.",
+				"Good idea. I'll check it now."
+			],
+			"answer": "Good idea. I'll check it now.",
 			"optionFeedback": [
-				"Sau `could` không thêm `to`.",
-				"Đúng. `could + động từ` dùng để gợi ý.",
-				"`could` không thêm -s.",
-				"Sau `could` dùng động từ gốc."
+				"Câu này nói về lúc chờ trước đó.",
+				"Câu này sai ngữ pháp và không đáp lại.",
+				"Đây là lời chỉ đường xuống xe, không phải lời đáp.",
+				"Đúng. Ben đồng ý và sẽ xem bản đồ."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ check the map on the wall.`",
-					"en": "Choose the correct word: `You ___ check the map on the wall.`"
+					"vi": "Emma nói `You could check the map on the wall if you're not sure.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `You could check the map on the wall if you're not sure.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "`could to`",
-						"en": "`could to`"
+						"vi": "I waited across the street.",
+						"en": "I waited across the street."
 					},
 					{
-						"vi": "`could`",
-						"en": "`could`"
+						"vi": "It is closed last week.",
+						"en": "It is closed last week."
 					},
 					{
-						"vi": "`coulds`",
-						"en": "`coulds`"
+						"vi": "Get off at the library.",
+						"en": "Get off at the library."
 					},
 					{
-						"vi": "`could checking`",
-						"en": "`could checking`"
+						"vi": "Good idea. I'll check it now.",
+						"en": "Good idea. I'll check it now."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `could` không thêm `to`.",
-						"en": "Do not add `to` after `could`."
+						"vi": "Câu này nói về lúc chờ trước đó.",
+						"en": "This is about the earlier wait."
 					},
 					{
-						"vi": "Đúng. `could + động từ` dùng để gợi ý.",
-						"en": "Correct. `could + verb` suggests an idea."
+						"vi": "Câu này sai ngữ pháp và không đáp lại.",
+						"en": "This is ungrammatical and does not reply."
 					},
 					{
-						"vi": "`could` không thêm -s.",
-						"en": "`could` never takes -s."
+						"vi": "Đây là lời chỉ đường xuống xe, không phải lời đáp.",
+						"en": "This is advice about getting off, not a reply."
 					},
 					{
-						"vi": "Sau `could` dùng động từ gốc.",
-						"en": "Use the base verb after `could`."
+						"vi": "Đúng. Ben đồng ý và sẽ xem bản đồ.",
+						"en": "Correct. Ben agrees and will look at the map."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1181,24 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You could check the map on the wall if you're not sure.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I'm completely lost.",
-				"I have a class.",
-				"It says every ten minutes, so I didn't miss much.",
-				"The stop was closed."
-			],
-			"answer": "It says every ten minutes, so I didn't miss much.",
-			"optionFeedback": [
-				"Đây là câu mở đầu.",
-				"Không đáp lời gợi ý.",
-				"Đúng. Ben xem bản đồ rồi báo lại.",
-				"Câu này Emma đã nói."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You could check the map on the wall if you're not sure.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You could check the map on the wall if you're not sure.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I'm completely lost.",
-						"en": "I'm completely lost."
-					},
-					{
-						"vi": "I have a class.",
-						"en": "I have a class."
-					},
-					{
-						"vi": "It says every ten minutes, so I didn't miss much.",
-						"en": "It says every ten minutes, so I didn't miss much."
-					},
-					{
-						"vi": "The stop was closed.",
-						"en": "The stop was closed."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là câu mở đầu.",
-						"en": "This is the opening line."
-					},
-					{
-						"vi": "Không đáp lời gợi ý.",
-						"en": "This does not answer the idea."
-					},
-					{
-						"vi": "Đúng. Ben xem bản đồ rồi báo lại.",
-						"en": "Correct. Ben checks and reports."
-					},
-					{
-						"vi": "Câu này Emma đã nói.",
-						"en": "Emma said this."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "It says every ten minutes, so I didn't miss much.",
-			"scene": "/dialogue/asking-for-directions/finding-the-bus-stop/bg.webp",
-			"audioUrl": "/dialogue/asking-for-directions-a2-v4/finding-the-bus-stop/audio/ben-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
+			"question": "Emma nói `You should wave, or it won't stop.` để làm gì?",
 			"options": [
-				"Để chào tạm biệt",
-				"Để bảo Ben đi bộ",
-				"Để xin lên xe trước",
-				"Để nhắc Ben vẫy xe"
+				"Để nhắc Ben vẫy tay cho xe dừng",
+				"Để bảo Ben chạy theo xe",
+				"Để chào tài xế",
+				"Để hỏi giờ xe"
 			],
-			"answer": "Để nhắc Ben vẫy xe",
+			"answer": "Để nhắc Ben vẫy tay cho xe dừng",
 			"optionFeedback": [
-				"Emma đang nhắc việc cần làm.",
-				"Xe đã tới.",
-				"Emma không nói vậy.",
-				"Đúng. Không vẫy thì xe không dừng."
+				"Đúng. Nếu không vẫy, xe có thể không dừng.",
+				"Emma không bảo Ben chạy.",
+				"Vẫy tay ở đây là để xe dừng.",
+				"Câu này không hỏi giờ."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma nói `You should wave, or it won't stop.` để làm gì?",
+					"en": "Why does Emma say `You should wave, or it won't stop.`?"
 				},
 				"options": [
 					{
-						"vi": "Để chào tạm biệt",
-						"en": "To say goodbye"
+						"vi": "Để nhắc Ben vẫy tay cho xe dừng",
+						"en": "To remind Ben to wave so the bus stops"
 					},
 					{
-						"vi": "Để bảo Ben đi bộ",
-						"en": "To tell him to walk"
+						"vi": "Để bảo Ben chạy theo xe",
+						"en": "To tell Ben to run after the bus"
 					},
 					{
-						"vi": "Để xin lên xe trước",
-						"en": "To get on first"
+						"vi": "Để chào tài xế",
+						"en": "To say hello to the driver"
 					},
 					{
-						"vi": "Để nhắc Ben vẫy xe",
-						"en": "To tell Ben to wave"
+						"vi": "Để hỏi giờ xe",
+						"en": "To ask for the time"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma đang nhắc việc cần làm.",
-						"en": "She is giving advice."
+						"vi": "Đúng. Nếu không vẫy, xe có thể không dừng.",
+						"en": "Correct. If Ben does not wave, the bus may not stop."
 					},
 					{
-						"vi": "Xe đã tới.",
-						"en": "The bus is here."
+						"vi": "Emma không bảo Ben chạy.",
+						"en": "Emma does not tell Ben to run."
 					},
 					{
-						"vi": "Emma không nói vậy.",
-						"en": "She does not say that."
+						"vi": "Vẫy tay ở đây là để xe dừng.",
+						"en": "Waving here is to make the bus stop."
 					},
 					{
-						"vi": "Đúng. Không vẫy thì xe không dừng.",
-						"en": "Correct. Otherwise the bus will not stop."
+						"vi": "Câu này không hỏi giờ.",
+						"en": "This does not ask for the time."
 					}
 				]
 			},
@@ -1252,12 +1272,12 @@
 				"blankFeedback": {
 					"vi": [
 						"`Thank you` = cảm ơn.",
-						"`get off` = xuống xe.",
+						"`get off` = xuống (xe). `Where should I get off?` hỏi xuống ở đâu.",
 						"“arrive” = đến nơi."
 					],
 					"en": [
 						"`Thank you` shows thanks.",
-						"`get off` means leave the bus.",
+						"`get off` means leave the bus. `Where should I get off?` asks where to leave it.",
 						"“arrive” means reach a place."
 					]
 				}
@@ -1265,17 +1285,17 @@
 			"parts": [
 				"",
 				" you so much. Where should I ",
-				" off when we ",
+				" when we ",
 				"?"
 			],
 			"answers": [
 				"Thank",
-				"get",
+				"get off",
 				"arrive"
 			],
 			"blankFeedback": [
 				"`Thank you` = cảm ơn.",
-				"`get off` = xuống xe.",
+				"`get off` = xuống (xe). `Where should I get off?` hỏi xuống ở đâu.",
 				"“arrive” = đến nơi."
 			],
 			"speaker": "Ben",
@@ -1289,19 +1309,19 @@
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Thank you so much. Where should I get off when we arrive?` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma nói `Get off at the library, and you'll see the center right there.` Câu đáp nào tự nhiên nhất?",
 			"options": [
-				"Get off at the library, and you'll see the center right there.",
-				"The bus is much faster.",
-				"Take the number four.",
-				"It comes every ten minutes."
+				"I waited across the street.",
+				"It says every ten minutes.",
+				"Great. Thanks for your help!",
+				"Where do you need to go?"
 			],
-			"answer": "Get off at the library, and you'll see the center right there.",
+			"answer": "Great. Thanks for your help!",
 			"optionFeedback": [
-				"Đúng. Emma chỉ chỗ xuống.",
-				"Câu này không nói chỗ xuống.",
-				"Ben biết xe rồi.",
-				"Câu này nói về giờ xe."
+				"Câu này không đáp lại lời chỉ đường.",
+				"Câu này nói về giờ xe, không đáp lại.",
+				"Đúng. Ben cảm ơn vì được chỉ dẫn.",
+				"Đây là câu hỏi của Emma lúc đầu."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Thank you so much. Where should I get off when we arrive?` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Thank you so much. Where should I get off when we arrive?` Which reply sounds most natural?"
+					"vi": "Emma nói `Get off at the library, and you'll see the center right there.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `Get off at the library, and you'll see the center right there.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "Get off at the library, and you'll see the center right there.",
-						"en": "Get off at the library, and you'll see the center right there."
+						"vi": "I waited across the street.",
+						"en": "I waited across the street."
 					},
 					{
-						"vi": "The bus is much faster.",
-						"en": "The bus is much faster."
+						"vi": "It says every ten minutes.",
+						"en": "It says every ten minutes."
 					},
 					{
-						"vi": "Take the number four.",
-						"en": "Take the number four."
+						"vi": "Great. Thanks for your help!",
+						"en": "Great. Thanks for your help!"
 					},
 					{
-						"vi": "It comes every ten minutes.",
-						"en": "It comes every ten minutes."
+						"vi": "Where do you need to go?",
+						"en": "Where do you need to go?"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma chỉ chỗ xuống.",
-						"en": "Correct. Emma says where to get off."
+						"vi": "Câu này không đáp lại lời chỉ đường.",
+						"en": "This does not answer the directions."
 					},
 					{
-						"vi": "Câu này không nói chỗ xuống.",
-						"en": "This does not say where."
+						"vi": "Câu này nói về giờ xe, không đáp lại.",
+						"en": "This is about bus times, not a reply."
 					},
 					{
-						"vi": "Ben biết xe rồi.",
-						"en": "He knows the bus."
+						"vi": "Đúng. Ben cảm ơn vì được chỉ dẫn.",
+						"en": "Correct. Ben thanks her for the directions."
 					},
 					{
-						"vi": "Câu này nói về giờ xe.",
-						"en": "This is about timing."
+						"vi": "Đây là câu hỏi của Emma lúc đầu.",
+						"en": "This is Emma's question from the start."
 					}
 				]
 			},

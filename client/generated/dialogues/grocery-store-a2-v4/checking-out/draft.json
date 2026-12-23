@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma thanh toán ở quầy. Lee xin lỗi vì hết dầu ô liu, báo tổng tiền, hướng dẫn trả bằng thẻ hoặc điện thoại và nhắc giữ biên lai.",
 		"scene": "/dialogue/grocery-store/checking-out/bg.webp",
 		"thumbnail": "/dialogue/grocery-store/thumbnails/checking-out.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -294,26 +294,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“looked” là quá khứ của look. `looked for` = đã tìm.",
+						"`looked for` = đã tìm. `look for` = tìm kiếm.",
 						"“but” = nhưng. Họ tìm nhưng không thấy."
 					],
 					"en": [
-						"“looked” is the past of look: `looked for` means searched.",
+						"`looked for` means searched for. `look for` means try to find.",
 						"“but” joins two ideas: they searched, but did not find it."
 					]
 				}
 			},
 			"parts": [
 				"Yes, thanks. We ",
-				" for olive oil, ",
+				" olive oil, ",
 				" we couldn't find it."
 			],
 			"answers": [
-				"looked",
+				"looked for",
 				"but"
 			],
 			"blankFeedback": [
-				"“looked” là quá khứ của look. `looked for` = đã tìm.",
+				"`looked for` = đã tìm. `look for` = tìm kiếm.",
 				"“but” = nhưng. Họ tìm nhưng không thấy."
 			],
 			"speaker": "Emma",
@@ -323,81 +323,6 @@
 		},
 		{
 			"id": 3,
-			"dialogueLineId": 2,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma và Ben không tìm thấy gì?",
-			"options": [
-				"Dầu ô liu",
-				"Bơ",
-				"Túi giấy",
-				"Biên lai"
-			],
-			"answer": "Dầu ô liu",
-			"optionFeedback": [
-				"Đúng. Emma nói `we couldn't find` dầu ô liu.",
-				"Ben nói sẽ dùng bơ thay thế, không phải món họ không tìm thấy.",
-				"Túi giấy được nhắc đến sau đó.",
-				"Biên lai được nhắc đến sau đó."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma và Ben không tìm thấy gì?",
-					"en": "What could Emma and Ben not find?"
-				},
-				"options": [
-					{
-						"vi": "Dầu ô liu",
-						"en": "Olive oil"
-					},
-					{
-						"vi": "Bơ",
-						"en": "Butter"
-					},
-					{
-						"vi": "Túi giấy",
-						"en": "A paper bag"
-					},
-					{
-						"vi": "Biên lai",
-						"en": "A receipt"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. Emma nói `we couldn't find` dầu ô liu.",
-						"en": "Correct. Emma says they could not find olive oil."
-					},
-					{
-						"vi": "Ben nói sẽ dùng bơ thay thế, không phải món họ không tìm thấy.",
-						"en": "Ben will use butter instead. It is not what they could not find."
-					},
-					{
-						"vi": "Túi giấy được nhắc đến sau đó.",
-						"en": "The paper bag is mentioned later."
-					},
-					{
-						"vi": "Biên lai được nhắc đến sau đó.",
-						"en": "The receipt is mentioned later."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "Yes, thanks. We looked for olive oil, but we couldn't find it.",
-			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/emma-01.mp3"
-		},
-		{
-			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -445,24 +370,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lee nói câu này để làm gì?",
-			"options": [
-				"Để hỏi khách trả bằng gì",
-				"Để mời khách mua thêm",
-				"Để báo tổng tiền",
-				"Để giải thích vì sao hết dầu ô liu"
+			"playLineIds": [
+				2,
+				3
 			],
-			"answer": "Để giải thích vì sao hết dầu ô liu",
+			"question": "Vì sao họ không mua được dầu ô liu?",
+			"options": [
+				"Vì quán đóng cửa",
+				"Vì dầu quá đắt",
+				"Vì chai cuối cùng đã bán sáng nay",
+				"Vì họ quên mang tiền"
+			],
+			"answer": "Vì chai cuối cùng đã bán sáng nay",
 			"optionFeedback": [
-				"Lee hỏi chuyện đó ở câu khác.",
-				"Lee không mời mua thêm.",
-				"Tổng tiền được nói ở câu sau.",
-				"Đúng. Lee xin lỗi và nói chai cuối đã bán."
+				"Quán vẫn mở.",
+				"Lee không nói về giá.",
+				"Đúng. Lee nói `We sold the last bottle this morning`.",
+				"Không ai nói về quên tiền."
 			],
 			"localized": {
 				"title": {
@@ -474,43 +403,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lee nói câu này để làm gì?",
-					"en": "Why does Lee say this?"
+					"vi": "Vì sao họ không mua được dầu ô liu?",
+					"en": "Why could they not buy olive oil?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi khách trả bằng gì",
-						"en": "To ask how they will pay"
+						"vi": "Vì quán đóng cửa",
+						"en": "The shop was closed"
 					},
 					{
-						"vi": "Để mời khách mua thêm",
-						"en": "To ask them to buy more"
+						"vi": "Vì dầu quá đắt",
+						"en": "The oil was too expensive"
 					},
 					{
-						"vi": "Để báo tổng tiền",
-						"en": "To say the total"
+						"vi": "Vì chai cuối cùng đã bán sáng nay",
+						"en": "The last bottle was sold this morning"
 					},
 					{
-						"vi": "Để giải thích vì sao hết dầu ô liu",
-						"en": "To explain why there is no olive oil"
+						"vi": "Vì họ quên mang tiền",
+						"en": "They forgot their money"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lee hỏi chuyện đó ở câu khác.",
-						"en": "Lee asks about that in another line."
+						"vi": "Quán vẫn mở.",
+						"en": "The shop is open."
 					},
 					{
-						"vi": "Lee không mời mua thêm.",
-						"en": "Lee does not ask them to buy more."
+						"vi": "Lee không nói về giá.",
+						"en": "Lee does not talk about price."
 					},
 					{
-						"vi": "Tổng tiền được nói ở câu sau.",
-						"en": "The total comes in a later line."
+						"vi": "Đúng. Lee nói `We sold the last bottle this morning`.",
+						"en": "Correct. Lee says `We sold the last bottle this morning`."
 					},
 					{
-						"vi": "Đúng. Lee xin lỗi và nói chai cuối đã bán.",
-						"en": "Correct. Lee says sorry and explains the last bottle is sold."
+						"vi": "Không ai nói về quên tiền.",
+						"en": "Nobody talks about forgetting money."
 					}
 				]
 			},
@@ -520,7 +449,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -562,6 +491,85 @@
 				"“instead” = thay vào đó. Dùng bơ thay dầu ô liu.",
 				"“problem” = vấn đề. `isn't a problem` = không thành vấn đề."
 			],
+			"speaker": "Ben",
+			"transcript": "That's fine. We can use butter instead, so it isn't a problem.",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/ben-01.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Ben sẽ dùng gì thay dầu ô liu?",
+			"options": [
+				"Bơ",
+				"Sữa",
+				"Nước",
+				"Đường"
+			],
+			"answer": "Bơ",
+			"optionFeedback": [
+				"Đúng. Ben nói `We can use butter instead`.",
+				"Ben không nhắc đến sữa.",
+				"Ben không nhắc đến nước.",
+				"Ben không nhắc đến đường."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben sẽ dùng gì thay dầu ô liu?",
+					"en": "What will Ben use instead of olive oil?"
+				},
+				"options": [
+					{
+						"vi": "Bơ",
+						"en": "Butter"
+					},
+					{
+						"vi": "Sữa",
+						"en": "Milk"
+					},
+					{
+						"vi": "Nước",
+						"en": "Water"
+					},
+					{
+						"vi": "Đường",
+						"en": "Sugar"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `We can use butter instead`.",
+						"en": "Correct. Ben says `We can use butter instead`."
+					},
+					{
+						"vi": "Ben không nhắc đến sữa.",
+						"en": "Ben does not mention milk."
+					},
+					{
+						"vi": "Ben không nhắc đến nước.",
+						"en": "Ben does not mention water."
+					},
+					{
+						"vi": "Ben không nhắc đến đường.",
+						"en": "Ben does not mention sugar."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "That's fine. We can use butter instead, so it isn't a problem.",
 			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
@@ -631,31 +639,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“pay” = trả tiền. `Can I pay…?` hỏi mình có thể trả không.",
-						"“card” = thẻ. `by card` = bằng thẻ.",
+						"`pay by card` = trả bằng thẻ. Ben hỏi quầy có nhận thẻ không.",
 						"“only” = chỉ. `only take cash` = chỉ nhận tiền mặt."
 					],
 					"en": [
-						"“pay” means give money: `Can I pay…?`.",
-						"“card” is what you pay with: `by card`.",
+						"`pay by card` means pay with a bank card. Ben asks if the shop takes cards.",
 						"“only” means just that and nothing else."
 					]
 				}
 			},
 			"parts": [
 				"Can I ",
-				" by ",
 				", or do you ",
 				" take cash?"
 			],
 			"answers": [
-				"pay",
-				"card",
+				"pay by card",
 				"only"
 			],
 			"blankFeedback": [
-				"“pay” = trả tiền. `Can I pay…?` hỏi mình có thể trả không.",
-				"“card” = thẻ. `by card` = bằng thẻ.",
+				"`pay by card` = trả bằng thẻ. Ben hỏi quầy có nhận thẻ không.",
 				"“only” = chỉ. `only take cash` = chỉ nhận tiền mặt."
 			],
 			"speaker": "Ben",
@@ -665,6 +668,85 @@
 		},
 		{
 			"id": 9,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Ben hỏi `do you only take cash?` để làm gì?",
+			"options": [
+				"Để hỏi giá tiền",
+				"Để xin giảm giá",
+				"Để nhờ Lee đổi tiền",
+				"Để biết có thể trả bằng thẻ không"
+			],
+			"answer": "Để biết có thể trả bằng thẻ không",
+			"optionFeedback": [
+				"Lee đã nói giá rồi.",
+				"Ben không xin giảm giá.",
+				"Ben không nhờ đổi tiền.",
+				"Đúng. Ben muốn biết cách thanh toán."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben hỏi `do you only take cash?` để làm gì?",
+					"en": "Why does Ben ask `do you only take cash?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá tiền",
+						"en": "To ask the price"
+					},
+					{
+						"vi": "Để xin giảm giá",
+						"en": "To ask for a discount"
+					},
+					{
+						"vi": "Để nhờ Lee đổi tiền",
+						"en": "To ask Lee to change money"
+					},
+					{
+						"vi": "Để biết có thể trả bằng thẻ không",
+						"en": "To find out if he can pay by card"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Lee đã nói giá rồi.",
+						"en": "Lee has already said the price."
+					},
+					{
+						"vi": "Ben không xin giảm giá.",
+						"en": "Ben does not ask for a discount."
+					},
+					{
+						"vi": "Ben không nhờ đổi tiền.",
+						"en": "Ben does not ask to change money."
+					},
+					{
+						"vi": "Đúng. Ben muốn biết cách thanh toán.",
+						"en": "Correct. Ben wants to know how he can pay."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Can I pay by card, or do you only take cash?",
+			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/ben-02.mp3"
+		},
+		{
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -712,7 +794,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -760,24 +842,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/emma-02.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `It's ___ than a card.`",
-			"options": [
-				"`faster`",
-				"`more fast`",
-				"`fastest`",
-				"`most fast`"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "`faster`",
+			"question": "Chọn từ đúng: `The bus is ___ than the train.`",
+			"options": [
+				"`slow`",
+				"`slower`",
+				"`slowest`",
+				"`more slow`"
+			],
+			"answer": "`slower`",
 			"optionFeedback": [
-				"Đúng. Từ ngắn như fast thêm `-er` để nói “nhanh hơn”.",
-				"Từ ngắn như fast không dùng `more`. Hãy thêm `-er`.",
-				"`fastest` là “nhanh nhất”. Ở đây chỉ so hai thứ.",
-				"Cách nói này không đúng. Dùng `faster`."
+				"`slow` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `slower than`.",
+				"`slowest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như slow không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -789,43 +875,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `It's ___ than a card.`",
-					"en": "Choose the correct word: `It's ___ than a card.`"
+					"vi": "Chọn từ đúng: `The bus is ___ than the train.`",
+					"en": "Choose the correct word: `The bus is ___ than the train.`"
 				},
 				"options": [
 					{
-						"vi": "`faster`",
-						"en": "`faster`"
+						"vi": "`slow`",
+						"en": "`slow`"
 					},
 					{
-						"vi": "`more fast`",
-						"en": "`more fast`"
+						"vi": "`slower`",
+						"en": "`slower`"
 					},
 					{
-						"vi": "`fastest`",
-						"en": "`fastest`"
+						"vi": "`slowest`",
+						"en": "`slowest`"
 					},
 					{
-						"vi": "`most fast`",
-						"en": "`most fast`"
+						"vi": "`more slow`",
+						"en": "`more slow`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Từ ngắn như fast thêm `-er` để nói “nhanh hơn”.",
-						"en": "Correct. A short word like fast adds `-er` to mean “faster”."
+						"vi": "`slow` là dạng gốc, chưa so sánh.",
+						"en": "`slow` is the base form, not a comparison."
 					},
 					{
-						"vi": "Từ ngắn như fast không dùng `more`. Hãy thêm `-er`.",
-						"en": "A short word like fast does not use `more`. Add `-er`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `slower than`.",
+						"en": "Correct. Short words add -er to compare: `slower than`."
 					},
 					{
-						"vi": "`fastest` là “nhanh nhất”. Ở đây chỉ so hai thứ.",
-						"en": "`fastest` means the fastest of all. Here we compare two things."
+						"vi": "`slowest` là so sánh nhất, không đi với `than`.",
+						"en": "`slowest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Cách nói này không đúng. Dùng `faster`.",
-						"en": "This is not correct. Use `faster`."
+						"vi": "Từ ngắn như slow không dùng `more`.",
+						"en": "Short words like slow do not use `more`."
 					}
 				]
 			},
@@ -835,7 +921,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/emma-02.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -850,12 +936,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“paper” = giấy. `paper bag` = túi giấy.",
+						"`paper bag` = túi giấy. Lee hỏi họ có cần mua túi không.",
 						"“costs” = có giá. `It costs…` nói về giá của món đồ.",
 						"“ten” là số 10. `ten cents` = mười xu."
 					],
 					"en": [
-						"“paper” is what a paper bag is made of.",
+						"`paper bag` is a bag made of paper. Lee asks if they need one.",
 						"“costs” tells you the price.",
 						"“ten” is the number 10."
 					]
@@ -863,17 +949,17 @@
 			},
 			"parts": [
 				"Perfect. Do you want a ",
-				" bag? It ",
+				"? It ",
 				" ",
 				" cents."
 			],
 			"answers": [
-				"paper",
+				"paper bag",
 				"costs",
 				"ten"
 			],
 			"blankFeedback": [
-				"“paper” = giấy. `paper bag` = túi giấy.",
+				"`paper bag` = túi giấy. Lee hỏi họ có cần mua túi không.",
 				"“costs” = có giá. `It costs…` nói về giá của món đồ.",
 				"“ten” là số 10. `ten cents` = mười xu."
 			],
@@ -883,7 +969,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -931,24 +1017,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/ben-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben mang túi riêng?",
+			"playLineIds": [
+				9,
+				10
+			],
+			"question": "Vì sao họ mang túi riêng?",
 			"options": [
-				"Vì túi giấy quá đắt",
-				"Vì siêu thị hết túi",
-				"Vì túi của họ chắc hơn",
-				"Vì Emma không thích túi giấy"
+				"Vì túi giấy hết",
+				"Vì túi giấy quá nhỏ",
+				"Vì quán không cho túi",
+				"Vì túi của họ chắc hơn"
 			],
 			"answer": "Vì túi của họ chắc hơn",
 			"optionFeedback": [
-				"Ben không nói túi giấy quá đắt.",
-				"Không ai nói siêu thị hết túi.",
-				"Đúng. Ben nói `because they are stronger`.",
-				"Ben không nói về sở thích của Emma."
+				"Không ai nói túi giấy hết.",
+				"Ben không nói túi nhỏ.",
+				"Quán có bán túi giấy.",
+				"Đúng. Ben nói `they are stronger`."
 			],
 			"localized": {
 				"title": {
@@ -960,43 +1050,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Ben mang túi riêng?",
-					"en": "Why did Ben bring his own bags?"
+					"vi": "Vì sao họ mang túi riêng?",
+					"en": "Why do they bring their own bags?"
 				},
 				"options": [
 					{
-						"vi": "Vì túi giấy quá đắt",
-						"en": "Because paper bags are too expensive"
+						"vi": "Vì túi giấy hết",
+						"en": "The paper bags are gone"
 					},
 					{
-						"vi": "Vì siêu thị hết túi",
-						"en": "Because the store has no bags"
+						"vi": "Vì túi giấy quá nhỏ",
+						"en": "Paper bags are too small"
+					},
+					{
+						"vi": "Vì quán không cho túi",
+						"en": "The shop gives no bags"
 					},
 					{
 						"vi": "Vì túi của họ chắc hơn",
-						"en": "Because their bags are stronger"
-					},
-					{
-						"vi": "Vì Emma không thích túi giấy",
-						"en": "Because Emma dislikes paper bags"
+						"en": "Their own bags are stronger"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben không nói túi giấy quá đắt.",
-						"en": "Ben does not say paper bags are too expensive."
+						"vi": "Không ai nói túi giấy hết.",
+						"en": "Nobody says the paper bags are gone."
 					},
 					{
-						"vi": "Không ai nói siêu thị hết túi.",
-						"en": "Nobody says the store has no bags."
+						"vi": "Ben không nói túi nhỏ.",
+						"en": "Ben does not say they are small."
 					},
 					{
-						"vi": "Đúng. Ben nói `because they are stronger`.",
-						"en": "Correct. Ben says `because they are stronger`."
+						"vi": "Quán có bán túi giấy.",
+						"en": "The shop sells paper bags."
 					},
 					{
-						"vi": "Ben không nói về sở thích của Emma.",
-						"en": "Ben does not talk about Emma's taste."
+						"vi": "Đúng. Ben nói `they are stronger`.",
+						"en": "Correct. Ben says `they are stronger`."
 					}
 				]
 			},
@@ -1006,7 +1096,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/ben-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1022,30 +1112,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“keep” = giữ. `keep the receipt` = giữ biên lai.",
-						"“receipt” = biên lai, tờ giấy sau khi mua.",
+						"`in case` = phòng khi. Giữ hóa đơn phòng khi cần trả hàng.",
 						"“return” = trả lại hàng. `in case you return…` = phòng khi bạn trả hàng."
 					],
 					"en": [
 						"“keep” means do not throw away.",
-						"“receipt” is the paper you get after you pay.",
+						"`in case` means just in case. Keep the receipt in case you need to return it.",
 						"“return” means take something back to the store."
 					]
 				}
 			},
 			"parts": [
 				"Smart choice. You should ",
-				" the ",
-				" in case you ",
+				" the receipt ",
+				" you ",
 				" something."
 			],
 			"answers": [
 				"keep",
-				"receipt",
+				"in case",
 				"return"
 			],
 			"blankFeedback": [
 				"“keep” = giữ. `keep the receipt` = giữ biên lai.",
-				"“receipt” = biên lai, tờ giấy sau khi mua.",
+				"`in case` = phòng khi. Giữ hóa đơn phòng khi cần trả hàng.",
 				"“return” = trả lại hàng. `in case you return…` = phòng khi bạn trả hàng."
 			],
 			"speaker": "Lee",
@@ -1054,24 +1144,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-06.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ keep the receipt.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should keeping`",
-				"`should`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "`should`",
+			"question": "Lee nói `You should keep the receipt` để làm gì?",
+			"options": [
+				"Để bảo họ vứt hóa đơn",
+				"Để khuyên giữ hóa đơn khi cần trả hàng",
+				"Để hỏi giá hàng",
+				"Để mời họ mua thêm"
+			],
+			"answer": "Để khuyên giữ hóa đơn khi cần trả hàng",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc, không thêm -ing.",
-				"Đúng. `should + động từ` dùng để khuyên nhẹ nhàng."
+				"Lee nói giữ lại, không phải vứt.",
+				"Đúng. Hóa đơn cần khi đổi trả hàng.",
+				"Lee không hỏi giá.",
+				"Lee không mời mua thêm."
 			],
 			"localized": {
 				"title": {
@@ -1083,43 +1177,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ keep the receipt.`",
-					"en": "Choose the correct word: `You ___ keep the receipt.`"
+					"vi": "Lee nói `You should keep the receipt` để làm gì?",
+					"en": "Why does Lee say `You should keep the receipt`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để bảo họ vứt hóa đơn",
+						"en": "To tell them to throw it away"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để khuyên giữ hóa đơn khi cần trả hàng",
+						"en": "To advise keeping it in case they return something"
 					},
 					{
-						"vi": "`should keeping`",
-						"en": "`should keeping`"
+						"vi": "Để hỏi giá hàng",
+						"en": "To ask the price"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để mời họ mua thêm",
+						"en": "To invite them to buy more"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Lee nói giữ lại, không phải vứt.",
+						"en": "Lee says keep it, not throw it away."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Đúng. Hóa đơn cần khi đổi trả hàng.",
+						"en": "Correct. The receipt is needed to return things."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc, không thêm -ing.",
-						"en": "After `should`, use the base verb without -ing."
+						"vi": "Lee không hỏi giá.",
+						"en": "Lee does not ask the price."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để khuyên nhẹ nhàng.",
-						"en": "Correct. `should + verb` gives friendly advice."
+						"vi": "Lee không mời mua thêm.",
+						"en": "Lee does not invite more buying."
 					}
 				]
 			},
@@ -1129,24 +1223,24 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-06.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi câu này để làm gì?",
+			"question": "Emma hỏi `How long can we return things after we buy them?` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để biết được trả hàng trong bao lâu",
-				"Để hỏi giá túi giấy",
-				"Để hỏi cửa hàng mở lúc nào",
-				"Để xin lỗi Lee"
+				"Up to a week, with the receipt.",
+				"It costs ten cents.",
+				"We sold the last bottle.",
+				"You can pay with a phone."
 			],
-			"answer": "Để biết được trả hàng trong bao lâu",
+			"answer": "Up to a week, with the receipt.",
 			"optionFeedback": [
-				"Đúng. `How long` hỏi về khoảng thời gian.",
-				"Emma không hỏi về túi.",
-				"Emma hỏi về việc trả hàng.",
-				"Emma không xin lỗi."
+				"Đúng. Câu này trả lời về thời hạn đổi trả.",
+				"Câu này nói về giá túi.",
+				"Câu này nói về dầu ô liu.",
+				"Câu này nói về cách trả tiền."
 			],
 			"localized": {
 				"title": {
@@ -1158,43 +1252,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi câu này để làm gì?",
-					"en": "Why does Emma ask this?"
+					"vi": "Emma hỏi `How long can we return things after we buy them?` Câu đáp nào hợp nhất?",
+					"en": "Emma asks `How long can we return things after we buy them?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để biết được trả hàng trong bao lâu",
-						"en": "To know how long they can return things"
+						"vi": "Up to a week, with the receipt.",
+						"en": "Up to a week, with the receipt."
 					},
 					{
-						"vi": "Để hỏi giá túi giấy",
-						"en": "To ask the price of a paper bag"
+						"vi": "It costs ten cents.",
+						"en": "It costs ten cents."
 					},
 					{
-						"vi": "Để hỏi cửa hàng mở lúc nào",
-						"en": "To ask when the store opens"
+						"vi": "We sold the last bottle.",
+						"en": "We sold the last bottle."
 					},
 					{
-						"vi": "Để xin lỗi Lee",
-						"en": "To say sorry to Lee"
+						"vi": "You can pay with a phone.",
+						"en": "You can pay with a phone."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `How long` hỏi về khoảng thời gian.",
-						"en": "Correct. `How long` asks about a period of time."
+						"vi": "Đúng. Câu này trả lời về thời hạn đổi trả.",
+						"en": "Correct. This answers the return time."
 					},
 					{
-						"vi": "Emma không hỏi về túi.",
-						"en": "Emma does not ask about bags."
+						"vi": "Câu này nói về giá túi.",
+						"en": "This is about the bag price."
 					},
 					{
-						"vi": "Emma hỏi về việc trả hàng.",
-						"en": "Emma asks about returning things."
+						"vi": "Câu này nói về dầu ô liu.",
+						"en": "This is about olive oil."
 					},
 					{
-						"vi": "Emma không xin lỗi.",
-						"en": "Emma is not saying sorry."
+						"vi": "Câu này nói về cách trả tiền.",
+						"en": "This is about how to pay."
 					}
 				]
 			},
@@ -1204,24 +1298,24 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/emma-03.mp3"
 		},
 		{
-			"id": 18,
+			"id": 19,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi `How long can we return things after we buy them?` Câu đáp nào tự nhiên nhất?",
+			"question": "Họ có bao nhiêu ngày để trả hàng?",
 			"options": [
-				"You can pay by card or by phone.",
-				"You have seven days, but you must bring the receipt with you.",
-				"It costs ten cents.",
-				"We sold the last bottle."
+				"Ba ngày",
+				"Mười ngày",
+				"Bảy ngày",
+				"Một ngày"
 			],
-			"answer": "You have seven days, but you must bring the receipt with you.",
+			"answer": "Bảy ngày",
 			"optionFeedback": [
-				"Câu này nói về cách trả tiền, không trả lời Emma.",
-				"Đúng. Lee trả lời thời gian được trả hàng.",
-				"Câu này nói về giá túi, không trả lời câu hỏi.",
-				"Câu này nói về dầu ô liu, không trả lời câu hỏi."
+				"Lee không nói ba ngày.",
+				"Lee không nói mười ngày.",
+				"Đúng. Lee nói `You have seven days`.",
+				"Lee không nói một ngày."
 			],
 			"localized": {
 				"title": {
@@ -1233,43 +1327,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi `How long can we return things after we buy them?` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma asks `How long can we return things after we buy them?` Which reply sounds most natural?"
+					"vi": "Họ có bao nhiêu ngày để trả hàng?",
+					"en": "How many days do they have to return things?"
 				},
 				"options": [
 					{
-						"vi": "You can pay by card or by phone.",
-						"en": "You can pay by card or by phone."
+						"vi": "Ba ngày",
+						"en": "Three days"
 					},
 					{
-						"vi": "You have seven days, but you must bring the receipt with you.",
-						"en": "You have seven days, but you must bring the receipt with you."
+						"vi": "Mười ngày",
+						"en": "Ten days"
 					},
 					{
-						"vi": "It costs ten cents.",
-						"en": "It costs ten cents."
+						"vi": "Bảy ngày",
+						"en": "Seven days"
 					},
 					{
-						"vi": "We sold the last bottle.",
-						"en": "We sold the last bottle."
+						"vi": "Một ngày",
+						"en": "One day"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói về cách trả tiền, không trả lời Emma.",
-						"en": "This is about how to pay. It does not answer Emma."
+						"vi": "Lee không nói ba ngày.",
+						"en": "Lee does not say three days."
 					},
 					{
-						"vi": "Đúng. Lee trả lời thời gian được trả hàng.",
-						"en": "Correct. Lee answers how long they can return things."
+						"vi": "Lee không nói mười ngày.",
+						"en": "Lee does not say ten days."
 					},
 					{
-						"vi": "Câu này nói về giá túi, không trả lời câu hỏi.",
-						"en": "This is about the price of a bag, not the question."
+						"vi": "Đúng. Lee nói `You have seven days`.",
+						"en": "Correct. Lee says `You have seven days`."
 					},
 					{
-						"vi": "Câu này nói về dầu ô liu, không trả lời câu hỏi.",
-						"en": "This is about olive oil, not the question."
+						"vi": "Lee không nói một ngày.",
+						"en": "Lee does not say one day."
 					}
 				]
 			},
@@ -1277,81 +1371,6 @@
 			"transcript": "You have seven days, but you must bring the receipt with you.",
 			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
 			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/lee-07.mp3"
-		},
-		{
-			"id": 19,
-			"dialogueLineId": 14,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Lee nói `You have seven days, but you must bring the receipt with you.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"We looked for olive oil.",
-				"Can I pay by card?",
-				"Thanks for your help today. We will see you again next week.",
-				"It costs ten cents."
-			],
-			"answer": "Thanks for your help today. We will see you again next week.",
-			"optionFeedback": [
-				"Đây là chuyện lúc trước, không đáp lại Lee.",
-				"Họ đã trả tiền xong, câu này không hợp.",
-				"Đúng. Ben cảm ơn Lee và hẹn quay lại.",
-				"Đây là giá túi giấy, không đáp lại Lee."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Lee nói `You have seven days, but you must bring the receipt with you.` Câu đáp nào tự nhiên nhất?",
-					"en": "Lee says `You have seven days, but you must bring the receipt with you.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "We looked for olive oil.",
-						"en": "We looked for olive oil."
-					},
-					{
-						"vi": "Can I pay by card?",
-						"en": "Can I pay by card?"
-					},
-					{
-						"vi": "Thanks for your help today. We will see you again next week.",
-						"en": "Thanks for your help today. We will see you again next week."
-					},
-					{
-						"vi": "It costs ten cents.",
-						"en": "It costs ten cents."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là chuyện lúc trước, không đáp lại Lee.",
-						"en": "This is about earlier and does not answer Lee."
-					},
-					{
-						"vi": "Họ đã trả tiền xong, câu này không hợp.",
-						"en": "They have already paid, so this does not fit."
-					},
-					{
-						"vi": "Đúng. Ben cảm ơn Lee và hẹn quay lại.",
-						"en": "Correct. Ben thanks Lee and says they will come back."
-					},
-					{
-						"vi": "Đây là giá túi giấy, không đáp lại Lee.",
-						"en": "This is the paper bag price, not a reply."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Thanks for your help today. We will see you again next week.",
-			"scene": "/dialogue/grocery-store/checking-out/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/checking-out/audio/ben-04.mp3"
 		},
 		{
 			"id": 20,

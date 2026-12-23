@@ -6394,11 +6394,9 @@
 			"a-missing-bag",
 			"10"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"If",
-			"find",
-			"deliver"
+			1
 		]
 	},
 	{
@@ -6406,17 +6404,6 @@
 			"arriving-in-chicago-a2-v4",
 			"a-missing-bag",
 			"11"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"a-missing-bag",
-			"12"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -6429,12 +6416,23 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"a-missing-bag",
+			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"a-missing-bag",
 			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"have",
-			"clean",
+			"clean clothes",
 			"worried"
 		]
 	},
@@ -6446,7 +6444,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -6455,11 +6453,9 @@
 			"a-missing-bag",
 			"15"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"call",
-			"soon",
-			"find"
+			0
 		]
 	},
 	{
@@ -6468,9 +6464,11 @@
 			"a-missing-bag",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"call",
+			"as soon as",
+			"find"
 		]
 	},
 	{
@@ -6494,7 +6492,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -6522,9 +6520,11 @@
 			"a-missing-bag",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"sorry",
+			"hear",
+			"flight"
 		]
 	},
 	{
@@ -6533,11 +6533,9 @@
 			"a-missing-bag",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"sorry",
-			"hear",
-			"flight"
+			2
 		]
 	},
 	{
@@ -6559,21 +6557,10 @@
 			"a-missing-bag",
 			"5"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"a-missing-bag",
-			"6"
-		],
 		"type": "fillBlank",
 		"answers": [
 			"describe",
-			"fill",
+			"fill out",
 			"form"
 		]
 	},
@@ -6581,7 +6568,7 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"a-missing-bag",
-			"7"
+			"6"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -6592,7 +6579,7 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"a-missing-bag",
-			"8"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -6603,13 +6590,26 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"a-missing-bag",
-			"9"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"address",
-			"phone",
+			"phone number",
 			"form"
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"a-missing-bag",
+			"9"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"If",
+			"find",
+			"deliver"
 		]
 	},
 	{
@@ -6620,7 +6620,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"baggage",
+			"baggage claim",
 			"flight",
 			"belt"
 		]
@@ -6631,11 +6631,9 @@
 			"baggage-claim",
 			"10"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"people",
-			"picked",
-			"ago"
+			2
 		]
 	},
 	{
@@ -6644,9 +6642,10 @@
 			"baggage-claim",
 			"11"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"picked up",
+			"ago"
 		]
 	},
 	{
@@ -6654,6 +6653,17 @@
 			"arriving-in-chicago-a2-v4",
 			"baggage-claim",
 			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"baggage-claim",
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -6666,22 +6676,11 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"baggage-claim",
-			"13"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"baggage-claim",
 			"14"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -6707,7 +6706,7 @@
 		"answers": [
 			"should",
 			"someone",
-			"desk"
+			"airline desk"
 		]
 	},
 	{
@@ -6718,7 +6717,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -6770,6 +6769,17 @@
 			"baggage-claim",
 			"3"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"baggage-claim",
+			"4"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"cart",
@@ -6781,24 +6791,12 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"baggage-claim",
-			"4"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"black",
-			"red",
-			"tag"
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"baggage-claim",
-			"5"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
+			"bag tag"
 		]
 	},
 	{
@@ -6806,6 +6804,17 @@
 			"arriving-in-chicago-a2-v4",
 			"baggage-claim",
 			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"baggage-claim",
+			"7"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -6818,24 +6827,11 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"baggage-claim",
-			"7"
+			"8"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"baggage-claim",
-			"8"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"see",
-			"blue",
-			"yours"
+			0
 		]
 	},
 	{
@@ -6844,9 +6840,11 @@
 			"baggage-claim",
 			"9"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"see",
+			"blue",
+			"yours"
 		]
 	},
 	{
@@ -6870,7 +6868,20 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"information",
+			"because",
+			"heavy",
+			"ask"
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"following-the-signs",
+			"11"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"information desk",
 			"so",
 			"staff"
 		]
@@ -6879,7 +6890,7 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"following-the-signs",
-			"11"
+			"12"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -6892,24 +6903,11 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"following-the-signs",
-			"12"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"uses",
-			"have",
-			"downstairs"
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"following-the-signs",
 			"13"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			2
 		]
 	},
 	{
@@ -6918,9 +6916,11 @@
 			"following-the-signs",
 			"14"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"uses",
+			"have",
+			"downstairs"
 		]
 	},
 	{
@@ -6943,7 +6943,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"straight",
-			"left",
+			"turn left",
 			"end"
 		]
 	},
@@ -6955,7 +6955,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			1
 		]
 	},
 	{
@@ -6997,7 +6997,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"worry",
-			"grew",
+			"grew up",
 			"know"
 		]
 	},
@@ -7009,7 +7009,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -7046,7 +7046,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -7055,11 +7055,9 @@
 			"following-the-signs",
 			"7"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"over",
-			"escalator",
-			"faster"
+			3
 		]
 	},
 	{
@@ -7068,9 +7066,11 @@
 			"following-the-signs",
 			"8"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"over there",
+			"escalator",
+			"faster"
 		]
 	},
 	{
@@ -7079,11 +7079,9 @@
 			"following-the-signs",
 			"9"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"because",
-			"heavy",
-			"ask"
+			1
 		]
 	},
 	{
@@ -7105,6 +7103,17 @@
 			"getting-a-taxi",
 			"10"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"getting-a-taxi",
+			"11"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"first",
@@ -7116,24 +7125,11 @@
 		"ids": [
 			"arriving-in-chicago-a2-v4",
 			"getting-a-taxi",
-			"11"
+			"12"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"arriving-in-chicago-a2-v4",
-			"getting-a-taxi",
-			"12"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"Welcome",
-			"should",
-			"evening"
+			2
 		]
 	},
 	{
@@ -7142,9 +7138,11 @@
 			"getting-a-taxi",
 			"13"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"Welcome",
+			"should",
+			"evening"
 		]
 	},
 	{
@@ -7164,11 +7162,9 @@
 			"getting-a-taxi",
 			"15"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"much",
-			"fare",
-			"cash"
+			1
 		]
 	},
 	{
@@ -7177,9 +7173,11 @@
 			"getting-a-taxi",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"How much",
+			"fare",
+			"cash"
 		]
 	},
 	{
@@ -7188,11 +7186,9 @@
 			"getting-a-taxi",
 			"17"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"thirty",
-			"change",
-			"ride"
+			3
 		]
 	},
 	{
@@ -7201,9 +7197,11 @@
 			"getting-a-taxi",
 			"18"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"thirty",
+			"change",
+			"ride"
 		]
 	},
 	{
@@ -7234,7 +7232,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"okay",
-			"hurry",
+			"in a hurry",
 			"tired"
 		]
 	},
@@ -7272,7 +7270,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
@@ -7283,7 +7281,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"twenty",
+			"twenty minutes",
 			"but",
 			"traffic"
 		]
@@ -7296,7 +7294,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			1
 		]
 	},
 	{
@@ -7308,7 +7306,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"problem",
-			"comfortable",
+			"more comfortable",
 			"train"
 		]
 	},
@@ -7320,7 +7318,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			0
 		]
 	},
 	{
@@ -8095,7 +8093,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -8107,8 +8105,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"will",
-			"warm",
-			"lights"
+			"warm lights"
 		]
 	},
 	{
@@ -8130,11 +8127,9 @@
 			"finding-a-cafe",
 			"13"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"come",
-			"before",
-			"cold"
+			2
 		]
 	},
 	{
@@ -8143,9 +8138,11 @@
 			"finding-a-cafe",
 			"14"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"come",
+			"before",
+			"cold"
 		]
 	},
 	{
@@ -8158,7 +8155,7 @@
 		"answers": [
 			"ordered",
 			"already",
-			"kind"
+			"kind of you"
 		]
 	},
 	{
@@ -8169,7 +8166,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -8204,7 +8201,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -8213,9 +8210,11 @@
 			"finding-a-cafe",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"worry",
+			"guide",
+			"around you"
 		]
 	},
 	{
@@ -8244,11 +8243,9 @@
 			"finding-a-cafe",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"worry",
-			"guide",
-			"around"
+			1
 		]
 	},
 	{
@@ -8256,17 +8253,6 @@
 			"asking-for-directions-a2-v4",
 			"finding-a-cafe",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"finding-a-cafe",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8279,13 +8265,23 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-a-cafe",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"walked",
-			"when",
+			"too far",
 			"corner"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-a-cafe",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
 		]
 	},
 	{
@@ -8346,7 +8342,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -8359,7 +8355,7 @@
 		"answers": [
 			"much",
 			"because",
-			"takes"
+			"forty minutes"
 		]
 	},
 	{
@@ -8367,6 +8363,17 @@
 			"asking-for-directions-a2-v4",
 			"finding-the-bus-stop",
 			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-the-bus-stop",
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8379,7 +8386,7 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-the-bus-stop",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8392,18 +8399,18 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-the-bus-stop",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-the-bus-stop",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8416,22 +8423,11 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-the-bus-stop",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"finding-the-bus-stop",
 			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -8443,7 +8439,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"Thank",
-			"get",
+			"get off",
 			"arrive"
 		]
 	},
@@ -8455,7 +8451,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -8464,9 +8460,11 @@
 			"finding-the-bus-stop",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"try",
+			"need",
+			"today"
 		]
 	},
 	{
@@ -8497,9 +8495,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"try",
-			"need",
-			"today"
+			"have",
+			"town center",
+			"class"
 		]
 	},
 	{
@@ -8521,9 +8519,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"have",
-			"before",
-			"class"
+			"should",
+			"number four",
+			"stop"
 		]
 	},
 	{
@@ -8532,11 +8530,9 @@
 			"finding-the-bus-stop",
 			"6"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"should",
-			"take",
-			"stop"
+			0
 		]
 	},
 	{
@@ -8547,7 +8543,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -8595,9 +8591,11 @@
 			"finding-the-train-station",
 			"10"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"looked",
+			"than",
+			"expected"
 		]
 	},
 	{
@@ -8606,11 +8604,9 @@
 			"finding-the-train-station",
 			"11"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"leaves",
-			"so",
-			"have"
+			0
 		]
 	},
 	{
@@ -8621,9 +8617,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"Will",
-			"change",
-			"before"
+			"leaves",
+			"platform four",
+			"have"
 		]
 	},
 	{
@@ -8631,6 +8627,30 @@
 			"asking-for-directions-a2-v4",
 			"finding-the-train-station",
 			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Will",
+			"change trains",
+			"before"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-the-train-station",
+			"14"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-the-train-station",
+			"15"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8643,35 +8663,12 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"finding-the-train-station",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"finding-the-train-station",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"tip",
-			"long",
+			"How long",
 			"take"
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"finding-the-train-station",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
@@ -8682,7 +8679,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -8706,7 +8703,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -8715,9 +8712,11 @@
 			"finding-the-train-station",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"worry",
+			"help",
+			"trying"
 		]
 	},
 	{
@@ -8746,11 +8745,9 @@
 			"finding-the-train-station",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"worry",
-			"help",
-			"trying"
+			0
 		]
 	},
 	{
@@ -8759,9 +8756,11 @@
 			"finding-the-train-station",
 			"4"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"invited",
+			"so",
+			"ticket"
 		]
 	},
 	{
@@ -8770,11 +8769,9 @@
 			"finding-the-train-station",
 			"5"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"invited",
-			"so",
-			"ticket"
+			2
 		]
 	},
 	{
@@ -8798,7 +8795,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -8807,11 +8804,9 @@
 			"finding-the-train-station",
 			"8"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"check",
-			"board",
-			"platform"
+			1
 		]
 	},
 	{
@@ -8822,9 +8817,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"looked",
-			"than",
-			"expected"
+			"check",
+			"departure board",
+			"platform"
 		]
 	},
 	{
@@ -8836,7 +8831,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"helped",
-			"stop",
+			"bus stop",
 			"yesterday"
 		]
 	},
@@ -8848,7 +8843,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -8870,11 +8865,9 @@
 			"going-to-the-supermarket",
 			"12"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"Should",
-			"turn",
-			"second"
+			2
 		]
 	},
 	{
@@ -8882,6 +8875,19 @@
 			"asking-for-directions-a2-v4",
 			"going-to-the-supermarket",
 			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Should",
+			"traffic lights",
+			"second"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"going-to-the-supermarket",
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -8894,24 +8900,11 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"going-to-the-supermarket",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"going-to-the-supermarket",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"then",
-			"think",
-			"remember"
+			0
 		]
 	},
 	{
@@ -8920,9 +8913,11 @@
 			"going-to-the-supermarket",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"then",
+			"think",
+			"remember"
 		]
 	},
 	{
@@ -8957,7 +8952,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -8966,9 +8961,11 @@
 			"going-to-the-supermarket",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"remember",
+			"find",
+			"time"
 		]
 	},
 	{
@@ -8997,11 +8994,9 @@
 			"going-to-the-supermarket",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"remember",
-			"find",
-			"time"
+			1
 		]
 	},
 	{
@@ -9009,17 +9004,6 @@
 			"asking-for-directions-a2-v4",
 			"going-to-the-supermarket",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"asking-for-directions-a2-v4",
-			"going-to-the-supermarket",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -9032,13 +9016,24 @@
 		"ids": [
 			"asking-for-directions-a2-v4",
 			"going-to-the-supermarket",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"open",
 			"until",
-			"night"
+			"every night"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"going-to-the-supermarket",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
 		]
 	},
 	{
@@ -9061,7 +9056,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"along",
-			"past",
+			"go past",
 			"left"
 		]
 	},
@@ -12764,7 +12759,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -12786,6 +12781,17 @@
 			"asking-about-the-wifi",
 			"12"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"asking-about-the-wifi",
+			"13"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"should",
@@ -12797,7 +12803,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"asking-about-the-wifi",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -12810,24 +12816,11 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"asking-about-the-wifi",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"asking-about-the-wifi",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"tried",
-			"faster",
-			"tip"
+			3
 		]
 	},
 	{
@@ -12836,9 +12829,11 @@
 			"asking-about-the-wifi",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"tried",
+			"much faster",
+			"tip"
 		]
 	},
 	{
@@ -12849,7 +12844,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -12862,7 +12857,7 @@
 		"answers": [
 			"yet",
 			"save",
-			"leave"
+			"before we leave"
 		]
 	},
 	{
@@ -12882,9 +12877,10 @@
 			"asking-about-the-wifi",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"free",
+			"have to"
 		]
 	},
 	{
@@ -12913,11 +12909,9 @@
 			"asking-about-the-wifi",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"free",
-			"have",
-			"use"
+			3
 		]
 	},
 	{
@@ -12925,17 +12919,6 @@
 			"coffee-shop-a2-v4",
 			"asking-about-the-wifi",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"asking-about-the-wifi",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -12948,13 +12931,24 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"asking-about-the-wifi",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"small",
-			"next",
+			"next to",
 			"register"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"asking-about-the-wifi",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
 		]
 	},
 	{
@@ -12965,7 +12959,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -13013,9 +13007,11 @@
 			"choosing-a-snack",
 			"10"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"tried",
+			"last week",
+			"delicious"
 		]
 	},
 	{
@@ -13027,7 +13023,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"try",
-			"change"
+			"for a change"
 		]
 	},
 	{
@@ -13038,7 +13034,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			0
 		]
 	},
 	{
@@ -13047,9 +13043,11 @@
 			"choosing-a-snack",
 			"13"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"asked",
+			"counter",
+			"safe"
 		]
 	},
 	{
@@ -13058,11 +13056,9 @@
 			"choosing-a-snack",
 			"14"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"asked",
-			"counter",
-			"safe"
+			2
 		]
 	},
 	{
@@ -13097,6 +13093,17 @@
 			"choosing-a-snack",
 			"17"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"choosing-a-snack",
+			"18"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"Last",
@@ -13108,22 +13115,11 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"choosing-a-snack",
-			"18"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"choosing-a-snack",
 			"19"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -13132,9 +13128,11 @@
 			"choosing-a-snack",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"could",
+			"share",
+			"wait for"
 		]
 	},
 	{
@@ -13163,11 +13161,9 @@
 			"choosing-a-snack",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"could",
-			"share",
-			"wait"
+			1
 		]
 	},
 	{
@@ -13176,9 +13172,11 @@
 			"choosing-a-snack",
 			"4"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"idea",
+			"baked",
+			"early"
 		]
 	},
 	{
@@ -13187,11 +13185,9 @@
 			"choosing-a-snack",
 			"5"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"idea",
-			"baked",
-			"early"
+			3
 		]
 	},
 	{
@@ -13226,8 +13222,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"also",
-			"costs",
-			"more"
+			"a little more"
 		]
 	},
 	{
@@ -13236,11 +13231,9 @@
 			"choosing-a-snack",
 			"9"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"tried",
-			"week",
-			"delicious"
+			2
 		]
 	},
 	{
@@ -13277,7 +13270,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -13289,7 +13282,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"make",
-			"away"
+			"right away"
 		]
 	},
 	{
@@ -13301,8 +13294,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"long",
-			"have",
-			"wait"
+			"have to"
 		]
 	},
 	{
@@ -13322,9 +13314,11 @@
 			"fixing-an-order",
 			"15"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"wait",
+			"sit down",
+			"table"
 		]
 	},
 	{
@@ -13333,11 +13327,9 @@
 			"fixing-an-order",
 			"16"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"wait",
-			"sit",
-			"table"
+			0
 		]
 	},
 	{
@@ -13361,7 +13353,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -13372,7 +13364,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
@@ -13429,7 +13421,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			0
 		]
 	},
 	{
@@ -13441,8 +13433,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"busy",
-			"mixed",
-			"two"
+			"mixed up"
 		]
 	},
 	{
@@ -13453,7 +13444,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -13477,7 +13468,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -13514,7 +13505,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -13526,8 +13517,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"because",
-			"add",
-			"honey"
+			"add honey"
 		]
 	},
 	{
@@ -13538,7 +13528,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			3
 		]
 	},
 	{
@@ -13547,11 +13537,9 @@
 			"ordering-a-coffee",
 			"13"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"choice",
-			"eleven",
-			"receipt"
+			1
 		]
 	},
 	{
@@ -13559,6 +13547,30 @@
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
 			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"choice",
+			"eleven dollars",
+			"receipt"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
+			"15"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -13570,18 +13582,7 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"15"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"ordering-a-coffee",
-			"16"
+			"17"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -13593,18 +13594,18 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"17"
+			"18"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			2
 		]
 	},
 	{
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"18"
+			"19"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -13616,22 +13617,12 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"19"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"ordering-a-coffee",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"order",
+			"gets busy"
 		]
 	},
 	{
@@ -13660,10 +13651,9 @@
 			"ordering-a-coffee",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"order",
-			"busy"
+			2
 		]
 	},
 	{
@@ -13671,17 +13661,6 @@
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"coffee-shop-a2-v4",
-			"ordering-a-coffee",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -13694,12 +13673,23 @@
 		"ids": [
 			"coffee-shop-a2-v4",
 			"ordering-a-coffee",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"large",
-			"extra"
+			"extra shot"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
 		]
 	},
 	{
@@ -13710,7 +13700,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -22598,7 +22588,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -22620,11 +22610,9 @@
 			"asking-names-and-countries",
 			"12"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"have",
-			"visit",
-			"because"
+			3
 		]
 	},
 	{
@@ -22635,9 +22623,8 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"go",
-			"when",
-			"weather"
+			"have to",
+			"because"
 		]
 	},
 	{
@@ -22646,9 +22633,11 @@
 			"asking-names-and-countries",
 			"14"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"go",
+			"when",
+			"not too hot"
 		]
 	},
 	{
@@ -22656,6 +22645,17 @@
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
 			"15"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"asking-names-and-countries",
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -22668,29 +22668,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"asking-names-and-countries",
 			"17"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"asking-names-and-countries",
-			"18"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -22703,11 +22681,22 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
+			"18"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"asking-names-and-countries",
 			"19"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -22716,9 +22705,11 @@
 			"asking-names-and-countries",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"help",
+			"show",
+			"paper"
 		]
 	},
 	{
@@ -22747,11 +22738,9 @@
 			"asking-names-and-countries",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"help",
-			"show",
-			"paper"
+			2
 		]
 	},
 	{
@@ -22760,21 +22749,9 @@
 			"asking-names-and-countries",
 			"4"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"asking-names-and-countries",
-			"5"
-		],
 		"type": "fillBlank",
 		"answers": [
-			"full",
-			"name",
+			"full name",
 			"spell"
 		]
 	},
@@ -22782,7 +22759,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -22794,7 +22771,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
-			"7"
+			"6"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -22805,11 +22782,22 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"asking-names-and-countries",
+			"7"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"asking-names-and-countries",
 			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"grew",
+			"grew up",
 			"left",
 			"when"
 		]
@@ -22847,7 +22835,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -22869,11 +22857,9 @@
 			"meeting-for-the-first-time",
 			"12"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"good",
-			"nervous",
-			"walked"
+			0
 		]
 	},
 	{
@@ -22881,6 +22867,19 @@
 			"greetings-and-introductions-a2-v4",
 			"meeting-for-the-first-time",
 			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"good",
+			"a little",
+			"walked"
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"meeting-for-the-first-time",
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -22893,24 +22892,11 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"meeting-for-the-first-time",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"meeting-for-the-first-time",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"love",
-			"but",
-			"yet"
+			2
 		]
 	},
 	{
@@ -22919,9 +22905,11 @@
 			"meeting-for-the-first-time",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"would love to",
+			"but",
+			"yet"
 		]
 	},
 	{
@@ -22956,7 +22944,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -22965,9 +22953,11 @@
 			"meeting-for-the-first-time",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"Welcome",
+			"sit",
+			"window"
 		]
 	},
 	{
@@ -22996,11 +22986,9 @@
 			"meeting-for-the-first-time",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"Welcome",
-			"sit",
-			"window"
+			1
 		]
 	},
 	{
@@ -23009,9 +22997,10 @@
 			"meeting-for-the-first-time",
 			"4"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"meet",
+			"every week"
 		]
 	},
 	{
@@ -23022,9 +23011,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"meet",
-			"every",
-			"week"
+			"joined",
+			"last month",
+			"time"
 		]
 	},
 	{
@@ -23033,11 +23022,9 @@
 			"meeting-for-the-first-time",
 			"6"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"joined",
-			"month",
-			"time"
+			3
 		]
 	},
 	{
@@ -23086,8 +23073,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"late",
-			"should",
-			"soon"
+			"go home"
 		]
 	},
 	{
@@ -23098,7 +23084,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -23120,6 +23106,17 @@
 			"saying-goodbye",
 			"12"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"saying-goodbye",
+			"13"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"Should",
@@ -23131,7 +23128,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"saying-goodbye",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -23144,31 +23141,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"saying-goodbye",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"saying-goodbye",
 			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"buy",
-			"way",
-			"park"
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"saying-goodbye",
-			"16"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -23179,11 +23152,24 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"saying-goodbye",
+			"16"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"buy",
+			"on my way",
+			"park"
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"saying-goodbye",
 			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			2
 		]
 	},
 	{
@@ -23207,7 +23193,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -23216,9 +23202,11 @@
 			"saying-goodbye",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"coming",
+			"party",
+			"better"
 		]
 	},
 	{
@@ -23249,9 +23237,8 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"coming",
-			"party",
-			"better"
+			"great time",
+			"leaves"
 		]
 	},
 	{
@@ -23262,7 +23249,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -23270,19 +23257,6 @@
 			"greetings-and-introductions-a2-v4",
 			"saying-goodbye",
 			"5"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"time",
-			"but",
-			"leaves"
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"saying-goodbye",
-			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -23295,11 +23269,22 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"saying-goodbye",
-			"7"
+			"6"
 		],
 		"type": "multipleChoice",
 		"answers": [
 			1
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"saying-goodbye",
+			"7"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
 		]
 	},
 	{
@@ -23311,8 +23296,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"problem",
-			"phone",
-			"number"
+			"phone number"
 		]
 	},
 	{
@@ -23349,7 +23333,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -23360,7 +23344,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"have",
+			"have to",
 			"when",
 			"crowded"
 		]
@@ -23384,11 +23368,9 @@
 			"talking-about-your-job",
 			"13"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"take",
-			"break",
-			"if"
+			2
 		]
 	},
 	{
@@ -23397,9 +23379,10 @@
 			"talking-about-your-job",
 			"14"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"take",
+			"short break"
 		]
 	},
 	{
@@ -23408,11 +23391,9 @@
 			"talking-about-your-job",
 			"15"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"but",
-			"time",
-			"break"
+			0
 		]
 	},
 	{
@@ -23421,9 +23402,11 @@
 			"talking-about-your-job",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"but",
+			"time",
+			"break"
 		]
 	},
 	{
@@ -23446,7 +23429,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"save",
-			"quiet",
+			"quiet table",
 			"window"
 		]
 	},
@@ -23458,7 +23441,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -23467,9 +23450,10 @@
 			"talking-about-your-job",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"four classes",
+			"voice"
 		]
 	},
 	{
@@ -23498,11 +23482,9 @@
 			"talking-about-your-job",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"taught",
-			"classes",
-			"voice"
+			0
 		]
 	},
 	{
@@ -23510,17 +23492,6 @@
 			"greetings-and-introductions-a2-v4",
 			"talking-about-your-job",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"greetings-and-introductions-a2-v4",
-			"talking-about-your-job",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -23533,7 +23504,7 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"talking-about-your-job",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -23546,11 +23517,22 @@
 		"ids": [
 			"greetings-and-introductions-a2-v4",
 			"talking-about-your-job",
-			"7"
+			"6"
 		],
 		"type": "multipleChoice",
 		"answers": [
 			2
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"talking-about-your-job",
+			"7"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
 		]
 	},
 	{
@@ -25843,6 +25825,19 @@
 		],
 		"type": "fillBlank",
 		"answers": [
+			"either",
+			"customers",
+			"phones"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"checking-out",
+			"11"
+		],
+		"type": "fillBlank",
+		"answers": [
 			"pay",
 			"phone",
 			"because"
@@ -25852,22 +25847,22 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
-			"11"
+			"12"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
-			"12"
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"paper",
+			"paper bag",
 			"costs",
 			"ten"
 		]
@@ -25876,7 +25871,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -25889,31 +25884,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"checking-out",
 			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"keep",
-			"receipt",
-			"return"
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"checking-out",
-			"16"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -25924,11 +25895,24 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
+			"16"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"keep",
+			"in case",
+			"return"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"checking-out",
 			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -25939,7 +25923,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			0
 		]
 	},
 	{
@@ -25961,7 +25945,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"looked",
+			"looked for",
 			"but"
 		]
 	},
@@ -25991,17 +25975,6 @@
 			"checking-out",
 			"3"
 		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"checking-out",
-			"4"
-		],
 		"type": "fillBlank",
 		"answers": [
 			"sorry",
@@ -26013,11 +25986,24 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"checking-out",
-			"5"
+			"4"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"checking-out",
+			"5"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"fine",
+			"instead",
+			"problem"
 		]
 	},
 	{
@@ -26026,11 +26012,9 @@
 			"checking-out",
 			"6"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"fine",
-			"instead",
-			"problem"
+			0
 		]
 	},
 	{
@@ -26054,8 +26038,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"pay",
-			"card",
+			"pay by card",
 			"only"
 		]
 	},
@@ -26065,11 +26048,9 @@
 			"checking-out",
 			"9"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"either",
-			"customers",
-			"phones"
+			3
 		]
 	},
 	{
@@ -26081,7 +26062,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"but",
-			"decide",
+			"which one",
 			"buy"
 		]
 	},
@@ -26106,7 +26087,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			2
 		]
 	},
 	{
@@ -26139,6 +26120,17 @@
 			"choosing-food",
 			"14"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"choosing-food",
+			"15"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"yesterday",
@@ -26150,22 +26142,11 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"choosing-food",
-			"15"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"choosing-food",
 			"16"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
@@ -26190,7 +26171,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"said",
-			"came",
+			"came out",
 			"hour"
 		]
 	},
@@ -26202,7 +26183,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -26246,7 +26227,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			1
 		]
 	},
 	{
@@ -26268,11 +26249,9 @@
 			"choosing-food",
 			"5"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"take",
-			"because",
-			"little"
+			3
 		]
 	},
 	{
@@ -26280,6 +26259,19 @@
 			"grocery-store-a2-v4",
 			"choosing-food",
 			"6"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"take",
+			"because",
+			"a little"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"choosing-food",
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -26290,24 +26282,12 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"choosing-food",
-			"7"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"bought",
-			"much",
+			"too much",
 			"threw"
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"choosing-food",
-			"8"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
 		]
 	},
 	{
@@ -26333,7 +26313,7 @@
 		"answers": [
 			"checked",
 			"but",
-			"out"
+			"ran out of"
 		]
 	},
 	{
@@ -26344,7 +26324,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -26355,8 +26335,8 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"little",
 			"because",
+			"come from",
 			"local"
 		]
 	},
@@ -26368,7 +26348,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			1
 		]
 	},
 	{
@@ -26376,6 +26356,17 @@
 			"grocery-store-a2-v4",
 			"finding-items",
 			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26388,7 +26379,18 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"14"
+			"15"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26400,18 +26402,7 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"15"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
-			"16"
+			"17"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26423,23 +26414,11 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"17"
+			"18"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
-			"18"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"together",
-			"seven"
+			0
 		]
 	},
 	{
@@ -26448,9 +26427,10 @@
 			"finding-items",
 			"19"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			3
+			"cook together",
+			"seven"
 		]
 	},
 	{
@@ -26459,9 +26439,10 @@
 			"finding-items",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"eggs",
+			"tomorrow"
 		]
 	},
 	{
@@ -26490,10 +26471,9 @@
 			"finding-items",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"eggs",
-			"tomorrow"
+			3
 		]
 	},
 	{
@@ -26501,17 +26481,6 @@
 			"grocery-store-a2-v4",
 			"finding-items",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"finding-items",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26524,12 +26493,23 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"finding-items",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"bakery",
-			"next"
+			"next to"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
 		]
 	},
 	{
@@ -26540,7 +26520,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -26576,7 +26556,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"shopping",
+			"go shopping",
 			"should",
 			"list"
 		]
@@ -26587,9 +26567,10 @@
 			"making-a-shopping-list",
 			"10"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"many",
+			"need"
 		]
 	},
 	{
@@ -26633,11 +26614,9 @@
 			"making-a-shopping-list",
 			"14"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"checked",
-			"earlier",
-			"little"
+			0
 		]
 	},
 	{
@@ -26646,9 +26625,10 @@
 			"making-a-shopping-list",
 			"15"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			0
+			"checked",
+			"a little"
 		]
 	},
 	{
@@ -26685,7 +26665,7 @@
 		"answers": [
 			"ready",
 			"before",
-			"busy"
+			"gets busy"
 		]
 	},
 	{
@@ -26737,11 +26717,9 @@
 			"making-a-shopping-list",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"looked",
-			"still",
-			"plenty"
+			0
 		]
 	},
 	{
@@ -26750,9 +26728,11 @@
 			"making-a-shopping-list",
 			"4"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"looked",
+			"still",
+			"plenty of"
 		]
 	},
 	{
@@ -26760,6 +26740,17 @@
 			"grocery-store-a2-v4",
 			"making-a-shopping-list",
 			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"making-a-shopping-list",
+			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26772,18 +26763,18 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"making-a-shopping-list",
-			"6"
+			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
 		"ids": [
 			"grocery-store-a2-v4",
 			"making-a-shopping-list",
-			"7"
+			"8"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -26795,25 +26786,13 @@
 		"ids": [
 			"grocery-store-a2-v4",
 			"making-a-shopping-list",
-			"8"
+			"9"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"first",
 			"because",
 			"forget"
-		]
-	},
-	{
-		"ids": [
-			"grocery-store-a2-v4",
-			"making-a-shopping-list",
-			"9"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"many",
-			"need"
 		]
 	},
 	{
@@ -36997,7 +36976,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -37009,7 +36988,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"Could",
-			"more",
+			"some more",
 			"when"
 		]
 	},
@@ -37019,11 +36998,9 @@
 			"during-the-meal",
 			"12"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"bring",
-			"free",
-			"trouble"
+			3
 		]
 	},
 	{
@@ -37034,7 +37011,20 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"do",
+			"bring",
+			"free dessert",
+			"trouble"
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"during-the-meal",
+			"14"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"have to",
 			"but",
 			"kind"
 		]
@@ -37043,7 +37033,7 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"during-the-meal",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -37054,7 +37044,7 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"during-the-meal",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37067,22 +37057,11 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"during-the-meal",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"during-the-meal",
 			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -37106,7 +37085,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -37115,9 +37094,11 @@
 			"during-the-meal",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"delicious",
+			"but",
+			"cold"
 		]
 	},
 	{
@@ -37146,19 +37127,6 @@
 			"during-the-meal",
 			"3"
 		],
-		"type": "fillBlank",
-		"answers": [
-			"delicious",
-			"but",
-			"cold"
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"during-the-meal",
-			"4"
-		],
 		"type": "multipleChoice",
 		"answers": [
 			2
@@ -37168,13 +37136,23 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"during-the-meal",
-			"5"
+			"4"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"sorry",
-			"take",
-			"heat"
+			"take it back"
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"during-the-meal",
+			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
 		]
 	},
 	{
@@ -37198,7 +37176,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -37248,7 +37226,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -37260,7 +37238,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"Could",
-			"next",
+			"next to",
 			"window"
 		]
 	},
@@ -37269,6 +37247,17 @@
 			"restaurant-a2-v4",
 			"getting-a-table",
 			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"getting-a-table",
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37281,7 +37270,18 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"getting-a-table",
-			"13"
+			"14"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"getting-a-table",
+			"15"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37294,35 +37294,13 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"getting-a-table",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"getting-a-table",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"close",
 			"air",
 			"cold"
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"getting-a-table",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
@@ -37345,7 +37323,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"menus",
-			"back",
+			"come back",
 			"ready"
 		]
 	},
@@ -37357,7 +37335,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -37366,9 +37344,10 @@
 			"getting-a-table",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"walked in",
+			"have"
 		]
 	},
 	{
@@ -37397,11 +37376,9 @@
 			"getting-a-table",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"walked",
-			"so",
-			"have"
+			1
 		]
 	},
 	{
@@ -37410,9 +37387,11 @@
 			"getting-a-table",
 			"4"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"problem",
+			"have to",
+			"minutes"
 		]
 	},
 	{
@@ -37421,11 +37400,9 @@
 			"getting-a-table",
 			"5"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"problem",
-			"wait",
-			"minutes"
+			3
 		]
 	},
 	{
@@ -37488,7 +37465,7 @@
 		"answers": [
 			"ready",
 			"or",
-			"time"
+			"more time"
 		]
 	},
 	{
@@ -37499,7 +37476,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -37511,8 +37488,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"get",
-			"without",
-			"much"
+			"too much"
 		]
 	},
 	{
@@ -37521,9 +37497,20 @@
 			"ordering-food",
 			"12"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"ordering-food",
+			"13"
+		],
 		"type": "fillBlank",
 		"answers": [
-			"Would",
+			"Would you like",
 			"while",
 			"prepares"
 		]
@@ -37532,7 +37519,18 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"ordering-food",
-			"13"
+			"14"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"ordering-food",
+			"15"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37545,35 +37543,13 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"ordering-food",
-			"14"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"ordering-food",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"little",
+			"a little",
 			"so",
 			"add"
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"ordering-food",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
@@ -37584,7 +37560,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -37617,9 +37593,11 @@
 			"ordering-food",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"but",
+			"question",
+			"first"
 		]
 	},
 	{
@@ -37648,11 +37626,9 @@
 			"ordering-food",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"but",
-			"question",
-			"first"
+			3
 		]
 	},
 	{
@@ -37660,17 +37636,6 @@
 			"restaurant-a2-v4",
 			"ordering-food",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"ordering-food",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37683,7 +37648,7 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"ordering-food",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37696,11 +37661,22 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"ordering-food",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"ordering-food",
 			"7"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -37739,7 +37715,7 @@
 		"answers": [
 			"hungry",
 			"because",
-			"skipped"
+			"skipped lunch"
 		]
 	},
 	{
@@ -37762,8 +37738,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"eat",
-			"have",
-			"ask"
+			"have to"
 		]
 	},
 	{
@@ -37771,6 +37746,17 @@
 			"restaurant-a2-v4",
 			"reading-the-menu",
 			"12"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"reading-the-menu",
+			"13"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37783,7 +37769,7 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"reading-the-menu",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -37796,24 +37782,11 @@
 		"ids": [
 			"restaurant-a2-v4",
 			"reading-the-menu",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"restaurant-a2-v4",
-			"reading-the-menu",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"ask",
-			"when",
-			"table"
+			0
 		]
 	},
 	{
@@ -37822,9 +37795,11 @@
 			"reading-the-menu",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"ask about",
+			"when",
+			"table"
 		]
 	},
 	{
@@ -37835,7 +37810,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -37859,7 +37834,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -37868,9 +37843,11 @@
 			"reading-the-menu",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"looks",
+			"if",
+			"light"
 		]
 	},
 	{
@@ -37901,9 +37878,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"looks",
-			"if",
-			"light"
+			"bigger",
+			"so",
+			"choose"
 		]
 	},
 	{
@@ -37914,7 +37891,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			2
+			0
 		]
 	},
 	{
@@ -37925,9 +37902,9 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"bigger",
-			"so",
-			"choose"
+			"share",
+			"while",
+			"main dishes"
 		]
 	},
 	{
@@ -37936,11 +37913,9 @@
 			"reading-the-menu",
 			"6"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"share",
-			"while",
-			"main"
+			2
 		]
 	},
 	{
@@ -37951,7 +37926,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -42936,7 +42911,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -42949,7 +42924,7 @@
 		"answers": [
 			"go",
 			"if",
-			"hurry"
+			"in a hurry"
 		]
 	},
 	{
@@ -42958,9 +42933,20 @@
 			"meeting-at-the-park",
 			"12"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			3
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"meeting-at-the-park",
+			"13"
+		],
 		"type": "fillBlank",
 		"answers": [
-			"plenty",
+			"plenty of",
 			"before",
 			"dinner"
 		]
@@ -42969,7 +42955,7 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"meeting-at-the-park",
-			"13"
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -42982,7 +42968,7 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"meeting-at-the-park",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -42993,24 +42979,12 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"meeting-at-the-park",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"ran",
-			"when",
+			"a little",
 			"time"
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"meeting-at-the-park",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
 		]
 	},
 	{
@@ -43021,7 +42995,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -43045,7 +43019,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -43054,9 +43028,11 @@
 			"meeting-at-the-park",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"finished",
+			"so",
+			"air"
 		]
 	},
 	{
@@ -43085,19 +43061,6 @@
 			"meeting-at-the-park",
 			"3"
 		],
-		"type": "fillBlank",
-		"answers": [
-			"finished",
-			"so",
-			"air"
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"meeting-at-the-park",
-			"4"
-		],
 		"type": "multipleChoice",
 		"answers": [
 			2
@@ -43107,13 +43070,23 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"meeting-at-the-park",
-			"5"
+			"4"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"every",
 			"because",
-			"relax"
+			"helps me relax"
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"meeting-at-the-park",
+			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
 		]
 	},
 	{
@@ -43137,7 +43110,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -43174,8 +43147,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"What",
-			"doing",
+			"like doing",
 			"child"
 		]
 	},
@@ -43187,7 +43159,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			0
 		]
 	},
 	{
@@ -43209,11 +43181,9 @@
 			"talking-about-themselves",
 			"12"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"Could",
-			"show",
-			"time"
+			1
 		]
 	},
 	{
@@ -43221,6 +43191,19 @@
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
 			"13"
+		],
+		"type": "fillBlank",
+		"answers": [
+			"Could",
+			"show",
+			"some time"
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-themselves",
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43233,18 +43216,18 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			3
 		]
 	},
 	{
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43257,22 +43240,11 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"talking-about-themselves",
 			"17"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			2
 		]
 	},
 	{
@@ -43284,8 +43256,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"fun",
-			"need",
-			"borrow"
+			"need to"
 		]
 	},
 	{
@@ -43305,9 +43276,11 @@
 			"talking-about-themselves",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"loved",
+			"because",
+			"roads"
 		]
 	},
 	{
@@ -43336,11 +43309,9 @@
 			"talking-about-themselves",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"loved",
-			"because",
-			"roads"
+			3
 		]
 	},
 	{
@@ -43348,17 +43319,6 @@
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"talking-about-themselves",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43371,13 +43331,24 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-themselves",
+			"5"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			1
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-themselves",
 			"6"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"still",
 			"or",
-			"ago"
+			"long time ago"
 		]
 	},
 	{
@@ -43388,7 +43359,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			2
 		]
 	},
 	{
@@ -43425,7 +43396,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"sound",
+			"sound tired",
 			"busy",
 			"morning"
 		]
@@ -43449,8 +43420,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"have",
-			"prepare",
+			"have to",
 			"lessons"
 		]
 	},
@@ -43473,6 +43443,17 @@
 			"talking-about-work",
 			"13"
 		],
+		"type": "multipleChoice",
+		"answers": [
+			2
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-work",
+			"14"
+		],
 		"type": "fillBlank",
 		"answers": [
 			"leave",
@@ -43484,24 +43465,11 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-work",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"talking-about-work",
-			"15"
-		],
-		"type": "fillBlank",
-		"answers": [
-			"right",
-			"forget",
-			"when"
+			0
 		]
 	},
 	{
@@ -43510,9 +43478,11 @@
 			"talking-about-work",
 			"16"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"right",
+			"forget to",
+			"when"
 		]
 	},
 	{
@@ -43523,7 +43493,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			3
+			1
 		]
 	},
 	{
@@ -43547,7 +43517,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -43556,9 +43526,11 @@
 			"talking-about-work",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			1
+			"busy",
+			"because",
+			"machine"
 		]
 	},
 	{
@@ -43587,11 +43559,9 @@
 			"talking-about-work",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"busy",
-			"because",
-			"machine"
+			0
 		]
 	},
 	{
@@ -43599,17 +43569,6 @@
 			"walk-in-the-park-a2-v4",
 			"talking-about-work",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			2
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"talking-about-work",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43622,13 +43581,24 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"talking-about-work",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
-			"called",
+			"called for help",
 			"while",
 			"waited"
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-work",
+			"6"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			2
 		]
 	},
 	{
@@ -43639,7 +43609,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			1
 		]
 	},
 	{
@@ -43676,7 +43646,7 @@
 		],
 		"type": "fillBlank",
 		"answers": [
-			"going",
+			"going down",
 			"should",
 			"soon"
 		]
@@ -43689,7 +43659,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			1
+			2
 		]
 	},
 	{
@@ -43702,7 +43672,7 @@
 		"answers": [
 			"great",
 			"if",
-			"laundry"
+			"finish my laundry"
 		]
 	},
 	{
@@ -43714,7 +43684,7 @@
 		"type": "fillBlank",
 		"answers": [
 			"meet",
-			"where",
+			"main gate",
 			"buses"
 		]
 	},
@@ -43723,6 +43693,17 @@
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
 			"13"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"weekend-plans",
+			"14"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43735,7 +43716,7 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
-			"14"
+			"15"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -43746,24 +43727,13 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
-			"15"
+			"16"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"new",
 			"hurt",
-			"when"
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"weekend-plans",
-			"16"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			3
+			"stand too long"
 		]
 	},
 	{
@@ -43774,7 +43744,7 @@
 		],
 		"type": "multipleChoice",
 		"answers": [
-			0
+			3
 		]
 	},
 	{
@@ -43807,9 +43777,11 @@
 			"weekend-plans",
 			"2"
 		],
-		"type": "multipleChoice",
+		"type": "fillBlank",
 		"answers": [
-			2
+			"stay",
+			"more",
+			"amazing"
 		]
 	},
 	{
@@ -43838,11 +43810,9 @@
 			"weekend-plans",
 			"3"
 		],
-		"type": "fillBlank",
+		"type": "multipleChoice",
 		"answers": [
-			"stay",
-			"more",
-			"amazing"
+			1
 		]
 	},
 	{
@@ -43850,17 +43820,6 @@
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
 			"4"
-		],
-		"type": "multipleChoice",
-		"answers": [
-			0
-		]
-	},
-	{
-		"ids": [
-			"walk-in-the-park-a2-v4",
-			"weekend-plans",
-			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43873,7 +43832,7 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
-			"6"
+			"5"
 		],
 		"type": "fillBlank",
 		"answers": [
@@ -43886,7 +43845,7 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
-			"7"
+			"6"
 		],
 		"type": "multipleChoice",
 		"answers": [
@@ -43897,13 +43856,24 @@
 		"ids": [
 			"walk-in-the-park-a2-v4",
 			"weekend-plans",
-			"8"
+			"7"
 		],
 		"type": "fillBlank",
 		"answers": [
 			"same",
 			"saw",
 			"spring"
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"weekend-plans",
+			"8"
+		],
+		"type": "multipleChoice",
+		"answers": [
+			0
 		]
 	},
 	{

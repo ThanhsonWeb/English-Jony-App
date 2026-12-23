@@ -7,7 +7,7 @@
 		"situation": "Ben cần điền phiếu đăng ký và nhờ Emma giúp. Hai bạn đánh vần tên rồi kể về Đà Nẵng.",
 		"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
 		"thumbnail": "/dialogue/greetings-and-introductions/thumbnails/asking-names-and-countries.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben đang làm gì?",
-			"options": [
-				"Đang viết thư",
-				"Đang đọc sách",
-				"Đang điền một tờ phiếu",
-				"Đang mua vé máy bay"
-			],
-			"answer": "Đang điền một tờ phiếu",
-			"optionFeedback": [
-				"Ben nói `form`, không phải thư.",
-				"Ben không đọc sách.",
-				"Đúng. `I'm filling in this form`.",
-				"Không ai mua vé."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben đang làm gì?",
-					"en": "What is Ben doing?"
-				},
-				"options": [
-					{
-						"vi": "Đang viết thư",
-						"en": "Writing a letter"
-					},
-					{
-						"vi": "Đang đọc sách",
-						"en": "Reading a book"
-					},
-					{
-						"vi": "Đang điền một tờ phiếu",
-						"en": "Filling in a form"
-					},
-					{
-						"vi": "Đang mua vé máy bay",
-						"en": "Buying a plane ticket"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben nói `form`, không phải thư.",
-						"en": "Ben says `form`."
-					},
-					{
-						"vi": "Ben không đọc sách.",
-						"en": "Ben is not reading."
-					},
-					{
-						"vi": "Đúng. `I'm filling in this form`.",
-						"en": "Correct. Ben is filling in a form."
-					},
-					{
-						"vi": "Không ai mua vé.",
-						"en": "Nobody buys a ticket."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Hi again, Emma. I'm filling in this form, but I need help.",
-			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để từ chối giúp",
-				"Để nhận lời giúp Ben",
-				"Để xin tờ giấy trắng",
-				"Để hỏi giờ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để nhận lời giúp Ben",
+			"question": "Ben cần Emma giúp việc gì?",
+			"options": [
+				"Mua vé máy bay",
+				"Tìm đường đến trường",
+				"Điền một tờ khai",
+				"Nấu bữa tối"
+			],
+			"answer": "Điền một tờ khai",
 			"optionFeedback": [
-				"Emma nói `Sure`.",
-				"Đúng. `I can help you` là nhận lời giúp.",
-				"Emma muốn xem tờ phiếu.",
-				"Câu này không nói giờ."
+				"Ben không nhắc đến vé máy bay.",
+				"Ben không hỏi đường.",
+				"Đúng. Ben nói `I'm filling in this form`.",
+				"Không ai nói về nấu ăn."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Ben cần Emma giúp việc gì?",
+					"en": "What does Ben need help with?"
 				},
 				"options": [
 					{
-						"vi": "Để từ chối giúp",
-						"en": "To refuse to help"
+						"vi": "Mua vé máy bay",
+						"en": "Buying a plane ticket"
 					},
 					{
-						"vi": "Để nhận lời giúp Ben",
-						"en": "To agree to help Ben"
+						"vi": "Tìm đường đến trường",
+						"en": "Finding the way to school"
 					},
 					{
-						"vi": "Để xin tờ giấy trắng",
-						"en": "To ask for blank paper"
+						"vi": "Điền một tờ khai",
+						"en": "Filling in a form"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Nấu bữa tối",
+						"en": "Cooking dinner"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma nói `Sure`.",
-						"en": "Emma says `Sure`."
+						"vi": "Ben không nhắc đến vé máy bay.",
+						"en": "Ben does not mention a plane ticket."
 					},
 					{
-						"vi": "Đúng. `I can help you` là nhận lời giúp.",
-						"en": "Correct. Emma agrees to help."
+						"vi": "Ben không hỏi đường.",
+						"en": "Ben does not ask for directions."
 					},
 					{
-						"vi": "Emma muốn xem tờ phiếu.",
-						"en": "Emma wants to see the form."
+						"vi": "Đúng. Ben nói `I'm filling in this form`.",
+						"en": "Correct. Ben says `I'm filling in this form`."
 					},
 					{
-						"vi": "Câu này không nói giờ.",
-						"en": "This is not about time."
+						"vi": "Không ai nói về nấu ăn.",
+						"en": "Nobody talks about cooking."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -492,31 +421,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“full” = đầy đủ.",
-						"“name” = tên. `full name` = họ tên đầy đủ.",
+						"`full name` = họ và tên đầy đủ. Tờ khai cần cả tên và họ.",
 						"“spell” = đánh vần."
 					],
 					"en": [
-						"“full” means complete.",
-						"“name” is what people call you.",
+						"`full name` means first and family name together. The form asks for both.",
 						"“spell” means say the letters."
 					]
 				}
 			},
 			"parts": [
 				"They want your ",
-				" ",
 				", so how do you ",
 				" it?"
 			],
 			"answers": [
-				"full",
-				"name",
+				"full name",
 				"spell"
 			],
 			"blankFeedback": [
-				"“full” = đầy đủ.",
-				"“name” = tên. `full name` = họ tên đầy đủ.",
+				"`full name` = họ và tên đầy đủ. Tờ khai cần cả tên và họ.",
 				"“spell” = đánh vần."
 			],
 			"speaker": "Ben",
@@ -525,7 +449,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -568,24 +492,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
 			"question": "Họ của Emma là gì?",
 			"options": [
 				"Tran",
 				"Emma",
 				"Ben",
-				"Nang"
+				"Chicago"
 			],
 			"answer": "Tran",
 			"optionFeedback": [
-				"Đúng. `my family name is Tran`.",
-				"Emma là tên, không phải họ.",
-				"Ben là tên bạn kia.",
-				"Đó là một phần tên thành phố."
+				"Đúng. Emma nói `my family name is Tran`.",
+				"Emma là tên của cô ấy, không phải họ.",
+				"Ben là bạn của cô ấy.",
+				"Chicago là một thành phố."
 			],
 			"localized": {
 				"title": {
@@ -614,26 +542,26 @@
 						"en": "Ben"
 					},
 					{
-						"vi": "Nang",
-						"en": "Nang"
+						"vi": "Chicago",
+						"en": "Chicago"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `my family name is Tran`.",
-						"en": "Correct. The family name is Tran."
+						"vi": "Đúng. Emma nói `my family name is Tran`.",
+						"en": "Correct. Emma says `my family name is Tran`."
 					},
 					{
-						"vi": "Emma là tên, không phải họ.",
-						"en": "Emma is the first name."
+						"vi": "Emma là tên của cô ấy, không phải họ.",
+						"en": "Emma is her first name, not her family name."
 					},
 					{
-						"vi": "Ben là tên bạn kia.",
-						"en": "Ben is the other person."
+						"vi": "Ben là bạn của cô ấy.",
+						"en": "Ben is her friend."
 					},
 					{
-						"vi": "Đó là một phần tên thành phố.",
-						"en": "That is part of the city name."
+						"vi": "Chicago là một thành phố.",
+						"en": "Chicago is a city."
 					}
 				]
 			},
@@ -641,6 +569,81 @@
 			"transcript": "My first name is E-M-M-A, and my family name is Tran.",
 			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben hỏi `did you move there?` để làm gì?",
+			"options": [
+				"Để hỏi giá nhà ở đó",
+				"Để mời Emma đến nhà",
+				"Để nhờ Emma chuyển nhà giúp",
+				"Để biết Emma lớn lên ở đó hay chuyển đến"
+			],
+			"answer": "Để biết Emma lớn lên ở đó hay chuyển đến",
+			"optionFeedback": [
+				"Ben không hỏi về giá nhà.",
+				"Ben không mời Emma ở câu này.",
+				"Ben không nhờ chuyển nhà.",
+				"Đúng. Ben muốn biết Emma có phải người ở đó từ nhỏ không."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben hỏi `did you move there?` để làm gì?",
+					"en": "Why does Ben ask `did you move there?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá nhà ở đó",
+						"en": "To ask the price of houses there"
+					},
+					{
+						"vi": "Để mời Emma đến nhà",
+						"en": "To invite Emma to his house"
+					},
+					{
+						"vi": "Để nhờ Emma chuyển nhà giúp",
+						"en": "To ask Emma to help him move"
+					},
+					{
+						"vi": "Để biết Emma lớn lên ở đó hay chuyển đến",
+						"en": "To know if Emma grew up there or moved there"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không hỏi về giá nhà.",
+						"en": "Ben does not ask about prices."
+					},
+					{
+						"vi": "Ben không mời Emma ở câu này.",
+						"en": "Ben does not invite Emma here."
+					},
+					{
+						"vi": "Ben không nhờ chuyển nhà.",
+						"en": "Ben does not ask for moving help."
+					},
+					{
+						"vi": "Đúng. Ben muốn biết Emma có phải người ở đó từ nhỏ không.",
+						"en": "Correct. Ben wants to know if Emma comes from there."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Did you grow up in Da Nang, or did you move there?",
+			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -658,12 +661,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“grew” là quá khứ của grow: `grew up` = đã lớn lên.",
+						"`grew up` = lớn lên. Emma lớn lên ở thành phố đó.",
 						"“left” là quá khứ của leave: đã rời đi.",
 						"“when” = khi, lúc."
 					],
 					"en": [
-						"“grew” is the past of grow.",
+						"`grew up` means spent childhood in a place. Emma grew up in that city.",
 						"“left” is the past of leave.",
 						"“when” tells the time."
 					]
@@ -671,17 +674,17 @@
 			},
 			"parts": [
 				"I ",
-				" up there, but I ",
+				" there, but I ",
 				" ",
 				" I was twenty."
 			],
 			"answers": [
-				"grew",
+				"grew up",
 				"left",
 				"when"
 			],
 			"blankFeedback": [
-				"“grew” là quá khứ của grow: `grew up` = đã lớn lên.",
+				"`grew up` = lớn lên. Emma lớn lên ở thành phố đó.",
 				"“left” là quá khứ của leave: đã rời đi.",
 				"“when” = khi, lúc."
 			],
@@ -739,19 +742,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Is Da Nang ___ than Chicago?`",
-			"options": [
-				"`more big`",
-				"`biggest`",
-				"`biger`",
-				"`bigger`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`bigger`",
+			"question": "Chọn từ đúng: `Tom is ___ than Anna.`",
+			"options": [
+				"`tall`",
+				"`taller`",
+				"`tallest`",
+				"`more tall`"
+			],
+			"answer": "`taller`",
 			"optionFeedback": [
-				"Từ ngắn như big không dùng `more`.",
-				"`biggest` là “lớn nhất”.",
-				"Phải gấp đôi chữ g.",
-				"Đúng. `big` thành `bigger`, gấp đôi chữ g."
+				"`tall` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `taller than`.",
+				"`tallest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như tall không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -763,43 +770,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Is Da Nang ___ than Chicago?`",
-					"en": "Choose the correct word: `Is Da Nang ___ than Chicago?`"
+					"vi": "Chọn từ đúng: `Tom is ___ than Anna.`",
+					"en": "Choose the correct word: `Tom is ___ than Anna.`"
 				},
 				"options": [
 					{
-						"vi": "`more big`",
-						"en": "`more big`"
+						"vi": "`tall`",
+						"en": "`tall`"
 					},
 					{
-						"vi": "`biggest`",
-						"en": "`biggest`"
+						"vi": "`taller`",
+						"en": "`taller`"
 					},
 					{
-						"vi": "`biger`",
-						"en": "`biger`"
+						"vi": "`tallest`",
+						"en": "`tallest`"
 					},
 					{
-						"vi": "`bigger`",
-						"en": "`bigger`"
+						"vi": "`more tall`",
+						"en": "`more tall`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như big không dùng `more`.",
-						"en": "A short word like big does not use `more`."
+						"vi": "`tall` là dạng gốc, chưa so sánh.",
+						"en": "`tall` is the base form, not a comparison."
 					},
 					{
-						"vi": "`biggest` là “lớn nhất”.",
-						"en": "`biggest` is for more than two."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `taller than`.",
+						"en": "Correct. Short words add -er to compare: `taller than`."
 					},
 					{
-						"vi": "Phải gấp đôi chữ g.",
-						"en": "Double the g."
+						"vi": "`tallest` là so sánh nhất, không đi với `than`.",
+						"en": "`tallest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `big` thành `bigger`, gấp đôi chữ g.",
-						"en": "Correct. `big` becomes `bigger`, with a double g."
+						"vi": "Từ ngắn như tall không dùng `more`.",
+						"en": "Short words like tall do not use `more`."
 					}
 				]
 			},
@@ -858,6 +865,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Emma nói gì về thành phố quê mình?",
+			"options": [
+				"Nó lớn hơn Chicago",
+				"Nó rất lạnh vào mùa hè",
+				"Nó không có biển",
+				"Nó nhỏ hơn nhưng bãi biển đẹp hơn"
+			],
+			"answer": "Nó nhỏ hơn nhưng bãi biển đẹp hơn",
+			"optionFeedback": [
+				"Emma nói nó nhỏ hơn Chicago.",
+				"Emma không nói về mùa hè lạnh.",
+				"Thành phố của Emma có bãi biển.",
+				"Đúng. Emma nói `It's much smaller, but the beaches are more beautiful`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói gì về thành phố quê mình?",
+					"en": "What does Emma say about her home city?"
+				},
+				"options": [
+					{
+						"vi": "Nó lớn hơn Chicago",
+						"en": "It is bigger than Chicago"
+					},
+					{
+						"vi": "Nó rất lạnh vào mùa hè",
+						"en": "It is very cold in summer"
+					},
+					{
+						"vi": "Nó không có biển",
+						"en": "It has no sea"
+					},
+					{
+						"vi": "Nó nhỏ hơn nhưng bãi biển đẹp hơn",
+						"en": "It is smaller but the beaches are more beautiful"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma nói nó nhỏ hơn Chicago.",
+						"en": "Emma says it is smaller than Chicago."
+					},
+					{
+						"vi": "Emma không nói về mùa hè lạnh.",
+						"en": "Emma does not say it is cold."
+					},
+					{
+						"vi": "Thành phố của Emma có bãi biển.",
+						"en": "Her city has beaches."
+					},
+					{
+						"vi": "Đúng. Emma nói `It's much smaller, but the beaches are more beautiful`.",
+						"en": "Correct. Emma says `It's much smaller, but the beaches are more beautiful`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It's much smaller, but the beaches are more beautiful.",
+			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -872,31 +958,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`have to` = phải.",
-						"“visit” = đến thăm.",
+						"`have to` = phải. Ben thấy mình nhất định phải đến thăm.",
 						"“because” = vì."
 					],
 					"en": [
-						"`have to` means must.",
-						"“visit” means go to see.",
+						"`have to` means must. Ben feels he must visit.",
 						"“because” gives a reason."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" to ",
-				" one day ",
+				" visit one day ",
 				" I really love the sea."
 			],
 			"answers": [
-				"have",
-				"visit",
+				"have to",
 				"because"
 			],
 			"blankFeedback": [
-				"`have to` = phải.",
-				"“visit” = đến thăm.",
+				"`have to` = phải. Ben thấy mình nhất định phải đến thăm.",
 				"“because” = vì."
 			],
 			"speaker": "Ben",
@@ -905,7 +986,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -922,30 +1003,30 @@
 					"vi": [
 						"“go” = đi.",
 						"“when” = lúc, khi.",
-						"“weather” = thời tiết."
+						"`not too hot` = không quá nóng. Emma khuyên đi lúc thời tiết dễ chịu."
 					],
 					"en": [
 						"“go” means travel there.",
 						"“when” tells the time.",
-						"“weather” is sun, rain or wind."
+						"`not too hot` means a nice temperature. Emma suggests going when it is pleasant."
 					]
 				}
 			},
 			"parts": [
 				"You should ",
 				" in April, ",
-				" the ",
-				" is not too hot."
+				" the weather is ",
+				"."
 			],
 			"answers": [
 				"go",
 				"when",
-				"weather"
+				"not too hot"
 			],
 			"blankFeedback": [
 				"“go” = đi.",
 				"“when” = lúc, khi.",
-				"“weather” = thời tiết."
+				"`not too hot` = không quá nóng. Emma khuyên đi lúc thời tiết dễ chịu."
 			],
 			"speaker": "Emma",
 			"transcript": "You should go in April, when the weather is not too hot.",
@@ -953,24 +1034,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ go in April.`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`should going`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Emma nói `You should go in April` để làm gì?",
+			"options": [
+				"Để hỏi Ben khi nào rảnh",
+				"Để khuyên Ben nên đi vào lúc nào",
+				"Để từ chối đi cùng Ben",
+				"Để nói tháng Tư rất lạnh"
+			],
+			"answer": "Để khuyên Ben nên đi vào lúc nào",
 			"optionFeedback": [
-				"Đúng. `should + động từ` dùng để khuyên.",
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Emma không hỏi Ben rảnh lúc nào.",
+				"Đúng. Emma cho lời khuyên về thời điểm đi.",
+				"Emma không từ chối.",
+				"Emma nói tháng Tư không quá nóng."
 			],
 			"localized": {
 				"title": {
@@ -982,43 +1067,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ go in April.`",
-					"en": "Choose the correct word: `You ___ go in April.`"
+					"vi": "Emma nói `You should go in April` để làm gì?",
+					"en": "Why does Emma say `You should go in April`?"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để hỏi Ben khi nào rảnh",
+						"en": "To ask when Ben is free"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để khuyên Ben nên đi vào lúc nào",
+						"en": "To advise Ben when to go"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để từ chối đi cùng Ben",
+						"en": "To refuse to go with Ben"
 					},
 					{
-						"vi": "`should going`",
-						"en": "`should going`"
+						"vi": "Để nói tháng Tư rất lạnh",
+						"en": "To say April is very cold"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `should + động từ` dùng để khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Emma không hỏi Ben rảnh lúc nào.",
+						"en": "Emma does not ask when Ben is free."
 					},
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Đúng. Emma cho lời khuyên về thời điểm đi.",
+						"en": "Correct. Emma gives advice about the best time."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Emma không từ chối.",
+						"en": "Emma does not refuse."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Emma nói tháng Tư không quá nóng.",
+						"en": "Emma says April is not too hot."
 					}
 				]
 			},
@@ -1028,7 +1113,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1076,157 +1161,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You should go in April, when the weather is not too hot.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I'm filling in this form.",
-				"That sounds perfect. What will I need to bring with me?",
-				"How do you spell it?",
-				"I grew up there."
-			],
-			"answer": "That sounds perfect. What will I need to bring with me?",
-			"optionFeedback": [
-				"Đây là câu mở đầu.",
-				"Đúng. Ben đồng ý và hỏi cần mang gì.",
-				"Câu này hỏi về tên.",
-				"Ben không lớn lên ở Đà Nẵng."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You should go in April, when the weather is not too hot.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You should go in April, when the weather is not too hot.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I'm filling in this form.",
-						"en": "I'm filling in this form."
-					},
-					{
-						"vi": "That sounds perfect. What will I need to bring with me?",
-						"en": "That sounds perfect. What will I need to bring with me?"
-					},
-					{
-						"vi": "How do you spell it?",
-						"en": "How do you spell it?"
-					},
-					{
-						"vi": "I grew up there.",
-						"en": "I grew up there."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là câu mở đầu.",
-						"en": "This is the opening line."
-					},
-					{
-						"vi": "Đúng. Ben đồng ý và hỏi cần mang gì.",
-						"en": "Correct. Ben agrees and asks what to bring."
-					},
-					{
-						"vi": "Câu này hỏi về tên.",
-						"en": "This is about the name."
-					},
-					{
-						"vi": "Ben không lớn lên ở Đà Nẵng.",
-						"en": "Ben did not grow up there."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "That sounds perfect. What will I need to bring with me?",
-			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-06.mp3"
-		},
-		{
 			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để bán quần áo",
-				"Để than trời nóng hôm nay",
-				"Để khuyên nên mang gì",
-				"Để mượn mũ của Ben"
-			],
-			"answer": "Để khuyên nên mang gì",
-			"optionFeedback": [
-				"Emma không bán gì.",
-				"Emma đang nói về Đà Nẵng.",
-				"Đúng. Emma khuyên mang đồ mỏng và mũ.",
-				"Emma không mượn mũ."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
-				},
-				"options": [
-					{
-						"vi": "Để bán quần áo",
-						"en": "To sell clothes"
-					},
-					{
-						"vi": "Để than trời nóng hôm nay",
-						"en": "To complain about today"
-					},
-					{
-						"vi": "Để khuyên nên mang gì",
-						"en": "To advise what to bring"
-					},
-					{
-						"vi": "Để mượn mũ của Ben",
-						"en": "To borrow Ben's hat"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không bán gì.",
-						"en": "Emma is not selling anything."
-					},
-					{
-						"vi": "Emma đang nói về Đà Nẵng.",
-						"en": "Emma is talking about Da Nang."
-					},
-					{
-						"vi": "Đúng. Emma khuyên mang đồ mỏng và mũ.",
-						"en": "Correct. Emma suggests light clothes and a hat."
-					},
-					{
-						"vi": "Emma không mượn mũ.",
-						"en": "Emma does not borrow a hat."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "Bring light clothes and a hat, because the sun is strong.",
-			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/emma-06.mp3"
-		},
-		{
-			"id": 18,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1274,24 +1209,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-07.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Thanks. Could you write the names of some good places?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"My family name is Tran.",
-				"It's much smaller.",
-				"That sounds perfect.",
-				"Of course. I'll write them on the back of this form."
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Of course. I'll write them on the back of this form.",
+			"question": "Ben hỏi `Could you write the names of some good places?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Of course. I'll make a list.",
+				"I grew up there.",
+				"It's much smaller.",
+				"My family name is Tran."
+			],
+			"answer": "Of course. I'll make a list.",
 			"optionFeedback": [
-				"Câu này trả lời về họ.",
+				"Đúng. Đây là cách đồng ý lịch sự.",
+				"Câu này nói về nơi lớn lên, không đáp lại lời nhờ.",
 				"Câu này so sánh thành phố.",
-				"Không trả lời lời nhờ.",
-				"Đúng. Emma nhận lời ghi giúp."
+				"Câu này nói về họ tên."
 			],
 			"localized": {
 				"title": {
@@ -1303,43 +1242,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Thanks. Could you write the names of some good places?` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Thanks. Could you write the names of some good places?` Which reply sounds most natural?"
+					"vi": "Ben hỏi `Could you write the names of some good places?` Câu đáp nào hợp nhất?",
+					"en": "Ben asks `Could you write the names of some good places?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "My family name is Tran.",
-						"en": "My family name is Tran."
+						"vi": "Of course. I'll make a list.",
+						"en": "Of course. I'll make a list."
+					},
+					{
+						"vi": "I grew up there.",
+						"en": "I grew up there."
 					},
 					{
 						"vi": "It's much smaller.",
 						"en": "It's much smaller."
 					},
 					{
-						"vi": "That sounds perfect.",
-						"en": "That sounds perfect."
-					},
-					{
-						"vi": "Of course. I'll write them on the back of this form.",
-						"en": "Of course. I'll write them on the back of this form."
+						"vi": "My family name is Tran.",
+						"en": "My family name is Tran."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này trả lời về họ.",
-						"en": "This answers about the family name."
+						"vi": "Đúng. Đây là cách đồng ý lịch sự.",
+						"en": "Correct. This is a polite way to agree."
+					},
+					{
+						"vi": "Câu này nói về nơi lớn lên, không đáp lại lời nhờ.",
+						"en": "This is about growing up, not a reply."
 					},
 					{
 						"vi": "Câu này so sánh thành phố.",
 						"en": "This compares cities."
 					},
 					{
-						"vi": "Không trả lời lời nhờ.",
-						"en": "This does not answer the request."
+						"vi": "Câu này nói về họ tên.",
+						"en": "This is about names."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Thanks. Could you write the names of some good places?",
+			"scene": "/dialogue/greetings-and-introductions/asking-names-and-countries/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/asking-names-and-countries/audio/ben-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma sẽ viết tên các địa điểm ở đâu?",
+			"options": [
+				"Trên bàn tay Ben",
+				"Trong điện thoại",
+				"Ở mặt sau tờ khai",
+				"Trên bảng đen"
+			],
+			"answer": "Ở mặt sau tờ khai",
+			"optionFeedback": [
+				"Emma không viết lên tay.",
+				"Emma không nói về điện thoại.",
+				"Đúng. Emma nói `on the back of this form`.",
+				"Không ai nhắc đến bảng đen."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma sẽ viết tên các địa điểm ở đâu?",
+					"en": "Where will Emma write the names of the places?"
+				},
+				"options": [
+					{
+						"vi": "Trên bàn tay Ben",
+						"en": "On Ben's hand"
 					},
 					{
-						"vi": "Đúng. Emma nhận lời ghi giúp.",
-						"en": "Correct. Emma agrees to write them."
+						"vi": "Trong điện thoại",
+						"en": "On her phone"
+					},
+					{
+						"vi": "Ở mặt sau tờ khai",
+						"en": "On the back of the form"
+					},
+					{
+						"vi": "Trên bảng đen",
+						"en": "On the board"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không viết lên tay.",
+						"en": "Emma does not write on his hand."
+					},
+					{
+						"vi": "Emma không nói về điện thoại.",
+						"en": "Emma does not mention a phone."
+					},
+					{
+						"vi": "Đúng. Emma nói `on the back of this form`.",
+						"en": "Correct. Emma says `on the back of this form`."
+					},
+					{
+						"vi": "Không ai nhắc đến bảng đen.",
+						"en": "Nobody mentions a board."
 					}
 				]
 			},

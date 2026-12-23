@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma chuẩn bị nấu ăn cho bạn bè vào cuối tuần. Họ xem nhà còn gì, ghi danh sách cần mua rồi chuẩn bị đi siêu thị.",
 		"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
 		"thumbnail": "/dialogue/grocery-store/thumbnails/making-a-shopping-list.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,30 +246,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“shopping” = đi mua sắm. `Before we go shopping` = trước khi đi mua sắm.",
+						"`go shopping` = đi mua sắm. Họ viết danh sách trước khi đi.",
 						"“should” = nên. Emma đưa ra lời khuyên nhẹ nhàng.",
 						"“list” = danh sách. Họ sẽ viết danh sách đồ cần mua."
 					],
 					"en": [
-						"“shopping” means buying things in stores: `Before we go shopping`.",
+						"`go shopping` means visit shops to buy things. They write a list before going.",
 						"“should” gives friendly advice.",
 						"“list” is a written set of things to buy."
 					]
 				}
 			},
 			"parts": [
-				"Before we go ",
+				"Before we ",
 				", we ",
 				" write a ",
 				"."
 			],
 			"answers": [
-				"shopping",
+				"go shopping",
 				"should",
 				"list"
 			],
 			"blankFeedback": [
-				"“shopping” = đi mua sắm. `Before we go shopping` = trước khi đi mua sắm.",
+				"`go shopping` = đi mua sắm. Họ viết danh sách trước khi đi.",
 				"“should” = nên. Emma đưa ra lời khuyên nhẹ nhàng.",
 				"“list” = danh sách. Họ sẽ viết danh sách đồ cần mua."
 			],
@@ -323,6 +323,85 @@
 		},
 		{
 			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Lần trước họ quên mua gì?",
+			"options": [
+				"Bơ và hành tây",
+				"Gạo và muối",
+				"Sữa và trứng",
+				"Gà và cà rốt"
+			],
+			"answer": "Bơ và hành tây",
+			"optionFeedback": [
+				"Đúng. Ben nói `we forgot the butter and the onions`.",
+				"Họ vẫn còn nhiều gạo.",
+				"Họ chưa nói quên sữa và trứng.",
+				"Gà và cà rốt là món cần mua lần này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lần trước họ quên mua gì?",
+					"en": "What did they forget last time?"
+				},
+				"options": [
+					{
+						"vi": "Bơ và hành tây",
+						"en": "Butter and onions"
+					},
+					{
+						"vi": "Gạo và muối",
+						"en": "Rice and salt"
+					},
+					{
+						"vi": "Sữa và trứng",
+						"en": "Milk and eggs"
+					},
+					{
+						"vi": "Gà và cà rốt",
+						"en": "Chicken and carrots"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `we forgot the butter and the onions`.",
+						"en": "Correct. Ben says `we forgot the butter and the onions`."
+					},
+					{
+						"vi": "Họ vẫn còn nhiều gạo.",
+						"en": "They still have plenty of rice."
+					},
+					{
+						"vi": "Họ chưa nói quên sữa và trứng.",
+						"en": "They do not say milk and eggs."
+					},
+					{
+						"vi": "Gà và cà rốt là món cần mua lần này.",
+						"en": "Chicken and carrots are for this trip."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Good idea. Last time we forgot the butter and the onions.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/ben-01.mp3"
+		},
+		{
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -339,12 +418,12 @@
 					"vi": [
 						"“looked” là quá khứ của look: Emma đã xem trong tủ bếp.",
 						"“still” = vẫn còn.",
-						"`plenty of` = nhiều. Nhà vẫn còn nhiều gạo."
+						"`plenty of` = rất nhiều. Họ còn rất nhiều gạo."
 					],
 					"en": [
 						"“looked” is the past of look: Emma checked the cupboard.",
 						"“still” means there is more now.",
-						"`plenty of` means a lot of something."
+						"`plenty of` means more than enough. They have lots of rice."
 					]
 				}
 			},
@@ -352,17 +431,17 @@
 				"I ",
 				" in the cupboard, and we ",
 				" have ",
-				" of rice."
+				" rice."
 			],
 			"answers": [
 				"looked",
 				"still",
-				"plenty"
+				"plenty of"
 			],
 			"blankFeedback": [
 				"“looked” là quá khứ của look: Emma đã xem trong tủ bếp.",
 				"“still” = vẫn còn.",
-				"`plenty of` = nhiều. Nhà vẫn còn nhiều gạo."
+				"`plenty of` = rất nhiều. Họ còn rất nhiều gạo."
 			],
 			"speaker": "Emma",
 			"transcript": "I looked in the cupboard, and we still have plenty of rice.",
@@ -370,24 +449,28 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/emma-02.mp3"
 		},
 		{
-			"id": 4,
+			"id": 5,
 			"dialogueLineId": 3,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma đã làm gì trong tủ bếp?",
-			"options": [
-				"Cô ấy nấu cơm",
-				"Cô ấy xem nhà còn gì",
-				"Cô ấy mua thêm gạo",
-				"Cô ấy dọn tủ bếp"
+			"playLineIds": [
+				2,
+				3
 			],
-			"answer": "Cô ấy xem nhà còn gì",
+			"question": "Ở nhà họ còn nhiều thứ gì?",
+			"options": [
+				"Hành tây",
+				"Bơ",
+				"Gạo",
+				"Sữa"
+			],
+			"answer": "Gạo",
 			"optionFeedback": [
-				"Emma chỉ nói nhà còn nhiều gạo, không nói nấu.",
-				"Đúng. `I looked in the cupboard` nghĩa là Emma đã xem trong tủ bếp.",
-				"Họ chưa đi mua, nhà vẫn còn nhiều gạo.",
-				"Emma không nói về chuyện dọn dẹp."
+				"Họ đã quên hành tây lần trước.",
+				"Họ đã quên bơ lần trước.",
+				"Đúng. Emma nói `we still have plenty of rice`.",
+				"Sữa chỉ còn một ít."
 			],
 			"localized": {
 				"title": {
@@ -399,43 +482,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma đã làm gì trong tủ bếp?",
-					"en": "What did Emma do in the cupboard?"
+					"vi": "Ở nhà họ còn nhiều thứ gì?",
+					"en": "What do they still have plenty of?"
 				},
 				"options": [
 					{
-						"vi": "Cô ấy nấu cơm",
-						"en": "She cooked rice"
+						"vi": "Hành tây",
+						"en": "Onions"
 					},
 					{
-						"vi": "Cô ấy xem nhà còn gì",
-						"en": "She checked what they have"
+						"vi": "Bơ",
+						"en": "Butter"
 					},
 					{
-						"vi": "Cô ấy mua thêm gạo",
-						"en": "She bought more rice"
+						"vi": "Gạo",
+						"en": "Rice"
 					},
 					{
-						"vi": "Cô ấy dọn tủ bếp",
-						"en": "She cleaned the cupboard"
+						"vi": "Sữa",
+						"en": "Milk"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma chỉ nói nhà còn nhiều gạo, không nói nấu.",
-						"en": "Emma only says there is plenty of rice."
+						"vi": "Họ đã quên hành tây lần trước.",
+						"en": "They forgot onions last time."
 					},
 					{
-						"vi": "Đúng. `I looked in the cupboard` nghĩa là Emma đã xem trong tủ bếp.",
-						"en": "Correct. Emma looked in the cupboard."
+						"vi": "Họ đã quên bơ lần trước.",
+						"en": "They forgot butter last time."
 					},
 					{
-						"vi": "Họ chưa đi mua, nhà vẫn còn nhiều gạo.",
-						"en": "They have not shopped yet and still have plenty of rice."
+						"vi": "Đúng. Emma nói `we still have plenty of rice`.",
+						"en": "Correct. Emma says `we still have plenty of rice`."
 					},
 					{
-						"vi": "Emma không nói về chuyện dọn dẹp.",
-						"en": "Emma does not talk about cleaning."
+						"vi": "Sữa chỉ còn một ít.",
+						"en": "Only a little milk is left."
 					}
 				]
 			},
@@ -445,7 +528,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/emma-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -493,24 +576,24 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
+			"question": "Emma nói `I want to try a new recipe` để làm gì?",
 			"options": [
-				"Để nói mình muốn thử một món mới",
-				"Để nói nhà hết thịt gà",
-				"Để hủy bữa tiệc",
-				"Để hỏi giá thịt gà"
+				"Để từ chối nấu súp",
+				"Để xác nhận làm súp và nói về công thức mới",
+				"Để hỏi giá thịt gà",
+				"Để nhờ Ben nấu"
 			],
-			"answer": "Để nói mình muốn thử một món mới",
+			"answer": "Để xác nhận làm súp và nói về công thức mới",
 			"optionFeedback": [
-				"Đúng. `I want to try a new recipe` nghĩa là Emma muốn thử công thức mới.",
-				"Emma không nói nhà hết thịt gà.",
-				"Emma vẫn muốn nấu cho bạn bè.",
-				"Emma không hỏi giá."
+				"Emma đồng ý làm súp.",
+				"Đúng. Emma trả lời có và nói thêm về món mới.",
+				"Emma không hỏi giá.",
+				"Emma không nhờ Ben nấu."
 			],
 			"localized": {
 				"title": {
@@ -522,43 +605,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma nói `I want to try a new recipe` để làm gì?",
+					"en": "Why does Emma say `I want to try a new recipe`?"
 				},
 				"options": [
 					{
-						"vi": "Để nói mình muốn thử một món mới",
-						"en": "To say she wants to try a new dish"
+						"vi": "Để từ chối nấu súp",
+						"en": "To refuse to make soup"
 					},
 					{
-						"vi": "Để nói nhà hết thịt gà",
-						"en": "To say they have no chicken"
-					},
-					{
-						"vi": "Để hủy bữa tiệc",
-						"en": "To cancel the party"
+						"vi": "Để xác nhận làm súp và nói về công thức mới",
+						"en": "To say yes to soup and share a new recipe"
 					},
 					{
 						"vi": "Để hỏi giá thịt gà",
 						"en": "To ask the price of chicken"
+					},
+					{
+						"vi": "Để nhờ Ben nấu",
+						"en": "To ask Ben to cook"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `I want to try a new recipe` nghĩa là Emma muốn thử công thức mới.",
-						"en": "Correct. Emma wants to try a new recipe."
+						"vi": "Emma đồng ý làm súp.",
+						"en": "Emma agrees to make soup."
 					},
 					{
-						"vi": "Emma không nói nhà hết thịt gà.",
-						"en": "Emma does not say they have no chicken."
-					},
-					{
-						"vi": "Emma vẫn muốn nấu cho bạn bè.",
-						"en": "Emma still wants to cook for friends."
+						"vi": "Đúng. Emma trả lời có và nói thêm về món mới.",
+						"en": "Correct. Emma says yes and adds details about the new dish."
 					},
 					{
 						"vi": "Emma không hỏi giá.",
-						"en": "Emma does not ask about price."
+						"en": "Emma does not ask the price."
+					},
+					{
+						"vi": "Emma không nhờ Ben nấu.",
+						"en": "Emma does not ask Ben to cook."
 					}
 				]
 			},
@@ -568,7 +651,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/emma-03.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -611,7 +694,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/ben-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -659,7 +742,7 @@
 			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/emma-04.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,81 +779,6 @@
 				"`How many` dùng để hỏi số lượng của thứ đếm được.",
 				"“need” = cần. `do we need` hỏi mình có cần bao nhiêu."
 			],
-			"speaker": "Ben",
-			"transcript": "Okay. How many carrots do we need for six people?",
-			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/ben-04.mp3"
-		},
-		{
-			"id": 10,
-			"dialogueLineId": 8,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben hỏi câu này để làm gì?",
-			"options": [
-				"Để hỏi giá cà rốt",
-				"Để nói không cần cà rốt",
-				"Để biết cần mua bao nhiêu cà rốt",
-				"Để mời bạn đến nhà"
-			],
-			"answer": "Để biết cần mua bao nhiêu cà rốt",
-			"optionFeedback": [
-				"Ben không hỏi giá. Anh hỏi số lượng.",
-				"Ben vẫn muốn mua cà rốt.",
-				"Đúng. `How many` hỏi về số lượng.",
-				"Câu này không nói về việc mời bạn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben hỏi câu này để làm gì?",
-					"en": "Why does Ben ask this?"
-				},
-				"options": [
-					{
-						"vi": "Để hỏi giá cà rốt",
-						"en": "To ask the price of carrots"
-					},
-					{
-						"vi": "Để nói không cần cà rốt",
-						"en": "To say they do not need carrots"
-					},
-					{
-						"vi": "Để biết cần mua bao nhiêu cà rốt",
-						"en": "To know how many carrots to buy"
-					},
-					{
-						"vi": "Để mời bạn đến nhà",
-						"en": "To invite friends over"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không hỏi giá. Anh hỏi số lượng.",
-						"en": "Ben does not ask about price. He asks about number."
-					},
-					{
-						"vi": "Ben vẫn muốn mua cà rốt.",
-						"en": "Ben still wants to buy carrots."
-					},
-					{
-						"vi": "Đúng. `How many` hỏi về số lượng.",
-						"en": "Correct. `How many` asks about a number."
-					},
-					{
-						"vi": "Câu này không nói về việc mời bạn.",
-						"en": "This line is not about inviting friends."
-					}
-				]
-			},
 			"speaker": "Ben",
 			"transcript": "Okay. How many carrots do we need for six people?",
 			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
@@ -830,19 +838,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `One bag is enough, but two bags are ___.`",
-			"options": [
-				"`more cheap`",
-				"`cheapest`",
-				"`most cheap`",
-				"`cheaper`"
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "`cheaper`",
+			"question": "Chọn từ đúng: `This phone is ___ than that phone.`",
+			"options": [
+				"`newest`",
+				"`new`",
+				"`more new`",
+				"`newer`"
+			],
+			"answer": "`newer`",
 			"optionFeedback": [
-				"Từ ngắn như cheap không dùng `more`. Hãy thêm `-er`.",
-				"`cheapest` là “rẻ nhất”. Ở đây chỉ so hai túi.",
-				"Cách nói này không đúng. Dùng `cheaper`.",
-				"Đúng. Từ ngắn như cheap thêm `-er` để nói “rẻ hơn”."
+				"`newest` là so sánh nhất, không đi với `than`.",
+				"`new` là dạng gốc, chưa so sánh.",
+				"Từ ngắn như new không dùng `more`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `newer than`."
 			],
 			"localized": {
 				"title": {
@@ -854,43 +866,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `One bag is enough, but two bags are ___.`",
-					"en": "Choose the correct word: `One bag is enough, but two bags are ___.`"
+					"vi": "Chọn từ đúng: `This phone is ___ than that phone.`",
+					"en": "Choose the correct word: `This phone is ___ than that phone.`"
 				},
 				"options": [
 					{
-						"vi": "`more cheap`",
-						"en": "`more cheap`"
+						"vi": "`newest`",
+						"en": "`newest`"
 					},
 					{
-						"vi": "`cheapest`",
-						"en": "`cheapest`"
+						"vi": "`new`",
+						"en": "`new`"
 					},
 					{
-						"vi": "`most cheap`",
-						"en": "`most cheap`"
+						"vi": "`more new`",
+						"en": "`more new`"
 					},
 					{
-						"vi": "`cheaper`",
-						"en": "`cheaper`"
+						"vi": "`newer`",
+						"en": "`newer`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như cheap không dùng `more`. Hãy thêm `-er`.",
-						"en": "A short word like cheap does not use `more`. Add `-er`."
+						"vi": "`newest` là so sánh nhất, không đi với `than`.",
+						"en": "`newest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "`cheapest` là “rẻ nhất”. Ở đây chỉ so hai túi.",
-						"en": "`cheapest` means the lowest price of all. Here we compare two bags."
+						"vi": "`new` là dạng gốc, chưa so sánh.",
+						"en": "`new` is the base form, not a comparison."
 					},
 					{
-						"vi": "Cách nói này không đúng. Dùng `cheaper`.",
-						"en": "This is not correct. Use `cheaper`."
+						"vi": "Từ ngắn như new không dùng `more`.",
+						"en": "Short words like new do not use `more`."
 					},
 					{
-						"vi": "Đúng. Từ ngắn như cheap thêm `-er` để nói “rẻ hơn”.",
-						"en": "Correct. A short word like cheap adds `-er` to mean “cheaper”."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `newer than`.",
+						"en": "Correct. Short words add -er to compare: `newer than`."
 					}
 				]
 			},
@@ -903,21 +915,21 @@
 			"id": 13,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `I think one bag is enough, but two bags are cheaper.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben nói có thể dùng cà rốt cho bữa nào nữa?",
 			"options": [
-				"I checked it earlier.",
-				"The list is ready.",
-				"Then let's buy two bags. We can use them for lunch too.",
-				"Write the herbs first."
+				"Bữa sáng",
+				"Món tráng miệng",
+				"Bữa trưa",
+				"Bữa tối"
 			],
-			"answer": "Then let's buy two bags. We can use them for lunch too.",
+			"answer": "Bữa trưa",
 			"optionFeedback": [
-				"Câu này nói về sữa, không đáp lại ý của Emma.",
-				"Họ chưa viết xong danh sách ở lúc này.",
-				"Đúng. Ben đồng ý mua hai túi vì rẻ hơn.",
-				"Đây là lời Emma nói trước đó."
+				"Ben không nói bữa sáng.",
+				"Ben không nói món tráng miệng.",
+				"Đúng. Ben nói `We can use them for lunch too`.",
+				"Súp là cho bữa tối với bạn bè, đó không phải điều Ben nói ở đây."
 			],
 			"localized": {
 				"title": {
@@ -929,43 +941,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `I think one bag is enough, but two bags are cheaper.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `I think one bag is enough, but two bags are cheaper.` Which reply sounds most natural?"
+					"vi": "Ben nói có thể dùng cà rốt cho bữa nào nữa?",
+					"en": "What else can Ben use the carrots for?"
 				},
 				"options": [
 					{
-						"vi": "I checked it earlier.",
-						"en": "I checked it earlier."
+						"vi": "Bữa sáng",
+						"en": "Breakfast"
 					},
 					{
-						"vi": "The list is ready.",
-						"en": "The list is ready."
+						"vi": "Món tráng miệng",
+						"en": "Dessert"
 					},
 					{
-						"vi": "Then let's buy two bags. We can use them for lunch too.",
-						"en": "Then let's buy two bags. We can use them for lunch too."
+						"vi": "Bữa trưa",
+						"en": "Lunch"
 					},
 					{
-						"vi": "Write the herbs first.",
-						"en": "Write the herbs first."
+						"vi": "Bữa tối",
+						"en": "Dinner"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói về sữa, không đáp lại ý của Emma.",
-						"en": "This is about milk. It does not answer Emma."
+						"vi": "Ben không nói bữa sáng.",
+						"en": "Ben does not say breakfast."
 					},
 					{
-						"vi": "Họ chưa viết xong danh sách ở lúc này.",
-						"en": "They have not finished the list yet."
+						"vi": "Ben không nói món tráng miệng.",
+						"en": "Ben does not say dessert."
 					},
 					{
-						"vi": "Đúng. Ben đồng ý mua hai túi vì rẻ hơn.",
-						"en": "Correct. Ben agrees to buy two bags because they are cheaper."
+						"vi": "Đúng. Ben nói `We can use them for lunch too`.",
+						"en": "Correct. Ben says `We can use them for lunch too`."
 					},
 					{
-						"vi": "Đây là lời Emma nói trước đó.",
-						"en": "This is what Emma said earlier."
+						"vi": "Súp là cho bữa tối với bạn bè, đó không phải điều Ben nói ở đây.",
+						"en": "The soup is for friends, not what Ben says here."
 					}
 				]
 			},
@@ -976,6 +988,81 @@
 		},
 		{
 			"id": 14,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `Please check the fridge` để làm gì?",
+			"options": [
+				"Để nhờ Ben xem còn đủ sữa không",
+				"Để bảo Ben dọn tủ lạnh",
+				"Để hỏi giá tủ lạnh",
+				"Để nói đồ ăn đã hỏng"
+			],
+			"answer": "Để nhờ Ben xem còn đủ sữa không",
+			"optionFeedback": [
+				"Đúng. Emma cần biết còn bao nhiêu sữa.",
+				"Emma không bảo dọn.",
+				"Emma không hỏi giá.",
+				"Emma không nói đồ ăn hỏng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `Please check the fridge` để làm gì?",
+					"en": "Why does Emma say `Please check the fridge`?"
+				},
+				"options": [
+					{
+						"vi": "Để nhờ Ben xem còn đủ sữa không",
+						"en": "To ask Ben to see if there is enough milk"
+					},
+					{
+						"vi": "Để bảo Ben dọn tủ lạnh",
+						"en": "To tell Ben to clean the fridge"
+					},
+					{
+						"vi": "Để hỏi giá tủ lạnh",
+						"en": "To ask the price of a fridge"
+					},
+					{
+						"vi": "Để nói đồ ăn đã hỏng",
+						"en": "To say the food is bad"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Emma cần biết còn bao nhiêu sữa.",
+						"en": "Correct. Emma needs to know how much milk is left."
+					},
+					{
+						"vi": "Emma không bảo dọn.",
+						"en": "Emma does not say to clean."
+					},
+					{
+						"vi": "Emma không hỏi giá.",
+						"en": "Emma does not ask a price."
+					},
+					{
+						"vi": "Emma không nói đồ ăn hỏng.",
+						"en": "Emma does not say food is bad."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Do we have enough milk for the soup? Please check the fridge.",
+			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
+			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/emma-06.mp3"
+		},
+		{
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -991,107 +1078,27 @@
 				"blankFeedback": {
 					"vi": [
 						"“checked” là quá khứ của check: Ben đã xem tủ lạnh.",
-						"“earlier” = lúc nãy, trước đó.",
-						"`a little` = một ít. Dùng cho thứ không đếm được như sữa."
+						"`a little` = một ít. Sữa chỉ còn một ít."
 					],
 					"en": [
 						"“checked” is the past of check.",
-						"“earlier” means before now.",
-						"`a little` means a small amount of something you cannot count."
+						"`a little` means a small amount. Only a small amount of milk is left."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" it ",
-				", and there is only a ",
+				" it earlier, and there is only ",
 				" left."
 			],
 			"answers": [
 				"checked",
-				"earlier",
-				"little"
+				"a little"
 			],
 			"blankFeedback": [
 				"“checked” là quá khứ của check: Ben đã xem tủ lạnh.",
-				"“earlier” = lúc nãy, trước đó.",
-				"`a little` = một ít. Dùng cho thứ không đếm được như sữa."
+				"`a little` = một ít. Sữa chỉ còn một ít."
 			],
-			"speaker": "Ben",
-			"transcript": "I checked it earlier, and there is only a little left.",
-			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
-			"audioUrl": "/dialogue/grocery-store-a2-v4/making-a-shopping-list/audio/ben-06.mp3"
-		},
-		{
-			"id": 15,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Trong tủ lạnh còn bao nhiêu sữa?",
-			"options": [
-				"Chỉ còn một ít",
-				"Còn rất nhiều",
-				"Hết hoàn toàn",
-				"Còn hai chai"
-			],
-			"answer": "Chỉ còn một ít",
-			"optionFeedback": [
-				"Đúng. Ben nói `there is only a little left`.",
-				"Ben nói chỉ còn một ít.",
-				"Vẫn còn một ít sữa.",
-				"Hai chai là số Emma muốn mua thêm."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Trong tủ lạnh còn bao nhiêu sữa?",
-					"en": "How much milk is left in the fridge?"
-				},
-				"options": [
-					{
-						"vi": "Chỉ còn một ít",
-						"en": "Only a little"
-					},
-					{
-						"vi": "Còn rất nhiều",
-						"en": "A lot"
-					},
-					{
-						"vi": "Hết hoàn toàn",
-						"en": "None at all"
-					},
-					{
-						"vi": "Còn hai chai",
-						"en": "Two bottles"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. Ben nói `there is only a little left`.",
-						"en": "Correct. Ben says `there is only a little left`."
-					},
-					{
-						"vi": "Ben nói chỉ còn một ít.",
-						"en": "Ben says there is only a little."
-					},
-					{
-						"vi": "Vẫn còn một ít sữa.",
-						"en": "There is still a little milk."
-					},
-					{
-						"vi": "Hai chai là số Emma muốn mua thêm.",
-						"en": "Two bottles is what Emma wants to buy."
-					}
-				]
-			},
 			"speaker": "Ben",
 			"transcript": "I checked it earlier, and there is only a little left.",
 			"scene": "/dialogue/grocery-store/making-a-shopping-list/bg.webp",
@@ -1149,21 +1156,25 @@
 			"id": 17,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Then we ___ buy two bottles.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should buying`"
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "`should`",
+			"question": "Emma nói `Then we should buy two bottles. I'll add them to the list.` Câu đáp nào hợp nhất?",
+			"options": [
+				"The rice is in the cupboard.",
+				"Okay. That will be enough.",
+				"I forgot the butter last time.",
+				"Two bags are cheaper."
+			],
+			"answer": "Okay. That will be enough.",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc, không thêm -ing."
+				"Câu này nói về gạo.",
+				"Đúng. Ben đồng ý với kế hoạch của Emma.",
+				"Câu này nói về lần trước.",
+				"Câu này nói về cà rốt."
 			],
 			"localized": {
 				"title": {
@@ -1175,43 +1186,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Then we ___ buy two bottles.`",
-					"en": "Choose the correct word: `Then we ___ buy two bottles.`"
+					"vi": "Emma nói `Then we should buy two bottles. I'll add them to the list.` Câu đáp nào hợp nhất?",
+					"en": "Emma says `Then we should buy two bottles. I'll add them to the list.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "The rice is in the cupboard.",
+						"en": "The rice is in the cupboard."
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Okay. That will be enough.",
+						"en": "Okay. That will be enough."
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "I forgot the butter last time.",
+						"en": "I forgot the butter last time."
 					},
 					{
-						"vi": "`should buying`",
-						"en": "`should buying`"
+						"vi": "Two bags are cheaper.",
+						"en": "Two bags are cheaper."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Câu này nói về gạo.",
+						"en": "This is about rice."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để đề nghị nhẹ nhàng.",
-						"en": "Correct. `should + verb` makes a friendly suggestion."
+						"vi": "Đúng. Ben đồng ý với kế hoạch của Emma.",
+						"en": "Correct. Ben agrees with Emma's plan."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Câu này nói về lần trước.",
+						"en": "This is about last time."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc, không thêm -ing.",
-						"en": "After `should`, use the base verb without -ing."
+						"vi": "Câu này nói về cà rốt.",
+						"en": "This is about carrots."
 					}
 				]
 			},
@@ -1238,30 +1249,30 @@
 					"vi": [
 						"“ready” = sẵn sàng, xong rồi.",
 						"“before” = trước khi. Họ muốn đi trước khi đông người.",
-						"“busy” = đông, bận rộn. `gets busy` = trở nên đông."
+						"`gets busy` = trở nên đông khách. Họ muốn đi trước giờ đông."
 					],
 					"en": [
 						"“ready” means finished and prepared.",
 						"“before” means earlier than.",
-						"“busy” means full of people. `gets busy` means more people come."
+						"`gets busy` means many people come. They want to go before that."
 					]
 				}
 			},
 			"parts": [
 				"Perfect. The list is ",
 				", so let's go ",
-				" it gets ",
+				" it ",
 				"."
 			],
 			"answers": [
 				"ready",
 				"before",
-				"busy"
+				"gets busy"
 			],
 			"blankFeedback": [
 				"“ready” = sẵn sàng, xong rồi.",
 				"“before” = trước khi. Họ muốn đi trước khi đông người.",
-				"“busy” = đông, bận rộn. `gets busy` = trở nên đông."
+				"`gets busy` = trở nên đông khách. Họ muốn đi trước giờ đông."
 			],
 			"speaker": "Ben",
 			"transcript": "Perfect. The list is ready, so let's go before it gets busy.",
@@ -1272,21 +1283,25 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Then we should buy two bottles. I'll add them to the list.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I looked in the cupboard.",
-				"How many carrots do we need?",
-				"We forgot the butter.",
-				"Perfect. The list is ready, so let's go before it gets busy."
+			"playLineIds": [
+				13,
+				14
 			],
-			"answer": "Perfect. The list is ready, so let's go before it gets busy.",
+			"question": "Vì sao họ muốn đi ngay?",
+			"options": [
+				"Vì quán sắp đóng cửa",
+				"Vì trời sắp mưa",
+				"Vì họ đói",
+				"Vì muốn đến trước khi quán đông"
+			],
+			"answer": "Vì muốn đến trước khi quán đông",
 			"optionFeedback": [
-				"Câu này nói về tủ bếp, không đáp lại ý của Emma.",
-				"Đây là câu hỏi cũ, không hợp để đáp lúc này.",
-				"Đây là chuyện lần trước, không phải câu đáp.",
-				"Đúng. Ben thấy ổn và rủ đi mua luôn."
+				"Ben không nói quán đóng cửa.",
+				"Không ai nói về mưa.",
+				"Họ không nói về đói.",
+				"Đúng. Ben nói `let's go before it gets busy`."
 			],
 			"localized": {
 				"title": {
@@ -1298,43 +1313,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `Then we should buy two bottles. I'll add them to the list.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `Then we should buy two bottles. I'll add them to the list.` Which reply sounds most natural?"
+					"vi": "Vì sao họ muốn đi ngay?",
+					"en": "Why do they want to go now?"
 				},
 				"options": [
 					{
-						"vi": "I looked in the cupboard.",
-						"en": "I looked in the cupboard."
+						"vi": "Vì quán sắp đóng cửa",
+						"en": "The shop is closing soon"
 					},
 					{
-						"vi": "How many carrots do we need?",
-						"en": "How many carrots do we need?"
+						"vi": "Vì trời sắp mưa",
+						"en": "It is going to rain"
 					},
 					{
-						"vi": "We forgot the butter.",
-						"en": "We forgot the butter."
+						"vi": "Vì họ đói",
+						"en": "They are hungry"
 					},
 					{
-						"vi": "Perfect. The list is ready, so let's go before it gets busy.",
-						"en": "Perfect. The list is ready, so let's go before it gets busy."
+						"vi": "Vì muốn đến trước khi quán đông",
+						"en": "They want to go before it gets busy"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói về tủ bếp, không đáp lại ý của Emma.",
-						"en": "This is about the cupboard. It does not answer Emma."
+						"vi": "Ben không nói quán đóng cửa.",
+						"en": "Ben does not say it is closing."
 					},
 					{
-						"vi": "Đây là câu hỏi cũ, không hợp để đáp lúc này.",
-						"en": "This is an earlier question and does not fit now."
+						"vi": "Không ai nói về mưa.",
+						"en": "Nobody mentions rain."
 					},
 					{
-						"vi": "Đây là chuyện lần trước, không phải câu đáp.",
-						"en": "This is about last time, not a reply."
+						"vi": "Họ không nói về đói.",
+						"en": "They do not mention hunger."
 					},
 					{
-						"vi": "Đúng. Ben thấy ổn và rủ đi mua luôn.",
-						"en": "Correct. Ben agrees and suggests going."
+						"vi": "Đúng. Ben nói `let's go before it gets busy`.",
+						"en": "Correct. Ben says `let's go before it gets busy`."
 					}
 				]
 			},

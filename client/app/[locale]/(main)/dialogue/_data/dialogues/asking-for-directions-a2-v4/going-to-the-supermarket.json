@@ -7,7 +7,7 @@
 		"situation": "Ben gặp lại Emma khi cần mua đồ ăn tối. Emma chỉ đường đến siêu thị còn mở cửa.",
 		"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
 		"thumbnail": "/dialogue/asking-for-directions/thumbnails/going-to-the-supermarket.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -247,30 +247,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“helped” là quá khứ của help.",
-						"“stop” = trạm dừng.",
+						"`bus stop` = trạm xe buýt. Hai từ đi cùng nhau như một cụm.",
 						"“yesterday” = hôm qua."
 					],
 					"en": [
 						"“helped” is the past of help.",
-						"“stop” is where buses wait.",
+						"`bus stop` is where a bus picks people up. The two words work as one phrase.",
 						"“yesterday” is the day before today."
 					]
 				}
 			},
 			"parts": [
 				"Hi again! You ",
-				" me at the bus ",
+				" me at the ",
 				" ",
 				"."
 			],
 			"answers": [
 				"helped",
-				"stop",
+				"bus stop",
 				"yesterday"
 			],
 			"blankFeedback": [
 				"“helped” là quá khứ của help.",
-				"“stop” = trạm dừng.",
+				"`bus stop` = trạm xe buýt. Hai từ đi cùng nhau như một cụm.",
 				"“yesterday” = hôm qua."
 			],
 			"speaker": "Ben",
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma đã giúp Ben ở đâu?",
-			"options": [
-				"Ở ngân hàng",
-				"Ở trạm xe buýt",
-				"Ở siêu thị",
-				"Ở lớp học"
-			],
-			"answer": "Ở trạm xe buýt",
-			"optionFeedback": [
-				"Ngân hàng là mốc hôm nay.",
-				"Đúng. `at the bus stop yesterday`.",
-				"Ben chưa đến siêu thị.",
-				"Ben nói trạm xe."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma đã giúp Ben ở đâu?",
-					"en": "Where did Emma help Ben?"
-				},
-				"options": [
-					{
-						"vi": "Ở ngân hàng",
-						"en": "At the bank"
-					},
-					{
-						"vi": "Ở trạm xe buýt",
-						"en": "At the bus stop"
-					},
-					{
-						"vi": "Ở siêu thị",
-						"en": "At the supermarket"
-					},
-					{
-						"vi": "Ở lớp học",
-						"en": "In class"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ngân hàng là mốc hôm nay.",
-						"en": "The bank is today's landmark."
-					},
-					{
-						"vi": "Đúng. `at the bus stop yesterday`.",
-						"en": "Correct. At the bus stop."
-					},
-					{
-						"vi": "Ben chưa đến siêu thị.",
-						"en": "He has not been there."
-					},
-					{
-						"vi": "Ben nói trạm xe.",
-						"en": "He says bus stop."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Hi again! You helped me at the bus stop yesterday.",
-			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
-			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi câu này để làm gì?",
-			"options": [
-				"Để hỏi giờ hiện tại",
-				"Để mời Ben đi học",
-				"Để hỏi Ben có đến lớp kịp không",
-				"Để hỏi địa chỉ lớp"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để hỏi Ben có đến lớp kịp không",
+			"question": "Hôm qua Emma đã giúp Ben ở đâu?",
+			"options": [
+				"Ở siêu thị",
+				"Ở trạm xe buýt",
+				"Ở thư viện",
+				"Ở nhà ga"
+			],
+			"answer": "Ở trạm xe buýt",
 			"optionFeedback": [
-				"Emma không hỏi giờ.",
-				"Chuyện lớp học đã qua.",
-				"Đúng. `in time` là kịp giờ.",
-				"Emma không hỏi địa chỉ."
+				"Siêu thị là nơi Ben muốn đến hôm nay.",
+				"Đúng. Ben nói `You helped me at the bus stop yesterday`.",
+				"Ben không nhắc đến thư viện.",
+				"Ben không nói về nhà ga lúc này."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi câu này để làm gì?",
-					"en": "Why does Emma ask this?"
+					"vi": "Hôm qua Emma đã giúp Ben ở đâu?",
+					"en": "Where did Emma help Ben yesterday?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi giờ hiện tại",
-						"en": "To ask the time now"
+						"vi": "Ở siêu thị",
+						"en": "At the supermarket"
 					},
 					{
-						"vi": "Để mời Ben đi học",
-						"en": "To invite him to class"
+						"vi": "Ở trạm xe buýt",
+						"en": "At the bus stop"
 					},
 					{
-						"vi": "Để hỏi Ben có đến lớp kịp không",
-						"en": "To ask if he got to class on time"
+						"vi": "Ở thư viện",
+						"en": "At the library"
 					},
 					{
-						"vi": "Để hỏi địa chỉ lớp",
-						"en": "To ask the class address"
+						"vi": "Ở nhà ga",
+						"en": "At the station"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không hỏi giờ.",
-						"en": "She does not ask the time."
+						"vi": "Siêu thị là nơi Ben muốn đến hôm nay.",
+						"en": "The supermarket is where Ben wants to go today."
 					},
 					{
-						"vi": "Chuyện lớp học đã qua.",
-						"en": "The class was yesterday."
+						"vi": "Đúng. Ben nói `You helped me at the bus stop yesterday`.",
+						"en": "Correct. Ben says `You helped me at the bus stop yesterday`."
 					},
 					{
-						"vi": "Đúng. `in time` là kịp giờ.",
-						"en": "Correct. She asks if he was on time."
+						"vi": "Ben không nhắc đến thư viện.",
+						"en": "Ben does not mention a library."
 					},
 					{
-						"vi": "Emma không hỏi địa chỉ.",
-						"en": "She does not ask that."
+						"vi": "Ben không nói về nhà ga lúc này.",
+						"en": "Ben does not talk about a station here."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -542,30 +471,30 @@
 					"vi": [
 						"“open” = mở cửa.",
 						"“until” = đến tận.",
-						"“night” = buổi tối."
+						"`every night` = mỗi tối. Cụm này nói siêu thị mở cửa hằng ngày."
 					],
 					"en": [
 						"“open” means you can go in.",
 						"“until” shows the end time.",
-						"“night” is when it is dark."
+						"`every night` means each evening. It says the shop opens daily."
 					]
 				}
 			},
 			"parts": [
 				"There's a big supermarket that is ",
 				" ",
-				" ten every ",
+				" ten ",
 				"."
 			],
 			"answers": [
 				"open",
 				"until",
-				"night"
+				"every night"
 			],
 			"blankFeedback": [
 				"“open” = mở cửa.",
 				"“until” = đến tận.",
-				"“night” = buổi tối."
+				"`every night` = mỗi tối. Cụm này nói siêu thị mở cửa hằng ngày."
 			],
 			"speaker": "Emma",
 			"transcript": "There's a big supermarket that is open until ten every night.",
@@ -573,24 +502,28 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Siêu thị mở đến mấy giờ?",
-			"options": [
-				"Mười giờ tối",
-				"Chín giờ tối",
-				"Nửa đêm",
-				"Sáu giờ chiều"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Mười giờ tối",
+			"question": "Siêu thị mở cửa đến mấy giờ?",
+			"options": [
+				"Đến sáu giờ chiều",
+				"Đến nửa đêm",
+				"Đến chín giờ tối",
+				"Đến mười giờ tối"
+			],
+			"answer": "Đến mười giờ tối",
 			"optionFeedback": [
-				"Đúng. `until ten every night`.",
-				"Emma nói `ten`.",
-				"Emma nói `ten`.",
-				"Emma nói `ten`."
+				"Con số này sai, là mười giờ.",
+				"Emma nói mười giờ, không phải nửa đêm.",
+				"Con số này sai, là mười giờ.",
+				"Đúng. Emma nói `open until ten every night`."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Siêu thị mở đến mấy giờ?",
-					"en": "Until when is the supermarket open?"
+					"vi": "Siêu thị mở cửa đến mấy giờ?",
+					"en": "Until what time is the supermarket open?"
 				},
 				"options": [
 					{
-						"vi": "Mười giờ tối",
-						"en": "Ten at night"
+						"vi": "Đến sáu giờ chiều",
+						"en": "Until six in the evening"
 					},
 					{
-						"vi": "Chín giờ tối",
-						"en": "Nine at night"
+						"vi": "Đến nửa đêm",
+						"en": "Until midnight"
 					},
 					{
-						"vi": "Nửa đêm",
-						"en": "Midnight"
+						"vi": "Đến chín giờ tối",
+						"en": "Until nine at night"
 					},
 					{
-						"vi": "Sáu giờ chiều",
-						"en": "Six in the evening"
+						"vi": "Đến mười giờ tối",
+						"en": "Until ten at night"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `until ten every night`.",
-						"en": "Correct. Until ten."
+						"vi": "Con số này sai, là mười giờ.",
+						"en": "This time is wrong, it is ten."
 					},
 					{
-						"vi": "Emma nói `ten`.",
-						"en": "She says `ten`."
+						"vi": "Emma nói mười giờ, không phải nửa đêm.",
+						"en": "Emma says ten, not midnight."
 					},
 					{
-						"vi": "Emma nói `ten`.",
-						"en": "She says `ten`."
+						"vi": "Con số này sai, là mười giờ.",
+						"en": "This time is wrong, it is ten."
 					},
 					{
-						"vi": "Emma nói `ten`.",
-						"en": "She says `ten`."
+						"vi": "Đúng. Emma nói `open until ten every night`.",
+						"en": "Correct. Emma says `open until ten every night`."
 					}
 				]
 			},
@@ -646,6 +579,81 @@
 			"transcript": "There's a big supermarket that is open until ten every night.",
 			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `the small shop was closed` để làm gì?",
+			"options": [
+				"Để giải thích vì sao anh cần đến siêu thị lớn",
+				"Để phàn nàn về công việc",
+				"Để hỏi giờ mở cửa",
+				"Để mời Emma đi cùng"
+			],
+			"answer": "Để giải thích vì sao anh cần đến siêu thị lớn",
+			"optionFeedback": [
+				"Đúng. Cửa hàng nhỏ đã đóng nên Ben cần nơi khác.",
+				"Ben không phàn nàn.",
+				"Ben không hỏi giờ mở cửa.",
+				"Ben không mời Emma."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `the small shop was closed` để làm gì?",
+					"en": "Why does Ben say `the small shop was closed`?"
+				},
+				"options": [
+					{
+						"vi": "Để giải thích vì sao anh cần đến siêu thị lớn",
+						"en": "To explain why he needs the big supermarket"
+					},
+					{
+						"vi": "Để phàn nàn về công việc",
+						"en": "To complain about work"
+					},
+					{
+						"vi": "Để hỏi giờ mở cửa",
+						"en": "To ask opening times"
+					},
+					{
+						"vi": "Để mời Emma đi cùng",
+						"en": "To invite Emma along"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Cửa hàng nhỏ đã đóng nên Ben cần nơi khác.",
+						"en": "Correct. The small shop is closed, so Ben needs another place."
+					},
+					{
+						"vi": "Ben không phàn nàn.",
+						"en": "Ben does not complain."
+					},
+					{
+						"vi": "Ben không hỏi giờ mở cửa.",
+						"en": "Ben does not ask about opening times."
+					},
+					{
+						"vi": "Ben không mời Emma.",
+						"en": "Ben does not invite Emma."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "Great, because I finished work late and the small shop was closed.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -664,30 +672,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“along” = dọc theo.",
-						"“past” = đi qua.",
+						"`go past` = đi ngang qua. `go past the bank` là đi qua ngân hàng.",
 						"“left” = bên trái."
 					],
 					"en": [
 						"“along” means following the road.",
-						"“past” means go beyond.",
+						"`go past` means walk by. `go past the bank` means walk by the bank.",
 						"“left” is a side."
 					]
 				}
 			},
 			"parts": [
 				"Walk ",
-				" this street and go ",
+				" this street and ",
 				" the bank on your ",
 				"."
 			],
 			"answers": [
 				"along",
-				"past",
+				"go past",
 				"left"
 			],
 			"blankFeedback": [
 				"“along” = dọc theo.",
-				"“past” = đi qua.",
+				"`go past` = đi ngang qua. `go past the bank` là đi qua ngân hàng.",
 				"“left” = bên trái."
 			],
 			"speaker": "Emma",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Is it ___ than the station?`",
-			"options": [
-				"`more far`",
-				"`farthest`",
-				"`far`",
-				"`farther`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`farther`",
+			"question": "Chọn từ đúng: `The park is ___ than the shop.`",
+			"options": [
+				"`close`",
+				"`more close`",
+				"`closer`",
+				"`closest`"
+			],
+			"answer": "`closer`",
 			"optionFeedback": [
-				"Không dùng `more` với far.",
-				"`farthest` là “xa nhất”.",
-				"Có `than` thì phải so sánh hơn.",
-				"Đúng. `far` so sánh hơn là `farther`."
+				"`close` là dạng gốc, chưa so sánh.",
+				"Từ ngắn như close không dùng `more`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `closer than`.",
+				"`closest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Is it ___ than the station?`",
-					"en": "Choose the correct word: `Is it ___ than the station?`"
+					"vi": "Chọn từ đúng: `The park is ___ than the shop.`",
+					"en": "Choose the correct word: `The park is ___ than the shop.`"
 				},
 				"options": [
 					{
-						"vi": "`more far`",
-						"en": "`more far`"
+						"vi": "`close`",
+						"en": "`close`"
 					},
 					{
-						"vi": "`farthest`",
-						"en": "`farthest`"
+						"vi": "`more close`",
+						"en": "`more close`"
 					},
 					{
-						"vi": "`far`",
-						"en": "`far`"
+						"vi": "`closer`",
+						"en": "`closer`"
 					},
 					{
-						"vi": "`farther`",
-						"en": "`farther`"
+						"vi": "`closest`",
+						"en": "`closest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Không dùng `more` với far.",
-						"en": "Do not use `more` with far."
+						"vi": "`close` là dạng gốc, chưa so sánh.",
+						"en": "`close` is the base form, not a comparison."
 					},
 					{
-						"vi": "`farthest` là “xa nhất”.",
-						"en": "`farthest` is for more than two."
+						"vi": "Từ ngắn như close không dùng `more`.",
+						"en": "Short words like close do not use `more`."
 					},
 					{
-						"vi": "Có `than` thì phải so sánh hơn.",
-						"en": "With `than`, compare."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `closer than`.",
+						"en": "Correct. Short words add -er to compare: `closer than`."
 					},
 					{
-						"vi": "Đúng. `far` so sánh hơn là `farther`.",
-						"en": "Correct. The comparative of `far` is `farther`."
+						"vi": "`closest` là so sánh nhất, không đi với `than`.",
+						"en": "`closest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -868,6 +880,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Đi bộ đến siêu thị mất bao lâu?",
+			"options": [
+				"Khoảng một giờ",
+				"Khoảng hai phút",
+				"Khoảng mười phút",
+				"Khoảng nửa giờ"
+			],
+			"answer": "Khoảng mười phút",
+			"optionFeedback": [
+				"Con số này quá dài.",
+				"Con số này quá ngắn.",
+				"Đúng. Emma nói `you can walk in ten minutes`.",
+				"Emma nói mười phút."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Đi bộ đến siêu thị mất bao lâu?",
+					"en": "How long does it take to walk to the supermarket?"
+				},
+				"options": [
+					{
+						"vi": "Khoảng một giờ",
+						"en": "About one hour"
+					},
+					{
+						"vi": "Khoảng hai phút",
+						"en": "About two minutes"
+					},
+					{
+						"vi": "Khoảng mười phút",
+						"en": "About ten minutes"
+					},
+					{
+						"vi": "Khoảng nửa giờ",
+						"en": "About half an hour"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Con số này quá dài.",
+						"en": "This is far too long."
+					},
+					{
+						"vi": "Con số này quá ngắn.",
+						"en": "This is far too short."
+					},
+					{
+						"vi": "Đúng. Emma nói `you can walk in ten minutes`.",
+						"en": "Correct. Emma says `you can walk in ten minutes`."
+					},
+					{
+						"vi": "Emma nói mười phút.",
+						"en": "Emma says ten minutes."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "It's closer than the station, so you can walk in ten minutes.",
+			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
+			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -883,30 +974,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“Should” = có nên.",
-						"“turn” = rẽ.",
+						"`traffic lights` = đèn giao thông. Hai từ đi cùng nhau như một cụm.",
 						"“second” = thứ hai."
 					],
 					"en": [
 						"“Should” asks for advice.",
-						"“turn” means change direction.",
+						"`traffic lights` are the red, yellow and green signals. The two words work as one phrase.",
 						"“second” comes after first."
 					]
 				}
 			},
 			"parts": [
 				"",
-				" I ",
-				" at the first traffic lights or the ",
+				" I turn at the first ",
+				" or the ",
 				" ones?"
 			],
 			"answers": [
 				"Should",
-				"turn",
+				"traffic lights",
 				"second"
 			],
 			"blankFeedback": [
 				"“Should” = có nên.",
-				"“turn” = rẽ.",
+				"`traffic lights` = đèn giao thông. Hai từ đi cùng nhau như một cụm.",
 				"“second” = thứ hai."
 			],
 			"speaker": "Ben",
@@ -915,7 +1006,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1054,28 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ turn right at the second lights.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should turning`"
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Ben nên rẽ ở đâu?",
+			"options": [
+				"Rẽ phải ở cụm đèn giao thông thứ hai",
+				"Rẽ trái ở cụm đèn thứ nhất",
+				"Rẽ phải ở ngân hàng",
+				"Đi thẳng, không rẽ"
+			],
+			"answer": "Rẽ phải ở cụm đèn giao thông thứ hai",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should + động từ` = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Đúng. Emma nói `turn right at the second lights`.",
+				"Emma nói rẽ phải ở đèn thứ hai.",
+				"Ngân hàng nằm bên trái đường.",
+				"Emma bảo Ben rẽ phải."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ turn right at the second lights.`",
-					"en": "Choose the correct word: `You ___ turn right at the second lights.`"
+					"vi": "Ben nên rẽ ở đâu?",
+					"en": "Where should Ben turn?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Rẽ phải ở cụm đèn giao thông thứ hai",
+						"en": "Right at the second traffic lights"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Rẽ trái ở cụm đèn thứ nhất",
+						"en": "Left at the first lights"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Rẽ phải ở ngân hàng",
+						"en": "Right at the bank"
 					},
 					{
-						"vi": "`should turning`",
-						"en": "`should turning`"
+						"vi": "Đi thẳng, không rẽ",
+						"en": "Straight on, no turn"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Đúng. Emma nói `turn right at the second lights`.",
+						"en": "Correct. Emma says `turn right at the second lights`."
 					},
 					{
-						"vi": "Đúng. `should + động từ` = nên làm.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Emma nói rẽ phải ở đèn thứ hai.",
+						"en": "Emma says right at the second lights."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Ngân hàng nằm bên trái đường.",
+						"en": "The bank is on the left."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Emma bảo Ben rẽ phải.",
+						"en": "Emma tells Ben to turn right."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1181,24 @@
 			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You should turn right at the second lights, next to the bakery.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"You helped me yesterday.",
-				"I finished work late.",
-				"Second lights, then right. I think I'll remember that.",
-				"Is it farther than the station?"
-			],
-			"answer": "Second lights, then right. I think I'll remember that.",
-			"optionFeedback": [
-				"Đây là câu mở đầu.",
-				"Câu này nói về công việc.",
-				"Đúng. Ben nhắc lại để nhớ.",
-				"Ben hỏi rồi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You should turn right at the second lights, next to the bakery.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You should turn right at the second lights, next to the bakery.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "You helped me yesterday.",
-						"en": "You helped me yesterday."
-					},
-					{
-						"vi": "I finished work late.",
-						"en": "I finished work late."
-					},
-					{
-						"vi": "Second lights, then right. I think I'll remember that.",
-						"en": "Second lights, then right. I think I'll remember that."
-					},
-					{
-						"vi": "Is it farther than the station?",
-						"en": "Is it farther than the station?"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là câu mở đầu.",
-						"en": "This is the opening line."
-					},
-					{
-						"vi": "Câu này nói về công việc.",
-						"en": "This is about work."
-					},
-					{
-						"vi": "Đúng. Ben nhắc lại để nhớ.",
-						"en": "Correct. Ben repeats it to remember."
-					},
-					{
-						"vi": "Ben hỏi rồi.",
-						"en": "He asked already."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Second lights, then right. I think I'll remember that.",
-			"scene": "/dialogue/asking-for-directions/going-to-the-supermarket/bg.webp",
-			"audioUrl": "/dialogue/asking-for-directions-a2-v4/going-to-the-supermarket/audio/ben-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
+			"question": "Emma nói `If you get lost, look for the green sign with a cart.` Câu đáp nào tự nhiên nhất?",
 			"options": [
-				"Để bán xe đẩy",
-				"Để khuyên đi taxi",
-				"Để bảo siêu thị đóng cửa",
-				"Để cho Ben một mốc dễ tìm"
+				"I need to buy food for dinner.",
+				"It closes at ten every night.",
+				"I helped you at the bus stop.",
+				"Okay. I'll look for the cart sign."
 			],
-			"answer": "Để cho Ben một mốc dễ tìm",
+			"answer": "Okay. I'll look for the cart sign.",
 			"optionFeedback": [
-				"Emma không bán gì.",
-				"Không ai nhắc taxi.",
-				"Siêu thị còn mở.",
-				"Đúng. Biển xanh giúp Ben không lạc."
+				"Ben đã nói điều này từ trước.",
+				"Đây là lời của Emma về giờ mở cửa.",
+				"Người giúp ở trạm xe buýt là Emma.",
+				"Đúng. Ben đồng ý tìm biển có xe đẩy."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Emma nói `If you get lost, look for the green sign with a cart.` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `If you get lost, look for the green sign with a cart.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "Để bán xe đẩy",
-						"en": "To sell a cart"
+						"vi": "I need to buy food for dinner.",
+						"en": "I need to buy food for dinner."
 					},
 					{
-						"vi": "Để khuyên đi taxi",
-						"en": "To suggest a taxi"
+						"vi": "It closes at ten every night.",
+						"en": "It closes at ten every night."
 					},
 					{
-						"vi": "Để bảo siêu thị đóng cửa",
-						"en": "To say the shop is closed"
+						"vi": "I helped you at the bus stop.",
+						"en": "I helped you at the bus stop."
 					},
 					{
-						"vi": "Để cho Ben một mốc dễ tìm",
-						"en": "To give Ben an easy landmark"
+						"vi": "Okay. I'll look for the cart sign.",
+						"en": "Okay. I'll look for the cart sign."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không bán gì.",
-						"en": "She is not selling."
+						"vi": "Ben đã nói điều này từ trước.",
+						"en": "Ben said this earlier."
 					},
 					{
-						"vi": "Không ai nhắc taxi.",
-						"en": "Nobody mentions a taxi."
+						"vi": "Đây là lời của Emma về giờ mở cửa.",
+						"en": "This is Emma's earlier point about hours."
 					},
 					{
-						"vi": "Siêu thị còn mở.",
-						"en": "It is open."
+						"vi": "Người giúp ở trạm xe buýt là Emma.",
+						"en": "Emma was the one who helped."
 					},
 					{
-						"vi": "Đúng. Biển xanh giúp Ben không lạc.",
-						"en": "Correct. The sign helps him."
+						"vi": "Đúng. Ben đồng ý tìm biển có xe đẩy.",
+						"en": "Correct. Ben agrees to look for the cart sign."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `That's helpful. Do they sell hot food there, too?` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma nói `it's cheaper than eating at a restaurant` để làm gì?",
 			"options": [
-				"Yes, they do, and it's cheaper than eating at a restaurant.",
-				"It's open until ten.",
-				"Walk along this street.",
-				"Yes, I remember you."
+				"Để rủ Ben đi nhà hàng",
+				"Để nói thức ăn nóng ở siêu thị rẻ hơn ăn nhà hàng",
+				"Để hỏi Ben có đói không",
+				"Để chỉ đường đến nhà hàng"
 			],
-			"answer": "Yes, they do, and it's cheaper than eating at a restaurant.",
+			"answer": "Để nói thức ăn nóng ở siêu thị rẻ hơn ăn nhà hàng",
 			"optionFeedback": [
-				"Đúng. Emma trả lời có và nói thêm giá rẻ.",
-				"Không trả lời về đồ ăn nóng.",
-				"Câu này chỉ đường.",
-				"Không đúng câu hỏi."
+				"Emma khuyên mua ở siêu thị.",
+				"Đúng. Emma so sánh giá để giúp Ben chọn.",
+				"Đây là lời nói, không phải câu hỏi.",
+				"Emma không chỉ đường nhà hàng."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `That's helpful. Do they sell hot food there, too?` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `That's helpful. Do they sell hot food there, too?` Which reply sounds most natural?"
+					"vi": "Emma nói `it's cheaper than eating at a restaurant` để làm gì?",
+					"en": "Why does Emma say `it's cheaper than eating at a restaurant`?"
 				},
 				"options": [
 					{
-						"vi": "Yes, they do, and it's cheaper than eating at a restaurant.",
-						"en": "Yes, they do, and it's cheaper than eating at a restaurant."
+						"vi": "Để rủ Ben đi nhà hàng",
+						"en": "To invite Ben to a restaurant"
 					},
 					{
-						"vi": "It's open until ten.",
-						"en": "It's open until ten."
+						"vi": "Để nói thức ăn nóng ở siêu thị rẻ hơn ăn nhà hàng",
+						"en": "To say hot food at the supermarket costs less than a restaurant"
 					},
 					{
-						"vi": "Walk along this street.",
-						"en": "Walk along this street."
+						"vi": "Để hỏi Ben có đói không",
+						"en": "To ask if Ben is hungry"
 					},
 					{
-						"vi": "Yes, I remember you.",
-						"en": "Yes, I remember you."
+						"vi": "Để chỉ đường đến nhà hàng",
+						"en": "To show the way to a restaurant"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma trả lời có và nói thêm giá rẻ.",
-						"en": "Correct. Emma says yes and adds the price."
+						"vi": "Emma khuyên mua ở siêu thị.",
+						"en": "Emma suggests the supermarket."
 					},
 					{
-						"vi": "Không trả lời về đồ ăn nóng.",
-						"en": "This does not answer about food."
+						"vi": "Đúng. Emma so sánh giá để giúp Ben chọn.",
+						"en": "Correct. Emma compares prices to help Ben choose."
 					},
 					{
-						"vi": "Câu này chỉ đường.",
-						"en": "This gives directions."
+						"vi": "Đây là lời nói, không phải câu hỏi.",
+						"en": "This is a statement, not a question."
 					},
 					{
-						"vi": "Không đúng câu hỏi.",
-						"en": "This does not fit."
+						"vi": "Emma không chỉ đường nhà hàng.",
+						"en": "Emma does not give restaurant directions."
 					}
 				]
 			},

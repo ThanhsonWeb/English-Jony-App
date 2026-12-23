@@ -7,7 +7,7 @@
 		"situation": "Buổi tiệc sắp tan. Emma phải về cho kịp xe buýt, hai bạn hẹn thứ Bảy tuần sau rồi chào nhau.",
 		"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
 		"thumbnail": "/dialogue/greetings-and-introductions/thumbnails/saying-goodbye.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -247,31 +247,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“late” = muộn.",
-						"“should” = nên.",
-						"“soon” = sớm, sắp."
+						"`go home` = về nhà. Emma muốn về vì đã muộn."
 					],
 					"en": [
 						"“late” means near the end of the day.",
-						"“should” says what is best to do.",
-						"“soon” means in a short time."
+						"`go home` means return to your house. Emma wants to leave because it is late."
 					]
 				}
 			},
 			"parts": [
 				"It's getting ",
-				", so I ",
-				" go home ",
-				"."
+				", so I should ",
+				" soon."
 			],
 			"answers": [
 				"late",
-				"should",
-				"soon"
+				"go home"
 			],
 			"blankFeedback": [
 				"“late” = muộn.",
-				"“should” = nên.",
-				"“soon” = sớm, sắp."
+				"`go home` = về nhà. Emma muốn về vì đã muộn."
 			],
 			"speaker": "Emma",
 			"transcript": "It's getting late, so I should go home soon.",
@@ -280,81 +275,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Emma muốn về?",
-			"options": [
-				"Vì bữa tiệc chán",
-				"Vì bị mệt",
-				"Vì đã muộn",
-				"Vì có người gọi"
-			],
-			"answer": "Vì đã muộn",
-			"optionFeedback": [
-				"Emma không chê bữa tiệc.",
-				"Emma không nói bị bệnh.",
-				"Đúng. `It's getting late`.",
-				"Không ai gọi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Emma muốn về?",
-					"en": "Why does Emma want to go?"
-				},
-				"options": [
-					{
-						"vi": "Vì bữa tiệc chán",
-						"en": "Because the party is boring"
-					},
-					{
-						"vi": "Vì bị mệt",
-						"en": "Because Emma is sick"
-					},
-					{
-						"vi": "Vì đã muộn",
-						"en": "Because it is getting late"
-					},
-					{
-						"vi": "Vì có người gọi",
-						"en": "Because someone called"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Emma không chê bữa tiệc.",
-						"en": "Emma does not say that."
-					},
-					{
-						"vi": "Emma không nói bị bệnh.",
-						"en": "Emma does not say that."
-					},
-					{
-						"vi": "Đúng. `It's getting late`.",
-						"en": "Correct. It is getting late."
-					},
-					{
-						"vi": "Không ai gọi.",
-						"en": "Nobody calls."
-					}
-				]
-			},
-			"speaker": "Emma",
-			"transcript": "It's getting late, so I should go home soon.",
-			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,82 +322,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 2,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
-			"options": [
-				"Để cảm ơn Emma đã đến",
-				"Để giữ Emma ở lại ngủ",
-				"Để hỏi Emma đến lúc nào",
-				"Để chê bữa tiệc"
-			],
-			"answer": "Để cảm ơn Emma đã đến",
-			"optionFeedback": [
-				"Đúng. `Thanks for coming` là cảm ơn đã đến.",
-				"Ben không mời ở lại.",
-				"Đây không phải câu hỏi.",
-				"Ben khen bữa tiệc vui hơn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
-				},
-				"options": [
-					{
-						"vi": "Để cảm ơn Emma đã đến",
-						"en": "To thank Emma for coming"
-					},
-					{
-						"vi": "Để giữ Emma ở lại ngủ",
-						"en": "To ask Emma to sleep over"
-					},
-					{
-						"vi": "Để hỏi Emma đến lúc nào",
-						"en": "To ask when Emma arrived"
-					},
-					{
-						"vi": "Để chê bữa tiệc",
-						"en": "To complain about the party"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. `Thanks for coming` là cảm ơn đã đến.",
-						"en": "Correct. Ben thanks Emma for coming."
-					},
-					{
-						"vi": "Ben không mời ở lại.",
-						"en": "Ben does not say that."
-					},
-					{
-						"vi": "Đây không phải câu hỏi.",
-						"en": "This is not a question."
-					},
-					{
-						"vi": "Ben khen bữa tiệc vui hơn.",
-						"en": "Ben says it was better."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Thanks for coming tonight. The party was better with you here.",
-			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-01.mp3"
-		},
-		{
-			"id": 5,
+			"id": 3,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -492,31 +337,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`had a great time` = đã rất vui.",
-						"“but” = nhưng.",
+						"`great time` = khoảng thời gian rất vui. `have a great time` = chơi rất vui.",
 						"“leaves” = rời bến, chạy."
 					],
 					"en": [
-						"`a great time` means lots of fun.",
-						"“but” joins two different ideas.",
+						"`great time` means a very good moment. `have a great time` means to enjoy it a lot.",
 						"“leaves” means goes away."
 					]
 				}
 			},
 			"parts": [
-				"I had a great ",
-				", ",
-				" my bus ",
+				"I had a ",
+				", but my bus ",
 				" at nine."
 			],
 			"answers": [
-				"time",
-				"but",
+				"great time",
 				"leaves"
 			],
 			"blankFeedback": [
-				"`had a great time` = đã rất vui.",
-				"“but” = nhưng.",
+				"`great time` = khoảng thời gian rất vui. `have a great time` = chơi rất vui.",
 				"“leaves” = rời bến, chạy."
 			],
 			"speaker": "Emma",
@@ -525,7 +365,86 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Xe buýt của Emma chạy lúc mấy giờ?",
+			"options": [
+				"Lúc tám giờ",
+				"Lúc mười giờ",
+				"Lúc sáu giờ",
+				"Lúc chín giờ"
+			],
+			"answer": "Lúc chín giờ",
+			"optionFeedback": [
+				"Emma không nói tám giờ.",
+				"Emma không nói mười giờ.",
+				"Emma không nói sáu giờ.",
+				"Đúng. Emma nói `my bus leaves at nine`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Xe buýt của Emma chạy lúc mấy giờ?",
+					"en": "What time does Emma's bus leave?"
+				},
+				"options": [
+					{
+						"vi": "Lúc tám giờ",
+						"en": "At eight"
+					},
+					{
+						"vi": "Lúc mười giờ",
+						"en": "At ten"
+					},
+					{
+						"vi": "Lúc sáu giờ",
+						"en": "At six"
+					},
+					{
+						"vi": "Lúc chín giờ",
+						"en": "At nine"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không nói tám giờ.",
+						"en": "Emma does not say eight."
+					},
+					{
+						"vi": "Emma không nói mười giờ.",
+						"en": "Emma does not say ten."
+					},
+					{
+						"vi": "Emma không nói sáu giờ.",
+						"en": "Emma does not say six."
+					},
+					{
+						"vi": "Đúng. Emma nói `my bus leaves at nine`.",
+						"en": "Correct. Emma says `my bus leaves at nine`."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "I had a great time, but my bus leaves at nine.",
+			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-02.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +492,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
 			"question": "Nếu Emma lỡ xe buýt, Ben sẽ làm gì?",
 			"options": [
-				"Gọi taxi",
-				"Lái xe chở Emma về",
-				"Đi bộ cùng Emma",
-				"Cho mượn xe đạp"
+				"Gọi taxi cho cô ấy",
+				"Chở cô ấy đến đường nhà",
+				"Mời cô ấy ngủ lại",
+				"Đưa cô ấy ra ga tàu"
 			],
-			"answer": "Lái xe chở Emma về",
+			"answer": "Chở cô ấy đến đường nhà",
 			"optionFeedback": [
-				"Ben không nói taxi.",
-				"Đúng. `I can drive you to your street`.",
-				"Ben nói `drive`.",
-				"Không ai nhắc xe đạp."
+				"Ben không nói gọi taxi.",
+				"Đúng. Ben nói `I can drive you to your street`.",
+				"Ben không mời ngủ lại.",
+				"Ben không nhắc đến ga tàu."
 			],
 			"localized": {
 				"title": {
@@ -603,42 +526,42 @@
 				},
 				"question": {
 					"vi": "Nếu Emma lỡ xe buýt, Ben sẽ làm gì?",
-					"en": "What can Ben do if Emma misses the bus?"
+					"en": "If Emma misses the bus, what will Ben do?"
 				},
 				"options": [
 					{
-						"vi": "Gọi taxi",
-						"en": "Call a taxi"
+						"vi": "Gọi taxi cho cô ấy",
+						"en": "Call a taxi for her"
 					},
 					{
-						"vi": "Lái xe chở Emma về",
-						"en": "Drive Emma home"
+						"vi": "Chở cô ấy đến đường nhà",
+						"en": "Drive her to her street"
 					},
 					{
-						"vi": "Đi bộ cùng Emma",
-						"en": "Walk with Emma"
+						"vi": "Mời cô ấy ngủ lại",
+						"en": "Ask her to stay the night"
 					},
 					{
-						"vi": "Cho mượn xe đạp",
-						"en": "Lend a bike"
+						"vi": "Đưa cô ấy ra ga tàu",
+						"en": "Take her to the train station"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben không nói taxi.",
-						"en": "Ben does not mention a taxi."
+						"vi": "Ben không nói gọi taxi.",
+						"en": "Ben does not say taxi."
 					},
 					{
-						"vi": "Đúng. `I can drive you to your street`.",
-						"en": "Correct. Ben can drive Emma."
+						"vi": "Đúng. Ben nói `I can drive you to your street`.",
+						"en": "Correct. Ben says `I can drive you to your street`."
 					},
 					{
-						"vi": "Ben nói `drive`.",
-						"en": "Ben says `drive`."
+						"vi": "Ben không mời ngủ lại.",
+						"en": "Ben does not ask her to stay."
 					},
 					{
-						"vi": "Không ai nhắc xe đạp.",
-						"en": "Nobody mentions a bike."
+						"vi": "Ben không nhắc đến ga tàu.",
+						"en": "Ben does not mention a station."
 					}
 				]
 			},
@@ -646,6 +569,81 @@
 			"transcript": "If you miss it, I can drive you to your street.",
 			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `That's kind, but I don't want to make you go out` để làm gì?",
+			"options": [
+				"Để nhận lời mời của Ben",
+				"Để hỏi giờ xe buýt",
+				"Để lịch sự từ chối sự giúp đỡ",
+				"Để mời Ben đi chơi"
+			],
+			"answer": "Để lịch sự từ chối sự giúp đỡ",
+			"optionFeedback": [
+				"Emma không nhận lời.",
+				"Emma không hỏi giờ xe buýt ở câu này.",
+				"Đúng. Emma cảm ơn nhưng không muốn làm phiền Ben.",
+				"Emma không mời Ben."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `That's kind, but I don't want to make you go out` để làm gì?",
+					"en": "Why does Emma say `That's kind, but I don't want to make you go out`?"
+				},
+				"options": [
+					{
+						"vi": "Để nhận lời mời của Ben",
+						"en": "To accept Ben's offer"
+					},
+					{
+						"vi": "Để hỏi giờ xe buýt",
+						"en": "To ask the bus time"
+					},
+					{
+						"vi": "Để lịch sự từ chối sự giúp đỡ",
+						"en": "To politely say no to the help"
+					},
+					{
+						"vi": "Để mời Ben đi chơi",
+						"en": "To invite Ben out"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không nhận lời.",
+						"en": "Emma does not accept."
+					},
+					{
+						"vi": "Emma không hỏi giờ xe buýt ở câu này.",
+						"en": "Emma does not ask the bus time here."
+					},
+					{
+						"vi": "Đúng. Emma cảm ơn nhưng không muốn làm phiền Ben.",
+						"en": "Correct. Emma is thankful but does not want to trouble Ben."
+					},
+					{
+						"vi": "Emma không mời Ben.",
+						"en": "Emma does not invite Ben."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "That's kind, but I don't want to make you go out.",
+			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-03.mp3"
 		},
 		{
 			"id": 8,
@@ -664,31 +662,26 @@
 				"blankFeedback": {
 					"vi": [
 						"`no problem` = không sao.",
-						"“phone” = điện thoại.",
-						"“number” = số."
+						"`phone number` = số điện thoại. Ben hỏi Emma đã xin số của mọi người chưa."
 					],
 					"en": [
 						"`no problem` means it is fine.",
-						"“phone” is a mobile device.",
-						"“number” is used to call."
+						"`phone number` is the number you call. Ben asks if Emma got everyone's."
 					]
 				}
 			},
 			"parts": [
 				"It's no ",
 				". Did you get everyone's ",
-				" ",
 				"?"
 			],
 			"answers": [
 				"problem",
-				"phone",
-				"number"
+				"phone number"
 			],
 			"blankFeedback": [
 				"`no problem` = không sao.",
-				"“phone” = điện thoại.",
-				"“number” = số."
+				"`phone number` = số điện thoại. Ben hỏi Emma đã xin số của mọi người chưa."
 			],
 			"speaker": "Ben",
 			"transcript": "It's no problem. Did you get everyone's phone number?",
@@ -749,19 +742,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I got ___ numbers than I expected.`",
-			"options": [
-				"`many`",
-				"`most`",
-				"`much`",
-				"`more`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more`",
+			"question": "Chọn từ đúng: `This box is ___ than that box.`",
+			"options": [
+				"`lighter`",
+				"`light`",
+				"`lightest`",
+				"`more light`"
+			],
+			"answer": "`lighter`",
 			"optionFeedback": [
-				"Có `than` thì phải dùng `more`.",
-				"`most` là “nhiều nhất”.",
-				"`much` không đi với danh từ đếm được.",
-				"Đúng. `more + danh từ + than` = nhiều hơn."
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `lighter than`.",
+				"`light` là dạng gốc, chưa so sánh.",
+				"`lightest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như light không dùng `more`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +770,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I got ___ numbers than I expected.`",
-					"en": "Choose the correct word: `I got ___ numbers than I expected.`"
+					"vi": "Chọn từ đúng: `This box is ___ than that box.`",
+					"en": "Choose the correct word: `This box is ___ than that box.`"
 				},
 				"options": [
 					{
-						"vi": "`many`",
-						"en": "`many`"
+						"vi": "`lighter`",
+						"en": "`lighter`"
 					},
 					{
-						"vi": "`most`",
-						"en": "`most`"
+						"vi": "`light`",
+						"en": "`light`"
 					},
 					{
-						"vi": "`much`",
-						"en": "`much`"
+						"vi": "`lightest`",
+						"en": "`lightest`"
 					},
 					{
-						"vi": "`more`",
-						"en": "`more`"
+						"vi": "`more light`",
+						"en": "`more light`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Có `than` thì phải dùng `more`.",
-						"en": "With `than`, use `more`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `lighter than`.",
+						"en": "Correct. Short words add -er to compare: `lighter than`."
 					},
 					{
-						"vi": "`most` là “nhiều nhất”.",
-						"en": "`most` is for the largest amount."
+						"vi": "`light` là dạng gốc, chưa so sánh.",
+						"en": "`light` is the base form, not a comparison."
 					},
 					{
-						"vi": "`much` không đi với danh từ đếm được.",
-						"en": "`much` is not for countable nouns."
+						"vi": "`lightest` là so sánh nhất, không đi với `than`.",
+						"en": "`lightest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `more + danh từ + than` = nhiều hơn.",
-						"en": "Correct. `more + noun + than` means a bigger number."
+						"vi": "Từ ngắn như light không dùng `more`.",
+						"en": "Short words like light do not use `more`."
 					}
 				]
 			},
@@ -868,6 +865,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Ben và Emma sẽ gặp lại khi nào?",
+			"options": [
+				"Ngày mai",
+				"Thứ Bảy tới, nếu thời tiết đẹp",
+				"Tuần sau, nếu trời mưa",
+				"Tháng sau"
+			],
+			"answer": "Thứ Bảy tới, nếu thời tiết đẹp",
+			"optionFeedback": [
+				"Ben không nói ngày mai.",
+				"Đúng. Ben nói `next Saturday if the weather is nice`.",
+				"Ben nói thời tiết đẹp, không phải mưa.",
+				"Ben không nói tháng sau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben và Emma sẽ gặp lại khi nào?",
+					"en": "When will Ben and Emma meet again?"
+				},
+				"options": [
+					{
+						"vi": "Ngày mai",
+						"en": "Tomorrow"
+					},
+					{
+						"vi": "Thứ Bảy tới, nếu thời tiết đẹp",
+						"en": "Next Saturday, if the weather is nice"
+					},
+					{
+						"vi": "Tuần sau, nếu trời mưa",
+						"en": "Next week, if it rains"
+					},
+					{
+						"vi": "Tháng sau",
+						"en": "Next month"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói ngày mai.",
+						"en": "Ben does not say tomorrow."
+					},
+					{
+						"vi": "Đúng. Ben nói `next Saturday if the weather is nice`.",
+						"en": "Correct. Ben says `next Saturday if the weather is nice`."
+					},
+					{
+						"vi": "Ben nói thời tiết đẹp, không phải mưa.",
+						"en": "Ben says nice weather, not rain."
+					},
+					{
+						"vi": "Ben không nói tháng sau.",
+						"en": "Ben does not say next month."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "We will meet again next Saturday if the weather is nice.",
+			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,7 +991,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -963,24 +1039,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ bring some fruit.`",
-			"options": [
-				"`could`",
-				"`could to`",
-				"`coulds`",
-				"`could bringing`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`could`",
+			"question": "Ben nói `You could bring some fruit` để làm gì?",
+			"options": [
+				"Để hỏi giá trái cây",
+				"Để nói quán hết trái cây",
+				"Để nhờ Emma nấu bánh",
+				"Để gợi ý Emma mang gì đến buổi hẹn"
+			],
+			"answer": "Để gợi ý Emma mang gì đến buổi hẹn",
 			"optionFeedback": [
-				"Đúng. `could + động từ` dùng để gợi ý.",
-				"Sau `could` không thêm `to`.",
-				"`could` không thêm -s.",
-				"Sau `could` dùng động từ gốc."
+				"Ben không hỏi giá.",
+				"Ben không nói về cửa hàng.",
+				"Ben nói mọi người hay ăn hết bánh.",
+				"Đúng. Ben trả lời câu hỏi Emma nên mang gì."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1072,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ bring some fruit.`",
-					"en": "Choose the correct word: `You ___ bring some fruit.`"
+					"vi": "Ben nói `You could bring some fruit` để làm gì?",
+					"en": "Why does Ben say `You could bring some fruit`?"
 				},
 				"options": [
 					{
-						"vi": "`could`",
-						"en": "`could`"
+						"vi": "Để hỏi giá trái cây",
+						"en": "To ask the price of fruit"
 					},
 					{
-						"vi": "`could to`",
-						"en": "`could to`"
+						"vi": "Để nói quán hết trái cây",
+						"en": "To say the shop is out of fruit"
 					},
 					{
-						"vi": "`coulds`",
-						"en": "`coulds`"
+						"vi": "Để nhờ Emma nấu bánh",
+						"en": "To ask Emma to bake a cake"
 					},
 					{
-						"vi": "`could bringing`",
-						"en": "`could bringing`"
+						"vi": "Để gợi ý Emma mang gì đến buổi hẹn",
+						"en": "To suggest what Emma could bring"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `could + động từ` dùng để gợi ý.",
-						"en": "Correct. `could + verb` suggests an idea."
+						"vi": "Ben không hỏi giá.",
+						"en": "Ben does not ask the price."
 					},
 					{
-						"vi": "Sau `could` không thêm `to`.",
-						"en": "Do not add `to` after `could`."
+						"vi": "Ben không nói về cửa hàng.",
+						"en": "Ben does not talk about a shop."
 					},
 					{
-						"vi": "`could` không thêm -s.",
-						"en": "`could` never takes -s."
+						"vi": "Ben nói mọi người hay ăn hết bánh.",
+						"en": "Ben says people finish the cake."
 					},
 					{
-						"vi": "Sau `could` dùng động từ gốc.",
-						"en": "Use the base verb after `could`."
+						"vi": "Đúng. Ben trả lời câu hỏi Emma nên mang gì.",
+						"en": "Correct. Ben answers what Emma should bring."
 					}
 				]
 			},
@@ -1038,7 +1118,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/ben-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1054,107 +1134,32 @@
 				"blankFeedback": {
 					"vi": [
 						"“buy” = mua.",
-						"`on my way` = trên đường đi.",
+						"`on my way` = trên đường đi. Emma sẽ mua trái cây dọc đường.",
 						"“park” = công viên."
 					],
 					"en": [
 						"“buy” means pay for.",
-						"`on my way` means while going.",
+						"`on my way` means while going there. Emma will buy fruit on the road.",
 						"“park” is a green public place."
 					]
 				}
 			},
 			"parts": [
 				"No problem. I'll ",
-				" some on my ",
+				" some ",
 				" to the ",
 				"."
 			],
 			"answers": [
 				"buy",
-				"way",
+				"on my way",
 				"park"
 			],
 			"blankFeedback": [
 				"“buy” = mua.",
-				"`on my way` = trên đường đi.",
+				"`on my way` = trên đường đi. Emma sẽ mua trái cây dọc đường.",
 				"“park” = công viên."
 			],
-			"speaker": "Emma",
-			"transcript": "No problem. I'll buy some on my way to the park.",
-			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/saying-goodbye/audio/emma-06.mp3"
-		},
-		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `You could bring some fruit, because people always finish the cake.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"My bus leaves at nine.",
-				"I had a great time.",
-				"Did you get my number?",
-				"No problem. I'll buy some on my way to the park."
-			],
-			"answer": "No problem. I'll buy some on my way to the park.",
-			"optionFeedback": [
-				"Câu này nói về xe buýt.",
-				"Câu này không đáp lời gợi ý.",
-				"Không liên quan đến trái cây.",
-				"Đúng. Emma nhận lời mua trái cây."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói `You could bring some fruit, because people always finish the cake.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `You could bring some fruit, because people always finish the cake.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "My bus leaves at nine.",
-						"en": "My bus leaves at nine."
-					},
-					{
-						"vi": "I had a great time.",
-						"en": "I had a great time."
-					},
-					{
-						"vi": "Did you get my number?",
-						"en": "Did you get my number?"
-					},
-					{
-						"vi": "No problem. I'll buy some on my way to the park.",
-						"en": "No problem. I'll buy some on my way to the park."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về xe buýt.",
-						"en": "This is about the bus."
-					},
-					{
-						"vi": "Câu này không đáp lời gợi ý.",
-						"en": "This does not answer the idea."
-					},
-					{
-						"vi": "Không liên quan đến trái cây.",
-						"en": "This is not about fruit."
-					},
-					{
-						"vi": "Đúng. Emma nhận lời mua trái cây.",
-						"en": "Correct. Emma agrees to buy fruit."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "No problem. I'll buy some on my way to the park.",
 			"scene": "/dialogue/greetings-and-introductions/saying-goodbye/bg-v2.webp",
@@ -1164,21 +1169,21 @@
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói câu này để làm gì?",
+			"question": "Ben nói `Send me a message when you get home, okay?` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để xin số điện thoại",
-				"Để chắc Emma về nhà an toàn",
-				"Để nhờ mua đồ",
-				"Để rủ đi chơi tiếp"
+				"It is very late now.",
+				"The bus leaves at nine.",
+				"Sure. I'll text you then.",
+				"I bought some fruit."
 			],
-			"answer": "Để chắc Emma về nhà an toàn",
+			"answer": "Sure. I'll text you then.",
 			"optionFeedback": [
-				"Hai bạn đã có số của nhau.",
-				"Đúng. Ben muốn được báo khi Emma về tới.",
-				"Ben chỉ nhờ nhắn tin.",
-				"Emma đang về nhà."
+				"Câu này không đáp lại lời nhờ.",
+				"Câu này nói về xe buýt.",
+				"Đúng. Emma đồng ý nhắn tin khi về đến nhà.",
+				"Câu này nói về trái cây."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1195,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói câu này để làm gì?",
-					"en": "Why does Ben say this?"
+					"vi": "Ben nói `Send me a message when you get home, okay?` Câu đáp nào hợp nhất?",
+					"en": "Ben says `Send me a message when you get home, okay?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để xin số điện thoại",
-						"en": "To ask for a phone number"
+						"vi": "It is very late now.",
+						"en": "It is very late now."
 					},
 					{
-						"vi": "Để chắc Emma về nhà an toàn",
-						"en": "To make sure Emma gets home safely"
+						"vi": "The bus leaves at nine.",
+						"en": "The bus leaves at nine."
 					},
 					{
-						"vi": "Để nhờ mua đồ",
-						"en": "To ask for shopping"
+						"vi": "Sure. I'll text you then.",
+						"en": "Sure. I'll text you then."
 					},
 					{
-						"vi": "Để rủ đi chơi tiếp",
-						"en": "To go out again tonight"
+						"vi": "I bought some fruit.",
+						"en": "I bought some fruit."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Hai bạn đã có số của nhau.",
-						"en": "They already have numbers."
+						"vi": "Câu này không đáp lại lời nhờ.",
+						"en": "This does not answer the request."
 					},
 					{
-						"vi": "Đúng. Ben muốn được báo khi Emma về tới.",
-						"en": "Correct. Ben wants to know Emma is home."
+						"vi": "Câu này nói về xe buýt.",
+						"en": "This is about the bus."
 					},
 					{
-						"vi": "Ben chỉ nhờ nhắn tin.",
-						"en": "Ben only asks for a message."
+						"vi": "Đúng. Emma đồng ý nhắn tin khi về đến nhà.",
+						"en": "Correct. Emma agrees to text when she is home."
 					},
 					{
-						"vi": "Emma đang về nhà.",
-						"en": "Emma is going home."
+						"vi": "Câu này nói về trái cây.",
+						"en": "This is about fruit."
 					}
 				]
 			},
@@ -1287,21 +1292,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `I will, and please say goodbye to the others for me.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben chúc Emma điều gì?",
 			"options": [
-				"Thanks for coming tonight.",
-				"If you miss it, I can drive you.",
-				"Sure. Take care, and have a nice weekend, Emma.",
-				"You could bring some fruit."
+				"Một cuối tuần vui vẻ",
+				"Một chuyến đi an toàn",
+				"Một giấc ngủ ngon",
+				"Một ngày làm việc tốt"
 			],
-			"answer": "Sure. Take care, and have a nice weekend, Emma.",
+			"answer": "Một cuối tuần vui vẻ",
 			"optionFeedback": [
-				"Ben đã nói câu này rồi.",
-				"Câu này nói lúc trước.",
-				"Đúng. Ben nhận lời và chúc cuối tuần vui.",
-				"Không đáp lời nhờ."
+				"Đúng. Ben nói `have a nice weekend`.",
+				"Ben không nói về chuyến đi.",
+				"Ben không nói về giấc ngủ.",
+				"Ben không nói về công việc."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1318,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `I will, and please say goodbye to the others for me.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `I will, and please say goodbye to the others for me.` Which reply sounds most natural?"
+					"vi": "Ben chúc Emma điều gì?",
+					"en": "What does Ben wish Emma?"
 				},
 				"options": [
 					{
-						"vi": "Thanks for coming tonight.",
-						"en": "Thanks for coming tonight."
+						"vi": "Một cuối tuần vui vẻ",
+						"en": "A nice weekend"
 					},
 					{
-						"vi": "If you miss it, I can drive you.",
-						"en": "If you miss it, I can drive you."
+						"vi": "Một chuyến đi an toàn",
+						"en": "A safe trip"
 					},
 					{
-						"vi": "Sure. Take care, and have a nice weekend, Emma.",
-						"en": "Sure. Take care, and have a nice weekend, Emma."
+						"vi": "Một giấc ngủ ngon",
+						"en": "A good night's sleep"
 					},
 					{
-						"vi": "You could bring some fruit.",
-						"en": "You could bring some fruit."
+						"vi": "Một ngày làm việc tốt",
+						"en": "A good work day"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben đã nói câu này rồi.",
-						"en": "Ben said this already."
+						"vi": "Đúng. Ben nói `have a nice weekend`.",
+						"en": "Correct. Ben says `have a nice weekend`."
 					},
 					{
-						"vi": "Câu này nói lúc trước.",
-						"en": "This was said earlier."
+						"vi": "Ben không nói về chuyến đi.",
+						"en": "Ben does not mention a trip."
 					},
 					{
-						"vi": "Đúng. Ben nhận lời và chúc cuối tuần vui.",
-						"en": "Correct. Ben agrees and wishes Emma well."
+						"vi": "Ben không nói về giấc ngủ.",
+						"en": "Ben does not mention sleep."
 					},
 					{
-						"vi": "Không đáp lời nhờ.",
-						"en": "This does not answer the request."
+						"vi": "Ben không nói về công việc.",
+						"en": "Ben does not mention work."
 					}
 				]
 			},

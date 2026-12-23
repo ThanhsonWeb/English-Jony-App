@@ -7,7 +7,7 @@
 		"situation": "Emma mệt sau một ngày dạy dài. Ben và Emma kể về công việc, rồi hẹn gặp ở quán của Ben.",
 		"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
 		"thumbnail": "/dialogue/greetings-and-introductions/thumbnails/talking-about-your-job.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nhận thấy điều gì ở Emma?",
-			"options": [
-				"Trông rất vui",
-				"Đến muộn",
-				"Đang đói",
-				"Trông mệt"
-			],
-			"answer": "Trông mệt",
-			"optionFeedback": [
-				"Ben nói `tired`, tức là mệt.",
-				"Ben không nói về giờ giấc.",
-				"Ben không nói đói.",
-				"Đúng. `You look tired today`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nhận thấy điều gì ở Emma?",
-					"en": "What does Ben notice about Emma?"
-				},
-				"options": [
-					{
-						"vi": "Trông rất vui",
-						"en": "Emma looks very happy"
-					},
-					{
-						"vi": "Đến muộn",
-						"en": "Emma is late"
-					},
-					{
-						"vi": "Đang đói",
-						"en": "Emma is hungry"
-					},
-					{
-						"vi": "Trông mệt",
-						"en": "Emma looks tired"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben nói `tired`, tức là mệt.",
-						"en": "Ben says `tired`."
-					},
-					{
-						"vi": "Ben không nói về giờ giấc.",
-						"en": "Ben does not mention time."
-					},
-					{
-						"vi": "Ben không nói đói.",
-						"en": "Ben does not say hungry."
-					},
-					{
-						"vi": "Đúng. `You look tired today`.",
-						"en": "Correct. Emma looks tired."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "You look tired today, Emma. Did you have a busy day?",
-			"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,31 +294,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“taught” là quá khứ của teach: đã dạy.",
-						"“classes” = lớp học.",
+						"`four classes` = bốn lớp học. Emma dạy nhiều lớp nên rất mệt.",
 						"“voice” = giọng nói."
 					],
 					"en": [
-						"“taught” is the past of teach.",
-						"“classes” are lessons.",
+						"`four classes` means four lessons. Emma taught many, so she is tired.",
 						"“voice” is the sound you speak with."
 					]
 				}
 			},
 			"parts": [
-				"Yes, I ",
-				" four ",
+				"Yes, I taught ",
 				", so my ",
 				" is almost gone."
 			],
 			"answers": [
-				"taught",
-				"classes",
+				"four classes",
 				"voice"
 			],
 			"blankFeedback": [
-				"“taught” là quá khứ của teach: đã dạy.",
-				"“classes” = lớp học.",
+				"`four classes` = bốn lớp học. Emma dạy nhiều lớp nên rất mệt.",
 				"“voice” = giọng nói."
 			],
 			"speaker": "Emma",
@@ -402,24 +322,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói câu này để làm gì?",
-			"options": [
-				"Để xin Ben dạy thay",
-				"Để giải thích vì sao mình mệt",
-				"Để khoe được nghỉ",
-				"Để hỏi về nghề của Ben"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giải thích vì sao mình mệt",
+			"question": "Hôm nay Emma đã làm gì?",
+			"options": [
+				"Cô ấy dạy bốn lớp",
+				"Cô ấy đi mua sắm",
+				"Cô ấy nghỉ cả ngày",
+				"Cô ấy học ở thư viện"
+			],
+			"answer": "Cô ấy dạy bốn lớp",
 			"optionFeedback": [
-				"Emma không nhờ dạy thay.",
-				"Đúng. Dạy bốn lớp nên mệt giọng.",
-				"Emma đã dạy cả ngày.",
-				"Câu này nói về Emma."
+				"Đúng. Emma nói `I taught four classes`.",
+				"Emma không nói về mua sắm.",
+				"Emma có một ngày bận rộn.",
+				"Emma là giáo viên, không đến thư viện học."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói câu này để làm gì?",
-					"en": "Why does Emma say this?"
+					"vi": "Hôm nay Emma đã làm gì?",
+					"en": "What did Emma do today?"
 				},
 				"options": [
 					{
-						"vi": "Để xin Ben dạy thay",
-						"en": "To ask Ben to teach for them"
+						"vi": "Cô ấy dạy bốn lớp",
+						"en": "She taught four classes"
 					},
 					{
-						"vi": "Để giải thích vì sao mình mệt",
-						"en": "To explain why Emma is tired"
+						"vi": "Cô ấy đi mua sắm",
+						"en": "She went shopping"
 					},
 					{
-						"vi": "Để khoe được nghỉ",
-						"en": "To say it was a day off"
+						"vi": "Cô ấy nghỉ cả ngày",
+						"en": "She rested all day"
 					},
 					{
-						"vi": "Để hỏi về nghề của Ben",
-						"en": "To ask about Ben's job"
+						"vi": "Cô ấy học ở thư viện",
+						"en": "She studied in the library"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không nhờ dạy thay.",
-						"en": "Emma does not ask for that."
+						"vi": "Đúng. Emma nói `I taught four classes`.",
+						"en": "Correct. Emma says `I taught four classes`."
 					},
 					{
-						"vi": "Đúng. Dạy bốn lớp nên mệt giọng.",
-						"en": "Correct. Four classes made Emma tired."
+						"vi": "Emma không nói về mua sắm.",
+						"en": "Emma does not mention shopping."
 					},
 					{
-						"vi": "Emma đã dạy cả ngày.",
-						"en": "Emma taught all day."
+						"vi": "Emma có một ngày bận rộn.",
+						"en": "Emma had a busy day."
 					},
 					{
-						"vi": "Câu này nói về Emma.",
-						"en": "This is about Emma."
+						"vi": "Emma là giáo viên, không đến thư viện học.",
+						"en": "Emma is a teacher, not studying in a library."
 					}
 				]
 			},
@@ -477,7 +401,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +449,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +497,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
 			"question": "Vì sao Emma chọn nghề dạy học?",
 			"options": [
-				"Vì được nghỉ nhiều",
-				"Vì gần nhà",
-				"Vì thích giúp người khác học",
-				"Vì lương cao"
+				"Vì lương cao",
+				"Vì ở gần nhà",
+				"Vì cô ấy thích giúp mọi người học",
+				"Vì bạn bè khuyên"
 			],
-			"answer": "Vì thích giúp người khác học",
+			"answer": "Vì cô ấy thích giúp mọi người học",
 			"optionFeedback": [
-				"Emma không nói về ngày nghỉ.",
-				"Emma không nói gần nhà.",
-				"Đúng. `I enjoy helping people learn`.",
-				"Emma không nói về lương."
+				"Emma không nói về lương.",
+				"Emma không nói về khoảng cách.",
+				"Đúng. Emma nói `I enjoy helping people learn new things`.",
+				"Emma không nhắc đến bạn bè."
 			],
 			"localized": {
 				"title": {
@@ -607,38 +535,38 @@
 				},
 				"options": [
 					{
-						"vi": "Vì được nghỉ nhiều",
-						"en": "Because of long holidays"
+						"vi": "Vì lương cao",
+						"en": "Because the pay is high"
 					},
 					{
-						"vi": "Vì gần nhà",
+						"vi": "Vì ở gần nhà",
 						"en": "Because it is near home"
 					},
 					{
-						"vi": "Vì thích giúp người khác học",
-						"en": "Because Emma enjoys helping people learn"
+						"vi": "Vì cô ấy thích giúp mọi người học",
+						"en": "Because she enjoys helping people learn"
 					},
 					{
-						"vi": "Vì lương cao",
-						"en": "Because of good pay"
+						"vi": "Vì bạn bè khuyên",
+						"en": "Because her friends told her"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không nói về ngày nghỉ.",
-						"en": "Emma does not mention holidays."
-					},
-					{
-						"vi": "Emma không nói gần nhà.",
-						"en": "Emma does not say that."
-					},
-					{
-						"vi": "Đúng. `I enjoy helping people learn`.",
-						"en": "Correct. Emma enjoys helping people learn."
-					},
-					{
 						"vi": "Emma không nói về lương.",
 						"en": "Emma does not mention pay."
+					},
+					{
+						"vi": "Emma không nói về khoảng cách.",
+						"en": "Emma does not mention distance."
+					},
+					{
+						"vi": "Đúng. Emma nói `I enjoy helping people learn new things`.",
+						"en": "Correct. Emma says `I enjoy helping people learn new things`."
+					},
+					{
+						"vi": "Emma không nhắc đến bạn bè.",
+						"en": "Emma does not mention friends."
 					}
 				]
 			},
@@ -646,6 +574,81 @@
 			"transcript": "I chose it because I enjoy helping people learn new things.",
 			"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben nói `I meet many people too` để làm gì?",
+			"options": [
+				"Để khoe mình nổi tiếng",
+				"Để nói công việc của anh cũng được gặp nhiều người",
+				"Để nhờ Emma giới thiệu bạn",
+				"Để nói anh không thích công việc"
+			],
+			"answer": "Để nói công việc của anh cũng được gặp nhiều người",
+			"optionFeedback": [
+				"Ben không khoe.",
+				"Đúng. Ben so sánh công việc của mình với của Emma.",
+				"Ben không nhờ giới thiệu.",
+				"Ben không nói ghét công việc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben nói `I meet many people too` để làm gì?",
+					"en": "Why does Ben say `I meet many people too`?"
+				},
+				"options": [
+					{
+						"vi": "Để khoe mình nổi tiếng",
+						"en": "To show he is famous"
+					},
+					{
+						"vi": "Để nói công việc của anh cũng được gặp nhiều người",
+						"en": "To say his job also lets him meet many people"
+					},
+					{
+						"vi": "Để nhờ Emma giới thiệu bạn",
+						"en": "To ask Emma to introduce friends"
+					},
+					{
+						"vi": "Để nói anh không thích công việc",
+						"en": "To say he dislikes his job"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không khoe.",
+						"en": "Ben is not bragging."
+					},
+					{
+						"vi": "Đúng. Ben so sánh công việc của mình với của Emma.",
+						"en": "Correct. Ben compares his job to Emma's."
+					},
+					{
+						"vi": "Ben không nhờ giới thiệu.",
+						"en": "Ben does not ask for introductions."
+					},
+					{
+						"vi": "Ben không nói ghét công việc.",
+						"en": "Ben does not say he dislikes it."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "My job is different, but I meet many people too.",
+			"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `It's ___ than the last place.`",
-			"options": [
-				"`busier`",
-				"`more busy`",
-				"`busyer`",
-				"`busiest`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`busier`",
+			"question": "Chọn từ đúng: `This road is ___ than that road.`",
+			"options": [
+				"`wide`",
+				"`widest`",
+				"`more wide`",
+				"`wider`"
+			],
+			"answer": "`wider`",
 			"optionFeedback": [
-				"Đúng. `busy` đổi y thành `i` rồi thêm `-er`.",
-				"`busy` thêm `-er`, không dùng `more` ở đây.",
-				"Phải đổi y thành i.",
-				"`busiest` là “đông nhất”."
+				"`wide` là dạng gốc, chưa so sánh.",
+				"`widest` là so sánh nhất, không đi với `than`.",
+				"Từ ngắn như wide không dùng `more`.",
+				"Đúng. Từ ngắn thêm -r để so sánh hơn: `wider than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `It's ___ than the last place.`",
-					"en": "Choose the correct word: `It's ___ than the last place.`"
+					"vi": "Chọn từ đúng: `This road is ___ than that road.`",
+					"en": "Choose the correct word: `This road is ___ than that road.`"
 				},
 				"options": [
 					{
-						"vi": "`busier`",
-						"en": "`busier`"
+						"vi": "`wide`",
+						"en": "`wide`"
 					},
 					{
-						"vi": "`more busy`",
-						"en": "`more busy`"
+						"vi": "`widest`",
+						"en": "`widest`"
 					},
 					{
-						"vi": "`busyer`",
-						"en": "`busyer`"
+						"vi": "`more wide`",
+						"en": "`more wide`"
 					},
 					{
-						"vi": "`busiest`",
-						"en": "`busiest`"
+						"vi": "`wider`",
+						"en": "`wider`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `busy` đổi y thành `i` rồi thêm `-er`.",
-						"en": "Correct. `busy` changes y to `i` and adds `-er`."
+						"vi": "`wide` là dạng gốc, chưa so sánh.",
+						"en": "`wide` is the base form, not a comparison."
 					},
 					{
-						"vi": "`busy` thêm `-er`, không dùng `more` ở đây.",
-						"en": "`busy` takes `-er` here."
+						"vi": "`widest` là so sánh nhất, không đi với `than`.",
+						"en": "`widest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Phải đổi y thành i.",
-						"en": "Change y to i."
+						"vi": "Từ ngắn như wide không dùng `more`.",
+						"en": "Short words like wide do not use `more`."
 					},
 					{
-						"vi": "`busiest` là “đông nhất”.",
-						"en": "`busiest` is for more than two."
+						"vi": "Đúng. Từ ngắn thêm -r để so sánh hơn: `wider than`.",
+						"en": "Correct. Short words add -r or -er to compare: `wider than`."
 					}
 				]
 			},
@@ -834,12 +841,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`have to` = phải.",
+						"`have to` = phải. `What do you have to do` = bạn phải làm gì.",
 						"“when” = khi.",
 						"“crowded” = đông đúc."
 					],
 					"en": [
-						"`have to` means must.",
+						"`have to` means must. `What do you have to do` asks about duties.",
 						"“when” tells the time.",
 						"“crowded” means full of people."
 					]
@@ -847,17 +854,17 @@
 			},
 			"parts": [
 				"What do you ",
-				" to do ",
+				" do ",
 				" the café gets ",
 				"?"
 			],
 			"answers": [
-				"have",
+				"have to",
 				"when",
 				"crowded"
 			],
 			"blankFeedback": [
-				"`have to` = phải.",
+				"`have to` = phải. `What do you have to do` = bạn phải làm gì.",
 				"“when” = khi.",
 				"“crowded” = đông đúc."
 			],
@@ -916,6 +923,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Ben phải làm gì khi quán đông?",
+			"options": [
+				"Lau bàn thật nhanh",
+				"Gọi thêm nhân viên",
+				"Làm đồ uống nhanh và nhớ mọi đơn",
+				"Đóng cửa sớm"
+			],
+			"answer": "Làm đồ uống nhanh và nhớ mọi đơn",
+			"optionFeedback": [
+				"Ben không nói về lau bàn.",
+				"Ben không nói gọi thêm người.",
+				"Đúng. Ben nói `make drinks quickly and remember every order`.",
+				"Ben không nói đóng cửa."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben phải làm gì khi quán đông?",
+					"en": "What does Ben have to do when the café is crowded?"
+				},
+				"options": [
+					{
+						"vi": "Lau bàn thật nhanh",
+						"en": "Clean tables quickly"
+					},
+					{
+						"vi": "Gọi thêm nhân viên",
+						"en": "Call more workers"
+					},
+					{
+						"vi": "Làm đồ uống nhanh và nhớ mọi đơn",
+						"en": "Make drinks quickly and remember every order"
+					},
+					{
+						"vi": "Đóng cửa sớm",
+						"en": "Close early"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ben không nói về lau bàn.",
+						"en": "Ben does not talk about cleaning."
+					},
+					{
+						"vi": "Ben không nói gọi thêm người.",
+						"en": "Ben does not say to call workers."
+					},
+					{
+						"vi": "Đúng. Ben nói `make drinks quickly and remember every order`.",
+						"en": "Correct. Ben says `make drinks quickly and remember every order`."
+					},
+					{
+						"vi": "Ben không nói đóng cửa.",
+						"en": "Ben does not say to close."
+					}
+				]
+			},
+			"speaker": "Ben",
+			"transcript": "I have to make drinks quickly and remember every order.",
+			"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
+			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -931,31 +1017,26 @@
 				"blankFeedback": {
 					"vi": [
 						"`take a break` = nghỉ một lát.",
-						"“break” = giờ nghỉ.",
-						"“if” = nếu."
+						"`short break` = giờ nghỉ ngắn. Emma khuyên Ben nghỉ một chút."
 					],
 					"en": [
 						"“take” is used with a break.",
-						"“break” is a short rest.",
-						"“if” sets a condition."
+						"`short break` means a little rest. Emma tells Ben to rest a bit."
 					]
 				}
 			},
 			"parts": [
 				"You should ",
-				" a short ",
-				" ",
-				" you feel too tired."
+				" a ",
+				" if you feel too tired."
 			],
 			"answers": [
 				"take",
-				"break",
-				"if"
+				"short break"
 			],
 			"blankFeedback": [
 				"`take a break` = nghỉ một lát.",
-				"“break” = giờ nghỉ.",
-				"“if” = nếu."
+				"`short break` = giờ nghỉ ngắn. Emma khuyên Ben nghỉ một chút."
 			],
 			"speaker": "Emma",
 			"transcript": "You should take a short break if you feel too tired.",
@@ -963,24 +1044,28 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ take a short break.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should taking`",
-				"`should`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Emma nói `You should take a short break` để làm gì?",
+			"options": [
+				"Để khuyên Ben nghỉ một chút",
+				"Để bảo Ben nghỉ việc",
+				"Để hỏi giờ Ben nghỉ",
+				"Để nhờ Ben làm giúp"
+			],
+			"answer": "Để khuyên Ben nghỉ một chút",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc.",
-				"Đúng. `should + động từ` dùng để khuyên."
+				"Đúng. Emma lo Ben quá mệt.",
+				"Emma chỉ bảo nghỉ ngắn, không phải nghỉ việc.",
+				"Emma không hỏi giờ.",
+				"Emma không nhờ làm giúp."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1077,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ take a short break.`",
-					"en": "Choose the correct word: `You ___ take a short break.`"
+					"vi": "Emma nói `You should take a short break` để làm gì?",
+					"en": "Why does Emma say `You should take a short break`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để khuyên Ben nghỉ một chút",
+						"en": "To advise Ben to rest a little"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để bảo Ben nghỉ việc",
+						"en": "To tell Ben to quit"
 					},
 					{
-						"vi": "`should taking`",
-						"en": "`should taking`"
+						"vi": "Để hỏi giờ Ben nghỉ",
+						"en": "To ask when Ben rests"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để nhờ Ben làm giúp",
+						"en": "To ask Ben for help"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Đúng. Emma lo Ben quá mệt.",
+						"en": "Correct. Emma worries Ben is too tired."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Emma chỉ bảo nghỉ ngắn, không phải nghỉ việc.",
+						"en": "Emma says a short break, not quitting."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Emma không hỏi giờ.",
+						"en": "Emma does not ask the time."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Emma không nhờ làm giúp.",
+						"en": "Emma does not ask for help."
 					}
 				]
 			},
@@ -1038,7 +1123,7 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/emma-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1171,24 @@
 			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `You should take a short break if you feel too tired.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I taught four classes.",
-				"Why did you choose that job?",
-				"I know, but there isn't always time for a break.",
-				"Teaching sounds hard."
-			],
-			"answer": "I know, but there isn't always time for a break.",
-			"optionFeedback": [
-				"Đây là lời của Emma.",
-				"Đây là câu hỏi lúc trước.",
-				"Đúng. Ben đồng ý nhưng nói khó có giờ nghỉ.",
-				"Câu này không đáp lời khuyên."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma nói `You should take a short break if you feel too tired.` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma says `You should take a short break if you feel too tired.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I taught four classes.",
-						"en": "I taught four classes."
-					},
-					{
-						"vi": "Why did you choose that job?",
-						"en": "Why did you choose that job?"
-					},
-					{
-						"vi": "I know, but there isn't always time for a break.",
-						"en": "I know, but there isn't always time for a break."
-					},
-					{
-						"vi": "Teaching sounds hard.",
-						"en": "Teaching sounds hard."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là lời của Emma.",
-						"en": "That is Emma's line."
-					},
-					{
-						"vi": "Đây là câu hỏi lúc trước.",
-						"en": "This is an earlier question."
-					},
-					{
-						"vi": "Đúng. Ben đồng ý nhưng nói khó có giờ nghỉ.",
-						"en": "Correct. Ben agrees but says time is short."
-					},
-					{
-						"vi": "Câu này không đáp lời khuyên.",
-						"en": "This does not answer the advice."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "I know, but there isn't always time for a break.",
-			"scene": "/dialogue/greetings-and-introductions/talking-about-your-job/bg-v2.webp",
-			"audioUrl": "/dialogue/greetings-and-introductions-a2-v4/talking-about-your-job/audio/ben-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi câu này để làm gì?",
+			"question": "Emma hỏi `Could I visit you after class on Friday afternoon?` Câu đáp nào hợp nhất?",
 			"options": [
-				"Để xin nghỉ dạy",
-				"Để xin ghé thăm Ben",
-				"Để hỏi giờ tan làm của mình",
-				"Để mời Ben đến lớp"
+				"I taught four classes today.",
+				"Sure. Come after your class.",
+				"I work at the café.",
+				"The drinks are ready."
 			],
-			"answer": "Để xin ghé thăm Ben",
+			"answer": "Sure. Come after your class.",
 			"optionFeedback": [
-				"Emma không xin nghỉ.",
-				"Đúng. `Could I visit you…?` là xin ghé.",
-				"Emma đang hỏi Ben.",
-				"Emma muốn đến quán."
+				"Câu này nói về hôm nay, không đáp lại.",
+				"Đúng. Ben đồng ý cho Emma đến.",
+				"Câu này chỉ nói nơi làm việc.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1200,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi câu này để làm gì?",
-					"en": "Why does Emma ask this?"
+					"vi": "Emma hỏi `Could I visit you after class on Friday afternoon?` Câu đáp nào hợp nhất?",
+					"en": "Emma asks `Could I visit you after class on Friday afternoon?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để xin nghỉ dạy",
-						"en": "To ask for a day off"
+						"vi": "I taught four classes today.",
+						"en": "I taught four classes today."
 					},
 					{
-						"vi": "Để xin ghé thăm Ben",
-						"en": "To ask to visit Ben"
+						"vi": "Sure. Come after your class.",
+						"en": "Sure. Come after your class."
 					},
 					{
-						"vi": "Để hỏi giờ tan làm của mình",
-						"en": "To ask when class ends"
+						"vi": "I work at the café.",
+						"en": "I work at the café."
 					},
 					{
-						"vi": "Để mời Ben đến lớp",
-						"en": "To invite Ben to class"
+						"vi": "The drinks are ready.",
+						"en": "The drinks are ready."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma không xin nghỉ.",
-						"en": "Emma does not ask for leave."
+						"vi": "Câu này nói về hôm nay, không đáp lại.",
+						"en": "This is about today, not a reply."
 					},
 					{
-						"vi": "Đúng. `Could I visit you…?` là xin ghé.",
-						"en": "Correct. Emma asks to visit."
+						"vi": "Đúng. Ben đồng ý cho Emma đến.",
+						"en": "Correct. Ben agrees that Emma can visit."
 					},
 					{
-						"vi": "Emma đang hỏi Ben.",
-						"en": "Emma is asking Ben."
+						"vi": "Câu này chỉ nói nơi làm việc.",
+						"en": "This only says where he works."
 					},
 					{
-						"vi": "Emma muốn đến quán.",
-						"en": "Emma wants to go to the café."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1252,12 +1262,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“save” = giữ chỗ, để dành.",
-						"“quiet” = yên tĩnh.",
+						"`quiet table` = bàn yên tĩnh. Ben giữ chỗ cho Emma chấm bài.",
 						"“window” = cửa sổ."
 					],
 					"en": [
 						"“save” means keep for someone.",
-						"“quiet” means not noisy.",
+						"`quiet table` means a table with little noise. Ben keeps one for Emma.",
 						"“window” lets light in."
 					]
 				}
@@ -1265,17 +1275,17 @@
 			"parts": [
 				"Of course. I'll ",
 				" a ",
-				" table for you near the ",
+				" for you near the ",
 				"."
 			],
 			"answers": [
 				"save",
-				"quiet",
+				"quiet table",
 				"window"
 			],
 			"blankFeedback": [
 				"“save” = giữ chỗ, để dành.",
-				"“quiet” = yên tĩnh.",
+				"`quiet table` = bàn yên tĩnh. Ben giữ chỗ cho Emma chấm bài.",
 				"“window” = cửa sổ."
 			],
 			"speaker": "Ben",
@@ -1287,21 +1297,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Of course. I'll save a quiet table for you near the window.` Câu đáp nào tự nhiên nhất?",
+			"question": "Emma sẽ làm gì ở quán của Ben?",
 			"options": [
-				"Great, I can mark homework there while you are working.",
-				"Yes, I taught four classes.",
-				"My job is different.",
-				"There isn't time for a break."
+				"Uống ba ly cà phê",
+				"Học nấu ăn",
+				"Chơi trò chơi",
+				"Chấm bài tập"
 			],
-			"answer": "Great, I can mark homework there while you are working.",
+			"answer": "Chấm bài tập",
 			"optionFeedback": [
-				"Đúng. Emma vui và nói sẽ chấm bài ở đó.",
-				"Câu này trả lời về buổi dạy.",
-				"Đây là lời của Ben.",
-				"Câu này nói về giờ nghỉ."
+				"Emma không nói về cà phê.",
+				"Emma không học nấu ăn.",
+				"Emma không nói về trò chơi.",
+				"Đúng. Emma nói `I can mark homework there`."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1323,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Of course. I'll save a quiet table for you near the window.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Of course. I'll save a quiet table for you near the window.` Which reply sounds most natural?"
+					"vi": "Emma sẽ làm gì ở quán của Ben?",
+					"en": "What will Emma do at Ben's café?"
 				},
 				"options": [
 					{
-						"vi": "Great, I can mark homework there while you are working.",
-						"en": "Great, I can mark homework there while you are working."
+						"vi": "Uống ba ly cà phê",
+						"en": "Drink three coffees"
 					},
 					{
-						"vi": "Yes, I taught four classes.",
-						"en": "Yes, I taught four classes."
+						"vi": "Học nấu ăn",
+						"en": "Learn to cook"
 					},
 					{
-						"vi": "My job is different.",
-						"en": "My job is different."
+						"vi": "Chơi trò chơi",
+						"en": "Play games"
 					},
 					{
-						"vi": "There isn't time for a break.",
-						"en": "There isn't time for a break."
+						"vi": "Chấm bài tập",
+						"en": "Mark homework"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma vui và nói sẽ chấm bài ở đó.",
-						"en": "Correct. Emma is happy and will mark homework there."
+						"vi": "Emma không nói về cà phê.",
+						"en": "Emma does not mention coffee."
 					},
 					{
-						"vi": "Câu này trả lời về buổi dạy.",
-						"en": "This answers about teaching."
+						"vi": "Emma không học nấu ăn.",
+						"en": "Emma does not learn cooking."
 					},
 					{
-						"vi": "Đây là lời của Ben.",
-						"en": "That is Ben's line."
+						"vi": "Emma không nói về trò chơi.",
+						"en": "Emma does not mention games."
 					},
 					{
-						"vi": "Câu này nói về giờ nghỉ.",
-						"en": "This is about breaks."
+						"vi": "Đúng. Emma nói `I can mark homework there`.",
+						"en": "Correct. Emma says `I can mark homework there`."
 					}
 				]
 			},

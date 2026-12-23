@@ -129,15 +129,21 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	}, [canBlink]);
 
 	// The new clip only has its audio source after React renders, so play it from the effect below.
-	function goToClip(index, delay) {
+	function goToClip(index, delay, instant = false) {
 		const nextImage = clips?.[index]?.character?.image;
-		if (characterImage && nextImage && nextImage !== characterImage) {
+		if (!instant && characterImage && nextImage && nextImage !== characterImage) {
 			setLeavingCharacter({ image: characterImage, name: clip.character?.name });
 			setAnimateEnter(true);
 			window.clearTimeout(leaveTimer.current);
 			leaveTimer.current = window.setTimeout(() => setLeavingCharacter(null), 450);
 			// The new speaker only slides in once the old one has gone, and the voice waits for it.
 			delay = Math.max(delay, 850);
+		}
+		// A restart shows the first speaker straight away, with no old character fading out.
+		if (instant) {
+			window.clearTimeout(leaveTimer.current);
+			setLeavingCharacter(null);
+			setAnimateEnter(false);
 		}
 		playClipRef.current = delay;
 		setClipIndex(index);
@@ -159,7 +165,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		const audio = audioRef.current;
 		if (!audio) return;
 
-		if (clipIndex > 0 && audio.ended) return goToClip(0, 0);
+		if (clipIndex > 0 && audio.ended) return goToClip(0, 0, true);
 
 		const delay = showCharacter ? 0 : 450;
 		setShowCharacter(true);
@@ -192,7 +198,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 		const audio = audioRef.current;
 		if (!audio) return;
 
-		if (clipIndex > 0) return goToClip(0, 0);
+		if (clipIndex > 0) return goToClip(0, 0, true);
 
 		audio.currentTime = 0;
 		audio.playbackRate = playbackRateRef.current;

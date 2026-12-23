@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma ra bãi taxi. Tài xế Leo chở họ vào trung tâm Chicago, nói giá tiền và cho họ xuống trước khách sạn.",
 		"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
 		"thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/getting-a-taxi.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -295,30 +295,30 @@
 				"blankFeedback": {
 					"vi": [
 						"`That's okay.` = không sao.",
-						"`in a hurry` = đang vội.",
+						"`in a hurry` = vội. `not in a hurry` là không vội.",
 						"“tired” = mệt."
 					],
 					"en": [
 						"`That's okay.` means no problem.",
-						"`in a hurry` means needing to be quick.",
+						"`in a hurry` means rushing. `not in a hurry` means there is no rush.",
 						"“tired” means needing rest."
 					]
 				}
 			},
 			"parts": [
 				"That's ",
-				". We're not in a ",
+				". We're not ",
 				", and I'm ",
 				"."
 			],
 			"answers": [
 				"okay",
-				"hurry",
+				"in a hurry",
 				"tired"
 			],
 			"blankFeedback": [
 				"`That's okay.` = không sao.",
-				"`in a hurry` = đang vội.",
+				"`in a hurry` = vội. `not in a hurry` là không vội.",
 				"“tired” = mệt."
 			],
 			"speaker": "Ben",
@@ -426,21 +426,25 @@
 			"id": 5,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Leo hỏi `Where are you going?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Keep the change.",
-				"To the Lake Hotel on Main Street.",
-				"We landed an hour ago.",
-				"It's twenty-two dollars."
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "To the Lake Hotel on Main Street.",
+			"question": "Emma và Ben muốn đến đâu?",
+			"options": [
+				"Sân bay khác",
+				"Nhà của Ben",
+				"Bờ hồ",
+				"Khách sạn Lake trên đường Main"
+			],
+			"answer": "Khách sạn Lake trên đường Main",
 			"optionFeedback": [
-				"Đây là lời nói khi trả tiền.",
-				"Đúng. Emma nói điểm đến.",
-				"Câu này không trả lời câu hỏi đi đâu.",
-				"Đây là giá tiền, chưa hợp lúc này."
+				"Họ vừa đến sân bay, không đi sân bay khác.",
+				"Họ ở khách sạn, không về nhà Ben.",
+				"Hồ là nơi Leo gợi ý đi sau.",
+				"Đúng. Emma nói `To the Lake Hotel on Main Street`."
 			],
 			"localized": {
 				"title": {
@@ -452,43 +456,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Leo hỏi `Where are you going?` Câu đáp nào tự nhiên nhất?",
-					"en": "Leo asks `Where are you going?` Which reply sounds most natural?"
+					"vi": "Emma và Ben muốn đến đâu?",
+					"en": "Where do Emma and Ben want to go?"
 				},
 				"options": [
 					{
-						"vi": "Keep the change.",
-						"en": "Keep the change."
+						"vi": "Sân bay khác",
+						"en": "Another airport"
 					},
 					{
-						"vi": "To the Lake Hotel on Main Street.",
-						"en": "To the Lake Hotel on Main Street."
+						"vi": "Nhà của Ben",
+						"en": "Ben's home"
 					},
 					{
-						"vi": "We landed an hour ago.",
-						"en": "We landed an hour ago."
+						"vi": "Bờ hồ",
+						"en": "The lake shore"
 					},
 					{
-						"vi": "It's twenty-two dollars.",
-						"en": "It's twenty-two dollars."
+						"vi": "Khách sạn Lake trên đường Main",
+						"en": "The Lake Hotel on Main Street"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là lời nói khi trả tiền.",
-						"en": "This is what you say when paying."
+						"vi": "Họ vừa đến sân bay, không đi sân bay khác.",
+						"en": "They have just arrived and are not going to another airport."
 					},
 					{
-						"vi": "Đúng. Emma nói điểm đến.",
-						"en": "Correct. Emma gives the destination."
+						"vi": "Họ ở khách sạn, không về nhà Ben.",
+						"en": "They are staying at a hotel, not at Ben's home."
 					},
 					{
-						"vi": "Câu này không trả lời câu hỏi đi đâu.",
-						"en": "This does not answer where they are going."
+						"vi": "Hồ là nơi Leo gợi ý đi sau.",
+						"en": "The lake is something Leo suggests later."
 					},
 					{
-						"vi": "Đây là giá tiền, chưa hợp lúc này.",
-						"en": "This is a price, too early now."
+						"vi": "Đúng. Emma nói `To the Lake Hotel on Main Street`.",
+						"en": "Correct. Emma says `To the Lake Hotel on Main Street`."
 					}
 				]
 			},
@@ -513,12 +517,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“twenty” = hai mươi.",
+						"`twenty minutes` = hai mươi phút. Cụm này nói thời gian chuyến đi.",
 						"“but” nối hai ý trái nhau: chỉ hai mươi phút nhưng có nhiều xe.",
 						"“traffic” = giao thông, xe cộ trên đường."
 					],
 					"en": [
-						"“twenty” is 20.",
+						"`twenty minutes` is the length of the trip.",
 						"“but” joins two ideas that contrast: short time, but lots of cars.",
 						"“traffic” is the cars on the road."
 					]
@@ -526,17 +530,17 @@
 			},
 			"parts": [
 				"About ",
-				" minutes, ",
+				", ",
 				" there is a lot of ",
 				" downtown."
 			],
 			"answers": [
-				"twenty",
+				"twenty minutes",
 				"but",
 				"traffic"
 			],
 			"blankFeedback": [
-				"“twenty” = hai mươi.",
+				"`twenty minutes` = hai mươi phút. Cụm này nói thời gian chuyến đi.",
 				"“but” nối hai ý trái nhau: chỉ hai mươi phút nhưng có nhiều xe.",
 				"“traffic” = giao thông, xe cộ trên đường."
 			],
@@ -551,19 +555,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Chuyến taxi mất khoảng bao lâu?",
-			"options": [
-				"Mười phút",
-				"Mười lăm phút",
-				"Hai mươi phút",
-				"Ba mươi phút"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "Hai mươi phút",
+			"question": "Chuyến đi mất khoảng bao lâu?",
+			"options": [
+				"Khoảng hai giờ",
+				"Khoảng hai mươi phút",
+				"Khoảng năm phút",
+				"Khoảng một giờ"
+			],
+			"answer": "Khoảng hai mươi phút",
 			"optionFeedback": [
-				"Con số này sai. Leo nói `twenty minutes`.",
-				"Con số này sai. Leo nói `twenty minutes`.",
+				"Con số này quá dài, là hai mươi phút.",
 				"Đúng. Leo nói `About twenty minutes`.",
-				"Con số này sai. Leo nói `twenty minutes`."
+				"Con số này quá ngắn, vì đường đông.",
+				"Leo không nói một giờ."
 			],
 			"localized": {
 				"title": {
@@ -575,43 +583,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chuyến taxi mất khoảng bao lâu?",
-					"en": "About how long will the taxi ride take?"
+					"vi": "Chuyến đi mất khoảng bao lâu?",
+					"en": "How long will the ride take?"
 				},
 				"options": [
 					{
-						"vi": "Mười phút",
-						"en": "Ten minutes"
+						"vi": "Khoảng hai giờ",
+						"en": "About two hours"
 					},
 					{
-						"vi": "Mười lăm phút",
-						"en": "Fifteen minutes"
+						"vi": "Khoảng hai mươi phút",
+						"en": "About twenty minutes"
 					},
 					{
-						"vi": "Hai mươi phút",
-						"en": "Twenty minutes"
+						"vi": "Khoảng năm phút",
+						"en": "About five minutes"
 					},
 					{
-						"vi": "Ba mươi phút",
-						"en": "Thirty minutes"
+						"vi": "Khoảng một giờ",
+						"en": "About one hour"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Con số này sai. Leo nói `twenty minutes`.",
-						"en": "This is wrong. Leo says `twenty minutes`."
-					},
-					{
-						"vi": "Con số này sai. Leo nói `twenty minutes`.",
-						"en": "This is wrong. Leo says `twenty minutes`."
+						"vi": "Con số này quá dài, là hai mươi phút.",
+						"en": "This is too long, it is twenty minutes."
 					},
 					{
 						"vi": "Đúng. Leo nói `About twenty minutes`.",
 						"en": "Correct. Leo says `About twenty minutes`."
 					},
 					{
-						"vi": "Con số này sai. Leo nói `twenty minutes`.",
-						"en": "This is wrong. Leo says `twenty minutes`."
+						"vi": "Con số này quá ngắn, vì đường đông.",
+						"en": "This is too short, because traffic is heavy."
+					},
+					{
+						"vi": "Leo không nói một giờ.",
+						"en": "Leo does not say one hour."
 					}
 				]
 			},
@@ -637,30 +645,30 @@
 				"blankFeedback": {
 					"vi": [
 						"`No problem.` = không sao.",
-						"“comfortable” = thoải mái. `more comfortable` = thoải mái hơn.",
+						"`more comfortable` = thoải mái hơn. Với từ dài, dùng `more` rồi `than`.",
 						"“train” = tàu hoả."
 					],
 					"en": [
 						"`No problem.` means it is fine.",
-						"“comfortable” means easy and pleasant. `more comfortable` means more pleasant.",
+						"`more comfortable` means more at ease. With long words, use `more` and then `than`.",
 						"“train” is a vehicle on rails."
 					]
 				}
 			},
 			"parts": [
 				"No ",
-				". A taxi is more ",
+				". A taxi is ",
 				" than the ",
 				", anyway."
 			],
 			"answers": [
 				"problem",
-				"comfortable",
+				"more comfortable",
 				"train"
 			],
 			"blankFeedback": [
 				"`No problem.` = không sao.",
-				"“comfortable” = thoải mái. `more comfortable` = thoải mái hơn.",
+				"`more comfortable` = thoải mái hơn. Với từ dài, dùng `more` rồi `than`.",
 				"“train” = tàu hoả."
 			],
 			"speaker": "Ben",
@@ -674,19 +682,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `A taxi is more comfortable ___ the train.`",
-			"options": [
-				"`that`",
-				"`than`",
-				"`then`",
-				"`as`"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "`than`",
+			"question": "Chọn cụm đúng: `This hotel is ___ than that hotel.`",
+			"options": [
+				"`more expensive`",
+				"`expensive`",
+				"`expensiver`",
+				"`most expensive`"
+			],
+			"answer": "`more expensive`",
 			"optionFeedback": [
-				"`that` không dùng để so sánh.",
-				"Đúng. So sánh hơn dùng `more + tính từ + than`.",
-				"`then` nghĩa là sau đó, không phải so sánh.",
-				"`as` dùng ở dạng `as ... as`, không dùng ở đây."
+				"Đúng. Từ dài dùng `more` + từ đó + `than`.",
+				"`expensive` là dạng gốc, chưa so sánh.",
+				"Từ dài không thêm -er.",
+				"`most` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -698,43 +710,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `A taxi is more comfortable ___ the train.`",
-					"en": "Choose the correct word: `A taxi is more comfortable ___ the train.`"
+					"vi": "Chọn cụm đúng: `This hotel is ___ than that hotel.`",
+					"en": "Choose the correct phrase: `This hotel is ___ than that hotel.`"
 				},
 				"options": [
 					{
-						"vi": "`that`",
-						"en": "`that`"
+						"vi": "`more expensive`",
+						"en": "`more expensive`"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "`expensive`",
+						"en": "`expensive`"
 					},
 					{
-						"vi": "`then`",
-						"en": "`then`"
+						"vi": "`expensiver`",
+						"en": "`expensiver`"
 					},
 					{
-						"vi": "`as`",
-						"en": "`as`"
+						"vi": "`most expensive`",
+						"en": "`most expensive`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`that` không dùng để so sánh.",
-						"en": "`that` is not used to compare."
+						"vi": "Đúng. Từ dài dùng `more` + từ đó + `than`.",
+						"en": "Correct. Long words use `more` + the word + `than`."
 					},
 					{
-						"vi": "Đúng. So sánh hơn dùng `more + tính từ + than`.",
-						"en": "Correct. The comparison is `more + adjective + than`."
+						"vi": "`expensive` là dạng gốc, chưa so sánh.",
+						"en": "`expensive` is the base form, not a comparison."
 					},
 					{
-						"vi": "`then` nghĩa là sau đó, không phải so sánh.",
-						"en": "`then` means after that, not a comparison."
+						"vi": "Từ dài không thêm -er.",
+						"en": "Long words do not take -er."
 					},
 					{
-						"vi": "`as` dùng ở dạng `as ... as`, không dùng ở đây.",
-						"en": "`as` is for `as ... as`, not here."
+						"vi": "`most` là so sánh nhất, không đi với `than`.",
+						"en": "`most` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -745,6 +757,81 @@
 		},
 		{
 			"id": 10,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Leo hỏi `Is this your first visit to Chicago?` để làm gì?",
+			"options": [
+				"Để tính thêm tiền",
+				"Để hỏi đường đến khách sạn",
+				"Để trò chuyện và biết họ có phải khách mới không",
+				"Để từ chối chở họ"
+			],
+			"answer": "Để trò chuyện và biết họ có phải khách mới không",
+			"optionFeedback": [
+				"Leo không nói về tiền ở đây.",
+				"Leo đã biết đường rồi.",
+				"Đúng. Đây là câu hỏi thân thiện của tài xế.",
+				"Leo đang chở họ rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Leo hỏi `Is this your first visit to Chicago?` để làm gì?",
+					"en": "Why does Leo ask `Is this your first visit to Chicago?`"
+				},
+				"options": [
+					{
+						"vi": "Để tính thêm tiền",
+						"en": "To charge more money"
+					},
+					{
+						"vi": "Để hỏi đường đến khách sạn",
+						"en": "To ask the way to the hotel"
+					},
+					{
+						"vi": "Để trò chuyện và biết họ có phải khách mới không",
+						"en": "To chat and learn if they are new visitors"
+					},
+					{
+						"vi": "Để từ chối chở họ",
+						"en": "To refuse the ride"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Leo không nói về tiền ở đây.",
+						"en": "Leo is not talking about money here."
+					},
+					{
+						"vi": "Leo đã biết đường rồi.",
+						"en": "Leo already knows the way."
+					},
+					{
+						"vi": "Đúng. Đây là câu hỏi thân thiện của tài xế.",
+						"en": "Correct. It is a friendly question from the driver."
+					},
+					{
+						"vi": "Leo đang chở họ rồi.",
+						"en": "Leo is already driving them."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "That's true. Is this your first visit to Chicago?",
+			"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/leo-03.mp3"
+		},
+		{
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -792,24 +879,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/emma-03.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben và Emma hạ cánh cách đây bao lâu?",
-			"options": [
-				"Nửa tiếng",
-				"Một tiếng",
-				"Hai tiếng",
-				"Một ngày"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Một tiếng",
+			"question": "Ai lớn lên ở Chicago?",
+			"options": [
+				"Emma",
+				"Leo",
+				"Ben",
+				"Cả hai người"
+			],
+			"answer": "Ben",
 			"optionFeedback": [
-				"Con số này sai. Emma nói `an hour ago`.",
-				"Đúng. Emma nói `We landed an hour ago`.",
-				"Con số này sai. Emma nói `an hour ago`.",
-				"Họ mới đến hôm nay."
+				"Emma nói đây là lần đầu của mình.",
+				"Leo là tài xế, câu này không nói về anh.",
+				"Đúng. Emma nói `Ben grew up here`.",
+				"Emma mới đến lần đầu."
 			],
 			"localized": {
 				"title": {
@@ -821,43 +912,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben và Emma hạ cánh cách đây bao lâu?",
-					"en": "How long ago did Ben and Emma land?"
+					"vi": "Ai lớn lên ở Chicago?",
+					"en": "Who grew up in Chicago?"
 				},
 				"options": [
 					{
-						"vi": "Nửa tiếng",
-						"en": "Half an hour"
+						"vi": "Emma",
+						"en": "Emma"
 					},
 					{
-						"vi": "Một tiếng",
-						"en": "An hour"
+						"vi": "Leo",
+						"en": "Leo"
 					},
 					{
-						"vi": "Hai tiếng",
-						"en": "Two hours"
+						"vi": "Ben",
+						"en": "Ben"
 					},
 					{
-						"vi": "Một ngày",
-						"en": "A day"
+						"vi": "Cả hai người",
+						"en": "Both of them"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Con số này sai. Emma nói `an hour ago`.",
-						"en": "This is wrong. Emma says `an hour ago`."
+						"vi": "Emma nói đây là lần đầu của mình.",
+						"en": "Emma says it is her first time."
 					},
 					{
-						"vi": "Đúng. Emma nói `We landed an hour ago`.",
-						"en": "Correct. Emma says `We landed an hour ago`."
+						"vi": "Leo là tài xế, câu này không nói về anh.",
+						"en": "Leo is the driver, this line is not about him."
 					},
 					{
-						"vi": "Con số này sai. Emma nói `an hour ago`.",
-						"en": "This is wrong. Emma says `an hour ago`."
+						"vi": "Đúng. Emma nói `Ben grew up here`.",
+						"en": "Correct. Emma says `Ben grew up here`."
 					},
 					{
-						"vi": "Họ mới đến hôm nay.",
-						"en": "They just arrived today."
+						"vi": "Emma mới đến lần đầu.",
+						"en": "Emma is a first-time visitor."
 					}
 				]
 			},
@@ -867,7 +958,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/emma-03.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,99 +1006,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/leo-04.mp3"
 		},
 		{
-			"id": 13,
-			"dialogueLineId": 9,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói `You should visit the lake.` để làm gì?",
-			"options": [
-				"Để hỏi giá vé",
-				"Để bảo họ xuống xe",
-				"Để báo đường bị kẹt",
-				"Để gợi ý một nơi nên đến"
-			],
-			"answer": "Để gợi ý một nơi nên đến",
-			"optionFeedback": [
-				"Câu này không nói về tiền vé.",
-				"Leo chưa dừng xe.",
-				"Leo nói về kẹt xe ở lời trước, không phải ở câu này.",
-				"Đúng. `should` là lời khuyên, Leo gợi ý nơi nên đi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Leo nói `You should visit the lake.` để làm gì?",
-					"en": "Why does Leo say `You should visit the lake.`"
-				},
-				"options": [
-					{
-						"vi": "Để hỏi giá vé",
-						"en": "To ask about the ticket price"
-					},
-					{
-						"vi": "Để bảo họ xuống xe",
-						"en": "To tell them to get out"
-					},
-					{
-						"vi": "Để báo đường bị kẹt",
-						"en": "To say the road is blocked"
-					},
-					{
-						"vi": "Để gợi ý một nơi nên đến",
-						"en": "To suggest a place to visit"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này không nói về tiền vé.",
-						"en": "This line is not about ticket prices."
-					},
-					{
-						"vi": "Leo chưa dừng xe.",
-						"en": "Leo has not stopped the car."
-					},
-					{
-						"vi": "Leo nói về kẹt xe ở lời trước, không phải ở câu này.",
-						"en": "Leo talked about traffic earlier, not in this line."
-					},
-					{
-						"vi": "Đúng. `should` là lời khuyên, Leo gợi ý nơi nên đi.",
-						"en": "Correct. `should` gives advice, and Leo suggests a place to go."
-					}
-				]
-			},
-			"speaker": "Leo",
-			"transcript": "Welcome! You should visit the lake. It's beautiful in the evening.",
-			"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/leo-04.mp3"
-		},
-		{
 			"id": 14,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ visit the lake.`",
-			"options": [
-				"`should`",
-				"`shoulds`",
-				"`are`",
-				"`did`"
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "`should`",
+			"question": "Leo nói `You should visit the lake. It's beautiful in the evening.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Thanks. We'll visit it tomorrow.",
+				"How much is the fare?",
+				"Put your bag in the trunk.",
+				"The line looks long."
+			],
+			"answer": "Thanks. We'll visit it tomorrow.",
 			"optionFeedback": [
-				"Đúng. `should + động từ` dùng để cho lời khuyên.",
-				"`should` không thêm -s.",
-				"`are visit` không đúng ngữ pháp.",
-				"`did visit` là quá khứ, còn câu này là lời khuyên."
+				"Đúng. Ben cảm ơn và nói sẽ đi.",
+				"Chưa đến lúc hỏi giá tiền.",
+				"Đây là lời của Leo lúc đầu, không phải lời đáp.",
+				"Câu này nói về hàng chờ taxi lúc trước."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1039,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ visit the lake.`",
-					"en": "Choose the correct word: `You ___ visit the lake.`"
+					"vi": "Leo nói `You should visit the lake. It's beautiful in the evening.` Câu đáp nào tự nhiên nhất?",
+					"en": "Leo says `You should visit the lake. It's beautiful in the evening.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Thanks. We'll visit it tomorrow.",
+						"en": "Thanks. We'll visit it tomorrow."
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "How much is the fare?",
+						"en": "How much is the fare?"
 					},
 					{
-						"vi": "`are`",
-						"en": "`are`"
+						"vi": "Put your bag in the trunk.",
+						"en": "Put your bag in the trunk."
 					},
 					{
-						"vi": "`did`",
-						"en": "`did`"
+						"vi": "The line looks long.",
+						"en": "The line looks long."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `should + động từ` dùng để cho lời khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "Đúng. Ben cảm ơn và nói sẽ đi.",
+						"en": "Correct. Ben thanks him and says they will go."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Chưa đến lúc hỏi giá tiền.",
+						"en": "Too early to ask about the price."
 					},
 					{
-						"vi": "`are visit` không đúng ngữ pháp.",
-						"en": "`are visit` is not correct grammar."
+						"vi": "Đây là lời của Leo lúc đầu, không phải lời đáp.",
+						"en": "This is Leo's earlier request, not a reply."
 					},
 					{
-						"vi": "`did visit` là quá khứ, còn câu này là lời khuyên.",
-						"en": "`did visit` is past, but this line gives advice."
+						"vi": "Câu này nói về hàng chờ taxi lúc trước.",
+						"en": "This is about the taxi line from before."
 					}
 				]
 			},
@@ -1066,6 +1086,81 @@
 		},
 		{
 			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Leo nói `Have a nice stay!` để làm gì?",
+			"options": [
+				"Để đòi tiền",
+				"Để chúc họ ở khách sạn vui vẻ",
+				"Để hỏi họ ở bao lâu",
+				"Để chỉ đường"
+			],
+			"answer": "Để chúc họ ở khách sạn vui vẻ",
+			"optionFeedback": [
+				"Chuyện tiền là ở câu sau.",
+				"Đúng. Đây là lời chúc khi đưa khách đến nơi.",
+				"Câu này là lời chúc, không phải câu hỏi.",
+				"Họ đã đến khách sạn rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Leo nói `Have a nice stay!` để làm gì?",
+					"en": "Why does Leo say `Have a nice stay!`"
+				},
+				"options": [
+					{
+						"vi": "Để đòi tiền",
+						"en": "To ask for money"
+					},
+					{
+						"vi": "Để chúc họ ở khách sạn vui vẻ",
+						"en": "To wish them a good time at the hotel"
+					},
+					{
+						"vi": "Để hỏi họ ở bao lâu",
+						"en": "To ask how long they stay"
+					},
+					{
+						"vi": "Để chỉ đường",
+						"en": "To give directions"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Chuyện tiền là ở câu sau.",
+						"en": "Money comes later."
+					},
+					{
+						"vi": "Đúng. Đây là lời chúc khi đưa khách đến nơi.",
+						"en": "Correct. It is a wish when the guests arrive."
+					},
+					{
+						"vi": "Câu này là lời chúc, không phải câu hỏi.",
+						"en": "This is a wish, not a question."
+					},
+					{
+						"vi": "Họ đã đến khách sạn rồi.",
+						"en": "They have already arrived at the hotel."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "Here we are. This is the Lake Hotel. Have a nice stay!",
+			"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/leo-05.mp3"
+		},
+		{
+			"id": 16,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1080,30 +1175,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`How much` hỏi giá tiền.",
+						"`How much` hỏi giá tiền hoặc số lượng không đếm được.",
 						"“fare” = tiền cước, tiền xe.",
 						"“cash” = tiền mặt."
 					],
 					"en": [
-						"`How much` asks the price.",
+						"`How much` asks about a price or an amount you cannot count.",
 						"“fare” is the money you pay for a trip.",
 						"“cash” is paper money and coins."
 					]
 				}
 			},
 			"parts": [
-				"How ",
+				"",
 				" is the ",
 				", please? I'd like to pay in ",
 				"."
 			],
 			"answers": [
-				"much",
+				"How much",
 				"fare",
 				"cash"
 			],
 			"blankFeedback": [
-				"`How much` hỏi giá tiền.",
+				"`How much` hỏi giá tiền hoặc số lượng không đếm được.",
 				"“fare” = tiền cước, tiền xe.",
 				"“cash” = tiền mặt."
 			],
@@ -1113,24 +1208,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/emma-04.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi `How much is the fare, please?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Put your bag in the trunk.",
-				"We landed an hour ago.",
-				"It's twenty-two dollars with traffic. Cash is fine, no problem.",
-				"Welcome to Chicago!"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "It's twenty-two dollars with traffic. Cash is fine, no problem.",
+			"question": "Leo nói `It's twenty-two dollars with traffic. Cash is fine, no problem.` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Which flight were you on?",
+				"I'd like a bigger car.",
+				"Welcome to Chicago!",
+				"Here you are. Keep the change."
+			],
+			"answer": "Here you are. Keep the change.",
 			"optionFeedback": [
-				"Đây là lời nhờ để túi vào cốp, không trả lời câu hỏi giá.",
-				"Câu này không nói về giá tiền.",
-				"Đúng. Leo nói giá và đồng ý nhận tiền mặt.",
-				"Đây là lời chào, không trả lời câu hỏi giá."
+				"Đây là câu hỏi của người khác, không hợp ở đây.",
+				"Câu này không liên quan đến giá tiền.",
+				"Đây là lời của Leo, không phải lời đáp của hành khách.",
+				"Đúng. Ben đưa tiền và bảo giữ tiền thừa."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1241,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma hỏi `How much is the fare, please?` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma asks `How much is the fare, please?` Which reply sounds most natural?"
+					"vi": "Leo nói `It's twenty-two dollars with traffic. Cash is fine, no problem.` Câu đáp nào tự nhiên nhất?",
+					"en": "Leo says `It's twenty-two dollars with traffic. Cash is fine, no problem.` Which reply sounds most natural?"
 				},
 				"options": [
 					{
-						"vi": "Put your bag in the trunk.",
-						"en": "Put your bag in the trunk."
+						"vi": "Which flight were you on?",
+						"en": "Which flight were you on?"
 					},
 					{
-						"vi": "We landed an hour ago.",
-						"en": "We landed an hour ago."
-					},
-					{
-						"vi": "It's twenty-two dollars with traffic. Cash is fine, no problem.",
-						"en": "It's twenty-two dollars with traffic. Cash is fine, no problem."
+						"vi": "I'd like a bigger car.",
+						"en": "I'd like a bigger car."
 					},
 					{
 						"vi": "Welcome to Chicago!",
 						"en": "Welcome to Chicago!"
+					},
+					{
+						"vi": "Here you are. Keep the change.",
+						"en": "Here you are. Keep the change."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là lời nhờ để túi vào cốp, không trả lời câu hỏi giá.",
-						"en": "This asks to put a bag in the trunk, not an answer about price."
+						"vi": "Đây là câu hỏi của người khác, không hợp ở đây.",
+						"en": "This question does not fit here."
 					},
 					{
-						"vi": "Câu này không nói về giá tiền.",
-						"en": "This is not about the price."
+						"vi": "Câu này không liên quan đến giá tiền.",
+						"en": "This has nothing to do with the price."
 					},
 					{
-						"vi": "Đúng. Leo nói giá và đồng ý nhận tiền mặt.",
-						"en": "Correct. Leo gives the price and accepts cash."
+						"vi": "Đây là lời của Leo, không phải lời đáp của hành khách.",
+						"en": "This is something the driver says."
 					},
 					{
-						"vi": "Đây là lời chào, không trả lời câu hỏi giá.",
-						"en": "This is a greeting, not a price."
+						"vi": "Đúng. Ben đưa tiền và bảo giữ tiền thừa.",
+						"en": "Correct. Ben pays and says to keep the change."
 					}
 				]
 			},
@@ -1188,7 +1287,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/leo-06.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"dialogueLineId": 14,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1230,81 +1329,6 @@
 				"`Keep the change` = anh giữ tiền thừa nhé.",
 				"“ride” = chuyến đi bằng xe."
 			],
-			"speaker": "Ben",
-			"transcript": "Here's thirty dollars. Keep the change, and thanks for the ride!",
-			"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/getting-a-taxi/audio/ben-04.mp3"
-		},
-		{
-			"id": 18,
-			"dialogueLineId": 14,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben đưa cho Leo bao nhiêu tiền?",
-			"options": [
-				"Ba mươi đô",
-				"Hai mươi hai đô",
-				"Hai mươi đô",
-				"Năm mươi đô"
-			],
-			"answer": "Ba mươi đô",
-			"optionFeedback": [
-				"Đúng. Ben nói `Here's thirty dollars.`",
-				"Hai mươi hai đô là giá cước, không phải số tiền Ben đưa.",
-				"Con số này sai. Ben đưa ba mươi đô.",
-				"Con số này sai. Ben đưa ba mươi đô."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben đưa cho Leo bao nhiêu tiền?",
-					"en": "How much money does Ben give Leo?"
-				},
-				"options": [
-					{
-						"vi": "Ba mươi đô",
-						"en": "Thirty dollars"
-					},
-					{
-						"vi": "Hai mươi hai đô",
-						"en": "Twenty-two dollars"
-					},
-					{
-						"vi": "Hai mươi đô",
-						"en": "Twenty dollars"
-					},
-					{
-						"vi": "Năm mươi đô",
-						"en": "Fifty dollars"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. Ben nói `Here's thirty dollars.`",
-						"en": "Correct. Ben says `Here's thirty dollars.`"
-					},
-					{
-						"vi": "Hai mươi hai đô là giá cước, không phải số tiền Ben đưa.",
-						"en": "Twenty-two dollars is the fare, not what Ben gives."
-					},
-					{
-						"vi": "Con số này sai. Ben đưa ba mươi đô.",
-						"en": "This is wrong. Ben gives thirty dollars."
-					},
-					{
-						"vi": "Con số này sai. Ben đưa ba mươi đô.",
-						"en": "This is wrong. Ben gives thirty dollars."
-					}
-				]
-			},
 			"speaker": "Ben",
 			"transcript": "Here's thirty dollars. Keep the change, and thanks for the ride!",
 			"scene": "/dialogue/arriving-in-chicago-v6/getting-a-taxi/bg.webp",

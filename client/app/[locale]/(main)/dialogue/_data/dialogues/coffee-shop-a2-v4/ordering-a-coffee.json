@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma gọi đồ uống buổi sáng. Emma muốn thử món mới nên hỏi Alex về trà đá và nước chanh, còn Ben trả tiền vì lần trước Emma đã trả.",
 		"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
 		"thumbnail": "/dialogue/coffee-shop/thumbnails/ordering-a-coffee.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben rất cần cà phê?",
-			"options": [
-				"Vì anh ấy sắp đi làm muộn",
-				"Vì tối qua anh ấy ngủ không ngon",
-				"Vì Emma mời anh ấy",
-				"Vì quán đang giảm giá"
-			],
-			"answer": "Vì tối qua anh ấy ngủ không ngon",
-			"optionFeedback": [
-				"Ben không nói mình bị muộn. Anh nói tối qua ngủ không ngon.",
-				"Đúng. `I didn't sleep well last night, so…` cho biết lý do.",
-				"Emma không mời ở câu này. Lý do nằm ở giấc ngủ của Ben.",
-				"Không ai nhắc đến giảm giá trong bài."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Ben rất cần cà phê?",
-					"en": "Why does Ben really need coffee?"
-				},
-				"options": [
-					{
-						"vi": "Vì anh ấy sắp đi làm muộn",
-						"en": "Because he is late for work"
-					},
-					{
-						"vi": "Vì tối qua anh ấy ngủ không ngon",
-						"en": "Because he didn't sleep well last night"
-					},
-					{
-						"vi": "Vì Emma mời anh ấy",
-						"en": "Because Emma invited him"
-					},
-					{
-						"vi": "Vì quán đang giảm giá",
-						"en": "Because the café has a sale"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben không nói mình bị muộn. Anh nói tối qua ngủ không ngon.",
-						"en": "Ben does not say he is late. He says he did not sleep well."
-					},
-					{
-						"vi": "Đúng. `I didn't sleep well last night, so…` cho biết lý do.",
-						"en": "Correct. `I didn't sleep well last night, so…` gives the reason."
-					},
-					{
-						"vi": "Emma không mời ở câu này. Lý do nằm ở giấc ngủ của Ben.",
-						"en": "Emma does not invite him here. The reason is Ben's sleep."
-					},
-					{
-						"vi": "Không ai nhắc đến giảm giá trong bài.",
-						"en": "Nobody mentions a sale in this dialogue."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "I didn't sleep well last night, so I really need coffee.",
-			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -370,26 +295,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“order” = gọi món. `Let's order` nghĩa là mình cùng gọi món nhé.",
-						"“busy” = đông khách. `gets busy` nghĩa là quán trở nên đông."
+						"`gets busy` = trở nên đông khách. Emma muốn gọi món trước giờ đông."
 					],
 					"en": [
 						"“order” means to ask for food or drinks: `Let's order`.",
-						"“busy” means full of people. `gets busy` means the café fills up."
+						"`gets busy` means many people come. Emma wants to order before that."
 					]
 				}
 			},
 			"parts": [
 				"Me too. Let's ",
-				" before it gets ",
+				" before it ",
 				"."
 			],
 			"answers": [
 				"order",
-				"busy"
+				"gets busy"
 			],
 			"blankFeedback": [
 				"“order” = gọi món. `Let's order` nghĩa là mình cùng gọi món nhé.",
-				"“busy” = đông khách. `gets busy` nghĩa là quán trở nên đông."
+				"`gets busy` = trở nên đông khách. Emma muốn gọi món trước giờ đông."
 			],
 			"speaker": "Emma",
 			"transcript": "Me too. Let's order before it gets busy.",
@@ -397,24 +322,28 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Emma nói `Let's order before it gets busy` để làm gì?",
-			"options": [
-				"Để rủ Ben gọi món sớm",
-				"Để báo quán đang đóng cửa",
-				"Để hỏi giá đồ uống",
-				"Để từ chối uống cà phê"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để rủ Ben gọi món sớm",
+			"question": "Tại sao Ben cần cà phê?",
+			"options": [
+				"Vì anh ấy sắp đi làm muộn",
+				"Vì anh ấy đang đói",
+				"Vì tối qua anh ấy ngủ không ngon",
+				"Vì anh ấy thích mùi cà phê"
+			],
+			"answer": "Vì tối qua anh ấy ngủ không ngon",
 			"optionFeedback": [
-				"Đúng. Emma rủ gọi món trước khi quán đông.",
-				"Emma không nói quán đóng cửa. Cô nói quán sắp đông.",
-				"Câu này không nói về giá.",
-				"Emma nói `Me too`, nên cô cũng cần cà phê."
+				"Ben không nói về việc đi làm muộn.",
+				"Ben không nhắc đến đói.",
+				"Đúng. Ben nói `I didn't sleep well last night`.",
+				"Ben không nói về mùi cà phê."
 			],
 			"localized": {
 				"title": {
@@ -426,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Emma nói `Let's order before it gets busy` để làm gì?",
-					"en": "Why does Emma say `Let's order before it gets busy`?"
+					"vi": "Tại sao Ben cần cà phê?",
+					"en": "Why does Ben need coffee?"
 				},
 				"options": [
 					{
-						"vi": "Để rủ Ben gọi món sớm",
-						"en": "To suggest that Ben orders early"
+						"vi": "Vì anh ấy sắp đi làm muộn",
+						"en": "Because he is going to be late for work"
 					},
 					{
-						"vi": "Để báo quán đang đóng cửa",
-						"en": "To say the café is closing"
+						"vi": "Vì anh ấy đang đói",
+						"en": "Because he is hungry"
 					},
 					{
-						"vi": "Để hỏi giá đồ uống",
-						"en": "To ask the price of drinks"
+						"vi": "Vì tối qua anh ấy ngủ không ngon",
+						"en": "Because he did not sleep well last night"
 					},
 					{
-						"vi": "Để từ chối uống cà phê",
-						"en": "To refuse to drink coffee"
+						"vi": "Vì anh ấy thích mùi cà phê",
+						"en": "Because he likes the smell of coffee"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Emma rủ gọi món trước khi quán đông.",
-						"en": "Correct. Emma suggests ordering before the café is full."
+						"vi": "Ben không nói về việc đi làm muộn.",
+						"en": "Ben does not talk about being late."
 					},
 					{
-						"vi": "Emma không nói quán đóng cửa. Cô nói quán sắp đông.",
-						"en": "Emma does not say the café is closing. She says it will get busy."
+						"vi": "Ben không nhắc đến đói.",
+						"en": "Ben does not mention hunger."
 					},
 					{
-						"vi": "Câu này không nói về giá.",
-						"en": "The line is not about prices."
+						"vi": "Đúng. Ben nói `I didn't sleep well last night`.",
+						"en": "Correct. Ben says `I didn't sleep well last night`."
 					},
 					{
-						"vi": "Emma nói `Me too`, nên cô cũng cần cà phê.",
-						"en": "Emma says `Me too`, so she also needs coffee."
+						"vi": "Ben không nói về mùi cà phê.",
+						"en": "Ben does not talk about the smell."
 					}
 				]
 			},
@@ -472,7 +401,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -520,7 +449,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-01.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -536,27 +465,106 @@
 				"blankFeedback": {
 					"vi": [
 						"“large” chỉ cỡ ly và đứng trước tên đồ uống.",
-						"“extra” = thêm. `an extra shot` là thêm một shot cà phê."
+						"`extra shot` = thêm một phần espresso. Ben muốn cà phê đậm hơn."
 					],
 					"en": [
 						"“large” is the cup size and comes before the drink.",
-						"“extra” means one more: `an extra shot` of coffee."
+						"`extra shot` means one more portion of espresso. Ben wants stronger coffee."
 					]
 				}
 			},
 			"parts": [
 				"I'll have a ",
 				" latte with an ",
-				" shot, please."
+				", please."
 			],
 			"answers": [
 				"large",
-				"extra"
+				"extra shot"
 			],
 			"blankFeedback": [
 				"“large” chỉ cỡ ly và đứng trước tên đồ uống.",
-				"“extra” = thêm. `an extra shot` là thêm một shot cà phê."
+				"`extra shot` = thêm một phần espresso. Ben muốn cà phê đậm hơn."
 			],
+			"speaker": "Ben",
+			"transcript": "I'll have a large latte with an extra shot, please.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-02.mp3"
+		},
+		{
+			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Ben gọi món gì?",
+			"options": [
+				"Một ly latte lớn thêm một phần espresso",
+				"Một ly trà đá",
+				"Một ly nước chanh",
+				"Một ly cà phê đá nhỏ"
+			],
+			"answer": "Một ly latte lớn thêm một phần espresso",
+			"optionFeedback": [
+				"Đúng. Ben nói `a large latte with an extra shot`.",
+				"Trà đá là món của Emma.",
+				"Ben không gọi nước chanh.",
+				"Ben gọi ly lớn, không phải ly nhỏ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben gọi món gì?",
+					"en": "What does Ben order?"
+				},
+				"options": [
+					{
+						"vi": "Một ly latte lớn thêm một phần espresso",
+						"en": "A large latte with an extra shot"
+					},
+					{
+						"vi": "Một ly trà đá",
+						"en": "An iced tea"
+					},
+					{
+						"vi": "Một ly nước chanh",
+						"en": "A lemonade"
+					},
+					{
+						"vi": "Một ly cà phê đá nhỏ",
+						"en": "A small iced coffee"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ben nói `a large latte with an extra shot`.",
+						"en": "Correct. Ben says `a large latte with an extra shot`."
+					},
+					{
+						"vi": "Trà đá là món của Emma.",
+						"en": "The iced tea is Emma's drink."
+					},
+					{
+						"vi": "Ben không gọi nước chanh.",
+						"en": "Ben does not order lemonade."
+					},
+					{
+						"vi": "Ben gọi ly lớn, không phải ly nhỏ.",
+						"en": "Ben orders a large one, not a small one."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "I'll have a large latte with an extra shot, please.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
@@ -570,17 +578,17 @@
 			"showGrammarBeforeQuestion": false,
 			"question": "Alex nói `Our iced coffee is very popular` để làm gì?",
 			"options": [
-				"Để gợi ý một món cho Emma",
-				"Để báo quán hết cà phê đá",
-				"Để hỏi giá của Emma",
-				"Để mời Emma ngồi"
+				"Để báo quán sắp hết cà phê",
+				"Để hỏi giá cà phê đá",
+				"Để từ chối món của Emma",
+				"Để gợi ý món cho Emma"
 			],
-			"answer": "Để gợi ý một món cho Emma",
+			"answer": "Để gợi ý món cho Emma",
 			"optionFeedback": [
-				"Đúng. Alex giới thiệu món được nhiều người thích để Emma tham khảo.",
-				"Alex nói món này rất được yêu thích, không nói là hết.",
-				"Khách không báo giá cho nhân viên. Alex đang gợi ý món.",
-				"Câu này nói về đồ uống, không nói về chỗ ngồi."
+				"Alex không nói quán hết cà phê.",
+				"Alex là người bán, không hỏi giá.",
+				"Alex chưa từ chối món nào.",
+				"Đúng. Alex giới thiệu món nổi tiếng cho Emma chọn."
 			],
 			"localized": {
 				"title": {
@@ -597,38 +605,38 @@
 				},
 				"options": [
 					{
-						"vi": "Để gợi ý một món cho Emma",
+						"vi": "Để báo quán sắp hết cà phê",
+						"en": "To say the shop is out of coffee"
+					},
+					{
+						"vi": "Để hỏi giá cà phê đá",
+						"en": "To ask the price of iced coffee"
+					},
+					{
+						"vi": "Để từ chối món của Emma",
+						"en": "To refuse Emma's order"
+					},
+					{
+						"vi": "Để gợi ý món cho Emma",
 						"en": "To suggest a drink to Emma"
-					},
-					{
-						"vi": "Để báo quán hết cà phê đá",
-						"en": "To say the iced coffee is sold out"
-					},
-					{
-						"vi": "Để hỏi giá của Emma",
-						"en": "To ask Emma about the price"
-					},
-					{
-						"vi": "Để mời Emma ngồi",
-						"en": "To offer Emma a seat"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Alex giới thiệu món được nhiều người thích để Emma tham khảo.",
-						"en": "Correct. Alex mentions a popular drink to help Emma choose."
+						"vi": "Alex không nói quán hết cà phê.",
+						"en": "Alex does not say the coffee is gone."
 					},
 					{
-						"vi": "Alex nói món này rất được yêu thích, không nói là hết.",
-						"en": "Alex says it is popular, not that it is sold out."
+						"vi": "Alex là người bán, không hỏi giá.",
+						"en": "Alex is the seller and does not ask the price."
 					},
 					{
-						"vi": "Khách không báo giá cho nhân viên. Alex đang gợi ý món.",
-						"en": "Customers do not give prices to staff. Alex is suggesting a drink."
+						"vi": "Alex chưa từ chối món nào.",
+						"en": "Alex has not refused anything."
 					},
 					{
-						"vi": "Câu này nói về đồ uống, không nói về chỗ ngồi.",
-						"en": "The line is about drinks, not seats."
+						"vi": "Đúng. Alex giới thiệu món nổi tiếng cho Emma chọn.",
+						"en": "Correct. Alex suggests a popular drink for Emma."
 					}
 				]
 			},
@@ -734,19 +742,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Is your iced tea ___ than the lemonade?`",
-			"options": [
-				"`sweet`",
-				"`sweetest`",
-				"`more sweet`",
-				"`sweeter`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`sweeter`",
+			"question": "Chọn từ đúng: `This bag is ___ than that bag.`",
+			"options": [
+				"`cheap`",
+				"`cheaper`",
+				"`more cheap`",
+				"`cheapest`"
+			],
+			"answer": "`cheaper`",
 			"optionFeedback": [
-				"Từ ngắn như `sweet` cần thêm `-er` khi so sánh với `than`: sweeter.",
-				"`-est` nghĩa là “nhất”, không đi với `than`.",
-				"Từ ngắn như `sweet` thêm `-er`, không dùng `more`.",
-				"Đúng. `sweeter than` = ngọt hơn."
+				"`cheap` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `cheaper than`.",
+				"Từ ngắn như cheap không dùng `more`.",
+				"`cheapest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -758,43 +770,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Is your iced tea ___ than the lemonade?`",
-					"en": "Choose the correct word: `Is your iced tea ___ than the lemonade?`"
+					"vi": "Chọn từ đúng: `This bag is ___ than that bag.`",
+					"en": "Choose the correct word: `This bag is ___ than that bag.`"
 				},
 				"options": [
 					{
-						"vi": "`sweet`",
-						"en": "`sweet`"
+						"vi": "`cheap`",
+						"en": "`cheap`"
 					},
 					{
-						"vi": "`sweetest`",
-						"en": "`sweetest`"
+						"vi": "`cheaper`",
+						"en": "`cheaper`"
 					},
 					{
-						"vi": "`more sweet`",
-						"en": "`more sweet`"
+						"vi": "`more cheap`",
+						"en": "`more cheap`"
 					},
 					{
-						"vi": "`sweeter`",
-						"en": "`sweeter`"
+						"vi": "`cheapest`",
+						"en": "`cheapest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ ngắn như `sweet` cần thêm `-er` khi so sánh với `than`: sweeter.",
-						"en": "A short word like `sweet` needs `-er` before `than`: sweeter."
+						"vi": "`cheap` là dạng gốc, chưa so sánh.",
+						"en": "`cheap` is the base form, not a comparison."
 					},
 					{
-						"vi": "`-est` nghĩa là “nhất”, không đi với `than`.",
-						"en": "`-est` means “the most”, so it does not go with `than`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `cheaper than`.",
+						"en": "Correct. Short words add -er to compare: `cheaper than`."
 					},
 					{
-						"vi": "Từ ngắn như `sweet` thêm `-er`, không dùng `more`.",
-						"en": "Short words like `sweet` take `-er`, not `more`."
+						"vi": "Từ ngắn như cheap không dùng `more`.",
+						"en": "Short words like cheap do not use `more`."
 					},
 					{
-						"vi": "Đúng. `sweeter than` = ngọt hơn.",
-						"en": "Correct. `sweeter than` means more sweet than."
+						"vi": "`cheapest` là so sánh nhất, không đi với `than`.",
+						"en": "`cheapest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -820,31 +832,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“because” nêu lý do nước chanh ngọt hơn.",
-						"“add” = cho thêm vào. Quán thêm mật ong vào nước chanh.",
-						"“honey” = mật ong, lý do khiến nước chanh ngọt."
+						"`add honey` = thêm mật ong. Đây là lý do nước chanh ngọt hơn."
 					],
 					"en": [
 						"“because” gives the reason the lemonade is sweeter.",
-						"“add” means put in: the café adds honey.",
-						"“honey” is what makes the lemonade sweet."
+						"`add honey` means put honey in. This is why the lemonade is sweeter."
 					]
 				}
 			},
 			"parts": [
 				"No, the lemonade is sweeter ",
 				" we ",
-				" ",
 				" to it."
 			],
 			"answers": [
 				"because",
-				"add",
-				"honey"
+				"add honey"
 			],
 			"blankFeedback": [
 				"“because” nêu lý do nước chanh ngọt hơn.",
-				"“add” = cho thêm vào. Quán thêm mật ong vào nước chanh.",
-				"“honey” = mật ong, lý do khiến nước chanh ngọt."
+				"`add honey` = thêm mật ong. Đây là lý do nước chanh ngọt hơn."
 			],
 			"speaker": "Alex",
 			"transcript": "No, the lemonade is sweeter because we add honey to it.",
@@ -853,23 +860,27 @@
 		},
 		{
 			"id": 12,
-			"dialogueLineId": 9,
+			"dialogueLineId": 8,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Cuối cùng Emma chọn món gì?",
-			"options": [
-				"Cà phê đá",
-				"Nước chanh mật ong",
-				"Trà đá",
-				"Latte lớn"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Trà đá",
+			"question": "Vì sao nước chanh ngọt hơn trà đá?",
+			"options": [
+				"Vì họ thêm đường vào trà",
+				"Vì nước chanh nhỏ hơn",
+				"Vì nước chanh lạnh hơn",
+				"Vì họ thêm mật ong vào nước chanh"
+			],
+			"answer": "Vì họ thêm mật ong vào nước chanh",
 			"optionFeedback": [
-				"Emma thường uống cà phê đá, nhưng hôm nay muốn món khác.",
-				"Alex nói nước chanh ngọt hơn, nhưng Emma không chọn nó.",
-				"Đúng. Emma nói `I'll try the iced tea`.",
-				"Latte lớn là món của Ben."
+				"Alex nói về nước chanh, không phải trà.",
+				"Alex không nói về kích cỡ.",
+				"Alex không nói về độ lạnh.",
+				"Đúng. Alex nói `we add honey to it`."
 			],
 			"localized": {
 				"title": {
@@ -881,43 +892,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Cuối cùng Emma chọn món gì?",
-					"en": "What does Emma choose in the end?"
+					"vi": "Vì sao nước chanh ngọt hơn trà đá?",
+					"en": "Why is the lemonade sweeter than the iced tea?"
 				},
 				"options": [
 					{
-						"vi": "Cà phê đá",
-						"en": "Iced coffee"
+						"vi": "Vì họ thêm đường vào trà",
+						"en": "They put sugar in the tea"
 					},
 					{
-						"vi": "Nước chanh mật ong",
-						"en": "Honey lemonade"
+						"vi": "Vì nước chanh nhỏ hơn",
+						"en": "The lemonade is smaller"
 					},
 					{
-						"vi": "Trà đá",
-						"en": "Iced tea"
+						"vi": "Vì nước chanh lạnh hơn",
+						"en": "The lemonade is colder"
 					},
 					{
-						"vi": "Latte lớn",
-						"en": "A large latte"
+						"vi": "Vì họ thêm mật ong vào nước chanh",
+						"en": "They add honey to the lemonade"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Emma thường uống cà phê đá, nhưng hôm nay muốn món khác.",
-						"en": "Emma usually gets iced coffee, but today she wants a change."
+						"vi": "Alex nói về nước chanh, không phải trà.",
+						"en": "Alex talks about the lemonade, not the tea."
 					},
 					{
-						"vi": "Alex nói nước chanh ngọt hơn, nhưng Emma không chọn nó.",
-						"en": "Alex says the lemonade is sweeter, but Emma does not pick it."
+						"vi": "Alex không nói về kích cỡ.",
+						"en": "Alex does not talk about size."
 					},
 					{
-						"vi": "Đúng. Emma nói `I'll try the iced tea`.",
-						"en": "Correct. Emma says `I'll try the iced tea`."
+						"vi": "Alex không nói về độ lạnh.",
+						"en": "Alex does not talk about temperature."
 					},
 					{
-						"vi": "Latte lớn là món của Ben.",
-						"en": "The large latte is Ben's drink."
+						"vi": "Đúng. Alex nói `we add honey to it`.",
+						"en": "Correct. Alex says `we add honey to it`."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "No, the lemonade is sweeter because we add honey to it.",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-03.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma nói `It sounds more refreshing.` để làm gì?",
+			"options": [
+				"Để hỏi giá trà đá",
+				"Để giải thích vì sao chọn trà đá",
+				"Để đổi sang cà phê",
+				"Để nhờ Alex làm nhanh hơn"
+			],
+			"answer": "Để giải thích vì sao chọn trà đá",
+			"optionFeedback": [
+				"Emma không hỏi giá ở câu này.",
+				"Đúng. Emma nói lý do cô thử trà đá.",
+				"Emma đã chọn trà đá, không đổi.",
+				"Emma không nhờ làm nhanh."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `It sounds more refreshing.` để làm gì?",
+					"en": "Why does Emma say `It sounds more refreshing.`?"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá trà đá",
+						"en": "To ask the price of the iced tea"
+					},
+					{
+						"vi": "Để giải thích vì sao chọn trà đá",
+						"en": "To explain why she picks the iced tea"
+					},
+					{
+						"vi": "Để đổi sang cà phê",
+						"en": "To change to coffee"
+					},
+					{
+						"vi": "Để nhờ Alex làm nhanh hơn",
+						"en": "To ask Alex to be faster"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma không hỏi giá ở câu này.",
+						"en": "Emma does not ask a price here."
+					},
+					{
+						"vi": "Đúng. Emma nói lý do cô thử trà đá.",
+						"en": "Correct. Emma gives her reason for trying the iced tea."
+					},
+					{
+						"vi": "Emma đã chọn trà đá, không đổi.",
+						"en": "Emma chose the iced tea and does not change."
+					},
+					{
+						"vi": "Emma không nhờ làm nhanh.",
+						"en": "Emma does not ask for speed."
 					}
 				]
 			},
@@ -927,7 +1013,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-04.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -943,12 +1029,12 @@
 				"blankFeedback": {
 					"vi": [
 						"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
-						"“eleven” là số 11. Hãy nghe kỹ số tiền.",
+						"`eleven dollars` = mười một đô la. Đây là giá tiền Alex báo.",
 						"“receipt” = hóa đơn. Chữ p trong receipt không phát âm."
 					],
 					"en": [
 						"`Great choice` is how staff praise an order.",
-						"“eleven” is the number 11. Listen carefully for the price.",
+						"`eleven dollars` is the price Alex gives.",
 						"“receipt” is the paper for the payment. The p is silent."
 					]
 				}
@@ -956,17 +1042,17 @@
 			"parts": [
 				"Great ",
 				". That's ",
-				" dollars. Do you want a ",
+				". Do you want a ",
 				"?"
 			],
 			"answers": [
 				"choice",
-				"eleven",
+				"eleven dollars",
 				"receipt"
 			],
 			"blankFeedback": [
 				"`Great choice` = chọn hay lắm, câu khen của nhân viên.",
-				"“eleven” là số 11. Hãy nghe kỹ số tiền.",
+				"`eleven dollars` = mười một đô la. Đây là giá tiền Alex báo.",
 				"“receipt” = hóa đơn. Chữ p trong receipt không phát âm."
 			],
 			"speaker": "Alex",
@@ -975,7 +1061,86 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-04.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
+			],
+			"question": "Alex hỏi `Do you want a receipt?` Câu đáp nào hợp nhất?",
+			"options": [
+				"No, thanks. I don't need one.",
+				"It is very sweet.",
+				"See you at five.",
+				"I slept badly."
+			],
+			"answer": "No, thanks. I don't need one.",
+			"optionFeedback": [
+				"Đúng. Đây là cách từ chối lịch sự.",
+				"Câu này nói về vị ngọt, không đáp lại câu hỏi.",
+				"Câu này là lời hẹn, không phải lời đáp.",
+				"Câu này không liên quan đến hóa đơn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Alex hỏi `Do you want a receipt?` Câu đáp nào hợp nhất?",
+					"en": "Alex asks `Do you want a receipt?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "No, thanks. I don't need one.",
+						"en": "No, thanks. I don't need one."
+					},
+					{
+						"vi": "It is very sweet.",
+						"en": "It is very sweet."
+					},
+					{
+						"vi": "See you at five.",
+						"en": "See you at five."
+					},
+					{
+						"vi": "I slept badly.",
+						"en": "I slept badly."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Đây là cách từ chối lịch sự.",
+						"en": "Correct. This is a polite way to say no."
+					},
+					{
+						"vi": "Câu này nói về vị ngọt, không đáp lại câu hỏi.",
+						"en": "This is about sweetness, not an answer."
+					},
+					{
+						"vi": "Câu này là lời hẹn, không phải lời đáp.",
+						"en": "This is a plan, not a reply."
+					},
+					{
+						"vi": "Câu này không liên quan đến hóa đơn.",
+						"en": "This has nothing to do with the receipt."
+					}
+				]
+			},
+			"speaker": "Alex",
+			"transcript": "Great choice. That's eleven dollars. Do you want a receipt?",
+			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/alex-04.mp3"
+		},
+		{
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1018,82 +1183,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
 		},
 		{
-			"id": 15,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben muốn trả tiền lần này?",
-			"options": [
-				"Vì Ben vừa được tăng lương",
-				"Vì Emma quên ví",
-				"Vì lần trước Emma đã trả",
-				"Vì Alex yêu cầu Ben trả"
-			],
-			"answer": "Vì lần trước Emma đã trả",
-			"optionFeedback": [
-				"Không có câu nào nói về lương của Ben.",
-				"Emma không nói quên ví. Ben nhắc đến lần trước.",
-				"Đúng. `because you paid last time` là lý do.",
-				"Alex chỉ hỏi về hóa đơn, không chọn người trả."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Ben muốn trả tiền lần này?",
-					"en": "Why does Ben want to pay this time?"
-				},
-				"options": [
-					{
-						"vi": "Vì Ben vừa được tăng lương",
-						"en": "Because Ben got a raise"
-					},
-					{
-						"vi": "Vì Emma quên ví",
-						"en": "Because Emma forgot her wallet"
-					},
-					{
-						"vi": "Vì lần trước Emma đã trả",
-						"en": "Because Emma paid last time"
-					},
-					{
-						"vi": "Vì Alex yêu cầu Ben trả",
-						"en": "Because Alex asked Ben to pay"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Không có câu nào nói về lương của Ben.",
-						"en": "Nothing in the dialogue mentions Ben's pay."
-					},
-					{
-						"vi": "Emma không nói quên ví. Ben nhắc đến lần trước.",
-						"en": "Emma does not mention a wallet. Ben talks about last time."
-					},
-					{
-						"vi": "Đúng. `because you paid last time` là lý do.",
-						"en": "Correct. `because you paid last time` is the reason."
-					},
-					{
-						"vi": "Alex chỉ hỏi về hóa đơn, không chọn người trả.",
-						"en": "Alex only asks about a receipt; he does not choose who pays."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "No, thanks. Let me pay, because you paid last time.",
-			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-03.mp3"
-		},
-		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1136,24 +1226,24 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
 		},
 		{
-			"id": 17,
-			"dialogueLineId": 12,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ try their cookies next time.`",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ben và Emma sẽ làm gì vào ngày mai?",
 			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`must to`"
+				"Đi làm sớm",
+				"Gặp bác sĩ",
+				"Quay lại quán sau giờ làm",
+				"Nấu bánh quy ở nhà"
 			],
-			"answer": "`should`",
+			"answer": "Quay lại quán sau giờ làm",
 			"optionFeedback": [
-				"Sau `should` không có `to`.",
-				"Đúng. `should` + động từ dùng để khuyên.",
-				"`should` không bao giờ thêm `-s`.",
-				"`must` cũng không đi với `to`, và nghe quá mạnh cho một lời gợi ý."
+				"Họ không nói về đi làm sớm.",
+				"Không ai nhắc đến bác sĩ.",
+				"Đúng. Ben nói `We can come back here after work tomorrow`.",
+				"Họ không nói về nấu bánh."
 			],
 			"localized": {
 				"title": {
@@ -1165,53 +1255,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ try their cookies next time.`",
-					"en": "Choose the correct word: `You ___ try their cookies next time.`"
+					"vi": "Ben và Emma sẽ làm gì vào ngày mai?",
+					"en": "What will Ben and Emma do tomorrow?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Đi làm sớm",
+						"en": "Go to work early"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Gặp bác sĩ",
+						"en": "See a doctor"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Quay lại quán sau giờ làm",
+						"en": "Come back to the café after work"
 					},
 					{
-						"vi": "`must to`",
-						"en": "`must to`"
+						"vi": "Nấu bánh quy ở nhà",
+						"en": "Bake cookies at home"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không có `to`.",
-						"en": "There is no `to` after `should`."
+						"vi": "Họ không nói về đi làm sớm.",
+						"en": "They do not talk about going early."
 					},
 					{
-						"vi": "Đúng. `should` + động từ dùng để khuyên.",
-						"en": "Correct. `should` + verb gives advice."
+						"vi": "Không ai nhắc đến bác sĩ.",
+						"en": "Nobody mentions a doctor."
 					},
 					{
-						"vi": "`should` không bao giờ thêm `-s`.",
-						"en": "`should` never takes `-s`."
+						"vi": "Đúng. Ben nói `We can come back here after work tomorrow`.",
+						"en": "Correct. Ben says `We can come back here after work tomorrow`."
 					},
 					{
-						"vi": "`must` cũng không đi với `to`, và nghe quá mạnh cho một lời gợi ý.",
-						"en": "`must` never takes `to` either, and it is too strong for a friendly tip."
+						"vi": "Họ không nói về nấu bánh.",
+						"en": "They do not talk about baking."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "Thanks! You should try their cookies next time.",
+			"speaker": "Ben",
+			"transcript": "Good idea. We can come back here after work tomorrow.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-05.mp3"
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/ben-04.mp3"
 		},
 		{
-			"id": 18,
+			"id": 19,
 			"dialogueLineId": 14,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1248,81 +1338,6 @@
 				"“here” = ở đây, chỉ nơi hẹn gặp.",
 				"“five” là số 5. `at five` = lúc năm giờ."
 			],
-			"speaker": "Emma",
-			"transcript": "Perfect. See you here at five, then.",
-			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/ordering-a-coffee/audio/emma-06.mp3"
-		},
-		{
-			"id": 19,
-			"dialogueLineId": 14,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `We can come back here after work tomorrow.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"No, I didn't sleep well.",
-				"Sure, it's eleven dollars.",
-				"I usually get iced coffee.",
-				"Perfect. See you here at five, then."
-			],
-			"answer": "Perfect. See you here at five, then.",
-			"optionFeedback": [
-				"Câu này nói về giấc ngủ, không trả lời lời rủ của Ben.",
-				"Đây là câu báo giá của nhân viên, không hợp với Emma.",
-				"Câu này nói thói quen uống, không đồng ý với kế hoạch.",
-				"Đúng. Emma đồng ý và chốt giờ hẹn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben nói `We can come back here after work tomorrow.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `We can come back here after work tomorrow.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "No, I didn't sleep well.",
-						"en": "No, I didn't sleep well."
-					},
-					{
-						"vi": "Sure, it's eleven dollars.",
-						"en": "Sure, it's eleven dollars."
-					},
-					{
-						"vi": "I usually get iced coffee.",
-						"en": "I usually get iced coffee."
-					},
-					{
-						"vi": "Perfect. See you here at five, then.",
-						"en": "Perfect. See you here at five, then."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về giấc ngủ, không trả lời lời rủ của Ben.",
-						"en": "This is about sleep and does not answer Ben's plan."
-					},
-					{
-						"vi": "Đây là câu báo giá của nhân viên, không hợp với Emma.",
-						"en": "This is a staff line about the price and does not fit Emma."
-					},
-					{
-						"vi": "Câu này nói thói quen uống, không đồng ý với kế hoạch.",
-						"en": "This is about her usual drink, not an answer to the plan."
-					},
-					{
-						"vi": "Đúng. Emma đồng ý và chốt giờ hẹn.",
-						"en": "Correct. Emma agrees and sets the time."
-					}
-				]
-			},
 			"speaker": "Emma",
 			"transcript": "Perfect. See you here at five, then.",
 			"scene": "/dialogue/coffee-shop/ordering-a-coffee/bg.webp",

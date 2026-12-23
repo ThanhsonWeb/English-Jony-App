@@ -7,7 +7,7 @@
 		"situation": "Ben gọi latte nóng nhưng nhận ly đá và có đường. Alex xin lỗi, giải thích và làm lại ly mới.",
 		"scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
 		"thumbnail": "/dialogue/coffee-shop/thumbnails/fixing-an-order.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -380,19 +380,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ly nước bị nhầm thế nào?",
-			"options": [
-				"Gọi đá nhưng nhận ly nóng",
-				"Gọi nóng nhưng nhận ly đá",
-				"Gọi latte nhưng nhận trà",
-				"Ly quá nhỏ"
+			"playLineIds": [
+				2,
+				3
 			],
-			"answer": "Gọi nóng nhưng nhận ly đá",
+			"question": "Ben đã gọi gì và nhận được gì?",
+			"options": [
+				"Gọi latte nóng nhưng nhận latte đá",
+				"Gọi trà nóng nhưng nhận cà phê",
+				"Gọi latte đá nhưng nhận latte nóng",
+				"Gọi cà phê lớn nhưng nhận ly nhỏ"
+			],
+			"answer": "Gọi latte nóng nhưng nhận latte đá",
 			"optionFeedback": [
-				"Ngược lại mới đúng.",
-				"Đúng. `I got an iced one`.",
-				"Không ai nhắc đến trà.",
-				"Ben không nói về kích cỡ."
+				"Đúng. Ben nói `I asked for a hot latte, but I got an iced one`.",
+				"Ben không gọi trà.",
+				"Ben gọi latte nóng, không phải latte đá.",
+				"Vấn đề là nóng và đá, không phải kích cỡ."
 			],
 			"localized": {
 				"title": {
@@ -404,43 +408,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ly nước bị nhầm thế nào?",
-					"en": "What is wrong with the drink?"
+					"vi": "Ben đã gọi gì và nhận được gì?",
+					"en": "What did Ben order and what did he get?"
 				},
 				"options": [
 					{
-						"vi": "Gọi đá nhưng nhận ly nóng",
-						"en": "He ordered iced but got hot"
+						"vi": "Gọi latte nóng nhưng nhận latte đá",
+						"en": "Asked for a hot latte but got an iced one"
 					},
 					{
-						"vi": "Gọi nóng nhưng nhận ly đá",
-						"en": "He ordered hot but got iced"
+						"vi": "Gọi trà nóng nhưng nhận cà phê",
+						"en": "Asked for hot tea but got coffee"
 					},
 					{
-						"vi": "Gọi latte nhưng nhận trà",
-						"en": "He got tea"
+						"vi": "Gọi latte đá nhưng nhận latte nóng",
+						"en": "Asked for an iced latte but got a hot one"
 					},
 					{
-						"vi": "Ly quá nhỏ",
-						"en": "The cup is too small"
+						"vi": "Gọi cà phê lớn nhưng nhận ly nhỏ",
+						"en": "Asked for a large coffee but got a small one"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ngược lại mới đúng.",
-						"en": "It is the other way round."
+						"vi": "Đúng. Ben nói `I asked for a hot latte, but I got an iced one`.",
+						"en": "Correct. Ben says `I asked for a hot latte, but I got an iced one`."
 					},
 					{
-						"vi": "Đúng. `I got an iced one`.",
-						"en": "Correct. He got an iced one."
+						"vi": "Ben không gọi trà.",
+						"en": "Ben did not order tea."
 					},
 					{
-						"vi": "Không ai nhắc đến trà.",
-						"en": "Nobody mentions tea."
+						"vi": "Ben gọi latte nóng, không phải latte đá.",
+						"en": "Ben asked for hot, not iced."
 					},
 					{
-						"vi": "Ben không nói về kích cỡ.",
-						"en": "Ben does not talk about size."
+						"vi": "Vấn đề là nóng và đá, không phải kích cỡ.",
+						"en": "The problem is hot and iced, not size."
 					}
 				]
 			},
@@ -466,31 +470,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“busy” = đông, bận.",
-						"`mixed up` = nhầm lẫn.",
-						"“two” = hai."
+						"`mixed up` = nhầm lẫn. Alex đã làm lẫn hai đơn hàng."
 					],
 					"en": [
 						"“busy” means a lot to do.",
-						"`mixed up` means confused one with another.",
-						"“two” is the number 2."
+						"`mixed up` means got confused. Alex mixed two orders together."
 					]
 				}
 			},
 			"parts": [
 				"Oh, I see. We were very ",
 				", so I ",
-				" up ",
-				" orders."
+				" two orders."
 			],
 			"answers": [
 				"busy",
-				"mixed",
-				"two"
+				"mixed up"
 			],
 			"blankFeedback": [
 				"“busy” = đông, bận.",
-				"`mixed up` = nhầm lẫn.",
-				"“two” = hai."
+				"`mixed up` = nhầm lẫn. Alex đã làm lẫn hai đơn hàng."
 			],
 			"speaker": "Alex",
 			"transcript": "Oh, I see. We were very busy, so I mixed up two orders.",
@@ -503,19 +502,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Alex làm nhầm?",
-			"options": [
-				"Vì Ben nói nhỏ",
-				"Vì Alex mới đi làm",
-				"Vì máy pha bị hỏng",
-				"Vì quán rất đông"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Vì quán rất đông",
+			"question": "Vì sao Alex làm nhầm đơn?",
+			"options": [
+				"Vì anh ấy không nghe rõ",
+				"Vì quán hết sữa",
+				"Vì quán rất đông nên anh ấy làm lẫn hai đơn",
+				"Vì Ben đổi ý"
+			],
+			"answer": "Vì quán rất đông nên anh ấy làm lẫn hai đơn",
 			"optionFeedback": [
-				"Alex không nói vậy.",
-				"Không ai nói Alex mới đi làm.",
-				"Không ai nhắc đến máy.",
-				"Đúng. `We were very busy`."
+				"Alex không nói về việc nghe.",
+				"Không ai nhắc đến hết sữa.",
+				"Đúng. Alex nói `We were very busy, so I mixed up two orders`.",
+				"Ben không đổi ý."
 			],
 			"localized": {
 				"title": {
@@ -527,43 +530,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Alex làm nhầm?",
+					"vi": "Vì sao Alex làm nhầm đơn?",
 					"en": "Why did Alex make a mistake?"
 				},
 				"options": [
 					{
-						"vi": "Vì Ben nói nhỏ",
-						"en": "Because Ben spoke quietly"
+						"vi": "Vì anh ấy không nghe rõ",
+						"en": "He could not hear well"
 					},
 					{
-						"vi": "Vì Alex mới đi làm",
-						"en": "Because Alex is new"
+						"vi": "Vì quán hết sữa",
+						"en": "The shop ran out of milk"
 					},
 					{
-						"vi": "Vì máy pha bị hỏng",
-						"en": "Because the machine broke"
+						"vi": "Vì quán rất đông nên anh ấy làm lẫn hai đơn",
+						"en": "The shop was busy, so he mixed up two orders"
 					},
 					{
-						"vi": "Vì quán rất đông",
-						"en": "Because it was very busy"
+						"vi": "Vì Ben đổi ý",
+						"en": "Ben changed his mind"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Alex không nói vậy.",
-						"en": "Alex does not say that."
+						"vi": "Alex không nói về việc nghe.",
+						"en": "Alex does not talk about hearing."
 					},
 					{
-						"vi": "Không ai nói Alex mới đi làm.",
-						"en": "Nobody says that."
+						"vi": "Không ai nhắc đến hết sữa.",
+						"en": "Nobody mentions milk."
 					},
 					{
-						"vi": "Không ai nhắc đến máy.",
-						"en": "Nobody mentions the machine."
+						"vi": "Đúng. Alex nói `We were very busy, so I mixed up two orders`.",
+						"en": "Correct. Alex says `We were very busy, so I mixed up two orders`."
 					},
 					{
-						"vi": "Đúng. `We were very busy`.",
-						"en": "Correct. They were very busy."
+						"vi": "Ben không đổi ý.",
+						"en": "Ben did not change his mind."
 					}
 				]
 			},
@@ -626,19 +629,23 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben hỏi câu này để làm gì?",
-			"options": [
-				"Để kiểm tra xem có đường không",
-				"Để xin thêm đường",
-				"Để hỏi giá đường",
-				"Để xin một cái thìa"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "Để kiểm tra xem có đường không",
+			"question": "Ben hỏi `Could you also check if you added any sugar?` để làm gì?",
+			"options": [
+				"Để xin thêm đường",
+				"Để chắc đồ uống không có đường",
+				"Để hỏi giá đường",
+				"Để đổi sang món khác"
+			],
+			"answer": "Để chắc đồ uống không có đường",
 			"optionFeedback": [
-				"Đúng. Ben muốn biết có cho đường không.",
-				"Ben muốn ít đường.",
-				"Ben không hỏi giá.",
-				"Ben không xin thìa."
+				"Ben không muốn thêm đường.",
+				"Đúng. Ben muốn biết có đường trong ly hay không.",
+				"Ben không hỏi về giá.",
+				"Ben chưa đổi món ở câu này."
 			],
 			"localized": {
 				"title": {
@@ -650,43 +657,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben hỏi câu này để làm gì?",
-					"en": "Why does Ben ask this?"
+					"vi": "Ben hỏi `Could you also check if you added any sugar?` để làm gì?",
+					"en": "Why does Ben ask `Could you also check if you added any sugar?`"
 				},
 				"options": [
 					{
-						"vi": "Để kiểm tra xem có đường không",
-						"en": "To check for sugar"
-					},
-					{
 						"vi": "Để xin thêm đường",
 						"en": "To ask for more sugar"
+					},
+					{
+						"vi": "Để chắc đồ uống không có đường",
+						"en": "To make sure the drink has no sugar"
 					},
 					{
 						"vi": "Để hỏi giá đường",
 						"en": "To ask the price of sugar"
 					},
 					{
-						"vi": "Để xin một cái thìa",
-						"en": "To ask for a spoon"
+						"vi": "Để đổi sang món khác",
+						"en": "To change to another drink"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ben muốn biết có cho đường không.",
-						"en": "Correct. Ben wants to know about sugar."
+						"vi": "Ben không muốn thêm đường.",
+						"en": "Ben does not want more sugar."
 					},
 					{
-						"vi": "Ben muốn ít đường.",
-						"en": "Ben wants less sugar."
+						"vi": "Đúng. Ben muốn biết có đường trong ly hay không.",
+						"en": "Correct. Ben wants to know if there is sugar in the cup."
 					},
 					{
-						"vi": "Ben không hỏi giá.",
-						"en": "Ben does not ask a price."
+						"vi": "Ben không hỏi về giá.",
+						"en": "Ben does not ask about price."
 					},
 					{
-						"vi": "Ben không xin thìa.",
-						"en": "Ben does not ask for a spoon."
+						"vi": "Ben chưa đổi món ở câu này.",
+						"en": "Ben is not changing drinks here."
 					}
 				]
 			},
@@ -797,19 +804,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `My doctor said I ___ eat less sugar.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should`",
-				"`should eating`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`should`",
+			"question": "Chọn từ đúng: `The iced drink is ___ than the hot drink.`",
+			"options": [
+				"`more cold`",
+				"`coldest`",
+				"`cold`",
+				"`colder`"
+			],
+			"answer": "`colder`",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Đúng. `should + động từ` dùng để khuyên.",
-				"Sau `should` dùng động từ gốc."
+				"Từ ngắn như cold không dùng `more`.",
+				"`coldest` là so sánh nhất, không đi với `than`.",
+				"`cold` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `colder than`."
 			],
 			"localized": {
 				"title": {
@@ -821,43 +832,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `My doctor said I ___ eat less sugar.`",
-					"en": "Choose the correct word: `My doctor said I ___ eat less sugar.`"
+					"vi": "Chọn từ đúng: `The iced drink is ___ than the hot drink.`",
+					"en": "Choose the correct word: `The iced drink is ___ than the hot drink.`"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`more cold`",
+						"en": "`more cold`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`coldest`",
+						"en": "`coldest`"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`cold`",
+						"en": "`cold`"
 					},
 					{
-						"vi": "`should eating`",
-						"en": "`should eating`"
+						"vi": "`colder`",
+						"en": "`colder`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Từ ngắn như cold không dùng `more`.",
+						"en": "Short words like cold do not use `more`."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "`coldest` là so sánh nhất, không đi với `than`.",
+						"en": "`coldest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Đúng. `should + động từ` dùng để khuyên.",
-						"en": "Correct. `should + verb` gives advice."
+						"vi": "`cold` là dạng gốc, chưa so sánh.",
+						"en": "`cold` is the base form, not a comparison."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `colder than`.",
+						"en": "Correct. Short words add -er to compare: `colder than`."
 					}
 				]
 			},
@@ -883,26 +894,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“make” = làm, pha.",
-						"`right away` = ngay lập tức."
+						"`right away` = ngay lập tức. Alex sẽ làm ly mới ngay."
 					],
 					"en": [
 						"“make” means prepare.",
-						"`right away` means immediately."
+						"`right away` means immediately. Alex will make a new one now."
 					]
 				}
 			},
 			"parts": [
 				"No problem. I will ",
-				" a new one right ",
+				" a new one ",
 				" for you."
 			],
 			"answers": [
 				"make",
-				"away"
+				"right away"
 			],
 			"blankFeedback": [
 				"“make” = làm, pha.",
-				"`right away` = ngay lập tức."
+				"`right away` = ngay lập tức. Alex sẽ làm ly mới ngay."
 			],
 			"speaker": "Alex",
 			"transcript": "No problem. I will make a new one right away for you.",
@@ -926,31 +937,26 @@
 				"blankFeedback": {
 					"vi": [
 						"`How long` = bao lâu.",
-						"`have to` = phải.",
-						"“wait” = đợi."
+						"`have to` = phải. `How long do I have to wait` = tôi phải đợi bao lâu."
 					],
 					"en": [
 						"`How long` asks about time.",
-						"`have to` means it is necessary.",
-						"“wait” means stay until ready."
+						"`have to` means must. `How long do I have to wait` asks how much time."
 					]
 				}
 			},
 			"parts": [
 				"Thank you. How ",
 				" do I ",
-				" to ",
-				" for it?"
+				" wait for it?"
 			],
 			"answers": [
 				"long",
-				"have",
-				"wait"
+				"have to"
 			],
 			"blankFeedback": [
 				"`How long` = bao lâu.",
-				"`have to` = phải.",
-				"“wait” = đợi."
+				"`have to` = phải. `How long do I have to wait` = tôi phải đợi bao lâu."
 			],
 			"speaker": "Ben",
 			"transcript": "Thank you. How long do I have to wait for it?",
@@ -959,98 +965,23 @@
 		},
 		{
 			"id": 14,
-			"dialogueLineId": 9,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ben hỏi `How long…?` để làm gì?",
-			"options": [
-				"Để hỏi quán mở đến mấy giờ",
-				"Để hỏi giá ly mới",
-				"Để biết phải đợi bao lâu",
-				"Để xin đổi bàn"
-			],
-			"answer": "Để biết phải đợi bao lâu",
-			"optionFeedback": [
-				"Ben hỏi về ly mới.",
-				"Ben không hỏi giá.",
-				"Đúng. `How long` hỏi về thời gian.",
-				"Câu này không nói về bàn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ben hỏi `How long…?` để làm gì?",
-					"en": "Why does Ben ask `How long…?`"
-				},
-				"options": [
-					{
-						"vi": "Để hỏi quán mở đến mấy giờ",
-						"en": "To ask closing time"
-					},
-					{
-						"vi": "Để hỏi giá ly mới",
-						"en": "To ask the price"
-					},
-					{
-						"vi": "Để biết phải đợi bao lâu",
-						"en": "To know the waiting time"
-					},
-					{
-						"vi": "Để xin đổi bàn",
-						"en": "To change tables"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ben hỏi về ly mới.",
-						"en": "Ben asks about the new drink."
-					},
-					{
-						"vi": "Ben không hỏi giá.",
-						"en": "Ben does not ask a price."
-					},
-					{
-						"vi": "Đúng. `How long` hỏi về thời gian.",
-						"en": "Correct. `How long` asks about time."
-					},
-					{
-						"vi": "Câu này không nói về bàn.",
-						"en": "This is not about tables."
-					}
-				]
-			},
-			"speaker": "Ben",
-			"transcript": "Thank you. How long do I have to wait for it?",
-			"scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
-			"audioUrl": "/dialogue/coffee-shop-a2-v4/fixing-an-order/audio/ben-05.mp3"
-		},
-		{
-			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben hỏi `How long do I have to wait for it?` Câu đáp nào tự nhiên nhất?",
+			"question": "Đồ uống mới sẽ mất bao lâu?",
 			"options": [
-				"It won't take long, only about three or four minutes.",
-				"I added one spoon.",
-				"We were very busy.",
-				"Please sit down."
+				"Khoảng mười phút",
+				"Khoảng một giờ",
+				"Khoảng ba hoặc bốn phút",
+				"Chỉ khoảng một phút"
 			],
-			"answer": "It won't take long, only about three or four minutes.",
+			"answer": "Khoảng ba hoặc bốn phút",
 			"optionFeedback": [
-				"Đúng. Alex trả lời thời gian đợi.",
-				"Câu này nói về đường.",
-				"Câu này giải thích lỗi.",
-				"Câu này không trả lời thời gian."
+				"Alex nói ít hơn mười phút.",
+				"Alex không nói một giờ.",
+				"Đúng. Alex nói `only about three or four minutes`.",
+				"Alex nói ba hoặc bốn phút, không phải một."
 			],
 			"localized": {
 				"title": {
@@ -1062,43 +993,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben hỏi `How long do I have to wait for it?` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben asks `How long do I have to wait for it?` Which reply sounds most natural?"
+					"vi": "Đồ uống mới sẽ mất bao lâu?",
+					"en": "How long will the new drink take?"
 				},
 				"options": [
 					{
-						"vi": "It won't take long, only about three or four minutes.",
-						"en": "It won't take long, only about three or four minutes."
+						"vi": "Khoảng mười phút",
+						"en": "About ten minutes"
 					},
 					{
-						"vi": "I added one spoon.",
-						"en": "I added one spoon."
+						"vi": "Khoảng một giờ",
+						"en": "About an hour"
 					},
 					{
-						"vi": "We were very busy.",
-						"en": "We were very busy."
+						"vi": "Khoảng ba hoặc bốn phút",
+						"en": "About three or four minutes"
 					},
 					{
-						"vi": "Please sit down.",
-						"en": "Please sit down."
+						"vi": "Chỉ khoảng một phút",
+						"en": "Only about one minute"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Alex trả lời thời gian đợi.",
-						"en": "Correct. Alex gives the waiting time."
+						"vi": "Alex nói ít hơn mười phút.",
+						"en": "Alex says less than ten minutes."
 					},
 					{
-						"vi": "Câu này nói về đường.",
-						"en": "This is about sugar."
+						"vi": "Alex không nói một giờ.",
+						"en": "Alex does not say an hour."
 					},
 					{
-						"vi": "Câu này giải thích lỗi.",
-						"en": "This explains the mistake."
+						"vi": "Đúng. Alex nói `only about three or four minutes`.",
+						"en": "Correct. Alex says `only about three or four minutes`."
 					},
 					{
-						"vi": "Câu này không trả lời thời gian.",
-						"en": "This does not give a time."
+						"vi": "Alex nói ba hoặc bốn phút, không phải một.",
+						"en": "Alex says three or four, not one."
 					}
 				]
 			},
@@ -1108,7 +1039,7 @@
 			"audioUrl": "/dialogue/coffee-shop-a2-v4/fixing-an-order/audio/alex-05.mp3"
 		},
 		{
-			"id": 16,
+			"id": 15,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1124,12 +1055,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“wait” = đợi.",
-						"`sit down` = ngồi xuống.",
+						"`sit down` = ngồi xuống. Ben hỏi mình nên đợi hay ngồi.",
 						"“table” = cái bàn."
 					],
 					"en": [
 						"“wait” means stay for a while.",
-						"`sit down` means take a seat.",
+						"`sit down` means take a seat. Ben asks whether to wait or sit.",
 						"“table” is where you sit."
 					]
 				}
@@ -1137,19 +1068,98 @@
 			"parts": [
 				"Great. Should I ",
 				" here or ",
-				" down at my ",
+				" at my ",
 				"?"
 			],
 			"answers": [
 				"wait",
-				"sit",
+				"sit down",
 				"table"
 			],
 			"blankFeedback": [
 				"“wait” = đợi.",
-				"`sit down` = ngồi xuống.",
+				"`sit down` = ngồi xuống. Ben hỏi mình nên đợi hay ngồi.",
 				"“table” = cái bàn."
 			],
+			"speaker": "Ben",
+			"transcript": "Great. Should I wait here or sit down at my table?",
+			"scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
+			"audioUrl": "/dialogue/coffee-shop-a2-v4/fixing-an-order/audio/ben-06.mp3"
+		},
+		{
+			"id": 16,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				10,
+				11
+			],
+			"question": "Ben hỏi `Should I wait here or sit down at my table?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Please sit down. I'll bring it over.",
+				"It was a mistake with my order.",
+				"No, I don't want any sugar.",
+				"Yes, it costs three dollars."
+			],
+			"answer": "Please sit down. I'll bring it over.",
+			"optionFeedback": [
+				"Đúng. Alex trả lời thẳng vào câu hỏi của Ben.",
+				"Câu này nói về lỗi đơn hàng, không trả lời.",
+				"Câu này nói về đường, không liên quan.",
+				"Câu này nói về giá tiền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ben hỏi `Should I wait here or sit down at my table?` Câu đáp nào hợp nhất?",
+					"en": "Ben asks `Should I wait here or sit down at my table?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Please sit down. I'll bring it over.",
+						"en": "Please sit down. I'll bring it over."
+					},
+					{
+						"vi": "It was a mistake with my order.",
+						"en": "It was a mistake with my order."
+					},
+					{
+						"vi": "No, I don't want any sugar.",
+						"en": "No, I don't want any sugar."
+					},
+					{
+						"vi": "Yes, it costs three dollars.",
+						"en": "Yes, it costs three dollars."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Alex trả lời thẳng vào câu hỏi của Ben.",
+						"en": "Correct. This answers Ben's question directly."
+					},
+					{
+						"vi": "Câu này nói về lỗi đơn hàng, không trả lời.",
+						"en": "This is about the order mistake, not an answer."
+					},
+					{
+						"vi": "Câu này nói về đường, không liên quan.",
+						"en": "This is about sugar, not related."
+					},
+					{
+						"vi": "Câu này nói về giá tiền.",
+						"en": "This is about the price."
+					}
+				]
+			},
 			"speaker": "Ben",
 			"transcript": "Great. Should I wait here or sit down at my table?",
 			"scene": "/dialogue/coffee-shop/fixing-an-order/bg.webp",
@@ -1207,21 +1217,25 @@
 			"id": 18,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The service here is better ___ I expected.`",
-			"options": [
-				"`then`",
-				"`that`",
-				"`as`",
-				"`than`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "`than`",
+			"question": "Ben nói `The service here is better than I expected` để làm gì?",
+			"options": [
+				"Để phàn nàn về quán",
+				"Để khen cách phục vụ của Alex",
+				"Để hỏi giờ mở cửa",
+				"Để xin giảm giá"
+			],
+			"answer": "Để khen cách phục vụ của Alex",
 			"optionFeedback": [
-				"`then` nghĩa là “sau đó”.",
-				"`that` không dùng để so sánh.",
-				"Sau `better` dùng `than`.",
-				"Đúng. Sau từ so sánh như better dùng `than`."
+				"Ben đang khen, không phàn nàn.",
+				"Đúng. Ben hài lòng với cách Alex giải quyết.",
+				"Ben không hỏi giờ mở cửa.",
+				"Ben không xin giảm giá."
 			],
 			"localized": {
 				"title": {
@@ -1233,43 +1247,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The service here is better ___ I expected.`",
-					"en": "Choose the correct word: `The service here is better ___ I expected.`"
+					"vi": "Ben nói `The service here is better than I expected` để làm gì?",
+					"en": "Why does Ben say `The service here is better than I expected`?"
 				},
 				"options": [
 					{
-						"vi": "`then`",
-						"en": "`then`"
+						"vi": "Để phàn nàn về quán",
+						"en": "To complain about the café"
 					},
 					{
-						"vi": "`that`",
-						"en": "`that`"
+						"vi": "Để khen cách phục vụ của Alex",
+						"en": "To praise Alex's service"
 					},
 					{
-						"vi": "`as`",
-						"en": "`as`"
+						"vi": "Để hỏi giờ mở cửa",
+						"en": "To ask about opening hours"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "Để xin giảm giá",
+						"en": "To ask for a discount"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`then` nghĩa là “sau đó”.",
-						"en": "`then` means after that."
+						"vi": "Ben đang khen, không phàn nàn.",
+						"en": "Ben is praising, not complaining."
 					},
 					{
-						"vi": "`that` không dùng để so sánh.",
-						"en": "`that` does not compare."
+						"vi": "Đúng. Ben hài lòng với cách Alex giải quyết.",
+						"en": "Correct. Ben is happy with how Alex fixed it."
 					},
 					{
-						"vi": "Sau `better` dùng `than`.",
-						"en": "After `better`, use `than`."
+						"vi": "Ben không hỏi giờ mở cửa.",
+						"en": "Ben does not ask about hours."
 					},
 					{
-						"vi": "Đúng. Sau từ so sánh như better dùng `than`.",
-						"en": "Correct. Use `than` after a comparing word like better."
+						"vi": "Ben không xin giảm giá.",
+						"en": "Ben does not ask for a discount."
 					}
 				]
 			},
@@ -1282,21 +1296,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `The service here is better than I expected.` Câu đáp nào tự nhiên nhất?",
+			"question": "Alex chúc Ben điều gì khi kết thúc?",
 			"options": [
-				"I'm sorry about that.",
-				"Thank you. Enjoy your drink, and have a nice afternoon.",
-				"Did you want it without sugar?",
-				"I mixed up two orders."
+				"Một chuyến đi vui vẻ",
+				"Một ngày làm việc tốt",
+				"Một giấc ngủ ngon",
+				"Một buổi chiều vui vẻ"
 			],
-			"answer": "Thank you. Enjoy your drink, and have a nice afternoon.",
+			"answer": "Một buổi chiều vui vẻ",
 			"optionFeedback": [
-				"Ben đang khen, không cần xin lỗi.",
-				"Đúng. Alex cảm ơn lời khen.",
-				"Đây là câu hỏi lúc trước.",
-				"Câu này giải thích lỗi lúc trước."
+				"Alex không nói về chuyến đi.",
+				"Alex không nói về công việc.",
+				"Đây là buổi chiều, không phải ban đêm.",
+				"Đúng. Alex nói `have a nice afternoon`."
 			],
 			"localized": {
 				"title": {
@@ -1308,43 +1322,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `The service here is better than I expected.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `The service here is better than I expected.` Which reply sounds most natural?"
+					"vi": "Alex chúc Ben điều gì khi kết thúc?",
+					"en": "What does Alex wish Ben at the end?"
 				},
 				"options": [
 					{
-						"vi": "I'm sorry about that.",
-						"en": "I'm sorry about that."
+						"vi": "Một chuyến đi vui vẻ",
+						"en": "A nice trip"
 					},
 					{
-						"vi": "Thank you. Enjoy your drink, and have a nice afternoon.",
-						"en": "Thank you. Enjoy your drink, and have a nice afternoon."
+						"vi": "Một ngày làm việc tốt",
+						"en": "A good day at work"
 					},
 					{
-						"vi": "Did you want it without sugar?",
-						"en": "Did you want it without sugar?"
+						"vi": "Một giấc ngủ ngon",
+						"en": "A good night's sleep"
 					},
 					{
-						"vi": "I mixed up two orders.",
-						"en": "I mixed up two orders."
+						"vi": "Một buổi chiều vui vẻ",
+						"en": "A nice afternoon"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ben đang khen, không cần xin lỗi.",
-						"en": "Ben is praising, so no sorry is needed."
+						"vi": "Alex không nói về chuyến đi.",
+						"en": "Alex does not mention a trip."
 					},
 					{
-						"vi": "Đúng. Alex cảm ơn lời khen.",
-						"en": "Correct. Alex thanks him for the kind words."
+						"vi": "Alex không nói về công việc.",
+						"en": "Alex does not mention work."
 					},
 					{
-						"vi": "Đây là câu hỏi lúc trước.",
-						"en": "This is an earlier question."
+						"vi": "Đây là buổi chiều, không phải ban đêm.",
+						"en": "It is afternoon, not night."
 					},
 					{
-						"vi": "Câu này giải thích lỗi lúc trước.",
-						"en": "This explains the earlier mistake."
+						"vi": "Đúng. Alex nói `have a nice afternoon`.",
+						"en": "Correct. Alex says `have a nice afternoon`."
 					}
 				]
 			},

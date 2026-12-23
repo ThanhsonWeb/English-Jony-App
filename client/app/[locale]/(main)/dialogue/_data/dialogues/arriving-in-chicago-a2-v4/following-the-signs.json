@@ -7,7 +7,7 @@
 		"situation": "Ben và Emma vừa đáp xuống Chicago. Ben biết rõ sân bay nên dẫn Emma theo biển chỉ dẫn, rồi hỏi nhân viên Mark số băng chuyền hành lý.",
 		"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
 		"thumbnail": "/dialogue/arriving-in-chicago-v6/thumbnails/following-the-signs.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -295,12 +295,12 @@
 				"blankFeedback": {
 					"vi": [
 						"`Don't worry.` = đừng lo.",
-						"“grew” là quá khứ của grow. `grew up` = lớn lên.",
+						"`grew up` = lớn lên. Đây là quá khứ của `grow up`.",
 						"“know” = biết rõ. `know this airport` = biết sân bay này."
 					],
 					"en": [
 						"`Don't worry.` means do not be afraid.",
-						"“grew” is the past of grow. `grew up` means became an adult.",
+						"`grew up` means spent childhood. It is the past of `grow up`.",
 						"“know” means be familiar with. `know this airport` means be familiar with it."
 					]
 				}
@@ -308,17 +308,17 @@
 			"parts": [
 				"Don't ",
 				". I ",
-				" up near here, so I ",
+				" near here, so I ",
 				" this airport."
 			],
 			"answers": [
 				"worry",
-				"grew",
+				"grew up",
 				"know"
 			],
 			"blankFeedback": [
 				"`Don't worry.` = đừng lo.",
-				"“grew” là quá khứ của grow. `grew up` = lớn lên.",
+				"`grew up` = lớn lên. Đây là quá khứ của `grow up`.",
 				"“know” = biết rõ. `know this airport` = biết sân bay này."
 			],
 			"speaker": "Ben",
@@ -330,21 +330,25 @@
 			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ben nói `I grew up near here, so I know this airport.`?",
-			"options": [
-				"Để hỏi Emma có đói không",
-				"Để nói họ đã đến muộn",
-				"Để xin lỗi vì lạc đường",
-				"Để trấn an Emma rằng anh biết đường"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để trấn an Emma rằng anh biết đường",
+			"question": "Vì sao Ben biết rõ sân bay này?",
+			"options": [
+				"Vì anh ấy lớn lên gần đây",
+				"Vì anh ấy làm việc ở đây",
+				"Vì anh ấy mới đến hôm qua",
+				"Vì anh ấy đọc sách hướng dẫn"
+			],
+			"answer": "Vì anh ấy lớn lên gần đây",
 			"optionFeedback": [
-				"Câu này không nói về đồ ăn.",
-				"Ben không nói họ đến muộn.",
-				"Ben không lạc, Emma mới lo bị lạc.",
-				"Đúng. Ben lớn lên gần đây nên biết rõ đường và muốn Emma yên tâm."
+				"Đúng. Ben nói `I grew up near here`.",
+				"Ben không nói mình làm việc ở sân bay.",
+				"Ben quen sân bay từ lâu.",
+				"Ben không nhắc đến sách hướng dẫn."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Ben nói `I grew up near here, so I know this airport.`?",
-					"en": "Why does Ben say `I grew up near here, so I know this airport.`"
+					"vi": "Vì sao Ben biết rõ sân bay này?",
+					"en": "Why does Ben know this airport well?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi Emma có đói không",
-						"en": "To ask if Emma is hungry"
+						"vi": "Vì anh ấy lớn lên gần đây",
+						"en": "Because he grew up near here"
 					},
 					{
-						"vi": "Để nói họ đã đến muộn",
-						"en": "To say they are late"
+						"vi": "Vì anh ấy làm việc ở đây",
+						"en": "Because he works here"
 					},
 					{
-						"vi": "Để xin lỗi vì lạc đường",
-						"en": "To say sorry for getting lost"
+						"vi": "Vì anh ấy mới đến hôm qua",
+						"en": "Because he arrived yesterday"
 					},
 					{
-						"vi": "Để trấn an Emma rằng anh biết đường",
-						"en": "To reassure Emma that he knows the way"
+						"vi": "Vì anh ấy đọc sách hướng dẫn",
+						"en": "Because he read a guidebook"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này không nói về đồ ăn.",
-						"en": "This line is not about food."
+						"vi": "Đúng. Ben nói `I grew up near here`.",
+						"en": "Correct. Ben says `I grew up near here`."
 					},
 					{
-						"vi": "Ben không nói họ đến muộn.",
-						"en": "Ben does not say they are late."
+						"vi": "Ben không nói mình làm việc ở sân bay.",
+						"en": "Ben does not say he works at the airport."
 					},
 					{
-						"vi": "Ben không lạc, Emma mới lo bị lạc.",
-						"en": "Ben is not lost. Emma is the one worried about it."
+						"vi": "Ben quen sân bay từ lâu.",
+						"en": "Ben has known the airport for a long time."
 					},
 					{
-						"vi": "Đúng. Ben lớn lên gần đây nên biết rõ đường và muốn Emma yên tâm.",
-						"en": "Correct. Ben grew up nearby and wants Emma to feel calm."
+						"vi": "Ben không nhắc đến sách hướng dẫn.",
+						"en": "Ben does not mention a guidebook."
 					}
 				]
 			},
@@ -503,19 +507,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
 			"question": "Ben bảo Emma đi theo biển nào?",
 			"options": [
-				"Khu đến, rồi Nhận hành lý",
-				"Khu đi, rồi Cổng lên máy bay",
-				"Taxi, rồi Khách sạn",
-				"Thông tin, rồi Lối ra"
+				"Biển Departures",
+				"Biển Exit",
+				"Biển Arrivals, rồi biển Baggage Claim",
+				"Biển Taxi"
 			],
-			"answer": "Khu đến, rồi Nhận hành lý",
+			"answer": "Biển Arrivals, rồi biển Baggage Claim",
 			"optionFeedback": [
-				"Đúng. Ben nói `Arrivals` rồi `Baggage Claim`.",
-				"Đây là biển của khu đi, không phải khu đến.",
-				"Ben không nhắc đến taxi hay khách sạn.",
-				"Ben không nói như vậy."
+				"Departures là nơi đi, họ vừa mới đến.",
+				"Ben không nhắc đến biển Exit.",
+				"Đúng. Ben nói `Follow the sign that says Arrivals`.",
+				"Họ chưa đi taxi lúc này."
 			],
 			"localized": {
 				"title": {
@@ -528,42 +536,42 @@
 				},
 				"question": {
 					"vi": "Ben bảo Emma đi theo biển nào?",
-					"en": "Which signs does Ben tell Emma to follow?"
+					"en": "Which sign does Ben tell Emma to follow?"
 				},
 				"options": [
 					{
-						"vi": "Khu đến, rồi Nhận hành lý",
-						"en": "Arrivals, then Baggage Claim"
+						"vi": "Biển Departures",
+						"en": "The Departures sign"
 					},
 					{
-						"vi": "Khu đi, rồi Cổng lên máy bay",
-						"en": "Departures, then Gates"
+						"vi": "Biển Exit",
+						"en": "The Exit sign"
 					},
 					{
-						"vi": "Taxi, rồi Khách sạn",
-						"en": "Taxi, then Hotel"
+						"vi": "Biển Arrivals, rồi biển Baggage Claim",
+						"en": "The Arrivals sign, then Baggage Claim"
 					},
 					{
-						"vi": "Thông tin, rồi Lối ra",
-						"en": "Information, then Exit"
+						"vi": "Biển Taxi",
+						"en": "The Taxi sign"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ben nói `Arrivals` rồi `Baggage Claim`.",
-						"en": "Correct. Ben says `Arrivals` then `Baggage Claim`."
+						"vi": "Departures là nơi đi, họ vừa mới đến.",
+						"en": "Departures is for leaving, they have just arrived."
 					},
 					{
-						"vi": "Đây là biển của khu đi, không phải khu đến.",
-						"en": "These are departure signs, not arrival signs."
+						"vi": "Ben không nhắc đến biển Exit.",
+						"en": "Ben does not mention an Exit sign."
 					},
 					{
-						"vi": "Ben không nhắc đến taxi hay khách sạn.",
-						"en": "Ben does not mention a taxi or hotel."
+						"vi": "Đúng. Ben nói `Follow the sign that says Arrivals`.",
+						"en": "Correct. Ben says `Follow the sign that says Arrivals`."
 					},
 					{
-						"vi": "Ben không nói như vậy.",
-						"en": "Ben does not say this."
+						"vi": "Họ chưa đi taxi lúc này.",
+						"en": "They are not taking a taxi yet."
 					}
 				]
 			},
@@ -574,6 +582,81 @@
 		},
 		{
 			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Emma hỏi `Is there an escalator, or do we need the stairs?` để làm gì?",
+			"options": [
+				"Để hỏi giá vé thang cuốn",
+				"Để phàn nàn về sân bay",
+				"Để hỏi giờ chuyến bay",
+				"Để hỏi nên xuống tầng dưới bằng cách nào"
+			],
+			"answer": "Để hỏi nên xuống tầng dưới bằng cách nào",
+			"optionFeedback": [
+				"Thang cuốn không tính tiền.",
+				"Emma không phàn nàn.",
+				"Câu này không nói về giờ bay.",
+				"Đúng. Biển ghi downstairs nên Emma hỏi cách xuống."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma hỏi `Is there an escalator, or do we need the stairs?` để làm gì?",
+					"en": "Why does Emma ask `Is there an escalator, or do we need the stairs?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá vé thang cuốn",
+						"en": "To ask the price of the escalator"
+					},
+					{
+						"vi": "Để phàn nàn về sân bay",
+						"en": "To complain about the airport"
+					},
+					{
+						"vi": "Để hỏi giờ chuyến bay",
+						"en": "To ask the flight time"
+					},
+					{
+						"vi": "Để hỏi nên xuống tầng dưới bằng cách nào",
+						"en": "To ask how to get downstairs"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Thang cuốn không tính tiền.",
+						"en": "An escalator costs nothing."
+					},
+					{
+						"vi": "Emma không phàn nàn.",
+						"en": "Emma does not complain."
+					},
+					{
+						"vi": "Câu này không nói về giờ bay.",
+						"en": "This line is not about time."
+					},
+					{
+						"vi": "Đúng. Biển ghi downstairs nên Emma hỏi cách xuống.",
+						"en": "Correct. The sign says downstairs, so Emma asks how to go down."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "The sign says downstairs. Is there an escalator, or do we need the stairs?",
+			"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/emma-03.mp3"
+		},
+		{
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -588,12 +671,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`over there` = ở đằng kia.",
+						"`over there` = ở đằng kia. Hai từ đi cùng nhau như một cụm chỉ vị trí.",
 						"“escalator” = thang cuốn.",
 						"“faster” = nhanh hơn. `faster than` là so sánh hơn."
 					],
 					"en": [
-						"`over there` means in that place.",
+						"`over there` means at that place. The two words work as one phrase.",
 						"“escalator” is a moving staircase.",
 						"“faster” means more quick. `faster than` compares two things."
 					]
@@ -601,17 +684,17 @@
 			},
 			"parts": [
 				"Yes, it's ",
-				" there. The ",
+				". The ",
 				" is ",
 				" than the stairs."
 			],
 			"answers": [
-				"over",
+				"over there",
 				"escalator",
 				"faster"
 			],
 			"blankFeedback": [
-				"`over there` = ở đằng kia.",
+				"`over there` = ở đằng kia. Hai từ đi cùng nhau như một cụm chỉ vị trí.",
 				"“escalator” = thang cuốn.",
 				"“faster” = nhanh hơn. `faster than` là so sánh hơn."
 			],
@@ -621,24 +704,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/ben-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The escalator is faster ___ the stairs.`",
-			"options": [
-				"`that`",
-				"`then`",
-				"`than`",
-				"`as`"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "`than`",
+			"question": "Chọn từ đúng: `This bag is ___ than that bag.`",
+			"options": [
+				"`heavy`",
+				"`heavier`",
+				"`more heavy`",
+				"`heaviest`"
+			],
+			"answer": "`heavier`",
 			"optionFeedback": [
-				"`that` không dùng để so sánh.",
-				"`then` nghĩa là sau đó, không phải so sánh.",
-				"Đúng. So sánh hơn dùng `tính từ-er + than`.",
-				"`as` dùng ở dạng `as ... as`, không dùng ở đây."
+				"`heavy` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ kết thúc bằng -y đổi thành -ier: `heavier than`.",
+				"Từ ngắn như heavy không dùng `more`.",
+				"`heaviest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -650,43 +737,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The escalator is faster ___ the stairs.`",
-					"en": "Choose the correct word: `The escalator is faster ___ the stairs.`"
+					"vi": "Chọn từ đúng: `This bag is ___ than that bag.`",
+					"en": "Choose the correct word: `This bag is ___ than that bag.`"
 				},
 				"options": [
 					{
-						"vi": "`that`",
-						"en": "`that`"
+						"vi": "`heavy`",
+						"en": "`heavy`"
 					},
 					{
-						"vi": "`then`",
-						"en": "`then`"
+						"vi": "`heavier`",
+						"en": "`heavier`"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "`more heavy`",
+						"en": "`more heavy`"
 					},
 					{
-						"vi": "`as`",
-						"en": "`as`"
+						"vi": "`heaviest`",
+						"en": "`heaviest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`that` không dùng để so sánh.",
-						"en": "`that` is not used to compare."
+						"vi": "`heavy` là dạng gốc, chưa so sánh.",
+						"en": "`heavy` is the base form, not a comparison."
 					},
 					{
-						"vi": "`then` nghĩa là sau đó, không phải so sánh.",
-						"en": "`then` means after that, not a comparison."
+						"vi": "Đúng. Từ kết thúc bằng -y đổi thành -ier: `heavier than`.",
+						"en": "Correct. Words ending in -y change to -ier: `heavier than`."
 					},
 					{
-						"vi": "Đúng. So sánh hơn dùng `tính từ-er + than`.",
-						"en": "Correct. The comparison is `adjective-er + than`."
+						"vi": "Từ ngắn như heavy không dùng `more`.",
+						"en": "Short words like heavy do not use `more`."
 					},
 					{
-						"vi": "`as` dùng ở dạng `as ... as`, không dùng ở đây.",
-						"en": "`as` is for `as ... as`, not here."
+						"vi": "`heaviest` là so sánh nhất, không đi với `than`.",
+						"en": "`heaviest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -696,7 +783,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/ben-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -744,7 +831,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/emma-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -759,12 +846,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`information desk` = quầy thông tin.",
+						"`information desk` = quầy thông tin. Hai từ đi cùng nhau như một cụm.",
 						"“so” = nên. Nó nối kết quả: có quầy nên hỏi được.",
 						"“staff” = nhân viên."
 					],
 					"en": [
-						"`information desk` is where you get help and answers.",
+						"`information desk` is where staff answer questions. The two words work as one phrase.",
 						"“so” joins a result: there is a desk, so they can ask.",
 						"“staff” are the workers."
 					]
@@ -772,17 +859,17 @@
 			},
 			"parts": [
 				"Sure. There is an ",
-				" desk, ",
+				", ",
 				" we can ask the ",
 				"."
 			],
 			"answers": [
-				"information",
+				"information desk",
 				"so",
 				"staff"
 			],
 			"blankFeedback": [
-				"`information desk` = quầy thông tin.",
+				"`information desk` = quầy thông tin. Hai từ đi cùng nhau như một cụm.",
 				"“so” = nên. Nó nối kết quả: có quầy nên hỏi được.",
 				"“staff” = nhân viên."
 			],
@@ -792,7 +879,7 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/ben-04.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -840,7 +927,86 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/emma-05.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Emma nói `We just landed on flight 52. Which belt is ours?` Câu đáp nào tự nhiên nhất?",
+			"options": [
+				"Yes, it's over there.",
+				"I grew up near here.",
+				"Flight 52 uses belt six.",
+				"The escalator is faster."
+			],
+			"answer": "Flight 52 uses belt six.",
+			"optionFeedback": [
+				"Emma hỏi băng chuyền nào, không hỏi có hay không.",
+				"Câu này không trả lời câu hỏi về băng chuyền.",
+				"Đúng. Nhân viên trả lời đúng điều Emma hỏi.",
+				"Câu này nói về thang cuốn, không phải băng chuyền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Emma nói `We just landed on flight 52. Which belt is ours?` Câu đáp nào tự nhiên nhất?",
+					"en": "Emma says `We just landed on flight 52. Which belt is ours?` Which reply sounds most natural?"
+				},
+				"options": [
+					{
+						"vi": "Yes, it's over there.",
+						"en": "Yes, it's over there."
+					},
+					{
+						"vi": "I grew up near here.",
+						"en": "I grew up near here."
+					},
+					{
+						"vi": "Flight 52 uses belt six.",
+						"en": "Flight 52 uses belt six."
+					},
+					{
+						"vi": "The escalator is faster.",
+						"en": "The escalator is faster."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Emma hỏi băng chuyền nào, không hỏi có hay không.",
+						"en": "Emma asked which belt, not a yes or no."
+					},
+					{
+						"vi": "Câu này không trả lời câu hỏi về băng chuyền.",
+						"en": "This does not answer the belt question."
+					},
+					{
+						"vi": "Đúng. Nhân viên trả lời đúng điều Emma hỏi.",
+						"en": "Correct. The staff answers the question."
+					},
+					{
+						"vi": "Câu này nói về thang cuốn, không phải băng chuyền.",
+						"en": "This is about the escalator, not the belt."
+					}
+				]
+			},
+			"speaker": "Emma",
+			"transcript": "Excuse me. We just landed on flight 52. Which belt is ours?",
+			"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/emma-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -888,99 +1054,28 @@
 			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/mark-01.mp3"
 		},
 		{
-			"id": 13,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn cụm đúng: `You ___ go downstairs first.`",
-			"options": [
-				"`has to`",
-				"`have to`",
-				"`having to`",
-				"`had to`"
-			],
-			"answer": "`have to`",
-			"optionFeedback": [
-				"`has to` dùng với he, she, it, không dùng với `you`.",
-				"Đúng. `you` đi với `have to` + động từ.",
-				"`having to` không dùng một mình ở đây.",
-				"`had to` là quá khứ, còn câu này nói về hiện tại."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn cụm đúng: `You ___ go downstairs first.`",
-					"en": "Choose the correct phrase: `You ___ go downstairs first.`"
-				},
-				"options": [
-					{
-						"vi": "`has to`",
-						"en": "`has to`"
-					},
-					{
-						"vi": "`have to`",
-						"en": "`have to`"
-					},
-					{
-						"vi": "`having to`",
-						"en": "`having to`"
-					},
-					{
-						"vi": "`had to`",
-						"en": "`had to`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`has to` dùng với he, she, it, không dùng với `you`.",
-						"en": "`has to` is for he, she, it, not for `you`."
-					},
-					{
-						"vi": "Đúng. `you` đi với `have to` + động từ.",
-						"en": "Correct. `you` goes with `have to` + a verb."
-					},
-					{
-						"vi": "`having to` không dùng một mình ở đây.",
-						"en": "`having to` cannot stand alone here."
-					},
-					{
-						"vi": "`had to` là quá khứ, còn câu này nói về hiện tại.",
-						"en": "`had to` is past, but this sentence is about the present."
-					}
-				]
-			},
-			"speaker": "Mark",
-			"transcript": "Flight 52 uses belt six, but you have to go downstairs first.",
-			"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/mark-01.mp3"
-		},
-		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Đầu tiên, Ben và Emma phải đi đâu để đến băng chuyền số sáu?",
-			"options": [
-				"Lên tầng trên",
-				"Xuống tầng dưới",
-				"Ra bãi taxi",
-				"Quay lại cổng"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "Xuống tầng dưới",
+			"question": "Họ phải làm gì trước khi đến băng chuyền?",
+			"options": [
+				"Đi xuống tầng dưới",
+				"Đi lên tầng trên",
+				"Làm lại thủ tục",
+				"Chờ ở quầy thông tin"
+			],
+			"answer": "Đi xuống tầng dưới",
 			"optionFeedback": [
-				"Mark nói đi xuống, không phải lên.",
 				"Đúng. Mark nói `you have to go downstairs first`.",
-				"Họ chưa cần ra bãi taxi.",
-				"Họ đã hạ cánh rồi, không quay lại cổng."
+				"Mark nói đi xuống, không phải đi lên.",
+				"Họ đã đến nơi rồi.",
+				"Mark không bảo họ chờ."
 			],
 			"localized": {
 				"title": {
@@ -992,118 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Đầu tiên, Ben và Emma phải đi đâu để đến băng chuyền số sáu?",
-					"en": "Where do Ben and Emma have to go first to reach belt six?"
+					"vi": "Họ phải làm gì trước khi đến băng chuyền?",
+					"en": "What must they do before they reach the belt?"
 				},
 				"options": [
 					{
-						"vi": "Lên tầng trên",
-						"en": "Upstairs"
+						"vi": "Đi xuống tầng dưới",
+						"en": "Go downstairs"
 					},
 					{
-						"vi": "Xuống tầng dưới",
-						"en": "Downstairs"
+						"vi": "Đi lên tầng trên",
+						"en": "Go upstairs"
 					},
 					{
-						"vi": "Ra bãi taxi",
-						"en": "To the taxi stand"
+						"vi": "Làm lại thủ tục",
+						"en": "Check in again"
 					},
 					{
-						"vi": "Quay lại cổng",
-						"en": "Back to the gate"
+						"vi": "Chờ ở quầy thông tin",
+						"en": "Wait at the desk"
 					}
 				],
 				"optionFeedback": [
-					{
-						"vi": "Mark nói đi xuống, không phải lên.",
-						"en": "Mark says down, not up."
-					},
 					{
 						"vi": "Đúng. Mark nói `you have to go downstairs first`.",
 						"en": "Correct. Mark says `you have to go downstairs first`."
 					},
 					{
-						"vi": "Họ chưa cần ra bãi taxi.",
-						"en": "They do not need the taxi stand yet."
+						"vi": "Mark nói đi xuống, không phải đi lên.",
+						"en": "Mark says down, not up."
 					},
 					{
-						"vi": "Họ đã hạ cánh rồi, không quay lại cổng.",
-						"en": "They have landed and are not going back to the gate."
-					}
-				]
-			},
-			"speaker": "Mark",
-			"transcript": "Flight 52 uses belt six, but you have to go downstairs first.",
-			"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/mark-01.mp3"
-		},
-		{
-			"id": 15,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Emma hỏi `Which belt is ours?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Flight 52 uses belt six, but you have to go downstairs first.",
-				"Follow the sign that says Arrivals.",
-				"You were right! Goodbye!",
-				"The escalator is faster than the stairs."
-			],
-			"answer": "Flight 52 uses belt six, but you have to go downstairs first.",
-			"optionFeedback": [
-				"Đúng. Mark nói số băng chuyền và chỉ phải đi xuống tầng dưới.",
-				"Đây là lời của Ben, không trả lời câu hỏi về băng chuyền.",
-				"Đây là lời chia tay, chưa hợp lúc này.",
-				"Câu này nói về thang cuốn, không trả lời câu hỏi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Emma hỏi `Which belt is ours?` Câu đáp nào tự nhiên nhất?",
-					"en": "Emma asks `Which belt is ours?` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Flight 52 uses belt six, but you have to go downstairs first.",
-						"en": "Flight 52 uses belt six, but you have to go downstairs first."
+						"vi": "Họ đã đến nơi rồi.",
+						"en": "They have already arrived."
 					},
 					{
-						"vi": "Follow the sign that says Arrivals.",
-						"en": "Follow the sign that says Arrivals."
-					},
-					{
-						"vi": "You were right! Goodbye!",
-						"en": "You were right! Goodbye!"
-					},
-					{
-						"vi": "The escalator is faster than the stairs.",
-						"en": "The escalator is faster than the stairs."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. Mark nói số băng chuyền và chỉ phải đi xuống tầng dưới.",
-						"en": "Correct. Mark gives the belt number and says to go downstairs."
-					},
-					{
-						"vi": "Đây là lời của Ben, không trả lời câu hỏi về băng chuyền.",
-						"en": "This is Ben's advice, not an answer about the belt."
-					},
-					{
-						"vi": "Đây là lời chia tay, chưa hợp lúc này.",
-						"en": "This is a goodbye, too early now."
-					},
-					{
-						"vi": "Câu này nói về thang cuốn, không trả lời câu hỏi.",
-						"en": "This is about the escalator, not an answer."
+						"vi": "Mark không bảo họ chờ.",
+						"en": "Mark does not tell them to wait."
 					}
 				]
 			},
@@ -1129,30 +1149,30 @@
 				"blankFeedback": {
 					"vi": [
 						"`go straight` = đi thẳng.",
-						"`turn left` = rẽ trái.",
+						"`turn left` = rẽ trái. Mark chỉ chỗ phải rẽ ở cuối đường.",
 						"“end” = cuối. `at the end` = ở cuối đường."
 					],
 					"en": [
 						"`go straight` means keep going forward.",
-						"`turn left` means go to the left.",
+						"`turn left` means change direction to the left, at the end of the way.",
 						"“end” is the last part. `at the end` means at the far part."
 					]
 				}
 			},
 			"parts": [
 				"Not at all. Go ",
-				" past the shops, then turn ",
+				" past the shops, then ",
 				" at the ",
 				"."
 			],
 			"answers": [
 				"straight",
-				"left",
+				"turn left",
 				"end"
 			],
 			"blankFeedback": [
 				"`go straight` = đi thẳng.",
-				"`turn left` = rẽ trái.",
+				"`turn left` = rẽ trái. Mark chỉ chỗ phải rẽ ở cuối đường.",
 				"“end” = cuối. `at the end` = ở cuối đường."
 			],
 			"speaker": "Mark",
@@ -1166,19 +1186,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mark chỉ đường đến băng chuyền số sáu thế nào?",
-			"options": [
-				"Rẽ phải ở cửa hàng",
-				"Đi cầu thang lên",
-				"Đi thẳng qua cửa hàng, rồi rẽ trái ở cuối",
-				"Đi theo biển taxi"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Đi thẳng qua cửa hàng, rồi rẽ trái ở cuối",
+			"question": "Mark chỉ đường đến băng chuyền thế nào?",
+			"options": [
+				"Rẽ phải ngay ở chỗ này",
+				"Đi thẳng qua các cửa hàng, rồi rẽ trái ở cuối",
+				"Đi lên cầu thang",
+				"Đi ra cửa chính"
+			],
+			"answer": "Đi thẳng qua các cửa hàng, rồi rẽ trái ở cuối",
 			"optionFeedback": [
 				"Mark nói rẽ trái, không phải rẽ phải.",
-				"Mark không nói đi cầu thang.",
 				"Đúng. Mark nói `Go straight past the shops, then turn left at the end`.",
-				"Mark không nói về biển taxi."
+				"Mark không nhắc đến cầu thang.",
+				"Băng chuyền nằm trong sân bay."
 			],
 			"localized": {
 				"title": {
@@ -1190,25 +1214,25 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mark chỉ đường đến băng chuyền số sáu thế nào?",
-					"en": "How does Mark tell them to get to belt six?"
+					"vi": "Mark chỉ đường đến băng chuyền thế nào?",
+					"en": "How does Mark give directions to the belt?"
 				},
 				"options": [
 					{
-						"vi": "Rẽ phải ở cửa hàng",
-						"en": "Turn right at the shops"
+						"vi": "Rẽ phải ngay ở chỗ này",
+						"en": "Turn right here"
 					},
 					{
-						"vi": "Đi cầu thang lên",
+						"vi": "Đi thẳng qua các cửa hàng, rồi rẽ trái ở cuối",
+						"en": "Straight past the shops, then left at the end"
+					},
+					{
+						"vi": "Đi lên cầu thang",
 						"en": "Go up the stairs"
 					},
 					{
-						"vi": "Đi thẳng qua cửa hàng, rồi rẽ trái ở cuối",
-						"en": "Go straight past the shops, then turn left at the end"
-					},
-					{
-						"vi": "Đi theo biển taxi",
-						"en": "Follow the taxi sign"
+						"vi": "Đi ra cửa chính",
+						"en": "Go out the main door"
 					}
 				],
 				"optionFeedback": [
@@ -1217,16 +1241,16 @@
 						"en": "Mark says left, not right."
 					},
 					{
-						"vi": "Mark không nói đi cầu thang.",
-						"en": "Mark does not say the stairs."
-					},
-					{
 						"vi": "Đúng. Mark nói `Go straight past the shops, then turn left at the end`.",
 						"en": "Correct. Mark says `Go straight past the shops, then turn left at the end`."
 					},
 					{
-						"vi": "Mark không nói về biển taxi.",
-						"en": "Mark does not mention a taxi sign."
+						"vi": "Mark không nhắc đến cầu thang.",
+						"en": "Mark does not mention stairs."
+					},
+					{
+						"vi": "Băng chuyền nằm trong sân bay.",
+						"en": "The belt is inside the airport."
 					}
 				]
 			},
@@ -1237,23 +1261,23 @@
 		},
 		{
 			"id": 18,
-			"dialogueLineId": 14,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ben nói `Thanks a lot. I told you this airport was easy.` Câu đáp nào tự nhiên nhất?",
+			"question": "Ben nói `I told you this airport was easy.` để làm gì?",
 			"options": [
-				"Belt six is downstairs.",
-				"Go straight past the shops.",
-				"Flight 52 uses belt six.",
-				"You were right! Thank you, Mark. Goodbye!"
+				"Để hỏi đường đi tiếp",
+				"Để phàn nàn với Mark",
+				"Để xin lỗi Emma",
+				"Để nhắc Emma rằng anh đã nói đúng"
 			],
-			"answer": "You were right! Thank you, Mark. Goodbye!",
+			"answer": "Để nhắc Emma rằng anh đã nói đúng",
 			"optionFeedback": [
-				"Câu này không đáp lại lời Ben.",
-				"Đây là chỉ đường của Mark, không phải lời đáp.",
-				"Câu này không đáp lại lời Ben.",
-				"Đúng. Emma thừa nhận Ben đúng, cảm ơn Mark và chào tạm biệt."
+				"Họ đã biết đường rồi.",
+				"Ben đang cảm ơn, không phàn nàn.",
+				"Ben không xin lỗi.",
+				"Đúng. Ben vui vì đã nói sân bay này dễ."
 			],
 			"localized": {
 				"title": {
@@ -1265,50 +1289,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ben nói `Thanks a lot. I told you this airport was easy.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ben says `Thanks a lot. I told you this airport was easy.` Which reply sounds most natural?"
+					"vi": "Ben nói `I told you this airport was easy.` để làm gì?",
+					"en": "Why does Ben say `I told you this airport was easy.`?"
 				},
 				"options": [
 					{
-						"vi": "Belt six is downstairs.",
-						"en": "Belt six is downstairs."
+						"vi": "Để hỏi đường đi tiếp",
+						"en": "To ask the way next"
 					},
 					{
-						"vi": "Go straight past the shops.",
-						"en": "Go straight past the shops."
+						"vi": "Để phàn nàn với Mark",
+						"en": "To complain to Mark"
 					},
 					{
-						"vi": "Flight 52 uses belt six.",
-						"en": "Flight 52 uses belt six."
+						"vi": "Để xin lỗi Emma",
+						"en": "To say sorry to Emma"
 					},
 					{
-						"vi": "You were right! Thank you, Mark. Goodbye!",
-						"en": "You were right! Thank you, Mark. Goodbye!"
+						"vi": "Để nhắc Emma rằng anh đã nói đúng",
+						"en": "To remind Emma that he was right"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này không đáp lại lời Ben.",
-						"en": "This does not reply to Ben."
+						"vi": "Họ đã biết đường rồi.",
+						"en": "They already know the way."
 					},
 					{
-						"vi": "Đây là chỉ đường của Mark, không phải lời đáp.",
-						"en": "This is Mark's direction, not a reply."
+						"vi": "Ben đang cảm ơn, không phàn nàn.",
+						"en": "Ben is thanking, not complaining."
 					},
 					{
-						"vi": "Câu này không đáp lại lời Ben.",
-						"en": "This does not reply to Ben."
+						"vi": "Ben không xin lỗi.",
+						"en": "Ben does not apologise."
 					},
 					{
-						"vi": "Đúng. Emma thừa nhận Ben đúng, cảm ơn Mark và chào tạm biệt.",
-						"en": "Correct. Emma agrees, thanks Mark and says goodbye."
+						"vi": "Đúng. Ben vui vì đã nói sân bay này dễ.",
+						"en": "Correct. Ben is pleased he said the airport was easy."
 					}
 				]
 			},
-			"speaker": "Emma",
-			"transcript": "You were right! Thank you, Mark. Goodbye!",
+			"speaker": "Ben",
+			"transcript": "Thanks a lot. I told you this airport was easy.",
 			"scene": "/dialogue/arriving-in-chicago-v6/following-the-signs/bg.webp",
-			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/emma-07.mp3"
+			"audioUrl": "/dialogue/arriving-in-chicago-a2-v4/following-the-signs/audio/ben-05.mp3"
 		},
 		{
 			"id": 19,
