@@ -334,6 +334,16 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 		setIndex(target);
 		resetLine();
 	}
+	// Back to the sentences not passed yet, starting with the first one.
+	function practiseMissed() {
+		const first = sentences.findIndex((_, i) => outcomes[i] !== true);
+		if (first === -1) return;
+		setOutcomes((current) => current.map((value) => (value === true ? true : undefined)));
+		setReviewAll(false);
+		setFinished(false);
+		setIndex(first);
+		resetLine();
+	}
 	function restart() {
 		setIndex(0);
 		// Keep the green of sentences already passed; only this round's skips are cleared.
@@ -396,21 +406,41 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 		return (
 			<div className={shell}>
 				<div className="mx-auto max-w-7xl">
-					{header}
-					{exitDialog}
-					<div className="mx-auto mt-8 max-w-xl rounded-lg border-2 border-slate-600 bg-slate-900/60 p-8 text-center">
-						<p className="text-5xl" aria-hidden="true">{passedCount === total ? "🏆" : "🎉"}</p>
-						<h2 className="mt-4 text-2xl font-bold">{t("doneTitle")}</h2>
-						<p className="mt-2 text-slate-400">{t("doneSummary", { passed: passedCount, total })}</p>
-						{totalXp > 0 && <p className="mt-3 text-lg font-bold text-amber-400">{t("xpTotal", { xp: totalXp })}</p>}
-						<div className="mx-auto mt-5 h-2.5 max-w-xs overflow-hidden rounded-full bg-slate-700/60">
-							<div className="h-full rounded-full bg-emerald-500" style={{ width: `${(passedCount / total) * 100}%` }} />
+					{/* Same look as the finish screen of flashcard and quiz review; no top bar, the card has its own way back. */}
+					<div className="flex min-h-[calc(100dvh-110px)] items-center justify-center py-2">
+					<section className="relative w-full max-w-2xl overflow-hidden rounded-[28px] border border-primary/40 bg-surface p-4 text-main shadow-[0_0_56px_-14px] shadow-primary/50 ring-1 ring-primary/15 sm:p-6">
+						<div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-44 w-80 -translate-x-1/2 rounded-full bg-primary/25 blur-3xl" />
+						<div className="relative text-center">
+							<Image src="/dialogue-completion-boy-cat.png" alt="" width={200} height={160} className="mx-auto h-[clamp(4rem,14dvh,7rem)] w-auto object-contain" />
+							<h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">{t("doneTitle")}</h2>
+							<p className="mt-1 text-secondary">{t("doneSummary", { passed: passedCount, total })}</p>
+							<div className="mt-5 flex flex-wrap justify-center gap-2.5 sm:gap-3">
+								{[
+									{ label: t("statPassed"), value: passedCount, tone: "text-emerald-400" },
+									{ label: t("statLeft"), value: total - passedCount, tone: "text-orange-400" },
+									...(totalXp > 0 ? [{ label: t("statXp"), value: `+${totalXp}`, tone: "text-amber-400" }] : []),
+								].map((stat) => (
+									<div key={stat.label} className="min-w-24 flex-1 rounded-2xl border border-app bg-surface-muted px-4 py-3 sm:min-w-28 sm:flex-none">
+										<p className="text-xs font-medium text-secondary">{stat.label}</p>
+										<p className={`mt-1 text-2xl font-bold sm:text-3xl ${stat.tone}`}>{stat.value}</p>
+									</div>
+								))}
+							</div>
+							{/* Sentences still to pass come first; once all are done, the exercises are next. */}
+							{passedCount < total ? (
+								<button type="button" onClick={practiseMissed} className="mx-auto mt-5 block min-h-11 w-full max-w-sm cursor-pointer rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text">{t("practiseMissed")}</button>
+							) : exercisesHref ? (
+								<Link href={exercisesHref} className="mx-auto mt-5 flex min-h-11 w-full max-w-sm items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 font-semibold text-white transition hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"><ClipboardList size={18} aria-hidden="true" />{t("doExercises")}</Link>
+							) : null}
+							{passedCount < total && exercisesHref && (
+								<Link href={exercisesHref} className="mx-auto mt-2 flex min-h-11 w-full max-w-sm items-center justify-center gap-2 rounded-xl border border-b-4 border-primary/40 px-4 py-3 font-semibold text-brand-text transition hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-text"><ClipboardList size={18} aria-hidden="true" />{t("doExercises")}</Link>
+							)}
+							<div className="mt-2 flex flex-wrap items-center justify-center gap-x-5">
+								<button type="button" onClick={onClose} className="min-h-11 cursor-pointer text-sm font-medium text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text">{t("back")}</button>
+								<button type="button" onClick={restart} className="flex min-h-11 cursor-pointer items-center gap-1.5 text-sm text-secondary hover:text-main hover:underline focus-visible:outline-2 focus-visible:outline-brand-text"><RotateCcw size={14} aria-hidden="true" />{t("practiceAll")}</button>
+							</div>
 						</div>
-						<div className="mt-7 flex flex-wrap justify-center gap-3">
-							<button type="button" onClick={restart} className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-600 px-6 py-3 font-semibold transition hover:bg-white/5"><RotateCcw size={18} aria-hidden="true" />{t("practiceAgain")}</button>
-							{exercisesHref ? <Link href={exercisesHref} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"><ClipboardList size={18} aria-hidden="true" />{t("doExercises")}</Link> : null}
-							<button type="button" onClick={onClose} className={exercisesHref ? "cursor-pointer rounded-xl border border-slate-600 px-6 py-3 font-semibold transition hover:bg-white/5" : "cursor-pointer rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"}>{t("back")}</button>
-						</div>
+					</section>
 					</div>
 				</div>
 			</div>
