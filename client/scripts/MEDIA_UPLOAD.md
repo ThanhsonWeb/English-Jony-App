@@ -19,7 +19,9 @@ from `public/`, and the site falls back to the `public/` copy if R2 fails.
 
 ## Moving a course folder
 
-Run from `client`. Folders are `dialogue/<course>` or `stories/<course>`, as in `public/`.
+Run from `client`. In **PowerShell** call node directly (`node scripts/upload-media.mjs <folder> --dry-run`),
+because `npm run media:upload -- ...` loses the `--dry-run` / `--upload` flag there.
+The `npm run` form below works in Git Bash. Folders are `dialogue/<course>` or `stories/<course>`, as in `public/`.
 
 1. See what would be sent (no network):
    `npm run media:upload -- dialogue/restaurant-v6 --dry-run`
@@ -34,4 +36,6 @@ Run from `client`. Folders are `dialogue/<course>` or `stories/<course>`, as in 
    and redeploy. Without it, nothing moves even if folders are listed.
 
 Lesson data changes trigger the backend deploy, which needs approval in GitHub Actions.
+A course often has two folders: audio in `dialogue/<course>-v6` and images in the older
+`dialogue/<course>` folder it shares (check with `--dry-run`); move both, then list both.
 Keep the files in `public/` until the moved course has been checked on the live site.

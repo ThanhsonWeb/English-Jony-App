@@ -73,3 +73,11 @@ test("the public check reports files that are missing or the wrong size", async 
 	await assert.rejects(checkPublic(plan, "http://media.example.com", { fetchImpl }), /https origin/);
 	await assert.rejects(checkPublic(plan, "https://media.example.com/files", { fetchImpl }), /https origin/);
 });
+
+test("an AWS CLI failure is explained without leaking anything long", async () => {
+	const { awsReason } = await import("../../upload-media.mjs");
+	assert.match(awsReason({ code: "ENOENT" }), /AWS CLI not found/);
+	assert.equal(awsReason({ stderr: "\nAn error occurred (InvalidAccessKeyId) when calling the HeadObject operation: The access key ID you provided does not exist\n" }), "An error occurred (InvalidAccessKeyId) when calling the HeadObject operation: The access key ID you provided does not exist");
+	assert.ok(!awsReason({ stderr: `An error occurred (X): ${"A".repeat(60)}` }).includes("AAAAAAAAAA"));
+	assert.equal(awsReason({}), "no details from the AWS CLI");
+});

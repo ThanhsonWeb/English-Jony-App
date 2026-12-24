@@ -7,7 +7,7 @@ import { a2LocalFallback } from "./dialogue/a2R2Media.mjs";
 // - NEXT_PUBLIC_MEDIA_BASE_URL: the media host, e.g. https://media.example.com (unset = everything local);
 // - REMOTE_MEDIA_FOLDERS: course folders whose files are already uploaded, e.g. "dialogue/restaurant-v6".
 // Courses move one folder at a time; anything not listed keeps its /public path.
-export const REMOTE_MEDIA_FOLDERS = new Set([]);
+export const REMOTE_MEDIA_FOLDERS = new Set(["dialogue/restaurant", "dialogue/restaurant-v6"]);
 
 // Only real media files under the lesson folders; page links like "/dialogue/x" never change.
 const MEDIA_FILE = /^\/(dialogue|stories)\/([^/?#]+)\/[^?#]+\.(?:webp|png|jpe?g|gif|avif|mp3|m4a|ogg|wav)$/i;

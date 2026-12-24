@@ -122,7 +122,7 @@ function awsStorage(accountId, bucket) {
 				return JSON.parse(stdout).Metadata?.sha256 || "";
 			} catch (error) {
 				if (/\(404\)|\bNoSuchKey\b|\bNot Found\b/.test(error.stderr || "")) return null;
-				throw new Error(`Could not inspect ${key}. Check the AWS CLI setup and the R2 token permissions.`);
+				throw new Error(`Could not inspect ${key}. Check the AWS CLI setup and the R2 token permissions. (${awsReason(error)})`);
 			}
 		},
 		async put(item, { overwrite }) {
@@ -132,11 +132,20 @@ function awsStorage(accountId, bucket) {
 				await run("aws", ["s3api", "put-object", "--key", item.key, "--body", item.file, "--content-type", item.contentType,
 					"--cache-control", CACHE_CONTROL, "--metadata", `sha256=${item.sha256}`, ...(overwrite ? [] : ["--if-none-match", "*"]), ...common],
 				{ maxBuffer: 1024 * 1024, timeout: 120000 });
-			} catch {
-				throw new Error(`Could not upload ${item.key}. Check the AWS CLI setup and the R2 token permissions.`);
+			} catch (error) {
+				throw new Error(`Could not upload ${item.key}. Check the AWS CLI setup and the R2 token permissions. (${awsReason(error)})`);
 			}
 		},
 	};
+}
+
+// The one line of the AWS CLI's error that says what is wrong (never contains credentials),
+// for example "An error occurred (InvalidAccessKeyId) when calling the HeadObject operation".
+export function awsReason(error) {
+	if (error?.code === "ENOENT") return "AWS CLI not found. Install AWS CLI v2 and reopen the terminal.";
+	const text = String(error?.stderr || "");
+	const line = text.split(/\r?\n/).map((item) => item.trim()).find((item) => /error occurred|could not|unable to|profile|credentials|endpoint/i.test(item));
+	return line ? line.replace(/[A-Za-z0-9/+=]{30,}/g, "…").slice(0, 300) : "no details from the AWS CLI";
 }
 
 const megabytes = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
