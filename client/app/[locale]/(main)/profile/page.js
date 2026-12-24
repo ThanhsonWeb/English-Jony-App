@@ -10,6 +10,7 @@ import { useAuth } from "@/app/_contexts/AuthContext";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
 import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { validateProfileName } from "@/app/_lib/profileName.mjs";
 import {
 	ACCOUNT_DELETION_CONFIRMATION,
@@ -36,7 +37,7 @@ const MAX_UPLOAD_BYTES = 2 * 1024 * 1024;
 function Page() {
 	const t = useTranslations("Profile");
 	const locale = useLocale();
-	const { user, captureSession, isCurrentSession, updateUserForSession } = useAuth();
+	const { user, loading: authLoading, captureSession, isCurrentSession, updateUserForSession } = useAuth();
 	const [isEditingName, setIsEditingName] = useState(false);
 	const [newName, setNewName] = useState(user?.name || "");
 	const [nameError, setNameError] = useState("");
@@ -214,6 +215,16 @@ function Page() {
 			deletionSubmittingRef.current = false;
 			setIsSubmittingDeletion(false);
 		}
+	}
+
+	if (!authLoading && !user) {
+		return (
+			<div className="mx-auto flex w-full max-w-md flex-col items-center gap-4 px-4 py-16 text-center">
+				<h1 className="text-xl font-bold text-main">{t("guestTitle")}</h1>
+				<p className="text-secondary">{t("guestBody")}</p>
+				<Link href="/login" className="rounded-xl bg-primary px-6 py-3 font-semibold text-brand-text">{t("guestAction")}</Link>
+			</div>
+		);
 	}
 
 	return (

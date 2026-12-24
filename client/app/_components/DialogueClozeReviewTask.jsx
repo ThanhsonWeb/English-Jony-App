@@ -284,8 +284,8 @@ function DialogueClozeReviewTask({
 					>
 						<div className="space-y-7">
 							{task.lines.map((line, lineIndex) => (
-								<div key={`${line.speaker}-${lineIndex}`} data-cloze-line className={task.lines[0]?.speaker !== line.speaker ? "ml-auto max-w-[90%] text-right" : "max-w-[90%]"}>
-									<div className={`flex items-center gap-2 text-sm font-semibold ${task.lines[0]?.speaker !== line.speaker ? "justify-end" : ""} ${getSpeakerStyle(line.speaker)}`}>
+								<div key={`${line.speaker}-${lineIndex}`} data-cloze-line className={task.lines[0]?.speaker !== line.speaker ? "ml-auto max-w-[90%] text-right max-sm:ml-0 max-sm:max-w-full max-sm:text-left" : "max-w-[90%] max-sm:max-w-full"}>
+									<div className={`flex items-center gap-2 text-sm font-semibold ${task.lines[0]?.speaker !== line.speaker ? "justify-end max-sm:justify-start" : ""} ${getSpeakerStyle(line.speaker)}`}>
 										<span>{line.speaker}</span>
 										{(() => {
 											const text = line.parts.map(part => typeof part === "string" ? part : part.blank).join("");
@@ -293,7 +293,7 @@ function DialogueClozeReviewTask({
 											return source?.audioUrl ? <button type="button" tabIndex={-1} aria-label={t("playDialogueLine", { number: lineIndex + 1 })} title={t("playDialogueLine", { number: lineIndex + 1 })} onClick={() => { setAudioError(false); const audio = audioRef.current; audio.pause(); audio.src = source.audioUrl; void audio.play().catch(() => setAudioError(true)); }} className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-secondary hover:bg-surface-muted hover:text-main"><Volume2 size={16} /></button> : null;
 										})()}
 									</div>
-									<div className={`mt-1.5 flex flex-wrap items-center gap-y-2 text-base leading-10 text-slate-200 sm:text-lg ${task.lines[0]?.speaker !== line.speaker ? "justify-end" : ""}`}>
+									<div className={`mt-1.5 block text-base leading-10 text-slate-200 sm:text-lg`}>
 										{line.parts.map((part, partIndex) => {
 											if (typeof part === "string") {
 												return (
@@ -379,9 +379,9 @@ function DialogueClozeReviewTask({
 								<h2 className="text-base font-semibold text-main">{t("suggestedWords")}</h2>
 								<button type="button" disabled={isComplete} onClick={resetAnswers} className="cursor-pointer rounded-lg px-2 py-1 text-base font-semibold text-primary hover:bg-surface-muted disabled:opacity-40">{t("resetCloze")}</button>
 							</div>
-							<div className="mt-3 flex max-h-32 flex-wrap gap-2 overflow-y-auto lg:max-h-72 max-sm:mt-0 max-sm:max-h-[30dvh] max-sm:justify-center max-sm:gap-1.5">
+							<div className="mt-3 flex max-h-32 flex-wrap gap-2 overflow-y-auto lg:max-h-72 max-sm:mt-0 max-sm:max-h-[24dvh] max-sm:justify-center max-sm:gap-1.5">
 								{wordBank.map((item) => {
-									const chip = "min-h-11 rounded-lg border border-b-4 border-slate-700 bg-slate-950/40 px-4 py-2 text-lg font-medium text-slate-200 max-sm:px-3 max-sm:text-base";
+									const chip = "min-h-11 max-sm:min-h-10 rounded-lg border border-b-4 border-slate-700 bg-slate-950/40 px-4 py-2 text-lg font-medium text-slate-200 max-sm:px-3 max-sm:py-1 max-sm:text-base";
 									return tapToFill ? (
 										<button key={item.id} type="button" disabled={isComplete || spentWords.has(item.id)} onClick={() => placeWord(item.word)} className={`${chip} cursor-pointer disabled:cursor-default disabled:opacity-30`}>
 											{item.word}

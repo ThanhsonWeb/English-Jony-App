@@ -165,6 +165,7 @@ function Page() {
 	if (authLoading || (userId && (loading || loadedUserId !== reviewKey))) return <Loading />;
 	if (error || !userId) return <ReviewStatus
 		title={t("common.openError")}
+		signIn={!userId}
 		message={t(`flashcard.${error || "loadError"}`)}
 		actionLabel={!topicId && userId && error ? tError("retry") : undefined}
 		onAction={!topicId && userId && error ? retryVocabularyLoad : undefined}

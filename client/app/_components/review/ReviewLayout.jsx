@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowLeft, BellOff, BellRing, RotateCcw, X } from "lucide-react";
+import { ArrowLeft, BellOff, BellRing, LogIn, RotateCcw, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { useEffect, useRef, useState } from "react";
 import { playCelebrationSfx, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 
@@ -191,7 +192,8 @@ export function ReviewCompletion({
 	);
 }
 
-export function ReviewStatus({ icon, title, message, onBack, actionLabel, onAction }) {
+// `signIn` is for guests: it shows a sign-in invitation instead of an error.
+export function ReviewStatus({ icon, title, message, onBack, actionLabel, onAction, signIn = false }) {
 	const t = useTranslations("WordlistReview.common");
 
 	return (
@@ -199,9 +201,10 @@ export function ReviewStatus({ icon, title, message, onBack, actionLabel, onActi
 			<section className="relative w-full max-w-lg overflow-hidden rounded-[28px] border border-primary/40 bg-surface p-8 text-center shadow-[0_0_56px_-14px] shadow-primary/50 ring-1 ring-primary/15">
 				<div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 h-40 w-72 -translate-x-1/2 rounded-full bg-primary/25 blur-3xl" />
 				<div className="relative">
-					<div className="flex justify-center">{icon}</div>
-					<h1 className="mt-5 text-2xl font-bold tracking-tight">{title}</h1>
-					<p className="mt-3 leading-relaxed text-secondary">{message}</p>
+					<div className="flex justify-center">{signIn ? <LogIn aria-hidden="true" className="h-12 w-12 text-brand-text" /> : icon}</div>
+					<h1 className="mt-5 text-2xl font-bold tracking-tight">{signIn ? t("signInTitle") : title}</h1>
+					<p className="mt-3 leading-relaxed text-secondary">{signIn ? t("signInError") : message}</p>
+					{signIn && <Link href="/login" className="mt-7 block w-full rounded-xl bg-primary px-5 py-3.5 font-semibold text-white transition hover:bg-primary-hover active:scale-[0.98]">{t("signInAction")}</Link>}
 					{onAction && <button
 						type="button"
 						onClick={onAction}
@@ -210,7 +213,7 @@ export function ReviewStatus({ icon, title, message, onBack, actionLabel, onActi
 					<button
 						type="button"
 						onClick={onBack}
-						className={`cursor-pointer w-full rounded-xl px-5 py-3.5 font-semibold transition active:scale-[0.98] ${onAction ? "mt-3 border border-primary/40 text-brand-text hover:bg-primary-soft" : "mt-7 bg-primary text-white hover:bg-primary-hover"}`}
+						className={`cursor-pointer w-full rounded-xl px-5 py-3.5 font-semibold transition active:scale-[0.98] ${onAction || signIn ? "mt-3 border border-primary/40 text-brand-text hover:bg-primary-soft" : "mt-7 bg-primary text-white hover:bg-primary-hover"}`}
 					>
 						{t("back")}
 					</button>

@@ -103,7 +103,13 @@ export default function DialogueLessonPage() {
 
 	if (!lesson) {
 		return (
-			<div className="p-8 text-white">{t("courseNotFound")}</div>
+			<div className="mx-auto flex max-w-md flex-col items-center gap-4 px-4 py-16 text-center">
+				<p role="alert" className="text-lg font-semibold text-main">{t("courseNotFound")}</p>
+				<Link href="/dialogue" className="inline-flex items-center gap-2 rounded-lg border border-app bg-surface px-4 py-2 font-medium text-main transition hover:bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current">
+					<ArrowLeft size={18} aria-hidden="true" />
+					{t("back")}
+				</Link>
+			</div>
 		);
 	}
 
@@ -216,11 +222,11 @@ export default function DialogueLessonPage() {
 					<div className="flex flex-wrap items-center justify-between gap-3 max-sm:mb-3">
 						<h2 className="text-xl font-semibold max-sm:sr-only">{t("dialoguesHeading")}</h2>
 						{levelPair && (
-							<nav aria-label="Chọn cấp độ hội thoại" className="relative inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
+							<nav aria-label={t("levelNavLabel")} className="relative inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
 								<span aria-hidden="true" suppressHydrationWarning className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${indicatorIndex === 1 ? "translate-x-full bg-violet-500/15 ring-1 ring-inset ring-violet-500/40" : "translate-x-0 bg-primary/15 ring-1 ring-inset ring-primary/40"}`} />
 								{levelPair.map((id, index) => (
 									<Link key={id} suppressHydrationWarning href={`/dialogue/${id}`} aria-current={lessonId === id ? "page" : undefined} className={`relative z-10 whitespace-nowrap rounded-full px-4 py-2 text-center font-semibold transition-colors duration-300 ${indicatorIndex === index ? (index === 1 ? "text-violet-700 dark:text-violet-300" : "text-primary") : "text-secondary hover:text-main"}`}>
-										{index === 0 ? "Cơ bản (A1)" : "Mở rộng (A2)"}
+										{index === 0 ? t("levelBasic") : t("levelExtended")}
 									</Link>
 								))}
 							</nav>

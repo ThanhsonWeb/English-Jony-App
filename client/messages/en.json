@@ -230,6 +230,9 @@
 			"advanced": "Advanced"
 		},
 		"dialogueNotFound": "Dialogue not found.",
+		"levelNavLabel": "Choose dialogue level",
+		"levelBasic": "Basic (A1)",
+		"levelExtended": "Extended (A2)",
 		"taskNotFound": "Exercise not found.",
 		"unsupportedTask": "This exercise type is not supported.",
 		"redirecting": "Continuing...",
@@ -720,6 +723,9 @@
 		"tryAnotherSearch": "Try searching with different words."
 	},
 	"Profile": {
+		"guestTitle": "Sign in to see your profile",
+		"guestBody": "Sign in to save your progress, streak and activity.",
+		"guestAction": "Sign in",
 		"languageShort": "Language",
 		"activityShort": "6-month activity",
 		"activitySummaryShort": "{days, plural, one {# day} other {# days}} · {count, plural, one {# review} other {# reviews}}",
@@ -936,6 +942,8 @@
 			"openError": "Unable to open this review",
 			"loadError": "Unable to load your words. Please try again.",
 			"signInError": "Please sign in to review your words.",
+			"signInTitle": "Sign in to review",
+			"signInAction": "Sign in",
 			"emptyTitle": "You’re all caught up!",
 			"emptyMessage": "There are no words in this list to review right now.",
 			"mistakesTitle": "Review missed words",

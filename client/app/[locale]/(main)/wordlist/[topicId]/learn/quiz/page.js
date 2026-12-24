@@ -295,6 +295,7 @@ export default function QuizReviewPage() {
 		return (
 			<ReviewStatus
 				icon={<XCircle className="h-12 w-12 text-red-400" />}
+				signIn={!userId}
 				title={t("common.openError")}
 				message={error === "choiceLoadError" ? t("quiz.choiceLoadError") : t(`common.${error || "signInError"}`)}
 				actionLabel={!topicId && userId && error && error !== "signInError" ? tError("retry") : undefined}
