@@ -105,7 +105,7 @@ function StudyHeatmap() {
 				</div>
 
 				{/* Footer */}
-				<div className="mt-5 flex flex-col gap-3 border-t border-slate-800 pt-4 text-xs text-slate-500 max-sm:mt-3 max-sm:flex-row max-sm:flex-wrap max-sm:items-center max-sm:justify-between max-sm:gap-2 max-sm:pt-2 sm:flex-row sm:items-center sm:justify-between">
+				<div className="mt-5 flex flex-col gap-3 border-t border-slate-800 pt-4 text-xs text-slate-400 max-sm:mt-3 max-sm:flex-row max-sm:flex-wrap max-sm:items-center max-sm:justify-between max-sm:gap-2 max-sm:pt-2 sm:flex-row sm:items-center sm:justify-between">
 					<span className="max-sm:hidden">{t("activitySummary", { days: activeDays, count: totalActivities })}</span>
 					<span className="sm:hidden">{t("activitySummaryShort", { days: activeDays, count: totalActivities })}</span>
 

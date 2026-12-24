@@ -534,7 +534,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					? t("learning")
 					: null;
 		// The status replaces "Explore" in the card footer; the colour tells completed (blue) from learning (violet).
-		const statusClassName = stats.isCompleted ? "text-sky-500 dark:text-sky-300" : "text-violet-500 dark:text-violet-300";
+		const statusClassName = stats.isCompleted ? "text-sky-700 dark:text-sky-300" : "text-violet-600 dark:text-violet-300";
 
 		return (
 			<Link

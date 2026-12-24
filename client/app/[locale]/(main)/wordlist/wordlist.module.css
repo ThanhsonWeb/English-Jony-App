@@ -314,7 +314,7 @@
 /* Light themes: the word being learned gets a soft highlight and heavier weight so it stands out in the sentence. */
 :global(html:is([data-theme="light"], [data-theme="cream"])) .exampleMatch {
 	font-weight: 700;
-	background: color-mix(in srgb, var(--sj-primary) 14%, transparent);
+	background: color-mix(in srgb, var(--sj-primary) 6%, transparent);
 	border-radius: 4px;
 	padding: 1px 4px;
 	box-decoration-break: clone;
@@ -1317,7 +1317,7 @@
 	.mobileFilters { gap: 2px; overflow-x: auto; scrollbar-width: none; }
 	.mobileFilters button { flex: none; min-height: 40px; padding: 0 8px; background: transparent; font-size: 13px; }
 	.mobileFilters button[aria-pressed="true"] { background: var(--sj-primary-soft); color: var(--sj-brand-text); }
-	.filterCount { display: inline; margin-left: 5px; font-weight: 500; opacity: .75; }
+	.filterCount { display: inline; margin-left: 5px; font-weight: 500; }
 	.toolbar .addButton { display: none; }
 	.practiceControl { flex: 1 1 100%; }
 	.tableWrap { border: 0; border-radius: 0; background: none; box-shadow: none; }
