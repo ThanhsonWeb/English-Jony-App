@@ -7,7 +7,51 @@ import { a2LocalFallback } from "./dialogue/a2R2Media.mjs";
 // - NEXT_PUBLIC_MEDIA_BASE_URL: the media host, e.g. https://media.example.com (unset = everything local);
 // - REMOTE_MEDIA_FOLDERS: course folders whose files are already uploaded, e.g. "dialogue/restaurant-v6".
 // Courses move one folder at a time; anything not listed keeps its /public path.
-export const REMOTE_MEDIA_FOLDERS = new Set(["dialogue/restaurant", "dialogue/restaurant-v6"]);
+export const REMOTE_MEDIA_FOLDERS = new Set([
+	"dialogue/arriving-in-chicago-a2-v4",
+	"dialogue/arriving-in-chicago-v6",
+	"dialogue/asking-for-directions",
+	"dialogue/asking-for-directions-a2-v4",
+	"dialogue/asking-for-directions-v6",
+	"dialogue/at-a-hotel",
+	"dialogue/at-the-airport-a2-v4",
+	"dialogue/at-the-airport-v6",
+	"dialogue/coffee-shop",
+	"dialogue/coffee-shop-a2",
+	"dialogue/coffee-shop-a2-v4",
+	"dialogue/coffee-shop-v6",
+	"dialogue/greetings-and-introductions",
+	"dialogue/greetings-and-introductions-a2",
+	"dialogue/greetings-and-introductions-a2-v4",
+	"dialogue/greetings-and-introductions-v6",
+	"dialogue/grocery-store",
+	"dialogue/grocery-store-a2-v4",
+	"dialogue/grocery-store-v6",
+	"dialogue/restaurant",
+	"dialogue/restaurant-a2-v4",
+	"dialogue/restaurant-v6",
+	"dialogue/walk-in-the-park",
+	"dialogue/walk-in-the-park-a2-v4",
+	"dialogue/walk-in-the-park-v6",
+	"stories/a-little-lie",
+	"stories/a-little-lie-a2-v4",
+	"stories/a-little-lie-v6",
+	"stories/a-small-surprise",
+	"stories/a-small-surprise-a2-v4",
+	"stories/a-small-surprise-v6",
+	"stories/conan-season-1",
+	"stories/conan-season-1-a2-v4",
+	"stories/conan-season-1-v6",
+	"stories/grateful",
+	"stories/grateful-a2-v4",
+	"stories/grateful-v6",
+	"stories/naruto-season-1",
+	"stories/naruto-season-1-a2-v4",
+	"stories/naruto-season-1-v6",
+	"stories/ten-minutes-a-day",
+	"stories/ten-minutes-a-day-a2-v4",
+	"stories/ten-minutes-a-day-v6",
+]);
 
 // Only real media files under the lesson folders; page links like "/dialogue/x" never change.
 const MEDIA_FILE = /^\/(dialogue|stories)\/([^/?#]+)\/[^?#]+\.(?:webp|png|jpe?g|gif|avif|mp3|m4a|ogg|wav)$/i;
