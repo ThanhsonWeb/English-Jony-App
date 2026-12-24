@@ -1,5 +1,5 @@
 const express = require("express");
-const rateLimit = require("express-rate-limit");
+const { rateLimit } = require("express-rate-limit");
 const { submitFeedback } = require("../controllers/feedbackController");
 
 const router = express.Router();

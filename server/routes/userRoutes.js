@@ -1,5 +1,5 @@
 const express = require("express");
-const rateLimit = require("express-rate-limit");
+const { rateLimit } = require("express-rate-limit");
 const path = require("node:path");
 const { getAllUsers, getMe, updateAvatar, updateTheme, updateLanguage, requestAccountDeletion } = require("../controllers/userController");
 const { localAvatarDirectory } = require("../services/avatarUpload");

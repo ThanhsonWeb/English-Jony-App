@@ -55,7 +55,7 @@ test("junk IP keeps the Nginx peer IP", () => {
 });
 
 test("a real limiter gives each proxied visitor a budget but ignores forged direct headers", async t => {
-	const rateLimit = require("express-rate-limit");
+	const { rateLimit } = require("express-rate-limit");
 	const app = express(); app.set("trust proxy", trustNginxProxy);
 	app.use(useWebClientIp);
 	app.use(rateLimit({ max: 1, windowMs: 60000 }));
