@@ -10,6 +10,7 @@
 		"start": "next start",
 		"lint": "eslint",
 		"test": "npm run test:unit && npm run test:integration && npm run test:app && npm run test:browser",
+		"media:upload": "node scripts/upload-media.mjs",
 		"test:unit": "node scripts/tests/run-node-tests.cjs unit",
 		"test:integration": "node scripts/tests/run-node-tests.cjs integration",
 		"test:app": "node scripts/tests/run-node-tests.cjs app",
