@@ -540,10 +540,10 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 			<Link
 				key={course.id}
 				href={`/dialogue/${targetId}`}
-				className={`group h-full cursor-pointer flex-col overflow-hidden rounded-[18px] border border-b-4 border-slate-800 bg-slate-900 transition-all duration-300 ease-out hover:border-emerald-500/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none flex`}
+				className={`group h-full cursor-pointer flex-col overflow-hidden rounded-[18px] border border-b-4 border-slate-800 bg-slate-900 transition-all duration-300 ease-out hover:border-emerald-500/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary motion-reduce:transform-none motion-reduce:transition-none flex max-sm:flex-row`}
 			>
 				{/* Thumbnail */}
-				<div className="relative aspect-[2.1/1] max-sm:aspect-[2.4/1] overflow-hidden bg-slate-900">
+				<div className="relative aspect-[2.1/1] overflow-hidden bg-slate-900 max-sm:aspect-auto max-sm:w-[34%] max-sm:shrink-0">
 					<Image
 						src={getCourseImage(course.id)}
 						alt={getLocalizedCourseValue(course, "title")}
@@ -555,17 +555,17 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				</div>
 
 				{/* Content */}
-				<div className="flex flex-1 flex-col px-4 pb-3 pt-3 sm:pt-4">
+				<div className="flex min-w-0 flex-1 flex-col px-4 pb-3 pt-3 sm:pt-4 max-sm:px-3 max-sm:pb-2 max-sm:pt-2.5">
 					{/* Long titles wrap to a second line instead of being cut off. */}
-					<div className="mb-3 flex min-w-0 items-start gap-2">
-						<h3 className="min-w-0 flex-1 line-clamp-2 break-words text-lg font-bold leading-snug text-slate-50 transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
+					<div className="mb-3 flex min-w-0 items-start gap-2 max-sm:mb-1.5">
+						<h3 className="min-w-0 flex-1 line-clamp-2 break-words text-lg font-bold leading-snug text-slate-50 max-sm:text-base transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
 							{getLocalizedCourseValue(course, "title")}
 						</h3>
 						<span className="mt-0.5 shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">
 							{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
 						</span>
 					</div>
-					<p className="mb-3 line-clamp-1 text-sm leading-5 text-slate-400">
+					<p className="mb-3 line-clamp-1 text-sm leading-5 text-slate-400 max-sm:mb-2">
 						{getLocalizedCourseValue(course, "description")}
 					</p>
 
@@ -791,7 +791,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 								{sections.map(({ category, items, total }) => {
 									const Icon = category ? categoryIcons[category] : null;
 									return <section key={category || "results"}>
-									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({total})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="group inline-flex cursor-pointer items-center gap-1 text-sm font-medium text-brand-text hover:underline">{t("viewCategory", { count: total })} <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" /></button>}</div>}
+									{category && <div className="mb-3 flex items-center justify-between gap-3"><h3 className="flex items-center gap-2 text-lg font-bold text-main"><Icon size={20} className="shrink-0 text-brand-text" aria-hidden="true" />{t(`categories.${category}`)} <span className="text-sm font-normal text-secondary max-sm:hidden">({total})</span></h3>{items.length > 3 && <button type="button" onClick={() => setSelectedCategory(category)} className="group inline-flex cursor-pointer items-center gap-1 text-sm font-medium max-sm:min-h-11 max-sm:pl-3 text-brand-text hover:underline">{t("viewCategory", { count: total })} <ArrowRight size={16} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" /></button>}</div>}
 									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
 									{(category ? items.slice(0, 3) : items).map(course => renderCourseCard(course))}
 									</div>

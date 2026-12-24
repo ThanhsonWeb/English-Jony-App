@@ -275,7 +275,7 @@ function Page() {
 								setNameError("");
 								setIsEditingName(true);
 							}}
-							className="text-slate-400 hover:text-white cursor-pointer max-md:shrink-0"
+							className="-m-2 cursor-pointer p-2 text-slate-400 hover:text-white max-md:shrink-0"
 						>
 							<Pencil size={18} />
 						</button>
