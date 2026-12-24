@@ -6,6 +6,8 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.js");
 const { securityHeaders } = require("./security-headers.cjs");
 
 const nextConfig = {
+	// Do not advertise the framework in every response.
+	poweredByHeader: false,
 	// Keep the RSC rendering hint visible to proxy.js. Without this, Next
 	// strips it before the proxy and every client navigation repeats /users/me.
 	skipProxyUrlNormalize: true,

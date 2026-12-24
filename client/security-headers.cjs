@@ -20,6 +20,8 @@ function securityHeaders(development = process.env.NODE_ENV === "development") {
 		{ key: "X-Frame-Options", value: "DENY" },
 		{ key: "X-Content-Type-Options", value: "nosniff" },
 		{ key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+		// Speaking practice records from the microphone; nothing else needs device access.
+		{ key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
 	];
 }
 
