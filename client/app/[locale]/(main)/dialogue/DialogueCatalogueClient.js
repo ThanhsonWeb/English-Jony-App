@@ -37,7 +37,7 @@ const courseImages = {
 	"asking-for-directions-v6": "/dialogue/asking-for-directions/thumbnails/asking-for-direction.webp",
 	"grateful-v6": "/stories/grateful/thumbnails/grateful.webp",
 	"ten-minutes-a-day-v6": "/stories/ten-minutes-a-day/thumbnails/ten-minutes-a-day.webp",
-	"a-little-lie-v6": "/stories/a-little-lie/thumbnails/the-broken-window.png",
+	"a-little-lie-v6": "/stories/a-little-lie/thumbnails/the-broken-window.webp",
 	"a-small-surprise-v6": "/stories/a-small-surprise/thumbnails/a-small-surprise.webp",
 	"conan-season-1-a2-v4": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 	"naruto-season-1-a2-v4": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
@@ -61,7 +61,7 @@ const courseImages = {
 	"ten-minutes-a-day": "/stories/ten-minutes-a-day/thumbnails/ten-minutes-a-day.webp",
 	"grateful": "/stories/grateful/thumbnails/grateful.webp",
 	"a-small-surprise": "/stories/a-small-surprise/thumbnails/a-small-surprise.webp",
-	"a-little-lie": "/stories/a-little-lie/thumbnails/the-broken-window.png",
+	"a-little-lie": "/stories/a-little-lie/thumbnails/the-broken-window.webp",
 	"naruto-season-1": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
 };

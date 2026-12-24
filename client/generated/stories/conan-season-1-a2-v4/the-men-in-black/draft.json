@@ -7,7 +7,7 @@
 		"situation": "Shinichi bí mật theo dõi hai người mặc đồ đen thì bị phát hiện và bị ép uống thuốc lạ.",
 		"scene": "/stories/conan-season-1/the-men-in-black/bg.webp",
 		"thumbnail": "/stories/conan-season-1/thumbnails/the-men-in-black.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -294,12 +294,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“have” = phải.",
+						"`have to` = phải. Hai người đàn ông bắt buộc phải đi ngay.",
 						"“because” = vì.",
 						"“see” = thấy."
 					],
 					"en": [
-						"“have” shows need or ownership.",
+						"`have to` means must. The men must leave right now.",
 						"“because” gives a reason.",
 						"“see” means use your eyes."
 					]
@@ -307,17 +307,17 @@
 			},
 			"parts": [
 				"We ",
-				" to go now, ",
+				" go now, ",
 				" someone might ",
 				" us."
 			],
 			"answers": [
-				"have",
+				"have to",
 				"because",
 				"see"
 			],
 			"blankFeedback": [
-				"“have” = phải.",
+				"`have to` = phải. Hai người đàn ông bắt buộc phải đi ngay.",
 				"“because” = vì.",
 				"“see” = thấy."
 			],
@@ -332,19 +332,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Vodka muốn đi ngay?",
-			"options": [
-				"Vì trời sắp mưa",
-				"Sợ có người nhìn thấy",
-				"Vì họ đói bụng",
-				"Vì xe sắp chạy"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Sợ có người nhìn thấy",
+			"question": "Vì sao hai người đàn ông muốn đi ngay?",
+			"options": [
+				"Họ đang đói",
+				"Có thể ai đó sẽ thấy họ",
+				"Họ bị trễ giờ làm",
+				"Trời đang mưa"
+			],
+			"answer": "Có thể ai đó sẽ thấy họ",
 			"optionFeedback": [
-				"Chưa đúng. `someone might see us`.",
-				"Đúng. `someone might see us`.",
-				"Chưa đúng. `someone might see us`.",
-				"Chưa đúng. `someone might see us`."
+				"Họ không nói mình đói.",
+				"Đúng. Vodka nói `someone might see us`.",
+				"Họ không nhắc đến giờ làm.",
+				"Họ không nói về mưa."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Vodka muốn đi ngay?",
-					"en": "Why does Vodka want to leave?"
+					"vi": "Vì sao hai người đàn ông muốn đi ngay?",
+					"en": "Why do the two men want to go now?"
 				},
 				"options": [
 					{
-						"vi": "Vì trời sắp mưa",
-						"en": "It may rain"
-					},
-					{
-						"vi": "Sợ có người nhìn thấy",
-						"en": "Someone might see them"
-					},
-					{
-						"vi": "Vì họ đói bụng",
+						"vi": "Họ đang đói",
 						"en": "They are hungry"
 					},
 					{
-						"vi": "Vì xe sắp chạy",
-						"en": "The bus is leaving"
+						"vi": "Có thể ai đó sẽ thấy họ",
+						"en": "Someone might see them"
+					},
+					{
+						"vi": "Họ bị trễ giờ làm",
+						"en": "They are late for work"
+					},
+					{
+						"vi": "Trời đang mưa",
+						"en": "It is raining"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `someone might see us`.",
-						"en": "Not quite. They may be seen."
+						"vi": "Họ không nói mình đói.",
+						"en": "They do not say they are hungry."
 					},
 					{
-						"vi": "Đúng. `someone might see us`.",
-						"en": "Correct. They may be seen."
+						"vi": "Đúng. Vodka nói `someone might see us`.",
+						"en": "Correct. Vodka says `someone might see us`."
 					},
 					{
-						"vi": "Chưa đúng. `someone might see us`.",
-						"en": "Not quite. They may be seen."
+						"vi": "Họ không nhắc đến giờ làm.",
+						"en": "They do not mention work."
 					},
 					{
-						"vi": "Chưa đúng. `someone might see us`.",
-						"en": "Not quite. They may be seen."
+						"vi": "Họ không nói về mưa.",
+						"en": "They do not mention rain."
 					}
 				]
 			},
@@ -499,6 +503,85 @@
 		},
 		{
 			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Gin bảo Vodka kiểm tra gì?",
+			"options": [
+				"Chiếc xe",
+				"Chiếc điện thoại",
+				"Tấm bản đồ",
+				"Số tiền trong túi lớn"
+			],
+			"answer": "Số tiền trong túi lớn",
+			"optionFeedback": [
+				"Gin không hỏi về xe.",
+				"Gin không hỏi về điện thoại.",
+				"Gin không hỏi về bản đồ.",
+				"Đúng. Gin hỏi `Did you check the money in the big bag?`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Gin bảo Vodka kiểm tra gì?",
+					"en": "What did Gin ask Vodka to check?"
+				},
+				"options": [
+					{
+						"vi": "Chiếc xe",
+						"en": "The car"
+					},
+					{
+						"vi": "Chiếc điện thoại",
+						"en": "The phone"
+					},
+					{
+						"vi": "Tấm bản đồ",
+						"en": "The map"
+					},
+					{
+						"vi": "Số tiền trong túi lớn",
+						"en": "The money in the big bag"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Gin không hỏi về xe.",
+						"en": "Gin does not ask about the car."
+					},
+					{
+						"vi": "Gin không hỏi về điện thoại.",
+						"en": "Gin does not ask about a phone."
+					},
+					{
+						"vi": "Gin không hỏi về bản đồ.",
+						"en": "Gin does not ask about a map."
+					},
+					{
+						"vi": "Đúng. Gin hỏi `Did you check the money in the big bag?`",
+						"en": "Correct. Gin asks `Did you check the money in the big bag?`"
+					}
+				]
+			},
+			"speaker": "Vodka",
+			"transcript": "Yes, it's all here, so you don't have to worry.",
+			"scene": "/stories/conan-season-1/the-men-in-black/bg.webp",
+			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/vodka-02.mp3"
+		},
+		{
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -514,30 +597,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“Why” = tại sao.",
-						"“much” = nhiều.",
+						"`so much` = nhiều như vậy. Shinichi ngạc nhiên vì số tiền quá lớn.",
 						"“picture” = tấm ảnh."
 					],
 					"en": [
 						"“Why” asks for a reason.",
-						"“much” means a large amount.",
+						"`so much` means such a large amount. Shinichi is surprised by the big money.",
 						"“picture” is a photo."
 					]
 				}
 			},
 			"parts": [
 				"",
-				" do they have so ",
+				" do they have ",
 				" money? I should take a ",
 				"."
 			],
 			"answers": [
 				"Why",
-				"much",
+				"so much",
 				"picture"
 			],
 			"blankFeedback": [
 				"“Why” = tại sao.",
-				"“much” = nhiều.",
+				"`so much` = nhiều như vậy. Shinichi ngạc nhiên vì số tiền quá lớn.",
 				"“picture” = tấm ảnh."
 			],
 			"speaker": "Shinichi",
@@ -546,24 +629,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/shinichi-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Why do they have so much money? I ___ take a picture.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should`",
-				"`am should`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`should`",
+			"question": "Chọn đáp án đúng: `You ___ touch the stove. It is hot.`",
+			"options": [
+				"`shouldn't`",
+				"`should to`",
+				"`not should`",
+				"`should be`"
+			],
+			"answer": "`shouldn't`",
 			"optionFeedback": [
-				"Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-				"Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-				"Đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-				"Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc."
+				"Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm.",
+				"Sau `should` không dùng `to`.",
+				"Thứ tự sai: phải là `should not`.",
+				"`should be` không đi với `touch`."
 			],
 			"localized": {
 				"title": {
@@ -575,43 +662,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Why do they have so much money? I ___ take a picture.`",
-					"en": "Choose the correct word: `Why do they have so much money? I ___ take a picture.`"
+					"vi": "Chọn đáp án đúng: `You ___ touch the stove. It is hot.`",
+					"en": "Choose the correct answer: `You ___ touch the stove. It is hot.`"
 				},
 				"options": [
+					{
+						"vi": "`shouldn't`",
+						"en": "`shouldn't`"
+					},
 					{
 						"vi": "`should to`",
 						"en": "`should to`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`not should`",
+						"en": "`not should`"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`am should`",
-						"en": "`am should`"
+						"vi": "`should be`",
+						"en": "`should be`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes right before the base verb."
+						"vi": "Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm.",
+						"en": "Correct. `shouldn't` + base verb advises against something."
 					},
 					{
-						"vi": "Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes right before the base verb."
+						"vi": "Sau `should` không dùng `to`.",
+						"en": "Do not use `to` after `should`."
 					},
 					{
-						"vi": "Đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-						"en": "Correct. `should` comes right before the base verb."
+						"vi": "Thứ tự sai: phải là `should not`.",
+						"en": "Wrong order: it must be `should not`."
 					},
 					{
-						"vi": "Chưa đúng. Sau chủ ngữ là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes right before the base verb."
+						"vi": "`should be` không đi với `touch`.",
+						"en": "`should be` does not go with `touch`."
 					}
 				]
 			},
@@ -621,7 +708,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/shinichi-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -669,7 +756,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/gin-02.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -717,99 +804,24 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/vodka-03.mp3"
 		},
 		{
-			"id": 10,
-			"dialogueLineId": 7,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vodka nhận ra Shinichi là ai?",
-			"options": [
-				"Cậu bé ở công viên",
-				"Con của Gin",
-				"Một cảnh sát",
-				"Người bán kem"
-			],
-			"answer": "Cậu bé ở công viên",
-			"optionFeedback": [
-				"Đúng. `the boy from the park`.",
-				"Chưa đúng. `the boy from the park`.",
-				"Chưa đúng. `the boy from the park`.",
-				"Chưa đúng. `the boy from the park`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vodka nhận ra Shinichi là ai?",
-					"en": "Who does Vodka think the boy is?"
-				},
-				"options": [
-					{
-						"vi": "Cậu bé ở công viên",
-						"en": "The boy from the park"
-					},
-					{
-						"vi": "Con của Gin",
-						"en": "Gin's son"
-					},
-					{
-						"vi": "Một cảnh sát",
-						"en": "A police officer"
-					},
-					{
-						"vi": "Người bán kem",
-						"en": "An ice cream seller"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. `the boy from the park`.",
-						"en": "Correct. He saw him at the park."
-					},
-					{
-						"vi": "Chưa đúng. `the boy from the park`.",
-						"en": "Not quite. He saw him at the park."
-					},
-					{
-						"vi": "Chưa đúng. `the boy from the park`.",
-						"en": "Not quite. He saw him at the park."
-					},
-					{
-						"vi": "Chưa đúng. `the boy from the park`.",
-						"en": "Not quite. He saw him at the park."
-					}
-				]
-			},
-			"speaker": "Vodka",
-			"transcript": "It's the boy from the park. He followed us here.",
-			"scene": "/stories/conan-season-1/the-men-in-black/bg.webp",
-			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/vodka-03.mp3"
-		},
-		{
 			"id": 11,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Shinichi nói câu này để làm gì?",
+			"question": "Shinichi nói `I just wanted to know what was in the bag` để làm gì?",
 			"options": [
-				"Để đòi chia tiền",
-				"Để dọa họ",
-				"Để xin đi nhờ",
-				"Để giải thích vì sao theo họ"
+				"Để xin cái túi",
+				"Để nói cậu là kẻ trộm",
+				"Để giải thích vì sao cậu theo họ",
+				"Để nói cậu đang đói"
 			],
-			"answer": "Để giải thích vì sao theo họ",
+			"answer": "Để giải thích vì sao cậu theo họ",
 			"optionFeedback": [
-				"Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-				"Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-				"Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-				"Đúng. Cậu chỉ muốn biết trong túi có gì."
+				"Shinichi không xin cái túi.",
+				"Shinichi không phải kẻ trộm.",
+				"Đúng. Cậu chỉ muốn biết trong túi có gì.",
+				"Shinichi không nói mình đói."
 			],
 			"localized": {
 				"title": {
@@ -821,43 +833,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Shinichi nói câu này để làm gì?",
-					"en": "Why does Shinichi say this?"
+					"vi": "Shinichi nói `I just wanted to know what was in the bag` để làm gì?",
+					"en": "Why does Shinichi say `I just wanted to know what was in the bag`?"
 				},
 				"options": [
 					{
-						"vi": "Để đòi chia tiền",
-						"en": "To ask for money"
+						"vi": "Để xin cái túi",
+						"en": "To ask for the bag"
 					},
 					{
-						"vi": "Để dọa họ",
-						"en": "To threaten them"
+						"vi": "Để nói cậu là kẻ trộm",
+						"en": "To say he is a thief"
 					},
 					{
-						"vi": "Để xin đi nhờ",
-						"en": "To ask for a ride"
-					},
-					{
-						"vi": "Để giải thích vì sao theo họ",
+						"vi": "Để giải thích vì sao cậu theo họ",
 						"en": "To explain why he followed them"
+					},
+					{
+						"vi": "Để nói cậu đang đói",
+						"en": "To say he is hungry"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-						"en": "Not quite. He wanted to know about the bag."
+						"vi": "Shinichi không xin cái túi.",
+						"en": "Shinichi does not ask for the bag."
 					},
 					{
-						"vi": "Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-						"en": "Not quite. He wanted to know about the bag."
-					},
-					{
-						"vi": "Chưa đúng. Cậu chỉ muốn biết trong túi có gì.",
-						"en": "Not quite. He wanted to know about the bag."
+						"vi": "Shinichi không phải kẻ trộm.",
+						"en": "Shinichi is not a thief."
 					},
 					{
 						"vi": "Đúng. Cậu chỉ muốn biết trong túi có gì.",
-						"en": "Correct. He wanted to know about the bag."
+						"en": "Correct. He only wanted to know what was in the bag."
+					},
+					{
+						"vi": "Shinichi không nói mình đói.",
+						"en": "Shinichi does not say he is hungry."
 					}
 				]
 			},
@@ -882,31 +894,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“saw” = đã thấy.",
-						"“much” = nhiều.",
+						"`saw too much` = đã thấy quá nhiều. Gin nghĩ cậu bé biết quá nhiều.",
 						"“home” = về nhà."
 					],
 					"en": [
-						"“saw” is the past of see.",
-						"“much” means a large amount.",
+						"`saw too much` means learned too many secrets. Gin thinks the boy knows too much.",
 						"“home” is where you live."
 					]
 				}
 			},
 			"parts": [
 				"You ",
-				" too ",
 				". We can't let you go ",
 				"."
 			],
 			"answers": [
-				"saw",
-				"much",
+				"saw too much",
 				"home"
 			],
 			"blankFeedback": [
-				"“saw” = đã thấy.",
-				"“much” = nhiều.",
+				"`saw too much` = đã thấy quá nhiều. Gin nghĩ cậu bé biết quá nhiều.",
 				"“home” = về nhà."
 			],
 			"speaker": "Gin",
@@ -964,23 +971,27 @@
 		},
 		{
 			"id": 14,
-			"dialogueLineId": 11,
+			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Shinichi nói `Please let me go. I won't tell anyone about this.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"We have to go now, because someone might see us.",
-				"What should we do with him? People are still in the park.",
-				"Stop! Who is there? I heard something behind the wall.",
-				"No! What is it? I don't want it. Please stop!"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "What should we do with him? People are still in the park.",
+			"question": "Shinichi nói `I won't tell anyone` để làm gì?",
+			"options": [
+				"Để xin một bức ảnh",
+				"Để nói cậu không biết gì",
+				"Để bảo họ đi đi",
+				"Để cố thuyết phục họ thả cậu"
+			],
+			"answer": "Để cố thuyết phục họ thả cậu",
 			"optionFeedback": [
-				"Chưa đúng. Vodka hỏi Gin nên xử lý thế nào.",
-				"Đúng. Vodka hỏi Gin nên xử lý thế nào.",
-				"Chưa đúng. Vodka hỏi Gin nên xử lý thế nào.",
-				"Chưa đúng. Vodka hỏi Gin nên xử lý thế nào."
+				"Shinichi không xin ảnh.",
+				"Shinichi đã thấy và biết rồi.",
+				"Shinichi không ra lệnh cho họ.",
+				"Đúng. Cậu hứa giữ bí mật để được thả."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1003,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Shinichi nói `Please let me go. I won't tell anyone about this.` Câu đáp nào tự nhiên nhất?",
-					"en": "Shinichi says `Please let me go. I won't tell anyone about this.` Which reply sounds most natural?"
+					"vi": "Shinichi nói `I won't tell anyone` để làm gì?",
+					"en": "Why does Shinichi say `I won't tell anyone`?"
 				},
 				"options": [
 					{
-						"vi": "We have to go now, because someone might see us.",
-						"en": "We have to go now, because someone might see us."
+						"vi": "Để xin một bức ảnh",
+						"en": "To ask for a picture"
 					},
 					{
-						"vi": "What should we do with him? People are still in the park.",
-						"en": "What should we do with him? People are still in the park."
+						"vi": "Để nói cậu không biết gì",
+						"en": "To say he knows nothing"
 					},
 					{
-						"vi": "Stop! Who is there? I heard something behind the wall.",
-						"en": "Stop! Who is there? I heard something behind the wall."
+						"vi": "Để bảo họ đi đi",
+						"en": "To tell them to go away"
 					},
 					{
-						"vi": "No! What is it? I don't want it. Please stop!",
-						"en": "No! What is it? I don't want it. Please stop!"
+						"vi": "Để cố thuyết phục họ thả cậu",
+						"en": "To try to make them let him go"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Vodka hỏi Gin nên xử lý thế nào.",
-						"en": "Not quite. He asks Gin what to do."
+						"vi": "Shinichi không xin ảnh.",
+						"en": "Shinichi does not ask for a picture."
 					},
 					{
-						"vi": "Đúng. Vodka hỏi Gin nên xử lý thế nào.",
-						"en": "Correct. He asks Gin what to do."
+						"vi": "Shinichi đã thấy và biết rồi.",
+						"en": "Shinichi has already seen and knows."
 					},
 					{
-						"vi": "Chưa đúng. Vodka hỏi Gin nên xử lý thế nào.",
-						"en": "Not quite. He asks Gin what to do."
+						"vi": "Shinichi không ra lệnh cho họ.",
+						"en": "Shinichi is not giving them orders."
 					},
 					{
-						"vi": "Chưa đúng. Vodka hỏi Gin nên xử lý thế nào.",
-						"en": "Not quite. He asks Gin what to do."
+						"vi": "Đúng. Cậu hứa giữ bí mật để được thả.",
+						"en": "Correct. He promises secrecy to be released."
+					}
+				]
+			},
+			"speaker": "Shinichi",
+			"transcript": "Please let me go. I won't tell anyone about this.",
+			"scene": "/stories/conan-season-1/the-men-in-black/bg.webp",
+			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/shinichi-04.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mọi người vẫn còn ở đâu?",
+			"options": [
+				"Ở trường",
+				"Ở công viên",
+				"Ở nhà ga",
+				"Ở ngân hàng"
+			],
+			"answer": "Ở công viên",
+			"optionFeedback": [
+				"Vodka không nhắc đến trường.",
+				"Đúng. Vodka nói `People are still in the park`.",
+				"Vodka không nhắc đến nhà ga.",
+				"Vodka không nhắc đến ngân hàng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mọi người vẫn còn ở đâu?",
+					"en": "Where are people still?"
+				},
+				"options": [
+					{
+						"vi": "Ở trường",
+						"en": "In the school"
+					},
+					{
+						"vi": "Ở công viên",
+						"en": "In the park"
+					},
+					{
+						"vi": "Ở nhà ga",
+						"en": "At the station"
+					},
+					{
+						"vi": "Ở ngân hàng",
+						"en": "In the bank"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Vodka không nhắc đến trường.",
+						"en": "Vodka does not mention a school."
+					},
+					{
+						"vi": "Đúng. Vodka nói `People are still in the park`.",
+						"en": "Correct. Vodka says `People are still in the park`."
+					},
+					{
+						"vi": "Vodka không nhắc đến nhà ga.",
+						"en": "Vodka does not mention a station."
+					},
+					{
+						"vi": "Vodka không nhắc đến ngân hàng.",
+						"en": "Vodka does not mention a bank."
 					}
 				]
 			},
@@ -1038,7 +1124,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/vodka-04.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,24 +1172,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/gin-04.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Gin định làm gì?",
-			"options": [
-				"Thả cậu về",
-				"Gọi cảnh sát",
-				"Ép cậu uống thuốc lạ",
-				"Đưa cậu tiền"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Ép cậu uống thuốc lạ",
+			"question": "Vodka hỏi `What should we do with him?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Let's ask the boy's name.",
+				"Let's go shopping.",
+				"Give him the pill. He will sleep.",
+				"Call the police now."
+			],
+			"answer": "Give him the pill. He will sleep.",
 			"optionFeedback": [
-				"Chưa đúng. `He will take this new pill`.",
-				"Chưa đúng. `He will take this new pill`.",
-				"Đúng. `He will take this new pill`.",
-				"Chưa đúng. `He will take this new pill`."
+				"Câu này không giải quyết vấn đề của họ.",
+				"Câu này không liên quan.",
+				"Đúng. Gin quyết định cho cậu bé uống thuốc.",
+				"Hai người đàn ông sẽ không gọi cảnh sát."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1205,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Gin định làm gì?",
-					"en": "What does Gin plan to do?"
+					"vi": "Vodka hỏi `What should we do with him?` Câu đáp nào hợp nhất?",
+					"en": "Vodka asks `What should we do with him?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Thả cậu về",
-						"en": "Let him go"
+						"vi": "Let's ask the boy's name.",
+						"en": "Let's ask the boy's name."
 					},
 					{
-						"vi": "Gọi cảnh sát",
-						"en": "Call the police"
+						"vi": "Let's go shopping.",
+						"en": "Let's go shopping."
 					},
 					{
-						"vi": "Ép cậu uống thuốc lạ",
-						"en": "Make him take a pill"
+						"vi": "Give him the pill. He will sleep.",
+						"en": "Give him the pill. He will sleep."
 					},
 					{
-						"vi": "Đưa cậu tiền",
-						"en": "Give him money"
+						"vi": "Call the police now.",
+						"en": "Call the police now."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `He will take this new pill`.",
-						"en": "Not quite. He will give him a pill."
+						"vi": "Câu này không giải quyết vấn đề của họ.",
+						"en": "This does not solve their problem."
 					},
 					{
-						"vi": "Chưa đúng. `He will take this new pill`.",
-						"en": "Not quite. He will give him a pill."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Đúng. `He will take this new pill`.",
-						"en": "Correct. He will give him a pill."
+						"vi": "Đúng. Gin quyết định cho cậu bé uống thuốc.",
+						"en": "Correct. Gin decides to give the boy the pill."
 					},
 					{
-						"vi": "Chưa đúng. `He will take this new pill`.",
-						"en": "Not quite. He will give him a pill."
+						"vi": "Hai người đàn ông sẽ không gọi cảnh sát.",
+						"en": "The men would not call the police."
 					}
 				]
 			},
@@ -1161,24 +1251,24 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/gin-04.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao hai người rời đi?",
+			"question": "Điều gì đang xảy ra với Shinichi?",
 			"options": [
-				"Trước khi có người tới",
-				"Để đi ngủ",
-				"Vì hết tiền",
-				"Vì Ran gọi"
+				"Cậu đang buồn ngủ",
+				"Cậu đang chạy trốn",
+				"Cậu đang gọi Ran",
+				"Cậu đang chụp ảnh"
 			],
-			"answer": "Trước khi có người tới",
+			"answer": "Cậu đang buồn ngủ",
 			"optionFeedback": [
-				"Đúng. `before someone comes`.",
-				"Chưa đúng. `before someone comes`.",
-				"Chưa đúng. `before someone comes`.",
-				"Chưa đúng. `before someone comes`."
+				"Đúng. Gin nói `He is falling asleep now`.",
+				"Shinichi không thể chạy trốn.",
+				"Shinichi không gọi Ran.",
+				"Shinichi không chụp ảnh nữa."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1280,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao hai người rời đi?",
-					"en": "Why do the men leave?"
+					"vi": "Điều gì đang xảy ra với Shinichi?",
+					"en": "What is happening to Shinichi?"
 				},
 				"options": [
 					{
-						"vi": "Trước khi có người tới",
-						"en": "Before someone comes"
+						"vi": "Cậu đang buồn ngủ",
+						"en": "He is falling asleep"
 					},
 					{
-						"vi": "Để đi ngủ",
-						"en": "To go to sleep"
+						"vi": "Cậu đang chạy trốn",
+						"en": "He is running away"
 					},
 					{
-						"vi": "Vì hết tiền",
-						"en": "They have no money"
+						"vi": "Cậu đang gọi Ran",
+						"en": "He is calling Ran"
 					},
 					{
-						"vi": "Vì Ran gọi",
-						"en": "Ran called them"
+						"vi": "Cậu đang chụp ảnh",
+						"en": "He is taking a picture"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `before someone comes`.",
-						"en": "Correct. They fear being seen."
+						"vi": "Đúng. Gin nói `He is falling asleep now`.",
+						"en": "Correct. Gin says `He is falling asleep now`."
 					},
 					{
-						"vi": "Chưa đúng. `before someone comes`.",
-						"en": "Not quite. They fear being seen."
+						"vi": "Shinichi không thể chạy trốn.",
+						"en": "Shinichi cannot run away."
 					},
 					{
-						"vi": "Chưa đúng. `before someone comes`.",
-						"en": "Not quite. They fear being seen."
+						"vi": "Shinichi không gọi Ran.",
+						"en": "Shinichi is not calling Ran."
 					},
 					{
-						"vi": "Chưa đúng. `before someone comes`.",
-						"en": "Not quite. They fear being seen."
+						"vi": "Shinichi không chụp ảnh nữa.",
+						"en": "Shinichi is not taking pictures now."
 					}
 				]
 			},
@@ -1236,7 +1326,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-men-in-black/audio/gin-05.mp3"
 		},
 		{
-			"id": 18,
+			"id": 19,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

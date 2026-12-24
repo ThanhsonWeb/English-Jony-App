@@ -7,7 +7,7 @@
 		"situation": "Noah nhớ ra mai là sinh nhật bố nhưng heo đất chẳng còn bao nhiêu. Cậu nhờ mẹ nghĩ cách.",
 		"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
 		"thumbnail": "/stories/a-small-surprise/thumbnails/a-special-day.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Noah vừa nhớ ra điều gì?",
-			"options": [
-				"Mai được nghỉ học",
-				"Mai là sinh nhật bố",
-				"Hôm nay sinh nhật mẹ",
-				"Mai đi sở thú"
-			],
-			"answer": "Mai là sinh nhật bố",
-			"optionFeedback": [
-				"Cậu nói về sinh nhật.",
-				"Đúng. `tomorrow is Dad's birthday`.",
-				"Là sinh nhật bố.",
-				"Không ai nhắc sở thú."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Noah vừa nhớ ra điều gì?",
-					"en": "What did Noah remember?"
-				},
-				"options": [
-					{
-						"vi": "Mai được nghỉ học",
-						"en": "No school tomorrow"
-					},
-					{
-						"vi": "Mai là sinh nhật bố",
-						"en": "Tomorrow is Dad's birthday"
-					},
-					{
-						"vi": "Hôm nay sinh nhật mẹ",
-						"en": "Today is Mom's birthday"
-					},
-					{
-						"vi": "Mai đi sở thú",
-						"en": "A zoo trip tomorrow"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Cậu nói về sinh nhật.",
-						"en": "He talks about a birthday."
-					},
-					{
-						"vi": "Đúng. `tomorrow is Dad's birthday`.",
-						"en": "Correct. Dad's birthday."
-					},
-					{
-						"vi": "Là sinh nhật bố.",
-						"en": "It is Dad's birthday."
-					},
-					{
-						"vi": "Không ai nhắc sở thú.",
-						"en": "Nobody mentions the zoo."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "Mom, I just remembered that tomorrow is Dad's birthday!",
-			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,82 +327,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 2,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói câu này để làm gì?",
-			"options": [
-				"Để nhắc con đi ngủ",
-				"Để hỏi con ăn chưa",
-				"Để hỏi con đã nghĩ ra quà chưa",
-				"Để phản đối việc mua quà"
-			],
-			"answer": "Để hỏi con đã nghĩ ra quà chưa",
-			"optionFeedback": [
-				"Mẹ không nhắc ngủ.",
-				"Mẹ hỏi về quà.",
-				"Đúng. `Have you thought about a present`.",
-				"Mẹ đang khuyến khích."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ nói câu này để làm gì?",
-					"en": "Why does Mom say this?"
-				},
-				"options": [
-					{
-						"vi": "Để nhắc con đi ngủ",
-						"en": "To send him to bed"
-					},
-					{
-						"vi": "Để hỏi con ăn chưa",
-						"en": "To ask if he has eaten"
-					},
-					{
-						"vi": "Để hỏi con đã nghĩ ra quà chưa",
-						"en": "To ask about a present"
-					},
-					{
-						"vi": "Để phản đối việc mua quà",
-						"en": "To refuse a gift"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Mẹ không nhắc ngủ.",
-						"en": "She does not mention bed."
-					},
-					{
-						"vi": "Mẹ hỏi về quà.",
-						"en": "She asks about a gift."
-					},
-					{
-						"vi": "Đúng. `Have you thought about a present`.",
-						"en": "Correct. About a present."
-					},
-					{
-						"vi": "Mẹ đang khuyến khích.",
-						"en": "She is encouraging."
-					}
-				]
-			},
-			"speaker": "Mom",
-			"transcript": "That's right. Have you thought about a present for him yet?",
-			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-01.mp3"
-		},
-		{
-			"id": 5,
+			"id": 3,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -492,12 +342,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“wanted” = đã muốn.",
+						"`wanted to buy` = đã muốn mua. Noah muốn mua một chiếc đồng hồ.",
 						"“but” = nhưng.",
 						"“expensive” = mắc."
 					],
 					"en": [
-						"“wanted” is the past of want.",
+						"`wanted to buy` means hoped to purchase. Noah wanted a watch.",
 						"“but” adds a different idea.",
 						"“expensive” means costing a lot."
 					]
@@ -505,17 +355,17 @@
 			},
 			"parts": [
 				"I ",
-				" to buy him a watch, ",
+				" him a watch, ",
 				" it was too ",
 				"."
 			],
 			"answers": [
-				"wanted",
+				"wanted to buy",
 				"but",
 				"expensive"
 			],
 			"blankFeedback": [
-				"“wanted” = đã muốn.",
+				"`wanted to buy` = đã muốn mua. Noah muốn mua một chiếc đồng hồ.",
 				"“but” = nhưng.",
 				"“expensive” = mắc."
 			],
@@ -525,7 +375,86 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Vì sao Noah không mua chiếc đồng hồ?",
+			"options": [
+				"Nó quá đắt",
+				"Bố đã có một cái",
+				"Cửa hàng đóng cửa",
+				"Cậu quên mất"
+			],
+			"answer": "Nó quá đắt",
+			"optionFeedback": [
+				"Đúng. Noah nói `it was too expensive`.",
+				"Noah không nói bố đã có đồng hồ.",
+				"Noah không nhắc đến cửa hàng.",
+				"Noah không quên, cậu nhớ sinh nhật bố."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Noah không mua chiếc đồng hồ?",
+					"en": "Why didn't Noah buy the watch?"
+				},
+				"options": [
+					{
+						"vi": "Nó quá đắt",
+						"en": "It was too expensive"
+					},
+					{
+						"vi": "Bố đã có một cái",
+						"en": "Dad already has one"
+					},
+					{
+						"vi": "Cửa hàng đóng cửa",
+						"en": "The shop was closed"
+					},
+					{
+						"vi": "Cậu quên mất",
+						"en": "He forgot"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Noah nói `it was too expensive`.",
+						"en": "Correct. Noah says `it was too expensive`."
+					},
+					{
+						"vi": "Noah không nói bố đã có đồng hồ.",
+						"en": "Noah does not say Dad has one."
+					},
+					{
+						"vi": "Noah không nhắc đến cửa hàng.",
+						"en": "Noah does not mention a shop."
+					},
+					{
+						"vi": "Noah không quên, cậu nhớ sinh nhật bố.",
+						"en": "Noah did not forget, he remembered the birthday."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "I wanted to buy him a watch, but it was too expensive.",
+			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-02.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,24 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-02.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 4,
+			"id": 6,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ muốn biết gì?",
+			"question": "Noah có bao nhiêu tiền trong heo đất?",
 			"options": [
-				"Heo đất còn bao nhiêu tiền",
-				"Đồng hồ giá bao nhiêu",
-				"Noah mua sách gì",
-				"Bố bao nhiêu tuổi"
+				"Hai đô la",
+				"Mười đô la",
+				"Năm đô la",
+				"Hai mươi đô la"
 			],
-			"answer": "Heo đất còn bao nhiêu tiền",
+			"answer": "Năm đô la",
 			"optionFeedback": [
-				"Đúng. `How much money is left`.",
-				"Mẹ hỏi tiền trong heo.",
-				"Mẹ không hỏi sách.",
-				"Không ai hỏi tuổi."
+				"Noah nói năm đô la, không phải hai.",
+				"Noah nói năm đô la, không phải mười.",
+				"Đúng. Noah nói `Only five dollars`.",
+				"Noah không có nhiều như vậy."
 			],
 			"localized": {
 				"title": {
@@ -602,53 +531,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ muốn biết gì?",
-					"en": "What does Mom want to know?"
+					"vi": "Noah có bao nhiêu tiền trong heo đất?",
+					"en": "How much money is in Noah's piggy bank?"
 				},
 				"options": [
 					{
-						"vi": "Heo đất còn bao nhiêu tiền",
-						"en": "How much money is left"
+						"vi": "Hai đô la",
+						"en": "Two dollars"
 					},
 					{
-						"vi": "Đồng hồ giá bao nhiêu",
-						"en": "The price of the watch"
+						"vi": "Mười đô la",
+						"en": "Ten dollars"
 					},
 					{
-						"vi": "Noah mua sách gì",
-						"en": "Which book he bought"
+						"vi": "Năm đô la",
+						"en": "Five dollars"
 					},
 					{
-						"vi": "Bố bao nhiêu tuổi",
-						"en": "Dad's age"
+						"vi": "Hai mươi đô la",
+						"en": "Twenty dollars"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `How much money is left`.",
-						"en": "Correct. The money left."
+						"vi": "Noah nói năm đô la, không phải hai.",
+						"en": "Noah says five dollars, not two."
 					},
 					{
-						"vi": "Mẹ hỏi tiền trong heo.",
-						"en": "She asks about savings."
+						"vi": "Noah nói năm đô la, không phải mười.",
+						"en": "Noah says five dollars, not ten."
 					},
 					{
-						"vi": "Mẹ không hỏi sách.",
-						"en": "She does not ask that."
+						"vi": "Đúng. Noah nói `Only five dollars`.",
+						"en": "Correct. Noah says `Only five dollars`."
 					},
 					{
-						"vi": "Không ai hỏi tuổi.",
-						"en": "Nobody asks his age."
+						"vi": "Noah không có nhiều như vậy.",
+						"en": "Noah does not have that much."
 					}
 				]
 			},
-			"speaker": "Mom",
-			"transcript": "How much money is left in your piggy bank?",
+			"speaker": "Noah",
+			"transcript": "Only five dollars, because I bought a new book last week.",
 			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-02.mp3"
+			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -690,6 +619,85 @@
 				"“good” = hay, tốt.",
 				"“cost” = có giá."
 			],
+			"speaker": "Mom",
+			"transcript": "Don't worry. A good present doesn't have to cost much.",
+			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-03.mp3"
+		},
+		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Mẹ nói `A good present doesn't have to cost much` để làm gì?",
+			"options": [
+				"Để nói Noah không nên tặng quà",
+				"Để an ủi Noah về số tiền ít",
+				"Để xin Noah tiền",
+				"Để nói chiếc đồng hồ rẻ"
+			],
+			"answer": "Để an ủi Noah về số tiền ít",
+			"optionFeedback": [
+				"Mẹ vẫn muốn Noah tặng quà.",
+				"Đúng. Mẹ muốn Noah đừng lo vì ít tiền.",
+				"Mẹ không xin tiền.",
+				"Noah nói chiếc đồng hồ đắt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ nói `A good present doesn't have to cost much` để làm gì?",
+					"en": "Why does Mom say `A good present doesn't have to cost much`?"
+				},
+				"options": [
+					{
+						"vi": "Để nói Noah không nên tặng quà",
+						"en": "To say Noah should not give a gift"
+					},
+					{
+						"vi": "Để an ủi Noah về số tiền ít",
+						"en": "To comfort Noah about his small budget"
+					},
+					{
+						"vi": "Để xin Noah tiền",
+						"en": "To ask Noah for money"
+					},
+					{
+						"vi": "Để nói chiếc đồng hồ rẻ",
+						"en": "To say the watch is cheap"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ vẫn muốn Noah tặng quà.",
+						"en": "Mom still wants Noah to give a gift."
+					},
+					{
+						"vi": "Đúng. Mẹ muốn Noah đừng lo vì ít tiền.",
+						"en": "Correct. Mom wants Noah not to worry about little money."
+					},
+					{
+						"vi": "Mẹ không xin tiền.",
+						"en": "Mom does not ask for money."
+					},
+					{
+						"vi": "Noah nói chiếc đồng hồ đắt.",
+						"en": "Noah says the watch is expensive."
+					}
+				]
+			},
 			"speaker": "Mom",
 			"transcript": "Don't worry. A good present doesn't have to cost much.",
 			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `What can I give him ___ I can't buy anything special?`",
-			"options": [
-				"`but`",
-				"`so`",
-				"`than`",
-				"`if`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`if`",
+			"question": "Chọn đáp án đúng: `You ___ eat more vegetables.`",
+			"options": [
+				"`should to`",
+				"`shoulds`",
+				"`must to`",
+				"`should`"
+			],
+			"answer": "`should`",
 			"optionFeedback": [
-				"`but` nối hai ý trái nhau.",
-				"`so` chỉ kết quả.",
-				"`than` dùng để so sánh.",
-				"Đúng. `if` nêu điều kiện."
+				"Sau `should` không dùng `to`.",
+				"`shoulds` không phải là từ đúng.",
+				"Sau `must` cũng không dùng `to`.",
+				"Đúng. `should` + động từ nguyên mẫu để đưa lời khuyên."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `What can I give him ___ I can't buy anything special?`",
-					"en": "Choose the correct word: `What can I give him ___ I can't buy anything special?`"
+					"vi": "Chọn đáp án đúng: `You ___ eat more vegetables.`",
+					"en": "Choose the correct answer: `You ___ eat more vegetables.`"
 				},
 				"options": [
 					{
-						"vi": "`but`",
-						"en": "`but`"
+						"vi": "`should to`",
+						"en": "`should to`"
 					},
 					{
-						"vi": "`so`",
-						"en": "`so`"
+						"vi": "`shoulds`",
+						"en": "`shoulds`"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "`must to`",
+						"en": "`must to`"
 					},
 					{
-						"vi": "`if`",
-						"en": "`if`"
+						"vi": "`should`",
+						"en": "`should`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`but` nối hai ý trái nhau.",
-						"en": "`but` joins opposite ideas."
+						"vi": "Sau `should` không dùng `to`.",
+						"en": "Do not use `to` after `should`."
 					},
 					{
-						"vi": "`so` chỉ kết quả.",
-						"en": "`so` shows a result."
+						"vi": "`shoulds` không phải là từ đúng.",
+						"en": "`shoulds` is not a correct word."
 					},
 					{
-						"vi": "`than` dùng để so sánh.",
-						"en": "`than` compares."
+						"vi": "Sau `must` cũng không dùng `to`.",
+						"en": "Do not use `to` after `must` either."
 					},
 					{
-						"vi": "Đúng. `if` nêu điều kiện.",
-						"en": "Correct. `if` sets a condition."
+						"vi": "Đúng. `should` + động từ nguyên mẫu để đưa lời khuyên.",
+						"en": "Correct. `should` + base verb gives advice."
 					}
 				]
 			},
@@ -836,30 +848,30 @@
 					"vi": [
 						"“happy” = vui.",
 						"“when” = khi.",
-						"“family” = gia đình."
+						"`drew our family` = đã vẽ gia đình mình. Bố rất thích bức tranh đó."
 					],
 					"en": [
 						"“happy” means glad.",
 						"“when” tells the time.",
-						"“family” is your relatives."
+						"`drew our family` means made a picture of the family. Dad loved that picture."
 					]
 				}
 			},
 			"parts": [
 				"Remember how ",
 				" he was ",
-				" you drew our ",
+				" you ",
 				"?"
 			],
 			"answers": [
 				"happy",
 				"when",
-				"family"
+				"drew our family"
 			],
 			"blankFeedback": [
 				"“happy” = vui.",
 				"“when” = khi.",
-				"“family” = gia đình."
+				"`drew our family` = đã vẽ gia đình mình. Bố rất thích bức tranh đó."
 			],
 			"speaker": "Mom",
 			"transcript": "Remember how happy he was when you drew our family?",
@@ -916,6 +928,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Bố để bức tranh của Noah ở đâu?",
+			"options": [
+				"Trong xe hơi",
+				"Trên tủ lạnh ở nhà",
+				"Trong ngăn kéo",
+				"Trên bàn làm việc"
+			],
+			"answer": "Trên bàn làm việc",
+			"optionFeedback": [
+				"Bố không để trong xe.",
+				"Bố không để trên tủ lạnh.",
+				"Bố không để trong ngăn kéo.",
+				"Đúng. Noah nói `on his desk at work`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Bố để bức tranh của Noah ở đâu?",
+					"en": "Where does Dad keep Noah's picture?"
+				},
+				"options": [
+					{
+						"vi": "Trong xe hơi",
+						"en": "In his car"
+					},
+					{
+						"vi": "Trên tủ lạnh ở nhà",
+						"en": "On the fridge at home"
+					},
+					{
+						"vi": "Trong ngăn kéo",
+						"en": "In a drawer"
+					},
+					{
+						"vi": "Trên bàn làm việc",
+						"en": "On his desk at work"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Bố không để trong xe.",
+						"en": "Dad does not keep it in the car."
+					},
+					{
+						"vi": "Bố không để trên tủ lạnh.",
+						"en": "Dad does not keep it on the fridge."
+					},
+					{
+						"vi": "Bố không để trong ngăn kéo.",
+						"en": "Dad does not keep it in a drawer."
+					},
+					{
+						"vi": "Đúng. Noah nói `on his desk at work`.",
+						"en": "Correct. Noah says `on his desk at work`."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "Yes! He still keeps that picture on his desk at work.",
+			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,108 +1021,33 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“make” = làm.",
+						"`should make` = nên làm. Mẹ gợi ý một món quà tự làm.",
 						"“card” = thiệp.",
 						"`your own` = của chính con."
 					],
 					"en": [
-						"“make” means create.",
+						"`should make` means ought to create. Mom suggests a handmade gift.",
 						"“card” holds a message.",
 						"`your own` means made by you."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
+				"You ",
 				" him a ",
 				" with your ",
 				" drawings."
 			],
 			"answers": [
-				"make",
+				"should make",
 				"card",
 				"own"
 			],
 			"blankFeedback": [
-				"“make” = làm.",
+				"`should make` = nên làm. Mẹ gợi ý một món quà tự làm.",
 				"“card” = thiệp.",
 				"`your own` = của chính con."
 			],
-			"speaker": "Mom",
-			"transcript": "You should make him a card with your own drawings.",
-			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ make him a card.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should making`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ make him a card.`",
-					"en": "Choose the correct word: `You ___ make him a card.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should making`",
-						"en": "`should making`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
 			"speaker": "Mom",
 			"transcript": "You should make him a card with your own drawings.",
 			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
@@ -1087,23 +1103,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
+			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `You should make him a card with your own drawings.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I bought a new book.",
-				"It was too expensive.",
-				"That's a great idea, but I'm not good at writing messages.",
-				"That's right."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "That's a great idea, but I'm not good at writing messages.",
+			"question": "Noah nói `I'm not good at writing messages.` Câu đáp nào hợp nhất?",
+			"options": [
+				"Please buy a watch.",
+				"Don't worry. Write from your heart.",
+				"It is five dollars.",
+				"Dad is at work."
+			],
+			"answer": "Don't worry. Write from your heart.",
 			"optionFeedback": [
+				"Câu này không giúp Noah viết thiệp.",
+				"Đúng. Mẹ động viên Noah viết điều mình cảm nhận.",
 				"Câu này nói về tiền.",
-				"Câu này nói về đồng hồ.",
-				"Đúng. Noah thích ý đó nhưng còn lo.",
-				"Không đáp lời khuyên."
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1115,118 +1135,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói `You should make him a card with your own drawings.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `You should make him a card with your own drawings.` Which reply sounds most natural?"
+					"vi": "Noah nói `I'm not good at writing messages.` Câu đáp nào hợp nhất?",
+					"en": "Noah says `I'm not good at writing messages.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "I bought a new book.",
-						"en": "I bought a new book."
+						"vi": "Please buy a watch.",
+						"en": "Please buy a watch."
 					},
 					{
-						"vi": "It was too expensive.",
-						"en": "It was too expensive."
+						"vi": "Don't worry. Write from your heart.",
+						"en": "Don't worry. Write from your heart."
 					},
 					{
-						"vi": "That's a great idea, but I'm not good at writing messages.",
-						"en": "That's a great idea, but I'm not good at writing messages."
+						"vi": "It is five dollars.",
+						"en": "It is five dollars."
 					},
 					{
-						"vi": "That's right.",
-						"en": "That's right."
+						"vi": "Dad is at work.",
+						"en": "Dad is at work."
 					}
 				],
 				"optionFeedback": [
+					{
+						"vi": "Câu này không giúp Noah viết thiệp.",
+						"en": "This does not help Noah write the card."
+					},
+					{
+						"vi": "Đúng. Mẹ động viên Noah viết điều mình cảm nhận.",
+						"en": "Correct. Mom encourages Noah to write what he feels."
+					},
 					{
 						"vi": "Câu này nói về tiền.",
 						"en": "This is about money."
 					},
 					{
-						"vi": "Câu này nói về đồng hồ.",
-						"en": "This is about the watch."
-					},
-					{
-						"vi": "Đúng. Noah thích ý đó nhưng còn lo.",
-						"en": "Correct. He likes it but worries."
-					},
-					{
-						"vi": "Không đáp lời khuyên.",
-						"en": "This does not answer."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "That's a great idea, but I'm not good at writing messages.",
-			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-06.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói câu này để làm gì?",
-			"options": [
-				"Để bảo con đừng viết",
-				"Để viết hộ con",
-				"Để chê chữ con",
-				"Để giúp con tự tin viết"
-			],
-			"answer": "Để giúp con tự tin viết",
-			"optionFeedback": [
-				"Mẹ bảo cứ viết.",
-				"Mẹ bảo con tự viết.",
-				"Mẹ đang động viên.",
-				"Đúng. `Just write what you feel`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ nói câu này để làm gì?",
-					"en": "Why does Mom say this?"
-				},
-				"options": [
-					{
-						"vi": "Để bảo con đừng viết",
-						"en": "To stop him writing"
-					},
-					{
-						"vi": "Để viết hộ con",
-						"en": "To write for him"
-					},
-					{
-						"vi": "Để chê chữ con",
-						"en": "To criticise him"
-					},
-					{
-						"vi": "Để giúp con tự tin viết",
-						"en": "To encourage him to write"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Mẹ bảo cứ viết.",
-						"en": "She says write."
-					},
-					{
-						"vi": "Mẹ bảo con tự viết.",
-						"en": "She wants him to write."
-					},
-					{
-						"vi": "Mẹ đang động viên.",
-						"en": "She is supportive."
-					},
-					{
-						"vi": "Đúng. `Just write what you feel`.",
-						"en": "Correct. She encourages him."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1236,7 +1181,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/mom-06.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1229,28 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-07.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah hỏi `Can you help me choose the colors after dinner?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Of course. We can work at the table while Dad is busy.",
-				"Only five dollars.",
-				"He keeps it at work.",
-				"Have you thought about it?"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Of course. We can work at the table while Dad is busy.",
+			"question": "Noah hỏi `Can you help me choose the colors after dinner?` để làm gì?",
+			"options": [
+				"Để xin một món ăn nhẹ",
+				"Để nói cậu mệt",
+				"Để nhờ mẹ giúp làm thiệp",
+				"Để đổi kế hoạch"
+			],
+			"answer": "Để nhờ mẹ giúp làm thiệp",
 			"optionFeedback": [
-				"Đúng. Mẹ đồng ý và hẹn chỗ làm.",
-				"Đây là lời Noah.",
-				"Không đáp câu nhờ.",
-				"Câu này hỏi lúc đầu."
+				"Noah không xin đồ ăn.",
+				"Noah không nói mình mệt.",
+				"Đúng. Noah muốn mẹ giúp chọn màu cho tấm thiệp.",
+				"Noah không đổi kế hoạch."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1262,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah hỏi `Can you help me choose the colors after dinner?` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah asks `Can you help me choose the colors after dinner?` Which reply sounds most natural?"
+					"vi": "Noah hỏi `Can you help me choose the colors after dinner?` để làm gì?",
+					"en": "Why does Noah ask `Can you help me choose the colors after dinner?`"
 				},
 				"options": [
 					{
-						"vi": "Of course. We can work at the table while Dad is busy.",
-						"en": "Of course. We can work at the table while Dad is busy."
+						"vi": "Để xin một món ăn nhẹ",
+						"en": "To ask for a snack"
 					},
 					{
-						"vi": "Only five dollars.",
-						"en": "Only five dollars."
+						"vi": "Để nói cậu mệt",
+						"en": "To say he is tired"
 					},
 					{
-						"vi": "He keeps it at work.",
-						"en": "He keeps it at work."
+						"vi": "Để nhờ mẹ giúp làm thiệp",
+						"en": "To ask Mom to help with the card"
 					},
 					{
-						"vi": "Have you thought about it?",
-						"en": "Have you thought about it?"
+						"vi": "Để đổi kế hoạch",
+						"en": "To change the plan"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mẹ đồng ý và hẹn chỗ làm.",
-						"en": "Correct. She agrees."
+						"vi": "Noah không xin đồ ăn.",
+						"en": "Noah does not ask for a snack."
 					},
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Noah không nói mình mệt.",
+						"en": "Noah does not say he is tired."
 					},
 					{
-						"vi": "Không đáp câu nhờ.",
-						"en": "This does not answer."
+						"vi": "Đúng. Noah muốn mẹ giúp chọn màu cho tấm thiệp.",
+						"en": "Correct. Noah wants Mom to help with the card colors."
 					},
 					{
-						"vi": "Câu này hỏi lúc đầu.",
-						"en": "Asked earlier."
+						"vi": "Noah không đổi kế hoạch.",
+						"en": "Noah does not change the plan."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "Can you help me choose the colors after dinner?",
+			"scene": "/stories/a-small-surprise/a-special-day/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/a-special-day/audio/noah-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Khi nào họ sẽ làm thiệp?",
+			"options": [
+				"Khi bố đang bận",
+				"Sau bữa tiệc của bố",
+				"Vào cuối tuần",
+				"Tuần sau"
+			],
+			"answer": "Khi bố đang bận",
+			"optionFeedback": [
+				"Đúng. Mẹ nói `while Dad is busy`.",
+				"Mẹ không nhắc đến bữa tiệc.",
+				"Sinh nhật là ngày mai, nên không đợi cuối tuần.",
+				"Sinh nhật là ngày mai, không phải tuần sau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Khi nào họ sẽ làm thiệp?",
+					"en": "When will they make the card?"
+				},
+				"options": [
+					{
+						"vi": "Khi bố đang bận",
+						"en": "While Dad is busy"
+					},
+					{
+						"vi": "Sau bữa tiệc của bố",
+						"en": "After Dad's party"
+					},
+					{
+						"vi": "Vào cuối tuần",
+						"en": "On the weekend"
+					},
+					{
+						"vi": "Tuần sau",
+						"en": "Next week"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Mẹ nói `while Dad is busy`.",
+						"en": "Correct. Mom says `while Dad is busy`."
+					},
+					{
+						"vi": "Mẹ không nhắc đến bữa tiệc.",
+						"en": "Mom does not mention a party."
+					},
+					{
+						"vi": "Sinh nhật là ngày mai, nên không đợi cuối tuần.",
+						"en": "The birthday is tomorrow, so they will not wait for the weekend."
+					},
+					{
+						"vi": "Sinh nhật là ngày mai, không phải tuần sau.",
+						"en": "The birthday is tomorrow, not next week."
 					}
 				]
 			},

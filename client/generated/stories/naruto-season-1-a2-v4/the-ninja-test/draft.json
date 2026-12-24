@@ -7,7 +7,7 @@
 		"situation": "Naruto thi tốt nghiệp ninja nhưng không tạo được phân thân đúng nên bị trượt.",
 		"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/the-ninja-test.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,30 +246,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“turn” = lượt.",
+						"`your turn` = đến lượt bạn. Iruka gọi Naruto lên thi.",
 						"“ready” = sẵn sàng.",
 						"“test” = bài thi."
 					],
 					"en": [
-						"“turn” is your time to do something.",
+						"`your turn` means it is your time to go. Iruka calls Naruto for the test.",
 						"“ready” means prepared.",
 						"“test” checks what you know."
 					]
 				}
 			},
 			"parts": [
-				"Naruto, it's your ",
+				"Naruto, it's ",
 				". Are you ",
 				" for the ",
 				"?"
 			],
 			"answers": [
-				"turn",
+				"your turn",
 				"ready",
 				"test"
 			],
 			"blankFeedback": [
-				"“turn” = lượt.",
+				"`your turn` = đến lượt bạn. Iruka gọi Naruto lên thi.",
 				"“ready” = sẵn sàng.",
 				"“test” = bài thi."
 			],
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto sắp làm gì?",
-			"options": [
-				"Ăn trưa",
-				"Về nhà",
-				"Thi ninja",
-				"Đi ngủ"
-			],
-			"answer": "Thi ninja",
-			"optionFeedback": [
-				"Chưa đúng. `ready for the test`.",
-				"Chưa đúng. `ready for the test`.",
-				"Đúng. `ready for the test`.",
-				"Chưa đúng. `ready for the test`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto sắp làm gì?",
-					"en": "What is Naruto about to do?"
-				},
-				"options": [
-					{
-						"vi": "Ăn trưa",
-						"en": "Eat lunch"
-					},
-					{
-						"vi": "Về nhà",
-						"en": "Go home"
-					},
-					{
-						"vi": "Thi ninja",
-						"en": "Take a test"
-					},
-					{
-						"vi": "Đi ngủ",
-						"en": "Go to bed"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `ready for the test`.",
-						"en": "Not quite. It is test time."
-					},
-					{
-						"vi": "Chưa đúng. `ready for the test`.",
-						"en": "Not quite. It is test time."
-					},
-					{
-						"vi": "Đúng. `ready for the test`.",
-						"en": "Correct. It is test time."
-					},
-					{
-						"vi": "Chưa đúng. `ready for the test`.",
-						"en": "Not quite. It is test time."
-					}
-				]
-			},
-			"speaker": "Iruka",
-			"transcript": "Naruto, it's your turn. Are you ready for the test?",
-			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,32 +294,32 @@
 				},
 				"blankFeedback": {
 					"vi": [
+						"`practiced` = đã luyện tập. Naruto luyện cả tuần.",
 						"“week” = tuần.",
-						"“because” = vì.",
-						"“pass” = đậu."
+						"`want to pass` = muốn đậu. Naruto rất muốn qua bài kiểm tra."
 					],
 					"en": [
+						"`practiced` means trained. Naruto trained all week.",
 						"“week” is seven days.",
-						"“because” gives a reason.",
-						"“pass” means succeed."
+						"`want to pass` means hope to succeed. Naruto really wants to pass the test."
 					]
 				}
 			},
 			"parts": [
-				"Yes! I practiced all ",
-				" ",
-				" I want to ",
+				"Yes! I ",
+				" all ",
+				" because I ",
 				"."
 			],
 			"answers": [
+				"practiced",
 				"week",
-				"because",
-				"pass"
+				"want to pass"
 			],
 			"blankFeedback": [
+				"`practiced` = đã luyện tập. Naruto luyện cả tuần.",
 				"“week” = tuần.",
-				"“because” = vì.",
-				"“pass” = đậu."
+				"`want to pass` = muốn đậu. Naruto rất muốn qua bài kiểm tra."
 			],
 			"speaker": "Naruto",
 			"transcript": "Yes! I practiced all week because I want to pass.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 3,
+			"id": 3,
+			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
-			"options": [
-				"Để khen Naruto",
-				"Để nêu yêu cầu bài thi",
-				"Để cho nghỉ",
-				"Để hỏi giờ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để nêu yêu cầu bài thi",
+			"question": "Naruto đã luyện tập bao lâu?",
+			"options": [
+				"Một ngày",
+				"Cả tuần",
+				"Một giờ",
+				"Cả năm"
+			],
+			"answer": "Cả tuần",
 			"optionFeedback": [
-				"Chưa đúng. `You have to make a clone`.",
-				"Đúng. `You have to make a clone`.",
-				"Chưa đúng. `You have to make a clone`.",
-				"Chưa đúng. `You have to make a clone`."
+				"Naruto nói cả tuần, không phải một ngày.",
+				"Đúng. Naruto nói `I practiced all week`.",
+				"Naruto không nói một giờ.",
+				"Naruto không nói cả năm."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Iruka say this?"
+					"vi": "Naruto đã luyện tập bao lâu?",
+					"en": "How long did Naruto practice?"
 				},
 				"options": [
 					{
-						"vi": "Để khen Naruto",
-						"en": "To praise him"
+						"vi": "Một ngày",
+						"en": "One day"
 					},
 					{
-						"vi": "Để nêu yêu cầu bài thi",
-						"en": "To give the task"
+						"vi": "Cả tuần",
+						"en": "All week"
 					},
 					{
-						"vi": "Để cho nghỉ",
-						"en": "To give a break"
+						"vi": "Một giờ",
+						"en": "One hour"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Cả năm",
+						"en": "All year"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `You have to make a clone`.",
-						"en": "Not quite. This is the task."
+						"vi": "Naruto nói cả tuần, không phải một ngày.",
+						"en": "Naruto says all week, not one day."
 					},
 					{
-						"vi": "Đúng. `You have to make a clone`.",
-						"en": "Correct. This is the task."
+						"vi": "Đúng. Naruto nói `I practiced all week`.",
+						"en": "Correct. Naruto says `I practiced all week`."
 					},
 					{
-						"vi": "Chưa đúng. `You have to make a clone`.",
-						"en": "Not quite. This is the task."
+						"vi": "Naruto không nói một giờ.",
+						"en": "Naruto does not say one hour."
 					},
 					{
-						"vi": "Chưa đúng. `You have to make a clone`.",
-						"en": "Not quite. This is the task."
+						"vi": "Naruto không nói cả năm.",
+						"en": "Naruto does not say all year."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "Yes! I practiced all week because I want to pass.",
+			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Naruto phải làm gì?",
+			"options": [
+				"Một bản sao của chính mình",
+				"Một cái chuông",
+				"Một chiếc bánh",
+				"Một tấm bản đồ"
+			],
+			"answer": "Một bản sao của chính mình",
+			"optionFeedback": [
+				"Đúng. Iruka nói `make a clone of yourself`.",
+				"Bài này không có chuông.",
+				"Không ai nói làm bánh.",
+				"Không ai nói làm bản đồ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto phải làm gì?",
+					"en": "What must Naruto make?"
+				},
+				"options": [
+					{
+						"vi": "Một bản sao của chính mình",
+						"en": "A clone of himself"
+					},
+					{
+						"vi": "Một cái chuông",
+						"en": "A bell"
+					},
+					{
+						"vi": "Một chiếc bánh",
+						"en": "A cake"
+					},
+					{
+						"vi": "Một tấm bản đồ",
+						"en": "A map"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Iruka nói `make a clone of yourself`.",
+						"en": "Correct. Iruka says `make a clone of yourself`."
+					},
+					{
+						"vi": "Bài này không có chuông.",
+						"en": "There is no bell in this test."
+					},
+					{
+						"vi": "Không ai nói làm bánh.",
+						"en": "Nobody says to make a cake."
+					},
+					{
+						"vi": "Không ai nói làm bản đồ.",
+						"en": "Nobody says to make a map."
 					}
 				]
 			},
@@ -526,6 +530,85 @@
 		},
 		{
 			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Naruto nói `This will be the best clone ever` để làm gì?",
+			"options": [
+				"Để xin giúp đỡ",
+				"Để nói cậu mệt",
+				"Để nói bài kiểm tra dễ",
+				"Để cho thấy cậu rất tự tin"
+			],
+			"answer": "Để cho thấy cậu rất tự tin",
+			"optionFeedback": [
+				"Naruto không xin giúp.",
+				"Naruto không nói mệt.",
+				"Naruto không nói bài dễ.",
+				"Đúng. Naruto rất tin vào bản thân."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto nói `This will be the best clone ever` để làm gì?",
+					"en": "Why does Naruto say `This will be the best clone ever`?"
+				},
+				"options": [
+					{
+						"vi": "Để xin giúp đỡ",
+						"en": "To ask for help"
+					},
+					{
+						"vi": "Để nói cậu mệt",
+						"en": "To say he is tired"
+					},
+					{
+						"vi": "Để nói bài kiểm tra dễ",
+						"en": "To say the test is easy"
+					},
+					{
+						"vi": "Để cho thấy cậu rất tự tin",
+						"en": "To show he feels confident"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không xin giúp.",
+						"en": "Naruto does not ask for help."
+					},
+					{
+						"vi": "Naruto không nói mệt.",
+						"en": "Naruto does not say tired."
+					},
+					{
+						"vi": "Naruto không nói bài dễ.",
+						"en": "Naruto does not say the test is easy."
+					},
+					{
+						"vi": "Đúng. Naruto rất tin vào bản thân.",
+						"en": "Correct. Naruto believes in himself."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "Watch me. This will be the best clone ever!",
+			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-02.mp3"
+		},
+		{
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +656,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-03.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Take your time. You ___ hurry when you're nervous.`",
-			"options": [
-				"`shouldn't`",
-				"`don't should`",
-				"`shouldn't to`",
-				"`not should`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`shouldn't`",
+			"question": "Chọn đáp án đúng: `You ___ touch the stove.`",
+			"options": [
+				"`must to`",
+				"`not must`",
+				"`mustn't`",
+				"`mustn`"
+			],
+			"answer": "`mustn't`",
 			"optionFeedback": [
-				"Đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-				"Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-				"Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-				"Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên."
+				"Sau `must` không dùng `to`.",
+				"Thứ tự sai: phải là `must not`.",
+				"Đúng. `mustn't` + động từ nguyên mẫu để nói điều cấm.",
+				"`mustn` không phải là từ đúng."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +689,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Take your time. You ___ hurry when you're nervous.`",
-					"en": "Choose the correct word: `Take your time. You ___ hurry when you're nervous.`"
+					"vi": "Chọn đáp án đúng: `You ___ touch the stove.`",
+					"en": "Choose the correct answer: `You ___ touch the stove.`"
 				},
 				"options": [
 					{
-						"vi": "`shouldn't`",
-						"en": "`shouldn't`"
+						"vi": "`must to`",
+						"en": "`must to`"
 					},
 					{
-						"vi": "`don't should`",
-						"en": "`don't should`"
+						"vi": "`not must`",
+						"en": "`not must`"
 					},
 					{
-						"vi": "`shouldn't to`",
-						"en": "`shouldn't to`"
+						"vi": "`mustn't`",
+						"en": "`mustn't`"
 					},
 					{
-						"vi": "`not should`",
-						"en": "`not should`"
+						"vi": "`mustn`",
+						"en": "`mustn`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-						"en": "Correct. `shouldn't` plus a base verb means do not."
+						"vi": "Sau `must` không dùng `to`.",
+						"en": "Do not use `to` after `must`."
 					},
 					{
-						"vi": "Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-						"en": "Not quite. `shouldn't` plus a base verb means do not."
+						"vi": "Thứ tự sai: phải là `must not`.",
+						"en": "Wrong order: it must be `must not`."
 					},
 					{
-						"vi": "Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-						"en": "Not quite. `shouldn't` plus a base verb means do not."
+						"vi": "Đúng. `mustn't` + động từ nguyên mẫu để nói điều cấm.",
+						"en": "Correct. `mustn't` + base verb shows something forbidden."
 					},
 					{
-						"vi": "Chưa đúng. `shouldn't` + động từ gốc nghĩa là không nên.",
-						"en": "Not quite. `shouldn't` plus a base verb means do not."
+						"vi": "`mustn` không phải là từ đúng.",
+						"en": "`mustn` is not a correct word."
 					}
 				]
 			},
@@ -648,7 +735,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,24 +783,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Phân thân của Naruto thế nào?",
+			"question": "Iruka nói `It is much weaker than a real clone` để làm gì?",
 			"options": [
-				"Mạnh hơn thầy",
-				"Cao hơn Naruto",
-				"Giống hệt thật",
-				"Yếu hơn phân thân thật"
+				"Để khen bản sao",
+				"Để nói bản sao rất mạnh",
+				"Để giải thích bản sao chưa đủ tốt",
+				"Để xin một bài kiểm tra khác"
 			],
-			"answer": "Yếu hơn phân thân thật",
+			"answer": "Để giải thích bản sao chưa đủ tốt",
 			"optionFeedback": [
-				"Chưa đúng. `much weaker`.",
-				"Chưa đúng. `much weaker`.",
-				"Chưa đúng. `much weaker`.",
-				"Đúng. `much weaker`."
+				"Iruka không khen.",
+				"Iruka nói bản sao yếu, không mạnh.",
+				"Đúng. Bản sao của Naruto còn yếu.",
+				"Iruka không xin bài khác."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +812,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Phân thân của Naruto thế nào?",
-					"en": "What is the clone like?"
+					"vi": "Iruka nói `It is much weaker than a real clone` để làm gì?",
+					"en": "Why does Iruka say `It is much weaker than a real clone`?"
 				},
 				"options": [
 					{
-						"vi": "Mạnh hơn thầy",
-						"en": "Stronger than Iruka"
+						"vi": "Để khen bản sao",
+						"en": "To praise the clone"
 					},
 					{
-						"vi": "Cao hơn Naruto",
-						"en": "Taller than Naruto"
+						"vi": "Để nói bản sao rất mạnh",
+						"en": "To say the clone is strong"
 					},
 					{
-						"vi": "Giống hệt thật",
-						"en": "Just like a real one"
+						"vi": "Để giải thích bản sao chưa đủ tốt",
+						"en": "To explain the clone is not good enough"
 					},
 					{
-						"vi": "Yếu hơn phân thân thật",
-						"en": "Weaker than a real one"
+						"vi": "Để xin một bài kiểm tra khác",
+						"en": "To ask for another test"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `much weaker`.",
-						"en": "Not quite. It is weak."
+						"vi": "Iruka không khen.",
+						"en": "Iruka is not praising it."
 					},
 					{
-						"vi": "Chưa đúng. `much weaker`.",
-						"en": "Not quite. It is weak."
+						"vi": "Iruka nói bản sao yếu, không mạnh.",
+						"en": "Iruka says it is weak, not strong."
 					},
 					{
-						"vi": "Chưa đúng. `much weaker`.",
-						"en": "Not quite. It is weak."
+						"vi": "Đúng. Bản sao của Naruto còn yếu.",
+						"en": "Correct. Naruto's clone is still weak."
 					},
 					{
-						"vi": "Đúng. `much weaker`.",
-						"en": "Correct. It is weak."
+						"vi": "Iruka không xin bài khác.",
+						"en": "Iruka does not ask for another test."
 					}
 				]
 			},
@@ -771,7 +858,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -819,7 +906,86 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-05.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Naruto hỏi `Can I try again?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Okay. One more try.",
+				"No. Go home now.",
+				"The test is easy.",
+				"I like your clone."
+			],
+			"answer": "Okay. One more try.",
+			"optionFeedback": [
+				"Đúng. Iruka cho Naruto thêm một cơ hội.",
+				"Câu này từ chối, không đúng.",
+				"Câu này không trả lời.",
+				"Câu này không đúng với bản sao yếu."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto hỏi `Can I try again?` Câu đáp nào hợp nhất?",
+					"en": "Naruto asks `Can I try again?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Okay. One more try.",
+						"en": "Okay. One more try."
+					},
+					{
+						"vi": "No. Go home now.",
+						"en": "No. Go home now."
+					},
+					{
+						"vi": "The test is easy.",
+						"en": "The test is easy."
+					},
+					{
+						"vi": "I like your clone.",
+						"en": "I like your clone."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Iruka cho Naruto thêm một cơ hội.",
+						"en": "Correct. Iruka gives Naruto another chance."
+					},
+					{
+						"vi": "Câu này từ chối, không đúng.",
+						"en": "This refuses, which is wrong."
+					},
+					{
+						"vi": "Câu này không trả lời.",
+						"en": "This does not answer."
+					},
+					{
+						"vi": "Câu này không đúng với bản sao yếu.",
+						"en": "This does not fit a weak clone."
+					}
+				]
+			},
+			"speaker": "Iruka",
+			"transcript": "All right. You can have one more chance.",
+			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-05.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -867,24 +1033,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-05.mp3"
 		},
 		{
-			"id": 12,
-			"dialogueLineId": 10,
+			"id": 14,
+			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói câu này để làm gì?",
+			"question": "Kết quả bài kiểm tra của Naruto là gì?",
 			"options": [
-				"Để khoe đã đậu",
-				"Để buồn vì vẫn chưa được",
-				"Để xin về sớm",
-				"Để trách thầy"
+				"Cậu thắng giải thưởng",
+				"Cậu đã đậu",
+				"Cậu về sớm",
+				"Cậu không đậu"
 			],
-			"answer": "Để buồn vì vẫn chưa được",
+			"answer": "Cậu không đậu",
 			"optionFeedback": [
-				"Chưa đúng. `it looks the same`.",
-				"Đúng. `it looks the same`.",
-				"Chưa đúng. `it looks the same`.",
-				"Chưa đúng. `it looks the same`."
+				"Iruka không nói giải thưởng.",
+				"Iruka nói cậu không đậu.",
+				"Naruto không về sớm.",
+				"Đúng. Iruka nói `you didn't pass the test today`."
 			],
 			"localized": {
 				"title": {
@@ -896,53 +1062,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nói câu này để làm gì?",
-					"en": "Why does Naruto say this?"
+					"vi": "Kết quả bài kiểm tra của Naruto là gì?",
+					"en": "What was Naruto's test result?"
 				},
 				"options": [
 					{
-						"vi": "Để khoe đã đậu",
-						"en": "To say he passed"
+						"vi": "Cậu thắng giải thưởng",
+						"en": "Naruto won a prize"
 					},
 					{
-						"vi": "Để buồn vì vẫn chưa được",
-						"en": "To say it still failed"
+						"vi": "Cậu đã đậu",
+						"en": "Naruto passed"
 					},
 					{
-						"vi": "Để xin về sớm",
-						"en": "To leave early"
+						"vi": "Cậu về sớm",
+						"en": "Naruto left early"
 					},
 					{
-						"vi": "Để trách thầy",
-						"en": "To blame Iruka"
+						"vi": "Cậu không đậu",
+						"en": "Naruto did not pass"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `it looks the same`.",
-						"en": "Not quite. Nothing changed."
+						"vi": "Iruka không nói giải thưởng.",
+						"en": "Iruka does not mention a prize."
 					},
 					{
-						"vi": "Đúng. `it looks the same`.",
-						"en": "Correct. Nothing changed."
+						"vi": "Iruka nói cậu không đậu.",
+						"en": "Iruka says he did not pass."
 					},
 					{
-						"vi": "Chưa đúng. `it looks the same`.",
-						"en": "Not quite. Nothing changed."
+						"vi": "Naruto không về sớm.",
+						"en": "Naruto did not leave early."
 					},
 					{
-						"vi": "Chưa đúng. `it looks the same`.",
-						"en": "Not quite. Nothing changed."
+						"vi": "Đúng. Iruka nói `you didn't pass the test today`.",
+						"en": "Correct. Iruka says `you didn't pass the test today`."
 					}
 				]
 			},
-			"speaker": "Naruto",
-			"transcript": "I tried really hard, but it looks the same.",
+			"speaker": "Iruka",
+			"transcript": "I'm sorry, but you didn't pass the test today.",
 			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-05.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -958,31 +1124,31 @@
 				"blankFeedback": {
 					"vi": [
 						"“fair” = công bằng.",
-						"“harder” = chăm hơn.",
-						"“anyone” = bất kỳ ai."
+						"`harder than` = chăm chỉ hơn. Naruto nghĩ mình cố gắng hơn mọi người.",
+						"`else` = khác. `anyone else` là bất kỳ ai khác."
 					],
 					"en": [
 						"“fair” means right for everyone.",
-						"“harder” means with more effort.",
-						"“anyone” means any person."
+						"`harder than` means with more effort than. Naruto thinks he worked more than others.",
+						"`else` means other. `anyone else` means any other person."
 					]
 				}
 			},
 			"parts": [
 				"That's not ",
 				"! I worked ",
-				" than ",
-				" else."
+				" anyone ",
+				"."
 			],
 			"answers": [
 				"fair",
-				"harder",
-				"anyone"
+				"harder than",
+				"else"
 			],
 			"blankFeedback": [
 				"“fair” = công bằng.",
-				"“harder” = chăm hơn.",
-				"“anyone” = bất kỳ ai."
+				"`harder than` = chăm chỉ hơn. Naruto nghĩ mình cố gắng hơn mọi người.",
+				"`else` = khác. `anyone else` là bất kỳ ai khác."
 			],
 			"speaker": "Naruto",
 			"transcript": "That's not fair! I worked harder than anyone else.",
@@ -990,7 +1156,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-06.mp3"
 		},
 		{
-			"id": 14,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1038,99 +1204,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-07.mp3"
 		},
 		{
-			"id": 15,
-			"dialogueLineId": 13,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói `That's not fair! I worked harder than anyone else.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Good. You have to make a clone of yourself.",
-				"All right. You can have one more chance.",
-				"I know you did. You just need more practice.",
-				"I'm sorry, but you didn't pass the test today."
-			],
-			"answer": "I know you did. You just need more practice.",
-			"optionFeedback": [
-				"Chưa đúng. Thầy công nhận cậu đã cố.",
-				"Chưa đúng. Thầy công nhận cậu đã cố.",
-				"Đúng. Thầy công nhận cậu đã cố.",
-				"Chưa đúng. Thầy công nhận cậu đã cố."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto nói `That's not fair! I worked harder than anyone else.` Câu đáp nào tự nhiên nhất?",
-					"en": "Naruto says `That's not fair! I worked harder than anyone else.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Good. You have to make a clone of yourself.",
-						"en": "Good. You have to make a clone of yourself."
-					},
-					{
-						"vi": "All right. You can have one more chance.",
-						"en": "All right. You can have one more chance."
-					},
-					{
-						"vi": "I know you did. You just need more practice.",
-						"en": "I know you did. You just need more practice."
-					},
-					{
-						"vi": "I'm sorry, but you didn't pass the test today.",
-						"en": "I'm sorry, but you didn't pass the test today."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Thầy công nhận cậu đã cố.",
-						"en": "Not quite. Iruka agrees he tried."
-					},
-					{
-						"vi": "Chưa đúng. Thầy công nhận cậu đã cố.",
-						"en": "Not quite. Iruka agrees he tried."
-					},
-					{
-						"vi": "Đúng. Thầy công nhận cậu đã cố.",
-						"en": "Correct. Iruka agrees he tried."
-					},
-					{
-						"vi": "Chưa đúng. Thầy công nhận cậu đã cố.",
-						"en": "Not quite. Iruka agrees he tried."
-					}
-				]
-			},
-			"speaker": "Iruka",
-			"transcript": "I know you did. You just need more practice.",
-			"scene": "/stories/naruto-season-1/the-ninja-test/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/iruka-07.mp3"
-		},
-		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto quyết định gì?",
+			"question": "Naruto hứa điều gì?",
 			"options": [
-				"Không bỏ cuộc",
-				"Nghỉ làm ninja",
-				"Đổi thầy",
-				"Không thi nữa"
+				"Bỏ cuộc",
+				"Không bỏ cuộc và sẽ đậu lần sau",
+				"Về nhà",
+				"Đổi trường"
 			],
-			"answer": "Không bỏ cuộc",
+			"answer": "Không bỏ cuộc và sẽ đậu lần sau",
 			"optionFeedback": [
-				"Đúng. `I won't give up`.",
-				"Chưa đúng. `I won't give up`.",
-				"Chưa đúng. `I won't give up`.",
-				"Chưa đúng. `I won't give up`."
+				"Naruto nói sẽ không bỏ cuộc.",
+				"Đúng. Naruto nói `I won't give up, and I will pass next time`.",
+				"Naruto không nói về nhà.",
+				"Naruto không nói đổi trường."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1233,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto quyết định gì?",
-					"en": "What does Naruto decide?"
+					"vi": "Naruto hứa điều gì?",
+					"en": "What does Naruto promise?"
 				},
 				"options": [
 					{
-						"vi": "Không bỏ cuộc",
-						"en": "Not to give up"
+						"vi": "Bỏ cuộc",
+						"en": "To quit"
 					},
 					{
-						"vi": "Nghỉ làm ninja",
-						"en": "To stop being a ninja"
+						"vi": "Không bỏ cuộc và sẽ đậu lần sau",
+						"en": "Not to give up and to pass next time"
 					},
 					{
-						"vi": "Đổi thầy",
-						"en": "To change teachers"
+						"vi": "Về nhà",
+						"en": "To go home"
 					},
 					{
-						"vi": "Không thi nữa",
-						"en": "Never to test again"
+						"vi": "Đổi trường",
+						"en": "To change schools"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `I won't give up`.",
-						"en": "Correct. He keeps going."
+						"vi": "Naruto nói sẽ không bỏ cuộc.",
+						"en": "Naruto says he will not give up."
 					},
 					{
-						"vi": "Chưa đúng. `I won't give up`.",
-						"en": "Not quite. He keeps going."
+						"vi": "Đúng. Naruto nói `I won't give up, and I will pass next time`.",
+						"en": "Correct. Naruto says `I won't give up, and I will pass next time`."
 					},
 					{
-						"vi": "Chưa đúng. `I won't give up`.",
-						"en": "Not quite. He keeps going."
+						"vi": "Naruto không nói về nhà.",
+						"en": "Naruto does not talk about going home."
 					},
 					{
-						"vi": "Chưa đúng. `I won't give up`.",
-						"en": "Not quite. He keeps going."
+						"vi": "Naruto không nói đổi trường.",
+						"en": "Naruto does not talk about changing schools."
 					}
 				]
 			},
@@ -1188,7 +1279,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-ninja-test/audio/naruto-07.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

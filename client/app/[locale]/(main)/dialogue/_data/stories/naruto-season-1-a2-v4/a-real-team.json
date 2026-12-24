@@ -7,7 +7,7 @@
 		"situation": "Kakashi giải thích bài kiểm tra thật là tinh thần đồng đội, và Đội Bảy sẵn sàng cho nhiệm vụ đầu.",
 		"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/a-real-team.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -294,31 +294,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“helped” = đã giúp.",
-						"“when” = khi.",
+						"`helped a friend` = đã giúp một người bạn. Đó là lý do cả đội đậu.",
 						"“needed” = đã cần."
 					],
 					"en": [
-						"“helped” is the past of help.",
-						"“when” tells the time.",
+						"`helped a friend` means gave support to a friend. That is why they passed.",
 						"“needed” is the past of need."
 					]
 				}
 			},
 			"parts": [
 				"Yes. You ",
-				" a friend ",
-				" he ",
+				" when he ",
 				" you."
 			],
 			"answers": [
-				"helped",
-				"when",
+				"helped a friend",
 				"needed"
 			],
 			"blankFeedback": [
-				"“helped” = đã giúp.",
-				"“when” = khi.",
+				"`helped a friend` = đã giúp một người bạn. Đó là lý do cả đội đậu.",
 				"“needed” = đã cần."
 			],
 			"speaker": "Kakashi",
@@ -332,19 +327,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao cả đội đậu?",
-			"options": [
-				"Vì lấy được chuông",
-				"Vì đã giúp bạn",
-				"Vì chạy nhanh",
-				"Vì đến sớm"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Vì đã giúp bạn",
+			"question": "Vì sao đội của Naruto đậu bài kiểm tra?",
+			"options": [
+				"Họ lấy được cả hai cái chuông",
+				"Họ chạy rất nhanh",
+				"Họ đã giúp một người bạn",
+				"Họ đánh thắng Kakashi"
+			],
+			"answer": "Họ đã giúp một người bạn",
 			"optionFeedback": [
-				"Chưa đúng. `You helped a friend`.",
-				"Đúng. `You helped a friend`.",
-				"Chưa đúng. `You helped a friend`.",
-				"Chưa đúng. `You helped a friend`."
+				"Họ không lấy được chuông.",
+				"Kakashi không nói về tốc độ.",
+				"Đúng. Kakashi nói `You helped a friend when he needed you`.",
+				"Họ không đánh thắng Kakashi."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao cả đội đậu?",
-					"en": "Why did they pass?"
+					"vi": "Vì sao đội của Naruto đậu bài kiểm tra?",
+					"en": "Why did Naruto's team pass the test?"
 				},
 				"options": [
 					{
-						"vi": "Vì lấy được chuông",
-						"en": "They got the bells"
+						"vi": "Họ lấy được cả hai cái chuông",
+						"en": "They got both bells"
 					},
 					{
-						"vi": "Vì đã giúp bạn",
+						"vi": "Họ chạy rất nhanh",
+						"en": "They ran very fast"
+					},
+					{
+						"vi": "Họ đã giúp một người bạn",
 						"en": "They helped a friend"
 					},
 					{
-						"vi": "Vì chạy nhanh",
-						"en": "They ran fast"
-					},
-					{
-						"vi": "Vì đến sớm",
-						"en": "They came early"
+						"vi": "Họ đánh thắng Kakashi",
+						"en": "They beat Kakashi"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `You helped a friend`.",
-						"en": "Not quite. They helped."
+						"vi": "Họ không lấy được chuông.",
+						"en": "They did not get the bells."
 					},
 					{
-						"vi": "Đúng. `You helped a friend`.",
-						"en": "Correct. They helped."
+						"vi": "Kakashi không nói về tốc độ.",
+						"en": "Kakashi does not mention speed."
 					},
 					{
-						"vi": "Chưa đúng. `You helped a friend`.",
-						"en": "Not quite. They helped."
+						"vi": "Đúng. Kakashi nói `You helped a friend when he needed you`.",
+						"en": "Correct. Kakashi says `You helped a friend when he needed you`."
 					},
 					{
-						"vi": "Chưa đúng. `You helped a friend`.",
-						"en": "Not quite. They helped."
+						"vi": "Họ không đánh thắng Kakashi.",
+						"en": "They did not beat Kakashi."
 					}
 				]
 			},
@@ -403,6 +402,81 @@
 		},
 		{
 			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Sakura hỏi `So the bells were not the real test at all?` để làm gì?",
+			"options": [
+				"Để nói cô muốn có chuông",
+				"Để phàn nàn về đồ ăn",
+				"Để xin nghỉ",
+				"Để kiểm tra bài kiểm tra thật là gì"
+			],
+			"answer": "Để kiểm tra bài kiểm tra thật là gì",
+			"optionFeedback": [
+				"Sakura không nói muốn chuông.",
+				"Sakura không phàn nàn đồ ăn.",
+				"Sakura không xin nghỉ.",
+				"Đúng. Sakura muốn hiểu bài kiểm tra thật sự."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sakura hỏi `So the bells were not the real test at all?` để làm gì?",
+					"en": "Why does Sakura ask `So the bells were not the real test at all?`"
+				},
+				"options": [
+					{
+						"vi": "Để nói cô muốn có chuông",
+						"en": "To say she wants a bell"
+					},
+					{
+						"vi": "Để phàn nàn về đồ ăn",
+						"en": "To complain about food"
+					},
+					{
+						"vi": "Để xin nghỉ",
+						"en": "To ask for a rest"
+					},
+					{
+						"vi": "Để kiểm tra bài kiểm tra thật là gì",
+						"en": "To check what the real test was"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sakura không nói muốn chuông.",
+						"en": "Sakura does not say she wants a bell."
+					},
+					{
+						"vi": "Sakura không phàn nàn đồ ăn.",
+						"en": "Sakura does not complain about food."
+					},
+					{
+						"vi": "Sakura không xin nghỉ.",
+						"en": "Sakura does not ask for a rest."
+					},
+					{
+						"vi": "Đúng. Sakura muốn hiểu bài kiểm tra thật sự.",
+						"en": "Correct. Sakura wants to understand the real test."
+					}
+				]
+			},
+			"speaker": "Sakura",
+			"transcript": "So the bells were not the real test at all?",
+			"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sakura-01.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -417,30 +491,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“see” = xem.",
+						"`wanted to see` = muốn xem. Kakashi muốn xem cách cả đội làm việc.",
 						"“work” = làm việc.",
 						"“team” = đội."
 					],
 					"en": [
-						"“see” means use your eyes.",
+						"`wanted to see` means hoped to watch. Kakashi wanted to watch the team work.",
 						"“work” means do a job.",
 						"“team” is a group that works together."
 					]
 				}
 			},
 			"parts": [
-				"No. I wanted to ",
+				"No. I ",
 				" how you ",
 				" as a ",
 				"."
 			],
 			"answers": [
-				"see",
+				"wanted to see",
 				"work",
 				"team"
 			],
 			"blankFeedback": [
-				"“see” = xem.",
+				"`wanted to see` = muốn xem. Kakashi muốn xem cách cả đội làm việc.",
 				"“work” = làm việc.",
 				"“team” = đội."
 			],
@@ -450,24 +524,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/kakashi-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
-			"options": [
-				"Để cho thi lại",
-				"Để chê cả đội",
-				"Để giải thích mục đích thật",
-				"Để đòi chuông"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Để giải thích mục đích thật",
+			"question": "Kakashi muốn xem điều gì?",
+			"options": [
+				"Ai nhanh nhất",
+				"Cách các em làm việc nhóm",
+				"Ai nấu ăn giỏi",
+				"Ai mạnh nhất"
+			],
+			"answer": "Cách các em làm việc nhóm",
 			"optionFeedback": [
-				"Chưa đúng. Thầy muốn xem sự phối hợp.",
-				"Chưa đúng. Thầy muốn xem sự phối hợp.",
-				"Đúng. Thầy muốn xem sự phối hợp.",
-				"Chưa đúng. Thầy muốn xem sự phối hợp."
+				"Kakashi không nói về tốc độ.",
+				"Đúng. Kakashi nói `how you work as a team`.",
+				"Kakashi không nói về nấu ăn.",
+				"Kakashi không nói về sức mạnh."
 			],
 			"localized": {
 				"title": {
@@ -479,43 +557,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Kakashi say this?"
+					"vi": "Kakashi muốn xem điều gì?",
+					"en": "What did Kakashi want to see?"
 				},
 				"options": [
 					{
-						"vi": "Để cho thi lại",
-						"en": "To repeat the test"
+						"vi": "Ai nhanh nhất",
+						"en": "Who is the fastest"
 					},
 					{
-						"vi": "Để chê cả đội",
-						"en": "To criticise them"
+						"vi": "Cách các em làm việc nhóm",
+						"en": "How they work as a team"
 					},
 					{
-						"vi": "Để giải thích mục đích thật",
-						"en": "To explain the real aim"
+						"vi": "Ai nấu ăn giỏi",
+						"en": "Who can cook"
 					},
 					{
-						"vi": "Để đòi chuông",
-						"en": "To take back the bells"
+						"vi": "Ai mạnh nhất",
+						"en": "Who is the strongest"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Thầy muốn xem sự phối hợp.",
-						"en": "Not quite. He wanted to see teamwork."
+						"vi": "Kakashi không nói về tốc độ.",
+						"en": "Kakashi does not mention speed."
 					},
 					{
-						"vi": "Chưa đúng. Thầy muốn xem sự phối hợp.",
-						"en": "Not quite. He wanted to see teamwork."
+						"vi": "Đúng. Kakashi nói `how you work as a team`.",
+						"en": "Correct. Kakashi says `how you work as a team`."
 					},
 					{
-						"vi": "Đúng. Thầy muốn xem sự phối hợp.",
-						"en": "Correct. He wanted to see teamwork."
+						"vi": "Kakashi không nói về nấu ăn.",
+						"en": "Kakashi does not mention cooking."
 					},
 					{
-						"vi": "Chưa đúng. Thầy muốn xem sự phối hợp.",
-						"en": "Not quite. He wanted to see teamwork."
+						"vi": "Kakashi không nói về sức mạnh.",
+						"en": "Kakashi does not mention strength."
 					}
 				]
 			},
@@ -525,7 +603,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/kakashi-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +651,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sasuke-01.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ tell us that before the test.`",
-			"options": [
-				"`could`",
-				"`could to`",
-				"`coulds`",
-				"`are could`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`could`",
+			"question": "Chọn đáp án đúng: `If I had time, I ___ help you.`",
+			"options": [
+				"`would`",
+				"`will to`",
+				"`am`",
+				"`do`"
+			],
+			"answer": "`would`",
 			"optionFeedback": [
-				"Đúng. `could` + động từ gốc nói việc đã có thể làm.",
-				"Chưa đúng. `could` + động từ gốc nói việc đã có thể làm.",
-				"Chưa đúng. `could` + động từ gốc nói việc đã có thể làm.",
-				"Chưa đúng. `could` + động từ gốc nói việc đã có thể làm."
+				"Đúng. `If` + quá khứ, kết quả dùng `would`.",
+				"`will to` không đúng cấu trúc.",
+				"`am` không đi với `help`.",
+				"`do` không hợp trong câu điều kiện này."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +684,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ tell us that before the test.`",
-					"en": "Choose the correct word: `You ___ tell us that before the test.`"
+					"vi": "Chọn đáp án đúng: `If I had time, I ___ help you.`",
+					"en": "Choose the correct answer: `If I had time, I ___ help you.`"
 				},
 				"options": [
 					{
-						"vi": "`could`",
-						"en": "`could`"
+						"vi": "`would`",
+						"en": "`would`"
 					},
 					{
-						"vi": "`could to`",
-						"en": "`could to`"
+						"vi": "`will to`",
+						"en": "`will to`"
 					},
 					{
-						"vi": "`coulds`",
-						"en": "`coulds`"
+						"vi": "`am`",
+						"en": "`am`"
 					},
 					{
-						"vi": "`are could`",
-						"en": "`are could`"
+						"vi": "`do`",
+						"en": "`do`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `could` + động từ gốc nói việc đã có thể làm.",
-						"en": "Correct. `could` plus a base verb shows what was possible."
+						"vi": "Đúng. `If` + quá khứ, kết quả dùng `would`.",
+						"en": "Correct. `If` + past, the result uses `would`."
 					},
 					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói việc đã có thể làm.",
-						"en": "Not quite. `could` plus a base verb shows what was possible."
+						"vi": "`will to` không đúng cấu trúc.",
+						"en": "`will to` is not a correct structure."
 					},
 					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói việc đã có thể làm.",
-						"en": "Not quite. `could` plus a base verb shows what was possible."
+						"vi": "`am` không đi với `help`.",
+						"en": "`am` does not go with `help`."
 					},
 					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói việc đã có thể làm.",
-						"en": "Not quite. `could` plus a base verb shows what was possible."
+						"vi": "`do` không hợp trong câu điều kiện này.",
+						"en": "`do` does not fit this condition."
 					}
 				]
 			},
@@ -648,7 +730,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sasuke-01.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,24 +778,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/kakashi-03.mp3"
 		},
 		{
-			"id": 9,
-			"dialogueLineId": 7,
+			"id": 10,
+			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto cảm ơn vì điều gì?",
-			"options": [
-				"Cái chuông",
-				"Cuốn sách",
-				"Băng trán",
-				"Đồ ăn"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Đồ ăn",
+			"question": "Naruto nói `Thank you for the food.` Câu đáp nào hợp nhất?",
+			"options": [
+				"No problem. Friends help each other.",
+				"I do not like food.",
+				"The test is tomorrow.",
+				"Please give me a bell."
+			],
+			"answer": "No problem. Friends help each other.",
 			"optionFeedback": [
-				"Chưa đúng. `thank you for the food`.",
-				"Chưa đúng. `thank you for the food`.",
-				"Chưa đúng. `thank you for the food`.",
-				"Đúng. `thank you for the food`."
+				"Đúng. Sakura đáp lại lời cảm ơn một cách lịch sự.",
+				"Câu này không đáp lại lời cảm ơn.",
+				"Câu này không liên quan.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -725,53 +811,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto cảm ơn vì điều gì?",
-					"en": "What is Naruto thankful for?"
+					"vi": "Naruto nói `Thank you for the food.` Câu đáp nào hợp nhất?",
+					"en": "Naruto says `Thank you for the food.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Cái chuông",
-						"en": "A bell"
+						"vi": "No problem. Friends help each other.",
+						"en": "No problem. Friends help each other."
 					},
 					{
-						"vi": "Cuốn sách",
-						"en": "A book"
+						"vi": "I do not like food.",
+						"en": "I do not like food."
 					},
 					{
-						"vi": "Băng trán",
-						"en": "A headband"
+						"vi": "The test is tomorrow.",
+						"en": "The test is tomorrow."
 					},
 					{
-						"vi": "Đồ ăn",
-						"en": "The food"
+						"vi": "Please give me a bell.",
+						"en": "Please give me a bell."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `thank you for the food`.",
-						"en": "Not quite. The food."
+						"vi": "Đúng. Sakura đáp lại lời cảm ơn một cách lịch sự.",
+						"en": "Correct. Sakura answers the thanks politely."
 					},
 					{
-						"vi": "Chưa đúng. `thank you for the food`.",
-						"en": "Not quite. The food."
+						"vi": "Câu này không đáp lại lời cảm ơn.",
+						"en": "This does not answer the thanks."
 					},
 					{
-						"vi": "Chưa đúng. `thank you for the food`.",
-						"en": "Not quite. The food."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Đúng. `thank you for the food`.",
-						"en": "Correct. The food."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
-			"speaker": "Naruto",
-			"transcript": "I was really hungry, so thank you for the food.",
+			"speaker": "Sakura",
+			"transcript": "You are welcome. You would do the same for us.",
 			"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/naruto-02.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sakura-02.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -786,12 +872,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“Next” = tiếp theo.",
+						"`Next time` = lần sau. Sasuke khuyên cho lần tới.",
 						"“should” = nên.",
 						"“breakfast” = bữa sáng."
 					],
 					"en": [
-						"“Next” means the following one.",
+						"`Next time` means the following time. Sasuke gives advice for later.",
 						"“should” gives advice.",
 						"“breakfast” is the first meal."
 					]
@@ -799,17 +885,17 @@
 			},
 			"parts": [
 				"",
-				" time, you ",
+				", you ",
 				" eat a good ",
 				"."
 			],
 			"answers": [
-				"Next",
+				"Next time",
 				"should",
 				"breakfast"
 			],
 			"blankFeedback": [
-				"“Next” = tiếp theo.",
+				"`Next time` = lần sau. Sasuke khuyên cho lần tới.",
 				"“should” = nên.",
 				"“breakfast” = bữa sáng."
 			],
@@ -819,24 +905,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sasuke-02.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke nói câu này để làm gì?",
-			"options": [
-				"Để mời đi ăn",
-				"Để nhắc Naruto ăn sáng",
-				"Để chê đồ ăn",
-				"Để xin lại cơm"
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "Để nhắc Naruto ăn sáng",
+			"question": "Sasuke nói `you should eat a good breakfast` để làm gì?",
+			"options": [
+				"Để bảo Naruto nấu ăn",
+				"Để nói cậu đang đói",
+				"Để cho Naruto một lời khuyên",
+				"Để xin một cái chuông"
+			],
+			"answer": "Để cho Naruto một lời khuyên",
 			"optionFeedback": [
-				"Chưa đúng. `you should eat a good breakfast`.",
-				"Đúng. `you should eat a good breakfast`.",
-				"Chưa đúng. `you should eat a good breakfast`.",
-				"Chưa đúng. `you should eat a good breakfast`."
+				"Sasuke không bảo nấu ăn.",
+				"Sasuke không nói mình đói.",
+				"Đúng. Sasuke khuyên Naruto ăn sáng đầy đủ.",
+				"Sasuke không xin chuông."
 			],
 			"localized": {
 				"title": {
@@ -848,43 +938,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke nói câu này để làm gì?",
-					"en": "Why does Sasuke say this?"
+					"vi": "Sasuke nói `you should eat a good breakfast` để làm gì?",
+					"en": "Why does Sasuke say `you should eat a good breakfast`?"
 				},
 				"options": [
 					{
-						"vi": "Để mời đi ăn",
-						"en": "To invite him out"
+						"vi": "Để bảo Naruto nấu ăn",
+						"en": "To tell Naruto to cook"
 					},
 					{
-						"vi": "Để nhắc Naruto ăn sáng",
-						"en": "To remind him to eat"
+						"vi": "Để nói cậu đang đói",
+						"en": "To say he is hungry"
 					},
 					{
-						"vi": "Để chê đồ ăn",
-						"en": "To complain about food"
+						"vi": "Để cho Naruto một lời khuyên",
+						"en": "To give Naruto advice"
 					},
 					{
-						"vi": "Để xin lại cơm",
-						"en": "To get his lunch back"
+						"vi": "Để xin một cái chuông",
+						"en": "To ask for a bell"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `you should eat a good breakfast`.",
-						"en": "Not quite. Eat breakfast next time."
+						"vi": "Sasuke không bảo nấu ăn.",
+						"en": "Sasuke does not tell him to cook."
 					},
 					{
-						"vi": "Đúng. `you should eat a good breakfast`.",
-						"en": "Correct. Eat breakfast next time."
+						"vi": "Sasuke không nói mình đói.",
+						"en": "Sasuke does not say he is hungry."
 					},
 					{
-						"vi": "Chưa đúng. `you should eat a good breakfast`.",
-						"en": "Not quite. Eat breakfast next time."
+						"vi": "Đúng. Sasuke khuyên Naruto ăn sáng đầy đủ.",
+						"en": "Correct. Sasuke advises Naruto to eat well."
 					},
 					{
-						"vi": "Chưa đúng. `you should eat a good breakfast`.",
-						"en": "Not quite. Eat breakfast next time."
+						"vi": "Sasuke không xin chuông.",
+						"en": "Sasuke does not ask for a bell."
 					}
 				]
 			},
@@ -894,7 +984,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/sasuke-02.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -940,81 +1030,6 @@
 			"transcript": "Remember this. A team is stronger than one person.",
 			"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/kakashi-04.mp3"
-		},
-		{
-			"id": 13,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Kakashi nói `Remember this. A team is stronger than one person.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"So the bells were not the real test at all?",
-				"If I told you, it would be too easy.",
-				"Team Seven is the best! What do we do now?",
-				"You are welcome. You would do the same for us."
-			],
-			"answer": "Team Seven is the best! What do we do now?",
-			"optionFeedback": [
-				"Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-				"Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-				"Đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-				"Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Kakashi nói `Remember this. A team is stronger than one person.` Câu đáp nào tự nhiên nhất?",
-					"en": "Kakashi says `Remember this. A team is stronger than one person.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "So the bells were not the real test at all?",
-						"en": "So the bells were not the real test at all?"
-					},
-					{
-						"vi": "If I told you, it would be too easy.",
-						"en": "If I told you, it would be too easy."
-					},
-					{
-						"vi": "Team Seven is the best! What do we do now?",
-						"en": "Team Seven is the best! What do we do now?"
-					},
-					{
-						"vi": "You are welcome. You would do the same for us.",
-						"en": "You are welcome. You would do the same for us."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-						"en": "Not quite. He asks what is next."
-					},
-					{
-						"vi": "Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-						"en": "Not quite. He asks what is next."
-					},
-					{
-						"vi": "Đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-						"en": "Correct. He asks what is next."
-					},
-					{
-						"vi": "Chưa đúng. Naruto khoe đội rồi hỏi việc tiếp theo.",
-						"en": "Not quite. He asks what is next."
-					}
-				]
-			},
-			"speaker": "Naruto",
-			"transcript": "Team Seven is the best! What do we do now?",
-			"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/naruto-03.mp3"
 		},
 		{
 			"id": 14,
@@ -1070,19 +1085,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ngày mai có gì?",
-			"options": [
-				"Nhiệm vụ thật đầu tiên",
-				"Một bài thi nữa",
-				"Ngày nghỉ",
-				"Buổi đi ăn"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Nhiệm vụ thật đầu tiên",
+			"question": "Khi nào nhiệm vụ thật đầu tiên bắt đầu?",
+			"options": [
+				"Hôm nay",
+				"Tuần sau",
+				"Một tháng nữa",
+				"Ngày mai"
+			],
+			"answer": "Ngày mai",
 			"optionFeedback": [
-				"Đúng. `our first real mission`.",
-				"Chưa đúng. `our first real mission`.",
-				"Chưa đúng. `our first real mission`.",
-				"Chưa đúng. `our first real mission`."
+				"Kakashi nói ngày mai, không phải hôm nay.",
+				"Kakashi không nói tuần sau.",
+				"Kakashi không nói một tháng nữa.",
+				"Đúng. Kakashi nói `Tomorrow we will start`."
 			],
 			"localized": {
 				"title": {
@@ -1094,43 +1113,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ngày mai có gì?",
-					"en": "What happens tomorrow?"
+					"vi": "Khi nào nhiệm vụ thật đầu tiên bắt đầu?",
+					"en": "When will the first real mission start?"
 				},
 				"options": [
 					{
-						"vi": "Nhiệm vụ thật đầu tiên",
-						"en": "The first real mission"
+						"vi": "Hôm nay",
+						"en": "Today"
 					},
 					{
-						"vi": "Một bài thi nữa",
-						"en": "Another test"
+						"vi": "Tuần sau",
+						"en": "Next week"
 					},
 					{
-						"vi": "Ngày nghỉ",
-						"en": "A day off"
+						"vi": "Một tháng nữa",
+						"en": "In a month"
 					},
 					{
-						"vi": "Buổi đi ăn",
-						"en": "A meal out"
+						"vi": "Ngày mai",
+						"en": "Tomorrow"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `our first real mission`.",
-						"en": "Correct. Their first mission."
+						"vi": "Kakashi nói ngày mai, không phải hôm nay.",
+						"en": "Kakashi says tomorrow, not today."
 					},
 					{
-						"vi": "Chưa đúng. `our first real mission`.",
-						"en": "Not quite. Their first mission."
+						"vi": "Kakashi không nói tuần sau.",
+						"en": "Kakashi does not say next week."
 					},
 					{
-						"vi": "Chưa đúng. `our first real mission`.",
-						"en": "Not quite. Their first mission."
+						"vi": "Kakashi không nói một tháng nữa.",
+						"en": "Kakashi does not say in a month."
 					},
 					{
-						"vi": "Chưa đúng. `our first real mission`.",
-						"en": "Not quite. Their first mission."
+						"vi": "Đúng. Kakashi nói `Tomorrow we will start`.",
+						"en": "Correct. Kakashi says `Tomorrow we will start`."
 					}
 				]
 			},
@@ -1189,6 +1208,81 @@
 		},
 		{
 			"id": 17,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Naruto cảm thấy thế nào về nhiệm vụ?",
+			"options": [
+				"Sợ hãi",
+				"Háo hức",
+				"Chán",
+				"Buồn ngủ"
+			],
+			"answer": "Háo hức",
+			"optionFeedback": [
+				"Naruto không nói sợ.",
+				"Đúng. Naruto nói `I can't wait!`",
+				"Naruto không chán.",
+				"Naruto không buồn ngủ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto cảm thấy thế nào về nhiệm vụ?",
+					"en": "How does Naruto feel about the mission?"
+				},
+				"options": [
+					{
+						"vi": "Sợ hãi",
+						"en": "Scared"
+					},
+					{
+						"vi": "Háo hức",
+						"en": "Excited"
+					},
+					{
+						"vi": "Chán",
+						"en": "Bored"
+					},
+					{
+						"vi": "Buồn ngủ",
+						"en": "Sleepy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không nói sợ.",
+						"en": "Naruto does not say scared."
+					},
+					{
+						"vi": "Đúng. Naruto nói `I can't wait!`",
+						"en": "Correct. Naruto says `I can't wait!`"
+					},
+					{
+						"vi": "Naruto không chán.",
+						"en": "Naruto is not bored."
+					},
+					{
+						"vi": "Naruto không buồn ngủ.",
+						"en": "Naruto is not sleepy."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "I can't wait! Let's do our best.",
+			"scene": "/stories/naruto-season-1/a-real-team/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-real-team/audio/naruto-04.mp3"
+		},
+		{
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

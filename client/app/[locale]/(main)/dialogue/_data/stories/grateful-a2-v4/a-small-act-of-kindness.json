@@ -7,7 +7,7 @@
 		"situation": "Lily để quên bữa trưa. Sam chia sandwich cho chị, và Lily nhận ra mình chưa cảm ơn mẹ.",
 		"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
 		"thumbnail": "/stories/grateful/thumbnails/a-small-act-of-kindness.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Sam nhận thấy điều gì?",
-			"options": [
-				"Lily đang cười",
-				"Lily buồn và không ăn",
-				"Lily đến muộn",
-				"Lily đang học bài"
-			],
-			"answer": "Lily buồn và không ăn",
-			"optionFeedback": [
-				"Sam nói `sad`.",
-				"Đúng. `you look sad`.",
-				"Sam không nói về giờ.",
-				"Sam hỏi về bữa trưa."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Sam nhận thấy điều gì?",
-					"en": "What does Sam notice?"
-				},
-				"options": [
-					{
-						"vi": "Lily đang cười",
-						"en": "Lily is laughing"
-					},
-					{
-						"vi": "Lily buồn và không ăn",
-						"en": "Lily is sad and not eating"
-					},
-					{
-						"vi": "Lily đến muộn",
-						"en": "Lily is late"
-					},
-					{
-						"vi": "Lily đang học bài",
-						"en": "Lily is studying"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sam nói `sad`.",
-						"en": "He says `sad`."
-					},
-					{
-						"vi": "Đúng. `you look sad`.",
-						"en": "Correct. She looks sad."
-					},
-					{
-						"vi": "Sam không nói về giờ.",
-						"en": "He does not mention time."
-					},
-					{
-						"vi": "Sam hỏi về bữa trưa.",
-						"en": "He asks about lunch."
-					}
-				]
-			},
-			"speaker": "Sam",
-			"transcript": "Lily, you look sad. Why aren't you eating your lunch?",
-			"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -371,30 +296,30 @@
 					"vi": [
 						"“forgot” là quá khứ của forget.",
 						"“because” = vì.",
-						"`in a hurry` = vội vàng."
+						"`in a hurry` = vội vàng. Lily rời nhà quá nhanh."
 					],
 					"en": [
 						"“forgot” is the past of forget.",
 						"“because” gives a reason.",
-						"`in a hurry` means fast."
+						"`in a hurry` means moving quickly. Lily left home too fast."
 					]
 				}
 			},
 			"parts": [
 				"I ",
 				" it at home ",
-				" I left in a ",
+				" I left ",
 				"."
 			],
 			"answers": [
 				"forgot",
 				"because",
-				"hurry"
+				"in a hurry"
 			],
 			"blankFeedback": [
 				"“forgot” là quá khứ của forget.",
 				"“because” = vì.",
-				"`in a hurry` = vội vàng."
+				"`in a hurry` = vội vàng. Lily rời nhà quá nhanh."
 			],
 			"speaker": "Lily",
 			"transcript": "I forgot it at home because I left in a hurry.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói câu này để làm gì?",
-			"options": [
-				"Để trách mẹ",
-				"Để xin tiền",
-				"Để giải thích vì sao không có cơm",
-				"Để khoe đi nhanh"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giải thích vì sao không có cơm",
+			"question": "Vì sao Lily quên bữa trưa?",
+			"options": [
+				"Cô bị ốm",
+				"Cô không thích nó",
+				"Cô rời nhà vội vàng",
+				"Mẹ không có ở nhà"
+			],
+			"answer": "Cô rời nhà vội vàng",
 			"optionFeedback": [
-				"Lily không trách ai.",
-				"Lily không xin.",
-				"Đúng. Đi vội nên quên.",
-				"Lily đang buồn."
+				"Lily không nói mình bị ốm.",
+				"Lily không nói chuyện thích hay không.",
+				"Đúng. Lily nói `I left in a hurry`.",
+				"Mẹ vẫn ở nhà vào buổi sáng."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói câu này để làm gì?",
-					"en": "Why does Lily say this?"
+					"vi": "Vì sao Lily quên bữa trưa?",
+					"en": "Why did Lily forget her lunch?"
 				},
 				"options": [
 					{
-						"vi": "Để trách mẹ",
-						"en": "To blame Mom"
+						"vi": "Cô bị ốm",
+						"en": "She was sick"
 					},
 					{
-						"vi": "Để xin tiền",
-						"en": "To ask for money"
+						"vi": "Cô không thích nó",
+						"en": "She did not like it"
 					},
 					{
-						"vi": "Để giải thích vì sao không có cơm",
-						"en": "To explain why she has no lunch"
+						"vi": "Cô rời nhà vội vàng",
+						"en": "She left in a hurry"
 					},
 					{
-						"vi": "Để khoe đi nhanh",
-						"en": "To boast"
+						"vi": "Mẹ không có ở nhà",
+						"en": "Mom was away"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lily không trách ai.",
-						"en": "She blames nobody."
+						"vi": "Lily không nói mình bị ốm.",
+						"en": "Lily does not say she was sick."
 					},
 					{
-						"vi": "Lily không xin.",
-						"en": "She does not ask."
+						"vi": "Lily không nói chuyện thích hay không.",
+						"en": "Lily does not talk about liking it."
 					},
 					{
-						"vi": "Đúng. Đi vội nên quên.",
-						"en": "Correct. She left in a hurry."
+						"vi": "Đúng. Lily nói `I left in a hurry`.",
+						"en": "Correct. Lily says `I left in a hurry`."
 					},
 					{
-						"vi": "Lily đang buồn.",
-						"en": "She is sad."
+						"vi": "Mẹ vẫn ở nhà vào buổi sáng.",
+						"en": "Mom was at home in the morning."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,24 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-02.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 4,
+			"id": 6,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily đã ăn bánh ở đâu?",
+			"question": "Lily nói `I didn't bring any money` để làm gì?",
 			"options": [
-				"Trên xe buýt",
-				"Trong lớp",
-				"Ở nhà",
-				"Ở căng tin"
+				"Để giải thích vì sao không mua được đồ ăn",
+				"Để xin Sam một món đồ chơi",
+				"Để nói vé xe quá đắt",
+				"Để bảo Sam về nhà"
 			],
-			"answer": "Trên xe buýt",
+			"answer": "Để giải thích vì sao không mua được đồ ăn",
 			"optionFeedback": [
-				"Đúng. `on the bus`.",
-				"Lily nói `bus`.",
-				"Lily đi vội.",
-				"Lily nói `bus`."
+				"Đúng. Không có tiền nên Lily không mua được đồ ăn.",
+				"Lily không nhắc đến đồ chơi.",
+				"Lily không nói về vé xe.",
+				"Lily không bảo Sam về nhà."
 			],
 			"localized": {
 				"title": {
@@ -602,53 +531,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily đã ăn bánh ở đâu?",
-					"en": "Where did Lily eat the toast?"
+					"vi": "Lily nói `I didn't bring any money` để làm gì?",
+					"en": "Why does Lily say `I didn't bring any money`?"
 				},
 				"options": [
 					{
-						"vi": "Trên xe buýt",
-						"en": "On the bus"
+						"vi": "Để giải thích vì sao không mua được đồ ăn",
+						"en": "To explain why she can't buy food"
 					},
 					{
-						"vi": "Trong lớp",
-						"en": "In class"
+						"vi": "Để xin Sam một món đồ chơi",
+						"en": "To ask Sam for a toy"
 					},
 					{
-						"vi": "Ở nhà",
-						"en": "At home"
+						"vi": "Để nói vé xe quá đắt",
+						"en": "To say the bus ticket is too expensive"
 					},
 					{
-						"vi": "Ở căng tin",
-						"en": "In the canteen"
+						"vi": "Để bảo Sam về nhà",
+						"en": "To tell Sam to go home"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `on the bus`.",
-						"en": "Correct. On the bus."
+						"vi": "Đúng. Không có tiền nên Lily không mua được đồ ăn.",
+						"en": "Correct. With no money, Lily can't buy food."
 					},
 					{
-						"vi": "Lily nói `bus`.",
-						"en": "She says `bus`."
+						"vi": "Lily không nhắc đến đồ chơi.",
+						"en": "Lily does not mention a toy."
 					},
 					{
-						"vi": "Lily đi vội.",
-						"en": "She left quickly."
+						"vi": "Lily không nói về vé xe.",
+						"en": "Lily does not talk about a ticket."
 					},
 					{
-						"vi": "Lily nói `bus`.",
-						"en": "She says `bus`."
+						"vi": "Lily không bảo Sam về nhà.",
+						"en": "Lily does not tell Sam to go home."
 					}
 				]
 			},
 			"speaker": "Lily",
-			"transcript": "Yes, but I ate it on the bus, so I'm hungry again.",
+			"transcript": "I didn't bring any money, so I can't buy food.",
 			"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-02.mp3"
+			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,6 +625,85 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-03.mp3"
 		},
 		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Sam có gì cho bữa trưa?",
+			"options": [
+				"Một quả táo",
+				"Một ít súp",
+				"Cơm và cá",
+				"Hai cái bánh sandwich"
+			],
+			"answer": "Hai cái bánh sandwich",
+			"optionFeedback": [
+				"Sam không nhắc đến táo.",
+				"Sam không nhắc đến súp.",
+				"Sam không nhắc đến cơm và cá.",
+				"Đúng. Sam nói `I have two sandwiches`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sam có gì cho bữa trưa?",
+					"en": "What does Sam have for lunch?"
+				},
+				"options": [
+					{
+						"vi": "Một quả táo",
+						"en": "One apple"
+					},
+					{
+						"vi": "Một ít súp",
+						"en": "Some soup"
+					},
+					{
+						"vi": "Cơm và cá",
+						"en": "Rice and fish"
+					},
+					{
+						"vi": "Hai cái bánh sandwich",
+						"en": "Two sandwiches"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sam không nhắc đến táo.",
+						"en": "Sam does not mention an apple."
+					},
+					{
+						"vi": "Sam không nhắc đến súp.",
+						"en": "Sam does not mention soup."
+					},
+					{
+						"vi": "Sam không nhắc đến cơm và cá.",
+						"en": "Sam does not mention rice and fish."
+					},
+					{
+						"vi": "Đúng. Sam nói `I have two sandwiches`.",
+						"en": "Correct. Sam says `I have two sandwiches`."
+					}
+				]
+			},
+			"speaker": "Sam",
+			"transcript": "Don't worry. I have two sandwiches, and one is for you.",
+			"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-03.mp3"
+		},
+		{
 			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
@@ -712,30 +720,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“sure” = chắc chắn.",
-						"“than” = hơn (so với).",
+						"`hungrier than` = đói hơn. Dùng để so sánh hai người.",
 						"“after” = sau khi."
 					],
 					"en": [
 						"“sure” means certain.",
-						"“than” is used to compare.",
+						"`hungrier than` means more hungry. It compares two people.",
 						"“after” means later than."
 					]
 				}
 			},
 			"parts": [
 				"Are you ",
-				"? You will be hungrier ",
+				"? You will be ",
 				" me ",
 				" football."
 			],
 			"answers": [
 				"sure",
-				"than",
+				"hungrier than",
 				"after"
 			],
 			"blankFeedback": [
 				"“sure” = chắc chắn.",
-				"“than” = hơn (so với).",
+				"`hungrier than` = đói hơn. Dùng để so sánh hai người.",
 				"“after” = sau khi."
 			],
 			"speaker": "Lily",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You will be ___ than me.`",
-			"options": [
-				"`more hungry`",
-				"`hungryer`",
-				"`hungriest`",
-				"`hungrier`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`hungrier`",
+			"question": "Chọn từ đúng: `This soup is ___ than that soup.`",
+			"options": [
+				"`hot`",
+				"`hotter`",
+				"`more hot`",
+				"`hottest`"
+			],
+			"answer": "`hotter`",
 			"optionFeedback": [
-				"`hungry` thêm `-er` ở đây.",
-				"Phải đổi y thành i.",
-				"`hungriest` là “đói nhất”.",
-				"Đúng. `hungry` đổi y thành `i` rồi thêm `-er`."
+				"`hot` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn gấp đôi phụ âm cuối rồi thêm -er: `hotter than`.",
+				"Từ ngắn như hot không dùng `more`.",
+				"`hottest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You will be ___ than me.`",
-					"en": "Choose the correct word: `You will be ___ than me.`"
+					"vi": "Chọn từ đúng: `This soup is ___ than that soup.`",
+					"en": "Choose the correct word: `This soup is ___ than that soup.`"
 				},
 				"options": [
 					{
-						"vi": "`more hungry`",
-						"en": "`more hungry`"
+						"vi": "`hot`",
+						"en": "`hot`"
 					},
 					{
-						"vi": "`hungryer`",
-						"en": "`hungryer`"
+						"vi": "`hotter`",
+						"en": "`hotter`"
 					},
 					{
-						"vi": "`hungriest`",
-						"en": "`hungriest`"
+						"vi": "`more hot`",
+						"en": "`more hot`"
 					},
 					{
-						"vi": "`hungrier`",
-						"en": "`hungrier`"
+						"vi": "`hottest`",
+						"en": "`hottest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`hungry` thêm `-er` ở đây.",
-						"en": "`hungry` takes `-er` here."
+						"vi": "`hot` là dạng gốc, chưa so sánh.",
+						"en": "`hot` is the base form, not a comparison."
 					},
 					{
-						"vi": "Phải đổi y thành i.",
-						"en": "Change y to i."
+						"vi": "Đúng. Từ ngắn gấp đôi phụ âm cuối rồi thêm -er: `hotter than`.",
+						"en": "Correct. Short words double the last letter and add -er: `hotter than`."
 					},
 					{
-						"vi": "`hungriest` là “đói nhất”.",
-						"en": "`hungriest` is for more than two."
+						"vi": "Từ ngắn như hot không dùng `more`.",
+						"en": "Short words like hot do not use `more`."
 					},
 					{
-						"vi": "Đúng. `hungry` đổi y thành `i` rồi thêm `-er`.",
-						"en": "Correct. `hungry` changes y to `i` and adds `-er`."
+						"vi": "`hottest` là so sánh nhất, không đi với `than`.",
+						"en": "`hottest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -868,6 +880,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Lily hỏi `Are you sure?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Yes, I am sure. Please take one.",
+				"It is time for football.",
+				"No, I do not like sandwiches.",
+				"She is at home."
+			],
+			"answer": "Yes, I am sure. Please take one.",
+			"optionFeedback": [
+				"Đúng. Sam chắc chắn và mời Lily ăn.",
+				"Câu này nói về giờ bóng đá.",
+				"Sam vừa mời Lily ăn, nên câu này không hợp.",
+				"Câu này không trả lời câu hỏi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily hỏi `Are you sure?` Câu đáp nào hợp nhất?",
+					"en": "Lily asks `Are you sure?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Yes, I am sure. Please take one.",
+						"en": "Yes, I am sure. Please take one."
+					},
+					{
+						"vi": "It is time for football.",
+						"en": "It is time for football."
+					},
+					{
+						"vi": "No, I do not like sandwiches.",
+						"en": "No, I do not like sandwiches."
+					},
+					{
+						"vi": "She is at home.",
+						"en": "She is at home."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Sam chắc chắn và mời Lily ăn.",
+						"en": "Correct. Sam is sure and offers food."
+					},
+					{
+						"vi": "Câu này nói về giờ bóng đá.",
+						"en": "This is about football time."
+					},
+					{
+						"vi": "Sam vừa mời Lily ăn, nên câu này không hợp.",
+						"en": "Sam just offered food, so this does not fit."
+					},
+					{
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
+					}
+				]
+			},
+			"speaker": "Sam",
+			"transcript": "I'm sure. If you don't eat, you will feel tired in class.",
+			"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,7 +1006,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-05.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,30 +1021,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“thank” = cảm ơn.",
+						"`should thank` = nên cảm ơn. Sam khuyên Lily nên làm vậy.",
 						"“because” = vì.",
 						"“made” là quá khứ của make."
 					],
 					"en": [
-						"“thank” shows you are grateful.",
+						"`should thank` means ought to say thanks. Sam gives advice.",
 						"“because” gives a reason.",
 						"“made” is the past of make."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
+				"You ",
 				" Mom, ",
 				" she ",
 				" them for us."
 			],
 			"answers": [
-				"thank",
+				"should thank",
 				"because",
 				"made"
 			],
 			"blankFeedback": [
-				"“thank” = cảm ơn.",
+				"`should thank` = nên cảm ơn. Sam khuyên Lily nên làm vậy.",
 				"“because” = vì.",
 				"“made” là quá khứ của make."
 			],
@@ -963,24 +1054,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-05.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ thank Mom.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should thanking`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Sam nói `You should thank Mom` để làm gì?",
+			"options": [
+				"Để nói mẹ đang giận",
+				"Để nhờ Lily gọi mẹ",
+				"Để nhắc Lily ai đã làm bánh",
+				"Để đổi chủ đề"
+			],
+			"answer": "Để nhắc Lily ai đã làm bánh",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Mẹ không giận.",
+				"Sam không nhờ gọi điện.",
+				"Đúng. Mẹ là người làm bánh cho hai anh em.",
+				"Sam đang nói tiếp về bánh, không đổi chủ đề."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ thank Mom.`",
-					"en": "Choose the correct word: `You ___ thank Mom.`"
+					"vi": "Sam nói `You should thank Mom` để làm gì?",
+					"en": "Why does Sam say `You should thank Mom`?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "Để nói mẹ đang giận",
+						"en": "To say Mom is angry"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "Để nhờ Lily gọi mẹ",
+						"en": "To ask Lily to call Mom"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Để nhắc Lily ai đã làm bánh",
+						"en": "To remind Lily who made the sandwiches"
 					},
 					{
-						"vi": "`should thanking`",
-						"en": "`should thanking`"
+						"vi": "Để đổi chủ đề",
+						"en": "To change the subject"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Mẹ không giận.",
+						"en": "Mom is not angry."
 					},
 					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
+						"vi": "Sam không nhờ gọi điện.",
+						"en": "Sam does not ask for a call."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Đúng. Mẹ là người làm bánh cho hai anh em.",
+						"en": "Correct. Mom made the sandwiches for them."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Sam đang nói tiếp về bánh, không đổi chủ đề.",
+						"en": "Sam is still talking about the sandwiches."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/sam-05.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1181,24 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Sam nói `You should thank Mom, because she made them for us.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I forgot it at home.",
-				"I have two sandwiches.",
-				"You're right. She did a lot for me, but I didn't thank her.",
-				"Why aren't you eating?"
-			],
-			"answer": "You're right. She did a lot for me, but I didn't thank her.",
-			"optionFeedback": [
-				"Câu này nói về cơm trưa.",
-				"Đây là lời Sam.",
-				"Đúng. Lily đồng ý và nhận ra lỗi.",
-				"Đây là câu mở đầu."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Sam nói `You should thank Mom, because she made them for us.` Câu đáp nào tự nhiên nhất?",
-					"en": "Sam says `You should thank Mom, because she made them for us.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I forgot it at home.",
-						"en": "I forgot it at home."
-					},
-					{
-						"vi": "I have two sandwiches.",
-						"en": "I have two sandwiches."
-					},
-					{
-						"vi": "You're right. She did a lot for me, but I didn't thank her.",
-						"en": "You're right. She did a lot for me, but I didn't thank her."
-					},
-					{
-						"vi": "Why aren't you eating?",
-						"en": "Why aren't you eating?"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về cơm trưa.",
-						"en": "This is about lunch."
-					},
-					{
-						"vi": "Đây là lời Sam.",
-						"en": "That is Sam's line."
-					},
-					{
-						"vi": "Đúng. Lily đồng ý và nhận ra lỗi.",
-						"en": "Correct. She agrees."
-					},
-					{
-						"vi": "Đây là câu mở đầu.",
-						"en": "This is the opening line."
-					}
-				]
-			},
-			"speaker": "Lily",
-			"transcript": "You're right. She did a lot for me, but I didn't thank her.",
-			"scene": "/stories/grateful/a-small-act-of-kindness/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/a-small-act-of-kindness/audio/lily-06.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sam nói câu này để làm gì?",
+			"question": "Khi nào Lily có thể cảm ơn mẹ?",
 			"options": [
-				"Để giục đi học",
-				"Để hỏi giờ",
-				"Để rủ đá bóng",
-				"Để động viên Lily nói với mẹ"
+				"Sáng mai",
+				"Lúc đá bóng",
+				"Ngay tại trường",
+				"Khi hai anh em về nhà"
 			],
-			"answer": "Để động viên Lily nói với mẹ",
+			"answer": "Khi hai anh em về nhà",
 			"optionFeedback": [
-				"Sam nói chuyện về nhà.",
-				"Câu này không hỏi giờ.",
-				"Sam nói về mẹ.",
-				"Đúng. `There is still time`."
+				"Sam không nói sáng mai.",
+				"Sam không nói lúc đá bóng.",
+				"Mẹ không ở trường.",
+				"Đúng. Sam nói `when we get home`."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sam nói câu này để làm gì?",
-					"en": "Why does Sam say this?"
+					"vi": "Khi nào Lily có thể cảm ơn mẹ?",
+					"en": "When can Lily thank Mom?"
 				},
 				"options": [
 					{
-						"vi": "Để giục đi học",
-						"en": "To rush to class"
+						"vi": "Sáng mai",
+						"en": "Tomorrow morning"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Lúc đá bóng",
+						"en": "At football"
 					},
 					{
-						"vi": "Để rủ đá bóng",
-						"en": "To suggest football"
+						"vi": "Ngay tại trường",
+						"en": "Right now at school"
 					},
 					{
-						"vi": "Để động viên Lily nói với mẹ",
-						"en": "To encourage Lily to tell Mom"
+						"vi": "Khi hai anh em về nhà",
+						"en": "When they get home"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sam nói chuyện về nhà.",
-						"en": "He talks about home."
+						"vi": "Sam không nói sáng mai.",
+						"en": "Sam does not say tomorrow morning."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "He is not asking."
+						"vi": "Sam không nói lúc đá bóng.",
+						"en": "Sam does not say at football."
 					},
 					{
-						"vi": "Sam nói về mẹ.",
-						"en": "He talks about Mom."
+						"vi": "Mẹ không ở trường.",
+						"en": "Mom is not at school."
 					},
 					{
-						"vi": "Đúng. `There is still time`.",
-						"en": "Correct. There is still time."
+						"vi": "Đúng. Sam nói `when we get home`.",
+						"en": "Correct. Sam says `when we get home`."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói `I will. I want her to know that I'm really grateful.` Câu đáp nào tự nhiên nhất?",
+			"question": "Mẹ sẽ cảm thấy thế nào?",
 			"options": [
-				"She will be happy, so don't forget this time.",
-				"I ate it on the bus.",
-				"One is for you.",
-				"You look sad."
+				"Giận",
+				"Vui",
+				"Mệt",
+				"Buồn"
 			],
-			"answer": "She will be happy, so don't forget this time.",
+			"answer": "Vui",
 			"optionFeedback": [
-				"Đúng. Sam dặn chị đừng quên.",
-				"Câu này nói về bánh.",
-				"Bánh đã chia rồi.",
-				"Đây là câu đầu bài."
+				"Sam không nói mẹ sẽ giận.",
+				"Đúng. Sam nói `She will be happy`.",
+				"Sam không nói mẹ mệt.",
+				"Sam không nói mẹ buồn."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói `I will. I want her to know that I'm really grateful.` Câu đáp nào tự nhiên nhất?",
-					"en": "Lily says `I will. I want her to know that I'm really grateful.` Which reply sounds most natural?"
+					"vi": "Mẹ sẽ cảm thấy thế nào?",
+					"en": "How will Mom feel?"
 				},
 				"options": [
 					{
-						"vi": "She will be happy, so don't forget this time.",
-						"en": "She will be happy, so don't forget this time."
+						"vi": "Giận",
+						"en": "Angry"
 					},
 					{
-						"vi": "I ate it on the bus.",
-						"en": "I ate it on the bus."
+						"vi": "Vui",
+						"en": "Happy"
 					},
 					{
-						"vi": "One is for you.",
-						"en": "One is for you."
+						"vi": "Mệt",
+						"en": "Tired"
 					},
 					{
-						"vi": "You look sad.",
-						"en": "You look sad."
+						"vi": "Buồn",
+						"en": "Sad"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sam dặn chị đừng quên.",
-						"en": "Correct. He reminds her."
+						"vi": "Sam không nói mẹ sẽ giận.",
+						"en": "Sam does not say Mom will be angry."
 					},
 					{
-						"vi": "Câu này nói về bánh.",
-						"en": "This is about toast."
+						"vi": "Đúng. Sam nói `She will be happy`.",
+						"en": "Correct. Sam says `She will be happy`."
 					},
 					{
-						"vi": "Bánh đã chia rồi.",
-						"en": "The food is shared."
+						"vi": "Sam không nói mẹ mệt.",
+						"en": "Sam does not say Mom is tired."
 					},
 					{
-						"vi": "Đây là câu đầu bài.",
-						"en": "This is the first line."
+						"vi": "Sam không nói mẹ buồn.",
+						"en": "Sam does not say Mom is sad."
 					}
 				]
 			},

@@ -7,7 +7,7 @@
 		"situation": "Thầy Daniel giao cho Leo và Ryan một cuốn sách cũ. Ryan nghi ngờ, còn Leo muốn cùng thử.",
 		"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
 		"thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-old-book.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Thầy Daniel muốn làm gì?",
-			"options": [
-				"Cho hai em về sớm",
-				"Đưa hai em một cuốn sách cũ",
-				"Thu lại sách giáo khoa",
-				"Kể chuyện về nhà mình"
-			],
-			"answer": "Đưa hai em một cuốn sách cũ",
-			"optionFeedback": [
-				"Thầy giữ lại để đưa sách.",
-				"Đúng. `give you this old book`.",
-				"Thầy đang đưa sách.",
-				"Thầy không kể chuyện nhà."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Thầy Daniel muốn làm gì?",
-					"en": "What does Mr. Daniel want to do?"
-				},
-				"options": [
-					{
-						"vi": "Cho hai em về sớm",
-						"en": "Let them leave early"
-					},
-					{
-						"vi": "Đưa hai em một cuốn sách cũ",
-						"en": "Give them an old book"
-					},
-					{
-						"vi": "Thu lại sách giáo khoa",
-						"en": "Collect textbooks"
-					},
-					{
-						"vi": "Kể chuyện về nhà mình",
-						"en": "Talk about his home"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Thầy giữ lại để đưa sách.",
-						"en": "He stops them to give a book."
-					},
-					{
-						"vi": "Đúng. `give you this old book`.",
-						"en": "Correct. An old book."
-					},
-					{
-						"vi": "Thầy đang đưa sách.",
-						"en": "He is giving one."
-					},
-					{
-						"vi": "Thầy không kể chuyện nhà.",
-						"en": "He does not."
-					}
-				]
-			},
-			"speaker": "Mr. Daniel",
-			"transcript": "Before you go home, I want to give you this old book.",
-			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -370,31 +295,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“book” = sách.",
-						"“looks” = trông.",
-						"“than” = hơn (so với)."
+						"`looks older than` = trông cũ hơn. Ryan so sánh cuốn sách với ông của cậu."
 					],
 					"en": [
 						"“book” is for reading.",
-						"“looks” is how it seems.",
-						"“than” is used to compare."
+						"`looks older than` means seems more old. Ryan compares the book with his grandfather."
 					]
 				}
 			},
 			"parts": [
 				"Is it an English ",
 				"? It ",
-				" older ",
 				" my grandfather."
 			],
 			"answers": [
 				"book",
-				"looks",
-				"than"
+				"looks older than"
 			],
 			"blankFeedback": [
 				"“book” = sách.",
-				"“looks” = trông.",
-				"“than” = hơn (so với)."
+				"`looks older than` = trông cũ hơn. Ryan so sánh cuốn sách với ông của cậu."
 			],
 			"speaker": "Ryan",
 			"transcript": "Is it an English book? It looks older than my grandfather.",
@@ -402,24 +322,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói câu này để làm gì?",
-			"options": [
-				"Để hỏi thăm ông",
-				"Để xin sách mới",
-				"Để trêu rằng sách rất cũ",
-				"Để khen thầy trẻ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để trêu rằng sách rất cũ",
+			"question": "Ryan nói cuốn sách trông thế nào?",
+			"options": [
+				"Rất mới",
+				"Rất nhỏ",
+				"Rất cũ",
+				"Rất nhiều màu"
+			],
+			"answer": "Rất cũ",
 			"optionFeedback": [
-				"Ông chỉ để so sánh.",
-				"Ryan không xin.",
-				"Đúng. `older than my grandfather`.",
-				"Câu này nói về sách."
+				"Ryan nói sách cũ, không phải mới.",
+				"Ryan không nói sách nhỏ. Leo nói nó nặng.",
+				"Đúng. Ryan nói `It looks older than my grandfather`.",
+				"Ryan không nhắc đến màu sắc."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ryan nói câu này để làm gì?",
-					"en": "Why does Ryan say this?"
+					"vi": "Ryan nói cuốn sách trông thế nào?",
+					"en": "How does Ryan describe the book?"
 				},
 				"options": [
 					{
-						"vi": "Để hỏi thăm ông",
-						"en": "To ask about his grandfather"
+						"vi": "Rất mới",
+						"en": "Very new"
 					},
 					{
-						"vi": "Để xin sách mới",
-						"en": "To ask for a new book"
+						"vi": "Rất nhỏ",
+						"en": "Very small"
 					},
 					{
-						"vi": "Để trêu rằng sách rất cũ",
-						"en": "To joke that the book is old"
+						"vi": "Rất cũ",
+						"en": "Very old"
 					},
 					{
-						"vi": "Để khen thầy trẻ",
-						"en": "To praise the teacher"
+						"vi": "Rất nhiều màu",
+						"en": "Very colorful"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ông chỉ để so sánh.",
-						"en": "It is only a comparison."
+						"vi": "Ryan nói sách cũ, không phải mới.",
+						"en": "Ryan says old, not new."
 					},
 					{
-						"vi": "Ryan không xin.",
-						"en": "He does not ask."
+						"vi": "Ryan không nói sách nhỏ. Leo nói nó nặng.",
+						"en": "Ryan does not say small. Leo says it is heavy."
 					},
 					{
-						"vi": "Đúng. `older than my grandfather`.",
-						"en": "Correct. It is a joke."
+						"vi": "Đúng. Ryan nói `It looks older than my grandfather`.",
+						"en": "Correct. Ryan says `It looks older than my grandfather`."
 					},
 					{
-						"vi": "Câu này nói về sách.",
-						"en": "This is about the book."
+						"vi": "Ryan không nhắc đến màu sắc.",
+						"en": "Ryan does not mention colors."
 					}
 				]
 			},
@@ -477,7 +401,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +449,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-01.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +497,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ngoài việc đọc, hai em phải làm gì?",
-			"options": [
-				"Ghi lại từ mới",
-				"Dịch cả cuốn sách",
-				"Vẽ bìa sách",
-				"Học thuộc lòng"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Ghi lại từ mới",
+			"question": "Hai bạn nên đọc bao lâu mỗi ngày?",
+			"options": [
+				"Mười phút",
+				"Một giờ",
+				"Năm trang",
+				"Cả ngày"
+			],
+			"answer": "Mười phút",
 			"optionFeedback": [
-				"Đúng. `write down new words`.",
-				"Thầy không bảo dịch.",
-				"Không ai nhắc vẽ.",
-				"Thầy chỉ bảo ghi từ mới."
+				"Đúng. Thầy nói `Read it for ten minutes every day`.",
+				"Thầy nói mười phút, không phải một giờ.",
+				"Thầy nói thời gian, không phải số trang.",
+				"Thầy không nói đọc cả ngày."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +530,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ngoài việc đọc, hai em phải làm gì?",
-					"en": "What else should they do?"
+					"vi": "Hai bạn nên đọc bao lâu mỗi ngày?",
+					"en": "How long should they read every day?"
 				},
 				"options": [
 					{
-						"vi": "Ghi lại từ mới",
-						"en": "Write down new words"
+						"vi": "Mười phút",
+						"en": "Ten minutes"
 					},
 					{
-						"vi": "Dịch cả cuốn sách",
-						"en": "Translate the book"
+						"vi": "Một giờ",
+						"en": "One hour"
 					},
 					{
-						"vi": "Vẽ bìa sách",
-						"en": "Draw the cover"
+						"vi": "Năm trang",
+						"en": "Five pages"
 					},
 					{
-						"vi": "Học thuộc lòng",
-						"en": "Learn it by heart"
+						"vi": "Cả ngày",
+						"en": "All day"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `write down new words`.",
-						"en": "Correct. New words."
+						"vi": "Đúng. Thầy nói `Read it for ten minutes every day`.",
+						"en": "Correct. The teacher says `Read it for ten minutes every day`."
 					},
 					{
-						"vi": "Thầy không bảo dịch.",
-						"en": "He does not say that."
+						"vi": "Thầy nói mười phút, không phải một giờ.",
+						"en": "He says ten minutes, not an hour."
 					},
 					{
-						"vi": "Không ai nhắc vẽ.",
-						"en": "Nobody mentions drawing."
+						"vi": "Thầy nói thời gian, không phải số trang.",
+						"en": "He gives a time, not a page count."
 					},
 					{
-						"vi": "Thầy chỉ bảo ghi từ mới.",
-						"en": "He only asks for new words."
+						"vi": "Thầy không nói đọc cả ngày.",
+						"en": "He does not say all day."
 					}
 				]
 			},
@@ -646,6 +574,81 @@
 			"transcript": "Read it for ten minutes every day, and write down new words.",
 			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan nói `Only ten minutes?` để làm gì?",
+			"options": [
+				"Để xin cuốn sách mới",
+				"Để nói sách rất nặng",
+				"Để nói cậu rất vui",
+				"Để cho thấy cậu ngạc nhiên vì thời gian ngắn"
+			],
+			"answer": "Để cho thấy cậu ngạc nhiên vì thời gian ngắn",
+			"optionFeedback": [
+				"Ryan không xin sách mới.",
+				"Leo đã nói sách nặng ở câu trước.",
+				"Ryan đang ngạc nhiên, chưa nói vui.",
+				"Đúng. Ryan nghĩ phải đọc hàng giờ."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan nói `Only ten minutes?` để làm gì?",
+					"en": "Why does Ryan say `Only ten minutes?`"
+				},
+				"options": [
+					{
+						"vi": "Để xin cuốn sách mới",
+						"en": "To ask for a new book"
+					},
+					{
+						"vi": "Để nói sách rất nặng",
+						"en": "To say the book is heavy"
+					},
+					{
+						"vi": "Để nói cậu rất vui",
+						"en": "To say he is very happy"
+					},
+					{
+						"vi": "Để cho thấy cậu ngạc nhiên vì thời gian ngắn",
+						"en": "To show he is surprised the time is short"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan không xin sách mới.",
+						"en": "Ryan does not ask for a new book."
+					},
+					{
+						"vi": "Leo đã nói sách nặng ở câu trước.",
+						"en": "Leo said the book is heavy earlier."
+					},
+					{
+						"vi": "Ryan đang ngạc nhiên, chưa nói vui.",
+						"en": "Ryan is surprised, not saying he is happy."
+					},
+					{
+						"vi": "Đúng. Ryan nghĩ phải đọc hàng giờ.",
+						"en": "Correct. Ryan thought he had to read for hours."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "Only ten minutes? I thought you wanted us to read for hours.",
+			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-02.mp3"
 		},
 		{
 			"id": 8,
@@ -711,31 +714,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“habit” = thói quen.",
-						"“keep” = giữ.",
+						"`short habit` = thói quen ngắn. Thói quen nhỏ dễ giữ hơn.",
+						"`easier` = dễ hơn. Dùng để so sánh hai thói quen.",
 						"“than” = hơn (so với)."
 					],
 					"en": [
-						"“habit” is what you do often.",
-						"“keep” means continue.",
+						"`short habit` means a small daily routine. Small routines are easier to keep.",
+						"`easier` means less hard. It compares two habits.",
 						"“than” is used to compare."
 					]
 				}
 			},
 			"parts": [
-				"A short ",
-				" is easier to ",
-				" ",
+				"A ",
+				" is ",
+				" to keep ",
 				" a long one."
 			],
 			"answers": [
-				"habit",
-				"keep",
+				"short habit",
+				"easier",
 				"than"
 			],
 			"blankFeedback": [
-				"“habit” = thói quen.",
-				"“keep” = giữ.",
+				"`short habit` = thói quen ngắn. Thói quen nhỏ dễ giữ hơn.",
+				"`easier` = dễ hơn. Dùng để so sánh hai thói quen.",
 				"“than” = hơn (so với)."
 			],
 			"speaker": "Mr. Daniel",
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `A short habit is ___ to keep than a long one.`",
-			"options": [
-				"`more easy`",
-				"`easyer`",
-				"`easiest`",
-				"`easier`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`easier`",
+			"question": "Chọn từ đúng: `Running is ___ than walking.`",
+			"options": [
+				"`fast`",
+				"`faster`",
+				"`more fast`",
+				"`fastest`"
+			],
+			"answer": "`faster`",
 			"optionFeedback": [
-				"`easy` thêm `-er` ở đây.",
-				"Phải đổi y thành i.",
-				"`easiest` là “dễ nhất”.",
-				"Đúng. `easy` đổi y thành `i` rồi thêm `-er`."
+				"`fast` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `faster than`.",
+				"Từ ngắn như fast không dùng `more`.",
+				"`fastest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `A short habit is ___ to keep than a long one.`",
-					"en": "Choose the correct word: `A short habit is ___ to keep than a long one.`"
+					"vi": "Chọn từ đúng: `Running is ___ than walking.`",
+					"en": "Choose the correct word: `Running is ___ than walking.`"
 				},
 				"options": [
 					{
-						"vi": "`more easy`",
-						"en": "`more easy`"
+						"vi": "`fast`",
+						"en": "`fast`"
 					},
 					{
-						"vi": "`easyer`",
-						"en": "`easyer`"
+						"vi": "`faster`",
+						"en": "`faster`"
 					},
 					{
-						"vi": "`easiest`",
-						"en": "`easiest`"
+						"vi": "`more fast`",
+						"en": "`more fast`"
 					},
 					{
-						"vi": "`easier`",
-						"en": "`easier`"
+						"vi": "`fastest`",
+						"en": "`fastest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`easy` thêm `-er` ở đây.",
-						"en": "`easy` takes `-er` here."
+						"vi": "`fast` là dạng gốc, chưa so sánh.",
+						"en": "`fast` is the base form, not a comparison."
 					},
 					{
-						"vi": "Phải đổi y thành i.",
-						"en": "Change y to i."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `faster than`.",
+						"en": "Correct. Short words add -er to compare: `faster than`."
 					},
 					{
-						"vi": "`easiest` là “dễ nhất”.",
-						"en": "`easiest` is for more than two."
+						"vi": "Từ ngắn như fast không dùng `more`.",
+						"en": "Short words like fast do not use `more`."
 					},
 					{
-						"vi": "Đúng. `easy` đổi y thành `i` rồi thêm `-er`.",
-						"en": "Correct. `easy` changes y to `i` and adds `-er`."
+						"vi": "`fastest` là so sánh nhất, không đi với `than`.",
+						"en": "`fastest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -916,6 +923,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Vì sao Ryan chưa chắc chắn?",
+			"options": [
+				"Cậu không có thời gian",
+				"Cậu thường thấy chán khi đọc",
+				"Cậu làm mất cuốn sách",
+				"Cậu không thích Leo"
+			],
+			"answer": "Cậu thường thấy chán khi đọc",
+			"optionFeedback": [
+				"Ryan không nói mình bận.",
+				"Đúng. Ryan nói `I usually get bored when I read`.",
+				"Cuốn sách vẫn còn đó.",
+				"Ryan không nói về chuyện này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ryan chưa chắc chắn?",
+					"en": "Why isn't Ryan sure?"
+				},
+				"options": [
+					{
+						"vi": "Cậu không có thời gian",
+						"en": "He has no time"
+					},
+					{
+						"vi": "Cậu thường thấy chán khi đọc",
+						"en": "He often gets bored when he reads"
+					},
+					{
+						"vi": "Cậu làm mất cuốn sách",
+						"en": "He lost the book"
+					},
+					{
+						"vi": "Cậu không thích Leo",
+						"en": "He does not like Leo"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan không nói mình bận.",
+						"en": "Ryan does not say he is busy."
+					},
+					{
+						"vi": "Đúng. Ryan nói `I usually get bored when I read`.",
+						"en": "Correct. Ryan says `I usually get bored when I read`."
+					},
+					{
+						"vi": "Cuốn sách vẫn còn đó.",
+						"en": "The book is still there."
+					},
+					{
+						"vi": "Ryan không nói về chuyện này.",
+						"en": "Ryan does not say that."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "I usually get bored when I read, so I'm not sure.",
+			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-03.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,108 +1016,33 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“worry” = lo.",
+						"`should not worry` = không nên lo. Thầy khuyên Ryan đừng lo chuyện đọc nhanh.",
 						"“fast” = nhanh.",
 						"“quickly” = một cách nhanh."
 					],
 					"en": [
-						"“worry” means feel afraid.",
+						"`should not worry` means do not be anxious. The teacher tells Ryan not to stress about speed.",
 						"“fast” means at high speed.",
 						"“quickly” describes finishing."
 					]
 				}
 			},
 			"parts": [
-				"You should not ",
+				"You ",
 				" about reading ",
 				" or finishing ",
 				"."
 			],
 			"answers": [
-				"worry",
+				"should not worry",
 				"fast",
 				"quickly"
 			],
 			"blankFeedback": [
-				"“worry” = lo.",
+				"`should not worry` = không nên lo. Thầy khuyên Ryan đừng lo chuyện đọc nhanh.",
 				"“fast” = nhanh.",
 				"“quickly” = một cách nhanh."
 			],
-			"speaker": "Mr. Daniel",
-			"transcript": "You should not worry about reading fast or finishing quickly.",
-			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ not worry about reading fast.`",
-			"options": [
-				"`do should`",
-				"`should`",
-				"`shoulds`",
-				"`are`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"`should` không đi với `do`.",
-				"Đúng. `should not` = không nên.",
-				"`should` không thêm -s.",
-				"`are not worry` là sai."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ not worry about reading fast.`",
-					"en": "Choose the correct word: `You ___ not worry about reading fast.`"
-				},
-				"options": [
-					{
-						"vi": "`do should`",
-						"en": "`do should`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`are`",
-						"en": "`are`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`should` không đi với `do`.",
-						"en": "`should` does not take `do`."
-					},
-					{
-						"vi": "Đúng. `should not` = không nên.",
-						"en": "Correct. `should not` gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "`are not worry` là sai.",
-						"en": "`are not worry` is wrong."
-					}
-				]
-			},
 			"speaker": "Mr. Daniel",
 			"transcript": "You should not worry about reading fast or finishing quickly.",
 			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
@@ -1087,23 +1098,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
+			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói `You should not worry about reading fast or finishing quickly.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"It's heavy too.",
-				"Is it an English book?",
-				"What if I forget, or I'm too tired one night?",
-				"Before you go home."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "What if I forget, or I'm too tired one night?",
+			"question": "Ryan hỏi `What if I forget, or I'm too tired one night?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Don't worry. Just try again tomorrow.",
+				"I finished it in one day.",
+				"It is a very old book.",
+				"Yes, I read for hours."
+			],
+			"answer": "Don't worry. Just try again tomorrow.",
 			"optionFeedback": [
-				"Câu này nói lúc đầu.",
-				"Đã hỏi rồi.",
-				"Đúng. Ryan hỏi tiếp nỗi lo khác.",
-				"Đây là lời thầy."
+				"Đúng. Hãy bắt đầu lại vào hôm sau.",
+				"Câu này không trả lời câu hỏi `what if`.",
+				"Câu này nói về cuốn sách.",
+				"Câu này nói về việc đọc hàng giờ."
 			],
 			"localized": {
 				"title": {
@@ -1115,118 +1130,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói `You should not worry about reading fast or finishing quickly.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mr. Daniel says `You should not worry about reading fast or finishing quickly.` Which reply sounds most natural?"
+					"vi": "Ryan hỏi `What if I forget, or I'm too tired one night?` Câu đáp nào hợp nhất?",
+					"en": "Ryan asks `What if I forget, or I'm too tired one night?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "It's heavy too.",
-						"en": "It's heavy too."
+						"vi": "Don't worry. Just try again tomorrow.",
+						"en": "Don't worry. Just try again tomorrow."
 					},
 					{
-						"vi": "Is it an English book?",
-						"en": "Is it an English book?"
+						"vi": "I finished it in one day.",
+						"en": "I finished it in one day."
 					},
 					{
-						"vi": "What if I forget, or I'm too tired one night?",
-						"en": "What if I forget, or I'm too tired one night?"
+						"vi": "It is a very old book.",
+						"en": "It is a very old book."
 					},
 					{
-						"vi": "Before you go home.",
-						"en": "Before you go home."
+						"vi": "Yes, I read for hours.",
+						"en": "Yes, I read for hours."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói lúc đầu.",
-						"en": "This was said earlier."
+						"vi": "Đúng. Hãy bắt đầu lại vào hôm sau.",
+						"en": "Correct. Start again the next day."
 					},
 					{
-						"vi": "Đã hỏi rồi.",
-						"en": "Already asked."
+						"vi": "Câu này không trả lời câu hỏi `what if`.",
+						"en": "This does not answer the `what if` question."
 					},
 					{
-						"vi": "Đúng. Ryan hỏi tiếp nỗi lo khác.",
-						"en": "Correct. He asks about another worry."
+						"vi": "Câu này nói về cuốn sách.",
+						"en": "This is about the book."
 					},
 					{
-						"vi": "Đây là lời thầy.",
-						"en": "That is the teacher's phrase."
-					}
-				]
-			},
-			"speaker": "Ryan",
-			"transcript": "What if I forget, or I'm too tired one night?",
-			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/ryan-04.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
-			"options": [
-				"Để phạt Ryan",
-				"Để hủy bài tập",
-				"Để hỏi giờ ngủ",
-				"Để trấn an và khuyên đừng bỏ"
-			],
-			"answer": "Để trấn an và khuyên đừng bỏ",
-			"optionFeedback": [
-				"Thầy không phạt.",
-				"Thầy vẫn muốn đọc tiếp.",
-				"Câu này không hỏi giờ.",
-				"Đúng. `the important thing is to continue`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Mr. Daniel say this?"
-				},
-				"options": [
-					{
-						"vi": "Để phạt Ryan",
-						"en": "To punish Ryan"
-					},
-					{
-						"vi": "Để hủy bài tập",
-						"en": "To cancel the task"
-					},
-					{
-						"vi": "Để hỏi giờ ngủ",
-						"en": "To ask about bedtime"
-					},
-					{
-						"vi": "Để trấn an và khuyên đừng bỏ",
-						"en": "To reassure and encourage"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Thầy không phạt.",
-						"en": "He does not punish."
-					},
-					{
-						"vi": "Thầy vẫn muốn đọc tiếp.",
-						"en": "He still wants them to read."
-					},
-					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
-					},
-					{
-						"vi": "Đúng. `the important thing is to continue`.",
-						"en": "Correct. Keep going."
+						"vi": "Câu này nói về việc đọc hàng giờ.",
+						"en": "This is about reading for hours."
 					}
 				]
 			},
@@ -1236,7 +1176,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/mr-daniel-06.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1224,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-03.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói `Let's try it together, Ryan. We can talk about the story tomorrow.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Okay, but you have to remind me when it's time to read.",
-				"It looks very old.",
-				"Read it every day.",
-				"My house is quiet."
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Okay, but you have to remind me when it's time to read.",
+			"question": "Ngày mai hai bạn sẽ làm gì?",
+			"options": [
+				"Mua sách mới",
+				"Đến thư viện",
+				"Nói về câu chuyện",
+				"Đọc hàng giờ"
+			],
+			"answer": "Nói về câu chuyện",
 			"optionFeedback": [
-				"Đúng. Ryan đồng ý và nhờ nhắc.",
-				"Không đáp lời rủ.",
-				"Đây là lời thầy.",
-				"Đây là lời Leo."
+				"Không ai nhắc đến việc mua sách.",
+				"Không ai nhắc đến thư viện.",
+				"Đúng. Leo nói `We can talk about the story tomorrow`.",
+				"Thầy nói chỉ đọc mười phút."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1257,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Leo nói `Let's try it together, Ryan. We can talk about the story tomorrow.` Câu đáp nào tự nhiên nhất?",
-					"en": "Leo says `Let's try it together, Ryan. We can talk about the story tomorrow.` Which reply sounds most natural?"
+					"vi": "Ngày mai hai bạn sẽ làm gì?",
+					"en": "What will they do tomorrow?"
 				},
 				"options": [
 					{
-						"vi": "Okay, but you have to remind me when it's time to read.",
-						"en": "Okay, but you have to remind me when it's time to read."
+						"vi": "Mua sách mới",
+						"en": "Buy a new book"
 					},
 					{
-						"vi": "It looks very old.",
-						"en": "It looks very old."
+						"vi": "Đến thư viện",
+						"en": "Go to the library"
 					},
 					{
-						"vi": "Read it every day.",
-						"en": "Read it every day."
+						"vi": "Nói về câu chuyện",
+						"en": "Talk about the story"
 					},
 					{
-						"vi": "My house is quiet.",
-						"en": "My house is quiet."
+						"vi": "Đọc hàng giờ",
+						"en": "Read for hours"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ryan đồng ý và nhờ nhắc.",
-						"en": "Correct. He agrees."
+						"vi": "Không ai nhắc đến việc mua sách.",
+						"en": "Nobody mentions buying a book."
 					},
 					{
-						"vi": "Không đáp lời rủ.",
-						"en": "This does not answer."
+						"vi": "Không ai nhắc đến thư viện.",
+						"en": "Nobody mentions a library."
 					},
 					{
-						"vi": "Đây là lời thầy.",
-						"en": "That is the teacher's line."
+						"vi": "Đúng. Leo nói `We can talk about the story tomorrow`.",
+						"en": "Correct. Leo says `We can talk about the story tomorrow`."
 					},
 					{
-						"vi": "Đây là lời Leo.",
-						"en": "That is Leo's line."
+						"vi": "Thầy nói chỉ đọc mười phút.",
+						"en": "The teacher says only ten minutes."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "Let's try it together, Ryan. We can talk about the story tomorrow.",
+			"scene": "/stories/ten-minutes-a-day/only-ten-minutes/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-old-book/audio/leo-03.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan nói `you have to remind me` để làm gì?",
+			"options": [
+				"Để dừng việc đọc",
+				"Để xin bài tập",
+				"Để nói cậu đã biết rồi",
+				"Để nhờ Leo nhắc cậu giờ đọc"
+			],
+			"answer": "Để nhờ Leo nhắc cậu giờ đọc",
+			"optionFeedback": [
+				"Ryan đồng ý thử đọc.",
+				"Ryan không xin bài tập.",
+				"Ryan sợ quên, không phải đã biết.",
+				"Đúng. Ryan sợ quên nên nhờ Leo nhắc."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan nói `you have to remind me` để làm gì?",
+					"en": "Why does Ryan say `you have to remind me`?"
+				},
+				"options": [
+					{
+						"vi": "Để dừng việc đọc",
+						"en": "To stop reading"
+					},
+					{
+						"vi": "Để xin bài tập",
+						"en": "To ask for homework"
+					},
+					{
+						"vi": "Để nói cậu đã biết rồi",
+						"en": "To say he already knows"
+					},
+					{
+						"vi": "Để nhờ Leo nhắc cậu giờ đọc",
+						"en": "To ask Leo to remind him to read"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan đồng ý thử đọc.",
+						"en": "Ryan agrees to try reading."
+					},
+					{
+						"vi": "Ryan không xin bài tập.",
+						"en": "Ryan does not ask for homework."
+					},
+					{
+						"vi": "Ryan sợ quên, không phải đã biết.",
+						"en": "Ryan is afraid to forget, not sure he knows."
+					},
+					{
+						"vi": "Đúng. Ryan sợ quên nên nhờ Leo nhắc.",
+						"en": "Correct. Ryan fears forgetting, so he asks Leo."
 					}
 				]
 			},

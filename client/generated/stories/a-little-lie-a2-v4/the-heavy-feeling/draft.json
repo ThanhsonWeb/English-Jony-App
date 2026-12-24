@@ -6,8 +6,8 @@
 		"level": "a2",
 		"situation": "Cả bữa tối Noah không ăn nổi. Thấy mẹ lo tiền sửa cửa sổ, cậu dần muốn nói thật.",
 		"scene": "/stories/a-little-lie/the-heavy-feeling/bg.png",
-		"thumbnail": "/stories/a-little-lie/thumbnails/the-heavy-feeling.png",
-		"a2ContentRulesVersion": 4,
+		"thumbnail": "/stories/a-little-lie/thumbnails/the-heavy-feeling.webp",
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nhận thấy điều gì?",
-			"options": [
-				"Noah ăn rất nhanh",
-				"Noah hầu như không ăn",
-				"Noah ngủ gật",
-				"Noah đang xem ti vi"
-			],
-			"answer": "Noah hầu như không ăn",
-			"optionFeedback": [
-				"Mẹ nói gần như chưa ăn.",
-				"Đúng. `hardly touched your food`.",
-				"Mẹ không nói ngủ.",
-				"Không ai nhắc ti vi."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ nhận thấy điều gì?",
-					"en": "What does Mom notice?"
-				},
-				"options": [
-					{
-						"vi": "Noah ăn rất nhanh",
-						"en": "Noah eats fast"
-					},
-					{
-						"vi": "Noah hầu như không ăn",
-						"en": "Noah has hardly eaten"
-					},
-					{
-						"vi": "Noah ngủ gật",
-						"en": "Noah is dozing"
-					},
-					{
-						"vi": "Noah đang xem ti vi",
-						"en": "Noah is watching TV"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Mẹ nói gần như chưa ăn.",
-						"en": "She says he has not eaten."
-					},
-					{
-						"vi": "Đúng. `hardly touched your food`.",
-						"en": "Correct. He is not eating."
-					},
-					{
-						"vi": "Mẹ không nói ngủ.",
-						"en": "She does not say that."
-					},
-					{
-						"vi": "Không ai nhắc ti vi.",
-						"en": "Nobody mentions TV."
-					}
-				]
-			},
-			"speaker": "Mom",
-			"transcript": "You've hardly touched your food. Aren't you hungry tonight?",
-			"scene": "/stories/a-little-lie/the-heavy-feeling/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/mom-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,32 +294,27 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“stomach” = bụng.",
-						"“strange” = lạ, khó chịu.",
-						"“so” = nên."
+						"`feels strange` = cảm thấy lạ. Bụng Noah thấy khó chịu.",
+						"`eat` = ăn. Noah không ăn được nhiều."
 					],
 					"en": [
-						"“stomach” is where food goes.",
-						"“strange” means unusual.",
-						"“so” shows a result."
+						"`feels strange` means seems not normal. Noah's stomach feels odd.",
+						"`eat` means take food. Noah cannot eat much."
 					]
 				}
 			},
 			"parts": [
-				"Not really. My ",
-				" feels ",
-				", ",
-				" I can't eat much."
+				"Not really. My stomach ",
+				", so I can't ",
+				" much."
 			],
 			"answers": [
-				"stomach",
-				"strange",
-				"so"
+				"feels strange",
+				"eat"
 			],
 			"blankFeedback": [
-				"“stomach” = bụng.",
-				"“strange” = lạ, khó chịu.",
-				"“so” = nên."
+				"`feels strange` = cảm thấy lạ. Bụng Noah thấy khó chịu.",
+				"`eat` = ăn. Noah không ăn được nhiều."
 			],
 			"speaker": "Noah",
 			"transcript": "Not really. My stomach feels strange, so I can't eat much.",
@@ -402,24 +322,28 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/noah-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói câu này để làm gì?",
-			"options": [
-				"Để xin thêm cơm",
-				"Để chê món ăn",
-				"Để giải thích vì sao không ăn",
-				"Để xin đi bác sĩ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giải thích vì sao không ăn",
+			"question": "Vì sao Noah không ăn nhiều?",
+			"options": [
+				"Cậu ăn ở trường rồi",
+				"Bụng cậu thấy lạ",
+				"Món ăn quá nóng",
+				"Cậu không thích món này"
+			],
+			"answer": "Bụng cậu thấy lạ",
 			"optionFeedback": [
-				"Noah ăn không nổi.",
-				"Noah không chê.",
-				"Đúng. Bụng khó chịu.",
-				"Cậu không xin."
+				"Noah không nói ăn ở trường.",
+				"Đúng. Noah nói `My stomach feels strange`.",
+				"Noah không nói món quá nóng.",
+				"Noah không nói không thích món ăn."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói câu này để làm gì?",
-					"en": "Why does Noah say this?"
+					"vi": "Vì sao Noah không ăn nhiều?",
+					"en": "Why can't Noah eat much?"
 				},
 				"options": [
 					{
-						"vi": "Để xin thêm cơm",
-						"en": "To ask for more"
+						"vi": "Cậu ăn ở trường rồi",
+						"en": "He ate at school"
 					},
 					{
-						"vi": "Để chê món ăn",
-						"en": "To complain about food"
+						"vi": "Bụng cậu thấy lạ",
+						"en": "His stomach feels strange"
 					},
 					{
-						"vi": "Để giải thích vì sao không ăn",
-						"en": "To explain why he is not eating"
+						"vi": "Món ăn quá nóng",
+						"en": "The food is too hot"
 					},
 					{
-						"vi": "Để xin đi bác sĩ",
-						"en": "To ask for a doctor"
+						"vi": "Cậu không thích món này",
+						"en": "He does not like the food"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Noah ăn không nổi.",
-						"en": "He cannot eat much."
+						"vi": "Noah không nói ăn ở trường.",
+						"en": "Noah does not say he ate at school."
 					},
 					{
-						"vi": "Noah không chê.",
-						"en": "He does not complain."
+						"vi": "Đúng. Noah nói `My stomach feels strange`.",
+						"en": "Correct. Noah says `My stomach feels strange`."
 					},
 					{
-						"vi": "Đúng. Bụng khó chịu.",
-						"en": "Correct. His stomach feels odd."
+						"vi": "Noah không nói món quá nóng.",
+						"en": "Noah does not say it is too hot."
 					},
 					{
-						"vi": "Cậu không xin.",
-						"en": "He does not ask."
+						"vi": "Noah không nói không thích món ăn.",
+						"en": "Noah does not say he dislikes it."
 					}
 				]
 			},
@@ -477,7 +401,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/noah-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -519,6 +443,85 @@
 				"“but” = nhưng.",
 				"“cheap” = rẻ."
 			],
+			"speaker": "Mom",
+			"transcript": "I called a man to repair the window, but it isn't cheap.",
+			"scene": "/stories/a-little-lie/the-heavy-feeling/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/mom-02.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Mẹ đã gọi ai đến?",
+			"options": [
+				"Một người sửa cửa sổ",
+				"Một bác sĩ",
+				"Một giáo viên",
+				"Một người hàng xóm"
+			],
+			"answer": "Một người sửa cửa sổ",
+			"optionFeedback": [
+				"Đúng. Mẹ nói `I called a man to repair the window`.",
+				"Mẹ không gọi bác sĩ.",
+				"Mẹ không gọi giáo viên.",
+				"Mẹ không gọi hàng xóm."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ đã gọi ai đến?",
+					"en": "Who did Mom call?"
+				},
+				"options": [
+					{
+						"vi": "Một người sửa cửa sổ",
+						"en": "A man to repair the window"
+					},
+					{
+						"vi": "Một bác sĩ",
+						"en": "A doctor"
+					},
+					{
+						"vi": "Một giáo viên",
+						"en": "A teacher"
+					},
+					{
+						"vi": "Một người hàng xóm",
+						"en": "A neighbor"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Mẹ nói `I called a man to repair the window`.",
+						"en": "Correct. Mom says `I called a man to repair the window`."
+					},
+					{
+						"vi": "Mẹ không gọi bác sĩ.",
+						"en": "Mom did not call a doctor."
+					},
+					{
+						"vi": "Mẹ không gọi giáo viên.",
+						"en": "Mom did not call a teacher."
+					},
+					{
+						"vi": "Mẹ không gọi hàng xóm.",
+						"en": "Mom did not call a neighbor."
+					}
+				]
+			},
 			"speaker": "Mom",
 			"transcript": "I called a man to repair the window, but it isn't cheap.",
 			"scene": "/stories/a-little-lie/the-heavy-feeling/bg.png",
@@ -574,23 +577,27 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao cả nhà có thể không đi sở thú?",
-			"options": [
-				"Vì tốn tiền sửa cửa sổ",
-				"Vì trời mưa",
-				"Vì sở thú đóng cửa",
-				"Vì Noah bị ốm"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "Vì tốn tiền sửa cửa sổ",
+			"question": "Mẹ nói `we might not go to the zoo this weekend` để làm gì?",
+			"options": [
+				"Để rủ Noah đi sở thú",
+				"Để hỏi Noah thích con vật nào",
+				"Để phạt Noah",
+				"Để nói họ có thể phải tiết kiệm tiền"
+			],
+			"answer": "Để nói họ có thể phải tiết kiệm tiền",
 			"optionFeedback": [
-				"Đúng. Sửa không rẻ.",
-				"Không ai nhắc mưa.",
-				"Không ai nói vậy.",
-				"Mẹ nói chuyện tiền."
+				"Mẹ nói có thể không đi, không phải rủ đi.",
+				"Mẹ không hỏi về con vật.",
+				"Mẹ không phạt Noah, chỉ giải thích.",
+				"Đúng. Sửa cửa sổ tốn nhiều tiền."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +609,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao cả nhà có thể không đi sở thú?",
-					"en": "Why might they miss the zoo?"
+					"vi": "Mẹ nói `we might not go to the zoo this weekend` để làm gì?",
+					"en": "Why does Mom say `we might not go to the zoo this weekend`?"
 				},
 				"options": [
 					{
-						"vi": "Vì tốn tiền sửa cửa sổ",
-						"en": "The repair costs money"
+						"vi": "Để rủ Noah đi sở thú",
+						"en": "To invite Noah to the zoo"
 					},
 					{
-						"vi": "Vì trời mưa",
-						"en": "Because of rain"
+						"vi": "Để hỏi Noah thích con vật nào",
+						"en": "To ask which animal Noah likes"
 					},
 					{
-						"vi": "Vì sở thú đóng cửa",
-						"en": "The zoo is closed"
+						"vi": "Để phạt Noah",
+						"en": "To punish Noah"
 					},
 					{
-						"vi": "Vì Noah bị ốm",
-						"en": "Noah is ill"
+						"vi": "Để nói họ có thể phải tiết kiệm tiền",
+						"en": "To say they may need to save money"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sửa không rẻ.",
-						"en": "Correct. It costs money."
+						"vi": "Mẹ nói có thể không đi, không phải rủ đi.",
+						"en": "Mom says they might not go, not an invitation."
 					},
 					{
-						"vi": "Không ai nhắc mưa.",
-						"en": "Nobody mentions rain."
+						"vi": "Mẹ không hỏi về con vật.",
+						"en": "Mom does not ask about animals."
 					},
 					{
-						"vi": "Không ai nói vậy.",
-						"en": "Nobody says that."
+						"vi": "Mẹ không phạt Noah, chỉ giải thích.",
+						"en": "Mom is explaining, not punishing."
 					},
 					{
-						"vi": "Mẹ nói chuyện tiền.",
-						"en": "Mom talks about money."
+						"vi": "Đúng. Sửa cửa sổ tốn nhiều tiền.",
+						"en": "Correct. Fixing the window costs a lot."
 					}
 				]
 			},
-			"speaker": "Noah",
-			"transcript": "Will it cost a lot of money to fix it?",
+			"speaker": "Mom",
+			"transcript": "Yes, so we might not go to the zoo this weekend.",
 			"scene": "/stories/a-little-lie/the-heavy-feeling/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/noah-02.mp3"
+			"audioUrl": "/stories/a-little-lie-a2-v4/the-heavy-feeling/audio/mom-03.mp3"
 		},
 		{
 			"id": 8,
@@ -712,30 +719,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“safe” = an toàn.",
-						"“than” = hơn (so với).",
+						"`more important than` = quan trọng hơn. Ngôi nhà an toàn quan trọng hơn chuyến đi.",
 						"“trip” = chuyến đi."
 					],
 					"en": [
 						"“safe” means not dangerous.",
-						"“than” is used to compare.",
+						"`more important than` means of greater value. A safe house matters more than a trip.",
 						"“trip” is a short journey."
 					]
 				}
 			},
 			"parts": [
 				"It's all right. A ",
-				" house is more important ",
+				" house is ",
 				" a ",
 				"."
 			],
 			"answers": [
 				"safe",
-				"than",
+				"more important than",
 				"trip"
 			],
 			"blankFeedback": [
 				"“safe” = an toàn.",
-				"“than” = hơn (so với).",
+				"`more important than` = quan trọng hơn. Ngôi nhà an toàn quan trọng hơn chuyến đi.",
 				"“trip” = chuyến đi."
 			],
 			"speaker": "Mom",
@@ -749,19 +756,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn cụm đúng: `A safe house is ___ than a trip.`",
-			"options": [
-				"`importanter`",
-				"`most important`",
-				"`more importance`",
-				"`more important`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more important`",
+			"question": "Chọn đáp án đúng: `This book is ___ than that book.`",
+			"options": [
+				"`interesting`",
+				"`interestinger`",
+				"`more interesting`",
+				"`most interesting`"
+			],
+			"answer": "`more interesting`",
 			"optionFeedback": [
-				"Từ dài không thêm `-er`.",
-				"`most` là so sánh nhất.",
-				"Cần tính từ `important`.",
-				"Đúng. Từ dài dùng `more`."
+				"`interesting` là dạng gốc, chưa so sánh.",
+				"Từ dài như interesting không thêm -er.",
+				"Đúng. Từ dài dùng `more` để so sánh hơn.",
+				"`most interesting` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +784,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn cụm đúng: `A safe house is ___ than a trip.`",
-					"en": "Choose the correct words: `A safe house is ___ than a trip.`"
+					"vi": "Chọn đáp án đúng: `This book is ___ than that book.`",
+					"en": "Choose the correct answer: `This book is ___ than that book.`"
 				},
 				"options": [
 					{
-						"vi": "`importanter`",
-						"en": "`importanter`"
+						"vi": "`interesting`",
+						"en": "`interesting`"
 					},
 					{
-						"vi": "`most important`",
-						"en": "`most important`"
+						"vi": "`interestinger`",
+						"en": "`interestinger`"
 					},
 					{
-						"vi": "`more importance`",
-						"en": "`more importance`"
+						"vi": "`more interesting`",
+						"en": "`more interesting`"
 					},
 					{
-						"vi": "`more important`",
-						"en": "`more important`"
+						"vi": "`most interesting`",
+						"en": "`most interesting`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Từ dài không thêm `-er`.",
-						"en": "Long words do not add `-er`."
+						"vi": "`interesting` là dạng gốc, chưa so sánh.",
+						"en": "`interesting` is the base form, not a comparison."
 					},
 					{
-						"vi": "`most` là so sánh nhất.",
-						"en": "`most` is the superlative."
+						"vi": "Từ dài như interesting không thêm -er.",
+						"en": "Long words like interesting do not add -er."
 					},
 					{
-						"vi": "Cần tính từ `important`.",
-						"en": "Use the adjective."
+						"vi": "Đúng. Từ dài dùng `more` để so sánh hơn.",
+						"en": "Correct. Long words use `more` to compare."
 					},
 					{
-						"vi": "Đúng. Từ dài dùng `more`.",
-						"en": "Correct. A long word uses `more`."
+						"vi": "`most interesting` là so sánh nhất, không đi với `than`.",
+						"en": "`most interesting` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -882,30 +893,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“truth” = sự thật.",
+						"`should tell` = nên nói. Mẹ khuyên nên nói sự thật.",
 						"`even if` = dù.",
 						"“difficult” = khó."
 					],
 					"en": [
-						"“truth” is what is real.",
+						"`should tell` means ought to say. Mom advises telling the truth.",
 						"`even if` means although.",
 						"“difficult” means hard."
 					]
 				}
 			},
 			"parts": [
-				"They should tell the ",
-				", ",
+				"They ",
+				" the truth, ",
 				" if it is ",
 				"."
 			],
 			"answers": [
-				"truth",
+				"should tell",
 				"even",
 				"difficult"
 			],
 			"blankFeedback": [
-				"“truth” = sự thật.",
+				"`should tell` = nên nói. Mẹ khuyên nên nói sự thật.",
 				"`even if` = dù.",
 				"“difficult” = khó."
 			],
@@ -918,21 +929,25 @@
 			"id": 13,
 			"dialogueLineId": 9,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `They ___ tell the truth.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should telling`"
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "`should`",
+			"question": "Noah hỏi `What happens if someone tells a lie and feels bad?` Câu đáp nào hợp nhất?",
+			"options": [
+				"They should say it was true.",
+				"They can buy a new toy.",
+				"They should be honest, even when it is hard.",
+				"They should go to bed early."
+			],
+			"answer": "They should be honest, even when it is hard.",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Câu này khuyên nói dối thêm.",
+				"Câu này không giải quyết cảm giác tội lỗi.",
+				"Đúng. Mẹ khuyên nên nói thật dù khó.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -944,43 +959,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `They ___ tell the truth.`",
-					"en": "Choose the correct word: `They ___ tell the truth.`"
+					"vi": "Noah hỏi `What happens if someone tells a lie and feels bad?` Câu đáp nào hợp nhất?",
+					"en": "Noah asks `What happens if someone tells a lie and feels bad?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "They should say it was true.",
+						"en": "They should say it was true."
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "They can buy a new toy.",
+						"en": "They can buy a new toy."
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "They should be honest, even when it is hard.",
+						"en": "They should be honest, even when it is hard."
 					},
 					{
-						"vi": "`should telling`",
-						"en": "`should telling`"
+						"vi": "They should go to bed early.",
+						"en": "They should go to bed early."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Câu này khuyên nói dối thêm.",
+						"en": "This tells them to lie more."
 					},
 					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
+						"vi": "Câu này không giải quyết cảm giác tội lỗi.",
+						"en": "This does not fix the bad feeling."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Đúng. Mẹ khuyên nên nói thật dù khó.",
+						"en": "Correct. Mom advises honesty even if it is hard."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1089,21 +1104,25 @@
 			"id": 16,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah hỏi `What if the other person gets really angry?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"It isn't cheap.",
-				"My stomach feels strange.",
-				"Maybe they will, but the angry feeling won't last forever.",
-				"Aren't you hungry?"
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "Maybe they will, but the angry feeling won't last forever.",
+			"question": "Mẹ nói cảm giác giận sẽ thế nào?",
+			"options": [
+				"Nó sẽ kéo dài mãi",
+				"Nó sẽ tệ hơn",
+				"Nó chưa bao giờ xuất hiện",
+				"Nó sẽ không kéo dài mãi"
+			],
+			"answer": "Nó sẽ không kéo dài mãi",
 			"optionFeedback": [
-				"Câu này nói về tiền sửa.",
-				"Đây là lời Noah.",
-				"Đúng. Mẹ trấn an con.",
-				"Đây là câu mở đầu."
+				"Mẹ nói ngược lại.",
+				"Mẹ không nói nó sẽ tệ hơn.",
+				"Mẹ nói có thể người kia sẽ giận.",
+				"Đúng. Mẹ nói `the angry feeling won't last forever`."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1134,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah hỏi `What if the other person gets really angry?` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah asks `What if the other person gets really angry?` Which reply sounds most natural?"
+					"vi": "Mẹ nói cảm giác giận sẽ thế nào?",
+					"en": "What does Mom say about the angry feeling?"
 				},
 				"options": [
 					{
-						"vi": "It isn't cheap.",
-						"en": "It isn't cheap."
+						"vi": "Nó sẽ kéo dài mãi",
+						"en": "It will last forever"
 					},
 					{
-						"vi": "My stomach feels strange.",
-						"en": "My stomach feels strange."
+						"vi": "Nó sẽ tệ hơn",
+						"en": "It will get worse"
 					},
 					{
-						"vi": "Maybe they will, but the angry feeling won't last forever.",
-						"en": "Maybe they will, but the angry feeling won't last forever."
+						"vi": "Nó chưa bao giờ xuất hiện",
+						"en": "It never appears"
 					},
 					{
-						"vi": "Aren't you hungry?",
-						"en": "Aren't you hungry?"
+						"vi": "Nó sẽ không kéo dài mãi",
+						"en": "It will not last forever"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói về tiền sửa.",
-						"en": "This is about the price."
+						"vi": "Mẹ nói ngược lại.",
+						"en": "Mom says the opposite."
 					},
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Mẹ không nói nó sẽ tệ hơn.",
+						"en": "Mom does not say it gets worse."
 					},
 					{
-						"vi": "Đúng. Mẹ trấn an con.",
-						"en": "Correct. Mom reassures him."
+						"vi": "Mẹ nói có thể người kia sẽ giận.",
+						"en": "Mom says the person may get angry."
 					},
 					{
-						"vi": "Đây là câu mở đầu.",
-						"en": "This is the first line."
+						"vi": "Đúng. Mẹ nói `the angry feeling won't last forever`.",
+						"en": "Correct. Mom says `the angry feeling won't last forever`."
 					}
 				]
 			},
@@ -1166,19 +1185,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói câu này để làm gì?",
+			"question": "Noah nói `I've been carrying this heavy feeling` để làm gì?",
 			"options": [
-				"Để kể mình xách đồ nặng",
-				"Để xin đi ngủ",
-				"Để đổi chủ đề",
-				"Để bắt đầu thú nhận"
+				"Để nói cậu mang đồ nặng",
+				"Để cho mẹ biết cậu có điều lo lắng",
+				"Để hỏi giờ ăn",
+				"Để xin một cái ôm"
 			],
-			"answer": "Để bắt đầu thú nhận",
+			"answer": "Để cho mẹ biết cậu có điều lo lắng",
 			"optionFeedback": [
-				"`heavy` ở đây là nặng lòng.",
-				"Cậu muốn nói chuyện.",
-				"Cậu đang đi vào chuyện.",
-				"Đúng. Cậu nói về cảm giác nặng nề."
+				"`heavy feeling` là cảm giác nặng nề trong lòng.",
+				"Đúng. Noah đang chuẩn bị nói sự thật.",
+				"Noah không hỏi về bữa ăn.",
+				"Noah không xin ôm."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1209,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói câu này để làm gì?",
-					"en": "Why does Noah say this?"
+					"vi": "Noah nói `I've been carrying this heavy feeling` để làm gì?",
+					"en": "Why does Noah say `I've been carrying this heavy feeling`?"
 				},
 				"options": [
 					{
-						"vi": "Để kể mình xách đồ nặng",
-						"en": "To say he carried bags"
+						"vi": "Để nói cậu mang đồ nặng",
+						"en": "To say he carried something heavy"
 					},
 					{
-						"vi": "Để xin đi ngủ",
-						"en": "To go to bed"
+						"vi": "Để cho mẹ biết cậu có điều lo lắng",
+						"en": "To let Mom know something is worrying him"
 					},
 					{
-						"vi": "Để đổi chủ đề",
-						"en": "To change the subject"
+						"vi": "Để hỏi giờ ăn",
+						"en": "To ask about meal time"
 					},
 					{
-						"vi": "Để bắt đầu thú nhận",
-						"en": "To begin to confess"
+						"vi": "Để xin một cái ôm",
+						"en": "To ask for a hug"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`heavy` ở đây là nặng lòng.",
-						"en": "`heavy` means troubled here."
+						"vi": "`heavy feeling` là cảm giác nặng nề trong lòng.",
+						"en": "`heavy feeling` is a heavy emotion, not a heavy object."
 					},
 					{
-						"vi": "Cậu muốn nói chuyện.",
-						"en": "He wants to talk."
+						"vi": "Đúng. Noah đang chuẩn bị nói sự thật.",
+						"en": "Correct. Noah is getting ready to tell the truth."
 					},
 					{
-						"vi": "Cậu đang đi vào chuyện.",
-						"en": "He is getting to the point."
+						"vi": "Noah không hỏi về bữa ăn.",
+						"en": "Noah does not ask about meals."
 					},
 					{
-						"vi": "Đúng. Cậu nói về cảm giác nặng nề.",
-						"en": "Correct. He starts to open up."
+						"vi": "Noah không xin ôm.",
+						"en": "Noah does not ask for a hug."
 					}
 				]
 			},
@@ -1287,21 +1306,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `Then take a deep breath. I'm ready to listen.` Câu đáp nào tự nhiên nhất?",
+			"question": "Noah muốn kể điều gì với mẹ?",
 			"options": [
-				"Okay. I want to tell you what really happened.",
-				"Will it cost a lot?",
-				"Not really.",
-				"A safe house is important."
+				"Điều đã thật sự xảy ra",
+				"Chuyện ở sở thú",
+				"Chuyện bài tập",
+				"Món ăn tối nay"
 			],
-			"answer": "Okay. I want to tell you what really happened.",
+			"answer": "Điều đã thật sự xảy ra",
 			"optionFeedback": [
-				"Đúng. Noah sẵn sàng nói thật.",
-				"Câu này hỏi rồi.",
-				"Không đáp lời mời kể.",
-				"Đây là ý của mẹ."
+				"Đúng. Noah nói `I want to tell you what really happened`.",
+				"Noah không kể chuyện sở thú.",
+				"Noah không nói về bài tập.",
+				"Noah không nói về món ăn lúc này."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1332,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói `Then take a deep breath. I'm ready to listen.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `Then take a deep breath. I'm ready to listen.` Which reply sounds most natural?"
+					"vi": "Noah muốn kể điều gì với mẹ?",
+					"en": "What does Noah want to tell Mom?"
 				},
 				"options": [
 					{
-						"vi": "Okay. I want to tell you what really happened.",
-						"en": "Okay. I want to tell you what really happened."
+						"vi": "Điều đã thật sự xảy ra",
+						"en": "What really happened"
 					},
 					{
-						"vi": "Will it cost a lot?",
-						"en": "Will it cost a lot?"
+						"vi": "Chuyện ở sở thú",
+						"en": "The zoo story"
 					},
 					{
-						"vi": "Not really.",
-						"en": "Not really."
+						"vi": "Chuyện bài tập",
+						"en": "The homework"
 					},
 					{
-						"vi": "A safe house is important.",
-						"en": "A safe house is important."
+						"vi": "Món ăn tối nay",
+						"en": "Tonight's food"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Noah sẵn sàng nói thật.",
-						"en": "Correct. He is ready."
+						"vi": "Đúng. Noah nói `I want to tell you what really happened`.",
+						"en": "Correct. Noah says `I want to tell you what really happened`."
 					},
 					{
-						"vi": "Câu này hỏi rồi.",
-						"en": "Already asked."
+						"vi": "Noah không kể chuyện sở thú.",
+						"en": "Noah does not tell a zoo story."
 					},
 					{
-						"vi": "Không đáp lời mời kể.",
-						"en": "This does not answer."
+						"vi": "Noah không nói về bài tập.",
+						"en": "Noah does not mention homework."
 					},
 					{
-						"vi": "Đây là ý của mẹ.",
-						"en": "That is Mom's idea."
+						"vi": "Noah không nói về món ăn lúc này.",
+						"en": "Noah is not talking about food now."
 					}
 				]
 			},

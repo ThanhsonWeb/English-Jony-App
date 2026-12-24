@@ -6,8 +6,8 @@
 		"level": "a2",
 		"situation": "Shinichi và Ran vừa đi tàu lượn xong thì Shinichi để ý hai người đàn ông đáng ngờ.",
 		"scene": "/stories/conan-season-1/the-roller-coaster/bg.png",
-		"thumbnail": "/stories/conan-season-1/thumbnails/the-roller-coaster.png",
-		"a2ContentRulesVersion": 4,
+		"thumbnail": "/stories/conan-season-1/thumbnails/the-roller-coaster.webp",
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ran thấy trò tàu lượn thế nào?",
-			"options": [
-				"Rất chán",
-				"Rất vui",
-				"Quá chậm",
-				"Quá lạnh"
-			],
-			"answer": "Rất vui",
-			"optionFeedback": [
-				"Chưa đúng. Ran muốn đi lần nữa.",
-				"Đúng. Ran muốn đi lần nữa.",
-				"Chưa đúng. Ran muốn đi lần nữa.",
-				"Chưa đúng. Ran muốn đi lần nữa."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ran thấy trò tàu lượn thế nào?",
-					"en": "How did Ran feel about the ride?"
-				},
-				"options": [
-					{
-						"vi": "Rất chán",
-						"en": "It was boring"
-					},
-					{
-						"vi": "Rất vui",
-						"en": "It was fun"
-					},
-					{
-						"vi": "Quá chậm",
-						"en": "It was too slow"
-					},
-					{
-						"vi": "Quá lạnh",
-						"en": "It was too cold"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Ran muốn đi lần nữa.",
-						"en": "Not quite. She wants to ride again."
-					},
-					{
-						"vi": "Đúng. Ran muốn đi lần nữa.",
-						"en": "Correct. She wants to ride again."
-					},
-					{
-						"vi": "Chưa đúng. Ran muốn đi lần nữa.",
-						"en": "Not quite. She wants to ride again."
-					},
-					{
-						"vi": "Chưa đúng. Ran muốn đi lần nữa.",
-						"en": "Not quite. She wants to ride again."
-					}
-				]
-			},
-			"speaker": "Ran",
-			"transcript": "That was so much fun! I want to ride it again.",
-			"scene": "/stories/conan-season-1/the-roller-coaster/bg.png",
-			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/ran-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -370,32 +295,111 @@
 				"blankFeedback": {
 					"vi": [
 						"“Really” = thật sao.",
-						"“scared” = sợ.",
+						"`so scared` = rất sợ. Ran rất sợ lúc tàu bắt đầu chạy.",
 						"“started” = bắt đầu."
 					],
 					"en": [
 						"“Really” means in fact.",
-						"“scared” means afraid.",
+						"`so scared` means very afraid. Ran was very afraid when the ride began.",
 						"“started” is the past of start."
 					]
 				}
 			},
 			"parts": [
 				"",
-				"? You were so ",
+				"? You were ",
 				" when the ride ",
 				"."
 			],
 			"answers": [
 				"Really",
-				"scared",
+				"so scared",
 				"started"
 			],
 			"blankFeedback": [
 				"“Really” = thật sao.",
-				"“scared” = sợ.",
+				"`so scared` = rất sợ. Ran rất sợ lúc tàu bắt đầu chạy.",
 				"“started” = bắt đầu."
 			],
+			"speaker": "Shinichi",
+			"transcript": "Really? You were so scared when the ride started.",
+			"scene": "/stories/conan-season-1/the-roller-coaster/bg.png",
+			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/shinichi-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Ran cảm thấy thế nào khi tàu bắt đầu chạy?",
+			"options": [
+				"Buồn ngủ",
+				"Chán",
+				"Sợ",
+				"Giận"
+			],
+			"answer": "Sợ",
+			"optionFeedback": [
+				"Ran không nói buồn ngủ.",
+				"Ran không chán, cô rất thích.",
+				"Đúng. Shinichi nói `You were so scared`.",
+				"Ran không giận."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ran cảm thấy thế nào khi tàu bắt đầu chạy?",
+					"en": "How did Ran feel when the ride started?"
+				},
+				"options": [
+					{
+						"vi": "Buồn ngủ",
+						"en": "Sleepy"
+					},
+					{
+						"vi": "Chán",
+						"en": "Bored"
+					},
+					{
+						"vi": "Sợ",
+						"en": "Scared"
+					},
+					{
+						"vi": "Giận",
+						"en": "Angry"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ran không nói buồn ngủ.",
+						"en": "Ran does not say sleepy."
+					},
+					{
+						"vi": "Ran không chán, cô rất thích.",
+						"en": "Ran is not bored, she loved it."
+					},
+					{
+						"vi": "Đúng. Shinichi nói `You were so scared`.",
+						"en": "Correct. Shinichi says `You were so scared`."
+					},
+					{
+						"vi": "Ran không giận.",
+						"en": "Ran is not angry."
+					}
+				]
+			},
 			"speaker": "Shinichi",
 			"transcript": "Really? You were so scared when the ride started.",
 			"scene": "/stories/conan-season-1/the-roller-coaster/bg.png",
@@ -503,19 +507,23 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Shinichi nói câu này để làm gì?",
-			"options": [
-				"Để rủ Ran đi về",
-				"Để chê trò tàu lượn",
-				"Để cho Ran chọn trò tiếp theo",
-				"Để xin tiền Ran"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Để cho Ran chọn trò tiếp theo",
+			"question": "Shinichi nói `You can choose the next ride` để làm gì?",
+			"options": [
+				"Để tử tế với Ran",
+				"Để nói cậu mệt",
+				"Để xin tiền",
+				"Để rời công viên"
+			],
+			"answer": "Để tử tế với Ran",
 			"optionFeedback": [
-				"Chưa đúng. Cậu nói Ran được chọn.",
-				"Chưa đúng. Cậu nói Ran được chọn.",
-				"Đúng. Cậu nói Ran được chọn.",
-				"Chưa đúng. Cậu nói Ran được chọn."
+				"Đúng. Shinichi muốn Ran vui.",
+				"Shinichi không nói mình mệt.",
+				"Shinichi không xin tiền.",
+				"Họ vẫn ở lại chơi."
 			],
 			"localized": {
 				"title": {
@@ -527,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Shinichi nói câu này để làm gì?",
-					"en": "Why does Shinichi say this?"
+					"vi": "Shinichi nói `You can choose the next ride` để làm gì?",
+					"en": "Why does Shinichi say `You can choose the next ride`?"
 				},
 				"options": [
 					{
-						"vi": "Để rủ Ran đi về",
-						"en": "To suggest going home"
+						"vi": "Để tử tế với Ran",
+						"en": "To be kind to Ran"
 					},
 					{
-						"vi": "Để chê trò tàu lượn",
-						"en": "To complain about the ride"
+						"vi": "Để nói cậu mệt",
+						"en": "To say he is tired"
 					},
 					{
-						"vi": "Để cho Ran chọn trò tiếp theo",
-						"en": "To let Ran choose the next ride"
+						"vi": "Để xin tiền",
+						"en": "To ask for money"
 					},
 					{
-						"vi": "Để xin tiền Ran",
-						"en": "To ask Ran for money"
+						"vi": "Để rời công viên",
+						"en": "To leave the park"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu nói Ran được chọn.",
-						"en": "Not quite. He says she can choose."
+						"vi": "Đúng. Shinichi muốn Ran vui.",
+						"en": "Correct. Shinichi wants Ran to be happy."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói Ran được chọn.",
-						"en": "Not quite. He says she can choose."
+						"vi": "Shinichi không nói mình mệt.",
+						"en": "Shinichi does not say he is tired."
 					},
 					{
-						"vi": "Đúng. Cậu nói Ran được chọn.",
-						"en": "Correct. He says she can choose."
+						"vi": "Shinichi không xin tiền.",
+						"en": "Shinichi does not ask for money."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói Ran được chọn.",
-						"en": "Not quite. He says she can choose."
+						"vi": "Họ vẫn ở lại chơi.",
+						"en": "They are staying to play."
 					}
 				]
 			},
@@ -589,30 +597,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“get” = mua.",
-						"“first” = trước đã.",
+						"`ice cream` = kem. Ran thấy nóng nên muốn ăn kem.",
 						"“hot” = nóng."
 					],
 					"en": [
 						"“get” means buy or receive.",
-						"“first” means before the rest.",
+						"`ice cream` means a cold sweet treat. Ran is hot, so she wants some.",
 						"“hot” means very warm."
 					]
 				}
 			},
 			"parts": [
 				"Can we ",
-				" some ice cream ",
-				"? I'm really ",
+				" some ",
+				" first? I'm really ",
 				"."
 			],
 			"answers": [
 				"get",
-				"first",
+				"ice cream",
 				"hot"
 			],
 			"blankFeedback": [
 				"“get” = mua.",
-				"“first” = trước đã.",
+				"`ice cream` = kem. Ran thấy nóng nên muốn ăn kem.",
 				"“hot” = nóng."
 			],
 			"speaker": "Ran",
@@ -674,19 +682,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Of course. You ___ have chocolate, because it's your favorite.`",
-			"options": [
-				"`should`",
-				"`shoulds`",
-				"`should to`",
-				"`should having`"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "`should`",
+			"question": "Chọn đáp án đúng: `You ___ run in the hallway.`",
+			"options": [
+				"`should to`",
+				"`not should`",
+				"`don't should`",
+				"`shouldn't`"
+			],
+			"answer": "`shouldn't`",
 			"optionFeedback": [
-				"Đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-				"Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-				"Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-				"Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì."
+				"Sau `should` không dùng `to`.",
+				"Thứ tự sai: phải là `should not`.",
+				"Không nói `don't should`.",
+				"Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm."
 			],
 			"localized": {
 				"title": {
@@ -698,43 +710,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Of course. You ___ have chocolate, because it's your favorite.`",
-					"en": "Choose the correct word: `Of course. You ___ have chocolate, because it's your favorite.`"
+					"vi": "Chọn đáp án đúng: `You ___ run in the hallway.`",
+					"en": "Choose the correct answer: `You ___ run in the hallway.`"
 				},
 				"options": [
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
 					{
 						"vi": "`should to`",
 						"en": "`should to`"
 					},
 					{
-						"vi": "`should having`",
-						"en": "`should having`"
+						"vi": "`not should`",
+						"en": "`not should`"
+					},
+					{
+						"vi": "`don't should`",
+						"en": "`don't should`"
+					},
+					{
+						"vi": "`shouldn't`",
+						"en": "`shouldn't`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-						"en": "Correct. Use the base verb after `should`."
+						"vi": "Sau `should` không dùng `to`.",
+						"en": "Do not use `to` after `should`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Thứ tự sai: phải là `should not`.",
+						"en": "Wrong order: it must be `should not`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Không nói `don't should`.",
+						"en": "We do not say `don't should`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc, không thêm gì.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm.",
+						"en": "Correct. `shouldn't` + base verb advises against something."
 					}
 				]
 			},
@@ -749,19 +761,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Shinichi bảo Ran đợi?",
+			"question": "Shinichi nói `Wait a minute, Ran` để làm gì?",
 			"options": [
-				"Vì cậu muốn ăn thêm",
-				"Vì cậu quên túi",
-				"Vì cậu bị mệt",
-				"Vì cậu thấy hai người lạ"
+				"Để gọi món",
+				"Để gọi Ran chú ý vì cậu thấy điều gì đó",
+				"Để nói tạm biệt",
+				"Để xin kem"
 			],
-			"answer": "Vì cậu thấy hai người lạ",
+			"answer": "Để gọi Ran chú ý vì cậu thấy điều gì đó",
 			"optionFeedback": [
-				"Chưa đúng. Cậu chỉ hai người đàn ông.",
-				"Chưa đúng. Cậu chỉ hai người đàn ông.",
-				"Chưa đúng. Cậu chỉ hai người đàn ông.",
-				"Đúng. Cậu chỉ hai người đàn ông."
+				"Shinichi không gọi món.",
+				"Đúng. Cậu thấy hai người đàn ông đáng nghi.",
+				"Cậu chưa chào tạm biệt.",
+				"Kem là ở câu trước."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Shinichi bảo Ran đợi?",
-					"en": "Why does Shinichi say wait?"
+					"vi": "Shinichi nói `Wait a minute, Ran` để làm gì?",
+					"en": "Why does Shinichi say `Wait a minute, Ran`?"
 				},
 				"options": [
 					{
-						"vi": "Vì cậu muốn ăn thêm",
-						"en": "He wants more food"
+						"vi": "Để gọi món",
+						"en": "To order food"
 					},
 					{
-						"vi": "Vì cậu quên túi",
-						"en": "He forgot his bag"
+						"vi": "Để gọi Ran chú ý vì cậu thấy điều gì đó",
+						"en": "To get Ran's attention because he notices something"
 					},
 					{
-						"vi": "Vì cậu bị mệt",
-						"en": "He is tired"
+						"vi": "Để nói tạm biệt",
+						"en": "To say goodbye"
 					},
 					{
-						"vi": "Vì cậu thấy hai người lạ",
-						"en": "He has noticed two men"
+						"vi": "Để xin kem",
+						"en": "To ask for ice cream"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu chỉ hai người đàn ông.",
-						"en": "Not quite. He points at two men."
+						"vi": "Shinichi không gọi món.",
+						"en": "Shinichi is not ordering food."
 					},
 					{
-						"vi": "Chưa đúng. Cậu chỉ hai người đàn ông.",
-						"en": "Not quite. He points at two men."
+						"vi": "Đúng. Cậu thấy hai người đàn ông đáng nghi.",
+						"en": "Correct. He sees two suspicious men."
 					},
 					{
-						"vi": "Chưa đúng. Cậu chỉ hai người đàn ông.",
-						"en": "Not quite. He points at two men."
+						"vi": "Cậu chưa chào tạm biệt.",
+						"en": "He is not saying goodbye yet."
 					},
 					{
-						"vi": "Đúng. Cậu chỉ hai người đàn ông.",
-						"en": "Correct. He points at two men."
+						"vi": "Kem là ở câu trước.",
+						"en": "Ice cream was earlier."
 					}
 				]
 			},
@@ -872,19 +884,19 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Một người đàn ông mang theo gì?",
+			"question": "Một trong hai người đàn ông có gì?",
 			"options": [
-				"Một cái ô",
-				"Một cái túi to",
-				"Một cây kem",
-				"Một cái máy ảnh"
+				"Một chiếc xe đỏ",
+				"Một chiếc túi lớn",
+				"Một cái mũ đen",
+				"Một chiếc máy ảnh"
 			],
-			"answer": "Một cái túi to",
+			"answer": "Một chiếc túi lớn",
 			"optionFeedback": [
-				"Chưa đúng. Shinichi thấy cái túi to.",
-				"Đúng. Shinichi thấy cái túi to.",
-				"Chưa đúng. Shinichi thấy cái túi to.",
-				"Chưa đúng. Shinichi thấy cái túi to."
+				"Shinichi không nhắc đến xe.",
+				"Đúng. Shinichi nói `One man has a big bag`.",
+				"Shinichi không nhắc đến mũ.",
+				"Shinichi không nhắc đến máy ảnh."
 			],
 			"localized": {
 				"title": {
@@ -896,43 +908,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Một người đàn ông mang theo gì?",
-					"en": "What does one man have?"
+					"vi": "Một trong hai người đàn ông có gì?",
+					"en": "What does one of the men have?"
 				},
 				"options": [
 					{
-						"vi": "Một cái ô",
-						"en": "An umbrella"
+						"vi": "Một chiếc xe đỏ",
+						"en": "A red car"
 					},
 					{
-						"vi": "Một cái túi to",
+						"vi": "Một chiếc túi lớn",
 						"en": "A big bag"
 					},
 					{
-						"vi": "Một cây kem",
-						"en": "An ice cream"
+						"vi": "Một cái mũ đen",
+						"en": "A black hat"
 					},
 					{
-						"vi": "Một cái máy ảnh",
+						"vi": "Một chiếc máy ảnh",
 						"en": "A camera"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Shinichi thấy cái túi to.",
-						"en": "Not quite. Shinichi sees a big bag."
+						"vi": "Shinichi không nhắc đến xe.",
+						"en": "Shinichi does not mention a car."
 					},
 					{
-						"vi": "Đúng. Shinichi thấy cái túi to.",
-						"en": "Correct. Shinichi sees a big bag."
+						"vi": "Đúng. Shinichi nói `One man has a big bag`.",
+						"en": "Correct. Shinichi says `One man has a big bag`."
 					},
 					{
-						"vi": "Chưa đúng. Shinichi thấy cái túi to.",
-						"en": "Not quite. Shinichi sees a big bag."
+						"vi": "Shinichi không nhắc đến mũ.",
+						"en": "Shinichi does not mention a hat."
 					},
 					{
-						"vi": "Chưa đúng. Shinichi thấy cái túi to.",
-						"en": "Not quite. Shinichi sees a big bag."
+						"vi": "Shinichi không nhắc đến máy ảnh.",
+						"en": "Shinichi does not mention a camera."
 					}
 				]
 			},
@@ -991,23 +1003,27 @@
 		},
 		{
 			"id": 14,
-			"dialogueLineId": 13,
+			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Shinichi nói `Maybe, but I have to find out what they're doing.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Please don't go far. I'll wait for you here.",
-				"I know, but it was great in the end.",
-				"You remembered! What would you like to eat?",
-				"The men in black? They were on the ride with us."
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "Please don't go far. I'll wait for you here.",
+			"question": "Ran nghĩ người đàn ông đã làm gì?",
+			"options": [
+				"Ăn cắp thứ gì đó",
+				"Quên mũ",
+				"Làm mất điện thoại",
+				"Làm rơi thứ gì đó trên tàu"
+			],
+			"answer": "Làm rơi thứ gì đó trên tàu",
 			"optionFeedback": [
-				"Đúng. Ran dặn đừng đi xa và sẽ đợi.",
-				"Chưa đúng. Ran dặn đừng đi xa và sẽ đợi.",
-				"Chưa đúng. Ran dặn đừng đi xa và sẽ đợi.",
-				"Chưa đúng. Ran dặn đừng đi xa và sẽ đợi."
+				"Ran không nghĩ ông ta ăn cắp.",
+				"Ran không nhắc đến mũ.",
+				"Ran không nói điện thoại.",
+				"Đúng. Ran nói `he lost something when he was on the ride`."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1035,122 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Shinichi nói `Maybe, but I have to find out what they're doing.` Câu đáp nào tự nhiên nhất?",
-					"en": "Shinichi says `Maybe, but I have to find out what they're doing.` Which reply sounds most natural?"
+					"vi": "Ran nghĩ người đàn ông đã làm gì?",
+					"en": "What does Ran think the man did?"
 				},
 				"options": [
 					{
-						"vi": "Please don't go far. I'll wait for you here.",
-						"en": "Please don't go far. I'll wait for you here."
+						"vi": "Ăn cắp thứ gì đó",
+						"en": "Stole something"
 					},
 					{
-						"vi": "I know, but it was great in the end.",
-						"en": "I know, but it was great in the end."
+						"vi": "Quên mũ",
+						"en": "Forgot his hat"
 					},
 					{
-						"vi": "You remembered! What would you like to eat?",
-						"en": "You remembered! What would you like to eat?"
+						"vi": "Làm mất điện thoại",
+						"en": "Lost his phone"
 					},
 					{
-						"vi": "The men in black? They were on the ride with us.",
-						"en": "The men in black? They were on the ride with us."
+						"vi": "Làm rơi thứ gì đó trên tàu",
+						"en": "Lost something on the ride"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ran dặn đừng đi xa và sẽ đợi.",
-						"en": "Correct. She asks him not to go far."
+						"vi": "Ran không nghĩ ông ta ăn cắp.",
+						"en": "Ran does not think he stole."
 					},
 					{
-						"vi": "Chưa đúng. Ran dặn đừng đi xa và sẽ đợi.",
-						"en": "Not quite. She asks him not to go far."
+						"vi": "Ran không nhắc đến mũ.",
+						"en": "Ran does not mention a hat."
 					},
 					{
-						"vi": "Chưa đúng. Ran dặn đừng đi xa và sẽ đợi.",
-						"en": "Not quite. She asks him not to go far."
+						"vi": "Ran không nói điện thoại.",
+						"en": "Ran does not say a phone."
 					},
 					{
-						"vi": "Chưa đúng. Ran dặn đừng đi xa và sẽ đợi.",
-						"en": "Not quite. She asks him not to go far."
+						"vi": "Đúng. Ran nói `he lost something when he was on the ride`.",
+						"en": "Correct. Ran says `he lost something when he was on the ride`."
+					}
+				]
+			},
+			"speaker": "Ran",
+			"transcript": "Maybe he lost something when he was on the ride.",
+			"scene": "/stories/conan-season-1/the-roller-coaster/bg.png",
+			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/ran-06.mp3"
+		},
+		{
+			"id": 15,
+			"dialogueLineId": 13,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				12,
+				13
+			],
+			"question": "Shinichi nói `I have to find out what they're doing.` Câu đáp nào hợp nhất?",
+			"options": [
+				"All right. Please be careful.",
+				"I will buy a ticket.",
+				"The ride is too slow.",
+				"Chocolate is my favorite."
+			],
+			"answer": "All right. Please be careful.",
+			"optionFeedback": [
+				"Đúng. Ran đồng ý và dặn cẩn thận.",
+				"Câu này không liên quan.",
+				"Câu này nói về trò chơi.",
+				"Câu này nói về kem."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Shinichi nói `I have to find out what they're doing.` Câu đáp nào hợp nhất?",
+					"en": "Shinichi says `I have to find out what they're doing.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "All right. Please be careful.",
+						"en": "All right. Please be careful."
+					},
+					{
+						"vi": "I will buy a ticket.",
+						"en": "I will buy a ticket."
+					},
+					{
+						"vi": "The ride is too slow.",
+						"en": "The ride is too slow."
+					},
+					{
+						"vi": "Chocolate is my favorite.",
+						"en": "Chocolate is my favorite."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ran đồng ý và dặn cẩn thận.",
+						"en": "Correct. Ran agrees and asks him to be careful."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
+					},
+					{
+						"vi": "Câu này nói về trò chơi.",
+						"en": "This is about the ride."
+					},
+					{
+						"vi": "Câu này nói về kem.",
+						"en": "This is about ice cream."
 					}
 				]
 			},
@@ -1065,7 +1160,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/ran-07.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 14,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1081,30 +1176,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“worry” = lo.",
-						"“before” = trước khi.",
+						"`be back` = quay lại. Shinichi hứa sẽ về trước khi trời tối.",
 						"“dark” = tối."
 					],
 					"en": [
 						"“worry” means feel nervous.",
-						"“before” means earlier than.",
+						"`be back` means return. Shinichi promises to return before dark.",
 						"“dark” means with no light."
 					]
 				}
 			},
 			"parts": [
 				"Don't ",
-				". I will be back ",
-				" it gets ",
+				". I will ",
+				" before it gets ",
 				"."
 			],
 			"answers": [
 				"worry",
-				"before",
+				"be back",
 				"dark"
 			],
 			"blankFeedback": [
 				"“worry” = lo.",
-				"“before” = trước khi.",
+				"`be back` = quay lại. Shinichi hứa sẽ về trước khi trời tối.",
 				"“dark” = tối."
 			],
 			"speaker": "Shinichi",
@@ -1113,24 +1208,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/shinichi-07.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Shinichi hứa gì?",
-			"options": [
-				"Mua thêm kem",
-				"Gọi cảnh sát",
-				"Về trước khi trời tối",
-				"Đi tàu lượn lần nữa"
+			"playLineIds": [
+				13,
+				14
 			],
-			"answer": "Về trước khi trời tối",
+			"question": "Khi nào Shinichi sẽ quay lại?",
+			"options": [
+				"Sáng mai",
+				"Lúc nửa đêm",
+				"Trước khi trời tối",
+				"Sau bữa trưa"
+			],
+			"answer": "Trước khi trời tối",
 			"optionFeedback": [
-				"Chưa đúng. Cậu nói sẽ về trước khi tối.",
-				"Chưa đúng. Cậu nói sẽ về trước khi tối.",
-				"Đúng. Cậu nói sẽ về trước khi tối.",
-				"Chưa đúng. Cậu nói sẽ về trước khi tối."
+				"Shinichi không nói sáng mai.",
+				"Shinichi không nói nửa đêm.",
+				"Đúng. Shinichi nói `before it gets dark`.",
+				"Shinichi không nói sau bữa trưa."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1241,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Shinichi hứa gì?",
-					"en": "What does Shinichi promise?"
+					"vi": "Khi nào Shinichi sẽ quay lại?",
+					"en": "When will Shinichi be back?"
 				},
 				"options": [
 					{
-						"vi": "Mua thêm kem",
-						"en": "To buy more ice cream"
+						"vi": "Sáng mai",
+						"en": "Tomorrow morning"
 					},
 					{
-						"vi": "Gọi cảnh sát",
-						"en": "To call the police"
+						"vi": "Lúc nửa đêm",
+						"en": "At midnight"
 					},
 					{
-						"vi": "Về trước khi trời tối",
-						"en": "To be back before dark"
+						"vi": "Trước khi trời tối",
+						"en": "Before it gets dark"
 					},
 					{
-						"vi": "Đi tàu lượn lần nữa",
-						"en": "To ride again"
+						"vi": "Sau bữa trưa",
+						"en": "After lunch"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu nói sẽ về trước khi tối.",
-						"en": "Not quite. He will be back before dark."
+						"vi": "Shinichi không nói sáng mai.",
+						"en": "Shinichi does not say tomorrow morning."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói sẽ về trước khi tối.",
-						"en": "Not quite. He will be back before dark."
+						"vi": "Shinichi không nói nửa đêm.",
+						"en": "Shinichi does not say midnight."
 					},
 					{
-						"vi": "Đúng. Cậu nói sẽ về trước khi tối.",
-						"en": "Correct. He will be back before dark."
+						"vi": "Đúng. Shinichi nói `before it gets dark`.",
+						"en": "Correct. Shinichi says `before it gets dark`."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói sẽ về trước khi tối.",
-						"en": "Not quite. He will be back before dark."
+						"vi": "Shinichi không nói sau bữa trưa.",
+						"en": "Shinichi does not say after lunch."
 					}
 				]
 			},
@@ -1188,7 +1287,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/the-roller-coaster/audio/shinichi-07.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

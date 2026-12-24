@@ -7,7 +7,7 @@
 		"situation": "Naruto bị trói và nhịn ăn. Sakura và Sasuke phá luật để chia cơm cho bạn.",
 		"scene": "/stories/naruto-season-1/working-together/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/working-together.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,12 +246,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“lunch” = bữa trưa.",
+						"`lunch time` = giờ ăn trưa. Kakashi nói về giờ ăn trưa.",
 						"“tied” = bị trói.",
 						"“post” = cái cột."
 					],
 					"en": [
-						"“lunch” is a midday meal.",
+						"`lunch time` means the hour to eat. Kakashi talks about the lunch hour.",
 						"“tied” means held with rope.",
 						"“post” is a strong pole."
 					]
@@ -259,17 +259,17 @@
 			},
 			"parts": [
 				"It's ",
-				" time. Naruto will stay ",
+				". Naruto will stay ",
 				" to that ",
 				"."
 			],
 			"answers": [
-				"lunch",
+				"lunch time",
 				"tied",
 				"post"
 			],
 			"blankFeedback": [
-				"“lunch” = bữa trưa.",
+				"`lunch time` = giờ ăn trưa. Kakashi nói về giờ ăn trưa.",
 				"“tied” = bị trói.",
 				"“post” = cái cột."
 			],
@@ -332,19 +332,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Naruto đói?",
-			"options": [
-				"Vì quên mang cơm",
-				"Vì chưa ăn sáng",
-				"Vì chạy nhiều",
-				"Vì bị ốm"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Vì chưa ăn sáng",
+			"question": "Vì sao Naruto rất đói?",
+			"options": [
+				"Cậu đã chạy rất nhiều",
+				"Cậu ăn quá nhiều",
+				"Cậu chưa ăn sáng",
+				"Cậu làm mất bữa trưa"
+			],
+			"answer": "Cậu chưa ăn sáng",
 			"optionFeedback": [
-				"Chưa đúng. `I didn't have breakfast`.",
-				"Đúng. `I didn't have breakfast`.",
-				"Chưa đúng. `I didn't have breakfast`.",
-				"Chưa đúng. `I didn't have breakfast`."
+				"Naruto không nói chạy nhiều.",
+				"Naruto đang đói, không ăn nhiều.",
+				"Đúng. Naruto nói `I didn't have breakfast`.",
+				"Naruto không nói làm mất bữa trưa."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Naruto đói?",
-					"en": "Why is Naruto hungry?"
+					"vi": "Vì sao Naruto rất đói?",
+					"en": "Why is Naruto very hungry?"
 				},
 				"options": [
 					{
-						"vi": "Vì quên mang cơm",
-						"en": "He forgot his box"
-					},
-					{
-						"vi": "Vì chưa ăn sáng",
-						"en": "He had no breakfast"
-					},
-					{
-						"vi": "Vì chạy nhiều",
+						"vi": "Cậu đã chạy rất nhiều",
 						"en": "He ran a lot"
 					},
 					{
-						"vi": "Vì bị ốm",
-						"en": "He is ill"
+						"vi": "Cậu ăn quá nhiều",
+						"en": "He ate too much"
+					},
+					{
+						"vi": "Cậu chưa ăn sáng",
+						"en": "He did not have breakfast"
+					},
+					{
+						"vi": "Cậu làm mất bữa trưa",
+						"en": "He lost his lunch"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `I didn't have breakfast`.",
-						"en": "Not quite. No breakfast."
+						"vi": "Naruto không nói chạy nhiều.",
+						"en": "Naruto does not say he ran a lot."
 					},
 					{
-						"vi": "Đúng. `I didn't have breakfast`.",
-						"en": "Correct. No breakfast."
+						"vi": "Naruto đang đói, không ăn nhiều.",
+						"en": "Naruto is hungry, he did not eat much."
 					},
 					{
-						"vi": "Chưa đúng. `I didn't have breakfast`.",
-						"en": "Not quite. No breakfast."
+						"vi": "Đúng. Naruto nói `I didn't have breakfast`.",
+						"en": "Correct. Naruto says `I didn't have breakfast`."
 					},
 					{
-						"vi": "Chưa đúng. `I didn't have breakfast`.",
-						"en": "Not quite. No breakfast."
+						"vi": "Naruto không nói làm mất bữa trưa.",
+						"en": "Naruto does not say he lost lunch."
 					}
 				]
 			},
@@ -407,19 +411,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
+			"question": "Kakashi nói `you get nothing` để làm gì?",
 			"options": [
-				"Để mời ăn sớm",
-				"Để khen cậu",
-				"Để giải thích hình phạt",
-				"Để hỏi món ăn"
+				"Để giải thích hình phạt của Naruto",
+				"Để tặng quà",
+				"Để nói bữa trưa đã xong",
+				"Để nói thầy tự hào"
 			],
-			"answer": "Để giải thích hình phạt",
+			"answer": "Để giải thích hình phạt của Naruto",
 			"optionFeedback": [
-				"Chưa đúng. `so you get nothing`.",
-				"Chưa đúng. `so you get nothing`.",
-				"Đúng. `so you get nothing`.",
-				"Chưa đúng. `so you get nothing`."
+				"Đúng. Naruto bị phạt vì ăn sớm.",
+				"Kakashi không tặng quà.",
+				"Kakashi không nói bữa trưa đã xong.",
+				"Kakashi không nói tự hào."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +435,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Kakashi say this?"
+					"vi": "Kakashi nói `you get nothing` để làm gì?",
+					"en": "Why does Kakashi say `you get nothing`?"
 				},
 				"options": [
 					{
-						"vi": "Để mời ăn sớm",
-						"en": "To invite him to eat"
+						"vi": "Để giải thích hình phạt của Naruto",
+						"en": "To explain Naruto's punishment"
 					},
 					{
-						"vi": "Để khen cậu",
-						"en": "To praise him"
+						"vi": "Để tặng quà",
+						"en": "To offer a gift"
 					},
 					{
-						"vi": "Để giải thích hình phạt",
-						"en": "To explain the punishment"
+						"vi": "Để nói bữa trưa đã xong",
+						"en": "To say lunch is ready"
 					},
 					{
-						"vi": "Để hỏi món ăn",
-						"en": "To ask about food"
+						"vi": "Để nói thầy tự hào",
+						"en": "To say he is proud"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `so you get nothing`.",
-						"en": "Not quite. He gives the reason."
+						"vi": "Đúng. Naruto bị phạt vì ăn sớm.",
+						"en": "Correct. Naruto is punished for eating early."
 					},
 					{
-						"vi": "Chưa đúng. `so you get nothing`.",
-						"en": "Not quite. He gives the reason."
+						"vi": "Kakashi không tặng quà.",
+						"en": "Kakashi is not giving a gift."
 					},
 					{
-						"vi": "Đúng. `so you get nothing`.",
-						"en": "Correct. He gives the reason."
+						"vi": "Kakashi không nói bữa trưa đã xong.",
+						"en": "Kakashi does not say lunch is ready."
 					},
 					{
-						"vi": "Chưa đúng. `so you get nothing`.",
-						"en": "Not quite. He gives the reason."
+						"vi": "Kakashi không nói tự hào.",
+						"en": "Kakashi does not say he is proud."
 					}
 				]
 			},
@@ -542,30 +546,30 @@
 					"vi": [
 						"“looks” = trông.",
 						"“weak” = yếu.",
-						"“able” = có khả năng."
+						"`be able to` = có thể. Sakura lo Naruto không đủ sức chiến đấu."
 					],
 					"en": [
 						"“looks” means seems.",
 						"“weak” means not strong.",
-						"“able” means having the power to."
+						"`be able to` means can. Sakura fears Naruto cannot fight."
 					]
 				}
 			},
 			"parts": [
 				"He ",
 				" really ",
-				". He won't be ",
-				" to fight."
+				". He won't ",
+				" fight."
 			],
 			"answers": [
 				"looks",
 				"weak",
-				"able"
+				"be able to"
 			],
 			"blankFeedback": [
 				"“looks” = trông.",
 				"“weak” = yếu.",
-				"“able” = có khả năng."
+				"`be able to` = có thể. Sakura lo Naruto không đủ sức chiến đấu."
 			],
 			"speaker": "Sakura",
 			"transcript": "He looks really weak. He won't be able to fight.",
@@ -578,19 +582,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `He looks really weak. He ___ be able to fight.`",
-			"options": [
-				"`won't`",
-				"`don't`",
-				"`not`",
-				"`aren't`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`won't`",
+			"question": "Chọn từ đúng: `She ___ be at school tomorrow.`",
+			"options": [
+				"`are`",
+				"`wills`",
+				"`do`",
+				"`will`"
+			],
+			"answer": "`will`",
 			"optionFeedback": [
-				"Đúng. `won't be able to` nghĩa là sẽ không thể.",
-				"Chưa đúng. `won't be able to` nghĩa là sẽ không thể.",
-				"Chưa đúng. `won't be able to` nghĩa là sẽ không thể.",
-				"Chưa đúng. `won't be able to` nghĩa là sẽ không thể."
+				"`are` không đi với `be`.",
+				"`wills` không phải là từ đúng.",
+				"`do` không dùng để nói về tương lai.",
+				"Đúng. `will` + động từ nguyên mẫu để nói về tương lai."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +610,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `He looks really weak. He ___ be able to fight.`",
-					"en": "Choose the correct word: `He looks really weak. He ___ be able to fight.`"
+					"vi": "Chọn từ đúng: `She ___ be at school tomorrow.`",
+					"en": "Choose the correct word: `She ___ be at school tomorrow.`"
 				},
 				"options": [
 					{
-						"vi": "`won't`",
-						"en": "`won't`"
+						"vi": "`are`",
+						"en": "`are`"
 					},
 					{
-						"vi": "`don't`",
-						"en": "`don't`"
+						"vi": "`wills`",
+						"en": "`wills`"
 					},
 					{
-						"vi": "`not`",
-						"en": "`not`"
+						"vi": "`do`",
+						"en": "`do`"
 					},
 					{
-						"vi": "`aren't`",
-						"en": "`aren't`"
+						"vi": "`will`",
+						"en": "`will`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `won't be able to` nghĩa là sẽ không thể.",
-						"en": "Correct. `won't be able to` means will not be able to."
+						"vi": "`are` không đi với `be`.",
+						"en": "`are` does not go with `be`."
 					},
 					{
-						"vi": "Chưa đúng. `won't be able to` nghĩa là sẽ không thể.",
-						"en": "Not quite. `won't be able to` means will not be able to."
+						"vi": "`wills` không phải là từ đúng.",
+						"en": "`wills` is not a correct word."
 					},
 					{
-						"vi": "Chưa đúng. `won't be able to` nghĩa là sẽ không thể.",
-						"en": "Not quite. `won't be able to` means will not be able to."
+						"vi": "`do` không dùng để nói về tương lai.",
+						"en": "`do` is not used for the future."
 					},
 					{
-						"vi": "Chưa đúng. `won't be able to` nghĩa là sẽ không thể.",
-						"en": "Not quite. `won't be able to` means will not be able to."
+						"vi": "Đúng. `will` + động từ nguyên mẫu để nói về tương lai.",
+						"en": "Correct. `will` + base verb talks about the future."
 					}
 				]
 			},
@@ -697,23 +705,23 @@
 		},
 		{
 			"id": 9,
-			"dialogueLineId": 6,
+			"dialogueLineId": 7,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy sẽ làm gì?",
+			"question": "Naruto nói `I can wait until dinner` để làm gì?",
 			"options": [
-				"Nấu cơm",
-				"Cởi trói",
-				"Về nhà ngủ",
-				"Quay lại sớm"
+				"Để xin đồ ăn",
+				"Để cho thấy cậu mạnh mẽ và không muốn gây rắc rối",
+				"Để nói bữa tối trễ",
+				"Để bảo Sasuke đi"
 			],
-			"answer": "Quay lại sớm",
+			"answer": "Để cho thấy cậu mạnh mẽ và không muốn gây rắc rối",
 			"optionFeedback": [
-				"Chưa đúng. `I will come back soon`.",
-				"Chưa đúng. `I will come back soon`.",
-				"Chưa đúng. `I will come back soon`.",
-				"Đúng. `I will come back soon`."
+				"Naruto không xin đồ ăn.",
+				"Đúng. Naruto không muốn bạn bị phạt.",
+				"Naruto không nói về giờ tối.",
+				"Naruto không bảo Sasuke đi."
 			],
 			"localized": {
 				"title": {
@@ -725,70 +733,70 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy sẽ làm gì?",
-					"en": "What will Kakashi do?"
+					"vi": "Naruto nói `I can wait until dinner` để làm gì?",
+					"en": "Why does Naruto say `I can wait until dinner`?"
 				},
 				"options": [
 					{
-						"vi": "Nấu cơm",
-						"en": "Cook lunch"
+						"vi": "Để xin đồ ăn",
+						"en": "To ask for food"
 					},
 					{
-						"vi": "Cởi trói",
-						"en": "Untie Naruto"
+						"vi": "Để cho thấy cậu mạnh mẽ và không muốn gây rắc rối",
+						"en": "To show he is strong and does not want to cause trouble"
 					},
 					{
-						"vi": "Về nhà ngủ",
-						"en": "Go home"
+						"vi": "Để nói bữa tối trễ",
+						"en": "To say dinner is late"
 					},
 					{
-						"vi": "Quay lại sớm",
-						"en": "Come back soon"
+						"vi": "Để bảo Sasuke đi",
+						"en": "To ask Sasuke to leave"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `I will come back soon`.",
-						"en": "Not quite. He will return."
+						"vi": "Naruto không xin đồ ăn.",
+						"en": "Naruto does not ask for food."
 					},
 					{
-						"vi": "Chưa đúng. `I will come back soon`.",
-						"en": "Not quite. He will return."
+						"vi": "Đúng. Naruto không muốn bạn bị phạt.",
+						"en": "Correct. Naruto does not want his friends punished."
 					},
 					{
-						"vi": "Chưa đúng. `I will come back soon`.",
-						"en": "Not quite. He will return."
+						"vi": "Naruto không nói về giờ tối.",
+						"en": "Naruto does not talk about the dinner time."
 					},
 					{
-						"vi": "Đúng. `I will come back soon`.",
-						"en": "Correct. He will return."
+						"vi": "Naruto không bảo Sasuke đi.",
+						"en": "Naruto does not tell Sasuke to go."
 					}
 				]
 			},
-			"speaker": "Kakashi",
-			"transcript": "That is my rule. I will come back soon.",
+			"speaker": "Naruto",
+			"transcript": "Don't worry about me. I can wait until dinner.",
 			"scene": "/stories/naruto-season-1/working-together/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/working-together/audio/kakashi-04.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/working-together/audio/naruto-02.mp3"
 		},
 		{
 			"id": 10,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke đưa cơm để làm gì?",
+			"question": "Vì sao Sasuke cho Naruto bữa trưa?",
 			"options": [
-				"Vì cơm dở",
-				"Để Naruto có sức",
-				"Để Naruto bị phạt",
-				"Vì thầy bảo"
+				"Họ cần Naruto khỏe",
+				"Cậu không đói",
+				"Cậu muốn đi",
+				"Kakashi bảo cậu"
 			],
-			"answer": "Để Naruto có sức",
+			"answer": "Họ cần Naruto khỏe",
 			"optionFeedback": [
-				"Chưa đúng. `We need you to be strong`.",
-				"Đúng. `We need you to be strong`.",
-				"Chưa đúng. `We need you to be strong`.",
-				"Chưa đúng. `We need you to be strong`."
+				"Đúng. Sasuke nói `We need you to be strong`.",
+				"Sasuke không nói mình không đói.",
+				"Sasuke không muốn đi.",
+				"Kakashi cấm việc này."
 			],
 			"localized": {
 				"title": {
@@ -800,43 +808,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke đưa cơm để làm gì?",
-					"en": "Why does Sasuke share?"
+					"vi": "Vì sao Sasuke cho Naruto bữa trưa?",
+					"en": "Why does Sasuke give Naruto his lunch?"
 				},
 				"options": [
 					{
-						"vi": "Vì cơm dở",
-						"en": "The food is bad"
+						"vi": "Họ cần Naruto khỏe",
+						"en": "They need Naruto to be strong"
 					},
 					{
-						"vi": "Để Naruto có sức",
-						"en": "So Naruto is strong"
+						"vi": "Cậu không đói",
+						"en": "He is not hungry"
 					},
 					{
-						"vi": "Để Naruto bị phạt",
-						"en": "To get him punished"
+						"vi": "Cậu muốn đi",
+						"en": "He wants to leave"
 					},
 					{
-						"vi": "Vì thầy bảo",
-						"en": "Kakashi asked him"
+						"vi": "Kakashi bảo cậu",
+						"en": "Kakashi told him to"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `We need you to be strong`.",
-						"en": "Not quite. The team needs him."
+						"vi": "Đúng. Sasuke nói `We need you to be strong`.",
+						"en": "Correct. Sasuke says `We need you to be strong`."
 					},
 					{
-						"vi": "Đúng. `We need you to be strong`.",
-						"en": "Correct. The team needs him."
+						"vi": "Sasuke không nói mình không đói.",
+						"en": "Sasuke does not say he is not hungry."
 					},
 					{
-						"vi": "Chưa đúng. `We need you to be strong`.",
-						"en": "Not quite. The team needs him."
+						"vi": "Sasuke không muốn đi.",
+						"en": "Sasuke does not want to leave."
 					},
 					{
-						"vi": "Chưa đúng. `We need you to be strong`.",
-						"en": "Not quite. The team needs him."
+						"vi": "Kakashi cấm việc này.",
+						"en": "Kakashi forbade this."
 					}
 				]
 			},
@@ -943,6 +951,81 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Kakashi đã thấy gì?",
+			"options": [
+				"Naruto bỏ chạy",
+				"Sakura đang ngủ",
+				"Họ chia bữa trưa cho Naruto",
+				"Sasuke đang đánh nhau"
+			],
+			"answer": "Họ chia bữa trưa cho Naruto",
+			"optionFeedback": [
+				"Naruto bị trói, không chạy được.",
+				"Sakura không ngủ.",
+				"Đúng. Kakashi nói `You broke my rule`.",
+				"Sasuke không đánh nhau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Kakashi đã thấy gì?",
+					"en": "What did Kakashi see?"
+				},
+				"options": [
+					{
+						"vi": "Naruto bỏ chạy",
+						"en": "Naruto running away"
+					},
+					{
+						"vi": "Sakura đang ngủ",
+						"en": "Sakura sleeping"
+					},
+					{
+						"vi": "Họ chia bữa trưa cho Naruto",
+						"en": "Them sharing lunch with Naruto"
+					},
+					{
+						"vi": "Sasuke đang đánh nhau",
+						"en": "Sasuke fighting"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto bị trói, không chạy được.",
+						"en": "Naruto is tied up and cannot run."
+					},
+					{
+						"vi": "Sakura không ngủ.",
+						"en": "Sakura is not sleeping."
+					},
+					{
+						"vi": "Đúng. Kakashi nói `You broke my rule`.",
+						"en": "Correct. Kakashi says `You broke my rule`."
+					},
+					{
+						"vi": "Sasuke không đánh nhau.",
+						"en": "Sasuke is not fighting."
+					}
+				]
+			},
+			"speaker": "Kakashi",
+			"transcript": "I saw that! You broke my rule.",
+			"scene": "/stories/naruto-season-1/working-together/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/working-together/audio/kakashi-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -958,107 +1041,27 @@
 				"blankFeedback": {
 					"vi": [
 						"“friend” = bạn.",
-						"“important” = quan trọng.",
-						"“than” = so với."
+						"`more important than` = quan trọng hơn. Sasuke xem tình bạn quan trọng hơn luật lệ."
 					],
 					"en": [
 						"“friend” is someone you like.",
-						"“important” means it matters a lot.",
-						"“than” is used to compare."
+						"`more important than` means of greater value. Sasuke values friends over rules."
 					]
 				}
 			},
 			"parts": [
 				"We did it because a ",
-				" is more ",
-				" ",
+				" is ",
 				" a rule."
 			],
 			"answers": [
 				"friend",
-				"important",
-				"than"
+				"more important than"
 			],
 			"blankFeedback": [
 				"“friend” = bạn.",
-				"“important” = quan trọng.",
-				"“than” = so với."
+				"`more important than` = quan trọng hơn. Sasuke xem tình bạn quan trọng hơn luật lệ."
 			],
-			"speaker": "Sasuke",
-			"transcript": "We did it because a friend is more important than a rule.",
-			"scene": "/stories/naruto-season-1/working-together/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/working-together/audio/sasuke-02.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Kakashi nói `I saw that! You broke my rule.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"You two can eat, but you must not give him any.",
-				"Don't worry about me. I can wait until dinner.",
-				"We did it because a friend is more important than a rule.",
-				"But if he sees you, you will fail the test."
-			],
-			"answer": "We did it because a friend is more important than a rule.",
-			"optionFeedback": [
-				"Chưa đúng. Sasuke giải thích vì sao phá luật.",
-				"Chưa đúng. Sasuke giải thích vì sao phá luật.",
-				"Đúng. Sasuke giải thích vì sao phá luật.",
-				"Chưa đúng. Sasuke giải thích vì sao phá luật."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Kakashi nói `I saw that! You broke my rule.` Câu đáp nào tự nhiên nhất?",
-					"en": "Kakashi says `I saw that! You broke my rule.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "You two can eat, but you must not give him any.",
-						"en": "You two can eat, but you must not give him any."
-					},
-					{
-						"vi": "Don't worry about me. I can wait until dinner.",
-						"en": "Don't worry about me. I can wait until dinner."
-					},
-					{
-						"vi": "We did it because a friend is more important than a rule.",
-						"en": "We did it because a friend is more important than a rule."
-					},
-					{
-						"vi": "But if he sees you, you will fail the test.",
-						"en": "But if he sees you, you will fail the test."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Sasuke giải thích vì sao phá luật.",
-						"en": "Not quite. Sasuke explains why."
-					},
-					{
-						"vi": "Chưa đúng. Sasuke giải thích vì sao phá luật.",
-						"en": "Not quite. Sasuke explains why."
-					},
-					{
-						"vi": "Đúng. Sasuke giải thích vì sao phá luật.",
-						"en": "Correct. Sasuke explains why."
-					},
-					{
-						"vi": "Chưa đúng. Sasuke giải thích vì sao phá luật.",
-						"en": "Not quite. Sasuke explains why."
-					}
-				]
-			},
 			"speaker": "Sasuke",
 			"transcript": "We did it because a friend is more important than a rule.",
 			"scene": "/stories/naruto-season-1/working-together/bg.webp",
@@ -1116,21 +1119,25 @@
 			"id": 16,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Kết quả bài kiểm tra ra sao?",
-			"options": [
-				"Cả ba đều đậu",
-				"Chỉ Sasuke đậu",
-				"Cả ba trượt",
-				"Phải thi lại"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Cả ba đều đậu",
+			"question": "Sasuke nói `a friend is more important than a rule.` Câu đáp nào hợp nhất?",
+			"options": [
+				"No, you broke the rule.",
+				"I agree. That was a wise choice.",
+				"Let's eat lunch again.",
+				"I am not sure."
+			],
+			"answer": "I agree. That was a wise choice.",
 			"optionFeedback": [
-				"Đúng. `all of you pass`.",
-				"Chưa đúng. `all of you pass`.",
-				"Chưa đúng. `all of you pass`.",
-				"Chưa đúng. `all of you pass`."
+				"Câu này không đúng với kết quả bài học.",
+				"Đúng. Kakashi đồng ý với lựa chọn của các em.",
+				"Câu này không liên quan.",
+				"Kakashi chắc chắn về câu trả lời của các em."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1149,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Kết quả bài kiểm tra ra sao?",
-					"en": "What is the result?"
+					"vi": "Sasuke nói `a friend is more important than a rule.` Câu đáp nào hợp nhất?",
+					"en": "Sasuke says `a friend is more important than a rule.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Cả ba đều đậu",
-						"en": "All three pass"
+						"vi": "No, you broke the rule.",
+						"en": "No, you broke the rule."
 					},
 					{
-						"vi": "Chỉ Sasuke đậu",
-						"en": "Only Sasuke passes"
+						"vi": "I agree. That was a wise choice.",
+						"en": "I agree. That was a wise choice."
 					},
 					{
-						"vi": "Cả ba trượt",
-						"en": "All three fail"
+						"vi": "Let's eat lunch again.",
+						"en": "Let's eat lunch again."
 					},
 					{
-						"vi": "Phải thi lại",
-						"en": "They must retake it"
+						"vi": "I am not sure.",
+						"en": "I am not sure."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `all of you pass`.",
-						"en": "Correct. Everyone passes."
+						"vi": "Câu này không đúng với kết quả bài học.",
+						"en": "This does not fit the result of the lesson."
 					},
 					{
-						"vi": "Chưa đúng. `all of you pass`.",
-						"en": "Not quite. Everyone passes."
+						"vi": "Đúng. Kakashi đồng ý với lựa chọn của các em.",
+						"en": "Correct. Kakashi agrees with their choice."
 					},
 					{
-						"vi": "Chưa đúng. `all of you pass`.",
-						"en": "Not quite. Everyone passes."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Chưa đúng. `all of you pass`.",
-						"en": "Not quite. Everyone passes."
+						"vi": "Kakashi chắc chắn về câu trả lời của các em.",
+						"en": "Kakashi is sure about their answer."
 					}
 				]
 			},
@@ -1189,6 +1196,81 @@
 		},
 		{
 			"id": 17,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Cuối bài Naruto cảm thấy thế nào?",
+			"options": [
+				"Buồn",
+				"Giận",
+				"Chán",
+				"Ngạc nhiên và vui"
+			],
+			"answer": "Ngạc nhiên và vui",
+			"optionFeedback": [
+				"Naruto không buồn.",
+				"Naruto không giận.",
+				"Naruto không chán.",
+				"Đúng. Naruto nói `I can't believe it!`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Cuối bài Naruto cảm thấy thế nào?",
+					"en": "How does Naruto feel at the end?"
+				},
+				"options": [
+					{
+						"vi": "Buồn",
+						"en": "Sad"
+					},
+					{
+						"vi": "Giận",
+						"en": "Angry"
+					},
+					{
+						"vi": "Chán",
+						"en": "Bored"
+					},
+					{
+						"vi": "Ngạc nhiên và vui",
+						"en": "Surprised and happy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không buồn.",
+						"en": "Naruto is not sad."
+					},
+					{
+						"vi": "Naruto không giận.",
+						"en": "Naruto is not angry."
+					},
+					{
+						"vi": "Naruto không chán.",
+						"en": "Naruto is not bored."
+					},
+					{
+						"vi": "Đúng. Naruto nói `I can't believe it!`",
+						"en": "Correct. Naruto says `I can't believe it!`"
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "We passed? I can't believe it!",
+			"scene": "/stories/naruto-season-1/working-together/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/working-together/audio/naruto-04.mp3"
+		},
+		{
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

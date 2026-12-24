@@ -7,7 +7,7 @@
 		"situation": "Naruto ngồi một mình vì không ai muốn nói chuyện. Thầy Iruka đến lắng nghe ước mơ của cậu.",
 		"scene": "/stories/naruto-season-1/the-lonely-boy/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/the-lonely-boy.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto đang làm gì?",
-			"options": [
-				"Luyện phi tiêu",
-				"Ngồi một mình",
-				"Ăn ramen",
-				"Ngủ trong lớp"
-			],
-			"answer": "Ngồi một mình",
-			"optionFeedback": [
-				"Chưa đúng. `sitting here alone`.",
-				"Đúng. `sitting here alone`.",
-				"Chưa đúng. `sitting here alone`.",
-				"Chưa đúng. `sitting here alone`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto đang làm gì?",
-					"en": "What is Naruto doing?"
-				},
-				"options": [
-					{
-						"vi": "Luyện phi tiêu",
-						"en": "Practicing"
-					},
-					{
-						"vi": "Ngồi một mình",
-						"en": "Sitting alone"
-					},
-					{
-						"vi": "Ăn ramen",
-						"en": "Eating ramen"
-					},
-					{
-						"vi": "Ngủ trong lớp",
-						"en": "Sleeping in class"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `sitting here alone`.",
-						"en": "Not quite. He is sitting alone."
-					},
-					{
-						"vi": "Đúng. `sitting here alone`.",
-						"en": "Correct. He is sitting alone."
-					},
-					{
-						"vi": "Chưa đúng. `sitting here alone`.",
-						"en": "Not quite. He is sitting alone."
-					},
-					{
-						"vi": "Chưa đúng. `sitting here alone`.",
-						"en": "Not quite. He is sitting alone."
-					}
-				]
-			},
-			"speaker": "Iruka",
-			"transcript": "Naruto, why are you sitting here alone on such a nice day?",
-			"scene": "/stories/naruto-season-1/the-lonely-boy/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -370,12 +295,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“People” = người ta.",
-						"“talk” = nói chuyện.",
+						"`talk to me` = nói chuyện với tôi. Naruto buồn vì không ai nói chuyện với cậu.",
 						"“stay” = ở lại."
 					],
 					"en": [
 						"“People” means other persons.",
-						"“talk” means speak.",
+						"`talk to me` means speak with me. Naruto is sad that nobody speaks with him.",
 						"“stay” means not leave."
 					]
 				}
@@ -383,17 +308,17 @@
 			"parts": [
 				"",
 				" don't want to ",
-				" to me, so I ",
+				", so I ",
 				" here."
 			],
 			"answers": [
 				"People",
-				"talk",
+				"talk to me",
 				"stay"
 			],
 			"blankFeedback": [
 				"“People” = người ta.",
-				"“talk” = nói chuyện.",
+				"`talk to me` = nói chuyện với tôi. Naruto buồn vì không ai nói chuyện với cậu.",
 				"“stay” = ở lại."
 			],
 			"speaker": "Naruto",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/naruto-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 3,
+			"id": 3,
+			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy Iruka nói câu này để làm gì?",
-			"options": [
-				"Để bắt cậu về nhà",
-				"Để mắng cậu",
-				"Để Naruto bớt cô đơn",
-				"Để nhờ cậu giúp"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để Naruto bớt cô đơn",
+			"question": "Vì sao Naruto ngồi một mình?",
+			"options": [
+				"Cậu thích sự yên tĩnh",
+				"Cậu đang chờ Iruka",
+				"Mọi người không muốn nói chuyện với cậu",
+				"Cậu đang ăn trưa"
+			],
+			"answer": "Mọi người không muốn nói chuyện với cậu",
 			"optionFeedback": [
-				"Chưa đúng. `you can always talk to me`.",
-				"Chưa đúng. `you can always talk to me`.",
-				"Đúng. `you can always talk to me`.",
-				"Chưa đúng. `you can always talk to me`."
+				"Naruto không nói thích yên tĩnh.",
+				"Naruto không chờ Iruka.",
+				"Đúng. Naruto nói `People don't want to talk to me`.",
+				"Naruto không nói về bữa trưa."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy Iruka nói câu này để làm gì?",
-					"en": "Why does Iruka say this?"
+					"vi": "Vì sao Naruto ngồi một mình?",
+					"en": "Why does Naruto sit alone?"
 				},
 				"options": [
 					{
-						"vi": "Để bắt cậu về nhà",
-						"en": "To send him home"
+						"vi": "Cậu thích sự yên tĩnh",
+						"en": "He likes the quiet"
 					},
 					{
-						"vi": "Để mắng cậu",
-						"en": "To scold him"
+						"vi": "Cậu đang chờ Iruka",
+						"en": "He is waiting for Iruka"
 					},
 					{
-						"vi": "Để Naruto bớt cô đơn",
-						"en": "So Naruto feels less alone"
+						"vi": "Mọi người không muốn nói chuyện với cậu",
+						"en": "People do not want to talk to him"
 					},
 					{
-						"vi": "Để nhờ cậu giúp",
-						"en": "To ask for help"
+						"vi": "Cậu đang ăn trưa",
+						"en": "He is eating lunch"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `you can always talk to me`.",
-						"en": "Not quite. He offers to listen."
+						"vi": "Naruto không nói thích yên tĩnh.",
+						"en": "Naruto does not say he likes the quiet."
 					},
 					{
-						"vi": "Chưa đúng. `you can always talk to me`.",
-						"en": "Not quite. He offers to listen."
+						"vi": "Naruto không chờ Iruka.",
+						"en": "Naruto is not waiting for Iruka."
 					},
 					{
-						"vi": "Đúng. `you can always talk to me`.",
-						"en": "Correct. He offers to listen."
+						"vi": "Đúng. Naruto nói `People don't want to talk to me`.",
+						"en": "Correct. Naruto says `People don't want to talk to me`."
 					},
 					{
-						"vi": "Chưa đúng. `you can always talk to me`.",
-						"en": "Not quite. He offers to listen."
+						"vi": "Naruto không nói về bữa trưa.",
+						"en": "Naruto does not mention lunch."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "People don't want to talk to me, so I stay here.",
+			"scene": "/stories/naruto-season-1/the-lonely-boy/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/naruto-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Iruka nói `you can always talk to me` để làm gì?",
+			"options": [
+				"Để an ủi Naruto",
+				"Để kết thúc cuộc nói chuyện",
+				"Để bảo Naruto đi",
+				"Để nói thầy đang bận"
+			],
+			"answer": "Để an ủi Naruto",
+			"optionFeedback": [
+				"Đúng. Iruka muốn Naruto biết mình không đơn độc.",
+				"Iruka muốn tiếp tục nói chuyện.",
+				"Iruka không bảo Naruto đi.",
+				"Iruka không nói mình bận."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Iruka nói `you can always talk to me` để làm gì?",
+					"en": "Why does Iruka say `you can always talk to me`?"
+				},
+				"options": [
+					{
+						"vi": "Để an ủi Naruto",
+						"en": "To comfort Naruto"
+					},
+					{
+						"vi": "Để kết thúc cuộc nói chuyện",
+						"en": "To end the talk"
+					},
+					{
+						"vi": "Để bảo Naruto đi",
+						"en": "To ask Naruto to leave"
+					},
+					{
+						"vi": "Để nói thầy đang bận",
+						"en": "To say he is busy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Iruka muốn Naruto biết mình không đơn độc.",
+						"en": "Correct. Iruka wants Naruto to know he is not alone."
+					},
+					{
+						"vi": "Iruka muốn tiếp tục nói chuyện.",
+						"en": "Iruka wants to keep talking."
+					},
+					{
+						"vi": "Iruka không bảo Naruto đi.",
+						"en": "Iruka does not send Naruto away."
+					},
+					{
+						"vi": "Iruka không nói mình bận.",
+						"en": "Iruka does not say he is busy."
 					}
 				]
 			},
@@ -578,19 +582,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I see you, Naruto. You ___ tell me about your dream.`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`are should`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`should`",
+			"question": "Chọn từ đúng: `If you study, you ___ pass.`",
+			"options": [
+				"`would to`",
+				"`will`",
+				"`are`",
+				"`was`"
+			],
+			"answer": "`will`",
 			"optionFeedback": [
-				"Đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc."
+				"`would to` không đúng cấu trúc.",
+				"Đúng. `If` + hiện tại, kết quả dùng `will`.",
+				"`are` không đi với `pass`.",
+				"`was` là quá khứ."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +610,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I see you, Naruto. You ___ tell me about your dream.`",
-					"en": "Choose the correct word: `I see you, Naruto. You ___ tell me about your dream.`"
+					"vi": "Chọn từ đúng: `If you study, you ___ pass.`",
+					"en": "Choose the correct word: `If you study, you ___ pass.`"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`would to`",
+						"en": "`would to`"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`will`",
+						"en": "`will`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`are`",
+						"en": "`are`"
 					},
 					{
-						"vi": "`are should`",
-						"en": "`are should`"
+						"vi": "`was`",
+						"en": "`was`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sau `should` dùng động từ gốc.",
-						"en": "Correct. Use the base verb after `should`."
+						"vi": "`would to` không đúng cấu trúc.",
+						"en": "`would to` is not a correct structure."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Đúng. `If` + hiện tại, kết quả dùng `will`.",
+						"en": "Correct. `If` + present, the result uses `will`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`are` không đi với `pass`.",
+						"en": "`are` does not go with `pass`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`was` là quá khứ.",
+						"en": "`was` is past."
 					}
 				]
 			},
@@ -664,12 +672,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“When” = khi.",
-						"“grow” = lớn.",
+						"`grow up` = lớn lên. Naruto nói về ước mơ khi trưởng thành.",
 						"“want” = muốn."
 					],
 					"en": [
 						"“When” tells the time.",
-						"“grow” means get older.",
+						"`grow up` means become an adult. Naruto talks about his dream for adulthood.",
 						"“want” means wish for."
 					]
 				}
@@ -677,17 +685,17 @@
 			"parts": [
 				"",
 				" I ",
-				" up, I ",
+				", I ",
 				" to be Hokage!"
 			],
 			"answers": [
 				"When",
-				"grow",
+				"grow up",
 				"want"
 			],
 			"blankFeedback": [
 				"“When” = khi.",
-				"“grow” = lớn.",
+				"`grow up` = lớn lên. Naruto nói về ước mơ khi trưởng thành.",
 				"“want” = muốn."
 			],
 			"speaker": "Naruto",
@@ -699,21 +707,25 @@
 			"id": 9,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto muốn làm Hokage để làm gì?",
-			"options": [
-				"Để được nghỉ học",
-				"Để có nhiều tiền",
-				"Để đi xa",
-				"Để giúp mọi người trong làng"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Để giúp mọi người trong làng",
+			"question": "Iruka hỏi `Why do you want it?` Câu đáp nào hợp nhất?",
+			"options": [
+				"I want to eat ramen.",
+				"I like sunny days.",
+				"Because the school is big.",
+				"Because I want to protect my village."
+			],
+			"answer": "Because I want to protect my village.",
 			"optionFeedback": [
-				"Chưa đúng. `help everyone in our village`.",
-				"Chưa đúng. `help everyone in our village`.",
-				"Chưa đúng. `help everyone in our village`.",
-				"Đúng. `help everyone in our village`."
+				"Câu này không trả lời vì sao.",
+				"Câu này không liên quan.",
+				"Câu này không nói về ước mơ.",
+				"Đúng. Naruto muốn bảo vệ mọi người trong làng."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +737,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto muốn làm Hokage để làm gì?",
-					"en": "Why does Naruto want to be Hokage?"
+					"vi": "Iruka hỏi `Why do you want it?` Câu đáp nào hợp nhất?",
+					"en": "Iruka asks `Why do you want it?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để được nghỉ học",
-						"en": "To skip school"
+						"vi": "I want to eat ramen.",
+						"en": "I want to eat ramen."
 					},
 					{
-						"vi": "Để có nhiều tiền",
-						"en": "To get rich"
+						"vi": "I like sunny days.",
+						"en": "I like sunny days."
 					},
 					{
-						"vi": "Để đi xa",
-						"en": "To travel"
+						"vi": "Because the school is big.",
+						"en": "Because the school is big."
 					},
 					{
-						"vi": "Để giúp mọi người trong làng",
-						"en": "To help the village"
+						"vi": "Because I want to protect my village.",
+						"en": "Because I want to protect my village."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `help everyone in our village`.",
-						"en": "Not quite. He wants to help."
+						"vi": "Câu này không trả lời vì sao.",
+						"en": "This does not say why."
 					},
 					{
-						"vi": "Chưa đúng. `help everyone in our village`.",
-						"en": "Not quite. He wants to help."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Chưa đúng. `help everyone in our village`.",
-						"en": "Not quite. He wants to help."
+						"vi": "Câu này không nói về ước mơ.",
+						"en": "This is not about the dream."
 					},
 					{
-						"vi": "Đúng. `help everyone in our village`.",
-						"en": "Correct. He wants to help."
+						"vi": "Đúng. Naruto muốn bảo vệ mọi người trong làng.",
+						"en": "Correct. Naruto wants to protect everyone in the village."
 					}
 				]
 			},
@@ -820,6 +832,85 @@
 		},
 		{
 			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Naruto hy vọng mọi người sẽ làm gì?",
+			"options": [
+				"Tặng cậu quà",
+				"Biết tên và quý mến cậu",
+				"Xây cho cậu một ngôi nhà",
+				"Cho cậu làm giáo viên"
+			],
+			"answer": "Biết tên và quý mến cậu",
+			"optionFeedback": [
+				"Naruto không nói về quà.",
+				"Đúng. Naruto nói `people will know my name and like me`.",
+				"Naruto không nói về nhà.",
+				"Naruto không nói về giáo viên."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto hy vọng mọi người sẽ làm gì?",
+					"en": "What does Naruto hope people will do?"
+				},
+				"options": [
+					{
+						"vi": "Tặng cậu quà",
+						"en": "Give him gifts"
+					},
+					{
+						"vi": "Biết tên và quý mến cậu",
+						"en": "Know his name and like him"
+					},
+					{
+						"vi": "Xây cho cậu một ngôi nhà",
+						"en": "Build him a house"
+					},
+					{
+						"vi": "Cho cậu làm giáo viên",
+						"en": "Make him a teacher"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không nói về quà.",
+						"en": "Naruto does not talk about gifts."
+					},
+					{
+						"vi": "Đúng. Naruto nói `people will know my name and like me`.",
+						"en": "Correct. Naruto says `people will know my name and like me`."
+					},
+					{
+						"vi": "Naruto không nói về nhà.",
+						"en": "Naruto does not talk about a house."
+					},
+					{
+						"vi": "Naruto không nói về giáo viên.",
+						"en": "Naruto does not talk about a teacher."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "And then people will know my name and like me.",
+			"scene": "/stories/naruto-season-1/the-lonely-boy/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/naruto-05.mp3"
+		},
+		{
+			"id": 12,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -834,31 +925,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“study” = học.",
-						"“practice” = luyện tập.",
+						"`will have to` = sẽ phải. Iruka nói Naruto cần chăm chỉ.",
+						"`hard` = chăm chỉ. Naruto phải học thật chăm.",
 						"“day” = ngày."
 					],
 					"en": [
-						"“study” means learn.",
-						"“practice” means train to get better.",
+						"`will have to` means must in the future. Iruka says Naruto must work hard.",
+						"`hard` means with a lot of effort. Naruto must study with effort.",
 						"“day” is twenty four hours."
 					]
 				}
 			},
 			"parts": [
-				"You will have to ",
-				" hard and ",
-				" every ",
+				"You ",
+				" study ",
+				" and practice every ",
 				"."
 			],
 			"answers": [
-				"study",
-				"practice",
+				"will have to",
+				"hard",
 				"day"
 			],
 			"blankFeedback": [
-				"“study” = học.",
-				"“practice” = luyện tập.",
+				"`will have to` = sẽ phải. Iruka nói Naruto cần chăm chỉ.",
+				"`hard` = chăm chỉ. Naruto phải học thật chăm.",
 				"“day” = ngày."
 			],
 			"speaker": "Iruka",
@@ -867,24 +958,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-05.mp3"
 		},
 		{
-			"id": 12,
-			"dialogueLineId": 10,
+			"id": 13,
+			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
+			"question": "Naruto hỏi `Do you really think I can do it?` để làm gì?",
 			"options": [
-				"Để bảo cậu từ bỏ",
-				"Để khuyên cậu cố gắng",
-				"Để hẹn đi chơi",
-				"Để khoe mình giỏi"
+				"Để nói giấc mơ rất dễ",
+				"Để xin ăn mì",
+				"Để bảo Iruka rời đi",
+				"Để nghe Iruka nói tin tưởng mình"
 			],
-			"answer": "Để khuyên cậu cố gắng",
+			"answer": "Để nghe Iruka nói tin tưởng mình",
 			"optionFeedback": [
-				"Chưa đúng. `study hard and practice`.",
-				"Đúng. `study hard and practice`.",
-				"Chưa đúng. `study hard and practice`.",
-				"Chưa đúng. `study hard and practice`."
+				"Naruto không nói giấc mơ dễ.",
+				"Mì được nhắc ở cuối bài.",
+				"Naruto muốn Iruka ở lại.",
+				"Đúng. Naruto cần được động viên."
 			],
 			"localized": {
 				"title": {
@@ -896,53 +987,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Iruka say this?"
+					"vi": "Naruto hỏi `Do you really think I can do it?` để làm gì?",
+					"en": "Why does Naruto ask `Do you really think I can do it?`"
 				},
 				"options": [
 					{
-						"vi": "Để bảo cậu từ bỏ",
-						"en": "To make him give up"
+						"vi": "Để nói giấc mơ rất dễ",
+						"en": "To say the dream is easy"
 					},
 					{
-						"vi": "Để khuyên cậu cố gắng",
-						"en": "To tell him to work hard"
+						"vi": "Để xin ăn mì",
+						"en": "To ask for ramen"
 					},
 					{
-						"vi": "Để hẹn đi chơi",
-						"en": "To plan a trip"
+						"vi": "Để bảo Iruka rời đi",
+						"en": "To ask Iruka to leave"
 					},
 					{
-						"vi": "Để khoe mình giỏi",
-						"en": "To boast"
+						"vi": "Để nghe Iruka nói tin tưởng mình",
+						"en": "To hear that Iruka believes in him"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `study hard and practice`.",
-						"en": "Not quite. He must practice."
+						"vi": "Naruto không nói giấc mơ dễ.",
+						"en": "Naruto does not say the dream is easy."
 					},
 					{
-						"vi": "Đúng. `study hard and practice`.",
-						"en": "Correct. He must practice."
+						"vi": "Mì được nhắc ở cuối bài.",
+						"en": "Ramen comes at the end."
 					},
 					{
-						"vi": "Chưa đúng. `study hard and practice`.",
-						"en": "Not quite. He must practice."
+						"vi": "Naruto muốn Iruka ở lại.",
+						"en": "Naruto wants Iruka to stay."
 					},
 					{
-						"vi": "Chưa đúng. `study hard and practice`.",
-						"en": "Not quite. He must practice."
+						"vi": "Đúng. Naruto cần được động viên.",
+						"en": "Correct. Naruto needs encouragement."
 					}
 				]
 			},
-			"speaker": "Iruka",
-			"transcript": "You will have to study hard and practice every day.",
+			"speaker": "Naruto",
+			"transcript": "Do you really think I can do it?",
 			"scene": "/stories/naruto-season-1/the-lonely-boy/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-05.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/naruto-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,24 +1081,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-06.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói `Do you really think I can do it?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I am here now, and you can always talk to me.",
-				"That is a big dream. Why do you want it?",
-				"Yes, I do, because you never stop trying.",
-				"You will have to study hard and practice every day."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Yes, I do, because you never stop trying.",
+			"question": "Vì sao Iruka nghĩ Naruto làm được?",
+			"options": [
+				"Vì cậu không bao giờ ngừng cố gắng",
+				"Vì cậu mạnh nhất",
+				"Vì cậu lớn tuổi nhất",
+				"Vì cậu may mắn"
+			],
+			"answer": "Vì cậu không bao giờ ngừng cố gắng",
 			"optionFeedback": [
-				"Chưa đúng. Thầy tin vì Naruto không bỏ cuộc.",
-				"Chưa đúng. Thầy tin vì Naruto không bỏ cuộc.",
-				"Đúng. Thầy tin vì Naruto không bỏ cuộc.",
-				"Chưa đúng. Thầy tin vì Naruto không bỏ cuộc."
+				"Đúng. Iruka nói `you never stop trying`.",
+				"Iruka không nói Naruto mạnh nhất.",
+				"Iruka không nói về tuổi.",
+				"Iruka không nói về may mắn."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1114,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nói `Do you really think I can do it?` Câu đáp nào tự nhiên nhất?",
-					"en": "Naruto says `Do you really think I can do it?` Which reply sounds most natural?"
+					"vi": "Vì sao Iruka nghĩ Naruto làm được?",
+					"en": "Why does Iruka think Naruto can do it?"
 				},
 				"options": [
 					{
-						"vi": "I am here now, and you can always talk to me.",
-						"en": "I am here now, and you can always talk to me."
+						"vi": "Vì cậu không bao giờ ngừng cố gắng",
+						"en": "Because he never stops trying"
 					},
 					{
-						"vi": "That is a big dream. Why do you want it?",
-						"en": "That is a big dream. Why do you want it?"
+						"vi": "Vì cậu mạnh nhất",
+						"en": "Because he is the strongest"
 					},
 					{
-						"vi": "Yes, I do, because you never stop trying.",
-						"en": "Yes, I do, because you never stop trying."
+						"vi": "Vì cậu lớn tuổi nhất",
+						"en": "Because he is the oldest"
 					},
 					{
-						"vi": "You will have to study hard and practice every day.",
-						"en": "You will have to study hard and practice every day."
+						"vi": "Vì cậu may mắn",
+						"en": "Because he is lucky"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Thầy tin vì Naruto không bỏ cuộc.",
-						"en": "Not quite. Iruka says yes and gives a reason."
+						"vi": "Đúng. Iruka nói `you never stop trying`.",
+						"en": "Correct. Iruka says `you never stop trying`."
 					},
 					{
-						"vi": "Chưa đúng. Thầy tin vì Naruto không bỏ cuộc.",
-						"en": "Not quite. Iruka says yes and gives a reason."
+						"vi": "Iruka không nói Naruto mạnh nhất.",
+						"en": "Iruka does not say he is the strongest."
 					},
 					{
-						"vi": "Đúng. Thầy tin vì Naruto không bỏ cuộc.",
-						"en": "Correct. Iruka says yes and gives a reason."
+						"vi": "Iruka không nói về tuổi.",
+						"en": "Iruka does not talk about age."
 					},
 					{
-						"vi": "Chưa đúng. Thầy tin vì Naruto không bỏ cuộc.",
-						"en": "Not quite. Iruka says yes and gives a reason."
+						"vi": "Iruka không nói về may mắn.",
+						"en": "Iruka does not talk about luck."
 					}
 				]
 			},
@@ -1065,7 +1160,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-06.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1113,24 +1208,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/naruto-07.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy rủ Naruto làm gì?",
+			"question": "Naruto và Iruka sẽ ăn gì?",
 			"options": [
-				"Đi ăn ramen",
-				"Đi tập phi tiêu",
-				"Đi học bài",
-				"Đi ngủ"
+				"Pizza",
+				"Súp",
+				"Mì ramen",
+				"Bánh"
 			],
-			"answer": "Đi ăn ramen",
+			"answer": "Mì ramen",
 			"optionFeedback": [
-				"Đúng. `let's eat some ramen`.",
-				"Chưa đúng. `let's eat some ramen`.",
-				"Chưa đúng. `let's eat some ramen`.",
-				"Chưa đúng. `let's eat some ramen`."
+				"Iruka không nói pizza.",
+				"Iruka không nói súp.",
+				"Đúng. Iruka nói `let's eat some ramen together`.",
+				"Iruka không nói bánh."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1237,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy rủ Naruto làm gì?",
-					"en": "What does Iruka suggest?"
+					"vi": "Naruto và Iruka sẽ ăn gì?",
+					"en": "What will Naruto and Iruka eat?"
 				},
 				"options": [
 					{
-						"vi": "Đi ăn ramen",
-						"en": "Eating ramen"
+						"vi": "Pizza",
+						"en": "Pizza"
 					},
 					{
-						"vi": "Đi tập phi tiêu",
-						"en": "Training"
+						"vi": "Súp",
+						"en": "Soup"
 					},
 					{
-						"vi": "Đi học bài",
-						"en": "Studying"
+						"vi": "Mì ramen",
+						"en": "Ramen"
 					},
 					{
-						"vi": "Đi ngủ",
-						"en": "Going to bed"
+						"vi": "Bánh",
+						"en": "Cake"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `let's eat some ramen`.",
-						"en": "Correct. He suggests ramen."
+						"vi": "Iruka không nói pizza.",
+						"en": "Iruka does not say pizza."
 					},
 					{
-						"vi": "Chưa đúng. `let's eat some ramen`.",
-						"en": "Not quite. He suggests ramen."
+						"vi": "Iruka không nói súp.",
+						"en": "Iruka does not say soup."
 					},
 					{
-						"vi": "Chưa đúng. `let's eat some ramen`.",
-						"en": "Not quite. He suggests ramen."
+						"vi": "Đúng. Iruka nói `let's eat some ramen together`.",
+						"en": "Correct. Iruka says `let's eat some ramen together`."
 					},
 					{
-						"vi": "Chưa đúng. `let's eat some ramen`.",
-						"en": "Not quite. He suggests ramen."
+						"vi": "Iruka không nói bánh.",
+						"en": "Iruka does not say cake."
 					}
 				]
 			},
@@ -1188,7 +1283,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-lonely-boy/audio/iruka-07.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

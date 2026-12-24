@@ -7,7 +7,7 @@
 		"situation": "Thầy Iruka chia đội. Naruto, Sakura và Sasuke vào Đội Bảy nhưng chưa hợp nhau.",
 		"scene": "/stories/naruto-season-1/team-seven/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/team-seven.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -247,30 +247,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“Listen” = nghe.",
-						"“join” = gia nhập.",
+						"`will join` = sẽ gia nhập. Naruto sắp vào Đội Bảy.",
 						"“today” = hôm nay."
 					],
 					"en": [
 						"“Listen” means pay attention to sound.",
-						"“join” means become a member.",
+						"`will join` means will become a member. Naruto is about to enter Team Seven.",
 						"“today” means this day."
 					]
 				}
 			},
 			"parts": [
 				"",
-				", everyone. Naruto, you will ",
+				", everyone. Naruto, you ",
 				" Team Seven ",
 				"."
 			],
 			"answers": [
 				"Listen",
-				"join",
+				"will join",
 				"today"
 			],
 			"blankFeedback": [
 				"“Listen” = nghe.",
-				"“join” = gia nhập.",
+				"`will join` = sẽ gia nhập. Naruto sắp vào Đội Bảy.",
 				"“today” = hôm nay."
 			],
 			"speaker": "Iruka",
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto vào đội nào?",
-			"options": [
-				"Đội Một",
-				"Đội Bảy",
-				"Đội Ba",
-				"Đội Mười"
-			],
-			"answer": "Đội Bảy",
-			"optionFeedback": [
-				"Chưa đúng. `you will join Team Seven`.",
-				"Đúng. `you will join Team Seven`.",
-				"Chưa đúng. `you will join Team Seven`.",
-				"Chưa đúng. `you will join Team Seven`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto vào đội nào?",
-					"en": "Which team does Naruto join?"
-				},
-				"options": [
-					{
-						"vi": "Đội Một",
-						"en": "Team One"
-					},
-					{
-						"vi": "Đội Bảy",
-						"en": "Team Seven"
-					},
-					{
-						"vi": "Đội Ba",
-						"en": "Team Three"
-					},
-					{
-						"vi": "Đội Mười",
-						"en": "Team Ten"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `you will join Team Seven`.",
-						"en": "Not quite. Team Seven."
-					},
-					{
-						"vi": "Đúng. `you will join Team Seven`.",
-						"en": "Correct. Team Seven."
-					},
-					{
-						"vi": "Chưa đúng. `you will join Team Seven`.",
-						"en": "Not quite. Team Seven."
-					},
-					{
-						"vi": "Chưa đúng. `you will join Team Seven`.",
-						"en": "Not quite. Team Seven."
-					}
-				]
-			},
-			"speaker": "Iruka",
-			"transcript": "Listen, everyone. Naruto, you will join Team Seven today.",
-			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/iruka-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -396,6 +321,85 @@
 				"“else” = khác.",
 				"“on” = trong."
 			],
+			"speaker": "Naruto",
+			"transcript": "Team Seven sounds cool! Who else is on my team?",
+			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/naruto-01.mp3"
+		},
+		{
+			"id": 3,
+			"dialogueLineId": 2,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				1,
+				2
+			],
+			"question": "Naruto sẽ vào đội nào?",
+			"options": [
+				"Đội Năm",
+				"Đội Bảy",
+				"Đội Mười",
+				"Đội Một"
+			],
+			"answer": "Đội Bảy",
+			"optionFeedback": [
+				"Iruka không nói Đội Năm.",
+				"Đúng. Iruka nói `you will join Team Seven today`.",
+				"Iruka không nói Đội Mười.",
+				"Iruka không nói Đội Một."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto sẽ vào đội nào?",
+					"en": "Which team will Naruto join?"
+				},
+				"options": [
+					{
+						"vi": "Đội Năm",
+						"en": "Team Five"
+					},
+					{
+						"vi": "Đội Bảy",
+						"en": "Team Seven"
+					},
+					{
+						"vi": "Đội Mười",
+						"en": "Team Ten"
+					},
+					{
+						"vi": "Đội Một",
+						"en": "Team One"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Iruka không nói Đội Năm.",
+						"en": "Iruka does not say Team Five."
+					},
+					{
+						"vi": "Đúng. Iruka nói `you will join Team Seven today`.",
+						"en": "Correct. Iruka says `you will join Team Seven today`."
+					},
+					{
+						"vi": "Iruka không nói Đội Mười.",
+						"en": "Iruka does not say Team Ten."
+					},
+					{
+						"vi": "Iruka không nói Đội Một.",
+						"en": "Iruka does not say Team One."
+					}
+				]
+			},
 			"speaker": "Naruto",
 			"transcript": "Team Seven sounds cool! Who else is on my team?",
 			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
@@ -455,19 +459,23 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sakura nói câu này để làm gì?",
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Sakura hỏi `why Naruto?` để làm gì?",
 			"options": [
 				"Để khen Naruto",
-				"Để xin đổi thầy",
-				"Để phàn nàn về Naruto",
-				"Để rủ đi ăn"
+				"Để xin thầy mới",
+				"Để nói Naruto là bạn thân",
+				"Để cho thấy cô không vui khi có Naruto"
 			],
-			"answer": "Để phàn nàn về Naruto",
+			"answer": "Để cho thấy cô không vui khi có Naruto",
 			"optionFeedback": [
-				"Chưa đúng. `but why Naruto`.",
-				"Chưa đúng. `but why Naruto`.",
-				"Đúng. `but why Naruto`.",
-				"Chưa đúng. `but why Naruto`."
+				"Sakura không khen Naruto.",
+				"Sakura không xin thầy mới.",
+				"Sakura không nói vậy.",
+				"Đúng. Sakura muốn ở cùng Sasuke hơn."
 			],
 			"localized": {
 				"title": {
@@ -479,8 +487,8 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sakura nói câu này để làm gì?",
-					"en": "Why does Sakura say this?"
+					"vi": "Sakura hỏi `why Naruto?` để làm gì?",
+					"en": "Why does Sakura ask `why Naruto?`"
 				},
 				"options": [
 					{
@@ -488,34 +496,34 @@
 						"en": "To praise Naruto"
 					},
 					{
-						"vi": "Để xin đổi thầy",
-						"en": "To change teachers"
+						"vi": "Để xin thầy mới",
+						"en": "To ask for a new teacher"
 					},
 					{
-						"vi": "Để phàn nàn về Naruto",
-						"en": "To complain about Naruto"
+						"vi": "Để nói Naruto là bạn thân",
+						"en": "To say Naruto is her best friend"
 					},
 					{
-						"vi": "Để rủ đi ăn",
-						"en": "To suggest food"
+						"vi": "Để cho thấy cô không vui khi có Naruto",
+						"en": "To show she is not happy about Naruto"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `but why Naruto`.",
-						"en": "Not quite. She is not happy about him."
+						"vi": "Sakura không khen Naruto.",
+						"en": "Sakura is not praising Naruto."
 					},
 					{
-						"vi": "Chưa đúng. `but why Naruto`.",
-						"en": "Not quite. She is not happy about him."
+						"vi": "Sakura không xin thầy mới.",
+						"en": "Sakura does not ask for a new teacher."
 					},
 					{
-						"vi": "Đúng. `but why Naruto`.",
-						"en": "Correct. She is not happy about him."
+						"vi": "Sakura không nói vậy.",
+						"en": "Sakura does not say that."
 					},
 					{
-						"vi": "Chưa đúng. `but why Naruto`.",
-						"en": "Not quite. She is not happy about him."
+						"vi": "Đúng. Sakura muốn ở cùng Sasuke hơn.",
+						"en": "Correct. Sakura would rather be with Sasuke."
 					}
 				]
 			},
@@ -588,30 +596,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“serious” = nghiêm túc.",
+						"`should be` = nên. Sakura khuyên Naruto nghiêm túc hơn.",
 						"“because” = vì.",
 						"“important” = quan trọng."
 					],
 					"en": [
-						"“serious” means not joking.",
+						"`should be` gives advice. Sakura tells Naruto to be more serious.",
 						"“because” gives a reason.",
 						"“important” means it matters a lot."
 					]
 				}
 			},
 			"parts": [
-				"Then you should be ",
-				", ",
+				"Then you ",
+				" serious, ",
 				" this is ",
 				"."
 			],
 			"answers": [
-				"serious",
+				"should be",
 				"because",
 				"important"
 			],
 			"blankFeedback": [
-				"“serious” = nghiêm túc.",
+				"`should be` = nên. Sakura khuyên Naruto nghiêm túc hơn.",
 				"“because” = vì.",
 				"“important” = quan trọng."
 			],
@@ -626,19 +634,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Then you ___ be serious, because this is important.`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`are should`"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "`should`",
+			"question": "Chọn đáp án đúng: `You ___ stop at a red light.`",
+			"options": [
+				"`must`",
+				"`must to`",
+				"`musts`",
+				"`musting`"
+			],
+			"answer": "`must`",
 			"optionFeedback": [
-				"Đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc."
+				"Đúng. `must` + động từ nguyên mẫu để nói điều bắt buộc.",
+				"Sau `must` không dùng `to`.",
+				"`musts` không phải là từ đúng.",
+				"`musting` không phải là từ đúng."
 			],
 			"localized": {
 				"title": {
@@ -650,43 +662,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Then you ___ be serious, because this is important.`",
-					"en": "Choose the correct word: `Then you ___ be serious, because this is important.`"
+					"vi": "Chọn đáp án đúng: `You ___ stop at a red light.`",
+					"en": "Choose the correct answer: `You ___ stop at a red light.`"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`must`",
+						"en": "`must`"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`must to`",
+						"en": "`must to`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`musts`",
+						"en": "`musts`"
 					},
 					{
-						"vi": "`are should`",
-						"en": "`are should`"
+						"vi": "`musting`",
+						"en": "`musting`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sau `should` dùng động từ gốc.",
-						"en": "Correct. Use the base verb after `should`."
+						"vi": "Đúng. `must` + động từ nguyên mẫu để nói điều bắt buộc.",
+						"en": "Correct. `must` + base verb shows something required."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Sau `must` không dùng `to`.",
+						"en": "Do not use `to` after `must`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`musts` không phải là từ đúng.",
+						"en": "`musts` is not a correct word."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`musting` không phải là từ đúng.",
+						"en": "`musting` is not a correct word."
 					}
 				]
 			},
@@ -699,21 +711,21 @@
 			"id": 9,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke nghĩ gì về đội?",
+			"question": "Sasuke nói `I work better alone` để làm gì?",
 			"options": [
-				"Đội rất vui",
-				"Cần thêm người",
-				"Naruto rất giỏi",
-				"Làm một mình tốt hơn"
+				"Để xin giúp đỡ",
+				"Để khen cả đội",
+				"Để nói cậu thích làm việc một mình",
+				"Để nói cậu bị lạc"
 			],
-			"answer": "Làm một mình tốt hơn",
+			"answer": "Để nói cậu thích làm việc một mình",
 			"optionFeedback": [
-				"Chưa đúng. `I work better alone`.",
-				"Chưa đúng. `I work better alone`.",
-				"Chưa đúng. `I work better alone`.",
-				"Đúng. `I work better alone`."
+				"Sasuke không xin giúp.",
+				"Sasuke không khen đội.",
+				"Đúng. Sasuke không muốn làm việc nhóm.",
+				"Sasuke không bị lạc."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +737,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke nghĩ gì về đội?",
-					"en": "What does Sasuke think?"
+					"vi": "Sasuke nói `I work better alone` để làm gì?",
+					"en": "Why does Sasuke say `I work better alone`?"
 				},
 				"options": [
 					{
-						"vi": "Đội rất vui",
-						"en": "A team is fun"
+						"vi": "Để xin giúp đỡ",
+						"en": "To ask for help"
 					},
 					{
-						"vi": "Cần thêm người",
-						"en": "They need more people"
+						"vi": "Để khen cả đội",
+						"en": "To praise the team"
 					},
 					{
-						"vi": "Naruto rất giỏi",
-						"en": "Naruto is great"
+						"vi": "Để nói cậu thích làm việc một mình",
+						"en": "To say he prefers working alone"
 					},
 					{
-						"vi": "Làm một mình tốt hơn",
-						"en": "He works better alone"
+						"vi": "Để nói cậu bị lạc",
+						"en": "To say he is lost"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `I work better alone`.",
-						"en": "Not quite. He prefers to be alone."
+						"vi": "Sasuke không xin giúp.",
+						"en": "Sasuke does not ask for help."
 					},
 					{
-						"vi": "Chưa đúng. `I work better alone`.",
-						"en": "Not quite. He prefers to be alone."
+						"vi": "Sasuke không khen đội.",
+						"en": "Sasuke does not praise the team."
 					},
 					{
-						"vi": "Chưa đúng. `I work better alone`.",
-						"en": "Not quite. He prefers to be alone."
+						"vi": "Đúng. Sasuke không muốn làm việc nhóm.",
+						"en": "Correct. Sasuke does not want to work in a team."
 					},
 					{
-						"vi": "Đúng. `I work better alone`.",
-						"en": "Correct. He prefers to be alone."
+						"vi": "Sasuke không bị lạc.",
+						"en": "Sasuke is not lost."
 					}
 				]
 			},
@@ -820,6 +832,85 @@
 		},
 		{
 			"id": 11,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Sasuke nói gì về Naruto?",
+			"options": [
+				"Cậu chạy quá nhanh",
+				"Cậu nói quá nhiều",
+				"Cậu ngủ quá muộn",
+				"Cậu ăn quá ít"
+			],
+			"answer": "Cậu nói quá nhiều",
+			"optionFeedback": [
+				"Sasuke không nói về tốc độ chạy.",
+				"Đúng. Sasuke nói `You talk too much`.",
+				"Sasuke không nói về giấc ngủ.",
+				"Sasuke không nói về chuyện ăn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sasuke nói gì về Naruto?",
+					"en": "What does Sasuke say about Naruto?"
+				},
+				"options": [
+					{
+						"vi": "Cậu chạy quá nhanh",
+						"en": "He runs too fast"
+					},
+					{
+						"vi": "Cậu nói quá nhiều",
+						"en": "He talks too much"
+					},
+					{
+						"vi": "Cậu ngủ quá muộn",
+						"en": "He sleeps too late"
+					},
+					{
+						"vi": "Cậu ăn quá ít",
+						"en": "He eats too little"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sasuke không nói về tốc độ chạy.",
+						"en": "Sasuke does not talk about running."
+					},
+					{
+						"vi": "Đúng. Sasuke nói `You talk too much`.",
+						"en": "Correct. Sasuke says `You talk too much`."
+					},
+					{
+						"vi": "Sasuke không nói về giấc ngủ.",
+						"en": "Sasuke does not talk about sleep."
+					},
+					{
+						"vi": "Sasuke không nói về chuyện ăn.",
+						"en": "Sasuke does not talk about eating."
+					}
+				]
+			},
+			"speaker": "Sasuke",
+			"transcript": "You talk too much, so nobody takes you seriously.",
+			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/sasuke-02.mp3"
+		},
+		{
+			"id": 12,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -835,107 +926,32 @@
 				"blankFeedback": {
 					"vi": [
 						"“Stop” = dừng.",
-						"“help” = giúp.",
+						"`have to` = phải. Iruka nói họ bắt buộc phải giúp nhau.",
 						"“other” = người kia."
 					],
 					"en": [
 						"“Stop” means not continue.",
-						"“help” means give support.",
+						"`have to` means must. Iruka says they must help each other.",
 						"“other” means the rest."
 					]
 				}
 			},
 			"parts": [
 				"",
-				" it. You have to ",
-				" each ",
+				" it. You ",
+				" help each ",
 				" on a team."
 			],
 			"answers": [
 				"Stop",
-				"help",
+				"have to",
 				"other"
 			],
 			"blankFeedback": [
 				"“Stop” = dừng.",
-				"“help” = giúp.",
+				"`have to` = phải. Iruka nói họ bắt buộc phải giúp nhau.",
 				"“other” = người kia."
 			],
-			"speaker": "Iruka",
-			"transcript": "Stop it. You have to help each other on a team.",
-			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/iruka-03.mp3"
-		},
-		{
-			"id": 12,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
-			"options": [
-				"Để cho nghỉ học",
-				"Để bảo các em thôi cãi",
-				"Để giải tán đội",
-				"Để khen Sasuke"
-			],
-			"answer": "Để bảo các em thôi cãi",
-			"optionFeedback": [
-				"Chưa đúng. `Stop it`.",
-				"Đúng. `Stop it`.",
-				"Chưa đúng. `Stop it`.",
-				"Chưa đúng. `Stop it`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Iruka say this?"
-				},
-				"options": [
-					{
-						"vi": "Để cho nghỉ học",
-						"en": "To end class"
-					},
-					{
-						"vi": "Để bảo các em thôi cãi",
-						"en": "To stop the fight"
-					},
-					{
-						"vi": "Để giải tán đội",
-						"en": "To break the team"
-					},
-					{
-						"vi": "Để khen Sasuke",
-						"en": "To praise Sasuke"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `Stop it`.",
-						"en": "Not quite. He ends the argument."
-					},
-					{
-						"vi": "Đúng. `Stop it`.",
-						"en": "Correct. He ends the argument."
-					},
-					{
-						"vi": "Chưa đúng. `Stop it`.",
-						"en": "Not quite. He ends the argument."
-					},
-					{
-						"vi": "Chưa đúng. `Stop it`.",
-						"en": "Not quite. He ends the argument."
-					}
-				]
-			},
 			"speaker": "Iruka",
 			"transcript": "Stop it. You have to help each other on a team.",
 			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
@@ -945,21 +961,21 @@
 			"id": 13,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Iruka nói `Stop it. You have to help each other on a team.` Câu đáp nào tự nhiên nhất?",
+			"question": "Sakura sẽ làm gì?",
 			"options": [
-				"Team Seven sounds cool! Who else is on my team?",
-				"I'm happy to be with Sasuke, but why Naruto?",
-				"All right. I will try if the boys try too.",
-				"I don't need a team. I work better alone."
+				"Rời khỏi đội",
+				"Về nhà",
+				"Cố gắng nếu các bạn nam cũng cố gắng",
+				"Xin một đội khác"
 			],
-			"answer": "All right. I will try if the boys try too.",
+			"answer": "Cố gắng nếu các bạn nam cũng cố gắng",
 			"optionFeedback": [
-				"Chưa đúng. Sakura đồng ý cố gắng.",
-				"Chưa đúng. Sakura đồng ý cố gắng.",
-				"Đúng. Sakura đồng ý cố gắng.",
-				"Chưa đúng. Sakura đồng ý cố gắng."
+				"Sakura không rời đội.",
+				"Sakura không về nhà.",
+				"Đúng. Sakura nói `I will try if the boys try too`.",
+				"Sakura không xin đội khác."
 			],
 			"localized": {
 				"title": {
@@ -971,43 +987,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Iruka nói `Stop it. You have to help each other on a team.` Câu đáp nào tự nhiên nhất?",
-					"en": "Iruka says `Stop it. You have to help each other on a team.` Which reply sounds most natural?"
+					"vi": "Sakura sẽ làm gì?",
+					"en": "What will Sakura do?"
 				},
 				"options": [
 					{
-						"vi": "Team Seven sounds cool! Who else is on my team?",
-						"en": "Team Seven sounds cool! Who else is on my team?"
+						"vi": "Rời khỏi đội",
+						"en": "Leave the team"
 					},
 					{
-						"vi": "I'm happy to be with Sasuke, but why Naruto?",
-						"en": "I'm happy to be with Sasuke, but why Naruto?"
+						"vi": "Về nhà",
+						"en": "Go home"
 					},
 					{
-						"vi": "All right. I will try if the boys try too.",
-						"en": "All right. I will try if the boys try too."
+						"vi": "Cố gắng nếu các bạn nam cũng cố gắng",
+						"en": "Try if the boys try too"
 					},
 					{
-						"vi": "I don't need a team. I work better alone.",
-						"en": "I don't need a team. I work better alone."
+						"vi": "Xin một đội khác",
+						"en": "Ask for another team"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Sakura đồng ý cố gắng.",
-						"en": "Not quite. Sakura agrees to try."
+						"vi": "Sakura không rời đội.",
+						"en": "Sakura does not leave the team."
 					},
 					{
-						"vi": "Chưa đúng. Sakura đồng ý cố gắng.",
-						"en": "Not quite. Sakura agrees to try."
+						"vi": "Sakura không về nhà.",
+						"en": "Sakura does not go home."
 					},
 					{
-						"vi": "Đúng. Sakura đồng ý cố gắng.",
-						"en": "Correct. Sakura agrees to try."
+						"vi": "Đúng. Sakura nói `I will try if the boys try too`.",
+						"en": "Correct. Sakura says `I will try if the boys try too`."
 					},
 					{
-						"vi": "Chưa đúng. Sakura đồng ý cố gắng.",
-						"en": "Not quite. Sakura agrees to try."
+						"vi": "Sakura không xin đội khác.",
+						"en": "Sakura does not ask for another team."
 					}
 				]
 			},
@@ -1066,6 +1082,85 @@
 		},
 		{
 			"id": 15,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				11,
+				12
+			],
+			"question": "Sakura nói `I will try if the boys try too.` Câu đáp nào hợp nhất?",
+			"options": [
+				"Fine. Let's give it a chance.",
+				"I do not like ramen.",
+				"The test is difficult.",
+				"Naruto is not here."
+			],
+			"answer": "Fine. Let's give it a chance.",
+			"optionFeedback": [
+				"Đúng. Sasuke miễn cưỡng đồng ý thử.",
+				"Câu này không liên quan.",
+				"Câu này không trả lời Sakura.",
+				"Naruto đang ở đó."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sakura nói `I will try if the boys try too.` Câu đáp nào hợp nhất?",
+					"en": "Sakura says `I will try if the boys try too.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Fine. Let's give it a chance.",
+						"en": "Fine. Let's give it a chance."
+					},
+					{
+						"vi": "I do not like ramen.",
+						"en": "I do not like ramen."
+					},
+					{
+						"vi": "The test is difficult.",
+						"en": "The test is difficult."
+					},
+					{
+						"vi": "Naruto is not here.",
+						"en": "Naruto is not here."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Sasuke miễn cưỡng đồng ý thử.",
+						"en": "Correct. Sasuke reluctantly agrees to try."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
+					},
+					{
+						"vi": "Câu này không trả lời Sakura.",
+						"en": "This does not answer Sakura."
+					},
+					{
+						"vi": "Naruto đang ở đó.",
+						"en": "Naruto is there."
+					}
+				]
+			},
+			"speaker": "Sasuke",
+			"transcript": "Fine. I will work with them for now.",
+			"scene": "/stories/naruto-season-1/team-seven/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/sasuke-03.mp3"
+		},
+		{
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1113,24 +1208,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/naruto-04.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mai cả đội sẽ gặp ai?",
+			"question": "Khi nào họ gặp thầy mới?",
 			"options": [
-				"Thầy mới",
-				"Bạn mới",
-				"Phụ huynh",
-				"Hokage"
+				"Tối nay",
+				"Tuần sau",
+				"Trong một giờ",
+				"Ngày mai"
 			],
-			"answer": "Thầy mới",
+			"answer": "Ngày mai",
 			"optionFeedback": [
-				"Đúng. `your new teacher`.",
-				"Chưa đúng. `your new teacher`.",
-				"Chưa đúng. `your new teacher`.",
-				"Chưa đúng. `your new teacher`."
+				"Iruka không nói tối nay.",
+				"Iruka không nói tuần sau.",
+				"Iruka không nói một giờ nữa.",
+				"Đúng. Iruka nói `tomorrow`."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1237,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mai cả đội sẽ gặp ai?",
-					"en": "Who will they meet tomorrow?"
+					"vi": "Khi nào họ gặp thầy mới?",
+					"en": "When will they meet their new teacher?"
 				},
 				"options": [
 					{
-						"vi": "Thầy mới",
-						"en": "Their new teacher"
+						"vi": "Tối nay",
+						"en": "Tonight"
 					},
 					{
-						"vi": "Bạn mới",
-						"en": "A new friend"
+						"vi": "Tuần sau",
+						"en": "Next week"
 					},
 					{
-						"vi": "Phụ huynh",
-						"en": "Their parents"
+						"vi": "Trong một giờ",
+						"en": "In an hour"
 					},
 					{
-						"vi": "Hokage",
-						"en": "The Hokage"
+						"vi": "Ngày mai",
+						"en": "Tomorrow"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `your new teacher`.",
-						"en": "Correct. A new teacher."
+						"vi": "Iruka không nói tối nay.",
+						"en": "Iruka does not say tonight."
 					},
 					{
-						"vi": "Chưa đúng. `your new teacher`.",
-						"en": "Not quite. A new teacher."
+						"vi": "Iruka không nói tuần sau.",
+						"en": "Iruka does not say next week."
 					},
 					{
-						"vi": "Chưa đúng. `your new teacher`.",
-						"en": "Not quite. A new teacher."
+						"vi": "Iruka không nói một giờ nữa.",
+						"en": "Iruka does not say in an hour."
 					},
 					{
-						"vi": "Chưa đúng. `your new teacher`.",
-						"en": "Not quite. A new teacher."
+						"vi": "Đúng. Iruka nói `tomorrow`.",
+						"en": "Correct. Iruka says `tomorrow`."
 					}
 				]
 			},
@@ -1188,7 +1283,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/team-seven/audio/iruka-04.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

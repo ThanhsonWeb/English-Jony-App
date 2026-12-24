@@ -7,7 +7,7 @@
 		"situation": "Bố về, cả nhà tổ chức sinh nhật. Noah kể chuyện làm rớt bánh, bố ôm con vào lòng.",
 		"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
 		"thumbnail": "/stories/a-small-surprise/thumbnails/the-best-gift.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ bảo bố làm gì trước khi vào phòng?",
-			"options": [
-				"Cởi giày",
-				"Nhắm mắt",
-				"Rửa tay",
-				"Gõ cửa"
-			],
-			"answer": "Nhắm mắt",
-			"optionFeedback": [
-				"Mẹ nói nhắm mắt.",
-				"Đúng. `Close your eyes`.",
-				"Mẹ nói nhắm mắt.",
-				"Không ai nhắc gõ cửa."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ bảo bố làm gì trước khi vào phòng?",
-					"en": "What must Dad do before coming in?"
-				},
-				"options": [
-					{
-						"vi": "Cởi giày",
-						"en": "Take off his shoes"
-					},
-					{
-						"vi": "Nhắm mắt",
-						"en": "Close his eyes"
-					},
-					{
-						"vi": "Rửa tay",
-						"en": "Wash his hands"
-					},
-					{
-						"vi": "Gõ cửa",
-						"en": "Knock"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Mẹ nói nhắm mắt.",
-						"en": "She says close your eyes."
-					},
-					{
-						"vi": "Đúng. `Close your eyes`.",
-						"en": "Correct. Close his eyes."
-					},
-					{
-						"vi": "Mẹ nói nhắm mắt.",
-						"en": "She says close your eyes."
-					},
-					{
-						"vi": "Không ai nhắc gõ cửa.",
-						"en": "Nobody mentions knocking."
-					}
-				]
-			},
-			"speaker": "Mom",
-			"transcript": "Happy birthday! Close your eyes before you come into the room.",
-			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/mom-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -370,31 +295,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“hope” = mong.",
-						"“spent” = đã tiêu.",
-						"“money” = tiền."
+						"`spent too much` = đã tiêu quá nhiều. Bố lo mọi người tốn kém."
 					],
 					"en": [
 						"“hope” means wish.",
-						"“spent” is the past of spend.",
-						"“money” buys things."
+						"`spent too much` means used a lot of money. Dad worries about the cost."
 					]
 				}
 			},
 			"parts": [
 				"All right, but I ",
 				" you haven't ",
-				" too much ",
-				"."
+				" money."
 			],
 			"answers": [
 				"hope",
-				"spent",
-				"money"
+				"spent too much"
 			],
 			"blankFeedback": [
 				"“hope” = mong.",
-				"“spent” = đã tiêu.",
-				"“money” = tiền."
+				"`spent too much` = đã tiêu quá nhiều. Bố lo mọi người tốn kém."
 			],
 			"speaker": "Dad",
 			"transcript": "All right, but I hope you haven't spent too much money.",
@@ -402,24 +322,28 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Bố nói câu này để làm gì?",
-			"options": [
-				"Để xin thêm tiền",
-				"Để từ chối sinh nhật",
-				"Để mong cả nhà đừng tốn kém",
-				"Để hỏi giá bánh"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để mong cả nhà đừng tốn kém",
+			"question": "Bố nói `I hope you haven't spent too much money` để làm gì?",
+			"options": [
+				"Để xin tiền",
+				"Để nói quà rất rẻ",
+				"Để bảo mẹ rời đi",
+				"Để cho thấy bố lo chi phí"
+			],
+			"answer": "Để cho thấy bố lo chi phí",
 			"optionFeedback": [
-				"Bố không xin.",
-				"Bố đồng ý nhắm mắt.",
-				"Đúng. `haven't spent too much`.",
-				"Bố chưa thấy bánh."
+				"Bố không xin tiền.",
+				"Bố không nói về quà rẻ.",
+				"Bố không bảo mẹ rời đi.",
+				"Đúng. Bố không muốn gia đình tốn kém."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Bố nói câu này để làm gì?",
-					"en": "Why does Dad say this?"
+					"vi": "Bố nói `I hope you haven't spent too much money` để làm gì?",
+					"en": "Why does Dad say `I hope you haven't spent too much money`?"
 				},
 				"options": [
 					{
-						"vi": "Để xin thêm tiền",
+						"vi": "Để xin tiền",
 						"en": "To ask for money"
 					},
 					{
-						"vi": "Để từ chối sinh nhật",
-						"en": "To refuse the party"
+						"vi": "Để nói quà rất rẻ",
+						"en": "To say gifts are cheap"
 					},
 					{
-						"vi": "Để mong cả nhà đừng tốn kém",
-						"en": "To hope they did not spend much"
+						"vi": "Để bảo mẹ rời đi",
+						"en": "To tell Mom to leave"
 					},
 					{
-						"vi": "Để hỏi giá bánh",
-						"en": "To ask the cake price"
+						"vi": "Để cho thấy bố lo chi phí",
+						"en": "To show he worries about the cost"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Bố không xin.",
-						"en": "He does not ask."
+						"vi": "Bố không xin tiền.",
+						"en": "Dad does not ask for money."
 					},
 					{
-						"vi": "Bố đồng ý nhắm mắt.",
-						"en": "He agrees."
+						"vi": "Bố không nói về quà rẻ.",
+						"en": "Dad does not talk about cheap gifts."
 					},
 					{
-						"vi": "Đúng. `haven't spent too much`.",
-						"en": "Correct. About spending."
+						"vi": "Bố không bảo mẹ rời đi.",
+						"en": "Dad does not tell Mom to leave."
 					},
 					{
-						"vi": "Bố chưa thấy bánh.",
-						"en": "He has not seen it."
+						"vi": "Đúng. Bố không muốn gia đình tốn kém.",
+						"en": "Correct. Dad does not want the family to spend too much."
 					}
 				]
 			},
@@ -477,7 +401,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +449,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-01.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +497,28 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Bố thấy bánh thế nào?",
-			"options": [
-				"Nhìn ngon",
-				"Quá ngọt",
-				"Bị cháy",
-				"Quá mắc"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Nhìn ngon",
+			"question": "Noah và mẹ đã làm gì cho bố?",
+			"options": [
+				"Những chiếc bánh nhỏ",
+				"Một cái pizza lớn",
+				"Chỉ một tấm thiệp",
+				"Một chiếc áo mới"
+			],
+			"answer": "Những chiếc bánh nhỏ",
 			"optionFeedback": [
-				"Đúng. `They look delicious`.",
-				"Bố chưa ăn.",
-				"Bố khen bánh.",
-				"Bánh tự làm."
+				"Đúng. Noah nói `We made these little cakes`.",
+				"Họ không làm pizza.",
+				"Họ làm cả bánh, không chỉ thiệp.",
+				"Họ không mua áo."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +530,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Bố thấy bánh thế nào?",
-					"en": "What does Dad think of the cakes?"
+					"vi": "Noah và mẹ đã làm gì cho bố?",
+					"en": "What did Noah and Mom make for Dad?"
 				},
 				"options": [
 					{
-						"vi": "Nhìn ngon",
-						"en": "They look delicious"
+						"vi": "Những chiếc bánh nhỏ",
+						"en": "Little cakes"
 					},
 					{
-						"vi": "Quá ngọt",
-						"en": "Too sweet"
+						"vi": "Một cái pizza lớn",
+						"en": "A big pizza"
 					},
 					{
-						"vi": "Bị cháy",
-						"en": "Burned"
+						"vi": "Chỉ một tấm thiệp",
+						"en": "Only a card"
 					},
 					{
-						"vi": "Quá mắc",
-						"en": "Too dear"
+						"vi": "Một chiếc áo mới",
+						"en": "A new shirt"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `They look delicious`.",
-						"en": "Correct. Delicious."
+						"vi": "Đúng. Noah nói `We made these little cakes`.",
+						"en": "Correct. Noah says `We made these little cakes`."
 					},
 					{
-						"vi": "Bố chưa ăn.",
-						"en": "He has not tried them."
+						"vi": "Họ không làm pizza.",
+						"en": "They did not make pizza."
 					},
 					{
-						"vi": "Bố khen bánh.",
-						"en": "He praises them."
+						"vi": "Họ làm cả bánh, không chỉ thiệp.",
+						"en": "They made cakes, not only a card."
 					},
 					{
-						"vi": "Bánh tự làm.",
-						"en": "They are homemade."
+						"vi": "Họ không mua áo.",
+						"en": "They did not buy a shirt."
 					}
 				]
 			},
@@ -646,6 +574,81 @@
 			"transcript": "Wow! They look delicious. This is such a lovely surprise.",
 			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Chuyện gì đã xảy ra với chiếc bánh lớn?",
+			"options": [
+				"Nó bị cháy",
+				"Mẹ ăn mất",
+				"Noah làm rơi nó",
+				"Nó quá ngọt"
+			],
+			"answer": "Noah làm rơi nó",
+			"optionFeedback": [
+				"Không ai nói bánh bị cháy.",
+				"Mẹ không ăn bánh.",
+				"Đúng. Noah nói `I dropped it`.",
+				"Không ai nói bánh quá ngọt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chuyện gì đã xảy ra với chiếc bánh lớn?",
+					"en": "What happened to the bigger cake?"
+				},
+				"options": [
+					{
+						"vi": "Nó bị cháy",
+						"en": "It burned"
+					},
+					{
+						"vi": "Mẹ ăn mất",
+						"en": "Mom ate it"
+					},
+					{
+						"vi": "Noah làm rơi nó",
+						"en": "Noah dropped it"
+					},
+					{
+						"vi": "Nó quá ngọt",
+						"en": "It was too sweet"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Không ai nói bánh bị cháy.",
+						"en": "Nobody says it burned."
+					},
+					{
+						"vi": "Mẹ không ăn bánh.",
+						"en": "Mom did not eat it."
+					},
+					{
+						"vi": "Đúng. Noah nói `I dropped it`.",
+						"en": "Correct. Noah says `I dropped it`."
+					},
+					{
+						"vi": "Không ai nói bánh quá ngọt.",
+						"en": "Nobody says it was too sweet."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "We made a bigger cake first, but I dropped it.",
+			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/noah-02.mp3"
 		},
 		{
 			"id": 8,
@@ -712,30 +715,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“thought” = đã tưởng.",
-						"“disappointed” = thất vọng.",
+						"`would be disappointed` = sẽ thất vọng. Noah đoán bố sẽ không hài lòng.",
 						"“small” = nhỏ."
 					],
 					"en": [
 						"“thought” is the past of think.",
-						"“disappointed” means let down.",
+						"`would be disappointed` means would feel let down. Noah guessed Dad would not be happy.",
 						"“small” means not big."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" you would be ",
+				" you ",
 				" because these are so ",
 				"."
 			],
 			"answers": [
 				"thought",
-				"disappointed",
+				"would be disappointed",
 				"small"
 			],
 			"blankFeedback": [
 				"“thought” = đã tưởng.",
-				"“disappointed” = thất vọng.",
+				"`would be disappointed` = sẽ thất vọng. Noah đoán bố sẽ không hài lòng.",
 				"“small” = nhỏ."
 			],
 			"speaker": "Noah",
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I thought you would be disappointed ___ these are so small.`",
-			"options": [
-				"`so`",
-				"`but`",
-				"`than`",
-				"`because`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`because`",
+			"question": "Chọn từ đúng: `___ it was raining, we went out.`",
+			"options": [
+				"`Because`",
+				"`Although`",
+				"`So`",
+				"`Or`"
+			],
+			"answer": "`Although`",
 			"optionFeedback": [
-				"`so` chỉ kết quả.",
-				"`but` nối ý trái nhau.",
-				"`than` dùng để so sánh.",
-				"Đúng. `because` nêu lý do."
+				"`Because` chỉ lý do, không hợp vì hai ý trái ngược.",
+				"Đúng. `Although` nối hai ý trái ngược: trời mưa nhưng vẫn đi.",
+				"`So` chỉ kết quả, không đứng đầu câu như vậy.",
+				"`Or` chỉ lựa chọn."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I thought you would be disappointed ___ these are so small.`",
-					"en": "Choose the correct word: `I thought you would be disappointed ___ these are so small.`"
+					"vi": "Chọn từ đúng: `___ it was raining, we went out.`",
+					"en": "Choose the correct word: `___ it was raining, we went out.`"
 				},
 				"options": [
 					{
-						"vi": "`so`",
-						"en": "`so`"
+						"vi": "`Because`",
+						"en": "`Because`"
 					},
 					{
-						"vi": "`but`",
-						"en": "`but`"
+						"vi": "`Although`",
+						"en": "`Although`"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "`So`",
+						"en": "`So`"
 					},
 					{
-						"vi": "`because`",
-						"en": "`because`"
+						"vi": "`Or`",
+						"en": "`Or`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`so` chỉ kết quả.",
-						"en": "`so` shows a result."
+						"vi": "`Because` chỉ lý do, không hợp vì hai ý trái ngược.",
+						"en": "`Because` shows a reason, but the two ideas contrast."
 					},
 					{
-						"vi": "`but` nối ý trái nhau.",
-						"en": "`but` joins opposite ideas."
+						"vi": "Đúng. `Although` nối hai ý trái ngược: trời mưa nhưng vẫn đi.",
+						"en": "Correct. `Although` joins contrast: it rained but they went out."
 					},
 					{
-						"vi": "`than` dùng để so sánh.",
-						"en": "`than` compares."
+						"vi": "`So` chỉ kết quả, không đứng đầu câu như vậy.",
+						"en": "`So` shows a result and does not start this sentence."
 					},
 					{
-						"vi": "Đúng. `because` nêu lý do.",
-						"en": "Correct. `because` gives a reason."
+						"vi": "`Or` chỉ lựa chọn.",
+						"en": "`Or` shows a choice."
 					}
 				]
 			},
@@ -868,6 +875,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Noah nói `I thought you would be disappointed.` Câu đáp nào hợp nhất?",
+			"options": [
+				"No, I'm very proud of you.",
+				"Yes, they are too small.",
+				"I'll buy a bigger cake.",
+				"Please close your eyes."
+			],
+			"answer": "No, I'm very proud of you.",
+			"optionFeedback": [
+				"Đúng. Bố không thất vọng mà còn tự hào.",
+				"Bố không chê bánh nhỏ.",
+				"Bố không định mua bánh khác.",
+				"Câu này không liên quan."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah nói `I thought you would be disappointed.` Câu đáp nào hợp nhất?",
+					"en": "Noah says `I thought you would be disappointed.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "No, I'm very proud of you.",
+						"en": "No, I'm very proud of you."
+					},
+					{
+						"vi": "Yes, they are too small.",
+						"en": "Yes, they are too small."
+					},
+					{
+						"vi": "I'll buy a bigger cake.",
+						"en": "I'll buy a bigger cake."
+					},
+					{
+						"vi": "Please close your eyes.",
+						"en": "Please close your eyes."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Bố không thất vọng mà còn tự hào.",
+						"en": "Correct. Dad is proud, not disappointed."
+					},
+					{
+						"vi": "Bố không chê bánh nhỏ.",
+						"en": "Dad does not complain about the size."
+					},
+					{
+						"vi": "Bố không định mua bánh khác.",
+						"en": "Dad does not plan to buy another cake."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
+					}
+				]
+			},
+			"speaker": "Dad",
+			"transcript": "Why would I be upset when you tried so hard?",
+			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-04.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,7 +1001,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/mom-02.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,108 +1016,33 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“read” = đọc.",
+						"`should read` = nên đọc. Bố muốn Noah đọc thiệp cho mình nghe.",
 						"“while” = trong lúc.",
 						"“beside” = bên cạnh."
 					],
 					"en": [
-						"“read” means say written words.",
+						"`should read` means ought to read. Dad wants Noah to read the card aloud.",
 						"“while” means at the same time.",
 						"“beside” means next to."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
+				"You ",
 				" it to me ",
 				" I sit ",
 				" you."
 			],
 			"answers": [
-				"read",
+				"should read",
 				"while",
 				"beside"
 			],
 			"blankFeedback": [
-				"“read” = đọc.",
+				"`should read` = nên đọc. Bố muốn Noah đọc thiệp cho mình nghe.",
 				"“while” = trong lúc.",
 				"“beside” = bên cạnh."
 			],
-			"speaker": "Dad",
-			"transcript": "You should read it to me while I sit beside you.",
-			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-best-gift/audio/dad-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ read it to me.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should reading`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ read it to me.`",
-					"en": "Choose the correct word: `You ___ read it to me.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should reading`",
-						"en": "`should reading`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
 			"speaker": "Dad",
 			"transcript": "You should read it to me while I sit beside you.",
 			"scene": "/stories/a-small-surprise/the-best-gift/bg.webp",
@@ -1089,21 +1100,25 @@
 			"id": 16,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Bố nói `You should read it to me while I sit beside you.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I dropped the bigger cake.",
-				"Close your eyes.",
-				"Dear Dad, you always help me when things are difficult.",
-				"They look delicious."
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "Dear Dad, you always help me when things are difficult.",
+			"question": "Noah viết gì trong thiệp?",
+			"options": [
+				"Bố luôn mua quà",
+				"Bố luôn giúp cậu khi khó khăn",
+				"Bố rất cao",
+				"Bố nấu ăn rất ngon"
+			],
+			"answer": "Bố luôn giúp cậu khi khó khăn",
 			"optionFeedback": [
-				"Đã kể rồi.",
-				"Đây là lời mẹ.",
-				"Đúng. Noah bắt đầu đọc thiệp.",
-				"Đây là lời bố."
+				"Noah không nhắc đến quà.",
+				"Đúng. Noah viết `you always help me when things are difficult`.",
+				"Noah không nói bố cao.",
+				"Noah không nói về nấu ăn."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1130,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Bố nói `You should read it to me while I sit beside you.` Câu đáp nào tự nhiên nhất?",
-					"en": "Dad says `You should read it to me while I sit beside you.` Which reply sounds most natural?"
+					"vi": "Noah viết gì trong thiệp?",
+					"en": "What does Noah say in his message?"
 				},
 				"options": [
 					{
-						"vi": "I dropped the bigger cake.",
-						"en": "I dropped the bigger cake."
+						"vi": "Bố luôn mua quà",
+						"en": "Dad always buys gifts"
 					},
 					{
-						"vi": "Close your eyes.",
-						"en": "Close your eyes."
+						"vi": "Bố luôn giúp cậu khi khó khăn",
+						"en": "Dad always helps him when things are hard"
 					},
 					{
-						"vi": "Dear Dad, you always help me when things are difficult.",
-						"en": "Dear Dad, you always help me when things are difficult."
+						"vi": "Bố rất cao",
+						"en": "Dad is very tall"
 					},
 					{
-						"vi": "They look delicious.",
-						"en": "They look delicious."
+						"vi": "Bố nấu ăn rất ngon",
+						"en": "Dad cooks very well"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đã kể rồi.",
-						"en": "Already told."
+						"vi": "Noah không nhắc đến quà.",
+						"en": "Noah does not mention gifts."
 					},
 					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
+						"vi": "Đúng. Noah viết `you always help me when things are difficult`.",
+						"en": "Correct. Noah writes `you always help me when things are difficult`."
 					},
 					{
-						"vi": "Đúng. Noah bắt đầu đọc thiệp.",
-						"en": "Correct. He starts reading."
+						"vi": "Noah không nói bố cao.",
+						"en": "Noah does not say Dad is tall."
 					},
 					{
-						"vi": "Đây là lời bố.",
-						"en": "That is Dad's line."
+						"vi": "Noah không nói về nấu ăn.",
+						"en": "Noah does not mention cooking."
 					}
 				]
 			},
@@ -1166,19 +1181,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Bố nói câu này để làm gì?",
+			"question": "Bố nói `That is the nicest message anyone has ever given me` để làm gì?",
 			"options": [
-				"Để chê lời chúc dài",
-				"Để xin tấm thiệp khác",
-				"Để hỏi ai viết",
-				"Để nói mình rất xúc động"
+				"Để nói thiệp quá dài",
+				"Để nhờ Noah viết thêm",
+				"Để nói bố không hiểu",
+				"Để cho thấy bố rất yêu tấm thiệp"
 			],
-			"answer": "Để nói mình rất xúc động",
+			"answer": "Để cho thấy bố rất yêu tấm thiệp",
 			"optionFeedback": [
-				"Bố đang khen.",
-				"Bố rất thích.",
-				"Bố biết con viết.",
-				"Đúng. `the nicest message`."
+				"Bố không nói thiệp dài.",
+				"Bố không nhờ viết thêm.",
+				"Bố hiểu và rất cảm động.",
+				"Đúng. Bố rất xúc động và vui."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1205,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Bố nói câu này để làm gì?",
-					"en": "Why does Dad say this?"
+					"vi": "Bố nói `That is the nicest message anyone has ever given me` để làm gì?",
+					"en": "Why does Dad say `That is the nicest message anyone has ever given me`?"
 				},
 				"options": [
 					{
-						"vi": "Để chê lời chúc dài",
-						"en": "To say it is too long"
+						"vi": "Để nói thiệp quá dài",
+						"en": "To say the message is too long"
 					},
 					{
-						"vi": "Để xin tấm thiệp khác",
-						"en": "To ask for another"
+						"vi": "Để nhờ Noah viết thêm",
+						"en": "To ask Noah to write more"
 					},
 					{
-						"vi": "Để hỏi ai viết",
-						"en": "To ask who wrote it"
+						"vi": "Để nói bố không hiểu",
+						"en": "To say he does not understand"
 					},
 					{
-						"vi": "Để nói mình rất xúc động",
-						"en": "To show he is touched"
+						"vi": "Để cho thấy bố rất yêu tấm thiệp",
+						"en": "To show how much he loves the message"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Bố đang khen.",
-						"en": "He is praising it."
+						"vi": "Bố không nói thiệp dài.",
+						"en": "Dad does not say it is long."
 					},
 					{
-						"vi": "Bố rất thích.",
-						"en": "He loves it."
+						"vi": "Bố không nhờ viết thêm.",
+						"en": "Dad does not ask for more."
 					},
 					{
-						"vi": "Bố biết con viết.",
-						"en": "He knows."
+						"vi": "Bố hiểu và rất cảm động.",
+						"en": "Dad understands and is moved."
 					},
 					{
-						"vi": "Đúng. `the nicest message`.",
-						"en": "Correct. He is touched."
+						"vi": "Đúng. Bố rất xúc động và vui.",
+						"en": "Correct. Dad is very touched and happy."
 					}
 				]
 			},
@@ -1287,21 +1302,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah hỏi `So you like it more than an expensive present?` Câu đáp nào tự nhiên nhất?",
+			"question": "Món quà tuyệt nhất với bố là gì?",
 			"options": [
-				"Much more. Spending today with you is the best gift.",
-				"They look delicious.",
-				"All right.",
-				"I'm glad you weren't hurt."
+				"Một chiếc đồng hồ",
+				"Một chiếc bánh lớn",
+				"Dành ngày hôm nay với Noah",
+				"Một cuốn sách mới"
 			],
-			"answer": "Much more. Spending today with you is the best gift.",
+			"answer": "Dành ngày hôm nay với Noah",
 			"optionFeedback": [
-				"Đúng. Bố khẳng định quà quý nhất.",
-				"Không đáp câu hỏi.",
-				"Quá lạc ý.",
-				"Nói về chuyện rớt bánh."
+				"Noah đã không mua đồng hồ.",
+				"Chiếc bánh lớn đã bị rơi.",
+				"Đúng. Bố nói `Spending today with you is the best gift`.",
+				"Không ai nhắc đến sách mới."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1328,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah hỏi `So you like it more than an expensive present?` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah asks `So you like it more than an expensive present?` Which reply sounds most natural?"
+					"vi": "Món quà tuyệt nhất với bố là gì?",
+					"en": "What is the best gift for Dad?"
 				},
 				"options": [
 					{
-						"vi": "Much more. Spending today with you is the best gift.",
-						"en": "Much more. Spending today with you is the best gift."
+						"vi": "Một chiếc đồng hồ",
+						"en": "A watch"
 					},
 					{
-						"vi": "They look delicious.",
-						"en": "They look delicious."
+						"vi": "Một chiếc bánh lớn",
+						"en": "A big cake"
 					},
 					{
-						"vi": "All right.",
-						"en": "All right."
+						"vi": "Dành ngày hôm nay với Noah",
+						"en": "Spending today with Noah"
 					},
 					{
-						"vi": "I'm glad you weren't hurt.",
-						"en": "I'm glad you weren't hurt."
+						"vi": "Một cuốn sách mới",
+						"en": "A new book"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Bố khẳng định quà quý nhất.",
-						"en": "Correct. Time together wins."
+						"vi": "Noah đã không mua đồng hồ.",
+						"en": "Noah did not buy a watch."
 					},
 					{
-						"vi": "Không đáp câu hỏi.",
-						"en": "This does not answer."
+						"vi": "Chiếc bánh lớn đã bị rơi.",
+						"en": "The big cake fell."
 					},
 					{
-						"vi": "Quá lạc ý.",
-						"en": "This does not fit."
+						"vi": "Đúng. Bố nói `Spending today with you is the best gift`.",
+						"en": "Correct. Dad says `Spending today with you is the best gift`."
 					},
 					{
-						"vi": "Nói về chuyện rớt bánh.",
-						"en": "About the fall."
+						"vi": "Không ai nhắc đến sách mới.",
+						"en": "Nobody mentions a new book."
 					}
 				]
 			},

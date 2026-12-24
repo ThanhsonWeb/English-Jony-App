@@ -23,28 +23,28 @@ const aLittleLie = {
 		{
 			dialogueId: "the-broken-window",
 			title: "Ô cửa sổ bị vỡ",
-			thumbnail: "/stories/a-little-lie/thumbnails/the-broken-window.png",
+			thumbnail: "/stories/a-little-lie/thumbnails/the-broken-window.webp",
 			situation:
 				"Noah vô tình làm vỡ cửa sổ khi chơi bóng. Cậu sợ mẹ phát hiện.",
 		},
 		{
 			dialogueId: "a-little-lie",
 			title: "Lời nói dối nhỏ",
-			thumbnail: "/stories/a-little-lie/thumbnails/a-little-lie.png",
+			thumbnail: "/stories/a-little-lie/thumbnails/a-little-lie.webp",
 			situation:
 				"Mẹ hỏi về cửa sổ bị vỡ. Vì sợ bị mắng, Noah nói dối rằng mình không biết.",
 		},
 		{
 			dialogueId: "the-heavy-feeling",
 			title: "Cảm giác day dứt",
-			thumbnail: "/stories/a-little-lie/thumbnails/the-heavy-feeling.png",
+			thumbnail: "/stories/a-little-lie/thumbnails/the-heavy-feeling.webp",
 			situation:
 				"Noah cảm thấy day dứt khi thấy mẹ lo lắng. Cậu muốn nói ra sự thật.",
 		},
 		{
 			dialogueId: "telling-the-truth",
 			title: "Nói ra sự thật",
-			thumbnail: "/stories/a-little-lie/thumbnails/telling-the-truth.png",
+			thumbnail: "/stories/a-little-lie/thumbnails/telling-the-truth.webp",
 			situation:
 				"Noah thú nhận và xin lỗi mẹ. Cậu hiểu rằng trung thực quan trọng hơn che giấu sai lầm.",
 		},

@@ -7,7 +7,7 @@
 		"situation": "Shinichi tỉnh dậy trong cơ thể trẻ con và tìm tiến sĩ Agasa để cầu cứu.",
 		"scene": "/stories/conan-season-1/a-small-body/bg.webp",
 		"thumbnail": "/stories/conan-season-1/thumbnails/a-small-body.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -284,19 +284,19 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Cậu bé định tìm ai?",
+			"question": "Conan muốn tìm ai?",
 			"options": [
+				"Giáo viên của cậu",
+				"Mẹ của cậu",
 				"Ran",
-				"Tiến sĩ Agasa",
-				"Cảnh sát",
-				"Thầy giáo"
+				"Tiến sĩ Agasa"
 			],
 			"answer": "Tiến sĩ Agasa",
 			"optionFeedback": [
-				"Chưa đúng. `If I find Dr. Agasa`.",
-				"Đúng. `If I find Dr. Agasa`.",
-				"Chưa đúng. `If I find Dr. Agasa`.",
-				"Chưa đúng. `If I find Dr. Agasa`."
+				"Conan không nhắc đến giáo viên.",
+				"Conan không nhắc đến mẹ.",
+				"Conan không nói muốn tìm Ran.",
+				"Đúng. Conan nói `If I find Dr. Agasa, he will listen`."
 			],
 			"localized": {
 				"title": {
@@ -308,10 +308,18 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Cậu bé định tìm ai?",
-					"en": "Who does the boy want to find?"
+					"vi": "Conan muốn tìm ai?",
+					"en": "Who does Conan want to find?"
 				},
 				"options": [
+					{
+						"vi": "Giáo viên của cậu",
+						"en": "His teacher"
+					},
+					{
+						"vi": "Mẹ của cậu",
+						"en": "His mother"
+					},
 					{
 						"vi": "Ran",
 						"en": "Ran"
@@ -319,32 +327,24 @@
 					{
 						"vi": "Tiến sĩ Agasa",
 						"en": "Dr. Agasa"
-					},
-					{
-						"vi": "Cảnh sát",
-						"en": "The police"
-					},
-					{
-						"vi": "Thầy giáo",
-						"en": "His teacher"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `If I find Dr. Agasa`.",
-						"en": "Not quite. He looks for Dr. Agasa."
+						"vi": "Conan không nhắc đến giáo viên.",
+						"en": "Conan does not mention a teacher."
 					},
 					{
-						"vi": "Đúng. `If I find Dr. Agasa`.",
-						"en": "Correct. He looks for Dr. Agasa."
+						"vi": "Conan không nhắc đến mẹ.",
+						"en": "Conan does not mention his mother."
 					},
 					{
-						"vi": "Chưa đúng. `If I find Dr. Agasa`.",
-						"en": "Not quite. He looks for Dr. Agasa."
+						"vi": "Conan không nói muốn tìm Ran.",
+						"en": "Conan does not say he wants Ran."
 					},
 					{
-						"vi": "Chưa đúng. `If I find Dr. Agasa`.",
-						"en": "Not quite. He looks for Dr. Agasa."
+						"vi": "Đúng. Conan nói `If I find Dr. Agasa, he will listen`.",
+						"en": "Correct. Conan says `If I find Dr. Agasa, he will listen`."
 					}
 				]
 			},
@@ -407,19 +407,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Cậu bé nói câu này để làm gì?",
+			"question": "Conan nói `I'm Shinichi, your neighbor` để làm gì?",
 			"options": [
-				"Để xin kẹo",
-				"Để hỏi đường",
-				"Để bác nhận ra mình",
-				"Để giấu tên"
+				"Để cho Agasa biết cậu thật sự là ai",
+				"Để xin một cái tên mới",
+				"Để chào một người lạ",
+				"Để đưa thẻ học sinh"
 			],
-			"answer": "Để bác nhận ra mình",
+			"answer": "Để cho Agasa biết cậu thật sự là ai",
 			"optionFeedback": [
-				"Chưa đúng. Cậu nói mình là Shinichi.",
-				"Chưa đúng. Cậu nói mình là Shinichi.",
-				"Đúng. Cậu nói mình là Shinichi.",
-				"Chưa đúng. Cậu nói mình là Shinichi."
+				"Đúng. Conan muốn Agasa tin cậu là Shinichi.",
+				"Việc đổi tên đến sau.",
+				"Agasa không phải người lạ.",
+				"Conan không đưa thẻ nào."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +431,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Cậu bé nói câu này để làm gì?",
-					"en": "Why does the boy say this?"
+					"vi": "Conan nói `I'm Shinichi, your neighbor` để làm gì?",
+					"en": "Why does Conan say `I'm Shinichi, your neighbor`?"
 				},
 				"options": [
 					{
-						"vi": "Để xin kẹo",
-						"en": "To ask for candy"
+						"vi": "Để cho Agasa biết cậu thật sự là ai",
+						"en": "To tell Dr. Agasa who he really is"
 					},
 					{
-						"vi": "Để hỏi đường",
-						"en": "To ask the way"
+						"vi": "Để xin một cái tên mới",
+						"en": "To ask for a new name"
 					},
 					{
-						"vi": "Để bác nhận ra mình",
-						"en": "So the doctor knows who he is"
+						"vi": "Để chào một người lạ",
+						"en": "To greet a stranger"
 					},
 					{
-						"vi": "Để giấu tên",
-						"en": "To hide his name"
+						"vi": "Để đưa thẻ học sinh",
+						"en": "To show his school card"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu nói mình là Shinichi.",
-						"en": "Not quite. He says he is Shinichi."
+						"vi": "Đúng. Conan muốn Agasa tin cậu là Shinichi.",
+						"en": "Correct. Conan wants Agasa to believe he is Shinichi."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói mình là Shinichi.",
-						"en": "Not quite. He says he is Shinichi."
+						"vi": "Việc đổi tên đến sau.",
+						"en": "The new name comes later."
 					},
 					{
-						"vi": "Đúng. Cậu nói mình là Shinichi.",
-						"en": "Correct. He says he is Shinichi."
+						"vi": "Agasa không phải người lạ.",
+						"en": "Agasa is not a stranger."
 					},
 					{
-						"vi": "Chưa đúng. Cậu nói mình là Shinichi.",
-						"en": "Not quite. He says he is Shinichi."
+						"vi": "Conan không đưa thẻ nào.",
+						"en": "Conan shows no card."
 					}
 				]
 			},
@@ -493,31 +493,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“But” = nhưng.",
-						"“much” = nhiều.",
-						"“than” = so với."
+						"`much smaller than` = nhỏ hơn nhiều so với. Agasa so sánh Conan với Shinichi."
 					],
 					"en": [
 						"“But” adds a different idea.",
-						"“much” means a large amount.",
-						"“than” is used to compare."
+						"`much smaller than` means far less big than. Agasa compares Conan with Shinichi."
 					]
 				}
 			},
 			"parts": [
 				"Shinichi? ",
 				" you're ",
-				" smaller ",
 				" him!"
 			],
 			"answers": [
 				"But",
-				"much",
-				"than"
+				"much smaller than"
 			],
 			"blankFeedback": [
 				"“But” = nhưng.",
-				"“much” = nhiều.",
-				"“than” = so với."
+				"`much smaller than` = nhỏ hơn nhiều so với. Agasa so sánh Conan với Shinichi."
 			],
 			"speaker": "Agasa",
 			"transcript": "Shinichi? But you're much smaller than him!",
@@ -530,19 +525,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Shinichi? But you're much ___ than him!`",
-			"options": [
-				"`smaller`",
-				"`small`",
-				"`smallest`",
-				"`more small`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`smaller`",
+			"question": "Chọn từ đúng: `This box is ___ than that box.`",
+			"options": [
+				"`more big`",
+				"`bigger`",
+				"`biger`",
+				"`bigest`"
+			],
+			"answer": "`bigger`",
 			"optionFeedback": [
-				"Đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`."
+				"Từ ngắn như big không dùng `more`.",
+				"Đúng. Từ ngắn gấp đôi phụ âm cuối rồi thêm -er: `bigger than`.",
+				"`biger` sai chính tả, phải gấp đôi chữ g.",
+				"`bigest` sai chính tả và là so sánh nhất."
 			],
 			"localized": {
 				"title": {
@@ -554,43 +553,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Shinichi? But you're much ___ than him!`",
-					"en": "Choose the correct word: `Shinichi? But you're much ___ than him!`"
+					"vi": "Chọn từ đúng: `This box is ___ than that box.`",
+					"en": "Choose the correct word: `This box is ___ than that box.`"
 				},
 				"options": [
 					{
-						"vi": "`smaller`",
-						"en": "`smaller`"
+						"vi": "`more big`",
+						"en": "`more big`"
 					},
 					{
-						"vi": "`small`",
-						"en": "`small`"
+						"vi": "`bigger`",
+						"en": "`bigger`"
 					},
 					{
-						"vi": "`smallest`",
-						"en": "`smallest`"
+						"vi": "`biger`",
+						"en": "`biger`"
 					},
 					{
-						"vi": "`more small`",
-						"en": "`more small`"
+						"vi": "`bigest`",
+						"en": "`bigest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-						"en": "Correct. A short word adds `-er` before `than`."
+						"vi": "Từ ngắn như big không dùng `more`.",
+						"en": "Short words like big do not use `more`."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "Đúng. Từ ngắn gấp đôi phụ âm cuối rồi thêm -er: `bigger than`.",
+						"en": "Correct. Short words double the last letter and add -er: `bigger than`."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "`biger` sai chính tả, phải gấp đôi chữ g.",
+						"en": "`biger` is misspelled, the g must be doubled."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn so sánh thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "`bigest` sai chính tả và là so sánh nhất.",
+						"en": "`bigest` is misspelled and is a superlative."
 					}
 				]
 			},
@@ -615,12 +614,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“gave” = đã đưa.",
+						"`gave me` = đã đưa cho tôi. Hai người đàn ông đưa cho Conan một viên thuốc.",
 						"“pill” = viên thuốc.",
 						"“when” = khi."
 					],
 					"en": [
-						"“gave” is the past of give.",
+						"`gave me` means handed to me. The men handed Conan a pill.",
 						"“pill” is small medicine.",
 						"“when” tells the time."
 					]
@@ -628,17 +627,17 @@
 			},
 			"parts": [
 				"Two men ",
-				" me a ",
+				" a ",
 				" ",
 				" I was in the park."
 			],
 			"answers": [
-				"gave",
+				"gave me",
 				"pill",
 				"when"
 			],
 			"blankFeedback": [
-				"“gave” = đã đưa.",
+				"`gave me` = đã đưa cho tôi. Hai người đàn ông đưa cho Conan một viên thuốc.",
 				"“pill” = viên thuốc.",
 				"“when” = khi."
 			],
@@ -651,21 +650,25 @@
 			"id": 8,
 			"dialogueLineId": 6,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Conan kể chuyện này để làm gì?",
-			"options": [
-				"Cậu bị lạc",
-				"Cậu làm mất cặp",
-				"Cậu gặp mưa",
-				"Hai người cho cậu uống thuốc"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "Hai người cho cậu uống thuốc",
+			"question": "Hai người đàn ông đã đưa gì cho Conan?",
+			"options": [
+				"Một chiếc bánh",
+				"Một tấm bản đồ",
+				"Một viên thuốc",
+				"Một bức thư"
+			],
+			"answer": "Một viên thuốc",
 			"optionFeedback": [
-				"Chưa đúng. `Two men gave me a pill`.",
-				"Chưa đúng. `Two men gave me a pill`.",
-				"Chưa đúng. `Two men gave me a pill`.",
-				"Đúng. `Two men gave me a pill`."
+				"Conan không nói về bánh.",
+				"Conan không nói về bản đồ.",
+				"Đúng. Conan nói `gave me a pill`.",
+				"Conan không nói về bức thư."
 			],
 			"localized": {
 				"title": {
@@ -677,43 +680,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Conan kể chuyện này để làm gì?",
-					"en": "Why does Conan tell this?"
+					"vi": "Hai người đàn ông đã đưa gì cho Conan?",
+					"en": "What did the two men give Conan?"
 				},
 				"options": [
 					{
-						"vi": "Cậu bị lạc",
-						"en": "He got lost"
+						"vi": "Một chiếc bánh",
+						"en": "A cake"
 					},
 					{
-						"vi": "Cậu làm mất cặp",
-						"en": "He lost his bag"
+						"vi": "Một tấm bản đồ",
+						"en": "A map"
 					},
 					{
-						"vi": "Cậu gặp mưa",
-						"en": "It rained"
+						"vi": "Một viên thuốc",
+						"en": "A pill"
 					},
 					{
-						"vi": "Hai người cho cậu uống thuốc",
-						"en": "Two men gave him a pill"
+						"vi": "Một bức thư",
+						"en": "A letter"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `Two men gave me a pill`.",
-						"en": "Not quite. They gave him a pill."
+						"vi": "Conan không nói về bánh.",
+						"en": "Conan does not mention a cake."
 					},
 					{
-						"vi": "Chưa đúng. `Two men gave me a pill`.",
-						"en": "Not quite. They gave him a pill."
+						"vi": "Conan không nói về bản đồ.",
+						"en": "Conan does not mention a map."
 					},
 					{
-						"vi": "Chưa đúng. `Two men gave me a pill`.",
-						"en": "Not quite. They gave him a pill."
+						"vi": "Đúng. Conan nói `gave me a pill`.",
+						"en": "Correct. Conan says `gave me a pill`."
 					},
 					{
-						"vi": "Đúng. `Two men gave me a pill`.",
-						"en": "Correct. They gave him a pill."
+						"vi": "Conan không nói về bức thư.",
+						"en": "Conan does not mention a letter."
 					}
 				]
 			},
@@ -868,23 +871,27 @@
 		},
 		{
 			"id": 12,
-			"dialogueLineId": 10,
+			"dialogueLineId": 9,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Conan nói `I'm okay, but I can't go back to school like this.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Hello, little boy. Why are you here so late?",
-				"What can I do to help you?",
-				"Shinichi? But you're much smaller than him!",
-				"Oh no! Did they hurt you? You should sit down."
+			"playLineIds": [
+				8,
+				9
 			],
-			"answer": "What can I do to help you?",
+			"question": "Vì sao Conan không thể về trường?",
+			"options": [
+				"Cậu không thể đi học khi đang trong cơ thể này",
+				"Cậu bị ốm",
+				"Trường đóng cửa",
+				"Cậu quên cặp"
+			],
+			"answer": "Cậu không thể đi học khi đang trong cơ thể này",
 			"optionFeedback": [
-				"Chưa đúng. Bác hỏi mình giúp được gì.",
-				"Đúng. Bác hỏi mình giúp được gì.",
-				"Chưa đúng. Bác hỏi mình giúp được gì.",
-				"Chưa đúng. Bác hỏi mình giúp được gì."
+				"Đúng. Conan nói `I can't go back to school like this`.",
+				"Conan nói mình ổn.",
+				"Không ai nói trường đóng cửa.",
+				"Không ai nhắc đến cặp."
 			],
 			"localized": {
 				"title": {
@@ -896,43 +903,122 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Conan nói `I'm okay, but I can't go back to school like this.` Câu đáp nào tự nhiên nhất?",
-					"en": "Conan says `I'm okay, but I can't go back to school like this.` Which reply sounds most natural?"
+					"vi": "Vì sao Conan không thể về trường?",
+					"en": "Why can't Conan go back to school?"
 				},
 				"options": [
 					{
-						"vi": "Hello, little boy. Why are you here so late?",
-						"en": "Hello, little boy. Why are you here so late?"
+						"vi": "Cậu không thể đi học khi đang trong cơ thể này",
+						"en": "He cannot go to school looking like this"
 					},
 					{
-						"vi": "What can I do to help you?",
-						"en": "What can I do to help you?"
+						"vi": "Cậu bị ốm",
+						"en": "He is sick"
 					},
 					{
-						"vi": "Shinichi? But you're much smaller than him!",
-						"en": "Shinichi? But you're much smaller than him!"
+						"vi": "Trường đóng cửa",
+						"en": "School is closed"
 					},
 					{
-						"vi": "Oh no! Did they hurt you? You should sit down.",
-						"en": "Oh no! Did they hurt you? You should sit down."
+						"vi": "Cậu quên cặp",
+						"en": "He forgot his bag"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Bác hỏi mình giúp được gì.",
-						"en": "Not quite. The doctor offers to help."
+						"vi": "Đúng. Conan nói `I can't go back to school like this`.",
+						"en": "Correct. Conan says `I can't go back to school like this`."
 					},
 					{
-						"vi": "Đúng. Bác hỏi mình giúp được gì.",
-						"en": "Correct. The doctor offers to help."
+						"vi": "Conan nói mình ổn.",
+						"en": "Conan says he is okay."
 					},
 					{
-						"vi": "Chưa đúng. Bác hỏi mình giúp được gì.",
-						"en": "Not quite. The doctor offers to help."
+						"vi": "Không ai nói trường đóng cửa.",
+						"en": "Nobody says school is closed."
 					},
 					{
-						"vi": "Chưa đúng. Bác hỏi mình giúp được gì.",
-						"en": "Not quite. The doctor offers to help."
+						"vi": "Không ai nhắc đến cặp.",
+						"en": "Nobody mentions a bag."
+					}
+				]
+			},
+			"speaker": "Conan",
+			"transcript": "I'm okay, but I can't go back to school like this.",
+			"scene": "/stories/conan-season-1/a-small-body/bg.webp",
+			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/conan-06.mp3"
+		},
+		{
+			"id": 13,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
+			],
+			"question": "Conan nói `I can't go back to school like this.` Câu đáp nào hợp nhất?",
+			"options": [
+				"Please wait outside.",
+				"School starts at eight.",
+				"Tell me what you need.",
+				"I am not at home."
+			],
+			"answer": "Tell me what you need.",
+			"optionFeedback": [
+				"Câu này không giúp Conan.",
+				"Câu này nói về giờ học.",
+				"Đúng. Agasa muốn giúp Conan.",
+				"Câu này không liên quan."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Conan nói `I can't go back to school like this.` Câu đáp nào hợp nhất?",
+					"en": "Conan says `I can't go back to school like this.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Please wait outside.",
+						"en": "Please wait outside."
+					},
+					{
+						"vi": "School starts at eight.",
+						"en": "School starts at eight."
+					},
+					{
+						"vi": "Tell me what you need.",
+						"en": "Tell me what you need."
+					},
+					{
+						"vi": "I am not at home.",
+						"en": "I am not at home."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này không giúp Conan.",
+						"en": "This does not help Conan."
+					},
+					{
+						"vi": "Câu này nói về giờ học.",
+						"en": "This is about school time."
+					},
+					{
+						"vi": "Đúng. Agasa muốn giúp Conan.",
+						"en": "Correct. Agasa wants to help Conan."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -942,7 +1028,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/agasa-04.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,7 +1076,86 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/conan-07.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
+			"dialogueLineId": 11,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				10,
+				11
+			],
+			"question": "Conan nói `Please keep my secret` để làm gì?",
+			"options": [
+				"Để xin một căn nhà mới",
+				"Để tự bảo vệ trước những người nguy hiểm",
+				"Để nói Agasa nguy hiểm",
+				"Để xin đồ ăn"
+			],
+			"answer": "Để tự bảo vệ trước những người nguy hiểm",
+			"optionFeedback": [
+				"Conan không xin nhà mới.",
+				"Đúng. Conan nói `those men are dangerous`.",
+				"Hai người đàn ông mới nguy hiểm, không phải Agasa.",
+				"Conan không xin đồ ăn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Conan nói `Please keep my secret` để làm gì?",
+					"en": "Why does Conan say `Please keep my secret`?"
+				},
+				"options": [
+					{
+						"vi": "Để xin một căn nhà mới",
+						"en": "To ask for a new house"
+					},
+					{
+						"vi": "Để tự bảo vệ trước những người nguy hiểm",
+						"en": "To protect himself from dangerous men"
+					},
+					{
+						"vi": "Để nói Agasa nguy hiểm",
+						"en": "To say Agasa is dangerous"
+					},
+					{
+						"vi": "Để xin đồ ăn",
+						"en": "To ask for food"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Conan không xin nhà mới.",
+						"en": "Conan does not ask for a new house."
+					},
+					{
+						"vi": "Đúng. Conan nói `those men are dangerous`.",
+						"en": "Correct. Conan says `those men are dangerous`."
+					},
+					{
+						"vi": "Hai người đàn ông mới nguy hiểm, không phải Agasa.",
+						"en": "The men are dangerous, not Agasa."
+					},
+					{
+						"vi": "Conan không xin đồ ăn.",
+						"en": "Conan does not ask for food."
+					}
+				]
+			},
+			"speaker": "Conan",
+			"transcript": "Please keep my secret, because those men are dangerous.",
+			"scene": "/stories/conan-season-1/a-small-body/bg.webp",
+			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/conan-07.mp3"
+		},
+		{
+			"id": 16,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1006,30 +1171,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“understand” = hiểu.",
-						"“have” = phải.",
+						"`will have to` = sẽ phải. Conan cần dùng tên khác.",
 						"“another” = khác."
 					],
 					"en": [
 						"“understand” means know the meaning.",
-						"“have” shows need or ownership.",
+						"`will have to` means must in the future. Conan must use another name.",
 						"“another” means a different one."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				". But you will ",
-				" to use ",
+				". But you ",
+				" use ",
 				" name."
 			],
 			"answers": [
 				"understand",
-				"have",
+				"will have to",
 				"another"
 			],
 			"blankFeedback": [
 				"“understand” = hiểu.",
-				"“have” = phải.",
+				"`will have to` = sẽ phải. Conan cần dùng tên khác.",
 				"“another” = khác."
 			],
 			"speaker": "Agasa",
@@ -1038,99 +1203,24 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/agasa-05.mp3"
 		},
 		{
-			"id": 15,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Theo bác, Conan sẽ phải làm gì?",
-			"options": [
-				"Chuyển trường",
-				"Đeo mặt nạ",
-				"Dùng một tên khác",
-				"Rời thành phố"
-			],
-			"answer": "Dùng một tên khác",
-			"optionFeedback": [
-				"Chưa đúng. `use another name`.",
-				"Chưa đúng. `use another name`.",
-				"Đúng. `use another name`.",
-				"Chưa đúng. `use another name`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Theo bác, Conan sẽ phải làm gì?",
-					"en": "What will Conan have to do?"
-				},
-				"options": [
-					{
-						"vi": "Chuyển trường",
-						"en": "Change schools"
-					},
-					{
-						"vi": "Đeo mặt nạ",
-						"en": "Wear a mask"
-					},
-					{
-						"vi": "Dùng một tên khác",
-						"en": "Use another name"
-					},
-					{
-						"vi": "Rời thành phố",
-						"en": "Leave the city"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `use another name`.",
-						"en": "Not quite. He needs another name."
-					},
-					{
-						"vi": "Chưa đúng. `use another name`.",
-						"en": "Not quite. He needs another name."
-					},
-					{
-						"vi": "Đúng. `use another name`.",
-						"en": "Correct. He needs another name."
-					},
-					{
-						"vi": "Chưa đúng. `use another name`.",
-						"en": "Not quite. He needs another name."
-					}
-				]
-			},
-			"speaker": "Agasa",
-			"transcript": "I understand. But you will have to use another name.",
-			"scene": "/stories/conan-season-1/a-small-body/bg.webp",
-			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/agasa-05.mp3"
-		},
-		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Tối nay Conan ở đâu?",
+			"question": "Tối nay Conan sẽ ở đâu?",
 			"options": [
-				"Ở với bác Agasa",
-				"Ở công viên",
+				"Với Ran",
 				"Ở trường",
-				"Ở với Gin"
+				"Ở công viên",
+				"Với tiến sĩ Agasa"
 			],
-			"answer": "Ở với bác Agasa",
+			"answer": "Với tiến sĩ Agasa",
 			"optionFeedback": [
-				"Đúng. `stay with me tonight`.",
-				"Chưa đúng. `stay with me tonight`.",
-				"Chưa đúng. `stay with me tonight`.",
-				"Chưa đúng. `stay with me tonight`."
+				"Ran chưa biết bí mật.",
+				"Conan không ở trường.",
+				"Conan không ở công viên.",
+				"Đúng. Agasa nói `You can stay with me tonight`."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1232,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Tối nay Conan ở đâu?",
-					"en": "Where can Conan stay tonight?"
+					"vi": "Tối nay Conan sẽ ở đâu?",
+					"en": "Where will Conan stay tonight?"
 				},
 				"options": [
 					{
-						"vi": "Ở với bác Agasa",
-						"en": "With Dr. Agasa"
-					},
-					{
-						"vi": "Ở công viên",
-						"en": "In the park"
+						"vi": "Với Ran",
+						"en": "With Ran"
 					},
 					{
 						"vi": "Ở trường",
 						"en": "At school"
 					},
 					{
-						"vi": "Ở với Gin",
-						"en": "With Gin"
+						"vi": "Ở công viên",
+						"en": "At the park"
+					},
+					{
+						"vi": "Với tiến sĩ Agasa",
+						"en": "With Dr. Agasa"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `stay with me tonight`.",
-						"en": "Correct. He stays with the doctor."
+						"vi": "Ran chưa biết bí mật.",
+						"en": "Ran does not know the secret yet."
 					},
 					{
-						"vi": "Chưa đúng. `stay with me tonight`.",
-						"en": "Not quite. He stays with the doctor."
+						"vi": "Conan không ở trường.",
+						"en": "Conan will not stay at school."
 					},
 					{
-						"vi": "Chưa đúng. `stay with me tonight`.",
-						"en": "Not quite. He stays with the doctor."
+						"vi": "Conan không ở công viên.",
+						"en": "Conan will not stay at the park."
 					},
 					{
-						"vi": "Chưa đúng. `stay with me tonight`.",
-						"en": "Not quite. He stays with the doctor."
+						"vi": "Đúng. Agasa nói `You can stay with me tonight`.",
+						"en": "Correct. Agasa says `You can stay with me tonight`."
 					}
 				]
 			},
@@ -1188,7 +1278,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-small-body/audio/agasa-06.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

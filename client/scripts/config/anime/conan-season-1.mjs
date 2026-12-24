@@ -43,7 +43,7 @@ const conanSeason1 = {
       dialogueId: "the-roller-coaster",
       title: "Tàu lượn bí ẩn",
       thumbnail:
-        "/stories/conan-season-1/thumbnails/the-roller-coaster.png",
+        "/stories/conan-season-1/thumbnails/the-roller-coaster.webp",
       situation:
         "Shinichi và Ran vui vẻ trò chuyện sau khi đi tàu lượn. Khi chuẩn bị về nhà, Shinichi nhìn thấy hai người đàn ông đáng ngờ.",
     },

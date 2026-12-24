@@ -7,7 +7,7 @@
 		"situation": "Kakashi đưa hai cái chuông và bảo ai không lấy được sẽ trượt. Cả ba làm riêng nên thất bại.",
 		"scene": "/stories/naruto-season-1/the-bell-test/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/the-bell-test.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -294,12 +294,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“take” = lấy.",
+						"`take one` = lấy một cái. Mỗi người phải giành một chiếc chuông.",
 						"“noon” = buổi trưa.",
 						"“pass” = đậu."
 					],
 					"en": [
-						"“take” means get or use.",
+						"`take one` means get one bell. Each person must win a bell.",
 						"“noon” is twelve in the day.",
 						"“pass” means succeed."
 					]
@@ -307,17 +307,17 @@
 			},
 			"parts": [
 				"You have to ",
-				" one before ",
+				" before ",
 				" if you want to ",
 				"."
 			],
 			"answers": [
-				"take",
+				"take one",
 				"noon",
 				"pass"
 			],
 			"blankFeedback": [
-				"“take” = lấy.",
+				"`take one` = lấy một cái. Mỗi người phải giành một chiếc chuông.",
 				"“noon” = buổi trưa.",
 				"“pass” = đậu."
 			],
@@ -332,19 +332,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Muốn đậu phải làm gì?",
-			"options": [
-				"Đọc hết sách",
-				"Lấy chuông trước trưa",
-				"Nấu bữa trưa",
-				"Chạy quanh làng"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Lấy chuông trước trưa",
+			"question": "Họ phải làm gì trước buổi trưa?",
+			"options": [
+				"Nấu bữa trưa",
+				"Tìm cuốn sách của Kakashi",
+				"Chạy về nhà",
+				"Lấy một cái chuông"
+			],
+			"answer": "Lấy một cái chuông",
 			"optionFeedback": [
-				"Chưa đúng. `take one before noon`.",
-				"Đúng. `take one before noon`.",
-				"Chưa đúng. `take one before noon`.",
-				"Chưa đúng. `take one before noon`."
+				"Kakashi không nói về bữa trưa.",
+				"Kakashi không nói tìm sách.",
+				"Kakashi không bảo chạy về nhà.",
+				"Đúng. Kakashi nói `take one before noon`."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Muốn đậu phải làm gì?",
-					"en": "What must they do to pass?"
+					"vi": "Họ phải làm gì trước buổi trưa?",
+					"en": "What must they do before noon?"
 				},
 				"options": [
 					{
-						"vi": "Đọc hết sách",
-						"en": "Read the book"
-					},
-					{
-						"vi": "Lấy chuông trước trưa",
-						"en": "Get a bell before noon"
-					},
-					{
 						"vi": "Nấu bữa trưa",
-						"en": "Cook lunch"
+						"en": "Make lunch"
 					},
 					{
-						"vi": "Chạy quanh làng",
-						"en": "Run round the village"
+						"vi": "Tìm cuốn sách của Kakashi",
+						"en": "Find Kakashi's book"
+					},
+					{
+						"vi": "Chạy về nhà",
+						"en": "Run home"
+					},
+					{
+						"vi": "Lấy một cái chuông",
+						"en": "Take one bell"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `take one before noon`.",
-						"en": "Not quite. Get a bell."
+						"vi": "Kakashi không nói về bữa trưa.",
+						"en": "Kakashi does not talk about lunch."
 					},
 					{
-						"vi": "Đúng. `take one before noon`.",
-						"en": "Correct. Get a bell."
+						"vi": "Kakashi không nói tìm sách.",
+						"en": "Kakashi does not say to find a book."
 					},
 					{
-						"vi": "Chưa đúng. `take one before noon`.",
-						"en": "Not quite. Get a bell."
+						"vi": "Kakashi không bảo chạy về nhà.",
+						"en": "Kakashi does not say to run home."
 					},
 					{
-						"vi": "Chưa đúng. `take one before noon`.",
-						"en": "Not quite. Get a bell."
+						"vi": "Đúng. Kakashi nói `take one before noon`.",
+						"en": "Correct. Kakashi says `take one before noon`."
 					}
 				]
 			},
@@ -407,19 +411,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sakura nói câu này để làm gì?",
+			"question": "Sakura nói `there are three of us and only two bells` để làm gì?",
 			"options": [
-				"Để khoe mình có chuông",
-				"Để xin thêm sách",
-				"Để chỉ ra chuông không đủ",
-				"Để rủ về nhà"
+				"Để chỉ ra một vấn đề",
+				"Để xin thêm chuông",
+				"Để nói cô rất vui",
+				"Để nói Kakashi đến muộn"
 			],
-			"answer": "Để chỉ ra chuông không đủ",
+			"answer": "Để chỉ ra một vấn đề",
 			"optionFeedback": [
-				"Chưa đúng. Ba người mà hai chuông.",
-				"Chưa đúng. Ba người mà hai chuông.",
-				"Đúng. Ba người mà hai chuông.",
-				"Chưa đúng. Ba người mà hai chuông."
+				"Đúng. Có ba người mà chỉ hai chiếc chuông.",
+				"Sakura không xin thêm chuông.",
+				"Sakura đang lo, không vui.",
+				"Sakura không nói Kakashi muộn."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +435,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sakura nói câu này để làm gì?",
-					"en": "Why does Sakura say this?"
+					"vi": "Sakura nói `there are three of us and only two bells` để làm gì?",
+					"en": "Why does Sakura say `there are three of us and only two bells`?"
 				},
 				"options": [
 					{
-						"vi": "Để khoe mình có chuông",
-						"en": "To show her bell"
+						"vi": "Để chỉ ra một vấn đề",
+						"en": "To point out a problem"
 					},
 					{
-						"vi": "Để xin thêm sách",
-						"en": "To ask for books"
+						"vi": "Để xin thêm chuông",
+						"en": "To ask for another bell"
 					},
 					{
-						"vi": "Để chỉ ra chuông không đủ",
-						"en": "To point out there are too few"
+						"vi": "Để nói cô rất vui",
+						"en": "To say she is happy"
 					},
 					{
-						"vi": "Để rủ về nhà",
-						"en": "To go home"
+						"vi": "Để nói Kakashi đến muộn",
+						"en": "To say Kakashi is late"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Ba người mà hai chuông.",
-						"en": "Not quite. Three people, two bells."
+						"vi": "Đúng. Có ba người mà chỉ hai chiếc chuông.",
+						"en": "Correct. There are three people but only two bells."
 					},
 					{
-						"vi": "Chưa đúng. Ba người mà hai chuông.",
-						"en": "Not quite. Three people, two bells."
+						"vi": "Sakura không xin thêm chuông.",
+						"en": "Sakura does not ask for another bell."
 					},
 					{
-						"vi": "Đúng. Ba người mà hai chuông.",
-						"en": "Correct. Three people, two bells."
+						"vi": "Sakura đang lo, không vui.",
+						"en": "Sakura is worried, not happy."
 					},
 					{
-						"vi": "Chưa đúng. Ba người mà hai chuông.",
-						"en": "Not quite. Three people, two bells."
+						"vi": "Sakura không nói Kakashi muộn.",
+						"en": "Sakura does not say Kakashi is late."
 					}
 				]
 			},
@@ -526,6 +530,85 @@
 		},
 		{
 			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Chuyện gì sẽ xảy ra với một người trong nhóm?",
+			"options": [
+				"Nhận một giải thưởng",
+				"Được về nhà sớm",
+				"Không có chuông",
+				"Trở thành Hokage"
+			],
+			"answer": "Không có chuông",
+			"optionFeedback": [
+				"Kakashi không nói giải thưởng.",
+				"Kakashi không nói về nhà.",
+				"Đúng. Kakashi nói `one of you will not get a bell`.",
+				"Kakashi không nói về Hokage."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Chuyện gì sẽ xảy ra với một người trong nhóm?",
+					"en": "What will happen to one of them?"
+				},
+				"options": [
+					{
+						"vi": "Nhận một giải thưởng",
+						"en": "They will win a prize"
+					},
+					{
+						"vi": "Được về nhà sớm",
+						"en": "They will go home early"
+					},
+					{
+						"vi": "Không có chuông",
+						"en": "They will not get a bell"
+					},
+					{
+						"vi": "Trở thành Hokage",
+						"en": "They will become Hokage"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Kakashi không nói giải thưởng.",
+						"en": "Kakashi does not mention a prize."
+					},
+					{
+						"vi": "Kakashi không nói về nhà.",
+						"en": "Kakashi does not mention going home."
+					},
+					{
+						"vi": "Đúng. Kakashi nói `one of you will not get a bell`.",
+						"en": "Correct. Kakashi says `one of you will not get a bell`."
+					},
+					{
+						"vi": "Kakashi không nói về Hokage.",
+						"en": "Kakashi does not mention Hokage."
+					}
+				]
+			},
+			"speaker": "Kakashi",
+			"transcript": "That's right. So one of you will not get a bell.",
+			"scene": "/stories/naruto-season-1/the-bell-test/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/kakashi-03.mp3"
+		},
+		{
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -541,31 +624,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“Easy” = dễ.",
-						"“faster” = nhanh hơn.",
-						"“than” = so với."
+						"`faster than` = nhanh hơn. Naruto nghĩ mình nhanh hơn hai người kia."
 					],
 					"en": [
 						"“Easy” means not difficult.",
-						"“faster” means more quickly.",
-						"“than” is used to compare."
+						"`faster than` means quicker. Naruto thinks he is quicker than the other two."
 					]
 				}
 			},
 			"parts": [
 				"",
 				"! I can get one ",
-				" ",
 				" these two."
 			],
 			"answers": [
 				"Easy",
-				"faster",
-				"than"
+				"faster than"
 			],
 			"blankFeedback": [
 				"“Easy” = dễ.",
-				"“faster” = nhanh hơn.",
-				"“than” = so với."
+				"`faster than` = nhanh hơn. Naruto nghĩ mình nhanh hơn hai người kia."
 			],
 			"speaker": "Naruto",
 			"transcript": "Easy! I can get one faster than these two.",
@@ -573,7 +651,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/naruto-01.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -621,24 +699,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sakura-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Wait, Naruto. We ___ make a plan first.`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`are should`"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "`should`",
+			"question": "Chọn từ đúng: `If it rains, we ___ stay inside.`",
+			"options": [
+				"`would to`",
+				"`will`",
+				"`are`",
+				"`did`"
+			],
+			"answer": "`will`",
 			"optionFeedback": [
-				"Đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc."
+				"`would to` không đúng cấu trúc.",
+				"Đúng. `If` + hiện tại, kết quả dùng `will`.",
+				"`are` không đi với `stay`.",
+				"`did` là quá khứ."
 			],
 			"localized": {
 				"title": {
@@ -650,43 +732,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Wait, Naruto. We ___ make a plan first.`",
-					"en": "Choose the correct word: `Wait, Naruto. We ___ make a plan first.`"
+					"vi": "Chọn từ đúng: `If it rains, we ___ stay inside.`",
+					"en": "Choose the correct word: `If it rains, we ___ stay inside.`"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`would to`",
+						"en": "`would to`"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`will`",
+						"en": "`will`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`are`",
+						"en": "`are`"
 					},
 					{
-						"vi": "`are should`",
-						"en": "`are should`"
+						"vi": "`did`",
+						"en": "`did`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sau `should` dùng động từ gốc.",
-						"en": "Correct. Use the base verb after `should`."
+						"vi": "`would to` không đúng cấu trúc.",
+						"en": "`would to` is not a correct structure."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "Đúng. `If` + hiện tại, kết quả dùng `will`.",
+						"en": "Correct. `If` + present, the result uses `will`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`are` không đi với `stay`.",
+						"en": "`are` does not go with `stay`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`did` là quá khứ.",
+						"en": "`did` is past."
 					}
 				]
 			},
@@ -696,24 +778,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sakura-02.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke định làm gì?",
+			"question": "Sasuke nói `I will go by myself` để làm gì?",
 			"options": [
-				"Lập kế hoạch chung",
-				"Nhờ Naruto",
-				"Bỏ thi",
-				"Đi một mình"
+				"Để rủ Naruto đi cùng",
+				"Để từ chối làm việc nhóm",
+				"Để nói cậu bị lạc",
+				"Để xin một kế hoạch"
 			],
-			"answer": "Đi một mình",
+			"answer": "Để từ chối làm việc nhóm",
 			"optionFeedback": [
-				"Chưa đúng. `by myself`.",
-				"Chưa đúng. `by myself`.",
-				"Chưa đúng. `by myself`.",
-				"Đúng. `by myself`."
+				"Sasuke không rủ ai.",
+				"Đúng. Sasuke muốn tự làm một mình.",
+				"Sasuke không bị lạc.",
+				"Sakura mới là người nói về kế hoạch."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +807,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke định làm gì?",
-					"en": "What will Sasuke do?"
+					"vi": "Sasuke nói `I will go by myself` để làm gì?",
+					"en": "Why does Sasuke say `I will go by myself`?"
 				},
 				"options": [
 					{
-						"vi": "Lập kế hoạch chung",
-						"en": "Plan together"
+						"vi": "Để rủ Naruto đi cùng",
+						"en": "To ask Naruto to join him"
 					},
 					{
-						"vi": "Nhờ Naruto",
-						"en": "Ask Naruto"
+						"vi": "Để từ chối làm việc nhóm",
+						"en": "To refuse to work as a team"
 					},
 					{
-						"vi": "Bỏ thi",
-						"en": "Quit"
+						"vi": "Để nói cậu bị lạc",
+						"en": "To say he is lost"
 					},
 					{
-						"vi": "Đi một mình",
-						"en": "Go alone"
+						"vi": "Để xin một kế hoạch",
+						"en": "To ask for a plan"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `by myself`.",
-						"en": "Not quite. He goes alone."
+						"vi": "Sasuke không rủ ai.",
+						"en": "Sasuke does not invite anyone."
 					},
 					{
-						"vi": "Chưa đúng. `by myself`.",
-						"en": "Not quite. He goes alone."
+						"vi": "Đúng. Sasuke muốn tự làm một mình.",
+						"en": "Correct. Sasuke wants to act alone."
 					},
 					{
-						"vi": "Chưa đúng. `by myself`.",
-						"en": "Not quite. He goes alone."
+						"vi": "Sasuke không bị lạc.",
+						"en": "Sasuke is not lost."
 					},
 					{
-						"vi": "Đúng. `by myself`.",
-						"en": "Correct. He goes alone."
+						"vi": "Sakura mới là người nói về kế hoạch.",
+						"en": "Sakura is the one who talks about a plan."
 					}
 				]
 			},
@@ -771,7 +853,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sasuke-01.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -819,7 +901,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/naruto-02.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -834,31 +916,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“almost” = suýt.",
-						"“but” = nhưng.",
+						"`almost touched` = suýt chạm. Sasuke gần chạm được chuông.",
+						"`bell` = cái chuông. Đây là vật các em phải giành.",
 						"“quick” = nhanh."
 					],
 					"en": [
-						"“almost” means nearly.",
-						"“but” adds a different idea.",
+						"`almost touched` means nearly touched. Sasuke nearly got the bell.",
+						"`bell` is the item the students must win.",
 						"“quick” means fast."
 					]
 				}
 			},
 			"parts": [
 				"I ",
-				" touched the bell, ",
-				" he was too ",
+				" the ",
+				", but he was too ",
 				"."
 			],
 			"answers": [
-				"almost",
-				"but",
+				"almost touched",
+				"bell",
 				"quick"
 			],
 			"blankFeedback": [
-				"“almost” = suýt.",
-				"“but” = nhưng.",
+				"`almost touched` = suýt chạm. Sasuke gần chạm được chuông.",
+				"`bell` = cái chuông. Đây là vật các em phải giành.",
 				"“quick” = nhanh."
 			],
 			"speaker": "Sasuke",
@@ -867,24 +949,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sasuke-02.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke kể điều này để làm gì?",
-			"options": [
-				"Để khoe đã lấy được",
-				"Để nói thầy quá nhanh",
-				"Để đổ lỗi Sakura",
-				"Để xin nghỉ"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "Để nói thầy quá nhanh",
+			"question": "Vì sao Sasuke không chạm được chuông?",
+			"options": [
+				"Cậu quá chậm",
+				"Cậu bị ốm",
+				"Kakashi quá nhanh",
+				"Cái chuông bị hỏng"
+			],
+			"answer": "Kakashi quá nhanh",
 			"optionFeedback": [
-				"Chưa đúng. `he was too quick`.",
-				"Đúng. `he was too quick`.",
-				"Chưa đúng. `he was too quick`.",
-				"Chưa đúng. `he was too quick`."
+				"Sasuke nói thầy quá nhanh, không phải mình chậm.",
+				"Sasuke không nói bị ốm.",
+				"Đúng. Sasuke nói `he was too quick`.",
+				"Cái chuông không hỏng."
 			],
 			"localized": {
 				"title": {
@@ -896,43 +982,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke kể điều này để làm gì?",
-					"en": "Why does Sasuke say this?"
+					"vi": "Vì sao Sasuke không chạm được chuông?",
+					"en": "Why couldn't Sasuke touch the bell?"
 				},
 				"options": [
 					{
-						"vi": "Để khoe đã lấy được",
-						"en": "To say he got a bell"
+						"vi": "Cậu quá chậm",
+						"en": "He was too slow"
 					},
 					{
-						"vi": "Để nói thầy quá nhanh",
-						"en": "To say the teacher is too fast"
+						"vi": "Cậu bị ốm",
+						"en": "He was sick"
 					},
 					{
-						"vi": "Để đổ lỗi Sakura",
-						"en": "To blame Sakura"
+						"vi": "Kakashi quá nhanh",
+						"en": "Kakashi was too quick"
 					},
 					{
-						"vi": "Để xin nghỉ",
-						"en": "To ask for a break"
+						"vi": "Cái chuông bị hỏng",
+						"en": "The bell was broken"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `he was too quick`.",
-						"en": "Not quite. Kakashi is too fast."
+						"vi": "Sasuke nói thầy quá nhanh, không phải mình chậm.",
+						"en": "Sasuke says the teacher was quick, not that he was slow."
 					},
 					{
-						"vi": "Đúng. `he was too quick`.",
-						"en": "Correct. Kakashi is too fast."
+						"vi": "Sasuke không nói bị ốm.",
+						"en": "Sasuke does not say he was sick."
 					},
 					{
-						"vi": "Chưa đúng. `he was too quick`.",
-						"en": "Not quite. Kakashi is too fast."
+						"vi": "Đúng. Sasuke nói `he was too quick`.",
+						"en": "Correct. Sasuke says `he was too quick`."
 					},
 					{
-						"vi": "Chưa đúng. `he was too quick`.",
-						"en": "Not quite. Kakashi is too fast."
+						"vi": "Cái chuông không hỏng.",
+						"en": "The bell was not broken."
 					}
 				]
 			},
@@ -942,7 +1028,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sasuke-02.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,24 +1076,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/naruto-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Kakashi nói `Time is up. None of you has a bell.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"But there are three of us and only two bells!",
-				"Wait, Naruto. We should make a plan first.",
-				"That's impossible! I tried as hard as I could.",
-				"Why can't I catch you? You're only reading a book!"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "That's impossible! I tried as hard as I could.",
+			"question": "Kakashi nói `Time is up. None of you has a bell.` Câu đáp nào hợp nhất?",
+			"options": [
+				"No way! I really did my best.",
+				"Great, I have a bell.",
+				"It is time for lunch.",
+				"Please read a book."
+			],
+			"answer": "No way! I really did my best.",
 			"optionFeedback": [
-				"Chưa đúng. Naruto không chịu tin mình thua.",
-				"Chưa đúng. Naruto không chịu tin mình thua.",
-				"Đúng. Naruto không chịu tin mình thua.",
-				"Chưa đúng. Naruto không chịu tin mình thua."
+				"Đúng. Naruto không tin mình thất bại.",
+				"Câu này sai: không ai có chuông.",
+				"Câu này không liên quan.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1109,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Kakashi nói `Time is up. None of you has a bell.` Câu đáp nào tự nhiên nhất?",
-					"en": "Kakashi says `Time is up. None of you has a bell.` Which reply sounds most natural?"
+					"vi": "Kakashi nói `Time is up. None of you has a bell.` Câu đáp nào hợp nhất?",
+					"en": "Kakashi says `Time is up. None of you has a bell.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "But there are three of us and only two bells!",
-						"en": "But there are three of us and only two bells!"
+						"vi": "No way! I really did my best.",
+						"en": "No way! I really did my best."
 					},
 					{
-						"vi": "Wait, Naruto. We should make a plan first.",
-						"en": "Wait, Naruto. We should make a plan first."
+						"vi": "Great, I have a bell.",
+						"en": "Great, I have a bell."
 					},
 					{
-						"vi": "That's impossible! I tried as hard as I could.",
-						"en": "That's impossible! I tried as hard as I could."
+						"vi": "It is time for lunch.",
+						"en": "It is time for lunch."
 					},
 					{
-						"vi": "Why can't I catch you? You're only reading a book!",
-						"en": "Why can't I catch you? You're only reading a book!"
+						"vi": "Please read a book.",
+						"en": "Please read a book."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Naruto không chịu tin mình thua.",
-						"en": "Not quite. Naruto cannot believe it."
+						"vi": "Đúng. Naruto không tin mình thất bại.",
+						"en": "Correct. Naruto cannot believe he failed."
 					},
 					{
-						"vi": "Chưa đúng. Naruto không chịu tin mình thua.",
-						"en": "Not quite. Naruto cannot believe it."
+						"vi": "Câu này sai: không ai có chuông.",
+						"en": "This is wrong: nobody has a bell."
 					},
 					{
-						"vi": "Đúng. Naruto không chịu tin mình thua.",
-						"en": "Correct. Naruto cannot believe it."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Chưa đúng. Naruto không chịu tin mình thua.",
-						"en": "Not quite. Naruto cannot believe it."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1065,7 +1155,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/naruto-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1113,24 +1203,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/kakashi-06.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 13,
+			"id": 17,
+			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Theo thầy, sai lầm là gì?",
+			"question": "Sakura nhận ra điều gì?",
 			"options": [
-				"Mỗi người làm riêng",
-				"Đến trễ",
-				"Ăn quá no",
-				"Quên chuông"
+				"Họ nên làm một mình",
+				"Kakashi nói sai",
+				"Những cái chuông bằng vàng",
+				"Họ có thể thắng nếu làm cùng nhau"
 			],
-			"answer": "Mỗi người làm riêng",
+			"answer": "Họ có thể thắng nếu làm cùng nhau",
 			"optionFeedback": [
-				"Đúng. `You all worked alone`.",
-				"Chưa đúng. `You all worked alone`.",
-				"Chưa đúng. `You all worked alone`.",
-				"Chưa đúng. `You all worked alone`."
+				"Kakashi nói làm một mình là sai lầm.",
+				"Sakura không nói Kakashi sai.",
+				"Không ai nhắc đến vàng.",
+				"Đúng. Sakura hỏi `we could win if we helped each other?`"
 			],
 			"localized": {
 				"title": {
@@ -1142,53 +1232,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Theo thầy, sai lầm là gì?",
-					"en": "What was the mistake?"
+					"vi": "Sakura nhận ra điều gì?",
+					"en": "What does Sakura realize?"
 				},
 				"options": [
 					{
-						"vi": "Mỗi người làm riêng",
-						"en": "They worked alone"
+						"vi": "Họ nên làm một mình",
+						"en": "They should work alone"
 					},
 					{
-						"vi": "Đến trễ",
-						"en": "They were late"
+						"vi": "Kakashi nói sai",
+						"en": "Kakashi is wrong"
 					},
 					{
-						"vi": "Ăn quá no",
-						"en": "They ate too much"
+						"vi": "Những cái chuông bằng vàng",
+						"en": "The bells are gold"
 					},
 					{
-						"vi": "Quên chuông",
-						"en": "They forgot the bells"
+						"vi": "Họ có thể thắng nếu làm cùng nhau",
+						"en": "They could win by working together"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `You all worked alone`.",
-						"en": "Correct. No teamwork."
+						"vi": "Kakashi nói làm một mình là sai lầm.",
+						"en": "Kakashi says working alone was a mistake."
 					},
 					{
-						"vi": "Chưa đúng. `You all worked alone`.",
-						"en": "Not quite. No teamwork."
+						"vi": "Sakura không nói Kakashi sai.",
+						"en": "Sakura does not say Kakashi is wrong."
 					},
 					{
-						"vi": "Chưa đúng. `You all worked alone`.",
-						"en": "Not quite. No teamwork."
+						"vi": "Không ai nhắc đến vàng.",
+						"en": "Nobody mentions gold."
 					},
 					{
-						"vi": "Chưa đúng. `You all worked alone`.",
-						"en": "Not quite. No teamwork."
+						"vi": "Đúng. Sakura hỏi `we could win if we helped each other?`",
+						"en": "Correct. Sakura asks `we could win if we helped each other?`"
 					}
 				]
 			},
-			"speaker": "Kakashi",
-			"transcript": "You all worked alone, and that was your mistake.",
+			"speaker": "Sakura",
+			"transcript": "So we could win if we helped each other?",
 			"scene": "/stories/naruto-season-1/the-bell-test/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/kakashi-06.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-bell-test/audio/sakura-03.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

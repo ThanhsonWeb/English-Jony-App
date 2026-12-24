@@ -6,8 +6,8 @@
 		"level": "a2",
 		"situation": "Noah nhận lỗi. Mẹ buồn vì lời nói dối nhưng khen cậu dũng cảm, rồi cùng tìm cách sửa sai.",
 		"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
-		"thumbnail": "/stories/a-little-lie/thumbnails/telling-the-truth.png",
-		"a2ContentRulesVersion": 4,
+		"thumbnail": "/stories/a-little-lie/thumbnails/telling-the-truth.webp",
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Noah thú nhận điều gì?",
-			"options": [
-				"Cậu làm mất bóng",
-				"Cậu làm vỡ cửa sổ",
-				"Cậu chưa làm bài",
-				"Cậu ăn vụng"
-			],
-			"answer": "Cậu làm vỡ cửa sổ",
-			"optionFeedback": [
-				"Cậu nói về cửa sổ.",
-				"Đúng. `I was the one who broke`.",
-				"Không ai nhắc bài tập.",
-				"Không ai nhắc ăn vụng."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Noah thú nhận điều gì?",
-					"en": "What does Noah admit?"
-				},
-				"options": [
-					{
-						"vi": "Cậu làm mất bóng",
-						"en": "He lost the ball"
-					},
-					{
-						"vi": "Cậu làm vỡ cửa sổ",
-						"en": "He broke the window"
-					},
-					{
-						"vi": "Cậu chưa làm bài",
-						"en": "He did not do homework"
-					},
-					{
-						"vi": "Cậu ăn vụng",
-						"en": "He ate secretly"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Cậu nói về cửa sổ.",
-						"en": "He talks about the window."
-					},
-					{
-						"vi": "Đúng. `I was the one who broke`.",
-						"en": "Correct. He broke it."
-					},
-					{
-						"vi": "Không ai nhắc bài tập.",
-						"en": "Nobody mentions homework."
-					},
-					{
-						"vi": "Không ai nhắc ăn vụng.",
-						"en": "Nobody says that."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "Mom, I was the one who broke the window.",
-			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/noah-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,31 +294,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“near” = gần.",
-						"“although” = mặc dù.",
+						"`kicked` = đã đá. Noah đã đá quả bóng.",
+						"`near the house` = gần ngôi nhà. Noah đá bóng quá gần nhà.",
 						"“told” = đã dặn."
 					],
 					"en": [
-						"“near” means close to.",
-						"“although” adds a surprising fact.",
+						"`kicked` means hit with the foot. Noah kicked the ball.",
+						"`near the house` means close to the home. Noah kicked the ball too close.",
 						"“told” is the past of tell."
 					]
 				}
 			},
 			"parts": [
-				"I kicked my ball ",
-				" the house, ",
-				" you ",
+				"I ",
+				" my ball ",
+				", although you ",
 				" me not to."
 			],
 			"answers": [
-				"near",
-				"although",
+				"kicked",
+				"near the house",
 				"told"
 			],
 			"blankFeedback": [
-				"“near” = gần.",
-				"“although” = mặc dù.",
+				"`kicked` = đã đá. Noah đã đá quả bóng.",
+				"`near the house` = gần ngôi nhà. Noah đá bóng quá gần nhà.",
 				"“told” = đã dặn."
 			],
 			"speaker": "Noah",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/noah-02.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói câu này để làm gì?",
-			"options": [
-				"Để đổ lỗi cho mẹ",
-				"Để xin đá tiếp",
-				"Để kể rõ chuyện và nhận sai",
-				"Để khoe đá mạnh"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để kể rõ chuyện và nhận sai",
+			"question": "Noah đã làm gì gần ngôi nhà?",
+			"options": [
+				"Cậu sơn bức tường",
+				"Cậu lau cửa sổ",
+				"Cậu đá quả bóng",
+				"Cậu chơi đàn"
+			],
+			"answer": "Cậu đá quả bóng",
 			"optionFeedback": [
-				"Cậu tự nhận lỗi.",
-				"Cậu không xin.",
-				"Đúng. Cậu đá bóng sát nhà.",
-				"Cậu đang hối lỗi."
+				"Noah không nói về việc sơn tường.",
+				"Noah không lau cửa sổ.",
+				"Đúng. Noah nói `I kicked my ball near the house`.",
+				"Noah không nhắc đến đàn."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói câu này để làm gì?",
-					"en": "Why does Noah say this?"
+					"vi": "Noah đã làm gì gần ngôi nhà?",
+					"en": "What did Noah do near the house?"
 				},
 				"options": [
 					{
-						"vi": "Để đổ lỗi cho mẹ",
-						"en": "To blame Mom"
+						"vi": "Cậu sơn bức tường",
+						"en": "He painted the wall"
 					},
 					{
-						"vi": "Để xin đá tiếp",
-						"en": "To keep playing"
+						"vi": "Cậu lau cửa sổ",
+						"en": "He cleaned the window"
 					},
 					{
-						"vi": "Để kể rõ chuyện và nhận sai",
-						"en": "To explain and admit fault"
+						"vi": "Cậu đá quả bóng",
+						"en": "He kicked his ball"
 					},
 					{
-						"vi": "Để khoe đá mạnh",
-						"en": "To boast"
+						"vi": "Cậu chơi đàn",
+						"en": "He played the piano"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Cậu tự nhận lỗi.",
-						"en": "He takes the blame."
+						"vi": "Noah không nói về việc sơn tường.",
+						"en": "Noah does not mention painting."
 					},
 					{
-						"vi": "Cậu không xin.",
-						"en": "He does not ask."
+						"vi": "Noah không lau cửa sổ.",
+						"en": "Noah did not clean the window."
 					},
 					{
-						"vi": "Đúng. Cậu đá bóng sát nhà.",
-						"en": "Correct. He explains."
+						"vi": "Đúng. Noah nói `I kicked my ball near the house`.",
+						"en": "Correct. Noah says `I kicked my ball near the house`."
 					},
 					{
-						"vi": "Cậu đang hối lỗi.",
-						"en": "He is sorry."
+						"vi": "Noah không nhắc đến đàn.",
+						"en": "Noah does not mention a piano."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/noah-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -494,31 +423,110 @@
 					"vi": [
 						"“lied” = đã nói dối.",
 						"“because” = vì.",
-						"“afraid” = sợ."
+						"`was afraid` = đã sợ. Noah sợ mẹ sẽ la mắng."
 					],
 					"en": [
 						"“lied” is the past of lie.",
 						"“because” gives a reason.",
-						"“afraid” means scared."
+						"`was afraid` means felt fear. Noah feared Mom would shout."
 					]
 				}
 			},
 			"parts": [
 				"Then I ",
 				" to you ",
-				" I was ",
+				" I ",
 				" you would shout."
 			],
 			"answers": [
 				"lied",
 				"because",
-				"afraid"
+				"was afraid"
 			],
 			"blankFeedback": [
 				"“lied” = đã nói dối.",
 				"“because” = vì.",
-				"“afraid” = sợ."
+				"`was afraid` = đã sợ. Noah sợ mẹ sẽ la mắng."
 			],
+			"speaker": "Noah",
+			"transcript": "Then I lied to you because I was afraid you would shout.",
+			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/noah-03.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Vì sao Noah nói dối mẹ?",
+			"options": [
+				"Cậu sợ mẹ sẽ la",
+				"Cậu muốn bóng mới",
+				"Cậu quên chuyện đã xảy ra",
+				"Cậu quá mệt"
+			],
+			"answer": "Cậu sợ mẹ sẽ la",
+			"optionFeedback": [
+				"Đúng. Noah nói `I was afraid you would shout`.",
+				"Noah không nhắc đến bóng mới.",
+				"Noah nhớ rõ chuyện đã xảy ra.",
+				"Noah không nói mình mệt."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Noah nói dối mẹ?",
+					"en": "Why did Noah lie to Mom?"
+				},
+				"options": [
+					{
+						"vi": "Cậu sợ mẹ sẽ la",
+						"en": "He was afraid she would shout"
+					},
+					{
+						"vi": "Cậu muốn bóng mới",
+						"en": "He wanted a new ball"
+					},
+					{
+						"vi": "Cậu quên chuyện đã xảy ra",
+						"en": "He forgot what happened"
+					},
+					{
+						"vi": "Cậu quá mệt",
+						"en": "He was too tired"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Noah nói `I was afraid you would shout`.",
+						"en": "Correct. Noah says `I was afraid you would shout`."
+					},
+					{
+						"vi": "Noah không nhắc đến bóng mới.",
+						"en": "Noah does not mention a new ball."
+					},
+					{
+						"vi": "Noah nhớ rõ chuyện đã xảy ra.",
+						"en": "Noah remembers what happened."
+					},
+					{
+						"vi": "Noah không nói mình mệt.",
+						"en": "Noah does not say he is tired."
+					}
+				]
+			},
 			"speaker": "Noah",
 			"transcript": "Then I lied to you because I was afraid you would shout.",
 			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
@@ -574,23 +582,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao mẹ cảm ơn Noah?",
+			"question": "Mẹ nói `but I'm glad you're honest now` để làm gì?",
 			"options": [
-				"Vì cậu đã kể ra sự thật",
-				"Vì cậu quét nhà",
-				"Vì cậu trả tiền",
-				"Vì cậu nấu cơm"
+				"Để nói mẹ vẫn đang giận",
+				"Để cho thấy mẹ vui vì Noah nói thật",
+				"Để xin tiền",
+				"Để bảo Noah đi ngủ"
 			],
-			"answer": "Vì cậu đã kể ra sự thật",
+			"answer": "Để cho thấy mẹ vui vì Noah nói thật",
 			"optionFeedback": [
-				"Đúng. `Thank you for explaining`.",
-				"Chuyện quét nhà nói sau.",
-				"Cậu chưa trả.",
-				"Không ai nhắc nấu cơm."
+				"Mẹ nói mình vui, không giận.",
+				"Đúng. Mẹ ghi nhận việc Noah nói thật.",
+				"Mẹ không xin tiền.",
+				"Mẹ không bảo Noah đi ngủ."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +610,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao mẹ cảm ơn Noah?",
-					"en": "Why does Mom thank Noah?"
+					"vi": "Mẹ nói `but I'm glad you're honest now` để làm gì?",
+					"en": "Why does Mom say `but I'm glad you're honest now`?"
 				},
 				"options": [
 					{
-						"vi": "Vì cậu đã kể ra sự thật",
-						"en": "Because he explained"
+						"vi": "Để nói mẹ vẫn đang giận",
+						"en": "To say she is still angry"
 					},
 					{
-						"vi": "Vì cậu quét nhà",
-						"en": "He swept the floor"
+						"vi": "Để cho thấy mẹ vui vì Noah nói thật",
+						"en": "To show she is happy he told the truth"
 					},
 					{
-						"vi": "Vì cậu trả tiền",
-						"en": "He paid"
+						"vi": "Để xin tiền",
+						"en": "To ask for money"
 					},
 					{
-						"vi": "Vì cậu nấu cơm",
-						"en": "He cooked"
+						"vi": "Để bảo Noah đi ngủ",
+						"en": "To send him to bed"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `Thank you for explaining`.",
-						"en": "Correct. He explained."
+						"vi": "Mẹ nói mình vui, không giận.",
+						"en": "Mom says she is glad, not angry."
 					},
 					{
-						"vi": "Chuyện quét nhà nói sau.",
-						"en": "Sweeping comes later."
+						"vi": "Đúng. Mẹ ghi nhận việc Noah nói thật.",
+						"en": "Correct. Mom values that Noah told the truth."
 					},
 					{
-						"vi": "Cậu chưa trả.",
-						"en": "He has not paid."
+						"vi": "Mẹ không xin tiền.",
+						"en": "Mom does not ask for money."
 					},
 					{
-						"vi": "Không ai nhắc nấu cơm.",
-						"en": "Nobody mentions cooking."
+						"vi": "Mẹ không bảo Noah đi ngủ.",
+						"en": "Mom does not send him to bed."
 					}
 				]
 			},
 			"speaker": "Mom",
-			"transcript": "Thank you for explaining. That wasn't easy to say.",
+			"transcript": "I'm disappointed that you lied, but I'm glad you're honest now.",
 			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/mom-01.mp3"
+			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/mom-02.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I was upset, but I still ___ you.`",
-			"options": [
-				"`loves`",
-				"`loving`",
-				"`to love`",
-				"`love`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`love`",
+			"question": "Chọn từ đúng: `It was raining, ___ we stayed home.`",
+			"options": [
+				"`but`",
+				"`or`",
+				"`if`",
+				"`so`"
+			],
+			"answer": "`so`",
 			"optionFeedback": [
-				"`loves` dùng cho he, she, it.",
-				"`I loving` thiếu `am`.",
-				"`I to love` là sai.",
-				"Đúng. Với `I` dùng động từ gốc."
+				"`but` chỉ sự trái ngược, ở đây là kết quả.",
+				"`or` là lựa chọn, không hợp ở đây.",
+				"`if` chỉ điều kiện, không hợp ở đây.",
+				"Đúng. `so` nối nguyên nhân và kết quả."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I was upset, but I still ___ you.`",
-					"en": "Choose the correct word: `I was upset, but I still ___ you.`"
+					"vi": "Chọn từ đúng: `It was raining, ___ we stayed home.`",
+					"en": "Choose the correct word: `It was raining, ___ we stayed home.`"
 				},
 				"options": [
 					{
-						"vi": "`loves`",
-						"en": "`loves`"
+						"vi": "`but`",
+						"en": "`but`"
 					},
 					{
-						"vi": "`loving`",
-						"en": "`loving`"
+						"vi": "`or`",
+						"en": "`or`"
 					},
 					{
-						"vi": "`to love`",
-						"en": "`to love`"
+						"vi": "`if`",
+						"en": "`if`"
 					},
 					{
-						"vi": "`love`",
-						"en": "`love`"
+						"vi": "`so`",
+						"en": "`so`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`loves` dùng cho he, she, it.",
-						"en": "`loves` is for he, she, it."
+						"vi": "`but` chỉ sự trái ngược, ở đây là kết quả.",
+						"en": "`but` shows contrast, but this is a result."
 					},
 					{
-						"vi": "`I loving` thiếu `am`.",
-						"en": "`I loving` needs `am`."
+						"vi": "`or` là lựa chọn, không hợp ở đây.",
+						"en": "`or` shows a choice and does not fit here."
 					},
 					{
-						"vi": "`I to love` là sai.",
-						"en": "`I to love` is wrong."
+						"vi": "`if` chỉ điều kiện, không hợp ở đây.",
+						"en": "`if` shows a condition and does not fit here."
 					},
 					{
-						"vi": "Đúng. Với `I` dùng động từ gốc.",
-						"en": "Correct. Use the base verb with `I`."
+						"vi": "Đúng. `so` nối nguyên nhân và kết quả.",
+						"en": "Correct. `so` links a reason to a result."
 					}
 				]
 			},
@@ -868,6 +880,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Noah có thể dùng gì để giúp trả tiền?",
+			"options": [
+				"Đồ chơi của cậu",
+				"Điện thoại của cậu",
+				"Sách của cậu",
+				"Tiền tiết kiệm của cậu"
+			],
+			"answer": "Tiền tiết kiệm của cậu",
+			"optionFeedback": [
+				"Noah không nhắc đến đồ chơi.",
+				"Noah không nhắc đến điện thoại.",
+				"Noah không nhắc đến sách.",
+				"Đúng. Noah nói `I can use my savings`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah có thể dùng gì để giúp trả tiền?",
+					"en": "What can Noah use to help pay?"
+				},
+				"options": [
+					{
+						"vi": "Đồ chơi của cậu",
+						"en": "His toys"
+					},
+					{
+						"vi": "Điện thoại của cậu",
+						"en": "His phone"
+					},
+					{
+						"vi": "Sách của cậu",
+						"en": "His books"
+					},
+					{
+						"vi": "Tiền tiết kiệm của cậu",
+						"en": "His savings"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Noah không nhắc đến đồ chơi.",
+						"en": "Noah does not mention toys."
+					},
+					{
+						"vi": "Noah không nhắc đến điện thoại.",
+						"en": "Noah does not mention a phone."
+					},
+					{
+						"vi": "Noah không nhắc đến sách.",
+						"en": "Noah does not mention books."
+					},
+					{
+						"vi": "Đúng. Noah nói `I can use my savings`.",
+						"en": "Correct. Noah says `I can use my savings`."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "I can use my savings if it helps you pay.",
+			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/noah-05.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -882,12 +973,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“kind” = tốt bụng.",
+						"`kind of you` = bạn thật tốt bụng. Mẹ cảm ơn lời đề nghị của Noah.",
 						"“help” = phụ.",
 						"“first” = trước hết."
 					],
 					"en": [
-						"“kind” means caring.",
+						"`kind of you` means you are generous. Mom thanks Noah for the offer.",
 						"“help” means give support.",
 						"“first” means before the rest."
 					]
@@ -895,95 +986,20 @@
 			},
 			"parts": [
 				"That's ",
-				" of you. You should ",
+				". You should ",
 				" me clean up ",
 				"."
 			],
 			"answers": [
-				"kind",
+				"kind of you",
 				"help",
 				"first"
 			],
 			"blankFeedback": [
-				"“kind” = tốt bụng.",
+				"`kind of you` = bạn thật tốt bụng. Mẹ cảm ơn lời đề nghị của Noah.",
 				"“help” = phụ.",
 				"“first” = trước hết."
 			],
-			"speaker": "Mom",
-			"transcript": "That's kind of you. You should help me clean up first.",
-			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/telling-the-truth/audio/mom-04.mp3"
-		},
-		{
-			"id": 13,
-			"dialogueLineId": 9,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ help me clean up first.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should helping`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ help me clean up first.`",
-					"en": "Choose the correct word: `You ___ help me clean up first.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should helping`",
-						"en": "`should helping`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
 			"speaker": "Mom",
 			"transcript": "That's kind of you. You should help me clean up first.",
 			"scene": "/stories/a-little-lie/telling-the-truth/bg.png",
@@ -1091,19 +1107,23 @@
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah hỏi `Can I sweep the floor while you pick up the glass?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Are you still angry?",
-				"That wasn't easy to say.",
-				"You can bring the broom, but don't touch the sharp pieces.",
-				"I still love you."
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "You can bring the broom, but don't touch the sharp pieces.",
+			"question": "Noah hỏi `Can I sweep the floor while you pick up the glass?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Sure. You can help me clean.",
+				"No, I have no time.",
+				"The glass is very old.",
+				"I will buy a window."
+			],
+			"answer": "Sure. You can help me clean.",
 			"optionFeedback": [
-				"Đây là lời Noah.",
-				"Câu này nói về lời thú nhận.",
-				"Đúng. Mẹ cho phụ và dặn cẩn thận.",
-				"Không đáp câu hỏi quét nhà."
+				"Đúng. Mẹ đồng ý cho Noah giúp dọn.",
+				"Câu này từ chối, không hợp.",
+				"Câu này không trả lời câu hỏi.",
+				"Câu này không liên quan đến việc quét nhà."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1135,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah hỏi `Can I sweep the floor while you pick up the glass?` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah asks `Can I sweep the floor while you pick up the glass?` Which reply sounds most natural?"
+					"vi": "Noah hỏi `Can I sweep the floor while you pick up the glass?` Câu đáp nào hợp nhất?",
+					"en": "Noah asks `Can I sweep the floor while you pick up the glass?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Are you still angry?",
-						"en": "Are you still angry?"
+						"vi": "Sure. You can help me clean.",
+						"en": "Sure. You can help me clean."
 					},
 					{
-						"vi": "That wasn't easy to say.",
-						"en": "That wasn't easy to say."
+						"vi": "No, I have no time.",
+						"en": "No, I have no time."
 					},
 					{
-						"vi": "You can bring the broom, but don't touch the sharp pieces.",
-						"en": "You can bring the broom, but don't touch the sharp pieces."
+						"vi": "The glass is very old.",
+						"en": "The glass is very old."
 					},
 					{
-						"vi": "I still love you.",
-						"en": "I still love you."
+						"vi": "I will buy a window.",
+						"en": "I will buy a window."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Đúng. Mẹ đồng ý cho Noah giúp dọn.",
+						"en": "Correct. Mom lets Noah help clean."
 					},
 					{
-						"vi": "Câu này nói về lời thú nhận.",
-						"en": "This is about the confession."
+						"vi": "Câu này từ chối, không hợp.",
+						"en": "This refuses, which does not fit."
 					},
 					{
-						"vi": "Đúng. Mẹ cho phụ và dặn cẩn thận.",
-						"en": "Correct. She agrees with a warning."
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
 					},
 					{
-						"vi": "Không đáp câu hỏi quét nhà.",
-						"en": "This does not answer."
+						"vi": "Câu này không liên quan đến việc quét nhà.",
+						"en": "This is not about sweeping."
 					}
 				]
 			},
@@ -1166,19 +1186,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói câu này để làm gì?",
+			"question": "Noah nói `Next time I'll tell you the truth` để làm gì?",
 			"options": [
-				"Để xin nghỉ dọn",
-				"Để chối lần nữa",
-				"Để hỏi mảnh kính ở đâu",
-				"Để hứa lần sau nói thật ngay"
+				"Để xin một quả bóng mới",
+				"Để hứa sẽ thành thật lần sau",
+				"Để nói mình đói",
+				"Để đổi chủ đề"
 			],
-			"answer": "Để hứa lần sau nói thật ngay",
+			"answer": "Để hứa sẽ thành thật lần sau",
 			"optionFeedback": [
-				"Cậu vẫn muốn phụ.",
-				"Cậu đã nhận lỗi.",
-				"Đây không phải câu hỏi.",
-				"Đúng. `I'll tell you the truth`."
+				"Noah không xin bóng.",
+				"Đúng. Noah hứa sẽ nói thật ngay lần sau.",
+				"Noah không nói về đói.",
+				"Noah vẫn nói về chuyện nói thật."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói câu này để làm gì?",
-					"en": "Why does Noah say this?"
+					"vi": "Noah nói `Next time I'll tell you the truth` để làm gì?",
+					"en": "Why does Noah say `Next time I'll tell you the truth`?"
 				},
 				"options": [
 					{
-						"vi": "Để xin nghỉ dọn",
-						"en": "To stop cleaning"
+						"vi": "Để xin một quả bóng mới",
+						"en": "To ask for a new ball"
 					},
 					{
-						"vi": "Để chối lần nữa",
-						"en": "To deny again"
+						"vi": "Để hứa sẽ thành thật lần sau",
+						"en": "To promise to be honest next time"
 					},
 					{
-						"vi": "Để hỏi mảnh kính ở đâu",
-						"en": "To ask about glass"
+						"vi": "Để nói mình đói",
+						"en": "To say he is hungry"
 					},
 					{
-						"vi": "Để hứa lần sau nói thật ngay",
-						"en": "To promise honesty"
+						"vi": "Để đổi chủ đề",
+						"en": "To change the subject"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Cậu vẫn muốn phụ.",
-						"en": "He still wants to help."
+						"vi": "Noah không xin bóng.",
+						"en": "Noah does not ask for a ball."
 					},
 					{
-						"vi": "Cậu đã nhận lỗi.",
-						"en": "He has admitted it."
+						"vi": "Đúng. Noah hứa sẽ nói thật ngay lần sau.",
+						"en": "Correct. Noah promises to tell the truth next time."
 					},
 					{
-						"vi": "Đây không phải câu hỏi.",
-						"en": "This is not a question."
+						"vi": "Noah không nói về đói.",
+						"en": "Noah does not talk about hunger."
 					},
 					{
-						"vi": "Đúng. `I'll tell you the truth`.",
-						"en": "Correct. A promise."
+						"vi": "Noah vẫn nói về chuyện nói thật.",
+						"en": "Noah is still talking about honesty."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `I believe you. Being honest is braver than hiding a mistake.` Câu đáp nào tự nhiên nhất?",
+			"question": "Cuối bài Noah cảm thấy thế nào?",
 			"options": [
-				"I feel much better now. Thanks for listening, Mom.",
-				"I broke the window.",
-				"Bring the broom.",
-				"I lied to you."
+				"Tệ hơn trước",
+				"Rất giận",
+				"Tốt hơn nhiều",
+				"Sợ hãi"
 			],
-			"answer": "I feel much better now. Thanks for listening, Mom.",
+			"answer": "Tốt hơn nhiều",
 			"optionFeedback": [
-				"Đúng. Noah nhẹ lòng và cảm ơn.",
-				"Đã nói lúc đầu.",
-				"Không đáp lời mẹ.",
-				"Đã nói rồi."
+				"Noah nói mình thấy tốt hơn.",
+				"Noah không giận.",
+				"Đúng. Noah nói `I feel much better now`.",
+				"Noah không còn sợ."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói `I believe you. Being honest is braver than hiding a mistake.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `I believe you. Being honest is braver than hiding a mistake.` Which reply sounds most natural?"
+					"vi": "Cuối bài Noah cảm thấy thế nào?",
+					"en": "How does Noah feel at the end?"
 				},
 				"options": [
 					{
-						"vi": "I feel much better now. Thanks for listening, Mom.",
-						"en": "I feel much better now. Thanks for listening, Mom."
+						"vi": "Tệ hơn trước",
+						"en": "Worse than before"
 					},
 					{
-						"vi": "I broke the window.",
-						"en": "I broke the window."
+						"vi": "Rất giận",
+						"en": "Very angry"
 					},
 					{
-						"vi": "Bring the broom.",
-						"en": "Bring the broom."
+						"vi": "Tốt hơn nhiều",
+						"en": "Much better"
 					},
 					{
-						"vi": "I lied to you.",
-						"en": "I lied to you."
+						"vi": "Sợ hãi",
+						"en": "Afraid"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Noah nhẹ lòng và cảm ơn.",
-						"en": "Correct. He feels relieved."
+						"vi": "Noah nói mình thấy tốt hơn.",
+						"en": "Noah says he feels better."
 					},
 					{
-						"vi": "Đã nói lúc đầu.",
-						"en": "Said at the start."
+						"vi": "Noah không giận.",
+						"en": "Noah is not angry."
 					},
 					{
-						"vi": "Không đáp lời mẹ.",
-						"en": "This does not answer."
+						"vi": "Đúng. Noah nói `I feel much better now`.",
+						"en": "Correct. Noah says `I feel much better now`."
 					},
 					{
-						"vi": "Đã nói rồi.",
-						"en": "Already said."
+						"vi": "Noah không còn sợ.",
+						"en": "Noah is no longer afraid."
 					}
 				]
 			},

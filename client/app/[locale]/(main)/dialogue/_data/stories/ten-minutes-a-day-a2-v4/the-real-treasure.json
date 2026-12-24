@@ -7,7 +7,7 @@
 		"situation": "Sau buổi thuyết trình, ba thầy trò nói chuyện trong thư viện về điều quý giá nhất.",
 		"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
 		"thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-real-treasure.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Thầy muốn biết điều gì?",
-			"options": [
-				"Sách giá bao nhiêu",
-				"Hai em học được gì",
-				"Ai nói hay hơn",
-				"Khi nào trả sách"
-			],
-			"answer": "Hai em học được gì",
-			"optionFeedback": [
-				"Thầy không hỏi giá.",
-				"Đúng. `What did you learn…?`",
-				"Thầy khen cả hai.",
-				"Chuyện trả sách nói sau."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Thầy muốn biết điều gì?",
-					"en": "What does Mr. Daniel want to know?"
-				},
-				"options": [
-					{
-						"vi": "Sách giá bao nhiêu",
-						"en": "The price"
-					},
-					{
-						"vi": "Hai em học được gì",
-						"en": "What they learned"
-					},
-					{
-						"vi": "Ai nói hay hơn",
-						"en": "Who spoke better"
-					},
-					{
-						"vi": "Khi nào trả sách",
-						"en": "When to return it"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Thầy không hỏi giá.",
-						"en": "He does not ask."
-					},
-					{
-						"vi": "Đúng. `What did you learn…?`",
-						"en": "Correct. What they learned."
-					},
-					{
-						"vi": "Thầy khen cả hai.",
-						"en": "He praises both."
-					},
-					{
-						"vi": "Chuyện trả sách nói sau.",
-						"en": "That comes later."
-					}
-				]
-			},
-			"speaker": "Mr. Daniel",
-			"transcript": "Your presentation was great. What did you learn from this experience?",
-			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói câu này để làm gì?",
-			"options": [
-				"Để xin giữ sách",
-				"Để chê sách",
-				"Để kể suy nghĩ lúc đầu",
-				"Để hỏi về phép thuật"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để kể suy nghĩ lúc đầu",
+			"question": "Lúc đầu Ryan nghĩ cuốn sách cũ thế nào?",
+			"options": [
+				"Nó rất chán",
+				"Nó là phép màu hoặc rất đặc biệt",
+				"Nó quá nhỏ",
+				"Nó là sách của thầy"
+			],
+			"answer": "Nó là phép màu hoặc rất đặc biệt",
 			"optionFeedback": [
-				"Ryan không xin.",
-				"Ryan nói từng nghĩ sách đặc biệt.",
-				"Đúng. `At first, I thought…`",
-				"Đây không phải câu hỏi."
+				"Ryan không nói sách chán lúc đầu.",
+				"Đúng. Ryan nói `magic or very special`.",
+				"Ryan không nói sách nhỏ.",
+				"Ryan không nói về chủ sách."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ryan nói câu này để làm gì?",
-					"en": "Why does Ryan say this?"
+					"vi": "Lúc đầu Ryan nghĩ cuốn sách cũ thế nào?",
+					"en": "What did Ryan think about the old book at first?"
 				},
 				"options": [
 					{
-						"vi": "Để xin giữ sách",
-						"en": "To keep the book"
+						"vi": "Nó rất chán",
+						"en": "It was very boring"
 					},
 					{
-						"vi": "Để chê sách",
-						"en": "To criticise it"
+						"vi": "Nó là phép màu hoặc rất đặc biệt",
+						"en": "It was magic or very special"
 					},
 					{
-						"vi": "Để kể suy nghĩ lúc đầu",
-						"en": "To share his first idea"
+						"vi": "Nó quá nhỏ",
+						"en": "It was too small"
 					},
 					{
-						"vi": "Để hỏi về phép thuật",
-						"en": "To ask about magic"
+						"vi": "Nó là sách của thầy",
+						"en": "It was the teacher's own book"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ryan không xin.",
-						"en": "He does not ask."
+						"vi": "Ryan không nói sách chán lúc đầu.",
+						"en": "Ryan does not say boring at first."
 					},
 					{
-						"vi": "Ryan nói từng nghĩ sách đặc biệt.",
-						"en": "He once thought it special."
+						"vi": "Đúng. Ryan nói `magic or very special`.",
+						"en": "Correct. Ryan says `magic or very special`."
 					},
 					{
-						"vi": "Đúng. `At first, I thought…`",
-						"en": "Correct. His first idea."
+						"vi": "Ryan không nói sách nhỏ.",
+						"en": "Ryan does not say small."
 					},
 					{
-						"vi": "Đây không phải câu hỏi.",
-						"en": "This is not a question."
+						"vi": "Ryan không nói về chủ sách.",
+						"en": "Ryan does not talk about whose book it is."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -493,30 +422,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“because” = vì.",
-						"“treasure” = kho báu.",
+						"`looked like` = trông giống. Leo nghĩ cuốn sách giống một món báu.",
 						"“castle” = lâu đài."
 					],
 					"en": [
 						"“because” gives a reason.",
-						"“treasure” is something valuable.",
+						"`looked like` means seemed similar to. Leo thought the book seemed like a treasure.",
 						"“castle” is a big old building."
 					]
 				}
 			},
 			"parts": [
 				"I thought so too, ",
-				" it looked like a ",
-				" from a ",
+				" it ",
+				" a treasure from a ",
 				"."
 			],
 			"answers": [
 				"because",
-				"treasure",
+				"looked like",
 				"castle"
 			],
 			"blankFeedback": [
 				"“because” = vì.",
-				"“treasure” = kho báu.",
+				"`looked like` = trông giống. Leo nghĩ cuốn sách giống một món báu.",
 				"“castle” = lâu đài."
 			],
 			"speaker": "Leo",
@@ -525,7 +454,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/leo-01.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Khi nào Ryan mới thay đổi?",
-			"options": [
-				"Khi mở sách mỗi ngày",
-				"Khi nhận sách",
-				"Khi thầy khen",
-				"Khi đọc một lần thật lâu"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Khi mở sách mỗi ngày",
+			"question": "Khi nào cuốn sách mới thay đổi Ryan?",
+			"options": [
+				"Khi cậu mở nó mỗi ngày",
+				"Khi cậu mua nó",
+				"Khi cậu để nó trên kệ",
+				"Khi cậu cho bạn mượn"
+			],
+			"answer": "Khi cậu mở nó mỗi ngày",
 			"optionFeedback": [
-				"Đúng. `until I opened it every day`.",
-				"Lúc đó Ryan chưa đổi.",
-				"Ryan không nói vậy.",
-				"Ryan nói mỗi ngày."
+				"Đúng. Ryan nói sách chỉ thay đổi cậu `until I opened it every day`.",
+				"Cuốn sách là của thầy cho.",
+				"Để trên kệ không thay đổi được gì.",
+				"Ryan không cho ai mượn."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Khi nào Ryan mới thay đổi?",
-					"en": "When did Ryan change?"
+					"vi": "Khi nào cuốn sách mới thay đổi Ryan?",
+					"en": "When did the book change Ryan?"
 				},
 				"options": [
 					{
-						"vi": "Khi mở sách mỗi ngày",
-						"en": "When he opened it daily"
+						"vi": "Khi cậu mở nó mỗi ngày",
+						"en": "When he opened it every day"
 					},
 					{
-						"vi": "Khi nhận sách",
-						"en": "When he got it"
+						"vi": "Khi cậu mua nó",
+						"en": "When he bought it"
 					},
 					{
-						"vi": "Khi thầy khen",
-						"en": "When praised"
+						"vi": "Khi cậu để nó trên kệ",
+						"en": "When he put it on a shelf"
 					},
 					{
-						"vi": "Khi đọc một lần thật lâu",
-						"en": "After one long read"
+						"vi": "Khi cậu cho bạn mượn",
+						"en": "When he lent it to a friend"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `until I opened it every day`.",
-						"en": "Correct. Every day."
+						"vi": "Đúng. Ryan nói sách chỉ thay đổi cậu `until I opened it every day`.",
+						"en": "Correct. Ryan says it changed him only when he opened it every day."
 					},
 					{
-						"vi": "Lúc đó Ryan chưa đổi.",
-						"en": "Not yet then."
+						"vi": "Cuốn sách là của thầy cho.",
+						"en": "The book was a gift from the teacher."
 					},
 					{
-						"vi": "Ryan không nói vậy.",
-						"en": "He does not say that."
+						"vi": "Để trên kệ không thay đổi được gì.",
+						"en": "A book on a shelf changes nothing."
 					},
 					{
-						"vi": "Ryan nói mỗi ngày.",
-						"en": "He says every day."
+						"vi": "Ryan không cho ai mượn.",
+						"en": "Ryan does not lend it."
 					}
 				]
 			},
@@ -646,6 +579,81 @@
 			"transcript": "But the book didn't change me until I opened it every day.",
 			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Thầy hỏi `what do you think the real treasure was?` để làm gì?",
+			"options": [
+				"Để hỏi giá cuốn sách",
+				"Để đòi lại cuốn sách",
+				"Để kể một truyện cổ",
+				"Để hỏi Ryan nghĩ điều quý nhất là gì"
+			],
+			"answer": "Để hỏi Ryan nghĩ điều quý nhất là gì",
+			"optionFeedback": [
+				"Thầy không hỏi giá.",
+				"Thầy chưa đòi sách.",
+				"Thầy đang hỏi, không kể truyện.",
+				"Đúng. Thầy muốn Ryan tự nói bài học."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Thầy hỏi `what do you think the real treasure was?` để làm gì?",
+					"en": "Why does Mr. Daniel ask `what do you think the real treasure was?`"
+				},
+				"options": [
+					{
+						"vi": "Để hỏi giá cuốn sách",
+						"en": "To ask the price of the book"
+					},
+					{
+						"vi": "Để đòi lại cuốn sách",
+						"en": "To ask for the book back"
+					},
+					{
+						"vi": "Để kể một truyện cổ",
+						"en": "To tell an old story"
+					},
+					{
+						"vi": "Để hỏi Ryan nghĩ điều quý nhất là gì",
+						"en": "To ask what Ryan thinks was most valuable"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Thầy không hỏi giá.",
+						"en": "He does not ask about price."
+					},
+					{
+						"vi": "Thầy chưa đòi sách.",
+						"en": "He does not ask for the book."
+					},
+					{
+						"vi": "Thầy đang hỏi, không kể truyện.",
+						"en": "He is asking, not telling a story."
+					},
+					{
+						"vi": "Đúng. Thầy muốn Ryan tự nói bài học.",
+						"en": "Correct. He wants Ryan to say the lesson himself."
+					}
+				]
+			},
+			"speaker": "Mr. Daniel",
+			"transcript": "Then what do you think the real treasure was?",
+			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-02.mp3"
 		},
 		{
 			"id": 8,
@@ -711,31 +719,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“important” = quan trọng.",
-						"“than” = hơn (so với).",
+						"`more important than` = quan trọng hơn. So sánh thói quen với số trang.",
 						"“pages” = trang."
 					],
 					"en": [
-						"“important” means it matters.",
-						"“than” is used to compare.",
+						"`more important than` means of greater value. It compares the habit with the pages.",
 						"“pages” are in a book."
 					]
 				}
 			},
 			"parts": [
-				"The habit was more ",
-				" ",
+				"The habit was ",
 				" the number of ",
 				" we read."
 			],
 			"answers": [
-				"important",
-				"than",
+				"more important than",
 				"pages"
 			],
 			"blankFeedback": [
-				"“important” = quan trọng.",
-				"“than” = hơn (so với).",
+				"`more important than` = quan trọng hơn. So sánh thói quen với số trang.",
 				"“pages” = trang."
 			],
 			"speaker": "Leo",
@@ -749,19 +752,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The habit was ___ important than the number of pages.`",
-			"options": [
-				"`most`",
-				"`much`",
-				"`very`",
-				"`more`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more`",
+			"question": "Chọn đáp án đúng: `This chair is ___ than that chair.`",
+			"options": [
+				"`comfortable`",
+				"`comfortabler`",
+				"`more comfortable`",
+				"`most comfortable`"
+			],
+			"answer": "`more comfortable`",
 			"optionFeedback": [
-				"`most` là so sánh nhất.",
-				"Có `than` thì cần `more`.",
-				"`very` không đi với `than`.",
-				"Đúng. Tính từ dài dùng `more`."
+				"`comfortable` là dạng gốc, chưa so sánh.",
+				"Từ dài như comfortable không thêm -er.",
+				"Đúng. Từ dài dùng `more` để so sánh hơn.",
+				"`most comfortable` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +780,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The habit was ___ important than the number of pages.`",
-					"en": "Choose the correct word: `The habit was ___ important than the number of pages.`"
+					"vi": "Chọn đáp án đúng: `This chair is ___ than that chair.`",
+					"en": "Choose the correct answer: `This chair is ___ than that chair.`"
 				},
 				"options": [
 					{
-						"vi": "`most`",
-						"en": "`most`"
+						"vi": "`comfortable`",
+						"en": "`comfortable`"
 					},
 					{
-						"vi": "`much`",
-						"en": "`much`"
+						"vi": "`comfortabler`",
+						"en": "`comfortabler`"
 					},
 					{
-						"vi": "`very`",
-						"en": "`very`"
+						"vi": "`more comfortable`",
+						"en": "`more comfortable`"
 					},
 					{
-						"vi": "`more`",
-						"en": "`more`"
+						"vi": "`most comfortable`",
+						"en": "`most comfortable`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`most` là so sánh nhất.",
-						"en": "`most` is the superlative."
+						"vi": "`comfortable` là dạng gốc, chưa so sánh.",
+						"en": "`comfortable` is the base form, not a comparison."
 					},
 					{
-						"vi": "Có `than` thì cần `more`.",
-						"en": "With `than`, use `more`."
+						"vi": "Từ dài như comfortable không thêm -er.",
+						"en": "Long words like comfortable do not add -er."
 					},
 					{
-						"vi": "`very` không đi với `than`.",
-						"en": "`very` does not go with `than`."
+						"vi": "Đúng. Từ dài dùng `more` để so sánh hơn.",
+						"en": "Correct. Long words use `more` to compare."
 					},
 					{
-						"vi": "Đúng. Tính từ dài dùng `more`.",
-						"en": "Correct. Long adjectives use `more`."
+						"vi": "`most comfortable` là so sánh nhất, không đi với `than`.",
+						"en": "`most comfortable` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -916,6 +923,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Vì sao Ryan không sợ bắt đầu?",
+			"options": [
+				"Cậu đọc rất nhanh",
+				"Cậu có thể đọc xong dễ dàng",
+				"Thầy đứng cạnh cậu",
+				"Cuốn sách rất ngắn"
+			],
+			"answer": "Cậu có thể đọc xong dễ dàng",
+			"optionFeedback": [
+				"Ryan không nói mình đọc nhanh.",
+				"Đúng. Ryan nói `I could finish it easily`.",
+				"Thầy không đứng cạnh Ryan.",
+				"Ryan nói về mười phút, không phải độ dài sách."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ryan không sợ bắt đầu?",
+					"en": "Why wasn't Ryan afraid to start?"
+				},
+				"options": [
+					{
+						"vi": "Cậu đọc rất nhanh",
+						"en": "He reads very fast"
+					},
+					{
+						"vi": "Cậu có thể đọc xong dễ dàng",
+						"en": "He could finish it easily"
+					},
+					{
+						"vi": "Thầy đứng cạnh cậu",
+						"en": "The teacher stood next to him"
+					},
+					{
+						"vi": "Cuốn sách rất ngắn",
+						"en": "The book was very short"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan không nói mình đọc nhanh.",
+						"en": "Ryan does not say he reads fast."
+					},
+					{
+						"vi": "Đúng. Ryan nói `I could finish it easily`.",
+						"en": "Correct. Ryan says `I could finish it easily`."
+					},
+					{
+						"vi": "Thầy không đứng cạnh Ryan.",
+						"en": "The teacher is not next to him."
+					},
+					{
+						"vi": "Ryan nói về mười phút, không phải độ dài sách.",
+						"en": "Ryan talks about ten minutes, not the book's length."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "I could finish it easily, so I didn't feel afraid to start.",
+			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-04.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,12 +1016,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“same” = giống.",
+						"`same idea` = cùng ý tưởng. Ryan dùng lại cách này cho môn toán.",
 						"“when” = khi.",
 						"“math” = toán."
 					],
 					"en": [
-						"“same” means not different.",
+						"`same idea` means the same plan. Ryan uses it again for math.",
 						"“when” tells the time.",
 						"“math” is about numbers."
 					]
@@ -943,95 +1029,20 @@
 			},
 			"parts": [
 				"Now I'm going to use the ",
-				" idea ",
+				" ",
 				" I study ",
 				"."
 			],
 			"answers": [
-				"same",
+				"same idea",
 				"when",
 				"math"
 			],
 			"blankFeedback": [
-				"“same” = giống.",
+				"`same idea` = cùng ý tưởng. Ryan dùng lại cách này cho môn toán.",
 				"“when” = khi.",
 				"“math” = toán."
 			],
-			"speaker": "Ryan",
-			"transcript": "Now I'm going to use the same idea when I study math.",
-			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/ryan-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I'm ___ to use the same idea.`",
-			"options": [
-				"`go`",
-				"`going`",
-				"`goes`",
-				"`will`"
-			],
-			"answer": "`going`",
-			"optionFeedback": [
-				"`I'm go` là sai.",
-				"Đúng. `going to` + động từ = sẽ làm.",
-				"`I'm goes` là sai.",
-				"`I'm will` là sai."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `I'm ___ to use the same idea.`",
-					"en": "Choose the correct word: `I'm ___ to use the same idea.`"
-				},
-				"options": [
-					{
-						"vi": "`go`",
-						"en": "`go`"
-					},
-					{
-						"vi": "`going`",
-						"en": "`going`"
-					},
-					{
-						"vi": "`goes`",
-						"en": "`goes`"
-					},
-					{
-						"vi": "`will`",
-						"en": "`will`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`I'm go` là sai.",
-						"en": "`I'm go` is wrong."
-					},
-					{
-						"vi": "Đúng. `going to` + động từ = sẽ làm.",
-						"en": "Correct. `going to` plus a verb shows a plan."
-					},
-					{
-						"vi": "`I'm goes` là sai.",
-						"en": "`I'm goes` is wrong."
-					},
-					{
-						"vi": "`I'm will` là sai.",
-						"en": "`I'm will` is wrong."
-					}
-				]
-			},
 			"speaker": "Ryan",
 			"transcript": "Now I'm going to use the same idea when I study math.",
 			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
@@ -1087,23 +1098,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
+			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói `Now I'm going to use the same idea when I study math.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"What did you learn?",
-				"I thought so too.",
-				"That's smart. Will you still read after you return the book?",
-				"It was the habit."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "That's smart. Will you still read after you return the book?",
+			"question": "Thầy hỏi `Will you still read after you return the book?` Câu đáp nào hợp nhất?",
+			"options": [
+				"No, it was too heavy.",
+				"I returned it last year.",
+				"Yes, a second book is ready.",
+				"The library is closed."
+			],
+			"answer": "Yes, a second book is ready.",
 			"optionFeedback": [
-				"Đã hỏi lúc đầu.",
-				"Đây là lời Leo.",
-				"Đúng. Thầy khen và hỏi tiếp.",
-				"Đã trả lời rồi."
+				"Câu này không trả lời việc đọc tiếp.",
+				"Câu này sai thời gian.",
+				"Đúng. Hai bạn đã có sẵn một cuốn sách khác.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1115,118 +1130,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ryan nói `Now I'm going to use the same idea when I study math.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ryan says `Now I'm going to use the same idea when I study math.` Which reply sounds most natural?"
+					"vi": "Thầy hỏi `Will you still read after you return the book?` Câu đáp nào hợp nhất?",
+					"en": "Mr. Daniel asks `Will you still read after you return the book?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "What did you learn?",
-						"en": "What did you learn?"
+						"vi": "No, it was too heavy.",
+						"en": "No, it was too heavy."
 					},
 					{
-						"vi": "I thought so too.",
-						"en": "I thought so too."
+						"vi": "I returned it last year.",
+						"en": "I returned it last year."
 					},
 					{
-						"vi": "That's smart. Will you still read after you return the book?",
-						"en": "That's smart. Will you still read after you return the book?"
+						"vi": "Yes, a second book is ready.",
+						"en": "Yes, a second book is ready."
 					},
 					{
-						"vi": "It was the habit.",
-						"en": "It was the habit."
+						"vi": "The library is closed.",
+						"en": "The library is closed."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đã hỏi lúc đầu.",
-						"en": "Already asked."
+						"vi": "Câu này không trả lời việc đọc tiếp.",
+						"en": "This does not answer about reading more."
 					},
 					{
-						"vi": "Đây là lời Leo.",
-						"en": "That is Leo's line."
+						"vi": "Câu này sai thời gian.",
+						"en": "This has the wrong time."
 					},
 					{
-						"vi": "Đúng. Thầy khen và hỏi tiếp.",
-						"en": "Correct. He praises and asks more."
+						"vi": "Đúng. Hai bạn đã có sẵn một cuốn sách khác.",
+						"en": "Correct. They already have another book ready."
 					},
 					{
-						"vi": "Đã trả lời rồi.",
-						"en": "Already answered."
-					}
-				]
-			},
-			"speaker": "Mr. Daniel",
-			"transcript": "That's smart. Will you still read after you return the book?",
-			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-04.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói câu này để làm gì?",
-			"options": [
-				"Để xin nghỉ đọc",
-				"Để trả sách ngay",
-				"Để hỏi đường ra thư viện",
-				"Để khẳng định sẽ đọc tiếp"
-			],
-			"answer": "Để khẳng định sẽ đọc tiếp",
-			"optionFeedback": [
-				"Leo nói `We will`.",
-				"Leo nói về cuốn mới.",
-				"Họ đang ở thư viện.",
-				"Đúng. Đã chọn cuốn khác."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Leo nói câu này để làm gì?",
-					"en": "Why does Leo say this?"
-				},
-				"options": [
-					{
-						"vi": "Để xin nghỉ đọc",
-						"en": "To stop reading"
-					},
-					{
-						"vi": "Để trả sách ngay",
-						"en": "To return it now"
-					},
-					{
-						"vi": "Để hỏi đường ra thư viện",
-						"en": "To ask the way"
-					},
-					{
-						"vi": "Để khẳng định sẽ đọc tiếp",
-						"en": "To say they will keep reading"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Leo nói `We will`.",
-						"en": "He says `We will`."
-					},
-					{
-						"vi": "Leo nói về cuốn mới.",
-						"en": "He talks about a new one."
-					},
-					{
-						"vi": "Họ đang ở thư viện.",
-						"en": "They are in the library."
-					},
-					{
-						"vi": "Đúng. Đã chọn cuốn khác.",
-						"en": "Correct. They chose another."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1236,7 +1176,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/leo-03.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1224,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-05.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói `Excellent. Keep going, and you will be surprised by your progress.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Thanks, Mr. Daniel. Ten minutes a day really changed a lot.",
-				"Your presentation was great.",
-				"The book was magic.",
-				"I didn't feel afraid."
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Thanks, Mr. Daniel. Ten minutes a day really changed a lot.",
+			"question": "Thầy nói `Keep going` để làm gì?",
+			"options": [
+				"Để khuyến khích hai bạn tiếp tục đọc",
+				"Để bảo hai bạn rời lớp",
+				"Để hỏi họ đi đâu",
+				"Để nói họ đã đọc quá nhiều"
+			],
+			"answer": "Để khuyến khích hai bạn tiếp tục đọc",
 			"optionFeedback": [
-				"Đúng. Ryan cảm ơn thầy.",
-				"Đây là lời thầy.",
-				"Ryan không còn nghĩ vậy.",
-				"Không đáp lời khen."
+				"Đúng. Thầy muốn các bạn duy trì thói quen.",
+				"Thầy không bảo rời lớp.",
+				"Thầy không hỏi đường đi.",
+				"Thầy không chê họ đọc nhiều."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1257,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy nói `Excellent. Keep going, and you will be surprised by your progress.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mr. Daniel says `Excellent. Keep going, and you will be surprised by your progress.` Which reply sounds most natural?"
+					"vi": "Thầy nói `Keep going` để làm gì?",
+					"en": "Why does Mr. Daniel say `Keep going`?"
 				},
 				"options": [
 					{
-						"vi": "Thanks, Mr. Daniel. Ten minutes a day really changed a lot.",
-						"en": "Thanks, Mr. Daniel. Ten minutes a day really changed a lot."
+						"vi": "Để khuyến khích hai bạn tiếp tục đọc",
+						"en": "To encourage them to keep reading"
 					},
 					{
-						"vi": "Your presentation was great.",
-						"en": "Your presentation was great."
+						"vi": "Để bảo hai bạn rời lớp",
+						"en": "To tell them to leave class"
 					},
 					{
-						"vi": "The book was magic.",
-						"en": "The book was magic."
+						"vi": "Để hỏi họ đi đâu",
+						"en": "To ask where they are going"
 					},
 					{
-						"vi": "I didn't feel afraid.",
-						"en": "I didn't feel afraid."
+						"vi": "Để nói họ đã đọc quá nhiều",
+						"en": "To say they read too much"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Ryan cảm ơn thầy.",
-						"en": "Correct. He thanks the teacher."
+						"vi": "Đúng. Thầy muốn các bạn duy trì thói quen.",
+						"en": "Correct. He wants them to keep the habit."
 					},
 					{
-						"vi": "Đây là lời thầy.",
-						"en": "That is the teacher's line."
+						"vi": "Thầy không bảo rời lớp.",
+						"en": "He does not tell them to leave."
 					},
 					{
-						"vi": "Ryan không còn nghĩ vậy.",
-						"en": "He no longer thinks that."
+						"vi": "Thầy không hỏi đường đi.",
+						"en": "He is not asking where they go."
 					},
 					{
-						"vi": "Không đáp lời khen.",
-						"en": "This does not answer."
+						"vi": "Thầy không chê họ đọc nhiều.",
+						"en": "He does not say they read too much."
+					}
+				]
+			},
+			"speaker": "Mr. Daniel",
+			"transcript": "Excellent. Keep going, and you will be surprised by your progress.",
+			"scene": "/stories/ten-minutes-a-day/the-real-treasure/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-real-treasure/audio/mr-daniel-05.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ryan nói điều gì đã thay đổi nhiều?",
+			"options": [
+				"Cuốn sách cũ",
+				"Thư viện",
+				"Bài toán",
+				"Mười phút mỗi ngày"
+			],
+			"answer": "Mười phút mỗi ngày",
+			"optionFeedback": [
+				"Sách chỉ là công cụ, thói quen mới thay đổi.",
+				"Ryan không nói về thư viện ở đây.",
+				"Bài toán là nơi áp dụng, không phải điều thay đổi.",
+				"Đúng. Ryan nói `Ten minutes a day really changed a lot`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ryan nói điều gì đã thay đổi nhiều?",
+					"en": "What does Ryan say changed a lot?"
+				},
+				"options": [
+					{
+						"vi": "Cuốn sách cũ",
+						"en": "The old book"
+					},
+					{
+						"vi": "Thư viện",
+						"en": "The library"
+					},
+					{
+						"vi": "Bài toán",
+						"en": "The math homework"
+					},
+					{
+						"vi": "Mười phút mỗi ngày",
+						"en": "Ten minutes a day"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sách chỉ là công cụ, thói quen mới thay đổi.",
+						"en": "The book is the tool, the habit made the change."
+					},
+					{
+						"vi": "Ryan không nói về thư viện ở đây.",
+						"en": "Ryan does not talk about the library here."
+					},
+					{
+						"vi": "Bài toán là nơi áp dụng, không phải điều thay đổi.",
+						"en": "Math is where he will use it, not what changed."
+					},
+					{
+						"vi": "Đúng. Ryan nói `Ten minutes a day really changed a lot`.",
+						"en": "Correct. Ryan says `Ten minutes a day really changed a lot`."
 					}
 				]
 			},

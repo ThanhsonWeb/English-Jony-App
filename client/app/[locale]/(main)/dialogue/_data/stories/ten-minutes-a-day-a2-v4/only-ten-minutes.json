@@ -7,7 +7,7 @@
 		"situation": "Buổi tối, Ryan kể đã bỏ cuộc sau hai trang. Leo chia sẻ cách của mình và rủ bạn đọc chung.",
 		"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
 		"thumbnail": "/stories/ten-minutes-a-day/thumbnails/only-ten-minutes.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Tối qua Ryan làm sao?",
-			"options": [
-				"Đọc hết cuốn sách",
-				"Đọc hai trang rồi bỏ",
-				"Quên mở sách",
-				"Làm mất sách"
-			],
-			"answer": "Đọc hai trang rồi bỏ",
-			"optionFeedback": [
-				"Ryan bỏ giữa chừng.",
-				"Đúng. `stopped after two pages`.",
-				"Ryan đã đọc thử.",
-				"Không ai nhắc mất sách."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Tối qua Ryan làm sao?",
-					"en": "What happened to Ryan last night?"
-				},
-				"options": [
-					{
-						"vi": "Đọc hết cuốn sách",
-						"en": "He finished the book"
-					},
-					{
-						"vi": "Đọc hai trang rồi bỏ",
-						"en": "He stopped after two pages"
-					},
-					{
-						"vi": "Quên mở sách",
-						"en": "He forgot the book"
-					},
-					{
-						"vi": "Làm mất sách",
-						"en": "He lost the book"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Ryan bỏ giữa chừng.",
-						"en": "He stopped early."
-					},
-					{
-						"vi": "Đúng. `stopped after two pages`.",
-						"en": "Correct. Two pages."
-					},
-					{
-						"vi": "Ryan đã đọc thử.",
-						"en": "He tried it."
-					},
-					{
-						"vi": "Không ai nhắc mất sách.",
-						"en": "Nobody mentions that."
-					}
-				]
-			},
-			"speaker": "Ryan",
-			"transcript": "I tried the book last night, but I stopped after two pages.",
-			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,82 +327,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 2,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Leo hỏi để làm gì?",
-			"options": [
-				"Để chê bạn lười",
-				"Để mượn sách",
-				"Để tìm hiểu vì sao bạn bỏ",
-				"Để khoe đọc giỏi"
-			],
-			"answer": "Để tìm hiểu vì sao bạn bỏ",
-			"optionFeedback": [
-				"Leo không chê.",
-				"Leo không mượn.",
-				"Đúng. `Why did you stop?`",
-				"Leo đang hỏi thăm."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Leo hỏi để làm gì?",
-					"en": "Why does Leo ask this?"
-				},
-				"options": [
-					{
-						"vi": "Để chê bạn lười",
-						"en": "To call him lazy"
-					},
-					{
-						"vi": "Để mượn sách",
-						"en": "To borrow the book"
-					},
-					{
-						"vi": "Để tìm hiểu vì sao bạn bỏ",
-						"en": "To find out why he stopped"
-					},
-					{
-						"vi": "Để khoe đọc giỏi",
-						"en": "To show off"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Leo không chê.",
-						"en": "He does not."
-					},
-					{
-						"vi": "Leo không mượn.",
-						"en": "He does not ask."
-					},
-					{
-						"vi": "Đúng. `Why did you stop?`",
-						"en": "Correct. He wants the reason."
-					},
-					{
-						"vi": "Leo đang hỏi thăm.",
-						"en": "He is asking kindly."
-					}
-				]
-			},
-			"speaker": "Leo",
-			"transcript": "Why did you stop? Was the story too difficult for you?",
-			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-01.mp3"
-		},
-		{
-			"id": 5,
+			"id": 3,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +375,86 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Vì sao Ryan thấy chán?",
+			"options": [
+				"Cuốn sách quá ngắn",
+				"Cậu không hiểu một số từ",
+				"Cậu rất mệt",
+				"Phòng quá ồn"
+			],
+			"answer": "Cậu không hiểu một số từ",
+			"optionFeedback": [
+				"Ryan không nói sách ngắn.",
+				"Đúng. Ryan nói `I got bored because I didn't understand`.",
+				"Ryan không nói mình mệt ở đây.",
+				"Không ai nói phòng ồn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Ryan thấy chán?",
+					"en": "Why did Ryan get bored?"
+				},
+				"options": [
+					{
+						"vi": "Cuốn sách quá ngắn",
+						"en": "The book was too short"
+					},
+					{
+						"vi": "Cậu không hiểu một số từ",
+						"en": "He did not understand some words"
+					},
+					{
+						"vi": "Cậu rất mệt",
+						"en": "He was very tired"
+					},
+					{
+						"vi": "Phòng quá ồn",
+						"en": "The room was too noisy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Ryan không nói sách ngắn.",
+						"en": "Ryan does not say the book was short."
+					},
+					{
+						"vi": "Đúng. Ryan nói `I got bored because I didn't understand`.",
+						"en": "Correct. Ryan says `I got bored because I didn't understand`."
+					},
+					{
+						"vi": "Ryan không nói mình mệt ở đây.",
+						"en": "Ryan does not say he was tired here."
+					},
+					{
+						"vi": "Không ai nói phòng ồn.",
+						"en": "Nobody says the room was noisy."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "Some words were new, and I got bored because I didn't understand.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-02.mp3"
+		},
+		{
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -540,31 +469,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“same” = giống.",
-						"“so” = nên.",
+						"`same problem` = cùng một vấn đề. Leo cũng từng gặp khó khăn như Ryan.",
+						"`only` = chỉ. Leo chỉ đọc một trang.",
 						"`at first` = lúc đầu."
 					],
 					"en": [
-						"“same” means not different.",
-						"“so” shows a result.",
+						"`same problem` means the same trouble. Leo had the same trouble as Ryan.",
+						"`only` means just. Leo read just one page.",
 						"`at first` means in the beginning."
 					]
 				}
 			},
 			"parts": [
 				"I had the ",
-				" problem, ",
-				" I only read one page at ",
+				", so I ",
+				" read one page at ",
 				"."
 			],
 			"answers": [
-				"same",
-				"so",
+				"same problem",
+				"only",
 				"first"
 			],
 			"blankFeedback": [
-				"“same” = giống.",
-				"“so” = nên.",
+				"`same problem` = cùng một vấn đề. Leo cũng từng gặp khó khăn như Ryan.",
+				"`only` = chỉ. Leo chỉ đọc một trang.",
 				"`at first` = lúc đầu."
 			],
 			"speaker": "Leo",
@@ -573,24 +502,24 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-02.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 4,
+			"id": 6,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lúc đầu Leo đọc bao nhiêu?",
+			"question": "Ryan nói `You look like someone who enjoys every single page` để làm gì?",
 			"options": [
-				"Chỉ một trang",
-				"Mười trang",
-				"Cả chương",
-				"Không đọc gì"
+				"Để xin một cuốn sách mới",
+				"Để nói Leo thô lỗ",
+				"Để hỏi về các bức tranh",
+				"Để cho thấy cậu ngạc nhiên vì Leo thích đọc"
 			],
-			"answer": "Chỉ một trang",
+			"answer": "Để cho thấy cậu ngạc nhiên vì Leo thích đọc",
 			"optionFeedback": [
-				"Đúng. `only read one page at first`.",
-				"Leo nói `one page`.",
-				"Leo đọc ít hơn.",
-				"Leo có đọc."
+				"Ryan không xin sách mới.",
+				"Ryan không chê Leo.",
+				"Ryan không hỏi về tranh.",
+				"Đúng. Ryan nghĩ Leo luôn thích đọc."
 			],
 			"localized": {
 				"title": {
@@ -602,53 +531,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lúc đầu Leo đọc bao nhiêu?",
-					"en": "How much did Leo read at first?"
+					"vi": "Ryan nói `You look like someone who enjoys every single page` để làm gì?",
+					"en": "Why does Ryan say `You look like someone who enjoys every single page`?"
 				},
 				"options": [
 					{
-						"vi": "Chỉ một trang",
-						"en": "Only one page"
+						"vi": "Để xin một cuốn sách mới",
+						"en": "To ask for a new book"
 					},
 					{
-						"vi": "Mười trang",
-						"en": "Ten pages"
+						"vi": "Để nói Leo thô lỗ",
+						"en": "To say Leo is rude"
 					},
 					{
-						"vi": "Cả chương",
-						"en": "A whole chapter"
+						"vi": "Để hỏi về các bức tranh",
+						"en": "To ask about the pictures"
 					},
 					{
-						"vi": "Không đọc gì",
-						"en": "Nothing"
+						"vi": "Để cho thấy cậu ngạc nhiên vì Leo thích đọc",
+						"en": "To show he is surprised Leo likes reading"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `only read one page at first`.",
-						"en": "Correct. One page."
+						"vi": "Ryan không xin sách mới.",
+						"en": "Ryan does not ask for a new book."
 					},
 					{
-						"vi": "Leo nói `one page`.",
-						"en": "He says `one page`."
+						"vi": "Ryan không chê Leo.",
+						"en": "Ryan is not rude about Leo."
 					},
 					{
-						"vi": "Leo đọc ít hơn.",
-						"en": "He read less."
+						"vi": "Ryan không hỏi về tranh.",
+						"en": "Ryan does not ask about pictures."
 					},
 					{
-						"vi": "Leo có đọc.",
-						"en": "He did read."
+						"vi": "Đúng. Ryan nghĩ Leo luôn thích đọc.",
+						"en": "Correct. Ryan thought Leo always enjoyed reading."
 					}
 				]
 			},
-			"speaker": "Leo",
-			"transcript": "I had the same problem, so I only read one page at first.",
+			"speaker": "Ryan",
+			"transcript": "Really? You look like someone who enjoys every single page.",
 			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-02.mp3"
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,6 +625,85 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-03.mp3"
 		},
 		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Lúc đầu Leo thích điều gì?",
+			"options": [
+				"Những bức tranh",
+				"Câu chuyện",
+				"Cái kết",
+				"Các từ mới"
+			],
+			"answer": "Những bức tranh",
+			"optionFeedback": [
+				"Đúng. Leo nói `the pictures were nice`.",
+				"Leo nói lúc đầu không thích truyện lắm.",
+				"Không ai nói về cái kết.",
+				"Từ mới làm Ryan chán."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lúc đầu Leo thích điều gì?",
+					"en": "What did Leo like at first?"
+				},
+				"options": [
+					{
+						"vi": "Những bức tranh",
+						"en": "The pictures"
+					},
+					{
+						"vi": "Câu chuyện",
+						"en": "The story"
+					},
+					{
+						"vi": "Cái kết",
+						"en": "The ending"
+					},
+					{
+						"vi": "Các từ mới",
+						"en": "The new words"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Leo nói `the pictures were nice`.",
+						"en": "Correct. Leo says `the pictures were nice`."
+					},
+					{
+						"vi": "Leo nói lúc đầu không thích truyện lắm.",
+						"en": "Leo says he did not like the story much at first."
+					},
+					{
+						"vi": "Không ai nói về cái kết.",
+						"en": "Nobody talks about the ending."
+					},
+					{
+						"vi": "Từ mới làm Ryan chán.",
+						"en": "New words made Ryan bored."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "I didn't like it much at first, although the pictures were nice.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-03.mp3"
+		},
+		{
 			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
@@ -712,30 +720,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“story” = truyện.",
-						"“than” = hơn (so với).",
+						"`more interesting than` = thú vị hơn. Dùng để so sánh với từ dài.",
 						"“games” = trò chơi."
 					],
 					"en": [
 						"“story” is what a book tells.",
-						"“than” is used to compare.",
+						"`more interesting than` means more fun. It compares with a long word.",
 						"“games” are for playing."
 					]
 				}
 			},
 			"parts": [
 				"Now the ",
-				" is more interesting ",
+				" is ",
 				" my video ",
 				"."
 			],
 			"answers": [
 				"story",
-				"than",
+				"more interesting than",
 				"games"
 			],
 			"blankFeedback": [
 				"“story” = truyện.",
-				"“than” = hơn (so với).",
+				"`more interesting than` = thú vị hơn. Dùng để so sánh với từ dài.",
 				"“games” = trò chơi."
 			],
 			"speaker": "Leo",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `The story is ___ interesting than my video games.`",
-			"options": [
-				"`most`",
-				"`much`",
-				"`very`",
-				"`more`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`more`",
+			"question": "Chọn đáp án đúng: `A car is ___ than a bike.`",
+			"options": [
+				"`expensiver`",
+				"`most expensive`",
+				"`more expensive`",
+				"`expensive`"
+			],
+			"answer": "`more expensive`",
 			"optionFeedback": [
-				"`most` là so sánh nhất.",
-				"Có `than` thì cần `more`.",
-				"`very` không đi với `than`.",
-				"Đúng. Tính từ dài dùng `more`."
+				"Từ dài như expensive không thêm -er.",
+				"`most expensive` là so sánh nhất, không đi với `than`.",
+				"Đúng. Từ dài dùng `more` để so sánh hơn.",
+				"`expensive` là dạng gốc, chưa so sánh."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `The story is ___ interesting than my video games.`",
-					"en": "Choose the correct word: `The story is ___ interesting than my video games.`"
+					"vi": "Chọn đáp án đúng: `A car is ___ than a bike.`",
+					"en": "Choose the correct answer: `A car is ___ than a bike.`"
 				},
 				"options": [
 					{
-						"vi": "`most`",
-						"en": "`most`"
+						"vi": "`expensiver`",
+						"en": "`expensiver`"
 					},
 					{
-						"vi": "`much`",
-						"en": "`much`"
+						"vi": "`most expensive`",
+						"en": "`most expensive`"
 					},
 					{
-						"vi": "`very`",
-						"en": "`very`"
+						"vi": "`more expensive`",
+						"en": "`more expensive`"
 					},
 					{
-						"vi": "`more`",
-						"en": "`more`"
+						"vi": "`expensive`",
+						"en": "`expensive`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`most` là so sánh nhất.",
-						"en": "`most` is the superlative."
+						"vi": "Từ dài như expensive không thêm -er.",
+						"en": "Long words like expensive do not add -er."
 					},
 					{
-						"vi": "Có `than` thì cần `more`.",
-						"en": "With `than`, use `more`."
+						"vi": "`most expensive` là so sánh nhất, không đi với `than`.",
+						"en": "`most expensive` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "`very` không đi với `than`.",
-						"en": "`very` does not go with `than`."
+						"vi": "Đúng. Từ dài dùng `more` để so sánh hơn.",
+						"en": "Correct. Long words use `more` to compare."
 					},
 					{
-						"vi": "Đúng. Tính từ dài dùng `more`.",
-						"en": "Correct. Long adjectives use `more`."
+						"vi": "`expensive` là dạng gốc, chưa so sánh.",
+						"en": "`expensive` is the base form, not a comparison."
 					}
 				]
 			},
@@ -916,6 +928,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Khi nào Leo dừng đọc?",
+			"options": [
+				"Khi cậu đói",
+				"Khi mẹ cậu gọi",
+				"Khi đồng hồ hẹn giờ reo",
+				"Khi cậu đọc hết sách"
+			],
+			"answer": "Khi đồng hồ hẹn giờ reo",
+			"optionFeedback": [
+				"Leo không nhắc đến việc đói.",
+				"Leo không nhắc đến mẹ.",
+				"Đúng. Leo nói `I stop when it rings`.",
+				"Leo dừng theo đồng hồ, không đợi hết sách."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Khi nào Leo dừng đọc?",
+					"en": "When does Leo stop reading?"
+				},
+				"options": [
+					{
+						"vi": "Khi cậu đói",
+						"en": "When he is hungry"
+					},
+					{
+						"vi": "Khi mẹ cậu gọi",
+						"en": "When his mom calls"
+					},
+					{
+						"vi": "Khi đồng hồ hẹn giờ reo",
+						"en": "When the timer rings"
+					},
+					{
+						"vi": "Khi cậu đọc hết sách",
+						"en": "When he finishes the book"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Leo không nhắc đến việc đói.",
+						"en": "Leo does not mention being hungry."
+					},
+					{
+						"vi": "Leo không nhắc đến mẹ.",
+						"en": "Leo does not mention his mom."
+					},
+					{
+						"vi": "Đúng. Leo nói `I stop when it rings`.",
+						"en": "Correct. Leo says `I stop when it rings`."
+					},
+					{
+						"vi": "Leo dừng theo đồng hồ, không đợi hết sách.",
+						"en": "Leo stops by the timer, not at the end of the book."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "I set a timer, and I stop when it rings.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,108 +1021,33 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“try” = thử.",
+						"`should try` = nên thử. Leo đưa ra lời khuyên.",
 						"“before” = trước khi.",
 						"`give up` = bỏ cuộc."
 					],
 					"en": [
-						"“try” means do and see.",
+						"`should try` means ought to try. Leo gives advice.",
 						"“before” means earlier than.",
 						"`give up` means stop trying."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
+				"You ",
 				" one easy page ",
 				" you ",
 				" up."
 			],
 			"answers": [
-				"try",
+				"should try",
 				"before",
 				"give"
 			],
 			"blankFeedback": [
-				"“try” = thử.",
+				"`should try` = nên thử. Leo đưa ra lời khuyên.",
 				"“before” = trước khi.",
 				"`give up` = bỏ cuộc."
 			],
-			"speaker": "Leo",
-			"transcript": "You should try one easy page before you give up.",
-			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-06.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ try one easy page.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should trying`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ try one easy page.`",
-					"en": "Choose the correct word: `You ___ try one easy page.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should trying`",
-						"en": "`should trying`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
 			"speaker": "Leo",
 			"transcript": "You should try one easy page before you give up.",
 			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
@@ -1087,23 +1103,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
+			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói `You should try one easy page before you give up.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I stopped after two pages.",
-				"The pictures were nice.",
-				"Maybe you're right. Will you help me if I don't understand?",
-				"Was the story difficult?"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Maybe you're right. Will you help me if I don't understand?",
+			"question": "Ryan hỏi `Will you help me if I don't understand?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Sure. I can explain new words.",
+				"I read it last night.",
+				"The timer is in my bag.",
+				"Yes, it was very heavy."
+			],
+			"answer": "Sure. I can explain new words.",
 			"optionFeedback": [
-				"Câu này kể lúc đầu.",
-				"Đây là lời Leo.",
-				"Đúng. Ryan chịu thử và nhờ giúp.",
-				"Đã hỏi rồi."
+				"Đúng. Leo đồng ý giúp giải thích từ.",
+				"Câu này nói về đêm qua.",
+				"Câu này không trả lời câu hỏi.",
+				"Câu này không liên quan đến việc giúp."
 			],
 			"localized": {
 				"title": {
@@ -1115,118 +1135,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Leo nói `You should try one easy page before you give up.` Câu đáp nào tự nhiên nhất?",
-					"en": "Leo says `You should try one easy page before you give up.` Which reply sounds most natural?"
+					"vi": "Ryan hỏi `Will you help me if I don't understand?` Câu đáp nào hợp nhất?",
+					"en": "Ryan asks `Will you help me if I don't understand?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "I stopped after two pages.",
-						"en": "I stopped after two pages."
+						"vi": "Sure. I can explain new words.",
+						"en": "Sure. I can explain new words."
 					},
 					{
-						"vi": "The pictures were nice.",
-						"en": "The pictures were nice."
+						"vi": "I read it last night.",
+						"en": "I read it last night."
 					},
 					{
-						"vi": "Maybe you're right. Will you help me if I don't understand?",
-						"en": "Maybe you're right. Will you help me if I don't understand?"
+						"vi": "The timer is in my bag.",
+						"en": "The timer is in my bag."
 					},
 					{
-						"vi": "Was the story difficult?",
-						"en": "Was the story difficult?"
+						"vi": "Yes, it was very heavy.",
+						"en": "Yes, it was very heavy."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này kể lúc đầu.",
-						"en": "This was said earlier."
+						"vi": "Đúng. Leo đồng ý giúp giải thích từ.",
+						"en": "Correct. Leo agrees to help with words."
 					},
 					{
-						"vi": "Đây là lời Leo.",
-						"en": "That is Leo's line."
+						"vi": "Câu này nói về đêm qua.",
+						"en": "This is about last night."
 					},
 					{
-						"vi": "Đúng. Ryan chịu thử và nhờ giúp.",
-						"en": "Correct. He agrees to try."
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
 					},
 					{
-						"vi": "Đã hỏi rồi.",
-						"en": "Already asked."
-					}
-				]
-			},
-			"speaker": "Ryan",
-			"transcript": "Maybe you're right. Will you help me if I don't understand?",
-			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-05.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói câu này để làm gì?",
-			"options": [
-				"Để từ chối",
-				"Để hỏi giờ",
-				"Để đuổi bạn về",
-				"Để nhận lời giúp và rủ đọc chung"
-			],
-			"answer": "Để nhận lời giúp và rủ đọc chung",
-			"optionFeedback": [
-				"Leo nói `Of course`.",
-				"Câu này không hỏi giờ.",
-				"Leo rủ ở lại đọc.",
-				"Đúng. `We can read together`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Leo nói câu này để làm gì?",
-					"en": "Why does Leo say this?"
-				},
-				"options": [
-					{
-						"vi": "Để từ chối",
-						"en": "To refuse"
-					},
-					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
-					},
-					{
-						"vi": "Để đuổi bạn về",
-						"en": "To send him home"
-					},
-					{
-						"vi": "Để nhận lời giúp và rủ đọc chung",
-						"en": "To agree and invite him"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Leo nói `Of course`.",
-						"en": "He says `Of course`."
-					},
-					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
-					},
-					{
-						"vi": "Leo rủ ở lại đọc.",
-						"en": "He invites him to stay."
-					},
-					{
-						"vi": "Đúng. `We can read together`.",
-						"en": "Correct. Read together."
+						"vi": "Câu này không liên quan đến việc giúp.",
+						"en": "This is not about helping."
 					}
 				]
 			},
@@ -1236,7 +1181,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/leo-07.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1229,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-06.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói `Good idea. I'll bring my notebook so I can write the words.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Great. Let's start the timer and read for ten minutes.",
-				"I tried it last night.",
-				"Why did you stop?",
-				"You look tired."
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Great. Let's start the timer and read for ten minutes.",
+			"question": "Ryan nói `I'll bring my notebook` để làm gì?",
+			"options": [
+				"Để vẽ tranh",
+				"Để làm bài toán",
+				"Để khoe với Leo",
+				"Để viết các từ mới"
+			],
+			"answer": "Để viết các từ mới",
 			"optionFeedback": [
-				"Đúng. Hai bạn bắt đầu luôn.",
-				"Đây là lời Ryan.",
-				"Đã hỏi rồi.",
-				"Không hợp lúc bắt đầu."
+				"Ryan không nói về vẽ.",
+				"Ryan không nhắc đến bài toán.",
+				"Ryan không khoe sổ.",
+				"Đúng. Ryan nói `so I can write the words`."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1262,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ryan nói `Good idea. I'll bring my notebook so I can write the words.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ryan says `Good idea. I'll bring my notebook so I can write the words.` Which reply sounds most natural?"
+					"vi": "Ryan nói `I'll bring my notebook` để làm gì?",
+					"en": "Why does Ryan say `I'll bring my notebook`?"
 				},
 				"options": [
 					{
-						"vi": "Great. Let's start the timer and read for ten minutes.",
-						"en": "Great. Let's start the timer and read for ten minutes."
+						"vi": "Để vẽ tranh",
+						"en": "To draw pictures"
 					},
 					{
-						"vi": "I tried it last night.",
-						"en": "I tried it last night."
+						"vi": "Để làm bài toán",
+						"en": "To do math homework"
 					},
 					{
-						"vi": "Why did you stop?",
-						"en": "Why did you stop?"
+						"vi": "Để khoe với Leo",
+						"en": "To show Leo"
 					},
 					{
-						"vi": "You look tired.",
-						"en": "You look tired."
+						"vi": "Để viết các từ mới",
+						"en": "To write the new words"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Hai bạn bắt đầu luôn.",
-						"en": "Correct. They start reading."
+						"vi": "Ryan không nói về vẽ.",
+						"en": "Ryan does not talk about drawing."
 					},
 					{
-						"vi": "Đây là lời Ryan.",
-						"en": "That is Ryan's line."
+						"vi": "Ryan không nhắc đến bài toán.",
+						"en": "Ryan does not mention math."
 					},
 					{
-						"vi": "Đã hỏi rồi.",
-						"en": "Already asked."
+						"vi": "Ryan không khoe sổ.",
+						"en": "Ryan is not showing off the notebook."
 					},
 					{
-						"vi": "Không hợp lúc bắt đầu.",
-						"en": "This does not fit."
+						"vi": "Đúng. Ryan nói `so I can write the words`.",
+						"en": "Correct. Ryan says `so I can write the words`."
+					}
+				]
+			},
+			"speaker": "Ryan",
+			"transcript": "Good idea. I'll bring my notebook so I can write the words.",
+			"scene": "/stories/ten-minutes-a-day/the-old-book/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/only-ten-minutes/audio/ryan-06.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Hai bạn sẽ đọc trong bao lâu?",
+			"options": [
+				"Năm phút",
+				"Mười phút",
+				"Một giờ",
+				"Hai trang"
+			],
+			"answer": "Mười phút",
+			"optionFeedback": [
+				"Leo nói mười phút, không phải năm.",
+				"Đúng. Leo nói `read for ten minutes`.",
+				"Họ không đọc cả giờ.",
+				"Leo nói thời gian, không phải số trang."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Hai bạn sẽ đọc trong bao lâu?",
+					"en": "How long will they read?"
+				},
+				"options": [
+					{
+						"vi": "Năm phút",
+						"en": "Five minutes"
+					},
+					{
+						"vi": "Mười phút",
+						"en": "Ten minutes"
+					},
+					{
+						"vi": "Một giờ",
+						"en": "One hour"
+					},
+					{
+						"vi": "Hai trang",
+						"en": "Two pages"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Leo nói mười phút, không phải năm.",
+						"en": "Leo says ten minutes, not five."
+					},
+					{
+						"vi": "Đúng. Leo nói `read for ten minutes`.",
+						"en": "Correct. Leo says `read for ten minutes`."
+					},
+					{
+						"vi": "Họ không đọc cả giờ.",
+						"en": "They will not read for an hour."
+					},
+					{
+						"vi": "Leo nói thời gian, không phải số trang.",
+						"en": "Leo gives a time, not a page count."
 					}
 				]
 			},

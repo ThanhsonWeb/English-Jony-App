@@ -7,7 +7,7 @@
 		"situation": "Lily ngủ quên nên cuống cuồng chuẩn bị đi học. Cả nhà giúp, nhưng Lily quên nói cảm ơn.",
 		"scene": "/stories/grateful/a-busy-morning/bg.webp",
 		"thumbnail": "/stories/grateful/thumbnails/a-busy-morning.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao mẹ gọi Lily dậy?",
-			"options": [
-				"Vì hôm nay nghỉ học",
-				"Vì đã bảy giờ rưỡi",
-				"Vì có khách",
-				"Vì trời mưa"
-			],
-			"answer": "Vì đã bảy giờ rưỡi",
-			"optionFeedback": [
-				"Hôm nay vẫn đi học.",
-				"Đúng. `half past seven`.",
-				"Không ai nhắc khách.",
-				"Mẹ nói về giờ giấc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao mẹ gọi Lily dậy?",
-					"en": "Why does Mom wake Lily?"
-				},
-				"options": [
-					{
-						"vi": "Vì hôm nay nghỉ học",
-						"en": "Because there is no school"
-					},
-					{
-						"vi": "Vì đã bảy giờ rưỡi",
-						"en": "Because it is half past seven"
-					},
-					{
-						"vi": "Vì có khách",
-						"en": "Because of guests"
-					},
-					{
-						"vi": "Vì trời mưa",
-						"en": "Because it is raining"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Hôm nay vẫn đi học.",
-						"en": "There is school today."
-					},
-					{
-						"vi": "Đúng. `half past seven`.",
-						"en": "Correct. It is 7:30."
-					},
-					{
-						"vi": "Không ai nhắc khách.",
-						"en": "Nobody mentions guests."
-					},
-					{
-						"vi": "Mẹ nói về giờ giấc.",
-						"en": "Mom talks about the time."
-					}
-				]
-			},
-			"speaker": "Mom",
-			"transcript": "Lily, wake up, because it is already half past seven!",
-			"scene": "/stories/grateful/a-busy-morning/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói câu này để làm gì?",
-			"options": [
-				"Để xin nghỉ học",
-				"Để đòi ăn sáng",
-				"Để giải thích vì sao mình mệt",
-				"Để chúc ngủ ngon"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giải thích vì sao mình mệt",
+			"question": "Vì sao Lily rất mệt?",
+			"options": [
+				"Cô dậy quá sớm",
+				"Cô đi ngủ muộn",
+				"Cô chạy đến trường",
+				"Cô không ăn tối"
+			],
+			"answer": "Cô đi ngủ muộn",
 			"optionFeedback": [
-				"Lily không xin nghỉ.",
-				"Câu này nói về giấc ngủ.",
-				"Đúng. Ngủ trễ nên mệt.",
-				"Đây là buổi sáng."
+				"Lily không dậy sớm, mẹ phải gọi cô.",
+				"Đúng. Lily nói `I went to bed late`.",
+				"Lily chưa chạy đến trường.",
+				"Lily không nhắc đến bữa tối."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói câu này để làm gì?",
-					"en": "Why does Lily say this?"
+					"vi": "Vì sao Lily rất mệt?",
+					"en": "Why is Lily very tired?"
 				},
 				"options": [
 					{
-						"vi": "Để xin nghỉ học",
-						"en": "To ask to stay home"
+						"vi": "Cô dậy quá sớm",
+						"en": "She woke up too early"
 					},
 					{
-						"vi": "Để đòi ăn sáng",
-						"en": "To ask for breakfast"
+						"vi": "Cô đi ngủ muộn",
+						"en": "She went to bed late"
 					},
 					{
-						"vi": "Để giải thích vì sao mình mệt",
-						"en": "To explain why she is tired"
+						"vi": "Cô chạy đến trường",
+						"en": "She ran to school"
 					},
 					{
-						"vi": "Để chúc ngủ ngon",
-						"en": "To say good night"
+						"vi": "Cô không ăn tối",
+						"en": "She did not eat dinner"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lily không xin nghỉ.",
-						"en": "She does not ask that."
+						"vi": "Lily không dậy sớm, mẹ phải gọi cô.",
+						"en": "Lily did not wake early, Mom had to call her."
 					},
 					{
-						"vi": "Câu này nói về giấc ngủ.",
-						"en": "This is about sleep."
+						"vi": "Đúng. Lily nói `I went to bed late`.",
+						"en": "Correct. Lily says `I went to bed late`."
 					},
 					{
-						"vi": "Đúng. Ngủ trễ nên mệt.",
-						"en": "Correct. She slept late."
+						"vi": "Lily chưa chạy đến trường.",
+						"en": "Lily has not run to school yet."
 					},
 					{
-						"vi": "Đây là buổi sáng.",
-						"en": "It is morning."
+						"vi": "Lily không nhắc đến bữa tối.",
+						"en": "Lily does not mention dinner."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -542,12 +471,12 @@
 					"vi": [
 						"“eat” = ăn.",
 						"“because” = vì.",
-						"“almost” = sắp, gần."
+						"`almost here` = sắp đến nơi. Xe buýt gần tới rồi."
 					],
 					"en": [
 						"“eat” is for food.",
 						"“because” gives a reason.",
-						"“almost” means nearly."
+						"`almost here` means arriving very soon. The bus is nearly there."
 					]
 				}
 			},
@@ -555,17 +484,17 @@
 				"Sorry, I can't ",
 				" them ",
 				" the school bus is ",
-				" here."
+				"."
 			],
 			"answers": [
 				"eat",
 				"because",
-				"almost"
+				"almost here"
 			],
 			"blankFeedback": [
 				"“eat” = ăn.",
 				"“because” = vì.",
-				"“almost” = sắp, gần."
+				"`almost here` = sắp đến nơi. Xe buýt gần tới rồi."
 			],
 			"speaker": "Lily",
 			"transcript": "Sorry, I can't eat them because the school bus is almost here.",
@@ -573,24 +502,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 6,
 			"dialogueLineId": 4,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Lily không ăn trứng?",
-			"options": [
-				"Vì xe trường sắp tới",
-				"Vì không thích trứng",
-				"Vì đã ăn rồi",
-				"Vì bị đau bụng"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "Vì xe trường sắp tới",
+			"question": "Vì sao Lily không thể ăn trứng?",
+			"options": [
+				"Trứng có vị dở",
+				"Cô không đói",
+				"Trứng còn quá nóng",
+				"Xe buýt sắp đến"
+			],
+			"answer": "Xe buýt sắp đến",
 			"optionFeedback": [
-				"Đúng. `the school bus is almost here`.",
-				"Lily không nói ghét trứng.",
-				"Lily chưa ăn.",
-				"Không ai nhắc đau bụng."
+				"Lily không nói trứng dở.",
+				"Lily không nói mình no.",
+				"Mẹ nói trứng đã nguội.",
+				"Đúng. Lily nói `the school bus is almost here`."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +535,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Lily không ăn trứng?",
+					"vi": "Vì sao Lily không thể ăn trứng?",
 					"en": "Why can't Lily eat the eggs?"
 				},
 				"options": [
 					{
-						"vi": "Vì xe trường sắp tới",
-						"en": "The school bus is coming"
+						"vi": "Trứng có vị dở",
+						"en": "The eggs taste bad"
 					},
 					{
-						"vi": "Vì không thích trứng",
-						"en": "She dislikes eggs"
+						"vi": "Cô không đói",
+						"en": "She is not hungry"
 					},
 					{
-						"vi": "Vì đã ăn rồi",
-						"en": "She ate already"
+						"vi": "Trứng còn quá nóng",
+						"en": "The eggs are too hot"
 					},
 					{
-						"vi": "Vì bị đau bụng",
-						"en": "She has a stomach ache"
+						"vi": "Xe buýt sắp đến",
+						"en": "The bus is almost here"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `the school bus is almost here`.",
-						"en": "Correct. The bus is nearly there."
+						"vi": "Lily không nói trứng dở.",
+						"en": "Lily does not say the eggs taste bad."
 					},
 					{
-						"vi": "Lily không nói ghét trứng.",
-						"en": "She does not say that."
+						"vi": "Lily không nói mình no.",
+						"en": "Lily does not say she is full."
 					},
 					{
-						"vi": "Lily chưa ăn.",
-						"en": "She has not eaten."
+						"vi": "Mẹ nói trứng đã nguội.",
+						"en": "Mom says the eggs are getting cold."
 					},
 					{
-						"vi": "Không ai nhắc đau bụng.",
-						"en": "Nobody mentions that."
+						"vi": "Đúng. Lily nói `the school bus is almost here`.",
+						"en": "Correct. Lily says `the school bus is almost here`."
 					}
 				]
 			},
@@ -646,6 +579,81 @@
 			"transcript": "Sorry, I can't eat them because the school bus is almost here.",
 			"scene": "/stories/grateful/a-busy-morning/bg.webp",
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-02.mp3"
+		},
+		{
+			"id": 7,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Lily hỏi `Did you see my school bag?` để làm gì?",
+			"options": [
+				"Để nhờ giúp tìm cặp",
+				"Để khoe cặp mới",
+				"Để xin mua cặp",
+				"Để nói cặp rất nặng"
+			],
+			"answer": "Để nhờ giúp tìm cặp",
+			"optionFeedback": [
+				"Đúng. Lily không tìm thấy cặp.",
+				"Lily không có cặp mới.",
+				"Lily không xin mua cặp.",
+				"Lily không nói về độ nặng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily hỏi `Did you see my school bag?` để làm gì?",
+					"en": "Why does Lily ask `Did you see my school bag?`"
+				},
+				"options": [
+					{
+						"vi": "Để nhờ giúp tìm cặp",
+						"en": "To get help finding her bag"
+					},
+					{
+						"vi": "Để khoe cặp mới",
+						"en": "To show a new bag"
+					},
+					{
+						"vi": "Để xin mua cặp",
+						"en": "To ask for a new bag"
+					},
+					{
+						"vi": "Để nói cặp rất nặng",
+						"en": "To say the bag is heavy"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Lily không tìm thấy cặp.",
+						"en": "Correct. Lily cannot find her bag."
+					},
+					{
+						"vi": "Lily không có cặp mới.",
+						"en": "Lily has no new bag."
+					},
+					{
+						"vi": "Lily không xin mua cặp.",
+						"en": "Lily does not ask to buy a bag."
+					},
+					{
+						"vi": "Lily không nói về độ nặng.",
+						"en": "Lily does not talk about weight."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "Did you see my school bag? I can't find it anywhere.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-03.mp3"
 		},
 		{
 			"id": 8,
@@ -711,30 +719,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“check” = kiểm tra, xem.",
+						"`should check` = nên kiểm tra. Sam đưa ra lời khuyên.",
 						"“because” = vì.",
 						"“shoes” = giày."
 					],
 					"en": [
-						"“check” means look.",
+						"`should check` means ought to look. Sam gives advice.",
 						"“because” gives a reason.",
 						"“shoes” go on feet."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
+				"You ",
 				" under the bench, ",
 				" your ",
 				" are there."
 			],
 			"answers": [
-				"check",
+				"should check",
 				"because",
 				"shoes"
 			],
 			"blankFeedback": [
-				"“check” = kiểm tra, xem.",
+				"`should check` = nên kiểm tra. Sam đưa ra lời khuyên.",
 				"“because” = vì.",
 				"“shoes” = giày."
 			],
@@ -745,81 +753,6 @@
 		},
 		{
 			"id": 10,
-			"dialogueLineId": 7,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ check under the bench.`",
-			"options": [
-				"`should to`",
-				"`shoulds`",
-				"`should checking`",
-				"`should`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc.",
-				"Đúng. `should` + động từ = nên làm."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `You ___ check under the bench.`",
-					"en": "Choose the correct word: `You ___ check under the bench.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should checking`",
-						"en": "`should checking`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					}
-				]
-			},
-			"speaker": "Sam",
-			"transcript": "You should check under the bench, because your shoes are there.",
-			"scene": "/stories/grateful/a-busy-morning/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/sam-01.mp3"
-		},
-		{
-			"id": 11,
 			"dialogueLineId": 8,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -867,7 +800,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/lily-04.mp3"
 		},
 		{
-			"id": 12,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,6 +848,85 @@
 			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-04.mp3"
 		},
 		{
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Lily hỏi `Can I take some food with me?` Câu đáp nào hợp nhất?",
+			"options": [
+				"I made eggs for you.",
+				"It is half past seven.",
+				"Sure. Here is a snack for the road.",
+				"The bus is gone."
+			],
+			"answer": "Sure. Here is a snack for the road.",
+			"optionFeedback": [
+				"Đây là chuyện bữa sáng đã nguội.",
+				"Đây là giờ, không trả lời câu hỏi.",
+				"Đúng. Mẹ đồng ý và đưa đồ ăn.",
+				"Xe buýt chưa đi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Lily hỏi `Can I take some food with me?` Câu đáp nào hợp nhất?",
+					"en": "Lily asks `Can I take some food with me?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "I made eggs for you.",
+						"en": "I made eggs for you."
+					},
+					{
+						"vi": "It is half past seven.",
+						"en": "It is half past seven."
+					},
+					{
+						"vi": "Sure. Here is a snack for the road.",
+						"en": "Sure. Here is a snack for the road."
+					},
+					{
+						"vi": "The bus is gone.",
+						"en": "The bus is gone."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đây là chuyện bữa sáng đã nguội.",
+						"en": "That is about the cold breakfast."
+					},
+					{
+						"vi": "Đây là giờ, không trả lời câu hỏi.",
+						"en": "That is the time, not an answer."
+					},
+					{
+						"vi": "Đúng. Mẹ đồng ý và đưa đồ ăn.",
+						"en": "Correct. Mom agrees and gives food."
+					},
+					{
+						"vi": "Xe buýt chưa đi.",
+						"en": "The bus has not gone yet."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Take this toast, so you won't be hungry before lunch.",
+			"scene": "/stories/grateful/a-busy-morning/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/a-busy-morning/audio/mom-04.mp3"
+		},
+		{
 			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
@@ -930,30 +942,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“run” = chạy.",
+						"`have to` = phải. Lily bắt buộc phải chạy đi.",
 						"“or” = nếu không thì.",
 						"“miss” = lỡ."
 					],
 					"en": [
-						"“run” means move fast.",
+						"`have to` means must. Lily must run now.",
 						"“or” shows what happens if not.",
 						"“miss” means be too late for."
 					]
 				}
 			},
 			"parts": [
-				"I have to ",
-				" now, ",
+				"I ",
+				" run now, ",
 				" I will ",
 				" the bus."
 			],
 			"answers": [
-				"run",
+				"have to",
 				"or",
 				"miss"
 			],
 			"blankFeedback": [
-				"“run” = chạy.",
+				"`have to` = phải. Lily bắt buộc phải chạy đi.",
 				"“or” = nếu không thì.",
 				"“miss” = lỡ."
 			],
@@ -968,19 +980,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I ___ to run now.`",
-			"options": [
-				"`has`",
-				"`have`",
-				"`having`",
-				"`must`"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`have`",
+			"question": "Chọn đáp án đúng: `She ___ study tonight.`",
+			"options": [
+				"`have to`",
+				"`having to`",
+				"`has to`",
+				"`haves to`"
+			],
+			"answer": "`has to`",
 			"optionFeedback": [
-				"`has` dùng cho he, she, it.",
-				"Đúng. `have to` = phải.",
-				"`I having` là sai.",
-				"`must` không đi với `to`."
+				"Với `She`, dùng `has to`, không dùng `have to`.",
+				"`having to` không đứng một mình trước động từ.",
+				"Đúng. Chủ ngữ ngôi thứ ba dùng `has to`.",
+				"`haves` không phải là từ đúng."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1008,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I ___ to run now.`",
-					"en": "Choose the correct word: `I ___ to run now.`"
+					"vi": "Chọn đáp án đúng: `She ___ study tonight.`",
+					"en": "Choose the correct answer: `She ___ study tonight.`"
 				},
 				"options": [
 					{
-						"vi": "`has`",
-						"en": "`has`"
+						"vi": "`have to`",
+						"en": "`have to`"
 					},
 					{
-						"vi": "`have`",
-						"en": "`have`"
+						"vi": "`having to`",
+						"en": "`having to`"
 					},
 					{
-						"vi": "`having`",
-						"en": "`having`"
+						"vi": "`has to`",
+						"en": "`has to`"
 					},
 					{
-						"vi": "`must`",
-						"en": "`must`"
+						"vi": "`haves to`",
+						"en": "`haves to`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`has` dùng cho he, she, it.",
-						"en": "`has` is for he, she, it."
+						"vi": "Với `She`, dùng `has to`, không dùng `have to`.",
+						"en": "With `She`, use `has to`, not `have to`."
 					},
 					{
-						"vi": "Đúng. `have to` = phải.",
-						"en": "Correct. `have to` means must."
+						"vi": "`having to` không đứng một mình trước động từ.",
+						"en": "`having to` does not work alone before a verb."
 					},
 					{
-						"vi": "`I having` là sai.",
-						"en": "`I having` is wrong."
+						"vi": "Đúng. Chủ ngữ ngôi thứ ba dùng `has to`.",
+						"en": "Correct. A third person subject uses `has to`."
 					},
 					{
-						"vi": "`must` không đi với `to`.",
-						"en": "`must` does not take `to`."
+						"vi": "`haves` không phải là từ đúng.",
+						"en": "`haves` is not a correct word."
 					}
 				]
 			},
@@ -1089,21 +1105,25 @@
 			"id": 16,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói `I have to run now, or I will miss the bus.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I made eggs for you.",
-				"You left it by the door.",
-				"Have a good day, and remember to listen to your teacher.",
-				"Your shoes are there."
+			"playLineIds": [
+				10,
+				11
 			],
-			"answer": "Have a good day, and remember to listen to your teacher.",
+			"question": "Mẹ nói `remember to listen to your teacher` để làm gì?",
+			"options": [
+				"Để nhắc Lily cư xử tốt ở trường",
+				"Để nói trường đóng cửa",
+				"Để hỏi về cô giáo",
+				"Để bảo Lily nghỉ học"
+			],
+			"answer": "Để nhắc Lily cư xử tốt ở trường",
 			"optionFeedback": [
-				"Câu này nói lúc trước.",
-				"Câu này nói về cặp.",
-				"Đúng. Mẹ chúc và dặn dò.",
-				"Giày đã tìm thấy rồi."
+				"Đúng. Mẹ nhắc Lily chăm chú nghe cô.",
+				"Trường không đóng cửa.",
+				"Mẹ không hỏi về cô giáo.",
+				"Mẹ muốn Lily đến lớp."
 			],
 			"localized": {
 				"title": {
@@ -1115,43 +1135,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói `I have to run now, or I will miss the bus.` Câu đáp nào tự nhiên nhất?",
-					"en": "Lily says `I have to run now, or I will miss the bus.` Which reply sounds most natural?"
+					"vi": "Mẹ nói `remember to listen to your teacher` để làm gì?",
+					"en": "Why does Mom say `remember to listen to your teacher`?"
 				},
 				"options": [
 					{
-						"vi": "I made eggs for you.",
-						"en": "I made eggs for you."
+						"vi": "Để nhắc Lily cư xử tốt ở trường",
+						"en": "To remind Lily to behave well at school"
 					},
 					{
-						"vi": "You left it by the door.",
-						"en": "You left it by the door."
+						"vi": "Để nói trường đóng cửa",
+						"en": "To say school is closed"
 					},
 					{
-						"vi": "Have a good day, and remember to listen to your teacher.",
-						"en": "Have a good day, and remember to listen to your teacher."
+						"vi": "Để hỏi về cô giáo",
+						"en": "To ask about the teacher"
 					},
 					{
-						"vi": "Your shoes are there.",
-						"en": "Your shoes are there."
+						"vi": "Để bảo Lily nghỉ học",
+						"en": "To tell Lily to skip class"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói lúc trước.",
-						"en": "This was said earlier."
+						"vi": "Đúng. Mẹ nhắc Lily chăm chú nghe cô.",
+						"en": "Correct. Mom reminds Lily to pay attention."
 					},
 					{
-						"vi": "Câu này nói về cặp.",
-						"en": "This is about the bag."
+						"vi": "Trường không đóng cửa.",
+						"en": "School is not closed."
 					},
 					{
-						"vi": "Đúng. Mẹ chúc và dặn dò.",
-						"en": "Correct. Mom says goodbye."
+						"vi": "Mẹ không hỏi về cô giáo.",
+						"en": "Mom does not ask about the teacher."
 					},
 					{
-						"vi": "Giày đã tìm thấy rồi.",
-						"en": "The shoes are found."
+						"vi": "Mẹ muốn Lily đến lớp.",
+						"en": "Mom wants Lily to go to class."
 					}
 				]
 			},
@@ -1164,21 +1184,21 @@
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói câu này để làm gì?",
+			"question": "Khi nào Lily sẽ gặp Sam?",
 			"options": [
-				"Để cảm ơn mẹ",
-				"Để hỏi giờ",
-				"Để rủ Sam đi chơi",
-				"Để chào tạm biệt"
+				"Trước bữa trưa",
+				"Trên xe buýt",
+				"Vào bữa tối ngày mai",
+				"Sau giờ học"
 			],
-			"answer": "Để chào tạm biệt",
+			"answer": "Sau giờ học",
 			"optionFeedback": [
-				"Lily không nói `thank you`.",
-				"Câu này không hỏi giờ.",
-				"Lily chỉ hẹn gặp lại.",
-				"Đúng. `Bye` và `See you`."
+				"Lily không nói trước bữa trưa.",
+				"Sam không đi cùng xe buýt trong bài.",
+				"Lily nói hôm nay, không phải ngày mai.",
+				"Đúng. Lily nói `See you after school`."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói câu này để làm gì?",
-					"en": "Why does Lily say this?"
+					"vi": "Khi nào Lily sẽ gặp Sam?",
+					"en": "When will Lily see Sam?"
 				},
 				"options": [
 					{
-						"vi": "Để cảm ơn mẹ",
-						"en": "To thank Mom"
+						"vi": "Trước bữa trưa",
+						"en": "Before lunch"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Trên xe buýt",
+						"en": "On the bus"
 					},
 					{
-						"vi": "Để rủ Sam đi chơi",
-						"en": "To invite Sam out"
+						"vi": "Vào bữa tối ngày mai",
+						"en": "At dinner tomorrow"
 					},
 					{
-						"vi": "Để chào tạm biệt",
-						"en": "To say goodbye"
+						"vi": "Sau giờ học",
+						"en": "After school"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lily không nói `thank you`.",
-						"en": "She never says `thank you`."
+						"vi": "Lily không nói trước bữa trưa.",
+						"en": "Lily does not say before lunch."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
+						"vi": "Sam không đi cùng xe buýt trong bài.",
+						"en": "Sam is not on the bus in this lesson."
 					},
 					{
-						"vi": "Lily chỉ hẹn gặp lại.",
-						"en": "She only says see you."
+						"vi": "Lily nói hôm nay, không phải ngày mai.",
+						"en": "Lily says today, not tomorrow."
 					},
 					{
-						"vi": "Đúng. `Bye` và `See you`.",
-						"en": "Correct. She says goodbye."
+						"vi": "Đúng. Lily nói `See you after school`.",
+						"en": "Correct. Lily says `See you after school`."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sam nói `She took the toast, but she forgot to say thank you.` Câu đáp nào tự nhiên nhất?",
+			"question": "Lily đã quên làm gì?",
 			"options": [
-				"I know. We can talk to her when she gets home.",
-				"Take this toast.",
-				"Wake up, Lily!",
-				"Did you see my bag?"
+				"Đóng cửa",
+				"Nói cảm ơn",
+				"Rửa đĩa",
+				"Mang cặp"
 			],
-			"answer": "I know. We can talk to her when she gets home.",
+			"answer": "Nói cảm ơn",
 			"optionFeedback": [
-				"Đúng. Mẹ định nói chuyện sau.",
-				"Bánh đã lấy rồi.",
-				"Lily đã đi rồi.",
-				"Đây là lời Lily."
+				"Không ai nhắc đến cửa.",
+				"Đúng. Sam nói `she forgot to say thank you`.",
+				"Không ai nhắc đến cái đĩa.",
+				"Lily đã tìm thấy cặp."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sam nói `She took the toast, but she forgot to say thank you.` Câu đáp nào tự nhiên nhất?",
-					"en": "Sam says `She took the toast, but she forgot to say thank you.` Which reply sounds most natural?"
+					"vi": "Lily đã quên làm gì?",
+					"en": "What did Lily forget to do?"
 				},
 				"options": [
 					{
-						"vi": "I know. We can talk to her when she gets home.",
-						"en": "I know. We can talk to her when she gets home."
+						"vi": "Đóng cửa",
+						"en": "Close the door"
 					},
 					{
-						"vi": "Take this toast.",
-						"en": "Take this toast."
+						"vi": "Nói cảm ơn",
+						"en": "Say thank you"
 					},
 					{
-						"vi": "Wake up, Lily!",
-						"en": "Wake up, Lily!"
+						"vi": "Rửa đĩa",
+						"en": "Wash her plate"
 					},
 					{
-						"vi": "Did you see my bag?",
-						"en": "Did you see my bag?"
+						"vi": "Mang cặp",
+						"en": "Take her bag"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mẹ định nói chuyện sau.",
-						"en": "Correct. Mom will talk later."
+						"vi": "Không ai nhắc đến cửa.",
+						"en": "Nobody mentions the door."
 					},
 					{
-						"vi": "Bánh đã lấy rồi.",
-						"en": "The toast is taken."
+						"vi": "Đúng. Sam nói `she forgot to say thank you`.",
+						"en": "Correct. Sam says `she forgot to say thank you`."
 					},
 					{
-						"vi": "Lily đã đi rồi.",
-						"en": "Lily has left."
+						"vi": "Không ai nhắc đến cái đĩa.",
+						"en": "Nobody mentions a plate."
 					},
 					{
-						"vi": "Đây là lời Lily.",
-						"en": "That is Lily's line."
+						"vi": "Lily đã tìm thấy cặp.",
+						"en": "Lily found her bag."
 					}
 				]
 			},

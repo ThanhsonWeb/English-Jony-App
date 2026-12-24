@@ -7,7 +7,7 @@
 		"situation": "Buổi tối, Lily giúp mẹ nấu cơm, rủ Sam dọn bàn và hứa giúp em học toán.",
 		"scene": "/stories/grateful/helping-in-return/bg.webp",
 		"thumbnail": "/stories/grateful/thumbnails/helping-in-return.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ đang gặp chuyện gì?",
-			"options": [
-				"Hết rau",
-				"Canh chưa xong mà sắp tới giờ ăn",
-				"Bếp bị hỏng",
-				"Có khách tới"
-			],
-			"answer": "Canh chưa xong mà sắp tới giờ ăn",
-			"optionFeedback": [
-				"Vẫn còn rau.",
-				"Đúng. `not ready yet`.",
-				"Không ai nhắc bếp hỏng.",
-				"Không ai nhắc khách."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ đang gặp chuyện gì?",
-					"en": "What is Mom's problem?"
-				},
-				"options": [
-					{
-						"vi": "Hết rau",
-						"en": "No vegetables"
-					},
-					{
-						"vi": "Canh chưa xong mà sắp tới giờ ăn",
-						"en": "The soup is not ready"
-					},
-					{
-						"vi": "Bếp bị hỏng",
-						"en": "A broken stove"
-					},
-					{
-						"vi": "Có khách tới",
-						"en": "Guests are coming"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Vẫn còn rau.",
-						"en": "There are vegetables."
-					},
-					{
-						"vi": "Đúng. `not ready yet`.",
-						"en": "Correct. It is not ready."
-					},
-					{
-						"vi": "Không ai nhắc bếp hỏng.",
-						"en": "Nobody says that."
-					},
-					{
-						"vi": "Không ai nhắc khách.",
-						"en": "Nobody mentions guests."
-					}
-				]
-			},
-			"speaker": "Mom",
-			"transcript": "It's almost dinner time, but the soup is not ready yet.",
-			"scene": "/stories/grateful/helping-in-return/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/mom-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily nói câu này để làm gì?",
-			"options": [
-				"Để xin ăn trước",
-				"Để xin đi ngủ",
-				"Để đề nghị giúp và nói lý do",
-				"Để hỏi giờ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để đề nghị giúp và nói lý do",
+			"question": "Vì sao Lily muốn giúp mẹ?",
+			"options": [
+				"Cô đang đói",
+				"Cô muốn ăn vặt",
+				"Bữa tối bị trễ",
+				"Mẹ đã giúp cô sáng nay"
+			],
+			"answer": "Mẹ đã giúp cô sáng nay",
 			"optionFeedback": [
-				"Lily muốn giúp.",
-				"Lily muốn giúp.",
-				"Đúng. `because you helped me`.",
-				"Câu này không hỏi giờ."
+				"Lily không nói mình đói.",
+				"Lily không nhắc đến đồ ăn vặt.",
+				"Bữa tối trễ nhưng đó không phải lý do Lily giúp.",
+				"Đúng. Lily nói `you helped me this morning`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily nói câu này để làm gì?",
-					"en": "Why does Lily say this?"
+					"vi": "Vì sao Lily muốn giúp mẹ?",
+					"en": "Why does Lily want to help Mom?"
 				},
 				"options": [
 					{
-						"vi": "Để xin ăn trước",
-						"en": "To eat early"
+						"vi": "Cô đang đói",
+						"en": "She is hungry"
 					},
 					{
-						"vi": "Để xin đi ngủ",
-						"en": "To go to bed"
+						"vi": "Cô muốn ăn vặt",
+						"en": "She wants a snack"
 					},
 					{
-						"vi": "Để đề nghị giúp và nói lý do",
-						"en": "To offer help and say why"
+						"vi": "Bữa tối bị trễ",
+						"en": "Dinner is late"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Mẹ đã giúp cô sáng nay",
+						"en": "Mom helped her this morning"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Lily muốn giúp.",
-						"en": "She wants to help."
+						"vi": "Lily không nói mình đói.",
+						"en": "Lily does not say she is hungry."
 					},
 					{
-						"vi": "Lily muốn giúp.",
-						"en": "She wants to help."
+						"vi": "Lily không nhắc đến đồ ăn vặt.",
+						"en": "Lily does not mention a snack."
 					},
 					{
-						"vi": "Đúng. `because you helped me`.",
-						"en": "Correct. She offers help."
+						"vi": "Bữa tối trễ nhưng đó không phải lý do Lily giúp.",
+						"en": "Dinner is late, but that is not why Lily helps."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
+						"vi": "Đúng. Lily nói `you helped me this morning`.",
+						"en": "Correct. Lily says `you helped me this morning`."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,7 +454,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/mom-02.mp3"
 		},
 		{
-			"id": 6,
+			"id": 5,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -573,24 +502,24 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-02.mp3"
 		},
 		{
-			"id": 7,
-			"dialogueLineId": 4,
+			"id": 6,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Lily hỏi có nên làm gì?",
+			"question": "Vì sao Lily phải cẩn thận?",
 			"options": [
-				"Cắt cà rốt",
-				"Chặt gà",
-				"Nấu cơm",
-				"Dọn bàn"
+				"Nồi rất nóng",
+				"Con dao rất sắc",
+				"Sàn nhà bị ướt",
+				"Cà rốt đã cũ"
 			],
-			"answer": "Cắt cà rốt",
+			"answer": "Con dao rất sắc",
 			"optionFeedback": [
-				"Đúng. `cut the carrots`.",
-				"Đó là việc của mẹ.",
-				"Không ai nhắc cơm.",
-				"Đó là việc của Sam."
+				"Mẹ không nói về cái nồi.",
+				"Đúng. Mẹ nói `that knife is very sharp`.",
+				"Mẹ không nói sàn ướt.",
+				"Mẹ không nói cà rốt cũ."
 			],
 			"localized": {
 				"title": {
@@ -602,53 +531,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Lily hỏi có nên làm gì?",
-					"en": "What does Lily ask about?"
+					"vi": "Vì sao Lily phải cẩn thận?",
+					"en": "Why should Lily be careful?"
 				},
 				"options": [
 					{
-						"vi": "Cắt cà rốt",
-						"en": "Cutting the carrots"
+						"vi": "Nồi rất nóng",
+						"en": "The pot is hot"
 					},
 					{
-						"vi": "Chặt gà",
-						"en": "Cutting the chicken"
+						"vi": "Con dao rất sắc",
+						"en": "The knife is very sharp"
 					},
 					{
-						"vi": "Nấu cơm",
-						"en": "Cooking rice"
+						"vi": "Sàn nhà bị ướt",
+						"en": "The floor is wet"
 					},
 					{
-						"vi": "Dọn bàn",
-						"en": "Setting the table"
+						"vi": "Cà rốt đã cũ",
+						"en": "The carrots are old"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `cut the carrots`.",
-						"en": "Correct. Carrots."
+						"vi": "Mẹ không nói về cái nồi.",
+						"en": "Mom does not talk about the pot."
 					},
 					{
-						"vi": "Đó là việc của mẹ.",
-						"en": "Mom does that."
+						"vi": "Đúng. Mẹ nói `that knife is very sharp`.",
+						"en": "Correct. Mom says `that knife is very sharp`."
 					},
 					{
-						"vi": "Không ai nhắc cơm.",
-						"en": "Nobody mentions rice."
+						"vi": "Mẹ không nói sàn ướt.",
+						"en": "Mom does not say the floor is wet."
 					},
 					{
-						"vi": "Đó là việc của Sam.",
-						"en": "That is Sam's job."
+						"vi": "Mẹ không nói cà rốt cũ.",
+						"en": "Mom does not say the carrots are old."
 					}
 				]
 			},
-			"speaker": "Lily",
-			"transcript": "Sure. Should I cut the carrots when they are clean?",
+			"speaker": "Mom",
+			"transcript": "Yes, but be careful, because that knife is very sharp.",
 			"scene": "/stories/grateful/helping-in-return/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-02.mp3"
+			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/mom-03.mp3"
 		},
 		{
-			"id": 8,
+			"id": 7,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,6 +625,85 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/sam-01.mp3"
 		},
 		{
+			"id": 8,
+			"dialogueLineId": 6,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				5,
+				6
+			],
+			"question": "Sam nói `Can I help if I finish my homework later?` để làm gì?",
+			"options": [
+				"Để đề nghị giúp sau khi làm bài xong",
+				"Để xin ăn tối sớm",
+				"Để nói mình không biết nấu",
+				"Để xin mẹ cho chơi game"
+			],
+			"answer": "Để đề nghị giúp sau khi làm bài xong",
+			"optionFeedback": [
+				"Đúng. Sam muốn giúp sau khi xong bài tập.",
+				"Sam không xin ăn sớm.",
+				"Sam không nói mình không biết nấu.",
+				"Sam không nhắc đến game."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sam nói `Can I help if I finish my homework later?` để làm gì?",
+					"en": "Why does Sam say `Can I help if I finish my homework later?`"
+				},
+				"options": [
+					{
+						"vi": "Để đề nghị giúp sau khi làm bài xong",
+						"en": "To offer help after his homework"
+					},
+					{
+						"vi": "Để xin ăn tối sớm",
+						"en": "To ask for an early dinner"
+					},
+					{
+						"vi": "Để nói mình không biết nấu",
+						"en": "To say he cannot cook"
+					},
+					{
+						"vi": "Để xin mẹ cho chơi game",
+						"en": "To ask Mom for a game"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Sam muốn giúp sau khi xong bài tập.",
+						"en": "Correct. Sam wants to help after his homework."
+					},
+					{
+						"vi": "Sam không xin ăn sớm.",
+						"en": "Sam does not ask for early dinner."
+					},
+					{
+						"vi": "Sam không nói mình không biết nấu.",
+						"en": "Sam does not say he cannot cook."
+					},
+					{
+						"vi": "Sam không nhắc đến game.",
+						"en": "Sam does not mention a game."
+					}
+				]
+			},
+			"speaker": "Sam",
+			"transcript": "Something smells great. Can I help if I finish my homework later?",
+			"scene": "/stories/grateful/helping-in-return/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/sam-01.mp3"
+		},
+		{
 			"id": 9,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
@@ -712,30 +720,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“table” = bàn ăn.",
-						"“than” = hơn (so với).",
+						"`easier than` = dễ hơn. Dùng để so sánh hai việc.",
 						"“try” = thử."
 					],
 					"en": [
 						"“table” holds food.",
-						"“than” is used to compare.",
+						"`easier than` means less hard. It compares two jobs.",
 						"“try” means do and see."
 					]
 				}
 			},
 			"parts": [
 				"Setting the ",
-				" is easier ",
+				" is ",
 				" cooking, so you can ",
 				" that."
 			],
 			"answers": [
 				"table",
-				"than",
+				"easier than",
 				"try"
 			],
 			"blankFeedback": [
 				"“table” = bàn ăn.",
-				"“than” = hơn (so với).",
+				"`easier than` = dễ hơn. Dùng để so sánh hai việc.",
 				"“try” = thử."
 			],
 			"speaker": "Lily",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Setting the table is ___ than cooking.`",
-			"options": [
-				"`more easy`",
-				"`easyer`",
-				"`easiest`",
-				"`easier`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`easier`",
+			"question": "Chọn đáp án đúng: `This movie is ___ than that movie.`",
+			"options": [
+				"`interestinger`",
+				"`most interesting`",
+				"`more interesting`",
+				"`more interest`"
+			],
+			"answer": "`more interesting`",
 			"optionFeedback": [
-				"`easy` thêm `-er` ở đây.",
-				"Phải đổi y thành i.",
-				"`easiest` là “dễ nhất”.",
-				"Đúng. `easy` đổi y thành `i` rồi thêm `-er`."
+				"Từ dài như interesting không thêm -er.",
+				"`most interesting` là so sánh nhất, không đi với `than`.",
+				"Đúng. Từ dài dùng `more` để so sánh hơn.",
+				"`more interest` thiếu đuôi -ing."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Setting the table is ___ than cooking.`",
-					"en": "Choose the correct word: `Setting the table is ___ than cooking.`"
+					"vi": "Chọn đáp án đúng: `This movie is ___ than that movie.`",
+					"en": "Choose the correct answer: `This movie is ___ than that movie.`"
 				},
 				"options": [
 					{
-						"vi": "`more easy`",
-						"en": "`more easy`"
+						"vi": "`interestinger`",
+						"en": "`interestinger`"
 					},
 					{
-						"vi": "`easyer`",
-						"en": "`easyer`"
+						"vi": "`most interesting`",
+						"en": "`most interesting`"
 					},
 					{
-						"vi": "`easiest`",
-						"en": "`easiest`"
+						"vi": "`more interesting`",
+						"en": "`more interesting`"
 					},
 					{
-						"vi": "`easier`",
-						"en": "`easier`"
+						"vi": "`more interest`",
+						"en": "`more interest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`easy` thêm `-er` ở đây.",
-						"en": "`easy` takes `-er` here."
+						"vi": "Từ dài như interesting không thêm -er.",
+						"en": "Long words like interesting do not add -er."
 					},
 					{
-						"vi": "Phải đổi y thành i.",
-						"en": "Change y to i."
+						"vi": "`most interesting` là so sánh nhất, không đi với `than`.",
+						"en": "`most interesting` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "`easiest` là “dễ nhất”.",
-						"en": "`easiest` is for more than two."
+						"vi": "Đúng. Từ dài dùng `more` để so sánh hơn.",
+						"en": "Correct. Long words use `more` to compare."
 					},
 					{
-						"vi": "Đúng. `easy` đổi y thành `i` rồi thêm `-er`.",
-						"en": "Correct. `easy` changes y to `i` and adds `-er`."
+						"vi": "`more interest` thiếu đuôi -ing.",
+						"en": "`more interest` is missing the -ing ending."
 					}
 				]
 			},
@@ -916,6 +928,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Sam nói `I don't understand my math homework.` Câu đáp nào hợp nhất?",
+			"options": [
+				"Dinner is at seven.",
+				"Don't worry. I can explain it to you.",
+				"Math is my favorite food.",
+				"Yes, the soup is ready."
+			],
+			"answer": "Don't worry. I can explain it to you.",
+			"optionFeedback": [
+				"Câu này nói về giờ ăn tối.",
+				"Đúng. Lily trấn an và đề nghị giải thích.",
+				"Câu này không liên quan.",
+				"Câu này nói về món súp."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sam nói `I don't understand my math homework.` Câu đáp nào hợp nhất?",
+					"en": "Sam says `I don't understand my math homework.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "Dinner is at seven.",
+						"en": "Dinner is at seven."
+					},
+					{
+						"vi": "Don't worry. I can explain it to you.",
+						"en": "Don't worry. I can explain it to you."
+					},
+					{
+						"vi": "Math is my favorite food.",
+						"en": "Math is my favorite food."
+					},
+					{
+						"vi": "Yes, the soup is ready.",
+						"en": "Yes, the soup is ready."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này nói về giờ ăn tối.",
+						"en": "This is about dinner time."
+					},
+					{
+						"vi": "Đúng. Lily trấn an và đề nghị giải thích.",
+						"en": "Correct. Lily reassures Sam and offers to explain."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This does not make sense here."
+					},
+					{
+						"vi": "Câu này nói về món súp.",
+						"en": "This is about the soup."
+					}
+				]
+			},
+			"speaker": "Lily",
+			"transcript": "I will help you after dinner, so don't worry about it.",
+			"scene": "/stories/grateful/helping-in-return/bg.webp",
+			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-04.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,12 +1021,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"`don't have to` = không cần.",
+						"`don't have to` = không cần phải. Lily không bắt buộc làm vậy.",
 						"“if” = nếu.",
 						"“tired” = mệt."
 					],
 					"en": [
-						"`don't have to` means no need.",
+						"`don't have to` means it is not necessary. Lily is not forced to do it.",
 						"“if” sets a condition.",
 						"“tired” means you need rest."
 					]
@@ -943,17 +1034,17 @@
 			},
 			"parts": [
 				"You don't ",
-				" to do that ",
+				" do that ",
 				" you're ",
 				"."
 			],
 			"answers": [
-				"have",
+				"have to",
 				"if",
 				"tired"
 			],
 			"blankFeedback": [
-				"`don't have to` = không cần.",
+				"`don't have to` = không cần phải. Lily không bắt buộc làm vậy.",
 				"“if” = nếu.",
 				"“tired” = mệt."
 			],
@@ -963,24 +1054,28 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/sam-03.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ have to do that.`",
-			"options": [
-				"`doesn't`",
-				"`don't`",
-				"`aren't`",
-				"`not`"
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`don't`",
+			"question": "Sam nói `You don't have to do that if you're tired` để làm gì?",
+			"options": [
+				"Để nhờ Lily nấu ăn",
+				"Để nói bài tập dễ",
+				"Để ngăn Lily nói chuyện",
+				"Để nói Lily có thể nghỉ nếu mệt"
+			],
+			"answer": "Để nói Lily có thể nghỉ nếu mệt",
 			"optionFeedback": [
-				"`doesn't` dùng cho he, she, it.",
-				"Đúng. `don't have to` = không cần làm.",
-				"`aren't have to` là sai.",
-				"`You not have to` là sai."
+				"Sam không nhờ Lily nấu ăn.",
+				"Sam nói bài tập khó, không dễ.",
+				"Sam không ngăn Lily nói.",
+				"Đúng. Sam không muốn Lily bị mệt."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ have to do that.`",
-					"en": "Choose the correct word: `You ___ have to do that.`"
+					"vi": "Sam nói `You don't have to do that if you're tired` để làm gì?",
+					"en": "Why does Sam say `You don't have to do that if you're tired`?"
 				},
 				"options": [
 					{
-						"vi": "`doesn't`",
-						"en": "`doesn't`"
+						"vi": "Để nhờ Lily nấu ăn",
+						"en": "To ask Lily to cook"
 					},
 					{
-						"vi": "`don't`",
-						"en": "`don't`"
+						"vi": "Để nói bài tập dễ",
+						"en": "To say the homework is easy"
 					},
 					{
-						"vi": "`aren't`",
-						"en": "`aren't`"
+						"vi": "Để ngăn Lily nói chuyện",
+						"en": "To stop Lily from talking"
 					},
 					{
-						"vi": "`not`",
-						"en": "`not`"
+						"vi": "Để nói Lily có thể nghỉ nếu mệt",
+						"en": "To tell Lily she can rest if she is tired"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`doesn't` dùng cho he, she, it.",
-						"en": "`doesn't` is for he, she, it."
+						"vi": "Sam không nhờ Lily nấu ăn.",
+						"en": "Sam does not ask Lily to cook."
 					},
 					{
-						"vi": "Đúng. `don't have to` = không cần làm.",
-						"en": "Correct. `don't have to` means no need."
+						"vi": "Sam nói bài tập khó, không dễ.",
+						"en": "Sam says the homework is hard, not easy."
 					},
 					{
-						"vi": "`aren't have to` là sai.",
-						"en": "`aren't have to` is wrong."
+						"vi": "Sam không ngăn Lily nói.",
+						"en": "Sam is not stopping Lily from talking."
 					},
 					{
-						"vi": "`You not have to` là sai.",
-						"en": "`You not have to` is wrong."
+						"vi": "Đúng. Sam không muốn Lily bị mệt.",
+						"en": "Correct. Sam does not want Lily to be tired."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/sam-03.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1055,12 +1150,12 @@
 					"vi": [
 						"“want” = muốn.",
 						"“because” = vì.",
-						"“shared” = đã chia sẻ."
+						"`shared your lunch` = chia bữa trưa của bạn. Sam đã cho Lily ăn chung."
 					],
 					"en": [
 						"“want” means would like.",
 						"“because” gives a reason.",
-						"“shared” is the past of share."
+						"`shared your lunch` means gave part of your lunch. Sam gave Lily some of his food."
 					]
 				}
 			},
@@ -1068,93 +1163,18 @@
 				"I ",
 				" to, ",
 				" you ",
-				" your lunch with me today."
+				" with me today."
 			],
 			"answers": [
 				"want",
 				"because",
-				"shared"
+				"shared your lunch"
 			],
 			"blankFeedback": [
 				"“want” = muốn.",
 				"“because” = vì.",
-				"“shared” = đã chia sẻ."
+				"`shared your lunch` = chia bữa trưa của bạn. Sam đã cho Lily ăn chung."
 			],
-			"speaker": "Lily",
-			"transcript": "I want to, because you shared your lunch with me today.",
-			"scene": "/stories/grateful/helping-in-return/bg.webp",
-			"audioUrl": "/stories/grateful-a2-v4/helping-in-return/audio/lily-05.mp3"
-		},
-		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Sam nói `You don't have to do that if you're tired.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"The soup is not ready.",
-				"That knife is sharp.",
-				"I want to, because you shared your lunch with me today.",
-				"Something smells great."
-			],
-			"answer": "I want to, because you shared your lunch with me today.",
-			"optionFeedback": [
-				"Câu này nói về canh.",
-				"Đây là lời mẹ dặn.",
-				"Đúng. Lily muốn đáp lại.",
-				"Đây là lời Sam."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Sam nói `You don't have to do that if you're tired.` Câu đáp nào tự nhiên nhất?",
-					"en": "Sam says `You don't have to do that if you're tired.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "The soup is not ready.",
-						"en": "The soup is not ready."
-					},
-					{
-						"vi": "That knife is sharp.",
-						"en": "That knife is sharp."
-					},
-					{
-						"vi": "I want to, because you shared your lunch with me today.",
-						"en": "I want to, because you shared your lunch with me today."
-					},
-					{
-						"vi": "Something smells great.",
-						"en": "Something smells great."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này nói về canh.",
-						"en": "This is about soup."
-					},
-					{
-						"vi": "Đây là lời mẹ dặn.",
-						"en": "That was Mom's warning."
-					},
-					{
-						"vi": "Đúng. Lily muốn đáp lại.",
-						"en": "Correct. She wants to help in return."
-					},
-					{
-						"vi": "Đây là lời Sam.",
-						"en": "That is Sam's line."
-					}
-				]
-			},
 			"speaker": "Lily",
 			"transcript": "I want to, because you shared your lunch with me today.",
 			"scene": "/stories/grateful/helping-in-return/bg.webp",
@@ -1164,21 +1184,21 @@
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sam nói câu này để làm gì?",
+			"question": "Khi nào môn toán vui hơn với Sam?",
 			"options": [
-				"Để từ chối",
-				"Để than toán khó",
-				"Để rủ đi chơi",
-				"Để cảm ơn và khen chị giảng hay"
+				"Khi cậu ở một mình",
+				"Khi cậu chơi game",
+				"Khi Lily giải thích",
+				"Khi mẹ giúp"
 			],
-			"answer": "Để cảm ơn và khen chị giảng hay",
+			"answer": "Khi Lily giải thích",
 			"optionFeedback": [
-				"Sam vui nhận lời.",
-				"Sam nói sẽ vui hơn.",
-				"Sam nói về toán.",
-				"Đúng. `Thanks` và `more fun`."
+				"Sam không nói về việc ở một mình.",
+				"Sam không nhắc đến game.",
+				"Đúng. Sam nói `Math is more fun when you explain it`.",
+				"Mẹ không giúp bài toán trong bài này."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1210,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sam nói câu này để làm gì?",
-					"en": "Why does Sam say this?"
+					"vi": "Khi nào môn toán vui hơn với Sam?",
+					"en": "When is math more fun for Sam?"
 				},
 				"options": [
 					{
-						"vi": "Để từ chối",
-						"en": "To refuse"
+						"vi": "Khi cậu ở một mình",
+						"en": "When he is alone"
 					},
 					{
-						"vi": "Để than toán khó",
-						"en": "To complain"
+						"vi": "Khi cậu chơi game",
+						"en": "When he plays a game"
 					},
 					{
-						"vi": "Để rủ đi chơi",
-						"en": "To suggest playing"
+						"vi": "Khi Lily giải thích",
+						"en": "When Lily explains it"
 					},
 					{
-						"vi": "Để cảm ơn và khen chị giảng hay",
-						"en": "To thank and praise Lily"
+						"vi": "Khi mẹ giúp",
+						"en": "When Mom helps"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sam vui nhận lời.",
-						"en": "He happily accepts."
+						"vi": "Sam không nói về việc ở một mình.",
+						"en": "Sam does not talk about being alone."
 					},
 					{
-						"vi": "Sam nói sẽ vui hơn.",
-						"en": "He says it is more fun."
+						"vi": "Sam không nhắc đến game.",
+						"en": "Sam does not mention a game."
 					},
 					{
-						"vi": "Sam nói về toán.",
-						"en": "He talks about maths."
+						"vi": "Đúng. Sam nói `Math is more fun when you explain it`.",
+						"en": "Correct. Sam says `Math is more fun when you explain it`."
 					},
 					{
-						"vi": "Đúng. `Thanks` và `more fun`.",
-						"en": "Correct. He thanks her."
+						"vi": "Mẹ không giúp bài toán trong bài này.",
+						"en": "Mom does not help with math in this lesson."
 					}
 				]
 			},
@@ -1287,21 +1307,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `I'm happy to see you help each other without being asked.` Câu đáp nào tự nhiên nhất?",
+			"question": "Lily cảm thấy thế nào về việc giúp đỡ?",
 			"options": [
-				"Helping feels good, so I'm going to do it more often.",
-				"Should I cut the carrots?",
-				"My homework is hard.",
-				"Be careful with the knife."
+				"Cảm thấy dễ chịu",
+				"Cảm thấy chán",
+				"Cảm thấy khó",
+				"Cảm thấy buồn"
 			],
-			"answer": "Helping feels good, so I'm going to do it more often.",
+			"answer": "Cảm thấy dễ chịu",
 			"optionFeedback": [
-				"Đúng. Lily hứa giúp nhiều hơn.",
-				"Câu này hỏi rồi.",
-				"Đây là lời Sam.",
-				"Đây là lời mẹ."
+				"Đúng. Lily nói `Helping feels good`.",
+				"Lily không nói chán.",
+				"Lily không nói khó.",
+				"Lily không nói buồn."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1333,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói `I'm happy to see you help each other without being asked.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `I'm happy to see you help each other without being asked.` Which reply sounds most natural?"
+					"vi": "Lily cảm thấy thế nào về việc giúp đỡ?",
+					"en": "How does Lily feel about helping?"
 				},
 				"options": [
 					{
-						"vi": "Helping feels good, so I'm going to do it more often.",
-						"en": "Helping feels good, so I'm going to do it more often."
+						"vi": "Cảm thấy dễ chịu",
+						"en": "It feels good"
 					},
 					{
-						"vi": "Should I cut the carrots?",
-						"en": "Should I cut the carrots?"
+						"vi": "Cảm thấy chán",
+						"en": "It feels boring"
 					},
 					{
-						"vi": "My homework is hard.",
-						"en": "My homework is hard."
+						"vi": "Cảm thấy khó",
+						"en": "It feels hard"
 					},
 					{
-						"vi": "Be careful with the knife.",
-						"en": "Be careful with the knife."
+						"vi": "Cảm thấy buồn",
+						"en": "It feels sad"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Lily hứa giúp nhiều hơn.",
-						"en": "Correct. She will help more."
+						"vi": "Đúng. Lily nói `Helping feels good`.",
+						"en": "Correct. Lily says `Helping feels good`."
 					},
 					{
-						"vi": "Câu này hỏi rồi.",
-						"en": "She already asked."
+						"vi": "Lily không nói chán.",
+						"en": "Lily does not say it is boring."
 					},
 					{
-						"vi": "Đây là lời Sam.",
-						"en": "That is Sam's line."
+						"vi": "Lily không nói khó.",
+						"en": "Lily does not say it is hard."
 					},
 					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
+						"vi": "Lily không nói buồn.",
+						"en": "Lily does not say it is sad."
 					}
 				]
 			},

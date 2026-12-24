@@ -7,7 +7,7 @@
 		"situation": "Ran tới tìm Shinichi nhưng chỉ gặp cậu bé Conan, rồi đưa cậu về nhà.",
 		"scene": "/stories/conan-season-1/a-boy-named-conan/bg.png",
 		"thumbnail": "/stories/conan-season-1/thumbnails/a-boy-named-conan.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Ran tìm Shinichi?",
-			"options": [
-				"Cậu quên sách",
-				"Hôm qua cậu không về nhà",
-				"Cậu nợ tiền",
-				"Cậu hẹn đi học"
-			],
-			"answer": "Hôm qua cậu không về nhà",
-			"optionFeedback": [
-				"Chưa đúng. `He didn't come home yesterday`.",
-				"Đúng. `He didn't come home yesterday`.",
-				"Chưa đúng. `He didn't come home yesterday`.",
-				"Chưa đúng. `He didn't come home yesterday`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao Ran tìm Shinichi?",
-					"en": "Why is Ran looking for Shinichi?"
-				},
-				"options": [
-					{
-						"vi": "Cậu quên sách",
-						"en": "He forgot a book"
-					},
-					{
-						"vi": "Hôm qua cậu không về nhà",
-						"en": "He did not come home"
-					},
-					{
-						"vi": "Cậu nợ tiền",
-						"en": "He owes money"
-					},
-					{
-						"vi": "Cậu hẹn đi học",
-						"en": "They had a lesson"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `He didn't come home yesterday`.",
-						"en": "Not quite. He did not come home."
-					},
-					{
-						"vi": "Đúng. `He didn't come home yesterday`.",
-						"en": "Correct. He did not come home."
-					},
-					{
-						"vi": "Chưa đúng. `He didn't come home yesterday`.",
-						"en": "Not quite. He did not come home."
-					},
-					{
-						"vi": "Chưa đúng. `He didn't come home yesterday`.",
-						"en": "Not quite. He did not come home."
-					}
-				]
-			},
-			"speaker": "Ran",
-			"transcript": "Dr. Agasa, is Shinichi here? He didn't come home yesterday.",
-			"scene": "/stories/conan-season-1/a-boy-named-conan/bg.png",
-			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/agasa-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Bác Agasa nói câu này để làm gì?",
-			"options": [
-				"Để kể hết sự thật",
-				"Để mắng Ran",
-				"Để giữ bí mật cho Shinichi",
-				"Để nhờ Ran phá án"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để giữ bí mật cho Shinichi",
+			"question": "Tiến sĩ Agasa nghĩ Shinichi đang làm gì?",
+			"options": [
+				"Ngủ ở nhà",
+				"Bận với một vụ án",
+				"Đi du lịch nước ngoài",
+				"Học ở trường"
+			],
+			"answer": "Bận với một vụ án",
 			"optionFeedback": [
-				"Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-				"Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-				"Đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-				"Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ."
+				"Agasa không nói Shinichi đang ngủ.",
+				"Đúng. Agasa nói `he is busy with a case`.",
+				"Agasa không nhắc đến du lịch.",
+				"Agasa không nói về trường học."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Bác Agasa nói câu này để làm gì?",
-					"en": "Why does the doctor say this?"
+					"vi": "Tiến sĩ Agasa nghĩ Shinichi đang làm gì?",
+					"en": "What does Dr. Agasa think Shinichi is doing?"
 				},
 				"options": [
 					{
-						"vi": "Để kể hết sự thật",
-						"en": "To tell the truth"
+						"vi": "Ngủ ở nhà",
+						"en": "Sleeping at home"
 					},
 					{
-						"vi": "Để mắng Ran",
-						"en": "To scold Ran"
+						"vi": "Bận với một vụ án",
+						"en": "Busy with a case"
 					},
 					{
-						"vi": "Để giữ bí mật cho Shinichi",
-						"en": "To protect Shinichi's secret"
+						"vi": "Đi du lịch nước ngoài",
+						"en": "Traveling abroad"
 					},
 					{
-						"vi": "Để nhờ Ran phá án",
-						"en": "To ask Ran for help"
+						"vi": "Học ở trường",
+						"en": "Studying at school"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-						"en": "Not quite. He hides what happened."
+						"vi": "Agasa không nói Shinichi đang ngủ.",
+						"en": "Agasa does not say Shinichi is sleeping."
 					},
 					{
-						"vi": "Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-						"en": "Not quite. He hides what happened."
+						"vi": "Đúng. Agasa nói `he is busy with a case`.",
+						"en": "Correct. Agasa says `he is busy with a case`."
 					},
 					{
-						"vi": "Đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-						"en": "Correct. He hides what happened."
+						"vi": "Agasa không nhắc đến du lịch.",
+						"en": "Agasa does not mention travel."
 					},
 					{
-						"vi": "Chưa đúng. Bác giấu chuyện cậu bị teo nhỏ.",
-						"en": "Not quite. He hides what happened."
+						"vi": "Agasa không nói về trường học.",
+						"en": "Agasa does not mention school."
 					}
 				]
 			},
@@ -475,6 +404,81 @@
 			"transcript": "No, Ran, but I think he is busy with a case.",
 			"scene": "/stories/conan-season-1/a-boy-named-conan/bg.png",
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/agasa-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ran hỏi `who is this little boy?` để làm gì?",
+			"options": [
+				"Để biết cậu bé là ai",
+				"Để xin đồ ăn",
+				"Để nói cậu bé bị lạc",
+				"Để hỏi Shinichi ở đâu"
+			],
+			"answer": "Để biết cậu bé là ai",
+			"optionFeedback": [
+				"Đúng. Ran chưa biết cậu bé.",
+				"Ran không xin đồ ăn.",
+				"Ran chưa nói cậu bé bị lạc.",
+				"Ran đã hỏi về Shinichi ở câu trước."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ran hỏi `who is this little boy?` để làm gì?",
+					"en": "Why does Ran ask `who is this little boy?`"
+				},
+				"options": [
+					{
+						"vi": "Để biết cậu bé là ai",
+						"en": "To find out who the boy is"
+					},
+					{
+						"vi": "Để xin đồ ăn",
+						"en": "To ask for food"
+					},
+					{
+						"vi": "Để nói cậu bé bị lạc",
+						"en": "To say the boy is lost"
+					},
+					{
+						"vi": "Để hỏi Shinichi ở đâu",
+						"en": "To ask where Shinichi is"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ran chưa biết cậu bé.",
+						"en": "Correct. Ran does not know the boy."
+					},
+					{
+						"vi": "Ran không xin đồ ăn.",
+						"en": "Ran does not ask for food."
+					},
+					{
+						"vi": "Ran chưa nói cậu bé bị lạc.",
+						"en": "Ran does not say he is lost."
+					},
+					{
+						"vi": "Ran đã hỏi về Shinichi ở câu trước.",
+						"en": "Ran asked about Shinichi in the line before."
+					}
+				]
+			},
+			"speaker": "Ran",
+			"transcript": "Oh, I see. And who is this little boy?",
+			"scene": "/stories/conan-season-1/a-boy-named-conan/bg.png",
+			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-02.mp3"
 		},
 		{
 			"id": 5,
@@ -578,19 +582,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao Conan nói vậy?",
+			"question": "Conan nói `Maybe many boys have glasses like mine` để làm gì?",
 			"options": [
-				"Để Ran khỏi nghi ngờ",
-				"Để khoe kính mới",
-				"Để xin mua kính",
-				"Để chê bạn bè"
+				"Để xin kính mới",
+				"Để nói kính rất đắt",
+				"Để tránh bị nhận ra là Shinichi",
+				"Để kể về trường"
 			],
-			"answer": "Để Ran khỏi nghi ngờ",
+			"answer": "Để tránh bị nhận ra là Shinichi",
 			"optionFeedback": [
-				"Đúng. Cậu lảng chuyện mình giống Shinichi.",
-				"Chưa đúng. Cậu lảng chuyện mình giống Shinichi.",
-				"Chưa đúng. Cậu lảng chuyện mình giống Shinichi.",
-				"Chưa đúng. Cậu lảng chuyện mình giống Shinichi."
+				"Conan không xin kính.",
+				"Conan không nói về giá.",
+				"Đúng. Conan muốn Ran không nghi ngờ.",
+				"Conan không nói về trường."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +606,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao Conan nói vậy?",
-					"en": "Why does Conan say this?"
+					"vi": "Conan nói `Maybe many boys have glasses like mine` để làm gì?",
+					"en": "Why does Conan say `Maybe many boys have glasses like mine`?"
 				},
 				"options": [
 					{
-						"vi": "Để Ran khỏi nghi ngờ",
-						"en": "So Ran does not suspect him"
+						"vi": "Để xin kính mới",
+						"en": "To ask for new glasses"
 					},
 					{
-						"vi": "Để khoe kính mới",
-						"en": "To show off new glasses"
+						"vi": "Để nói kính rất đắt",
+						"en": "To say glasses are expensive"
 					},
 					{
-						"vi": "Để xin mua kính",
-						"en": "To ask for glasses"
+						"vi": "Để tránh bị nhận ra là Shinichi",
+						"en": "To avoid being known as Shinichi"
 					},
 					{
-						"vi": "Để chê bạn bè",
-						"en": "To complain about friends"
+						"vi": "Để kể về trường",
+						"en": "To talk about his school"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Cậu lảng chuyện mình giống Shinichi.",
-						"en": "Correct. He avoids being recognised."
+						"vi": "Conan không xin kính.",
+						"en": "Conan does not ask for glasses."
 					},
 					{
-						"vi": "Chưa đúng. Cậu lảng chuyện mình giống Shinichi.",
-						"en": "Not quite. He avoids being recognised."
+						"vi": "Conan không nói về giá.",
+						"en": "Conan does not talk about price."
 					},
 					{
-						"vi": "Chưa đúng. Cậu lảng chuyện mình giống Shinichi.",
-						"en": "Not quite. He avoids being recognised."
+						"vi": "Đúng. Conan muốn Ran không nghi ngờ.",
+						"en": "Correct. Conan does not want Ran to suspect him."
 					},
 					{
-						"vi": "Chưa đúng. Cậu lảng chuyện mình giống Shinichi.",
-						"en": "Not quite. He avoids being recognised."
+						"vi": "Conan không nói về trường.",
+						"en": "Conan does not talk about school."
 					}
 				]
 			},
@@ -664,12 +668,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“stay” = ở lại.",
-						"“too” = quá.",
+						"`too busy` = quá bận. Tiến sĩ Agasa không có thời gian chăm cậu bé.",
 						"“after” = theo."
 					],
 					"en": [
 						"“stay” means not leave.",
-						"“too” means more than you can manage.",
+						"`too busy` means with no free time. Dr. Agasa has no time to care for him.",
 						"“after” means later or behind."
 					]
 				}
@@ -677,17 +681,17 @@
 			"parts": [
 				"He can ",
 				" today, but I'm ",
-				" busy to look ",
+				" to look ",
 				" him."
 			],
 			"answers": [
 				"stay",
-				"too",
+				"too busy",
 				"after"
 			],
 			"blankFeedback": [
 				"“stay” = ở lại.",
-				"“too” = quá.",
+				"`too busy` = quá bận. Tiến sĩ Agasa không có thời gian chăm cậu bé.",
 				"“after” = theo."
 			],
 			"speaker": "Agasa",
@@ -699,21 +703,25 @@
 			"id": 9,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao bác không trông Conan được?",
-			"options": [
-				"Vì bác bị ốm",
-				"Vì bác đi xa",
-				"Vì nhà quá chật",
-				"Vì bác quá bận"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Vì bác quá bận",
+			"question": "Ran hỏi `Do you live here with Dr. Agasa now?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Yes, he is my brother.",
+				"I live in a big house.",
+				"Please buy him lunch.",
+				"Not really. He is staying for one day."
+			],
+			"answer": "Not really. He is staying for one day.",
 			"optionFeedback": [
-				"Chưa đúng. `too busy to look after him`.",
-				"Chưa đúng. `too busy to look after him`.",
-				"Chưa đúng. `too busy to look after him`.",
-				"Đúng. `too busy to look after him`."
+				"Câu này sai: cậu bé không phải em của Agasa.",
+				"Câu này không trả lời về Agasa.",
+				"Câu này không liên quan.",
+				"Đúng. Cậu bé chỉ ở lại tạm thời."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +733,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao bác không trông Conan được?",
-					"en": "Why can't the doctor look after him?"
+					"vi": "Ran hỏi `Do you live here with Dr. Agasa now?` Câu đáp nào hợp nhất?",
+					"en": "Ran asks `Do you live here with Dr. Agasa now?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Vì bác bị ốm",
-						"en": "He is ill"
+						"vi": "Yes, he is my brother.",
+						"en": "Yes, he is my brother."
 					},
 					{
-						"vi": "Vì bác đi xa",
-						"en": "He is going away"
+						"vi": "I live in a big house.",
+						"en": "I live in a big house."
 					},
 					{
-						"vi": "Vì nhà quá chật",
-						"en": "The house is too small"
+						"vi": "Please buy him lunch.",
+						"en": "Please buy him lunch."
 					},
 					{
-						"vi": "Vì bác quá bận",
-						"en": "He is too busy"
+						"vi": "Not really. He is staying for one day.",
+						"en": "Not really. He is staying for one day."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `too busy to look after him`.",
-						"en": "Not quite. He is too busy."
+						"vi": "Câu này sai: cậu bé không phải em của Agasa.",
+						"en": "This is wrong: the boy is not Agasa's brother."
 					},
 					{
-						"vi": "Chưa đúng. `too busy to look after him`.",
-						"en": "Not quite. He is too busy."
+						"vi": "Câu này không trả lời về Agasa.",
+						"en": "This does not answer about Dr. Agasa."
 					},
 					{
-						"vi": "Chưa đúng. `too busy to look after him`.",
-						"en": "Not quite. He is too busy."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Đúng. `too busy to look after him`.",
-						"en": "Correct. He is too busy."
+						"vi": "Đúng. Cậu bé chỉ ở lại tạm thời.",
+						"en": "Correct. The boy is only staying for now."
 					}
 				]
 			},
@@ -787,31 +795,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“family” = gia đình.",
-						"“leave” = rời.",
-						"“city” = thành phố."
+						"`leave the city` = rời khỏi thành phố. Ran hỏi gia đình Conan có đi xa không."
 					],
 					"en": [
 						"“family” is your relatives.",
-						"“leave” means go away.",
-						"“city” is a big town."
+						"`leave the city` means go away from the town. Ran asks if Conan's family went away."
 					]
 				}
 			},
 			"parts": [
 				"Where is your ",
 				", Conan? Did they ",
-				" the ",
 				"?"
 			],
 			"answers": [
 				"family",
-				"leave",
-				"city"
+				"leave the city"
 			],
 			"blankFeedback": [
 				"“family” = gia đình.",
-				"“leave” = rời.",
-				"“city” = thành phố."
+				"`leave the city` = rời khỏi thành phố. Ran hỏi gia đình Conan có đi xa không."
 			],
 			"speaker": "Ran",
 			"transcript": "Where is your family, Conan? Did they leave the city?",
@@ -868,6 +871,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
+			],
+			"question": "Vì sao Conan không thể về nhà?",
+			"options": [
+				"Nhà cậu đã đóng cửa",
+				"Cậu làm mất chìa khóa",
+				"Cậu sợ bóng tối",
+				"Gia đình cậu đang làm việc ở xa"
+			],
+			"answer": "Gia đình cậu đang làm việc ở xa",
+			"optionFeedback": [
+				"Conan không nói nhà đóng cửa.",
+				"Conan không nhắc đến chìa khóa.",
+				"Conan không nói sợ bóng tối.",
+				"Đúng. Conan nói `They're working far away`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Conan không thể về nhà?",
+					"en": "Why can't Conan go home?"
+				},
+				"options": [
+					{
+						"vi": "Nhà cậu đã đóng cửa",
+						"en": "His house is closed"
+					},
+					{
+						"vi": "Cậu làm mất chìa khóa",
+						"en": "He lost his key"
+					},
+					{
+						"vi": "Cậu sợ bóng tối",
+						"en": "He is afraid of the dark"
+					},
+					{
+						"vi": "Gia đình cậu đang làm việc ở xa",
+						"en": "His family is working far away"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Conan không nói nhà đóng cửa.",
+						"en": "Conan does not say the house is closed."
+					},
+					{
+						"vi": "Conan không nhắc đến chìa khóa.",
+						"en": "Conan does not mention a key."
+					},
+					{
+						"vi": "Conan không nói sợ bóng tối.",
+						"en": "Conan does not say he fears the dark."
+					},
+					{
+						"vi": "Đúng. Conan nói `They're working far away`.",
+						"en": "Correct. Conan says `They're working far away`."
+					}
+				]
+			},
+			"speaker": "Conan",
+			"transcript": "They're working far away, so I can't go home now.",
+			"scene": "/stories/conan-season-1/a-boy-named-conan/bg.png",
+			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/conan-03.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -882,31 +964,26 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“Then” = vậy thì.",
-						"“stay” = ở.",
+						"`should stay` = nên ở lại. Ran đưa ra lời khuyên.",
 						"“dad” = bố."
 					],
 					"en": [
-						"“Then” means in that case.",
-						"“stay” means not leave.",
+						"`should stay` means ought to remain. Ran gives advice.",
 						"“dad” is your father."
 					]
 				}
 			},
 			"parts": [
-				"",
-				" you should ",
+				"Then you ",
 				" with my ",
 				" and me."
 			],
 			"answers": [
-				"Then",
-				"stay",
+				"should stay",
 				"dad"
 			],
 			"blankFeedback": [
-				"“Then” = vậy thì.",
-				"“stay” = ở.",
+				"`should stay` = nên ở lại. Ran đưa ra lời khuyên.",
 				"“dad” = bố."
 			],
 			"speaker": "Ran",
@@ -915,24 +992,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Then you ___ stay with my dad and me.`",
+			"playLineIds": [
+				10,
+				11
+			],
+			"question": "Chọn đáp án đúng: `You ___ eat too much candy.`",
 			"options": [
 				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`are should`"
+				"`shouldn't`",
+				"`not should`",
+				"`don't should`"
 			],
-			"answer": "`should`",
+			"answer": "`shouldn't`",
 			"optionFeedback": [
-				"Chưa đúng. Sau `you` là `should` rồi đến động từ gốc.",
-				"Đúng. Sau `you` là `should` rồi đến động từ gốc.",
-				"Chưa đúng. Sau `you` là `should` rồi đến động từ gốc.",
-				"Chưa đúng. Sau `you` là `should` rồi đến động từ gốc."
+				"Sau `should` không dùng `to`.",
+				"Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm.",
+				"Thứ tự sai: phải là `should not`.",
+				"Không nói `don't should`."
 			],
 			"localized": {
 				"title": {
@@ -944,8 +1025,8 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Then you ___ stay with my dad and me.`",
-					"en": "Choose the correct word: `Then you ___ stay with my dad and me.`"
+					"vi": "Chọn đáp án đúng: `You ___ eat too much candy.`",
+					"en": "Choose the correct answer: `You ___ eat too much candy.`"
 				},
 				"options": [
 					{
@@ -953,34 +1034,34 @@
 						"en": "`should to`"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`shouldn't`",
+						"en": "`shouldn't`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`not should`",
+						"en": "`not should`"
 					},
 					{
-						"vi": "`are should`",
-						"en": "`are should`"
+						"vi": "`don't should`",
+						"en": "`don't should`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Sau `you` là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes before the base verb."
+						"vi": "Sau `should` không dùng `to`.",
+						"en": "Do not use `to` after `should`."
 					},
 					{
-						"vi": "Đúng. Sau `you` là `should` rồi đến động từ gốc.",
-						"en": "Correct. `should` comes before the base verb."
+						"vi": "Đúng. `shouldn't` + động từ nguyên mẫu để khuyên không nên làm.",
+						"en": "Correct. `shouldn't` + base verb advises against something."
 					},
 					{
-						"vi": "Chưa đúng. Sau `you` là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes before the base verb."
+						"vi": "Thứ tự sai: phải là `should not`.",
+						"en": "Wrong order: it must be `should not`."
 					},
 					{
-						"vi": "Chưa đúng. Sau `you` là `should` rồi đến động từ gốc.",
-						"en": "Not quite. `should` comes before the base verb."
+						"vi": "Không nói `don't should`.",
+						"en": "We do not say `don't should`."
 					}
 				]
 			},
@@ -990,7 +1071,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-06.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1038,24 +1119,28 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-07.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Conan nói `Really? Is that okay? I don't want to be a problem.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Oh, I see. And who is this little boy?",
-				"Do you live here with Dr. Agasa now?",
-				"Of course it is. We have a room for you.",
-				"Where is your family, Conan? Did they leave the city?"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Of course it is. We have a room for you.",
+			"question": "Ran có gì dành cho Conan?",
+			"options": [
+				"Một chiếc xe đạp mới",
+				"Một bữa tối lớn",
+				"Một căn phòng",
+				"Một cặp kính"
+			],
+			"answer": "Một căn phòng",
 			"optionFeedback": [
-				"Chưa đúng. Ran đồng ý và nói có phòng.",
-				"Chưa đúng. Ran đồng ý và nói có phòng.",
-				"Đúng. Ran đồng ý và nói có phòng.",
-				"Chưa đúng. Ran đồng ý và nói có phòng."
+				"Ran không nhắc đến xe đạp.",
+				"Ran không nhắc đến bữa tối.",
+				"Đúng. Ran nói `We have a room for you`.",
+				"Ran không nhắc đến kính."
 			],
 			"localized": {
 				"title": {
@@ -1067,43 +1152,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Conan nói `Really? Is that okay? I don't want to be a problem.` Câu đáp nào tự nhiên nhất?",
-					"en": "Conan says `Really? Is that okay? I don't want to be a problem.` Which reply sounds most natural?"
+					"vi": "Ran có gì dành cho Conan?",
+					"en": "What does Ran have for Conan?"
 				},
 				"options": [
 					{
-						"vi": "Oh, I see. And who is this little boy?",
-						"en": "Oh, I see. And who is this little boy?"
+						"vi": "Một chiếc xe đạp mới",
+						"en": "A new bike"
 					},
 					{
-						"vi": "Do you live here with Dr. Agasa now?",
-						"en": "Do you live here with Dr. Agasa now?"
+						"vi": "Một bữa tối lớn",
+						"en": "A big dinner"
 					},
 					{
-						"vi": "Of course it is. We have a room for you.",
-						"en": "Of course it is. We have a room for you."
+						"vi": "Một căn phòng",
+						"en": "A room"
 					},
 					{
-						"vi": "Where is your family, Conan? Did they leave the city?",
-						"en": "Where is your family, Conan? Did they leave the city?"
+						"vi": "Một cặp kính",
+						"en": "A pair of glasses"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Ran đồng ý và nói có phòng.",
-						"en": "Not quite. Ran says they have a room."
+						"vi": "Ran không nhắc đến xe đạp.",
+						"en": "Ran does not mention a bike."
 					},
 					{
-						"vi": "Chưa đúng. Ran đồng ý và nói có phòng.",
-						"en": "Not quite. Ran says they have a room."
+						"vi": "Ran không nhắc đến bữa tối.",
+						"en": "Ran does not mention dinner."
 					},
 					{
-						"vi": "Đúng. Ran đồng ý và nói có phòng.",
-						"en": "Correct. Ran says they have a room."
+						"vi": "Đúng. Ran nói `We have a room for you`.",
+						"en": "Correct. Ran says `We have a room for you`."
 					},
 					{
-						"vi": "Chưa đúng. Ran đồng ý và nói có phòng.",
-						"en": "Not quite. Ran says they have a room."
+						"vi": "Ran không nhắc đến kính.",
+						"en": "Ran does not mention glasses."
 					}
 				]
 			},
@@ -1113,24 +1198,24 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/ran-07.mp3"
 		},
 		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Conan hứa gì?",
+			"question": "Conan hứa sẽ làm gì?",
 			"options": [
-				"Ngoan và phụ giúp",
-				"Đi tìm Shinichi",
-				"Trả tiền phòng",
-				"Về nhà ngay"
+				"Ngoan và giúp Ran",
+				"Về nhà sớm",
+				"Gọi điện cho bố mẹ",
+				"Học cả đêm"
 			],
-			"answer": "Ngoan và phụ giúp",
+			"answer": "Ngoan và giúp Ran",
 			"optionFeedback": [
-				"Đúng. `I will be good and help you`.",
-				"Chưa đúng. `I will be good and help you`.",
-				"Chưa đúng. `I will be good and help you`.",
-				"Chưa đúng. `I will be good and help you`."
+				"Đúng. Conan nói `I will be good and help you`.",
+				"Conan không hứa về nhà sớm.",
+				"Conan không nhắc đến gọi điện.",
+				"Conan không nhắc đến việc học."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1227,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Conan hứa gì?",
-					"en": "What does Conan promise?"
+					"vi": "Conan hứa sẽ làm gì?",
+					"en": "What does Conan promise to do?"
 				},
 				"options": [
 					{
-						"vi": "Ngoan và phụ giúp",
-						"en": "To be good and help"
+						"vi": "Ngoan và giúp Ran",
+						"en": "Be good and help Ran"
 					},
 					{
-						"vi": "Đi tìm Shinichi",
-						"en": "To find Shinichi"
+						"vi": "Về nhà sớm",
+						"en": "Go home soon"
 					},
 					{
-						"vi": "Trả tiền phòng",
-						"en": "To pay for the room"
+						"vi": "Gọi điện cho bố mẹ",
+						"en": "Call his parents"
 					},
 					{
-						"vi": "Về nhà ngay",
-						"en": "To go home now"
+						"vi": "Học cả đêm",
+						"en": "Study all night"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `I will be good and help you`.",
-						"en": "Correct. He will be good and help."
+						"vi": "Đúng. Conan nói `I will be good and help you`.",
+						"en": "Correct. Conan says `I will be good and help you`."
 					},
 					{
-						"vi": "Chưa đúng. `I will be good and help you`.",
-						"en": "Not quite. He will be good and help."
+						"vi": "Conan không hứa về nhà sớm.",
+						"en": "Conan does not promise to go home soon."
 					},
 					{
-						"vi": "Chưa đúng. `I will be good and help you`.",
-						"en": "Not quite. He will be good and help."
+						"vi": "Conan không nhắc đến gọi điện.",
+						"en": "Conan does not mention calling."
 					},
 					{
-						"vi": "Chưa đúng. `I will be good and help you`.",
-						"en": "Not quite. He will be good and help."
+						"vi": "Conan không nhắc đến việc học.",
+						"en": "Conan does not mention studying."
 					}
 				]
 			},
@@ -1188,7 +1273,7 @@
 			"audioUrl": "/stories/conan-season-1-a2-v4/a-boy-named-conan/audio/conan-05.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

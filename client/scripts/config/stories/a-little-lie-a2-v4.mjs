@@ -12,9 +12,9 @@ export default {
 	characters: ["Noah", "Mom"],
 	voiceIds: { Noah: "HJdgjMBpPzwZ2VRzSTbw", Mom: "LOM9LeWY0TSi7lJaGWjz" },
 	dialogues: [
-		{ dialogueId: "the-broken-window", title: "Ô cửa sổ bị vỡ", thumbnail: "/stories/a-little-lie/thumbnails/the-broken-window.png", situation: "Noah kicks the ball too hard and breaks a window. Mom hears it, but he is not ready to tell." },
-		{ dialogueId: "a-little-lie", title: "Lời nói dối nhỏ", thumbnail: "/stories/a-little-lie/thumbnails/a-little-lie.png", situation: "Mom finds the broken window and asks him directly. Noah denies it because he is scared." },
-		{ dialogueId: "the-heavy-feeling", title: "Cảm giác day dứt", thumbnail: "/stories/a-little-lie/thumbnails/the-heavy-feeling.png", situation: "Noah cannot eat at dinner. Seeing Mom worry about the window, he wants to speak up." },
-		{ dialogueId: "telling-the-truth", title: "Nói ra sự thật", thumbnail: "/stories/a-little-lie/thumbnails/telling-the-truth.png", situation: "Noah confesses. Mom is sad about the lie but calls him brave, and they plan how to make it right." },
+		{ dialogueId: "the-broken-window", title: "Ô cửa sổ bị vỡ", thumbnail: "/stories/a-little-lie/thumbnails/the-broken-window.webp", situation: "Noah kicks the ball too hard and breaks a window. Mom hears it, but he is not ready to tell." },
+		{ dialogueId: "a-little-lie", title: "Lời nói dối nhỏ", thumbnail: "/stories/a-little-lie/thumbnails/a-little-lie.webp", situation: "Mom finds the broken window and asks him directly. Noah denies it because he is scared." },
+		{ dialogueId: "the-heavy-feeling", title: "Cảm giác day dứt", thumbnail: "/stories/a-little-lie/thumbnails/the-heavy-feeling.webp", situation: "Noah cannot eat at dinner. Seeing Mom worry about the window, he wants to speak up." },
+		{ dialogueId: "telling-the-truth", title: "Nói ra sự thật", thumbnail: "/stories/a-little-lie/thumbnails/telling-the-truth.webp", situation: "Noah confesses. Mom is sad about the lie but calls him brave, and they plan how to make it right." },
 	],
 };

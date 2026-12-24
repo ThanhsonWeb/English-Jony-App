@@ -6,8 +6,8 @@
 		"level": "a2",
 		"situation": "Noah đá bóng quá mạnh làm vỡ cửa sổ. Mẹ nghe tiếng động và hỏi, nhưng cậu chưa dám nói.",
 		"scene": "/stories/a-little-lie/the-broken-window/bg.png",
-		"thumbnail": "/stories/a-little-lie/thumbnails/the-broken-window.png",
-		"a2ContentRulesVersion": 4,
+		"thumbnail": "/stories/a-little-lie/thumbnails/the-broken-window.webp",
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao cửa sổ bị vỡ?",
-			"options": [
-				"Gió thổi mạnh",
-				"Noah đá bóng quá mạnh",
-				"Mẹ đóng cửa mạnh",
-				"Mèo nhảy vào"
-			],
-			"answer": "Noah đá bóng quá mạnh",
-			"optionFeedback": [
-				"Noah nói do quả bóng.",
-				"Đúng. `too hard`.",
-				"Mẹ đang nấu ăn.",
-				"Không có mèo."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Vì sao cửa sổ bị vỡ?",
-					"en": "Why did the window break?"
-				},
-				"options": [
-					{
-						"vi": "Gió thổi mạnh",
-						"en": "A strong wind"
-					},
-					{
-						"vi": "Noah đá bóng quá mạnh",
-						"en": "Noah kicked the ball too hard"
-					},
-					{
-						"vi": "Mẹ đóng cửa mạnh",
-						"en": "Mom slammed it"
-					},
-					{
-						"vi": "Mèo nhảy vào",
-						"en": "A cat jumped"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Noah nói do quả bóng.",
-						"en": "He says it was the ball."
-					},
-					{
-						"vi": "Đúng. `too hard`.",
-						"en": "Correct. Too hard."
-					},
-					{
-						"vi": "Mẹ đang nấu ăn.",
-						"en": "Mom was cooking."
-					},
-					{
-						"vi": "Không có mèo.",
-						"en": "There is no cat."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "Oh no! I kicked the ball too hard, and the window broke.",
-			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,12 +294,12 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“told” = đã dặn.",
+						"`told me` = đã bảo tôi. Mẹ đã dặn Noah từ trước.",
 						"“play” = chơi.",
 						"“close” = gần."
 					],
 					"en": [
-						"“told” is the past of tell.",
+						"`told me` means said to me. Mom warned Noah before.",
 						"“play” means have fun.",
 						"“close” means near."
 					]
@@ -382,17 +307,17 @@
 			},
 			"parts": [
 				"Mom ",
-				" me not to ",
+				" not to ",
 				" so ",
 				" to the house."
 			],
 			"answers": [
-				"told",
+				"told me",
 				"play",
 				"close"
 			],
 			"blankFeedback": [
-				"“told” = đã dặn.",
+				"`told me` = đã bảo tôi. Mẹ đã dặn Noah từ trước.",
 				"“play” = chơi.",
 				"“close” = gần."
 			],
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-02.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói câu này để làm gì?",
-			"options": [
-				"Để trách mẹ",
-				"Để xin chơi tiếp",
-				"Để tự nhận ra mình đã không nghe lời",
-				"Để khoe với bạn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để tự nhận ra mình đã không nghe lời",
+			"question": "Mẹ đã dặn Noah điều gì?",
+			"options": [
+				"Dọn phòng",
+				"Làm bài tập",
+				"Về nhà sớm",
+				"Không chơi gần nhà"
+			],
+			"answer": "Không chơi gần nhà",
 			"optionFeedback": [
-				"Noah tự trách mình.",
-				"Noah không xin.",
-				"Đúng. Mẹ đã dặn trước.",
-				"Noah đang lo."
+				"Mẹ không nhắc đến việc dọn phòng.",
+				"Mẹ không nhắc đến bài tập.",
+				"Mẹ không dặn về nhà sớm.",
+				"Đúng. Noah nói `Mom told me not to play so close to the house`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói câu này để làm gì?",
-					"en": "Why does Noah say this?"
+					"vi": "Mẹ đã dặn Noah điều gì?",
+					"en": "What did Mom tell Noah?"
 				},
 				"options": [
 					{
-						"vi": "Để trách mẹ",
-						"en": "To blame Mom"
+						"vi": "Dọn phòng",
+						"en": "To clean his room"
 					},
 					{
-						"vi": "Để xin chơi tiếp",
-						"en": "To keep playing"
+						"vi": "Làm bài tập",
+						"en": "To do his homework"
 					},
 					{
-						"vi": "Để tự nhận ra mình đã không nghe lời",
-						"en": "To admit he did not listen"
+						"vi": "Về nhà sớm",
+						"en": "To come home early"
 					},
 					{
-						"vi": "Để khoe với bạn",
-						"en": "To boast"
+						"vi": "Không chơi gần nhà",
+						"en": "Not to play close to the house"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Noah tự trách mình.",
-						"en": "He blames himself."
+						"vi": "Mẹ không nhắc đến việc dọn phòng.",
+						"en": "Mom does not mention cleaning."
 					},
 					{
-						"vi": "Noah không xin.",
-						"en": "He does not ask."
+						"vi": "Mẹ không nhắc đến bài tập.",
+						"en": "Mom does not mention homework."
 					},
 					{
-						"vi": "Đúng. Mẹ đã dặn trước.",
-						"en": "Correct. Mom had warned him."
+						"vi": "Mẹ không dặn về nhà sớm.",
+						"en": "Mom does not say come home early."
 					},
 					{
-						"vi": "Noah đang lo.",
-						"en": "He is worried."
+						"vi": "Đúng. Noah nói `Mom told me not to play so close to the house`.",
+						"en": "Correct. Noah says `Mom told me not to play so close to the house`."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-02.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -519,6 +448,85 @@
 				"“will” = sẽ.",
 				"“upset” = buồn, bực."
 			],
+			"speaker": "Noah",
+			"transcript": "If she sees this, she will be really upset with me.",
+			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-03.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Noah nói `she will be really upset with me` để làm gì?",
+			"options": [
+				"Để nhờ mẹ giúp",
+				"Để cho thấy cậu lo mẹ sẽ buồn",
+				"Để nói cậu tự hào",
+				"Để nói mẹ đi vắng"
+			],
+			"answer": "Để cho thấy cậu lo mẹ sẽ buồn",
+			"optionFeedback": [
+				"Noah chưa nhờ mẹ giúp.",
+				"Đúng. Noah lo mẹ sẽ không vui.",
+				"Noah không tự hào.",
+				"Mẹ vẫn ở nhà."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah nói `she will be really upset with me` để làm gì?",
+					"en": "Why does Noah say `she will be really upset with me`?"
+				},
+				"options": [
+					{
+						"vi": "Để nhờ mẹ giúp",
+						"en": "To ask Mom for help"
+					},
+					{
+						"vi": "Để cho thấy cậu lo mẹ sẽ buồn",
+						"en": "To show he worries Mom will be upset"
+					},
+					{
+						"vi": "Để nói cậu tự hào",
+						"en": "To say he is proud"
+					},
+					{
+						"vi": "Để nói mẹ đi vắng",
+						"en": "To say Mom is away"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Noah chưa nhờ mẹ giúp.",
+						"en": "Noah does not ask Mom for help yet."
+					},
+					{
+						"vi": "Đúng. Noah lo mẹ sẽ không vui.",
+						"en": "Correct. Noah worries Mom will be unhappy."
+					},
+					{
+						"vi": "Noah không tự hào.",
+						"en": "Noah is not proud."
+					},
+					{
+						"vi": "Mẹ vẫn ở nhà.",
+						"en": "Mom is at home."
+					}
+				]
+			},
 			"speaker": "Noah",
 			"transcript": "If she sees this, she will be really upset with me.",
 			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
@@ -578,19 +586,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
 			"question": "Mẹ đang làm gì khi nghe tiếng động?",
 			"options": [
 				"Nấu ăn",
-				"Ngủ",
-				"Làm vườn",
-				"Đọc sách"
+				"Lau nhà",
+				"Đọc sách",
+				"Ngủ"
 			],
 			"answer": "Nấu ăn",
 			"optionFeedback": [
-				"Đúng. `while I was cooking`.",
-				"Mẹ nói `cooking`.",
-				"Người ở vườn là Noah.",
-				"Không ai nhắc sách."
+				"Đúng. Mẹ nói `I was cooking`.",
+				"Mẹ không nói lau nhà.",
+				"Mẹ không nói đọc sách.",
+				"Mẹ không ngủ."
 			],
 			"localized": {
 				"title": {
@@ -603,7 +615,7 @@
 				},
 				"question": {
 					"vi": "Mẹ đang làm gì khi nghe tiếng động?",
-					"en": "What was Mom doing?"
+					"en": "What was Mom doing when she heard the noise?"
 				},
 				"options": [
 					{
@@ -611,34 +623,34 @@
 						"en": "Cooking"
 					},
 					{
-						"vi": "Ngủ",
-						"en": "Sleeping"
-					},
-					{
-						"vi": "Làm vườn",
-						"en": "Gardening"
+						"vi": "Lau nhà",
+						"en": "Cleaning"
 					},
 					{
 						"vi": "Đọc sách",
 						"en": "Reading"
+					},
+					{
+						"vi": "Ngủ",
+						"en": "Sleeping"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `while I was cooking`.",
-						"en": "Correct. Cooking."
+						"vi": "Đúng. Mẹ nói `I was cooking`.",
+						"en": "Correct. Mom says `I was cooking`."
 					},
 					{
-						"vi": "Mẹ nói `cooking`.",
-						"en": "She says `cooking`."
+						"vi": "Mẹ không nói lau nhà.",
+						"en": "Mom does not say cleaning."
 					},
 					{
-						"vi": "Người ở vườn là Noah.",
-						"en": "Noah was in the garden."
+						"vi": "Mẹ không nói đọc sách.",
+						"en": "Mom does not say reading."
 					},
 					{
-						"vi": "Không ai nhắc sách.",
-						"en": "Nobody mentions books."
+						"vi": "Mẹ không ngủ.",
+						"en": "Mom was not sleeping."
 					}
 				]
 			},
@@ -649,6 +661,81 @@
 		},
 		{
 			"id": 8,
+			"dialogueLineId": 5,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Noah nói `Nothing serious` để làm gì?",
+			"options": [
+				"Để xin ăn trưa",
+				"Để kể với mẹ về cửa sổ",
+				"Để giấu chuyện cửa sổ bị vỡ",
+				"Để nói cậu bị đau"
+			],
+			"answer": "Để giấu chuyện cửa sổ bị vỡ",
+			"optionFeedback": [
+				"Noah không xin ăn trưa.",
+				"Noah chưa kể với mẹ.",
+				"Đúng. Noah không muốn nói về cửa sổ.",
+				"Noah chưa nói mình bị đau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah nói `Nothing serious` để làm gì?",
+					"en": "Why does Noah say `Nothing serious`?"
+				},
+				"options": [
+					{
+						"vi": "Để xin ăn trưa",
+						"en": "To ask for lunch"
+					},
+					{
+						"vi": "Để kể với mẹ về cửa sổ",
+						"en": "To tell Mom about the window"
+					},
+					{
+						"vi": "Để giấu chuyện cửa sổ bị vỡ",
+						"en": "To hide that the window broke"
+					},
+					{
+						"vi": "Để nói cậu bị đau",
+						"en": "To say he is hurt"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Noah không xin ăn trưa.",
+						"en": "Noah does not ask for lunch."
+					},
+					{
+						"vi": "Noah chưa kể với mẹ.",
+						"en": "Noah does not tell Mom yet."
+					},
+					{
+						"vi": "Đúng. Noah không muốn nói về cửa sổ.",
+						"en": "Correct. Noah does not want to talk about the window."
+					},
+					{
+						"vi": "Noah chưa nói mình bị đau.",
+						"en": "Noah does not say he is hurt yet."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "Nothing serious, Mom. I was just playing in the garden.",
+			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-04.mp3"
+		},
+		{
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,7 +783,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-02.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 7,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -713,106 +800,31 @@
 					"vi": [
 						"“fell” là quá khứ của fall: ngã.",
 						"“when” = khi.",
-						"`run after` = chạy theo."
+						"`running after` = chạy theo. Noah chạy theo quả bóng."
 					],
 					"en": [
 						"“fell” is the past of fall.",
 						"“when” tells the time.",
-						"`run after` means chase."
+						"`running after` means chasing. Noah was chasing the ball."
 					]
 				}
 			},
 			"parts": [
 				"I'm fine, but I ",
 				" ",
-				" I was running ",
+				" I was ",
 				" the ball."
 			],
 			"answers": [
 				"fell",
 				"when",
-				"after"
+				"running after"
 			],
 			"blankFeedback": [
 				"“fell” là quá khứ của fall: ngã.",
 				"“when” = khi.",
-				"`run after` = chạy theo."
+				"`running after` = chạy theo. Noah chạy theo quả bóng."
 			],
-			"speaker": "Noah",
-			"transcript": "I'm fine, but I fell when I was running after the ball.",
-			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-05.mp3"
-		},
-		{
-			"id": 10,
-			"dialogueLineId": 7,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I fell when I ___ running after the ball.`",
-			"options": [
-				"`were`",
-				"`am`",
-				"`did`",
-				"`was`"
-			],
-			"answer": "`was`",
-			"optionFeedback": [
-				"`were` dùng cho you, we, they.",
-				"Chuyện đã qua nên dùng `was`.",
-				"`did running` là sai.",
-				"Đúng. Quá khứ tiếp diễn với `I` dùng `was`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `I fell when I ___ running after the ball.`",
-					"en": "Choose the correct word: `I fell when I ___ running after the ball.`"
-				},
-				"options": [
-					{
-						"vi": "`were`",
-						"en": "`were`"
-					},
-					{
-						"vi": "`am`",
-						"en": "`am`"
-					},
-					{
-						"vi": "`did`",
-						"en": "`did`"
-					},
-					{
-						"vi": "`was`",
-						"en": "`was`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "`were` dùng cho you, we, they.",
-						"en": "`were` is for you, we, they."
-					},
-					{
-						"vi": "Chuyện đã qua nên dùng `was`.",
-						"en": "It is past, so use `was`."
-					},
-					{
-						"vi": "`did running` là sai.",
-						"en": "`did running` is wrong."
-					},
-					{
-						"vi": "Đúng. Quá khứ tiếp diễn với `I` dùng `was`.",
-						"en": "Correct. Use `was` with `I`."
-					}
-				]
-			},
 			"speaker": "Noah",
 			"transcript": "I'm fine, but I fell when I was running after the ball.",
 			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
@@ -868,6 +880,85 @@
 		},
 		{
 			"id": 12,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Mẹ muốn kiểm tra chỗ nào?",
+			"options": [
+				"Bàn tay của Noah",
+				"Đầu của Noah",
+				"Đầu gối của Noah",
+				"Giày của Noah"
+			],
+			"answer": "Đầu gối của Noah",
+			"optionFeedback": [
+				"Mẹ không nói về bàn tay.",
+				"Mẹ không nói về đầu.",
+				"Đúng. Mẹ nói `Show me your knee`.",
+				"Mẹ không nói về giày."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mẹ muốn kiểm tra chỗ nào?",
+					"en": "What does Mom want to check?"
+				},
+				"options": [
+					{
+						"vi": "Bàn tay của Noah",
+						"en": "Noah's hand"
+					},
+					{
+						"vi": "Đầu của Noah",
+						"en": "Noah's head"
+					},
+					{
+						"vi": "Đầu gối của Noah",
+						"en": "Noah's knee"
+					},
+					{
+						"vi": "Giày của Noah",
+						"en": "Noah's shoes"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mẹ không nói về bàn tay.",
+						"en": "Mom does not mention his hand."
+					},
+					{
+						"vi": "Mẹ không nói về đầu.",
+						"en": "Mom does not mention his head."
+					},
+					{
+						"vi": "Đúng. Mẹ nói `Show me your knee`.",
+						"en": "Correct. Mom says `Show me your knee`."
+					},
+					{
+						"vi": "Mẹ không nói về giày.",
+						"en": "Mom does not mention shoes."
+					}
+				]
+			},
+			"speaker": "Mom",
+			"transcript": "Did you hurt yourself? Show me your knee so I can check.",
+			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
+			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-03.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -915,7 +1006,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -930,31 +1021,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“come” = vào.",
-						"“inside” = bên trong.",
+						"`should come` = nên vào. Mẹ khuyên Noah vào nhà.",
+						"`drink` = uống. Mẹ bảo Noah uống nước.",
 						"“water” = nước."
 					],
 					"en": [
-						"“come” means move here.",
-						"“inside” means in the house.",
+						"`should come` means ought to enter. Mom advises Noah to come in.",
+						"`drink` means take liquid. Mom tells Noah to have water.",
 						"“water” is a drink."
 					]
 				}
 			},
 			"parts": [
-				"You should ",
-				" ",
-				" and drink some ",
+				"You ",
+				" inside and ",
+				" some ",
 				"."
 			],
 			"answers": [
-				"come",
-				"inside",
+				"should come",
+				"drink",
 				"water"
 			],
 			"blankFeedback": [
-				"“come” = vào.",
-				"“inside” = bên trong.",
+				"`should come` = nên vào. Mẹ khuyên Noah vào nhà.",
+				"`drink` = uống. Mẹ bảo Noah uống nước.",
 				"“water” = nước."
 			],
 			"speaker": "Mom",
@@ -963,24 +1054,28 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-04.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ come inside.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should coming`"
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Chọn đáp án đúng: `You ___ run near the pool.`",
+			"options": [
+				"`should not`",
+				"`should not to`",
+				"`not should`",
+				"`don't should`"
+			],
+			"answer": "`should not`",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Đúng. `should not` + động từ nguyên mẫu để khuyên không nên làm.",
+				"Sau `should not` không dùng `to`.",
+				"Thứ tự sai: phải là `should not`.",
+				"Không nói `don't should`."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1087,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ come inside.`",
-					"en": "Choose the correct word: `You ___ come inside.`"
+					"vi": "Chọn đáp án đúng: `You ___ run near the pool.`",
+					"en": "Choose the correct answer: `You ___ run near the pool.`"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`should not`",
+						"en": "`should not`"
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`should not to`",
+						"en": "`should not to`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`not should`",
+						"en": "`not should`"
 					},
 					{
-						"vi": "`should coming`",
-						"en": "`should coming`"
+						"vi": "`don't should`",
+						"en": "`don't should`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Đúng. `should not` + động từ nguyên mẫu để khuyên không nên làm.",
+						"en": "Correct. `should not` + base verb advises against something."
 					},
 					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
+						"vi": "Sau `should not` không dùng `to`.",
+						"en": "Do not use `to` after `should not`."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Thứ tự sai: phải là `should not`.",
+						"en": "Wrong order: it must be `should not`."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
+						"vi": "Không nói `don't should`.",
+						"en": "We do not say `don't should`."
 					}
 				]
 			},
@@ -1038,7 +1133,7 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/mom-04.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 11,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1086,99 +1181,28 @@
 			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-07.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `You should come inside and drink some water.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I kicked it too hard.",
-				"What happened?",
-				"Can I stay here for a minute before I come in?",
-				"I heard a noise."
-			],
-			"answer": "Can I stay here for a minute before I come in?",
-			"optionFeedback": [
-				"Câu này Noah nói thầm lúc đầu.",
-				"Đây là lời mẹ.",
-				"Đúng. Noah xin thêm chút thời gian.",
-				"Đây là lời mẹ."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ nói `You should come inside and drink some water.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `You should come inside and drink some water.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "I kicked it too hard.",
-						"en": "I kicked it too hard."
-					},
-					{
-						"vi": "What happened?",
-						"en": "What happened?"
-					},
-					{
-						"vi": "Can I stay here for a minute before I come in?",
-						"en": "Can I stay here for a minute before I come in?"
-					},
-					{
-						"vi": "I heard a noise.",
-						"en": "I heard a noise."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Câu này Noah nói thầm lúc đầu.",
-						"en": "He said this to himself."
-					},
-					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
-					},
-					{
-						"vi": "Đúng. Noah xin thêm chút thời gian.",
-						"en": "Correct. He asks for a minute."
-					},
-					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "Can I stay here for a minute before I come in?",
-			"scene": "/stories/a-little-lie/the-broken-window/bg.png",
-			"audioUrl": "/stories/a-little-lie-a2-v4/the-broken-window/audio/noah-07.mp3"
-		},
-		{
 			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói câu này để làm gì?",
-			"options": [
-				"Để bắt vào ngay",
-				"Để hủy bữa trưa",
-				"Để mắng vì cửa sổ",
-				"Để đồng ý nhưng dặn vào sớm"
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "Để đồng ý nhưng dặn vào sớm",
+			"question": "Noah hỏi `Can I stay here for a minute?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Please call the repair man.",
+				"Sure, but come in soon.",
+				"I am not hungry.",
+				"Lunch was yesterday."
+			],
+			"answer": "Sure, but come in soon.",
 			"optionFeedback": [
-				"Mẹ nói `Okay`.",
-				"Bữa trưa sắp xong.",
-				"Mẹ chưa biết.",
-				"Đúng. `don't be long`."
+				"Câu này không trả lời câu hỏi.",
+				"Đúng. Mẹ đồng ý nhưng dặn vào sớm.",
+				"Câu này nói về cơn đói.",
+				"Câu này sai thời gian."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1214,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói câu này để làm gì?",
-					"en": "Why does Mom say this?"
+					"vi": "Noah hỏi `Can I stay here for a minute?` Câu đáp nào hợp nhất?",
+					"en": "Noah asks `Can I stay here for a minute?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Để bắt vào ngay",
-						"en": "To call him in at once"
+						"vi": "Please call the repair man.",
+						"en": "Please call the repair man."
 					},
 					{
-						"vi": "Để hủy bữa trưa",
-						"en": "To cancel lunch"
+						"vi": "Sure, but come in soon.",
+						"en": "Sure, but come in soon."
 					},
 					{
-						"vi": "Để mắng vì cửa sổ",
-						"en": "To shout about the window"
+						"vi": "I am not hungry.",
+						"en": "I am not hungry."
 					},
 					{
-						"vi": "Để đồng ý nhưng dặn vào sớm",
-						"en": "To agree but ask him to hurry"
+						"vi": "Lunch was yesterday.",
+						"en": "Lunch was yesterday."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Mẹ nói `Okay`.",
-						"en": "She says `Okay`."
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
 					},
 					{
-						"vi": "Bữa trưa sắp xong.",
-						"en": "Lunch is nearly ready."
+						"vi": "Đúng. Mẹ đồng ý nhưng dặn vào sớm.",
+						"en": "Correct. Mom agrees but asks him to come soon."
 					},
 					{
-						"vi": "Mẹ chưa biết.",
-						"en": "She does not know yet."
+						"vi": "Câu này nói về cơn đói.",
+						"en": "This is about hunger."
 					},
 					{
-						"vi": "Đúng. `don't be long`.",
-						"en": "Correct. Do not be long."
+						"vi": "Câu này sai thời gian.",
+						"en": "This has the wrong time."
 					}
 				]
 			},
@@ -1287,21 +1311,21 @@
 			"id": 19,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói `I promise. I'll be there in a few minutes.` Câu đáp nào tự nhiên nhất?",
+			"question": "Khi nào Noah có thể nói chuyện với mẹ?",
 			"options": [
-				"Good. We can talk if something is bothering you.",
-				"I was just playing.",
-				"The window broke.",
-				"It doesn't hurt."
+				"Chỉ sau bữa trưa",
+				"Chỉ vào cuối tuần",
+				"Không bao giờ",
+				"Khi có điều gì làm cậu bận lòng"
 			],
-			"answer": "Good. We can talk if something is bothering you.",
+			"answer": "Khi có điều gì làm cậu bận lòng",
 			"optionFeedback": [
-				"Đúng. Mẹ nhắc con có thể tâm sự.",
-				"Đây là lời Noah.",
-				"Mẹ chưa biết chuyện đó.",
-				"Đây là lời Noah."
+				"Mẹ không giới hạn sau bữa trưa.",
+				"Mẹ không nói cuối tuần.",
+				"Mẹ muốn Noah nói chuyện.",
+				"Đúng. Mẹ nói `We can talk if something is bothering you`."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1337,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói `I promise. I'll be there in a few minutes.` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah says `I promise. I'll be there in a few minutes.` Which reply sounds most natural?"
+					"vi": "Khi nào Noah có thể nói chuyện với mẹ?",
+					"en": "When can Noah talk to Mom?"
 				},
 				"options": [
 					{
-						"vi": "Good. We can talk if something is bothering you.",
-						"en": "Good. We can talk if something is bothering you."
+						"vi": "Chỉ sau bữa trưa",
+						"en": "Only after lunch"
 					},
 					{
-						"vi": "I was just playing.",
-						"en": "I was just playing."
+						"vi": "Chỉ vào cuối tuần",
+						"en": "Only on weekends"
 					},
 					{
-						"vi": "The window broke.",
-						"en": "The window broke."
+						"vi": "Không bao giờ",
+						"en": "Never"
 					},
 					{
-						"vi": "It doesn't hurt.",
-						"en": "It doesn't hurt."
+						"vi": "Khi có điều gì làm cậu bận lòng",
+						"en": "If something is bothering him"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mẹ nhắc con có thể tâm sự.",
-						"en": "Correct. She offers to listen."
+						"vi": "Mẹ không giới hạn sau bữa trưa.",
+						"en": "Mom does not limit it to after lunch."
 					},
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Mẹ không nói cuối tuần.",
+						"en": "Mom does not say weekends."
 					},
 					{
-						"vi": "Mẹ chưa biết chuyện đó.",
-						"en": "Mom does not know yet."
+						"vi": "Mẹ muốn Noah nói chuyện.",
+						"en": "Mom wants Noah to talk."
 					},
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Đúng. Mẹ nói `We can talk if something is bothering you`.",
+						"en": "Correct. Mom says `We can talk if something is bothering you`."
 					}
 				]
 			},

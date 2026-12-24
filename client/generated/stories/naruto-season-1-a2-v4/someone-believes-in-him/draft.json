@@ -7,7 +7,7 @@
 		"situation": "Naruto phát hiện Mizuki lừa mình. Thầy Iruka che chở, cậu đánh bại Mizuki và được công nhận là ninja.",
 		"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/someone-believes-in-him.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -246,30 +246,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“scroll” = cuộn giấy.",
+						"`have the scroll` = đang có cuộn giấy. Naruto đã lấy được cuộn giấy.",
 						"“learned” = đã học.",
 						"“technique” = kỹ thuật."
 					],
 					"en": [
-						"“scroll” is a rolled paper.",
+						"`have the scroll` means is holding the scroll. Naruto has taken the scroll.",
 						"“learned” is the past of learn.",
 						"“technique” is a way of doing something."
 					]
 				}
 			},
 			"parts": [
-				"Mizuki, I have the ",
+				"Mizuki, I ",
 				", and I ",
 				" a ",
 				"!"
 			],
 			"answers": [
-				"scroll",
+				"have the scroll",
 				"learned",
 				"technique"
 			],
 			"blankFeedback": [
-				"“scroll” = cuộn giấy.",
+				"`have the scroll` = đang có cuộn giấy. Naruto đã lấy được cuộn giấy.",
 				"“learned” = đã học.",
 				"“technique” = kỹ thuật."
 			],
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto đã làm được gì?",
-			"options": [
-				"Làm mất cuộn giấy",
-				"Lấy cuộn giấy và học một thuật",
-				"Thi lại và đậu",
-				"Về nhà ngủ"
-			],
-			"answer": "Lấy cuộn giấy và học một thuật",
-			"optionFeedback": [
-				"Chưa đúng. `I have the scroll`.",
-				"Đúng. `I have the scroll`.",
-				"Chưa đúng. `I have the scroll`.",
-				"Chưa đúng. `I have the scroll`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto đã làm được gì?",
-					"en": "What has Naruto done?"
-				},
-				"options": [
-					{
-						"vi": "Làm mất cuộn giấy",
-						"en": "Lost the scroll"
-					},
-					{
-						"vi": "Lấy cuộn giấy và học một thuật",
-						"en": "Got the scroll and learned a technique"
-					},
-					{
-						"vi": "Thi lại và đậu",
-						"en": "Retaken the test"
-					},
-					{
-						"vi": "Về nhà ngủ",
-						"en": "Gone to bed"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `I have the scroll`.",
-						"en": "Not quite. He has the scroll."
-					},
-					{
-						"vi": "Đúng. `I have the scroll`.",
-						"en": "Correct. He has the scroll."
-					},
-					{
-						"vi": "Chưa đúng. `I have the scroll`.",
-						"en": "Not quite. He has the scroll."
-					},
-					{
-						"vi": "Chưa đúng. `I have the scroll`.",
-						"en": "Not quite. He has the scroll."
-					}
-				]
-			},
-			"speaker": "Naruto",
-			"transcript": "Mizuki, I have the scroll, and I learned a technique!",
-			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/mizuki-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 3,
+			"id": 3,
+			"dialogueLineId": 2,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy Iruka la lên để làm gì?",
-			"options": [
-				"Để khen Naruto",
-				"Để đòi cuộn giấy cho mình",
-				"Để ngăn Naruto đưa cuộn giấy",
-				"Để gọi ăn tối"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để ngăn Naruto đưa cuộn giấy",
+			"question": "Mizuki nói `Now give me the scroll quickly` để làm gì?",
+			"options": [
+				"Để cảm ơn Naruto rồi đi",
+				"Để lừa Naruto đưa cuộn giấy",
+				"Để dạy Naruto",
+				"Để bảo Naruto đi ngủ"
+			],
+			"answer": "Để lừa Naruto đưa cuộn giấy",
 			"optionFeedback": [
-				"Chưa đúng. `Don't give it to him`.",
-				"Chưa đúng. `Don't give it to him`.",
-				"Đúng. `Don't give it to him`.",
-				"Chưa đúng. `Don't give it to him`."
+				"Mizuki không có ý cảm ơn.",
+				"Đúng. Mizuki đang lừa Naruto.",
+				"Mizuki không dạy Naruto.",
+				"Mizuki không bảo Naruto đi ngủ."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy Iruka la lên để làm gì?",
-					"en": "Why does Iruka shout?"
+					"vi": "Mizuki nói `Now give me the scroll quickly` để làm gì?",
+					"en": "Why does Mizuki say `Now give me the scroll quickly`?"
 				},
 				"options": [
 					{
-						"vi": "Để khen Naruto",
-						"en": "To praise him"
+						"vi": "Để cảm ơn Naruto rồi đi",
+						"en": "To thank Naruto and leave"
 					},
 					{
-						"vi": "Để đòi cuộn giấy cho mình",
-						"en": "To take it himself"
+						"vi": "Để lừa Naruto đưa cuộn giấy",
+						"en": "To trick Naruto into giving him the scroll"
 					},
 					{
-						"vi": "Để ngăn Naruto đưa cuộn giấy",
-						"en": "To stop him giving the scroll"
+						"vi": "Để dạy Naruto",
+						"en": "To teach Naruto"
 					},
 					{
-						"vi": "Để gọi ăn tối",
-						"en": "To call him to eat"
+						"vi": "Để bảo Naruto đi ngủ",
+						"en": "To tell Naruto to sleep"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `Don't give it to him`.",
-						"en": "Not quite. He warns him."
+						"vi": "Mizuki không có ý cảm ơn.",
+						"en": "Mizuki does not mean to thank him."
 					},
 					{
-						"vi": "Chưa đúng. `Don't give it to him`.",
-						"en": "Not quite. He warns him."
+						"vi": "Đúng. Mizuki đang lừa Naruto.",
+						"en": "Correct. Mizuki is tricking Naruto."
 					},
 					{
-						"vi": "Đúng. `Don't give it to him`.",
-						"en": "Correct. He warns him."
+						"vi": "Mizuki không dạy Naruto.",
+						"en": "Mizuki is not teaching Naruto."
 					},
 					{
-						"vi": "Chưa đúng. `Don't give it to him`.",
-						"en": "Not quite. He warns him."
+						"vi": "Mizuki không bảo Naruto đi ngủ.",
+						"en": "Mizuki does not tell Naruto to sleep."
+					}
+				]
+			},
+			"speaker": "Mizuki",
+			"transcript": "Good job. Now give me the scroll quickly.",
+			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/mizuki-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Ai cảnh báo Naruto về Mizuki?",
+			"options": [
+				"Sakura",
+				"Sasuke",
+				"Kakashi",
+				"Iruka"
+			],
+			"answer": "Iruka",
+			"optionFeedback": [
+				"Sakura không có mặt trong cảnh này.",
+				"Sasuke không có mặt trong cảnh này.",
+				"Kakashi không có mặt trong cảnh này.",
+				"Đúng. Iruka nói `He lied to you`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Ai cảnh báo Naruto về Mizuki?",
+					"en": "Who warns Naruto about Mizuki?"
+				},
+				"options": [
+					{
+						"vi": "Sakura",
+						"en": "Sakura"
+					},
+					{
+						"vi": "Sasuke",
+						"en": "Sasuke"
+					},
+					{
+						"vi": "Kakashi",
+						"en": "Kakashi"
+					},
+					{
+						"vi": "Iruka",
+						"en": "Iruka"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sakura không có mặt trong cảnh này.",
+						"en": "Sakura is not in this scene."
+					},
+					{
+						"vi": "Sasuke không có mặt trong cảnh này.",
+						"en": "Sasuke is not in this scene."
+					},
+					{
+						"vi": "Kakashi không có mặt trong cảnh này.",
+						"en": "Kakashi is not in this scene."
+					},
+					{
+						"vi": "Đúng. Iruka nói `He lied to you`.",
+						"en": "Correct. Iruka says `He lied to you`."
 					}
 				]
 			},
@@ -526,6 +530,85 @@
 		},
 		{
 			"id": 6,
+			"dialogueLineId": 4,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				3,
+				4
+			],
+			"question": "Mizuki đã nói gì với Naruto trước đó?",
+			"options": [
+				"Đó là một bữa tiệc",
+				"Đó là một chuyến đi",
+				"Đó là một bài kiểm tra đặc biệt",
+				"Đó là một trò chơi"
+			],
+			"answer": "Đó là một bài kiểm tra đặc biệt",
+			"optionFeedback": [
+				"Mizuki không nói về bữa tiệc.",
+				"Mizuki không nói về chuyến đi.",
+				"Đúng. Naruto nói `he said it was a special test`.",
+				"Mizuki không nói về trò chơi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mizuki đã nói gì với Naruto trước đó?",
+					"en": "What did Mizuki tell Naruto before?"
+				},
+				"options": [
+					{
+						"vi": "Đó là một bữa tiệc",
+						"en": "It was a school party"
+					},
+					{
+						"vi": "Đó là một chuyến đi",
+						"en": "It was a trip"
+					},
+					{
+						"vi": "Đó là một bài kiểm tra đặc biệt",
+						"en": "It was a special test"
+					},
+					{
+						"vi": "Đó là một trò chơi",
+						"en": "It was a game"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mizuki không nói về bữa tiệc.",
+						"en": "Mizuki did not say a party."
+					},
+					{
+						"vi": "Mizuki không nói về chuyến đi.",
+						"en": "Mizuki did not say a trip."
+					},
+					{
+						"vi": "Đúng. Naruto nói `he said it was a special test`.",
+						"en": "Correct. Naruto says `he said it was a special test`."
+					},
+					{
+						"vi": "Mizuki không nói về trò chơi.",
+						"en": "Mizuki did not say a game."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "What? But he said it was a special test.",
+			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-02.mp3"
+		},
+		{
+			"id": 7,
 			"dialogueLineId": 5,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -542,30 +625,30 @@
 					"vi": [
 						"“easy” = dễ.",
 						"“trick” = lừa.",
-						"“because” = vì."
+						"`wanted to pass` = muốn đậu. Naruto dễ bị lừa vì muốn đậu bài kiểm tra."
 					],
 					"en": [
 						"“easy” means not difficult.",
 						"“trick” means make someone believe a lie.",
-						"“because” gives a reason."
+						"`wanted to pass` means hoped to succeed. Naruto was easy to trick because he wanted to succeed."
 					]
 				}
 			},
 			"parts": [
 				"You were ",
 				" to ",
-				", ",
-				" you wanted to pass."
+				", because you ",
+				"."
 			],
 			"answers": [
 				"easy",
 				"trick",
-				"because"
+				"wanted to pass"
 			],
 			"blankFeedback": [
 				"“easy” = dễ.",
 				"“trick” = lừa.",
-				"“because” = vì."
+				"`wanted to pass` = muốn đậu. Naruto dễ bị lừa vì muốn đậu bài kiểm tra."
 			],
 			"speaker": "Mizuki",
 			"transcript": "You were easy to trick, because you wanted to pass.",
@@ -573,24 +656,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/mizuki-02.mp3"
 		},
 		{
-			"id": 7,
+			"id": 8,
 			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mizuki nói câu này để làm gì?",
-			"options": [
-				"Để chế giễu Naruto",
-				"Để xin lỗi cậu",
-				"Để khen cậu giỏi",
-				"Để dạy cậu thêm"
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "Để chế giễu Naruto",
+			"question": "Chọn từ đúng: `___ he was tired, he kept running.`",
+			"options": [
+				"`Although`",
+				"`So`",
+				"`Or`",
+				"`If`"
+			],
+			"answer": "`Although`",
 			"optionFeedback": [
-				"Đúng. `You were easy to trick`.",
-				"Chưa đúng. `You were easy to trick`.",
-				"Chưa đúng. `You were easy to trick`.",
-				"Chưa đúng. `You were easy to trick`."
+				"Đúng. `Although` nối hai ý trái ngược: mệt nhưng vẫn chạy.",
+				"`So` chỉ kết quả, không hợp.",
+				"`Or` chỉ lựa chọn.",
+				"`If` chỉ điều kiện."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +689,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mizuki nói câu này để làm gì?",
-					"en": "Why does Mizuki say this?"
+					"vi": "Chọn từ đúng: `___ he was tired, he kept running.`",
+					"en": "Choose the correct word: `___ he was tired, he kept running.`"
 				},
 				"options": [
 					{
-						"vi": "Để chế giễu Naruto",
-						"en": "To mock Naruto"
+						"vi": "`Although`",
+						"en": "`Although`"
 					},
 					{
-						"vi": "Để xin lỗi cậu",
-						"en": "To say sorry"
+						"vi": "`So`",
+						"en": "`So`"
 					},
 					{
-						"vi": "Để khen cậu giỏi",
-						"en": "To praise him"
+						"vi": "`Or`",
+						"en": "`Or`"
 					},
 					{
-						"vi": "Để dạy cậu thêm",
-						"en": "To teach him more"
+						"vi": "`If`",
+						"en": "`If`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `You were easy to trick`.",
-						"en": "Correct. He is mocking the boy."
+						"vi": "Đúng. `Although` nối hai ý trái ngược: mệt nhưng vẫn chạy.",
+						"en": "Correct. `Although` joins contrast: tired but still running."
 					},
 					{
-						"vi": "Chưa đúng. `You were easy to trick`.",
-						"en": "Not quite. He is mocking the boy."
+						"vi": "`So` chỉ kết quả, không hợp.",
+						"en": "`So` shows a result and does not fit."
 					},
 					{
-						"vi": "Chưa đúng. `You were easy to trick`.",
-						"en": "Not quite. He is mocking the boy."
+						"vi": "`Or` chỉ lựa chọn.",
+						"en": "`Or` shows a choice."
 					},
 					{
-						"vi": "Chưa đúng. `You were easy to trick`.",
-						"en": "Not quite. He is mocking the boy."
+						"vi": "`If` chỉ điều kiện.",
+						"en": "`If` shows a condition."
 					}
 				]
 			},
@@ -648,7 +735,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/mizuki-02.mp3"
 		},
 		{
-			"id": 8,
+			"id": 9,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,24 +783,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/iruka-02.mp3"
 		},
 		{
-			"id": 9,
+			"id": 10,
 			"dialogueLineId": 8,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Vì sao thầy giúp Naruto?",
-			"options": [
-				"Vì được trả tiền",
-				"Vì sợ Mizuki",
-				"Vì cuộn giấy",
-				"Vì thầy tin cậu"
+			"playLineIds": [
+				7,
+				8
 			],
-			"answer": "Vì thầy tin cậu",
+			"question": "Iruka nói `Because I believe in him` để làm gì?",
+			"options": [
+				"Để giải thích vì sao thầy bảo vệ Naruto",
+				"Để nói Naruto lười",
+				"Để nhờ Mizuki giúp",
+				"Để nói thầy mệt"
+			],
+			"answer": "Để giải thích vì sao thầy bảo vệ Naruto",
 			"optionFeedback": [
-				"Chưa đúng. `I believe in him`.",
-				"Chưa đúng. `I believe in him`.",
-				"Chưa đúng. `I believe in him`.",
-				"Đúng. `I believe in him`."
+				"Đúng. Iruka tin vào Naruto.",
+				"Iruka nói Naruto chăm chỉ hơn người ta nghĩ.",
+				"Iruka không nhờ Mizuki.",
+				"Iruka không nói mình mệt."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +816,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Vì sao thầy giúp Naruto?",
-					"en": "Why does Iruka help Naruto?"
+					"vi": "Iruka nói `Because I believe in him` để làm gì?",
+					"en": "Why does Iruka say `Because I believe in him`?"
 				},
 				"options": [
 					{
-						"vi": "Vì được trả tiền",
-						"en": "He is paid"
+						"vi": "Để giải thích vì sao thầy bảo vệ Naruto",
+						"en": "To explain why he protects Naruto"
 					},
 					{
-						"vi": "Vì sợ Mizuki",
-						"en": "He fears Mizuki"
+						"vi": "Để nói Naruto lười",
+						"en": "To say Naruto is lazy"
 					},
 					{
-						"vi": "Vì cuộn giấy",
-						"en": "For the scroll"
+						"vi": "Để nhờ Mizuki giúp",
+						"en": "To ask Mizuki for help"
 					},
 					{
-						"vi": "Vì thầy tin cậu",
-						"en": "He believes in him"
+						"vi": "Để nói thầy mệt",
+						"en": "To say he is tired"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `I believe in him`.",
-						"en": "Not quite. He believes in him."
+						"vi": "Đúng. Iruka tin vào Naruto.",
+						"en": "Correct. Iruka believes in Naruto."
 					},
 					{
-						"vi": "Chưa đúng. `I believe in him`.",
-						"en": "Not quite. He believes in him."
+						"vi": "Iruka nói Naruto chăm chỉ hơn người ta nghĩ.",
+						"en": "Iruka says Naruto works harder than people think."
 					},
 					{
-						"vi": "Chưa đúng. `I believe in him`.",
-						"en": "Not quite. He believes in him."
+						"vi": "Iruka không nhờ Mizuki.",
+						"en": "Iruka does not ask Mizuki for help."
 					},
 					{
-						"vi": "Đúng. `I believe in him`.",
-						"en": "Correct. He believes in him."
+						"vi": "Iruka không nói mình mệt.",
+						"en": "Iruka does not say he is tired."
 					}
 				]
 			},
@@ -771,7 +862,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/iruka-03.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -819,7 +910,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-03.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -835,30 +926,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“Leave” = để.",
-						"“again” = lần nữa.",
+						"`hurt him again` = làm anh ấy đau lần nữa. Naruto cảnh báo Mizuki.",
 						"“fight” = đánh."
 					],
 					"en": [
 						"“Leave” means go away.",
-						"“again” means one more time.",
+						"`hurt him again` means cause him pain once more. Naruto warns Mizuki.",
 						"“fight” means battle."
 					]
 				}
 			},
 			"parts": [
 				"",
-				" him alone! If you hurt him ",
+				" him alone! If you ",
 				", I will ",
 				" you!"
 			],
 			"answers": [
 				"Leave",
-				"again",
+				"hurt him again",
 				"fight"
 			],
 			"blankFeedback": [
 				"“Leave” = để.",
-				"“again” = lần nữa.",
+				"`hurt him again` = làm anh ấy đau lần nữa. Naruto cảnh báo Mizuki.",
 				"“fight” = đánh."
 			],
 			"speaker": "Naruto",
@@ -867,157 +958,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-04.mp3"
 		},
 		{
-			"id": 12,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Leave him alone! If you hurt him again, I ___ fight you!`",
-			"options": [
-				"`will to`",
-				"`will`",
-				"`am will`",
-				"`wills`"
-			],
-			"answer": "`will`",
-			"optionFeedback": [
-				"Chưa đúng. `will` + động từ gốc nói điều sẽ làm.",
-				"Đúng. `will` + động từ gốc nói điều sẽ làm.",
-				"Chưa đúng. `will` + động từ gốc nói điều sẽ làm.",
-				"Chưa đúng. `will` + động từ gốc nói điều sẽ làm."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `Leave him alone! If you hurt him again, I ___ fight you!`",
-					"en": "Choose the correct word: `Leave him alone! If you hurt him again, I ___ fight you!`"
-				},
-				"options": [
-					{
-						"vi": "`will to`",
-						"en": "`will to`"
-					},
-					{
-						"vi": "`will`",
-						"en": "`will`"
-					},
-					{
-						"vi": "`am will`",
-						"en": "`am will`"
-					},
-					{
-						"vi": "`wills`",
-						"en": "`wills`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `will` + động từ gốc nói điều sẽ làm.",
-						"en": "Not quite. `will` plus a base verb shows what will happen."
-					},
-					{
-						"vi": "Đúng. `will` + động từ gốc nói điều sẽ làm.",
-						"en": "Correct. `will` plus a base verb shows what will happen."
-					},
-					{
-						"vi": "Chưa đúng. `will` + động từ gốc nói điều sẽ làm.",
-						"en": "Not quite. `will` plus a base verb shows what will happen."
-					},
-					{
-						"vi": "Chưa đúng. `will` + động từ gốc nói điều sẽ làm.",
-						"en": "Not quite. `will` plus a base verb shows what will happen."
-					}
-				]
-			},
-			"speaker": "Naruto",
-			"transcript": "Leave him alone! If you hurt him again, I will fight you!",
-			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-04.mp3"
-		},
-		{
 			"id": 13,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói `Leave him alone! If you hurt him again, I will fight you!` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Good job. Now give me the scroll quickly.",
-				"What? But he said it was a special test.",
-				"You can't stop me. You are only a student.",
-				"Stay behind me. I will protect you, Naruto."
-			],
-			"answer": "You can't stop me. You are only a student.",
-			"optionFeedback": [
-				"Chưa đúng. Mizuki coi thường lời Naruto.",
-				"Chưa đúng. Mizuki coi thường lời Naruto.",
-				"Đúng. Mizuki coi thường lời Naruto.",
-				"Chưa đúng. Mizuki coi thường lời Naruto."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto nói `Leave him alone! If you hurt him again, I will fight you!` Câu đáp nào tự nhiên nhất?",
-					"en": "Naruto says `Leave him alone! If you hurt him again, I will fight you!` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Good job. Now give me the scroll quickly.",
-						"en": "Good job. Now give me the scroll quickly."
-					},
-					{
-						"vi": "What? But he said it was a special test.",
-						"en": "What? But he said it was a special test."
-					},
-					{
-						"vi": "You can't stop me. You are only a student.",
-						"en": "You can't stop me. You are only a student."
-					},
-					{
-						"vi": "Stay behind me. I will protect you, Naruto.",
-						"en": "Stay behind me. I will protect you, Naruto."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Mizuki coi thường lời Naruto.",
-						"en": "Not quite. Mizuki mocks the threat."
-					},
-					{
-						"vi": "Chưa đúng. Mizuki coi thường lời Naruto.",
-						"en": "Not quite. Mizuki mocks the threat."
-					},
-					{
-						"vi": "Đúng. Mizuki coi thường lời Naruto.",
-						"en": "Correct. Mizuki mocks the threat."
-					},
-					{
-						"vi": "Chưa đúng. Mizuki coi thường lời Naruto.",
-						"en": "Not quite. Mizuki mocks the threat."
-					}
-				]
-			},
-			"speaker": "Mizuki",
-			"transcript": "You can't stop me. You are only a student.",
-			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/mizuki-04.mp3"
-		},
-		{
-			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1059,6 +1000,85 @@
 				"“there” = có.",
 				"“many” = nhiều."
 			],
+			"speaker": "Naruto",
+			"transcript": "Watch this! Now there are many of me!",
+			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-05.mp3"
+		},
+		{
+			"id": 14,
+			"dialogueLineId": 12,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				11,
+				12
+			],
+			"question": "Mizuki nói `You are only a student.` Câu đáp nào hợp nhất?",
+			"options": [
+				"I am hungry now.",
+				"Please go home.",
+				"You will see what a student can do.",
+				"The scroll is lost."
+			],
+			"answer": "You will see what a student can do.",
+			"optionFeedback": [
+				"Câu này không đáp lại lời thách thức.",
+				"Câu này không hợp lúc đang đối đầu.",
+				"Đúng. Naruto sẵn sàng chứng minh.",
+				"Câu này không liên quan."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mizuki nói `You are only a student.` Câu đáp nào hợp nhất?",
+					"en": "Mizuki says `You are only a student.` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "I am hungry now.",
+						"en": "I am hungry now."
+					},
+					{
+						"vi": "Please go home.",
+						"en": "Please go home."
+					},
+					{
+						"vi": "You will see what a student can do.",
+						"en": "You will see what a student can do."
+					},
+					{
+						"vi": "The scroll is lost.",
+						"en": "The scroll is lost."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này không đáp lại lời thách thức.",
+						"en": "This does not answer the challenge."
+					},
+					{
+						"vi": "Câu này không hợp lúc đang đối đầu.",
+						"en": "This does not fit a showdown."
+					},
+					{
+						"vi": "Đúng. Naruto sẵn sàng chứng minh.",
+						"en": "Correct. Naruto is ready to prove himself."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
+					}
+				]
+			},
 			"speaker": "Naruto",
 			"transcript": "Watch this! Now there are many of me!",
 			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
@@ -1118,19 +1138,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nhận được gì?",
-			"options": [
-				"Băng đeo trán",
-				"Cuộn giấy",
-				"Bát ramen",
-				"Cái chuông"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Băng đeo trán",
+			"question": "Iruka tặng Naruto gì?",
+			"options": [
+				"Một cuộn giấy",
+				"Chiếc băng trán của thầy",
+				"Một cuốn sách",
+				"Một tấm bản đồ"
+			],
+			"answer": "Chiếc băng trán của thầy",
 			"optionFeedback": [
-				"Đúng. `This headband is yours`.",
-				"Chưa đúng. `This headband is yours`.",
-				"Chưa đúng. `This headband is yours`.",
-				"Chưa đúng. `This headband is yours`."
+				"Cuộn giấy là thứ Naruto giữ.",
+				"Đúng. Iruka nói `This headband is yours now`.",
+				"Iruka không tặng sách.",
+				"Iruka không tặng bản đồ."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1166,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nhận được gì?",
-					"en": "What does Naruto get?"
+					"vi": "Iruka tặng Naruto gì?",
+					"en": "What does Iruka give Naruto?"
 				},
 				"options": [
 					{
-						"vi": "Băng đeo trán",
-						"en": "A headband"
+						"vi": "Một cuộn giấy",
+						"en": "A scroll"
 					},
 					{
-						"vi": "Cuộn giấy",
-						"en": "The scroll"
+						"vi": "Chiếc băng trán của thầy",
+						"en": "His headband"
 					},
 					{
-						"vi": "Bát ramen",
-						"en": "A bowl of ramen"
+						"vi": "Một cuốn sách",
+						"en": "A book"
 					},
 					{
-						"vi": "Cái chuông",
-						"en": "A bell"
+						"vi": "Một tấm bản đồ",
+						"en": "A map"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `This headband is yours`.",
-						"en": "Correct. He gets a headband."
+						"vi": "Cuộn giấy là thứ Naruto giữ.",
+						"en": "The scroll is what Naruto holds."
 					},
 					{
-						"vi": "Chưa đúng. `This headband is yours`.",
-						"en": "Not quite. He gets a headband."
+						"vi": "Đúng. Iruka nói `This headband is yours now`.",
+						"en": "Correct. Iruka says `This headband is yours now`."
 					},
 					{
-						"vi": "Chưa đúng. `This headband is yours`.",
-						"en": "Not quite. He gets a headband."
+						"vi": "Iruka không tặng sách.",
+						"en": "Iruka does not give a book."
 					},
 					{
-						"vi": "Chưa đúng. `This headband is yours`.",
-						"en": "Not quite. He gets a headband."
+						"vi": "Iruka không tặng bản đồ.",
+						"en": "Iruka does not give a map."
 					}
 				]
 			},
@@ -1189,6 +1213,81 @@
 		},
 		{
 			"id": 17,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Naruto hứa gì với Iruka?",
+			"options": [
+				"Về nhà",
+				"Mua một món quà",
+				"Ngừng luyện tập",
+				"Làm thầy tự hào"
+			],
+			"answer": "Làm thầy tự hào",
+			"optionFeedback": [
+				"Naruto không nói về nhà.",
+				"Naruto không nhắc đến quà.",
+				"Naruto không nói ngừng tập.",
+				"Đúng. Naruto nói `I will make you proud`."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto hứa gì với Iruka?",
+					"en": "What does Naruto promise Iruka?"
+				},
+				"options": [
+					{
+						"vi": "Về nhà",
+						"en": "To go home"
+					},
+					{
+						"vi": "Mua một món quà",
+						"en": "To buy a gift"
+					},
+					{
+						"vi": "Ngừng luyện tập",
+						"en": "To stop training"
+					},
+					{
+						"vi": "Làm thầy tự hào",
+						"en": "To make him proud"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không nói về nhà.",
+						"en": "Naruto does not talk about going home."
+					},
+					{
+						"vi": "Naruto không nhắc đến quà.",
+						"en": "Naruto does not mention a gift."
+					},
+					{
+						"vi": "Naruto không nói ngừng tập.",
+						"en": "Naruto does not say he will stop training."
+					},
+					{
+						"vi": "Đúng. Naruto nói `I will make you proud`.",
+						"en": "Correct. Naruto says `I will make you proud`."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "Thank you, Iruka. I will make you proud.",
+			"scene": "/stories/naruto-season-1/someone-believes-in-him/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/someone-believes-in-him/audio/naruto-06.mp3"
+		},
+		{
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

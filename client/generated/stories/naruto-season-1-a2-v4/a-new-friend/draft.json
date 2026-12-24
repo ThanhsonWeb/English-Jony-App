@@ -7,7 +7,7 @@
 		"situation": "Cậu nhóc Konohamaru ngưỡng mộ băng trán của Naruto và muốn cùng luyện tập.",
 		"scene": "/stories/naruto-season-1/a-new-friend/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/a-new-friend.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -296,12 +296,12 @@
 					"vi": [
 						"“got” = đã nhận.",
 						"“yesterday” = hôm qua.",
-						"“passed” = đã vượt qua."
+						"`passed the test` = đã đậu bài kiểm tra. Naruto có băng trán sau khi đậu."
 					],
 					"en": [
 						"“got” is the past of get.",
 						"“yesterday” is the day before today.",
-						"“passed” is the past of pass."
+						"`passed the test` means succeeded in the exam. Naruto got his headband after passing."
 					]
 				}
 			},
@@ -309,17 +309,17 @@
 				"Yes! I ",
 				" it ",
 				" when I ",
-				" the test."
+				"."
 			],
 			"answers": [
 				"got",
 				"yesterday",
-				"passed"
+				"passed the test"
 			],
 			"blankFeedback": [
 				"“got” = đã nhận.",
 				"“yesterday” = hôm qua.",
-				"“passed” = đã vượt qua."
+				"`passed the test` = đã đậu bài kiểm tra. Naruto có băng trán sau khi đậu."
 			],
 			"speaker": "Naruto",
 			"transcript": "Yes! I got it yesterday when I passed the test.",
@@ -332,19 +332,23 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto được băng trán khi nào?",
-			"options": [
-				"Tuần trước",
-				"Hôm qua",
-				"Sáng nay",
-				"Năm ngoái"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Hôm qua",
+			"question": "Naruto nhận băng trán khi nào?",
+			"options": [
+				"Hôm qua, sau khi đậu bài kiểm tra",
+				"Năm ngoái",
+				"Sáng nay",
+				"Tuần trước"
+			],
+			"answer": "Hôm qua, sau khi đậu bài kiểm tra",
 			"optionFeedback": [
-				"Chưa đúng. `I got it yesterday`.",
-				"Đúng. `I got it yesterday`.",
-				"Chưa đúng. `I got it yesterday`.",
-				"Chưa đúng. `I got it yesterday`."
+				"Đúng. Naruto nói `I got it yesterday`.",
+				"Naruto không nói năm ngoái.",
+				"Naruto không nói sáng nay.",
+				"Naruto không nói tuần trước."
 			],
 			"localized": {
 				"title": {
@@ -356,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto được băng trán khi nào?",
-					"en": "When did Naruto get the headband?"
+					"vi": "Naruto nhận băng trán khi nào?",
+					"en": "When did Naruto get his headband?"
 				},
 				"options": [
 					{
-						"vi": "Tuần trước",
-						"en": "Last week"
+						"vi": "Hôm qua, sau khi đậu bài kiểm tra",
+						"en": "Yesterday, after he passed the test"
 					},
 					{
-						"vi": "Hôm qua",
-						"en": "Yesterday"
+						"vi": "Năm ngoái",
+						"en": "Last year"
 					},
 					{
 						"vi": "Sáng nay",
 						"en": "This morning"
 					},
 					{
-						"vi": "Năm ngoái",
-						"en": "Last year"
+						"vi": "Tuần trước",
+						"en": "Last week"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `I got it yesterday`.",
-						"en": "Not quite. He got it yesterday."
+						"vi": "Đúng. Naruto nói `I got it yesterday`.",
+						"en": "Correct. Naruto says `I got it yesterday`."
 					},
 					{
-						"vi": "Đúng. `I got it yesterday`.",
-						"en": "Correct. He got it yesterday."
+						"vi": "Naruto không nói năm ngoái.",
+						"en": "Naruto does not say last year."
 					},
 					{
-						"vi": "Chưa đúng. `I got it yesterday`.",
-						"en": "Not quite. He got it yesterday."
+						"vi": "Naruto không nói sáng nay.",
+						"en": "Naruto does not say this morning."
 					},
 					{
-						"vi": "Chưa đúng. `I got it yesterday`.",
-						"en": "Not quite. He got it yesterday."
+						"vi": "Naruto không nói tuần trước.",
+						"en": "Naruto does not say last week."
 					}
 				]
 			},
@@ -407,19 +411,19 @@
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Konohamaru nói câu này để làm gì?",
+			"question": "Konohamaru nói `so you are a real ninja now` để làm gì?",
 			"options": [
-				"Để chê Naruto",
-				"Để đòi băng trán",
-				"Để tỏ ra ngưỡng mộ",
-				"Để hỏi đường"
+				"Để xin tiền",
+				"Để nói Naruto lười",
+				"Để cho thấy cậu rất ấn tượng",
+				"Để nói tạm biệt"
 			],
-			"answer": "Để tỏ ra ngưỡng mộ",
+			"answer": "Để cho thấy cậu rất ấn tượng",
 			"optionFeedback": [
-				"Chưa đúng. Cậu thấy Naruto rất ngầu.",
-				"Chưa đúng. Cậu thấy Naruto rất ngầu.",
-				"Đúng. Cậu thấy Naruto rất ngầu.",
-				"Chưa đúng. Cậu thấy Naruto rất ngầu."
+				"Konohamaru không xin tiền.",
+				"Konohamaru không chê Naruto.",
+				"Đúng. Konohamaru thấy Naruto thật ngầu.",
+				"Konohamaru chưa nói tạm biệt."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +435,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Konohamaru nói câu này để làm gì?",
-					"en": "Why does Konohamaru say this?"
+					"vi": "Konohamaru nói `so you are a real ninja now` để làm gì?",
+					"en": "Why does Konohamaru say `so you are a real ninja now`?"
 				},
 				"options": [
 					{
-						"vi": "Để chê Naruto",
-						"en": "To mock Naruto"
+						"vi": "Để xin tiền",
+						"en": "To ask for money"
 					},
 					{
-						"vi": "Để đòi băng trán",
-						"en": "To take the headband"
+						"vi": "Để nói Naruto lười",
+						"en": "To say Naruto is lazy"
 					},
 					{
-						"vi": "Để tỏ ra ngưỡng mộ",
+						"vi": "Để cho thấy cậu rất ấn tượng",
 						"en": "To show he is impressed"
 					},
 					{
-						"vi": "Để hỏi đường",
-						"en": "To ask the way"
+						"vi": "Để nói tạm biệt",
+						"en": "To say goodbye"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Cậu thấy Naruto rất ngầu.",
-						"en": "Not quite. He is impressed."
+						"vi": "Konohamaru không xin tiền.",
+						"en": "Konohamaru does not ask for money."
 					},
 					{
-						"vi": "Chưa đúng. Cậu thấy Naruto rất ngầu.",
-						"en": "Not quite. He is impressed."
+						"vi": "Konohamaru không chê Naruto.",
+						"en": "Konohamaru does not criticize Naruto."
 					},
 					{
-						"vi": "Đúng. Cậu thấy Naruto rất ngầu.",
-						"en": "Correct. He is impressed."
+						"vi": "Đúng. Konohamaru thấy Naruto thật ngầu.",
+						"en": "Correct. Konohamaru thinks Naruto is cool."
 					},
 					{
-						"vi": "Chưa đúng. Cậu thấy Naruto rất ngầu.",
-						"en": "Not quite. He is impressed."
+						"vi": "Konohamaru chưa nói tạm biệt.",
+						"en": "Konohamaru is not saying goodbye."
 					}
 				]
 			},
@@ -541,12 +545,12 @@
 				"blankFeedback": {
 					"vi": [
 						"“and” = và.",
-						"“will” = sẽ.",
+						"`will be` = sẽ trở nên. Konohamaru nói về tương lai của mình.",
 						"“than” = so với."
 					],
 					"en": [
 						"“and” joins two ideas.",
-						"“will” shows the future.",
+						"`will be` talks about the future. Konohamaru talks about what he will become.",
 						"“than” is used to compare."
 					]
 				}
@@ -554,17 +558,17 @@
 			"parts": [
 				"I'm Konohamaru, ",
 				" I ",
-				" be stronger ",
+				" stronger ",
 				" you!"
 			],
 			"answers": [
 				"and",
-				"will",
+				"will be",
 				"than"
 			],
 			"blankFeedback": [
 				"“and” = và.",
-				"“will” = sẽ.",
+				"`will be` = sẽ trở nên. Konohamaru nói về tương lai của mình.",
 				"“than” = so với."
 			],
 			"speaker": "Konohamaru",
@@ -578,19 +582,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I'm Konohamaru, and I will be ___ than you!`",
-			"options": [
-				"`stronger`",
-				"`strong`",
-				"`strongest`",
-				"`more strong`"
+			"playLineIds": [
+				4,
+				5
 			],
-			"answer": "`stronger`",
+			"question": "Chọn từ đúng: `My brother is ___ than me.`",
+			"options": [
+				"`more tall`",
+				"`tall`",
+				"`tallest`",
+				"`taller`"
+			],
+			"answer": "`taller`",
 			"optionFeedback": [
-				"Đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-				"Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`."
+				"Từ ngắn như tall không dùng `more`.",
+				"`tall` là dạng gốc, chưa so sánh.",
+				"`tallest` là so sánh nhất, không đi với `than`.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `taller than`."
 			],
 			"localized": {
 				"title": {
@@ -602,43 +610,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I'm Konohamaru, and I will be ___ than you!`",
-					"en": "Choose the correct word: `I'm Konohamaru, and I will be ___ than you!`"
+					"vi": "Chọn từ đúng: `My brother is ___ than me.`",
+					"en": "Choose the correct word: `My brother is ___ than me.`"
 				},
 				"options": [
 					{
-						"vi": "`stronger`",
-						"en": "`stronger`"
+						"vi": "`more tall`",
+						"en": "`more tall`"
 					},
 					{
-						"vi": "`strong`",
-						"en": "`strong`"
+						"vi": "`tall`",
+						"en": "`tall`"
 					},
 					{
-						"vi": "`strongest`",
-						"en": "`strongest`"
+						"vi": "`tallest`",
+						"en": "`tallest`"
 					},
 					{
-						"vi": "`more strong`",
-						"en": "`more strong`"
+						"vi": "`taller`",
+						"en": "`taller`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-						"en": "Correct. A short word adds `-er` before `than`."
+						"vi": "Từ ngắn như tall không dùng `more`.",
+						"en": "Short words like tall do not use `more`."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "`tall` là dạng gốc, chưa so sánh.",
+						"en": "`tall` is the base form, not a comparison."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "`tallest` là so sánh nhất, không đi với `than`.",
+						"en": "`tallest` is the superlative and does not take `than`."
 					},
 					{
-						"vi": "Chưa đúng. Từ ngắn thêm `-er` rồi dùng `than`.",
-						"en": "Not quite. A short word adds `-er` before `than`."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `taller than`.",
+						"en": "Correct. Short words add -er to compare: `taller than`."
 					}
 				]
 			},
@@ -697,23 +705,23 @@
 		},
 		{
 			"id": 9,
-			"dialogueLineId": 8,
+			"dialogueLineId": 7,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Muốn được giúp thì phải làm gì?",
+			"question": "Konohamaru nhờ Naruto làm gì?",
 			"options": [
-				"Trả tiền",
-				"Mua ramen",
-				"Nghỉ học",
-				"Tập mỗi ngày"
+				"Mua bữa trưa cho cậu",
+				"Dạy cậu một kỹ thuật",
+				"Cho cậu băng trán",
+				"Đưa cậu đến trường"
 			],
-			"answer": "Tập mỗi ngày",
+			"answer": "Dạy cậu một kỹ thuật",
 			"optionFeedback": [
-				"Chưa đúng. `practice every day`.",
-				"Chưa đúng. `practice every day`.",
-				"Chưa đúng. `practice every day`.",
-				"Đúng. `practice every day`."
+				"Konohamaru không nhờ mua bữa trưa.",
+				"Đúng. Konohamaru hỏi `Could you teach me one of your techniques?`",
+				"Konohamaru không xin băng trán.",
+				"Konohamaru không nói về trường."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +733,122 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Muốn được giúp thì phải làm gì?",
-					"en": "What must Konohamaru do?"
+					"vi": "Konohamaru nhờ Naruto làm gì?",
+					"en": "What does Konohamaru ask Naruto to do?"
 				},
 				"options": [
 					{
-						"vi": "Trả tiền",
-						"en": "Pay money"
+						"vi": "Mua bữa trưa cho cậu",
+						"en": "Buy him lunch"
 					},
 					{
-						"vi": "Mua ramen",
-						"en": "Buy ramen"
+						"vi": "Dạy cậu một kỹ thuật",
+						"en": "Teach him a technique"
 					},
 					{
-						"vi": "Nghỉ học",
-						"en": "Skip school"
+						"vi": "Cho cậu băng trán",
+						"en": "Give him the headband"
 					},
 					{
-						"vi": "Tập mỗi ngày",
-						"en": "Practice every day"
+						"vi": "Đưa cậu đến trường",
+						"en": "Take him to school"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `practice every day`.",
-						"en": "Not quite. He must practice."
+						"vi": "Konohamaru không nhờ mua bữa trưa.",
+						"en": "Konohamaru does not ask for lunch."
 					},
 					{
-						"vi": "Chưa đúng. `practice every day`.",
-						"en": "Not quite. He must practice."
+						"vi": "Đúng. Konohamaru hỏi `Could you teach me one of your techniques?`",
+						"en": "Correct. Konohamaru asks `Could you teach me one of your techniques?`"
 					},
 					{
-						"vi": "Chưa đúng. `practice every day`.",
-						"en": "Not quite. He must practice."
+						"vi": "Konohamaru không xin băng trán.",
+						"en": "Konohamaru does not ask for the headband."
 					},
 					{
-						"vi": "Đúng. `practice every day`.",
-						"en": "Correct. He must practice."
+						"vi": "Konohamaru không nói về trường.",
+						"en": "Konohamaru does not mention school."
+					}
+				]
+			},
+			"speaker": "Konohamaru",
+			"transcript": "Could you teach me one of your techniques?",
+			"scene": "/stories/naruto-season-1/a-new-friend/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-04.mp3"
+		},
+		{
+			"id": 10,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				7,
+				8
+			],
+			"question": "Konohamaru hỏi `Could you teach me one of your techniques?` Câu đáp nào hợp nhất?",
+			"options": [
+				"No, you cannot be a ninja.",
+				"I do not like tests.",
+				"Maybe, if you practice hard.",
+				"Let's eat ramen now."
+			],
+			"answer": "Maybe, if you practice hard.",
+			"optionFeedback": [
+				"Câu này quá phũ và không đúng ý Naruto.",
+				"Câu này không trả lời câu hỏi.",
+				"Đúng. Naruto đồng ý nếu Konohamaru chăm tập.",
+				"Câu này không liên quan."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Konohamaru hỏi `Could you teach me one of your techniques?` Câu đáp nào hợp nhất?",
+					"en": "Konohamaru asks `Could you teach me one of your techniques?` Which reply fits best?"
+				},
+				"options": [
+					{
+						"vi": "No, you cannot be a ninja.",
+						"en": "No, you cannot be a ninja."
+					},
+					{
+						"vi": "I do not like tests.",
+						"en": "I do not like tests."
+					},
+					{
+						"vi": "Maybe, if you practice hard.",
+						"en": "Maybe, if you practice hard."
+					},
+					{
+						"vi": "Let's eat ramen now.",
+						"en": "Let's eat ramen now."
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Câu này quá phũ và không đúng ý Naruto.",
+						"en": "This is too harsh and not what Naruto means."
+					},
+					{
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
+					},
+					{
+						"vi": "Đúng. Naruto đồng ý nếu Konohamaru chăm tập.",
+						"en": "Correct. Naruto agrees if Konohamaru works hard."
+					},
+					{
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -771,7 +858,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/naruto-04.mp3"
 		},
 		{
-			"id": 10,
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -788,12 +875,12 @@
 					"vi": [
 						"“already” = đã.",
 						"“because” = vì.",
-						"“want” = muốn."
+						"`want to be` = muốn trở thành. Konohamaru muốn làm Hokage."
 					],
 					"en": [
 						"“already” means before now.",
 						"“because” gives a reason.",
-						"“want” means wish for."
+						"`want to be` means hope to become. Konohamaru hopes to become Hokage."
 					]
 				}
 			},
@@ -801,17 +888,17 @@
 				"I ",
 				" practice, ",
 				" I ",
-				" to be Hokage!"
+				" Hokage!"
 			],
 			"answers": [
 				"already",
 				"because",
-				"want"
+				"want to be"
 			],
 			"blankFeedback": [
 				"“already” = đã.",
 				"“because” = vì.",
-				"“want” = muốn."
+				"`want to be` = muốn trở thành. Konohamaru muốn làm Hokage."
 			],
 			"speaker": "Konohamaru",
 			"transcript": "I already practice, because I want to be Hokage!",
@@ -819,7 +906,86 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-05.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Vì sao Konohamaru luyện tập?",
+			"options": [
+				"Cậu muốn trở thành Hokage",
+				"Cậu muốn thắng giải thưởng",
+				"Thầy bảo cậu làm vậy",
+				"Cậu thấy chán"
+			],
+			"answer": "Cậu muốn trở thành Hokage",
+			"optionFeedback": [
+				"Đúng. Konohamaru nói `I want to be Hokage`.",
+				"Konohamaru không nhắc đến giải thưởng.",
+				"Không ai nói thầy bảo.",
+				"Konohamaru không nói chán."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Konohamaru luyện tập?",
+					"en": "Why does Konohamaru practice?"
+				},
+				"options": [
+					{
+						"vi": "Cậu muốn trở thành Hokage",
+						"en": "He wants to be Hokage"
+					},
+					{
+						"vi": "Cậu muốn thắng giải thưởng",
+						"en": "He wants to win a prize"
+					},
+					{
+						"vi": "Thầy bảo cậu làm vậy",
+						"en": "His teacher told him to"
+					},
+					{
+						"vi": "Cậu thấy chán",
+						"en": "He is bored"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Konohamaru nói `I want to be Hokage`.",
+						"en": "Correct. Konohamaru says `I want to be Hokage`."
+					},
+					{
+						"vi": "Konohamaru không nhắc đến giải thưởng.",
+						"en": "Konohamaru does not mention a prize."
+					},
+					{
+						"vi": "Không ai nói thầy bảo.",
+						"en": "Nobody says a teacher told him."
+					},
+					{
+						"vi": "Konohamaru không nói chán.",
+						"en": "Konohamaru does not say bored."
+					}
+				]
+			},
+			"speaker": "Konohamaru",
+			"transcript": "I already practice, because I want to be Hokage!",
+			"scene": "/stories/naruto-season-1/a-new-friend/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-05.mp3"
+		},
+		{
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -867,24 +1033,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/naruto-05.mp3"
 		},
 		{
-			"id": 12,
-			"dialogueLineId": 10,
+			"id": 14,
+			"dialogueLineId": 11,
 			"type": "multipleChoice",
 			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói câu này để làm gì?",
+			"question": "Konohamaru nói `We should train together` để làm gì?",
 			"options": [
-				"Để nhường chức",
-				"Để giành ước mơ Hokage",
-				"Để đi tìm việc",
-				"Để khen em"
+				"Để nói cậu mệt",
+				"Để gợi ý hai người cùng tập",
+				"Để bảo Naruto đi",
+				"Để làm Naruto khóc"
 			],
-			"answer": "Để giành ước mơ Hokage",
+			"answer": "Để gợi ý hai người cùng tập",
 			"optionFeedback": [
-				"Chưa đúng. `that job is mine`.",
-				"Đúng. `that job is mine`.",
-				"Chưa đúng. `that job is mine`.",
-				"Chưa đúng. `that job is mine`."
+				"Konohamaru không nói mình mệt.",
+				"Đúng. Cả hai có cùng ước mơ.",
+				"Konohamaru muốn ở lại.",
+				"Naruto mới nói về chuyện khóc."
 			],
 			"localized": {
 				"title": {
@@ -896,53 +1062,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nói câu này để làm gì?",
-					"en": "Why does Naruto say this?"
+					"vi": "Konohamaru nói `We should train together` để làm gì?",
+					"en": "Why does Konohamaru say `We should train together`?"
 				},
 				"options": [
 					{
-						"vi": "Để nhường chức",
-						"en": "To give it up"
+						"vi": "Để nói cậu mệt",
+						"en": "To say he is tired"
 					},
 					{
-						"vi": "Để giành ước mơ Hokage",
-						"en": "To claim the Hokage dream"
+						"vi": "Để gợi ý hai người cùng tập",
+						"en": "To suggest they practice as a pair"
 					},
 					{
-						"vi": "Để đi tìm việc",
-						"en": "To look for a job"
+						"vi": "Để bảo Naruto đi",
+						"en": "To ask Naruto to leave"
 					},
 					{
-						"vi": "Để khen em",
-						"en": "To praise the boy"
+						"vi": "Để làm Naruto khóc",
+						"en": "To make Naruto cry"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `that job is mine`.",
-						"en": "Not quite. He wants that job."
+						"vi": "Konohamaru không nói mình mệt.",
+						"en": "Konohamaru does not say he is tired."
 					},
 					{
-						"vi": "Đúng. `that job is mine`.",
-						"en": "Correct. He wants that job."
+						"vi": "Đúng. Cả hai có cùng ước mơ.",
+						"en": "Correct. They share the same dream."
 					},
 					{
-						"vi": "Chưa đúng. `that job is mine`.",
-						"en": "Not quite. He wants that job."
+						"vi": "Konohamaru muốn ở lại.",
+						"en": "Konohamaru wants to stay."
 					},
 					{
-						"vi": "Chưa đúng. `that job is mine`.",
-						"en": "Not quite. He wants that job."
+						"vi": "Naruto mới nói về chuyện khóc.",
+						"en": "Naruto is the one who talks about crying."
 					}
 				]
 			},
-			"speaker": "Naruto",
-			"transcript": "Hey! I want to be Hokage too, so that job is mine!",
+			"speaker": "Konohamaru",
+			"transcript": "Then we have the same dream. We should train together.",
 			"scene": "/stories/naruto-season-1/a-new-friend/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/naruto-05.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,7 +1156,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/naruto-06.mp3"
 		},
 		{
-			"id": 14,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1038,99 +1204,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-07.mp3"
 		},
 		{
-			"id": 15,
-			"dialogueLineId": 13,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói `Sure. But don't cry when I win.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Yes! I got it yesterday when I passed the test.",
-				"Stronger than me? You will have to work very hard.",
-				"I won't cry. Can we be friends, too?",
-				"I can help you, but you have to practice every day."
-			],
-			"answer": "I won't cry. Can we be friends, too?",
-			"optionFeedback": [
-				"Chưa đúng. Cậu hứa không khóc và xin làm bạn.",
-				"Chưa đúng. Cậu hứa không khóc và xin làm bạn.",
-				"Đúng. Cậu hứa không khóc và xin làm bạn.",
-				"Chưa đúng. Cậu hứa không khóc và xin làm bạn."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Naruto nói `Sure. But don't cry when I win.` Câu đáp nào tự nhiên nhất?",
-					"en": "Naruto says `Sure. But don't cry when I win.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Yes! I got it yesterday when I passed the test.",
-						"en": "Yes! I got it yesterday when I passed the test."
-					},
-					{
-						"vi": "Stronger than me? You will have to work very hard.",
-						"en": "Stronger than me? You will have to work very hard."
-					},
-					{
-						"vi": "I won't cry. Can we be friends, too?",
-						"en": "I won't cry. Can we be friends, too?"
-					},
-					{
-						"vi": "I can help you, but you have to practice every day.",
-						"en": "I can help you, but you have to practice every day."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Cậu hứa không khóc và xin làm bạn.",
-						"en": "Not quite. He promises and asks to be friends."
-					},
-					{
-						"vi": "Chưa đúng. Cậu hứa không khóc và xin làm bạn.",
-						"en": "Not quite. He promises and asks to be friends."
-					},
-					{
-						"vi": "Đúng. Cậu hứa không khóc và xin làm bạn.",
-						"en": "Correct. He promises and asks to be friends."
-					},
-					{
-						"vi": "Chưa đúng. Cậu hứa không khóc và xin làm bạn.",
-						"en": "Not quite. He promises and asks to be friends."
-					}
-				]
-			},
-			"speaker": "Konohamaru",
-			"transcript": "I won't cry. Can we be friends, too?",
-			"scene": "/stories/naruto-season-1/a-new-friend/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/konohamaru-07.mp3"
-		},
-		{
-			"id": 16,
+			"id": 17,
 			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Hai người hẹn khi nào?",
+			"question": "Khi nào họ sẽ gặp lại?",
 			"options": [
-				"Ngày mai",
 				"Tối nay",
 				"Tuần sau",
-				"Chiều nay"
+				"Trong một giờ",
+				"Ngày mai"
 			],
 			"answer": "Ngày mai",
 			"optionFeedback": [
-				"Đúng. `See you here tomorrow`.",
-				"Chưa đúng. `See you here tomorrow`.",
-				"Chưa đúng. `See you here tomorrow`.",
-				"Chưa đúng. `See you here tomorrow`."
+				"Naruto không nói tối nay.",
+				"Naruto không nói tuần sau.",
+				"Naruto không nói một giờ nữa.",
+				"Đúng. Naruto nói `See you here tomorrow`."
 			],
 			"localized": {
 				"title": {
@@ -1142,14 +1233,10 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Hai người hẹn khi nào?",
-					"en": "When will they meet?"
+					"vi": "Khi nào họ sẽ gặp lại?",
+					"en": "When will they meet again?"
 				},
 				"options": [
-					{
-						"vi": "Ngày mai",
-						"en": "Tomorrow"
-					},
 					{
 						"vi": "Tối nay",
 						"en": "Tonight"
@@ -1159,26 +1246,30 @@
 						"en": "Next week"
 					},
 					{
-						"vi": "Chiều nay",
-						"en": "This afternoon"
+						"vi": "Trong một giờ",
+						"en": "In an hour"
+					},
+					{
+						"vi": "Ngày mai",
+						"en": "Tomorrow"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `See you here tomorrow`.",
-						"en": "Correct. Tomorrow."
+						"vi": "Naruto không nói tối nay.",
+						"en": "Naruto does not say tonight."
 					},
 					{
-						"vi": "Chưa đúng. `See you here tomorrow`.",
-						"en": "Not quite. Tomorrow."
+						"vi": "Naruto không nói tuần sau.",
+						"en": "Naruto does not say next week."
 					},
 					{
-						"vi": "Chưa đúng. `See you here tomorrow`.",
-						"en": "Not quite. Tomorrow."
+						"vi": "Naruto không nói một giờ nữa.",
+						"en": "Naruto does not say in an hour."
 					},
 					{
-						"vi": "Chưa đúng. `See you here tomorrow`.",
-						"en": "Not quite. Tomorrow."
+						"vi": "Đúng. Naruto nói `See you here tomorrow`.",
+						"en": "Correct. Naruto says `See you here tomorrow`."
 					}
 				]
 			},
@@ -1188,7 +1279,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/a-new-friend/audio/naruto-07.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

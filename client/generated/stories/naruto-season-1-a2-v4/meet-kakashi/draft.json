@@ -7,7 +7,7 @@
 		"situation": "Thầy Kakashi đến muộn, hỏi tên và ước mơ, rồi báo ngày mai có bài kiểm tra khó.",
 		"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/meet-kakashi.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Sakura phàn nàn điều gì?",
-			"options": [
-				"Lớp quá ồn",
-				"Thầy đến muộn",
-				"Trời mưa",
-				"Quên băng trán"
-			],
-			"answer": "Thầy đến muộn",
-			"optionFeedback": [
-				"Chưa đúng. `really late`.",
-				"Đúng. `really late`.",
-				"Chưa đúng. `really late`.",
-				"Chưa đúng. `really late`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Sakura phàn nàn điều gì?",
-					"en": "What is Sakura's problem?"
-				},
-				"options": [
-					{
-						"vi": "Lớp quá ồn",
-						"en": "The class is loud"
-					},
-					{
-						"vi": "Thầy đến muộn",
-						"en": "The teacher is late"
-					},
-					{
-						"vi": "Trời mưa",
-						"en": "It is raining"
-					},
-					{
-						"vi": "Quên băng trán",
-						"en": "She forgot her headband"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `really late`.",
-						"en": "Not quite. He is late."
-					},
-					{
-						"vi": "Đúng. `really late`.",
-						"en": "Correct. He is late."
-					},
-					{
-						"vi": "Chưa đúng. `really late`.",
-						"en": "Not quite. He is late."
-					},
-					{
-						"vi": "Chưa đúng. `really late`.",
-						"en": "Not quite. He is late."
-					}
-				]
-			},
-			"speaker": "Sakura",
-			"transcript": "Our new teacher is really late this morning.",
-			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/sakura-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -369,30 +294,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“waited” = đã đợi.",
+						"`have waited` = đã chờ. Cả đội chờ thầy rất lâu rồi.",
 						"“long” = lâu.",
 						"“meet” = gặp."
 					],
 					"en": [
-						"“waited” is the past of wait.",
+						"`have waited` means have stayed for someone. The team has waited a long time.",
 						"“long” means a lot of time.",
 						"“meet” means come together."
 					]
 				}
 			},
 			"parts": [
-				"We have ",
+				"We ",
 				" so ",
 				". I want to ",
 				" him now!"
 			],
 			"answers": [
-				"waited",
+				"have waited",
 				"long",
 				"meet"
 			],
 			"blankFeedback": [
-				"“waited” = đã đợi.",
+				"`have waited` = đã chờ. Cả đội chờ thầy rất lâu rồi.",
 				"“long” = lâu.",
 				"“meet” = gặp."
 			],
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/naruto-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói câu này để làm gì?",
-			"options": [
-				"Để xin về",
-				"Để khen thầy",
-				"Để tỏ ra sốt ruột",
-				"Để rủ đi ăn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để tỏ ra sốt ruột",
+			"question": "Vì sao Naruto sốt ruột?",
+			"options": [
+				"Cậu làm mất băng trán",
+				"Cậu đang đói",
+				"Cậu thi trượt",
+				"Họ đã chờ rất lâu"
+			],
+			"answer": "Họ đã chờ rất lâu",
 			"optionFeedback": [
-				"Chưa đúng. Đợi lâu nên sốt ruột.",
-				"Chưa đúng. Đợi lâu nên sốt ruột.",
-				"Đúng. Đợi lâu nên sốt ruột.",
-				"Chưa đúng. Đợi lâu nên sốt ruột."
+				"Naruto không nhắc đến băng trán.",
+				"Naruto không nói mình đói.",
+				"Naruto chưa thi trượt.",
+				"Đúng. Naruto nói `We have waited so long`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nói câu này để làm gì?",
-					"en": "Why does Naruto say this?"
+					"vi": "Vì sao Naruto sốt ruột?",
+					"en": "Why is Naruto impatient?"
 				},
 				"options": [
 					{
-						"vi": "Để xin về",
-						"en": "To go home"
+						"vi": "Cậu làm mất băng trán",
+						"en": "He lost his headband"
 					},
 					{
-						"vi": "Để khen thầy",
-						"en": "To praise the teacher"
+						"vi": "Cậu đang đói",
+						"en": "He is hungry"
 					},
 					{
-						"vi": "Để tỏ ra sốt ruột",
-						"en": "To show he is impatient"
+						"vi": "Cậu thi trượt",
+						"en": "He failed a test"
 					},
 					{
-						"vi": "Để rủ đi ăn",
-						"en": "To get food"
+						"vi": "Họ đã chờ rất lâu",
+						"en": "They have waited a long time"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Đợi lâu nên sốt ruột.",
-						"en": "Not quite. He is tired of waiting."
+						"vi": "Naruto không nhắc đến băng trán.",
+						"en": "Naruto does not mention his headband."
 					},
 					{
-						"vi": "Chưa đúng. Đợi lâu nên sốt ruột.",
-						"en": "Not quite. He is tired of waiting."
+						"vi": "Naruto không nói mình đói.",
+						"en": "Naruto does not say he is hungry."
 					},
 					{
-						"vi": "Đúng. Đợi lâu nên sốt ruột.",
-						"en": "Correct. He is tired of waiting."
+						"vi": "Naruto chưa thi trượt.",
+						"en": "Naruto has not failed a test."
 					},
 					{
-						"vi": "Chưa đúng. Đợi lâu nên sốt ruột.",
-						"en": "Not quite. He is tired of waiting."
+						"vi": "Đúng. Naruto nói `We have waited so long`.",
+						"en": "Correct. Naruto says `We have waited so long`."
 					}
 				]
 			},
@@ -475,6 +404,81 @@
 			"transcript": "We have waited so long. I want to meet him now!",
 			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
 			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/naruto-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Kakashi là ai?",
+			"options": [
+				"Một học sinh mới",
+				"Thầy giáo mới của họ",
+				"Cha của Sakura",
+				"Chủ một cửa hàng"
+			],
+			"answer": "Thầy giáo mới của họ",
+			"optionFeedback": [
+				"Kakashi không phải học sinh.",
+				"Đúng. Kakashi nói `I am Kakashi, your new teacher`.",
+				"Kakashi không phải cha của Sakura.",
+				"Kakashi không phải chủ cửa hàng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Kakashi là ai?",
+					"en": "Who is Kakashi?"
+				},
+				"options": [
+					{
+						"vi": "Một học sinh mới",
+						"en": "A new student"
+					},
+					{
+						"vi": "Thầy giáo mới của họ",
+						"en": "Their new teacher"
+					},
+					{
+						"vi": "Cha của Sakura",
+						"en": "Sakura's father"
+					},
+					{
+						"vi": "Chủ một cửa hàng",
+						"en": "A shop owner"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Kakashi không phải học sinh.",
+						"en": "Kakashi is not a student."
+					},
+					{
+						"vi": "Đúng. Kakashi nói `I am Kakashi, your new teacher`.",
+						"en": "Correct. Kakashi says `I am Kakashi, your new teacher`."
+					},
+					{
+						"vi": "Kakashi không phải cha của Sakura.",
+						"en": "Kakashi is not Sakura's father."
+					},
+					{
+						"vi": "Kakashi không phải chủ cửa hàng.",
+						"en": "Kakashi is not a shop owner."
+					}
+				]
+			},
+			"speaker": "Kakashi",
+			"transcript": "Sorry I'm late. I am Kakashi, your new teacher.",
+			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/kakashi-01.mp3"
 		},
 		{
 			"id": 5,
@@ -492,31 +496,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
+						"`should be` = nên. Naruto nhắc thầy phải đúng giờ.",
 						"“time” = giờ.",
-						"“meet” = gặp.",
 						"“students” = học sinh."
 					],
 					"en": [
+						"`should be` gives advice. Naruto tells him to be punctual.",
 						"“time” is measured by clocks.",
-						"“meet” means come together.",
 						"“students” are people who learn."
 					]
 				}
 			},
 			"parts": [
-				"You should be on ",
-				" when you ",
-				" new ",
+				"You ",
+				" on ",
+				" when you meet new ",
 				"!"
 			],
 			"answers": [
+				"should be",
 				"time",
-				"meet",
 				"students"
 			],
 			"blankFeedback": [
+				"`should be` = nên. Naruto nhắc thầy phải đúng giờ.",
 				"“time” = giờ.",
-				"“meet” = gặp.",
 				"“students” = học sinh."
 			],
 			"speaker": "Naruto",
@@ -530,19 +534,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `You ___ be on time when you meet new students!`",
-			"options": [
-				"`should`",
-				"`should to`",
-				"`shoulds`",
-				"`are should`"
+			"playLineIds": [
+				3,
+				4
 			],
-			"answer": "`should`",
+			"question": "Chọn đáp án đúng: `You ___ wear a helmet on a bike.`",
+			"options": [
+				"`have to`",
+				"`has to`",
+				"`having to`",
+				"`haves to`"
+			],
+			"answer": "`have to`",
 			"optionFeedback": [
-				"Đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc.",
-				"Chưa đúng. Sau `should` dùng động từ gốc."
+				"Đúng. Với `You`, dùng `have to` để nói điều bắt buộc.",
+				"`has to` dùng với he, she, it.",
+				"`having to` không đứng một mình trước động từ.",
+				"`haves` không phải là từ đúng."
 			],
 			"localized": {
 				"title": {
@@ -554,43 +562,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `You ___ be on time when you meet new students!`",
-					"en": "Choose the correct word: `You ___ be on time when you meet new students!`"
+					"vi": "Chọn đáp án đúng: `You ___ wear a helmet on a bike.`",
+					"en": "Choose the correct answer: `You ___ wear a helmet on a bike.`"
 				},
 				"options": [
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "`have to`",
+						"en": "`have to`"
 					},
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "`has to`",
+						"en": "`has to`"
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "`having to`",
+						"en": "`having to`"
 					},
 					{
-						"vi": "`are should`",
-						"en": "`are should`"
+						"vi": "`haves to`",
+						"en": "`haves to`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Sau `should` dùng động từ gốc.",
-						"en": "Correct. Use the base verb after `should`."
+						"vi": "Đúng. Với `You`, dùng `have to` để nói điều bắt buộc.",
+						"en": "Correct. With `You`, use `have to` for something required."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`has to` dùng với he, she, it.",
+						"en": "`has to` is for he, she, it."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`having to` không đứng một mình trước động từ.",
+						"en": "`having to` does not work alone before a verb."
 					},
 					{
-						"vi": "Chưa đúng. Sau `should` dùng động từ gốc.",
-						"en": "Not quite. Use the base verb after `should`."
+						"vi": "`haves` không phải là từ đúng.",
+						"en": "`haves` is not a correct word."
 					}
 				]
 			},
@@ -701,19 +709,19 @@
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Sasuke muốn gì?",
+			"question": "Sasuke muốn điều gì?",
 			"options": [
+				"Làm bác sĩ",
 				"Làm Hokage",
-				"Giúp đội",
-				"Làm thầy giáo",
-				"Mạnh hơn tất cả"
+				"Mạnh hơn bất kỳ ai",
+				"Kết bạn"
 			],
-			"answer": "Mạnh hơn tất cả",
+			"answer": "Mạnh hơn bất kỳ ai",
 			"optionFeedback": [
-				"Chưa đúng. `stronger than anyone`.",
-				"Chưa đúng. `stronger than anyone`.",
-				"Chưa đúng. `stronger than anyone`.",
-				"Đúng. `stronger than anyone`."
+				"Sasuke không nhắc đến bác sĩ.",
+				"Naruto mới là người muốn làm Hokage.",
+				"Đúng. Sasuke nói `I want to be stronger than anyone`.",
+				"Sasuke không nói về kết bạn."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +733,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Sasuke muốn gì?",
+					"vi": "Sasuke muốn điều gì?",
 					"en": "What does Sasuke want?"
 				},
 				"options": [
+					{
+						"vi": "Làm bác sĩ",
+						"en": "To be a doctor"
+					},
 					{
 						"vi": "Làm Hokage",
 						"en": "To be Hokage"
 					},
 					{
-						"vi": "Giúp đội",
-						"en": "To help the team"
+						"vi": "Mạnh hơn bất kỳ ai",
+						"en": "To be stronger than anyone"
 					},
 					{
-						"vi": "Làm thầy giáo",
-						"en": "To be a teacher"
-					},
-					{
-						"vi": "Mạnh hơn tất cả",
-						"en": "To be the strongest"
+						"vi": "Kết bạn",
+						"en": "To make friends"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `stronger than anyone`.",
-						"en": "Not quite. He wants strength."
+						"vi": "Sasuke không nhắc đến bác sĩ.",
+						"en": "Sasuke does not mention doctors."
 					},
 					{
-						"vi": "Chưa đúng. `stronger than anyone`.",
-						"en": "Not quite. He wants strength."
+						"vi": "Naruto mới là người muốn làm Hokage.",
+						"en": "Naruto is the one who wants to be Hokage."
 					},
 					{
-						"vi": "Chưa đúng. `stronger than anyone`.",
-						"en": "Not quite. He wants strength."
+						"vi": "Đúng. Sasuke nói `I want to be stronger than anyone`.",
+						"en": "Correct. Sasuke says `I want to be stronger than anyone`."
 					},
 					{
-						"vi": "Đúng. `stronger than anyone`.",
-						"en": "Correct. He wants strength."
+						"vi": "Sasuke không nói về kết bạn.",
+						"en": "Sasuke does not talk about friends."
 					}
 				]
 			},
@@ -772,6 +780,81 @@
 		},
 		{
 			"id": 10,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Naruto nói `one day I will be Hokage` để làm gì?",
+			"options": [
+				"Để chia sẻ ước mơ của cậu",
+				"Để xin giúp đỡ",
+				"Để nói cậu mệt",
+				"Để phàn nàn về Kakashi"
+			],
+			"answer": "Để chia sẻ ước mơ của cậu",
+			"optionFeedback": [
+				"Đúng. Kakashi vừa hỏi về ước mơ.",
+				"Naruto không xin giúp.",
+				"Naruto không nói mình mệt.",
+				"Naruto không phàn nàn ở câu này."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto nói `one day I will be Hokage` để làm gì?",
+					"en": "Why does Naruto say `one day I will be Hokage`?"
+				},
+				"options": [
+					{
+						"vi": "Để chia sẻ ước mơ của cậu",
+						"en": "To share his dream"
+					},
+					{
+						"vi": "Để xin giúp đỡ",
+						"en": "To ask for help"
+					},
+					{
+						"vi": "Để nói cậu mệt",
+						"en": "To say he is tired"
+					},
+					{
+						"vi": "Để phàn nàn về Kakashi",
+						"en": "To complain about Kakashi"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Kakashi vừa hỏi về ước mơ.",
+						"en": "Correct. Kakashi just asked about dreams."
+					},
+					{
+						"vi": "Naruto không xin giúp.",
+						"en": "Naruto does not ask for help."
+					},
+					{
+						"vi": "Naruto không nói mình mệt.",
+						"en": "Naruto does not say he is tired."
+					},
+					{
+						"vi": "Naruto không phàn nàn ở câu này.",
+						"en": "Naruto does not complain here."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "I'm Naruto, and one day I will be Hokage!",
+			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/naruto-03.mp3"
+		},
+		{
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -813,81 +896,6 @@
 				"“have” = có.",
 				"“difficult” = khó."
 			],
-			"speaker": "Kakashi",
-			"transcript": "Interesting. Tomorrow, you will have a difficult test.",
-			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/kakashi-03.mp3"
-		},
-		{
-			"id": 11,
-			"dialogueLineId": 9,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Thầy nói câu này để làm gì?",
-			"options": [
-				"Để cho nghỉ",
-				"Để báo bài kiểm tra mai",
-				"Để mời ăn trưa",
-				"Để xin lỗi"
-			],
-			"answer": "Để báo bài kiểm tra mai",
-			"optionFeedback": [
-				"Chưa đúng. `you will have a difficult test`.",
-				"Đúng. `you will have a difficult test`.",
-				"Chưa đúng. `you will have a difficult test`.",
-				"Chưa đúng. `you will have a difficult test`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Thầy nói câu này để làm gì?",
-					"en": "Why does Kakashi say this?"
-				},
-				"options": [
-					{
-						"vi": "Để cho nghỉ",
-						"en": "To give a day off"
-					},
-					{
-						"vi": "Để báo bài kiểm tra mai",
-						"en": "To announce a test"
-					},
-					{
-						"vi": "Để mời ăn trưa",
-						"en": "To invite them to lunch"
-					},
-					{
-						"vi": "Để xin lỗi",
-						"en": "To apologise"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `you will have a difficult test`.",
-						"en": "Not quite. A test is coming."
-					},
-					{
-						"vi": "Đúng. `you will have a difficult test`.",
-						"en": "Correct. A test is coming."
-					},
-					{
-						"vi": "Chưa đúng. `you will have a difficult test`.",
-						"en": "Not quite. A test is coming."
-					},
-					{
-						"vi": "Chưa đúng. `you will have a difficult test`.",
-						"en": "Not quite. A test is coming."
-					}
-				]
-			},
 			"speaker": "Kakashi",
 			"transcript": "Interesting. Tomorrow, you will have a difficult test.",
 			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
@@ -943,6 +951,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 10,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
+			],
+			"question": "Sakura nói `But we already passed the school test` để làm gì?",
+			"options": [
+				"Để xin quà",
+				"Để nói trường đóng cửa",
+				"Để nói cô rất vui",
+				"Để cho thấy cô ngạc nhiên vì còn bài kiểm tra nữa"
+			],
+			"answer": "Để cho thấy cô ngạc nhiên vì còn bài kiểm tra nữa",
+			"optionFeedback": [
+				"Sakura không xin quà.",
+				"Sakura không nói trường đóng cửa.",
+				"Sakura đang ngạc nhiên, chưa nói vui.",
+				"Đúng. Các em đã đậu bài kiểm tra ở trường rồi."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Sakura nói `But we already passed the school test` để làm gì?",
+					"en": "Why does Sakura say `But we already passed the school test`?"
+				},
+				"options": [
+					{
+						"vi": "Để xin quà",
+						"en": "To ask for a gift"
+					},
+					{
+						"vi": "Để nói trường đóng cửa",
+						"en": "To say the school is closed"
+					},
+					{
+						"vi": "Để nói cô rất vui",
+						"en": "To say she is happy"
+					},
+					{
+						"vi": "Để cho thấy cô ngạc nhiên vì còn bài kiểm tra nữa",
+						"en": "To show she is surprised about another test"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Sakura không xin quà.",
+						"en": "Sakura does not ask for a gift."
+					},
+					{
+						"vi": "Sakura không nói trường đóng cửa.",
+						"en": "Sakura does not say school is closed."
+					},
+					{
+						"vi": "Sakura đang ngạc nhiên, chưa nói vui.",
+						"en": "Sakura is surprised, not happy."
+					},
+					{
+						"vi": "Đúng. Các em đã đậu bài kiểm tra ở trường rồi.",
+						"en": "Correct. They already passed the school test."
+					}
+				]
+			},
+			"speaker": "Sakura",
+			"transcript": "A test? But we already passed the school test.",
+			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/sakura-03.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,81 +1077,6 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/sasuke-02.mp3"
 		},
 		{
-			"id": 14,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Kakashi nói `This one is harder. You have to work together.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Sorry I'm late. I am Kakashi, your new teacher.",
-				"I'm Sakura. I want to help my team.",
-				"Can I take the test alone if I want?",
-				"Interesting. Tomorrow, you will have a difficult test."
-			],
-			"answer": "Can I take the test alone if I want?",
-			"optionFeedback": [
-				"Chưa đúng. Sasuke hỏi có được thi một mình.",
-				"Chưa đúng. Sasuke hỏi có được thi một mình.",
-				"Đúng. Sasuke hỏi có được thi một mình.",
-				"Chưa đúng. Sasuke hỏi có được thi một mình."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Kakashi nói `This one is harder. You have to work together.` Câu đáp nào tự nhiên nhất?",
-					"en": "Kakashi says `This one is harder. You have to work together.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Sorry I'm late. I am Kakashi, your new teacher.",
-						"en": "Sorry I'm late. I am Kakashi, your new teacher."
-					},
-					{
-						"vi": "I'm Sakura. I want to help my team.",
-						"en": "I'm Sakura. I want to help my team."
-					},
-					{
-						"vi": "Can I take the test alone if I want?",
-						"en": "Can I take the test alone if I want?"
-					},
-					{
-						"vi": "Interesting. Tomorrow, you will have a difficult test.",
-						"en": "Interesting. Tomorrow, you will have a difficult test."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. Sasuke hỏi có được thi một mình.",
-						"en": "Not quite. Kakashi says no."
-					},
-					{
-						"vi": "Chưa đúng. Sasuke hỏi có được thi một mình.",
-						"en": "Not quite. Kakashi says no."
-					},
-					{
-						"vi": "Đúng. Sasuke hỏi có được thi một mình.",
-						"en": "Correct. Kakashi says no."
-					},
-					{
-						"vi": "Chưa đúng. Sasuke hỏi có được thi một mình.",
-						"en": "Not quite. Kakashi says no."
-					}
-				]
-			},
-			"speaker": "Sasuke",
-			"transcript": "Can I take the test alone if I want?",
-			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/sasuke-02.mp3"
-		},
-		{
 			"id": 15,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
@@ -1082,30 +1094,30 @@
 					"vi": [
 						"“pass” = vượt qua.",
 						"“without” = không có.",
-						"“team” = đội."
+						"`whole team` = cả đội. Cần đủ cả đội mới qua được."
 					],
 					"en": [
 						"“pass” means succeed.",
 						"“without” means not having.",
-						"“team” is a group that works together."
+						"`whole team` means everyone on the team. The whole team is needed to pass."
 					]
 				}
 			},
 			"parts": [
 				"No, you can't ",
 				" it ",
-				" your whole ",
+				" your ",
 				"."
 			],
 			"answers": [
 				"pass",
 				"without",
-				"team"
+				"whole team"
 			],
 			"blankFeedback": [
 				"“pass” = vượt qua.",
 				"“without” = không có.",
-				"“team” = đội."
+				"`whole team` = cả đội. Cần đủ cả đội mới qua được."
 			],
 			"speaker": "Kakashi",
 			"transcript": "No, you can't pass it without your whole team.",
@@ -1114,23 +1126,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 14,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Cả đội sẽ đến khi nào?",
-			"options": [
-				"Sáng sớm mai",
-				"Trưa nay",
-				"Tối mai",
-				"Tuần sau"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Sáng sớm mai",
+			"question": "Sasuke hỏi `Can I take the test alone if I want?` Câu đáp nào hợp nhất?",
+			"options": [
+				"Yes, you can start now.",
+				"No. Teams must pass together.",
+				"Please bring a notebook.",
+				"The school is far away."
+			],
+			"answer": "No. Teams must pass together.",
 			"optionFeedback": [
-				"Đúng. `early tomorrow morning`.",
-				"Chưa đúng. `early tomorrow morning`.",
-				"Chưa đúng. `early tomorrow morning`.",
-				"Chưa đúng. `early tomorrow morning`."
+				"Câu này sai: Kakashi không cho làm một mình.",
+				"Đúng. Kakashi nói phải đủ cả đội.",
+				"Câu này không liên quan.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1142,43 +1158,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Cả đội sẽ đến khi nào?",
-					"en": "When will they come?"
+					"vi": "Sasuke hỏi `Can I take the test alone if I want?` Câu đáp nào hợp nhất?",
+					"en": "Sasuke asks `Can I take the test alone if I want?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Sáng sớm mai",
-						"en": "Early tomorrow"
+						"vi": "Yes, you can start now.",
+						"en": "Yes, you can start now."
 					},
 					{
-						"vi": "Trưa nay",
-						"en": "At noon today"
+						"vi": "No. Teams must pass together.",
+						"en": "No. Teams must pass together."
 					},
 					{
-						"vi": "Tối mai",
-						"en": "Tomorrow night"
+						"vi": "Please bring a notebook.",
+						"en": "Please bring a notebook."
 					},
 					{
-						"vi": "Tuần sau",
-						"en": "Next week"
+						"vi": "The school is far away.",
+						"en": "The school is far away."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `early tomorrow morning`.",
-						"en": "Correct. Early tomorrow."
+						"vi": "Câu này sai: Kakashi không cho làm một mình.",
+						"en": "This is wrong: Kakashi does not allow it."
 					},
 					{
-						"vi": "Chưa đúng. `early tomorrow morning`.",
-						"en": "Not quite. Early tomorrow."
+						"vi": "Đúng. Kakashi nói phải đủ cả đội.",
+						"en": "Correct. Kakashi says the whole team is needed."
 					},
 					{
-						"vi": "Chưa đúng. `early tomorrow morning`.",
-						"en": "Not quite. Early tomorrow."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Chưa đúng. `early tomorrow morning`.",
-						"en": "Not quite. Early tomorrow."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
+					}
+				]
+			},
+			"speaker": "Kakashi",
+			"transcript": "No, you can't pass it without your whole team.",
+			"scene": "/stories/naruto-season-1/meet-kakashi/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/kakashi-05.mp3"
+		},
+		{
+			"id": 17,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Khi nào họ sẽ có mặt ở đó?",
+			"options": [
+				"Vào ban đêm",
+				"Sau bữa trưa",
+				"Rất sớm sáng mai",
+				"Tháng sau"
+			],
+			"answer": "Rất sớm sáng mai",
+			"optionFeedback": [
+				"Naruto không nói ban đêm.",
+				"Naruto không nói sau bữa trưa.",
+				"Đúng. Naruto nói `very early tomorrow morning`.",
+				"Naruto không nói tháng sau."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Khi nào họ sẽ có mặt ở đó?",
+					"en": "When will they be there?"
+				},
+				"options": [
+					{
+						"vi": "Vào ban đêm",
+						"en": "At night"
+					},
+					{
+						"vi": "Sau bữa trưa",
+						"en": "After lunch"
+					},
+					{
+						"vi": "Rất sớm sáng mai",
+						"en": "Very early tomorrow morning"
+					},
+					{
+						"vi": "Tháng sau",
+						"en": "Next month"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Naruto không nói ban đêm.",
+						"en": "Naruto does not say at night."
+					},
+					{
+						"vi": "Naruto không nói sau bữa trưa.",
+						"en": "Naruto does not say after lunch."
+					},
+					{
+						"vi": "Đúng. Naruto nói `very early tomorrow morning`.",
+						"en": "Correct. Naruto says `very early tomorrow morning`."
+					},
+					{
+						"vi": "Naruto không nói tháng sau.",
+						"en": "Naruto does not say next month."
 					}
 				]
 			},
@@ -1188,7 +1279,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/meet-kakashi/audio/naruto-04.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {

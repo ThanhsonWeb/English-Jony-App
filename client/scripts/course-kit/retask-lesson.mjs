@@ -8,7 +8,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const CLIENT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const spec = (await import(pathToFileURL(path.resolve(process.argv[2])).href)).default;
-const draftPath = path.join(CLIENT, "generated/dialogues", spec.course, spec.id, "draft.json");
+const kind = ["dialogues", "stories"].find(k => fs.existsSync(path.join(CLIENT, "generated", k, spec.course, spec.id, "draft.json")));
+if (!kind) throw new Error(`No draft for ${spec.course}/${spec.id}`);
+const draftPath = path.join(CLIENT, "generated", kind, spec.course, spec.id, "draft.json");
 const draft = JSON.parse(fs.readFileSync(draftPath, "utf8"));
 const line = n => draft.dialogue[n - 1];
 const link = n => ({ speaker: line(n).speaker, transcript: line(n).text, scene: line(n).scene, audioUrl: line(n).audioUrl });

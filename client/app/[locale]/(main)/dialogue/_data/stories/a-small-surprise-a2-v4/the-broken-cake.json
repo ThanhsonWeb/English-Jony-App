@@ -7,7 +7,7 @@
 		"situation": "Noah bưng bánh ra bàn thì trượt tay. Cậu tưởng hỏng hết bất ngờ, mẹ giúp cậu làm lại.",
 		"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
 		"thumbnail": "/stories/a-small-surprise/thumbnails/the-broken-cake.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Chuyện gì xảy ra với bánh?",
-			"options": [
-				"Bánh bị cháy",
-				"Noah làm rớt khi đang bưng",
-				"Mèo ăn mất",
-				"Mẹ làm đổ"
-			],
-			"answer": "Noah làm rớt khi đang bưng",
-			"optionFeedback": [
-				"Cậu nói làm rớt.",
-				"Đúng. `I dropped the cake`.",
-				"Không có mèo.",
-				"Người làm rớt là Noah."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chuyện gì xảy ra với bánh?",
-					"en": "What happened to the cake?"
-				},
-				"options": [
-					{
-						"vi": "Bánh bị cháy",
-						"en": "It burned"
-					},
-					{
-						"vi": "Noah làm rớt khi đang bưng",
-						"en": "He dropped it while carrying it"
-					},
-					{
-						"vi": "Mèo ăn mất",
-						"en": "A cat ate it"
-					},
-					{
-						"vi": "Mẹ làm đổ",
-						"en": "Mom dropped it"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Cậu nói làm rớt.",
-						"en": "He says he dropped it."
-					},
-					{
-						"vi": "Đúng. `I dropped the cake`.",
-						"en": "Correct. He dropped it."
-					},
-					{
-						"vi": "Không có mèo.",
-						"en": "There is no cat."
-					},
-					{
-						"vi": "Người làm rớt là Noah.",
-						"en": "Noah dropped it."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "Mom, come quickly! I dropped the cake while I was carrying it.",
-			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/mom-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói câu này để làm gì?",
-			"options": [
-				"Để mắng vì hỏng bánh",
-				"Để hỏi bánh ngon không",
-				"Để hỏi thăm con trước tiên",
-				"Để giục dọn bàn"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để hỏi thăm con trước tiên",
+			"question": "Mẹ cảm thấy thế nào khi nghe tiếng động?",
+			"options": [
+				"Vui",
+				"Buồn ngủ",
+				"Lo lắng",
+				"Tức giận"
+			],
+			"answer": "Lo lắng",
 			"optionFeedback": [
-				"Mẹ đang lo cho con.",
-				"Mẹ không hỏi vị.",
-				"Đúng. `Are you all right?`",
-				"Mẹ chưa nhắc dọn."
+				"Mẹ không vui khi nghe tiếng động.",
+				"Mẹ không nói buồn ngủ.",
+				"Đúng. Mẹ nói `I was worried`.",
+				"Mẹ không giận Noah."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói câu này để làm gì?",
-					"en": "Why does Mom say this?"
+					"vi": "Mẹ cảm thấy thế nào khi nghe tiếng động?",
+					"en": "How did Mom feel when she heard the crash?"
 				},
 				"options": [
 					{
-						"vi": "Để mắng vì hỏng bánh",
-						"en": "To shout about the cake"
+						"vi": "Vui",
+						"en": "Happy"
 					},
 					{
-						"vi": "Để hỏi bánh ngon không",
-						"en": "To ask about taste"
+						"vi": "Buồn ngủ",
+						"en": "Sleepy"
 					},
 					{
-						"vi": "Để hỏi thăm con trước tiên",
-						"en": "To check he is safe"
+						"vi": "Lo lắng",
+						"en": "Worried"
 					},
 					{
-						"vi": "Để giục dọn bàn",
-						"en": "To make him tidy"
+						"vi": "Tức giận",
+						"en": "Angry"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Mẹ đang lo cho con.",
-						"en": "She is worried for him."
+						"vi": "Mẹ không vui khi nghe tiếng động.",
+						"en": "Mom was not happy about the crash."
 					},
 					{
-						"vi": "Mẹ không hỏi vị.",
-						"en": "She does not ask that."
+						"vi": "Mẹ không nói buồn ngủ.",
+						"en": "Mom does not say sleepy."
 					},
 					{
-						"vi": "Đúng. `Are you all right?`",
-						"en": "Correct. She checks on him."
+						"vi": "Đúng. Mẹ nói `I was worried`.",
+						"en": "Correct. Mom says `I was worried`."
 					},
 					{
-						"vi": "Mẹ chưa nhắc dọn.",
-						"en": "She does not mention it."
+						"vi": "Mẹ không giận Noah.",
+						"en": "Mom is not angry with Noah."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/mom-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -525,6 +454,85 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-02.mp3"
 		},
 		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Noah có bị đau không?",
+			"options": [
+				"Có, cậu bị đau chân",
+				"Không, nhưng cái bánh bị hỏng",
+				"Có, cậu bị đau tay",
+				"Không, và cái bánh còn nguyên"
+			],
+			"answer": "Không, nhưng cái bánh bị hỏng",
+			"optionFeedback": [
+				"Noah nói mình không bị đau.",
+				"Đúng. Noah nói `I'm not hurt, but ... Everything is ruined`.",
+				"Noah không bị đau tay.",
+				"Cái bánh đã bị hỏng."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah có bị đau không?",
+					"en": "Is Noah hurt?"
+				},
+				"options": [
+					{
+						"vi": "Có, cậu bị đau chân",
+						"en": "Yes, his leg hurts"
+					},
+					{
+						"vi": "Không, nhưng cái bánh bị hỏng",
+						"en": "No, but the cake is ruined"
+					},
+					{
+						"vi": "Có, cậu bị đau tay",
+						"en": "Yes, his hand hurts"
+					},
+					{
+						"vi": "Không, và cái bánh còn nguyên",
+						"en": "No, and the cake is fine"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Noah nói mình không bị đau.",
+						"en": "Noah says he is not hurt."
+					},
+					{
+						"vi": "Đúng. Noah nói `I'm not hurt, but ... Everything is ruined`.",
+						"en": "Correct. Noah says `I'm not hurt, but ... Everything is ruined`."
+					},
+					{
+						"vi": "Noah không bị đau tay.",
+						"en": "Noah's hand is not hurt."
+					},
+					{
+						"vi": "Cái bánh đã bị hỏng.",
+						"en": "The cake is ruined."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "I'm not hurt, but look at it. Everything is ruined.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-02.mp3"
+		},
+		{
 			"id": 6,
 			"dialogueLineId": 4,
 			"type": "fillBlank",
@@ -542,30 +550,30 @@
 					"vi": [
 						"“accident” = rủi.",
 						"“so” = nên.",
-						"“yourself” = bản thân con."
+						"`be hard on` = quá khắt khe với. Mẹ muốn Noah đừng tự trách mình."
 					],
 					"en": [
 						"“accident” is not on purpose.",
 						"“so” shows a result.",
-						"“yourself” means you."
+						"`be hard on` means be too strict with. Mom does not want Noah to blame himself."
 					]
 				}
 			},
 			"parts": [
 				"It was an ",
 				", ",
-				" please don't be hard on ",
-				"."
+				" please don't ",
+				" yourself."
 			],
 			"answers": [
 				"accident",
 				"so",
-				"yourself"
+				"be hard on"
 			],
 			"blankFeedback": [
 				"“accident” = rủi.",
 				"“so” = nên.",
-				"“yourself” = bản thân con."
+				"`be hard on` = quá khắt khe với. Mẹ muốn Noah đừng tự trách mình."
 			],
 			"speaker": "Mom",
 			"transcript": "It was an accident, so please don't be hard on yourself.",
@@ -574,23 +582,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ khuyên Noah điều gì?",
+			"question": "Noah nói `now Dad won't get anything` để làm gì?",
 			"options": [
-				"Đừng tự trách",
-				"Phải làm lại một mình",
-				"Đi ngủ sớm",
-				"Xin lỗi bố ngay"
+				"Để cho thấy cậu thất vọng",
+				"Để khoe thành tích",
+				"Để nhờ mẹ mua bánh",
+				"Để nói bố không cần quà"
 			],
-			"answer": "Đừng tự trách",
+			"answer": "Để cho thấy cậu thất vọng",
 			"optionFeedback": [
-				"Đúng. `don't be hard on yourself`.",
-				"Mẹ không bảo vậy.",
-				"Không ai nhắc ngủ.",
-				"Mẹ không bảo vậy."
+				"Đúng. Noah nghĩ công sức cả buổi chiều đã mất.",
+				"Noah đang buồn, không khoe.",
+				"Noah không nhờ mua bánh.",
+				"Noah muốn bố có quà."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +610,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ khuyên Noah điều gì?",
-					"en": "What does Mom tell Noah?"
+					"vi": "Noah nói `now Dad won't get anything` để làm gì?",
+					"en": "Why does Noah say `now Dad won't get anything`?"
 				},
 				"options": [
 					{
-						"vi": "Đừng tự trách",
-						"en": "Not to blame himself"
+						"vi": "Để cho thấy cậu thất vọng",
+						"en": "To show he is disappointed"
 					},
 					{
-						"vi": "Phải làm lại một mình",
-						"en": "To redo it alone"
+						"vi": "Để khoe thành tích",
+						"en": "To show off"
 					},
 					{
-						"vi": "Đi ngủ sớm",
-						"en": "To go to bed"
+						"vi": "Để nhờ mẹ mua bánh",
+						"en": "To ask Mom to buy a cake"
 					},
 					{
-						"vi": "Xin lỗi bố ngay",
-						"en": "To apologise to Dad"
+						"vi": "Để nói bố không cần quà",
+						"en": "To say Dad needs no gift"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `don't be hard on yourself`.",
-						"en": "Correct. Do not blame yourself."
+						"vi": "Đúng. Noah nghĩ công sức cả buổi chiều đã mất.",
+						"en": "Correct. Noah thinks his afternoon of work is lost."
 					},
 					{
-						"vi": "Mẹ không bảo vậy.",
-						"en": "She does not say that."
+						"vi": "Noah đang buồn, không khoe.",
+						"en": "Noah is sad, not showing off."
 					},
 					{
-						"vi": "Không ai nhắc ngủ.",
-						"en": "Nobody mentions bed."
+						"vi": "Noah không nhờ mua bánh.",
+						"en": "Noah does not ask to buy a cake."
 					},
 					{
-						"vi": "Mẹ không bảo vậy.",
-						"en": "She does not say that."
+						"vi": "Noah muốn bố có quà.",
+						"en": "Noah wants Dad to have a gift."
 					}
 				]
 			},
-			"speaker": "Mom",
-			"transcript": "It was an accident, so please don't be hard on yourself.",
+			"speaker": "Noah",
+			"transcript": "I spent all afternoon on it, and now Dad won't get anything.",
 			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/mom-02.mp3"
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-03.mp3"
 		},
 		{
 			"id": 8,
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `A card is nice, ___ I wanted this to be perfect.`",
-			"options": [
-				"`so`",
-				"`because`",
-				"`than`",
-				"`but`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`but`",
+			"question": "Chọn từ đúng: `___ he was tired, he kept working.`",
+			"options": [
+				"`So`",
+				"`If`",
+				"`Or`",
+				"`Although`"
+			],
+			"answer": "`Although`",
 			"optionFeedback": [
-				"`so` chỉ kết quả.",
-				"`because` nêu lý do.",
-				"`than` dùng để so sánh.",
-				"Đúng. `but` nối hai ý trái nhau."
+				"`So` chỉ kết quả, không hợp với sự trái ngược.",
+				"`If` chỉ điều kiện.",
+				"`Or` chỉ lựa chọn.",
+				"Đúng. `Although` nối hai ý trái ngược: mệt nhưng vẫn làm."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `A card is nice, ___ I wanted this to be perfect.`",
-					"en": "Choose the correct word: `A card is nice, ___ I wanted this to be perfect.`"
+					"vi": "Chọn từ đúng: `___ he was tired, he kept working.`",
+					"en": "Choose the correct word: `___ he was tired, he kept working.`"
 				},
 				"options": [
 					{
-						"vi": "`so`",
-						"en": "`so`"
+						"vi": "`So`",
+						"en": "`So`"
 					},
 					{
-						"vi": "`because`",
-						"en": "`because`"
+						"vi": "`If`",
+						"en": "`If`"
 					},
 					{
-						"vi": "`than`",
-						"en": "`than`"
+						"vi": "`Or`",
+						"en": "`Or`"
 					},
 					{
-						"vi": "`but`",
-						"en": "`but`"
+						"vi": "`Although`",
+						"en": "`Although`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`so` chỉ kết quả.",
-						"en": "`so` shows a result."
+						"vi": "`So` chỉ kết quả, không hợp với sự trái ngược.",
+						"en": "`So` shows a result, not a contrast."
 					},
 					{
-						"vi": "`because` nêu lý do.",
-						"en": "`because` gives a reason."
+						"vi": "`If` chỉ điều kiện.",
+						"en": "`If` shows a condition."
 					},
 					{
-						"vi": "`than` dùng để so sánh.",
-						"en": "`than` compares."
+						"vi": "`Or` chỉ lựa chọn.",
+						"en": "`Or` shows a choice."
 					},
 					{
-						"vi": "Đúng. `but` nối hai ý trái nhau.",
-						"en": "Correct. `but` joins opposite ideas."
+						"vi": "Đúng. `Although` nối hai ý trái ngược: mệt nhưng vẫn làm.",
+						"en": "Correct. `Although` joins contrast: tired but still working."
 					}
 				]
 			},
@@ -916,6 +928,85 @@
 		},
 		{
 			"id": 13,
+			"dialogueLineId": 9,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				8,
+				9
+			],
+			"question": "Noah lo điều gì khi hỏi về thời gian?",
+			"options": [
+				"Có kịp đi học không",
+				"Có đủ tiền không",
+				"Có mua được hoa không",
+				"Có đủ thời gian làm bánh khác trước khi bố về không"
+			],
+			"answer": "Có đủ thời gian làm bánh khác trước khi bố về không",
+			"optionFeedback": [
+				"Noah không nói về đi học.",
+				"Noah không hỏi về tiền.",
+				"Noah không nhắc đến hoa.",
+				"Đúng. Noah hỏi `Is there enough time to make another one before he arrives?`"
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Noah lo điều gì khi hỏi về thời gian?",
+					"en": "What is Noah worried about with the time?"
+				},
+				"options": [
+					{
+						"vi": "Có kịp đi học không",
+						"en": "Whether he will be late for school"
+					},
+					{
+						"vi": "Có đủ tiền không",
+						"en": "Whether he has enough money"
+					},
+					{
+						"vi": "Có mua được hoa không",
+						"en": "Whether he can buy flowers"
+					},
+					{
+						"vi": "Có đủ thời gian làm bánh khác trước khi bố về không",
+						"en": "Whether there is time to make another cake before Dad arrives"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Noah không nói về đi học.",
+						"en": "Noah does not talk about school."
+					},
+					{
+						"vi": "Noah không hỏi về tiền.",
+						"en": "Noah does not ask about money."
+					},
+					{
+						"vi": "Noah không nhắc đến hoa.",
+						"en": "Noah does not mention flowers."
+					},
+					{
+						"vi": "Đúng. Noah hỏi `Is there enough time to make another one before he arrives?`",
+						"en": "Correct. Noah asks `Is there enough time to make another one before he arrives?`"
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "Is there enough time to make another one before he arrives?",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-05.mp3"
+		},
+		{
+			"id": 14,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -932,106 +1023,31 @@
 					"vi": [
 						"“If” = nếu.",
 						"“smaller” = nhỏ hơn.",
-						"“finish” = làm xong."
+						"`should finish` = nên xong kịp. Mẹ nghĩ làm bánh nhỏ sẽ kịp giờ."
 					],
 					"en": [
 						"“If” sets a condition.",
 						"“smaller” compares size.",
-						"“finish” means complete."
+						"`should finish` means will probably be done. Mom thinks a small cake will be ready in time."
 					]
 				}
 			},
 			"parts": [
 				"",
 				" we make a ",
-				" one, we should ",
+				" one, we ",
 				" in time."
 			],
 			"answers": [
 				"If",
 				"smaller",
-				"finish"
+				"should finish"
 			],
 			"blankFeedback": [
 				"“If” = nếu.",
 				"“smaller” = nhỏ hơn.",
-				"“finish” = làm xong."
+				"`should finish` = nên xong kịp. Mẹ nghĩ làm bánh nhỏ sẽ kịp giờ."
 			],
-			"speaker": "Mom",
-			"transcript": "If we make a smaller one, we should finish in time.",
-			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/mom-05.mp3"
-		},
-		{
-			"id": 14,
-			"dialogueLineId": 10,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `We ___ finish in time.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should finishing`"
-			],
-			"answer": "`should`",
-			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `We ___ finish in time.`",
-					"en": "Choose the correct word: `We ___ finish in time.`"
-				},
-				"options": [
-					{
-						"vi": "`should to`",
-						"en": "`should to`"
-					},
-					{
-						"vi": "`should`",
-						"en": "`should`"
-					},
-					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
-					},
-					{
-						"vi": "`should finishing`",
-						"en": "`should finishing`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
-					},
-					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
-					},
-					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
-					},
-					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb after `should`."
-					}
-				]
-			},
 			"speaker": "Mom",
 			"transcript": "If we make a smaller one, we should finish in time.",
 			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
@@ -1087,23 +1103,27 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
+			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói `If we make a smaller one, we should finish in time.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"I dropped the cake.",
-				"Are you all right?",
-				"We only have one egg and a little chocolate left.",
-				"He has your card."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "We only have one egg and a little chocolate left.",
+			"question": "Noah nói `We only have one egg and a little chocolate left.` Câu đáp nào hợp nhất?",
+			"options": [
+				"Please buy a new oven.",
+				"Then let's make tiny cakes.",
+				"Dad is already home.",
+				"The floor is clean."
+			],
+			"answer": "Then let's make tiny cakes.",
 			"optionFeedback": [
-				"Câu này nói lúc đầu.",
-				"Đây là lời mẹ.",
-				"Đúng. Noah lo thiếu đồ.",
-				"Đây là lời mẹ."
+				"Câu này không hợp với nguyên liệu còn lại.",
+				"Đúng. Nguyên liệu ít vẫn đủ làm bánh nhỏ.",
+				"Bố chưa về.",
+				"Câu này không liên quan."
 			],
 			"localized": {
 				"title": {
@@ -1115,118 +1135,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mẹ nói `If we make a smaller one, we should finish in time.` Câu đáp nào tự nhiên nhất?",
-					"en": "Mom says `If we make a smaller one, we should finish in time.` Which reply sounds most natural?"
+					"vi": "Noah nói `We only have one egg and a little chocolate left.` Câu đáp nào hợp nhất?",
+					"en": "Noah says `We only have one egg and a little chocolate left.` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "I dropped the cake.",
-						"en": "I dropped the cake."
+						"vi": "Please buy a new oven.",
+						"en": "Please buy a new oven."
 					},
 					{
-						"vi": "Are you all right?",
-						"en": "Are you all right?"
+						"vi": "Then let's make tiny cakes.",
+						"en": "Then let's make tiny cakes."
 					},
 					{
-						"vi": "We only have one egg and a little chocolate left.",
-						"en": "We only have one egg and a little chocolate left."
+						"vi": "Dad is already home.",
+						"en": "Dad is already home."
 					},
 					{
-						"vi": "He has your card.",
-						"en": "He has your card."
+						"vi": "The floor is clean.",
+						"en": "The floor is clean."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Câu này nói lúc đầu.",
-						"en": "Said at the start."
+						"vi": "Câu này không hợp với nguyên liệu còn lại.",
+						"en": "This does not fit the ingredients left."
 					},
 					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
+						"vi": "Đúng. Nguyên liệu ít vẫn đủ làm bánh nhỏ.",
+						"en": "Correct. A little is still enough for small cakes."
 					},
 					{
-						"vi": "Đúng. Noah lo thiếu đồ.",
-						"en": "Correct. He worries about supplies."
+						"vi": "Bố chưa về.",
+						"en": "Dad has not come home yet."
 					},
 					{
-						"vi": "Đây là lời mẹ.",
-						"en": "That is Mom's line."
-					}
-				]
-			},
-			"speaker": "Noah",
-			"transcript": "We only have one egg and a little chocolate left.",
-			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
-			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-06.mp3"
-		},
-		{
-			"id": 17,
-			"dialogueLineId": 12,
-			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mẹ nói câu này để làm gì?",
-			"options": [
-				"Để bảo đi mua thêm",
-				"Để bỏ cuộc",
-				"Để chê trứng cũ",
-				"Để đưa cách làm với đồ còn lại"
-			],
-			"answer": "Để đưa cách làm với đồ còn lại",
-			"optionFeedback": [
-				"Mẹ nói vậy là đủ.",
-				"Mẹ vẫn muốn làm.",
-				"Không ai chê.",
-				"Đúng. `enough for little cakes`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mẹ nói câu này để làm gì?",
-					"en": "Why does Mom say this?"
-				},
-				"options": [
-					{
-						"vi": "Để bảo đi mua thêm",
-						"en": "To go shopping"
-					},
-					{
-						"vi": "Để bỏ cuộc",
-						"en": "To give up"
-					},
-					{
-						"vi": "Để chê trứng cũ",
-						"en": "To complain about eggs"
-					},
-					{
-						"vi": "Để đưa cách làm với đồ còn lại",
-						"en": "To offer a plan with what is left"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Mẹ nói vậy là đủ.",
-						"en": "She says it is enough."
-					},
-					{
-						"vi": "Mẹ vẫn muốn làm.",
-						"en": "She wants to bake."
-					},
-					{
-						"vi": "Không ai chê.",
-						"en": "Nobody complains."
-					},
-					{
-						"vi": "Đúng. `enough for little cakes`.",
-						"en": "Correct. Little cakes."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					}
 				]
 			},
@@ -1236,7 +1181,7 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/mom-06.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1229,28 @@
 			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-07.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Noah nói `Great. I'll clean the floor while you heat the oven.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Thank you. Be careful, because it may still be slippery.",
-				"Everything is ruined.",
-				"It was an accident.",
-				"Come quickly!"
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Thank you. Be careful, because it may still be slippery.",
+			"question": "Noah nói `I'll clean the floor while you heat the oven` để làm gì?",
+			"options": [
+				"Để xin nghỉ",
+				"Để nói cậu không muốn nướng",
+				"Để chia việc với mẹ",
+				"Để hỏi mẹ về bố"
+			],
+			"answer": "Để chia việc với mẹ",
 			"optionFeedback": [
-				"Đúng. Mẹ cảm ơn và dặn.",
-				"Đây là lời Noah.",
-				"Không đáp lời nhận việc.",
-				"Câu mở đầu."
+				"Noah không xin nghỉ.",
+				"Noah vẫn muốn làm bánh.",
+				"Đúng. Hai mẹ con làm hai việc cùng lúc.",
+				"Noah không hỏi về bố."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1262,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Noah nói `Great. I'll clean the floor while you heat the oven.` Câu đáp nào tự nhiên nhất?",
-					"en": "Noah says `Great. I'll clean the floor while you heat the oven.` Which reply sounds most natural?"
+					"vi": "Noah nói `I'll clean the floor while you heat the oven` để làm gì?",
+					"en": "Why does Noah say `I'll clean the floor while you heat the oven`?"
 				},
 				"options": [
 					{
-						"vi": "Thank you. Be careful, because it may still be slippery.",
-						"en": "Thank you. Be careful, because it may still be slippery."
+						"vi": "Để xin nghỉ",
+						"en": "To ask for a break"
 					},
 					{
-						"vi": "Everything is ruined.",
-						"en": "Everything is ruined."
+						"vi": "Để nói cậu không muốn nướng",
+						"en": "To say he does not want to bake"
 					},
 					{
-						"vi": "It was an accident.",
-						"en": "It was an accident."
+						"vi": "Để chia việc với mẹ",
+						"en": "To share the work with Mom"
 					},
 					{
-						"vi": "Come quickly!",
-						"en": "Come quickly!"
+						"vi": "Để hỏi mẹ về bố",
+						"en": "To ask Mom about Dad"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Mẹ cảm ơn và dặn.",
-						"en": "Correct. Thanks and a warning."
+						"vi": "Noah không xin nghỉ.",
+						"en": "Noah does not ask for a break."
 					},
 					{
-						"vi": "Đây là lời Noah.",
-						"en": "That is Noah's line."
+						"vi": "Noah vẫn muốn làm bánh.",
+						"en": "Noah still wants to bake."
 					},
 					{
-						"vi": "Không đáp lời nhận việc.",
-						"en": "This does not answer."
+						"vi": "Đúng. Hai mẹ con làm hai việc cùng lúc.",
+						"en": "Correct. They do two jobs at the same time."
 					},
 					{
-						"vi": "Câu mở đầu.",
-						"en": "The opening line."
+						"vi": "Noah không hỏi về bố.",
+						"en": "Noah does not ask about Dad."
+					}
+				]
+			},
+			"speaker": "Noah",
+			"transcript": "Great. I'll clean the floor while you heat the oven.",
+			"scene": "/stories/a-small-surprise/the-broken-cake/bg.webp",
+			"audioUrl": "/stories/a-small-surprise-a2-v4/the-broken-cake/audio/noah-07.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Vì sao Noah phải cẩn thận?",
+			"options": [
+				"Sàn nhà có thể còn trơn",
+				"Lò nướng rất nóng",
+				"Có kính vỡ",
+				"Bố đang về"
+			],
+			"answer": "Sàn nhà có thể còn trơn",
+			"optionFeedback": [
+				"Đúng. Mẹ nói `it may still be slippery`.",
+				"Mẹ nói về sàn nhà, không phải lò.",
+				"Không có kính vỡ trong bài này.",
+				"Mẹ không nói bố đang về."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Vì sao Noah phải cẩn thận?",
+					"en": "Why must Noah be careful?"
+				},
+				"options": [
+					{
+						"vi": "Sàn nhà có thể còn trơn",
+						"en": "The floor may still be slippery"
+					},
+					{
+						"vi": "Lò nướng rất nóng",
+						"en": "The oven is very hot"
+					},
+					{
+						"vi": "Có kính vỡ",
+						"en": "There is broken glass"
+					},
+					{
+						"vi": "Bố đang về",
+						"en": "Dad is coming"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Mẹ nói `it may still be slippery`.",
+						"en": "Correct. Mom says `it may still be slippery`."
+					},
+					{
+						"vi": "Mẹ nói về sàn nhà, không phải lò.",
+						"en": "Mom talks about the floor, not the oven."
+					},
+					{
+						"vi": "Không có kính vỡ trong bài này.",
+						"en": "There is no broken glass in this lesson."
+					},
+					{
+						"vi": "Mẹ không nói bố đang về.",
+						"en": "Mom does not say Dad is coming."
 					}
 				]
 			},

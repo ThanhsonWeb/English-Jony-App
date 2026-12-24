@@ -7,7 +7,7 @@
 		"situation": "Vài tháng sau, Leo và Ryan kể trước lớp hành trình tập đọc sách của mình.",
 		"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
 		"thumbnail": "/stories/ten-minutes-a-day/thumbnails/the-presentation.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -280,81 +280,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Leo và Ryan sắp nói về gì?",
-			"options": [
-				"Một chuyến du lịch",
-				"Thói quen mới của hai bạn",
-				"Một trò chơi mới",
-				"Bài kiểm tra"
-			],
-			"answer": "Thói quen mới của hai bạn",
-			"optionFeedback": [
-				"Thầy nói `habit`.",
-				"Đúng. `their new habit`.",
-				"Không ai nhắc trò chơi.",
-				"Đây là thuyết trình."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Leo và Ryan sắp nói về gì?",
-					"en": "What will they talk about?"
-				},
-				"options": [
-					{
-						"vi": "Một chuyến du lịch",
-						"en": "A trip"
-					},
-					{
-						"vi": "Thói quen mới của hai bạn",
-						"en": "Their new habit"
-					},
-					{
-						"vi": "Một trò chơi mới",
-						"en": "A new game"
-					},
-					{
-						"vi": "Bài kiểm tra",
-						"en": "A test"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Thầy nói `habit`.",
-						"en": "He says `habit`."
-					},
-					{
-						"vi": "Đúng. `their new habit`.",
-						"en": "Correct. A new habit."
-					},
-					{
-						"vi": "Không ai nhắc trò chơi.",
-						"en": "Nobody mentions games."
-					},
-					{
-						"vi": "Đây là thuyết trình.",
-						"en": "This is a presentation."
-					}
-				]
-			},
-			"speaker": "Mr. Daniel",
-			"transcript": "Today, Leo and Ryan are going to tell us about their new habit.",
-			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +327,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-01.mp3"
 		},
 		{
-			"id": 4,
+			"id": 3,
 			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói câu này để làm gì?",
-			"options": [
-				"Để kết thúc bài nói",
-				"Để xin nghỉ",
-				"Để chào và giới thiệu đề tài",
-				"Để hỏi giờ"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để chào và giới thiệu đề tài",
+			"question": "Leo và Ryan sẽ nói về điều gì?",
+			"options": [
+				"Món ăn yêu thích",
+				"Một chuyến đi học",
+				"Một trò chơi mới",
+				"Đọc sách mười phút mỗi ngày"
+			],
+			"answer": "Đọc sách mười phút mỗi ngày",
 			"optionFeedback": [
-				"Đây là phần mở đầu.",
-				"Leo không xin nghỉ.",
-				"Đúng. `We want to talk about…`",
-				"Câu này không hỏi giờ."
+				"Họ không nói về đồ ăn.",
+				"Họ không nói về chuyến đi.",
+				"Họ không nói về trò chơi.",
+				"Đúng. Leo nói `reading for ten minutes a day`."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +360,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Leo nói câu này để làm gì?",
-					"en": "Why does Leo say this?"
+					"vi": "Leo và Ryan sẽ nói về điều gì?",
+					"en": "What are Leo and Ryan going to talk about?"
 				},
 				"options": [
 					{
-						"vi": "Để kết thúc bài nói",
-						"en": "To end the talk"
+						"vi": "Món ăn yêu thích",
+						"en": "Their favorite food"
 					},
 					{
-						"vi": "Để xin nghỉ",
-						"en": "To ask for a break"
+						"vi": "Một chuyến đi học",
+						"en": "A school trip"
 					},
 					{
-						"vi": "Để chào và giới thiệu đề tài",
-						"en": "To greet and introduce the topic"
+						"vi": "Một trò chơi mới",
+						"en": "A new game"
 					},
 					{
-						"vi": "Để hỏi giờ",
-						"en": "To ask the time"
+						"vi": "Đọc sách mười phút mỗi ngày",
+						"en": "Reading for ten minutes a day"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đây là phần mở đầu.",
-						"en": "This is the start."
+						"vi": "Họ không nói về đồ ăn.",
+						"en": "They do not talk about food."
 					},
 					{
-						"vi": "Leo không xin nghỉ.",
-						"en": "He does not."
+						"vi": "Họ không nói về chuyến đi.",
+						"en": "They do not talk about a trip."
 					},
 					{
-						"vi": "Đúng. `We want to talk about…`",
-						"en": "Correct. He opens the talk."
+						"vi": "Họ không nói về trò chơi.",
+						"en": "They do not talk about a game."
 					},
 					{
-						"vi": "Câu này không hỏi giờ.",
-						"en": "This is not about time."
+						"vi": "Đúng. Leo nói `reading for ten minutes a day`.",
+						"en": "Correct. Leo says `reading for ten minutes a day`."
 					}
 				]
 			},
@@ -477,7 +406,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-01.mp3"
 		},
 		{
-			"id": 5,
+			"id": 4,
 			"dialogueLineId": 3,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -492,33 +421,112 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“ago” = trước đây.",
+						"`months ago` = vài tháng trước. Nói về chuyện đã xảy ra trong quá khứ.",
 						"“because” = vì.",
 						"“sleepy” = buồn ngủ."
 					],
 					"en": [
-						"“ago” means before now.",
+						"`months ago` means some months in the past. It talks about earlier time.",
 						"“because” gives a reason.",
 						"“sleepy” means wanting sleep."
 					]
 				}
 			},
 			"parts": [
-				"A few months ",
+				"A few ",
 				", I didn't like books ",
 				" they made me ",
 				"."
 			],
 			"answers": [
-				"ago",
+				"months ago",
 				"because",
 				"sleepy"
 			],
 			"blankFeedback": [
-				"“ago” = trước đây.",
+				"`months ago` = vài tháng trước. Nói về chuyện đã xảy ra trong quá khứ.",
 				"“because” = vì.",
 				"“sleepy” = buồn ngủ."
 			],
+			"speaker": "Ryan",
+			"transcript": "A few months ago, I didn't like books because they made me sleepy.",
+			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-01.mp3"
+		},
+		{
+			"id": 5,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				2,
+				3
+			],
+			"question": "Trước đây vì sao Ryan không thích sách?",
+			"options": [
+				"Sách làm cậu buồn ngủ",
+				"Sách quá đắt",
+				"Sách quá nặng",
+				"Cậu không có thời gian"
+			],
+			"answer": "Sách làm cậu buồn ngủ",
+			"optionFeedback": [
+				"Đúng. Ryan nói `they made me sleepy`.",
+				"Ryan không nhắc đến giá.",
+				"Ryan không nói sách nặng ở đây.",
+				"Ryan không nói mình bận."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Trước đây vì sao Ryan không thích sách?",
+					"en": "Why didn't Ryan like books before?"
+				},
+				"options": [
+					{
+						"vi": "Sách làm cậu buồn ngủ",
+						"en": "Books made him sleepy"
+					},
+					{
+						"vi": "Sách quá đắt",
+						"en": "Books were too expensive"
+					},
+					{
+						"vi": "Sách quá nặng",
+						"en": "Books were too heavy"
+					},
+					{
+						"vi": "Cậu không có thời gian",
+						"en": "He had no time"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Đúng. Ryan nói `they made me sleepy`.",
+						"en": "Correct. Ryan says `they made me sleepy`."
+					},
+					{
+						"vi": "Ryan không nhắc đến giá.",
+						"en": "Ryan does not mention price."
+					},
+					{
+						"vi": "Ryan không nói sách nặng ở đây.",
+						"en": "Ryan does not say heavy here."
+					},
+					{
+						"vi": "Ryan không nói mình bận.",
+						"en": "Ryan does not say he was busy."
+					}
+				]
+			},
 			"speaker": "Ryan",
 			"transcript": "A few months ago, I didn't like books because they made me sleepy.",
 			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
@@ -574,23 +582,23 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 4,
+			"dialogueLineId": 5,
 			"type": "multipleChoice",
-			"quizType": "comprehension",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy đã làm gì?",
+			"question": "Ryan nói `Leo didn't laugh at me` để làm gì?",
 			"options": [
-				"Đưa một cuốn sách cũ và bảo thử",
-				"Mua sách mới cho lớp",
-				"Bắt đọc trong lớp",
-				"Cho hai bạn điểm thấp"
+				"Để nhờ Leo giúp",
+				"Để phàn nàn về Leo",
+				"Để cảm ơn Leo vì đã tử tế",
+				"Để nói cậu đang giận"
 			],
-			"answer": "Đưa một cuốn sách cũ và bảo thử",
+			"answer": "Để cảm ơn Leo vì đã tử tế",
 			"optionFeedback": [
-				"Đúng. `gave us an old book`.",
-				"Sách là sách cũ.",
-				"Hai bạn đọc ở nhà.",
-				"Không ai nhắc điểm."
+				"Ryan không nhờ giúp ở câu này.",
+				"Ryan không phàn nàn, cậu đang biết ơn.",
+				"Đúng. Leo đã không cười khi Ryan bỏ cuộc.",
+				"Ryan không giận."
 			],
 			"localized": {
 				"title": {
@@ -602,50 +610,50 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy đã làm gì?",
-					"en": "What did the teacher do?"
+					"vi": "Ryan nói `Leo didn't laugh at me` để làm gì?",
+					"en": "Why does Ryan say `Leo didn't laugh at me`?"
 				},
 				"options": [
 					{
-						"vi": "Đưa một cuốn sách cũ và bảo thử",
-						"en": "Gave them a book to try"
+						"vi": "Để nhờ Leo giúp",
+						"en": "To ask Leo for help"
 					},
 					{
-						"vi": "Mua sách mới cho lớp",
-						"en": "Bought new books"
+						"vi": "Để phàn nàn về Leo",
+						"en": "To complain about Leo"
 					},
 					{
-						"vi": "Bắt đọc trong lớp",
-						"en": "Made them read in class"
+						"vi": "Để cảm ơn Leo vì đã tử tế",
+						"en": "To thank Leo for being kind"
 					},
 					{
-						"vi": "Cho hai bạn điểm thấp",
-						"en": "Gave a low mark"
+						"vi": "Để nói cậu đang giận",
+						"en": "To say he is angry"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `gave us an old book`.",
-						"en": "Correct. An old book."
+						"vi": "Ryan không nhờ giúp ở câu này.",
+						"en": "Ryan is not asking for help here."
 					},
 					{
-						"vi": "Sách là sách cũ.",
-						"en": "It was an old book."
+						"vi": "Ryan không phàn nàn, cậu đang biết ơn.",
+						"en": "Ryan is not complaining, he is grateful."
 					},
 					{
-						"vi": "Hai bạn đọc ở nhà.",
-						"en": "They read at home."
+						"vi": "Đúng. Leo đã không cười khi Ryan bỏ cuộc.",
+						"en": "Correct. Leo did not laugh when Ryan gave up."
 					},
 					{
-						"vi": "Không ai nhắc điểm.",
-						"en": "Nobody mentions marks."
+						"vi": "Ryan không giận.",
+						"en": "Ryan is not angry."
 					}
 				]
 			},
-			"speaker": "Leo",
-			"transcript": "Our teacher gave us an old book and asked us to try.",
+			"speaker": "Ryan",
+			"transcript": "I gave up after one night, but Leo didn't laugh at me.",
 			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-02.mp3"
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-02.mp3"
 		},
 		{
 			"id": 8,
@@ -711,31 +719,31 @@
 				},
 				"blankFeedback": {
 					"vi": [
+						"`easier than` = dễ hơn. Mười phút dễ hơn Ryan nghĩ.",
 						"“expected” = đã nghĩ.",
-						"“although” = mặc dù.",
 						"“hard” = khó."
 					],
 					"en": [
+						"`easier than` means less hard. Ten minutes was less hard than Ryan thought.",
 						"“expected” means thought before.",
-						"“although” adds a surprising fact.",
 						"“hard” means difficult."
 					]
 				}
 			},
 			"parts": [
-				"Ten minutes was easier than I ",
-				", ",
-				" some words were ",
+				"Ten minutes was ",
+				" I ",
+				", although some words were ",
 				"."
 			],
 			"answers": [
+				"easier than",
 				"expected",
-				"although",
 				"hard"
 			],
 			"blankFeedback": [
+				"`easier than` = dễ hơn. Mười phút dễ hơn Ryan nghĩ.",
 				"“expected” = đã nghĩ.",
-				"“although” = mặc dù.",
 				"“hard” = khó."
 			],
 			"speaker": "Ryan",
@@ -749,19 +757,23 @@
 			"type": "multipleChoice",
 			"quizType": "grammar",
 			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `Ten minutes was ___ than I expected.`",
-			"options": [
-				"`more easy`",
-				"`easyer`",
-				"`easiest`",
-				"`easier`"
+			"playLineIds": [
+				6,
+				7
 			],
-			"answer": "`easier`",
+			"question": "Chọn từ đúng: `The red bag is ___ than the blue bag.`",
+			"options": [
+				"`cheap`",
+				"`cheaper`",
+				"`more cheap`",
+				"`cheapest`"
+			],
+			"answer": "`cheaper`",
 			"optionFeedback": [
-				"`easy` thêm `-er` ở đây.",
-				"Phải đổi y thành i.",
-				"`easiest` là “dễ nhất”.",
-				"Đúng. `easy` đổi y thành `i` rồi thêm `-er`."
+				"`cheap` là dạng gốc, chưa so sánh.",
+				"Đúng. Từ ngắn thêm -er để so sánh hơn: `cheaper than`.",
+				"Từ ngắn như cheap không dùng `more`.",
+				"`cheapest` là so sánh nhất, không đi với `than`."
 			],
 			"localized": {
 				"title": {
@@ -773,43 +785,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `Ten minutes was ___ than I expected.`",
-					"en": "Choose the correct word: `Ten minutes was ___ than I expected.`"
+					"vi": "Chọn từ đúng: `The red bag is ___ than the blue bag.`",
+					"en": "Choose the correct word: `The red bag is ___ than the blue bag.`"
 				},
 				"options": [
 					{
-						"vi": "`more easy`",
-						"en": "`more easy`"
+						"vi": "`cheap`",
+						"en": "`cheap`"
 					},
 					{
-						"vi": "`easyer`",
-						"en": "`easyer`"
+						"vi": "`cheaper`",
+						"en": "`cheaper`"
 					},
 					{
-						"vi": "`easiest`",
-						"en": "`easiest`"
+						"vi": "`more cheap`",
+						"en": "`more cheap`"
 					},
 					{
-						"vi": "`easier`",
-						"en": "`easier`"
+						"vi": "`cheapest`",
+						"en": "`cheapest`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "`easy` thêm `-er` ở đây.",
-						"en": "`easy` takes `-er` here."
+						"vi": "`cheap` là dạng gốc, chưa so sánh.",
+						"en": "`cheap` is the base form, not a comparison."
 					},
 					{
-						"vi": "Phải đổi y thành i.",
-						"en": "Change y to i."
+						"vi": "Đúng. Từ ngắn thêm -er để so sánh hơn: `cheaper than`.",
+						"en": "Correct. Short words add -er to compare: `cheaper than`."
 					},
 					{
-						"vi": "`easiest` là “dễ nhất”.",
-						"en": "`easiest` is for more than two."
+						"vi": "Từ ngắn như cheap không dùng `more`.",
+						"en": "Short words like cheap do not use `more`."
 					},
 					{
-						"vi": "Đúng. `easy` đổi y thành `i` rồi thêm `-er`.",
-						"en": "Correct. `easy` changes y to `i` and adds `-er`."
+						"vi": "`cheapest` là so sánh nhất, không đi với `than`.",
+						"en": "`cheapest` is the superlative and does not take `than`."
 					}
 				]
 			},
@@ -930,30 +942,30 @@
 				},
 				"blankFeedback": {
 					"vi": [
-						"“start” = bắt đầu.",
+						"`should start` = nên bắt đầu. Ryan đưa ra lời khuyên.",
 						"“if” = nếu.",
 						"“enjoy” = thích thú."
 					],
 					"en": [
-						"“start” means begin.",
+						"`should start` means ought to begin. Ryan gives advice.",
 						"“if” sets a condition.",
 						"“enjoy” means like."
 					]
 				}
 			},
 			"parts": [
-				"I think you should ",
+				"I think you ",
 				" small ",
 				" you want to ",
 				" it."
 			],
 			"answers": [
-				"start",
+				"should start",
 				"if",
 				"enjoy"
 			],
 			"blankFeedback": [
-				"“start” = bắt đầu.",
+				"`should start` = nên bắt đầu. Ryan đưa ra lời khuyên.",
 				"“if” = nếu.",
 				"“enjoy” = thích thú."
 			],
@@ -966,21 +978,25 @@
 			"id": 14,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `I think you ___ start small.`",
-			"options": [
-				"`should to`",
-				"`should`",
-				"`shoulds`",
-				"`should starting`"
+			"quizType": "response",
+			"showGrammarBeforeQuestion": false,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "`should`",
+			"question": "Thầy hỏi `How do you feel about reading now?` Câu đáp nào hợp nhất?",
+			"options": [
+				"It is a very long story.",
+				"I read ten books.",
+				"Please open the window.",
+				"I enjoy it more now."
+			],
+			"answer": "I enjoy it more now.",
 			"optionFeedback": [
-				"Sau `should` không thêm `to`.",
-				"Đúng. `should` + động từ = nên làm.",
-				"`should` không thêm -s.",
-				"Sau `should` dùng động từ gốc."
+				"Câu này không nói về cảm xúc.",
+				"Câu này nói về số sách, không phải cảm xúc.",
+				"Câu này không liên quan.",
+				"Đúng. Ryan cho biết cảm xúc của mình."
 			],
 			"localized": {
 				"title": {
@@ -992,43 +1008,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Chọn từ đúng: `I think you ___ start small.`",
-					"en": "Choose the correct word: `I think you ___ start small.`"
+					"vi": "Thầy hỏi `How do you feel about reading now?` Câu đáp nào hợp nhất?",
+					"en": "Mr. Daniel asks `How do you feel about reading now?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "`should to`",
-						"en": "`should to`"
+						"vi": "It is a very long story.",
+						"en": "It is a very long story."
 					},
 					{
-						"vi": "`should`",
-						"en": "`should`"
+						"vi": "I read ten books.",
+						"en": "I read ten books."
 					},
 					{
-						"vi": "`shoulds`",
-						"en": "`shoulds`"
+						"vi": "Please open the window.",
+						"en": "Please open the window."
 					},
 					{
-						"vi": "`should starting`",
-						"en": "`should starting`"
+						"vi": "I enjoy it more now.",
+						"en": "I enjoy it more now."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Sau `should` không thêm `to`.",
-						"en": "Do not add `to` after `should`."
+						"vi": "Câu này không nói về cảm xúc.",
+						"en": "This does not say how he feels."
 					},
 					{
-						"vi": "Đúng. `should` + động từ = nên làm.",
-						"en": "Correct. `should` plus a verb gives advice."
+						"vi": "Câu này nói về số sách, không phải cảm xúc.",
+						"en": "This is about the number of books, not feelings."
 					},
 					{
-						"vi": "`should` không thêm -s.",
-						"en": "`should` never takes -s."
+						"vi": "Câu này không liên quan.",
+						"en": "This is not related."
 					},
 					{
-						"vi": "Sau `should` dùng động từ gốc.",
-						"en": "Use the base verb."
+						"vi": "Đúng. Ryan cho biết cảm xúc của mình.",
+						"en": "Correct. Ryan says how he feels."
 					}
 				]
 			},
@@ -1087,98 +1103,23 @@
 		},
 		{
 			"id": 16,
-			"dialogueLineId": 11,
-			"type": "multipleChoice",
-			"quizType": "response",
-			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói `I think you should start small if you want to enjoy it.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Today we talk about books.",
-				"I gave up after one night.",
-				"That's good advice. Did anything else change after you started?",
-				"We wrote new words."
-			],
-			"answer": "That's good advice. Did anything else change after you started?",
-			"optionFeedback": [
-				"Đây là phần mở đầu.",
-				"Đây là lời Ryan.",
-				"Đúng. Thầy khen và hỏi tiếp.",
-				"Đây là lời Leo."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Ryan nói `I think you should start small if you want to enjoy it.` Câu đáp nào tự nhiên nhất?",
-					"en": "Ryan says `I think you should start small if you want to enjoy it.` Which reply sounds most natural?"
-				},
-				"options": [
-					{
-						"vi": "Today we talk about books.",
-						"en": "Today we talk about books."
-					},
-					{
-						"vi": "I gave up after one night.",
-						"en": "I gave up after one night."
-					},
-					{
-						"vi": "That's good advice. Did anything else change after you started?",
-						"en": "That's good advice. Did anything else change after you started?"
-					},
-					{
-						"vi": "We wrote new words.",
-						"en": "We wrote new words."
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đây là phần mở đầu.",
-						"en": "This is the opening."
-					},
-					{
-						"vi": "Đây là lời Ryan.",
-						"en": "That is Ryan's line."
-					},
-					{
-						"vi": "Đúng. Thầy khen và hỏi tiếp.",
-						"en": "Correct. He praises and asks more."
-					},
-					{
-						"vi": "Đây là lời Leo.",
-						"en": "That is Leo's line."
-					}
-				]
-			},
-			"speaker": "Mr. Daniel",
-			"transcript": "That's good advice. Did anything else change after you started?",
-			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
-			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/mr-daniel-03.mp3"
-		},
-		{
-			"id": 17,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Ryan nói câu này để làm gì?",
+			"question": "Điều gì thay đổi sau khi các bạn bắt đầu?",
 			"options": [
-				"Để xin sách mới",
-				"Để than sách dài",
-				"Để hỏi thầy",
-				"Để kể thêm những thay đổi"
+				"Ryan chuyển sang trường mới",
+				"Tiếng Anh của Ryan tốt hơn và cậu đọc xong sách",
+				"Leo làm mất cuốn sách",
+				"Thầy đổi lớp"
 			],
-			"answer": "Để kể thêm những thay đổi",
+			"answer": "Tiếng Anh của Ryan tốt hơn và cậu đọc xong sách",
 			"optionFeedback": [
-				"Ryan không xin.",
-				"Ryan đang tự hào.",
-				"Đây là câu trả lời.",
-				"Đúng. Tiếng Anh tốt hơn và đọc hết sách."
+				"Ryan không chuyển trường.",
+				"Đúng. Ryan nói `My English is better` và đã đọc xong sách.",
+				"Cuốn sách không bị mất.",
+				"Thầy không đổi lớp."
 			],
 			"localized": {
 				"title": {
@@ -1190,43 +1131,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Ryan nói câu này để làm gì?",
-					"en": "Why does Ryan say this?"
+					"vi": "Điều gì thay đổi sau khi các bạn bắt đầu?",
+					"en": "What changed after they started?"
 				},
 				"options": [
 					{
-						"vi": "Để xin sách mới",
-						"en": "To ask for a new book"
+						"vi": "Ryan chuyển sang trường mới",
+						"en": "Ryan moved to a new school"
 					},
 					{
-						"vi": "Để than sách dài",
-						"en": "To complain"
+						"vi": "Tiếng Anh của Ryan tốt hơn và cậu đọc xong sách",
+						"en": "His English got better and he finished the book"
 					},
 					{
-						"vi": "Để hỏi thầy",
-						"en": "To ask the teacher"
+						"vi": "Leo làm mất cuốn sách",
+						"en": "Leo lost his book"
 					},
 					{
-						"vi": "Để kể thêm những thay đổi",
-						"en": "To describe more changes"
+						"vi": "Thầy đổi lớp",
+						"en": "The teacher changed the class"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Ryan không xin.",
-						"en": "He does not."
+						"vi": "Ryan không chuyển trường.",
+						"en": "Ryan did not move schools."
 					},
 					{
-						"vi": "Ryan đang tự hào.",
-						"en": "He is proud."
+						"vi": "Đúng. Ryan nói `My English is better` và đã đọc xong sách.",
+						"en": "Correct. Ryan says `My English is better` and he finished the book."
 					},
 					{
-						"vi": "Đây là câu trả lời.",
-						"en": "This is an answer."
+						"vi": "Cuốn sách không bị mất.",
+						"en": "The book was not lost."
 					},
 					{
-						"vi": "Đúng. Tiếng Anh tốt hơn và đọc hết sách.",
-						"en": "Correct. He lists the changes."
+						"vi": "Thầy không đổi lớp.",
+						"en": "The teacher did not change the class."
 					}
 				]
 			},
@@ -1236,7 +1177,7 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/ryan-05.mp3"
 		},
 		{
-			"id": 18,
+			"id": 17,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1284,24 +1225,28 @@
 			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-05.mp3"
 		},
 		{
-			"id": 19,
-			"dialogueLineId": 14,
+			"id": 18,
+			"dialogueLineId": 13,
 			"type": "multipleChoice",
-			"quizType": "response",
+			"quizType": "intent",
 			"showGrammarBeforeQuestion": false,
-			"question": "Leo nói `A small habit can help you do something that looks very difficult.` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Thank you both. Your story was clear, honest and easy to understand.",
-				"Are you going to talk?",
-				"I didn't like books.",
-				"Good morning."
+			"playLineIds": [
+				12,
+				13
 			],
-			"answer": "Thank you both. Your story was clear, honest and easy to understand.",
+			"question": "Leo nói `A small habit can help you do something that looks very difficult` để làm gì?",
+			"options": [
+				"Để cho thấy thói quen nhỏ có thể tạo kết quả lớn",
+				"Để nói đọc sách dễ với mọi người",
+				"Để xin bài kiểm tra dài hơn",
+				"Để đổi chủ đề"
+			],
+			"answer": "Để cho thấy thói quen nhỏ có thể tạo kết quả lớn",
 			"optionFeedback": [
-				"Đúng. Thầy khen bài nói.",
-				"Hai bạn nói xong rồi.",
-				"Đây là lời Ryan.",
-				"Đây là câu chào đầu."
+				"Đúng. Leo muốn nói thói quen nhỏ giúp làm việc khó.",
+				"Leo không nói điều này dễ với mọi người.",
+				"Leo không xin bài kiểm tra.",
+				"Leo vẫn nói về thói quen đọc."
 			],
 			"localized": {
 				"title": {
@@ -1313,43 +1258,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Leo nói `A small habit can help you do something that looks very difficult.` Câu đáp nào tự nhiên nhất?",
-					"en": "Leo says `A small habit can help you do something that looks very difficult.` Which reply sounds most natural?"
+					"vi": "Leo nói `A small habit can help you do something that looks very difficult` để làm gì?",
+					"en": "Why does Leo say `A small habit can help you do something that looks very difficult`?"
 				},
 				"options": [
 					{
-						"vi": "Thank you both. Your story was clear, honest and easy to understand.",
-						"en": "Thank you both. Your story was clear, honest and easy to understand."
+						"vi": "Để cho thấy thói quen nhỏ có thể tạo kết quả lớn",
+						"en": "To show small habits can lead to big results"
 					},
 					{
-						"vi": "Are you going to talk?",
-						"en": "Are you going to talk?"
+						"vi": "Để nói đọc sách dễ với mọi người",
+						"en": "To say reading is easy for everyone"
 					},
 					{
-						"vi": "I didn't like books.",
-						"en": "I didn't like books."
+						"vi": "Để xin bài kiểm tra dài hơn",
+						"en": "To ask for a longer test"
 					},
 					{
-						"vi": "Good morning.",
-						"en": "Good morning."
+						"vi": "Để đổi chủ đề",
+						"en": "To change the topic"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. Thầy khen bài nói.",
-						"en": "Correct. He praises the talk."
+						"vi": "Đúng. Leo muốn nói thói quen nhỏ giúp làm việc khó.",
+						"en": "Correct. Leo means small habits help with hard tasks."
 					},
 					{
-						"vi": "Hai bạn nói xong rồi.",
-						"en": "They have finished."
+						"vi": "Leo không nói điều này dễ với mọi người.",
+						"en": "Leo does not say it is easy for everyone."
 					},
 					{
-						"vi": "Đây là lời Ryan.",
-						"en": "That is Ryan's line."
+						"vi": "Leo không xin bài kiểm tra.",
+						"en": "Leo does not ask for a test."
 					},
 					{
-						"vi": "Đây là câu chào đầu.",
-						"en": "This is the greeting."
+						"vi": "Leo vẫn nói về thói quen đọc.",
+						"en": "Leo is still talking about the reading habit."
+					}
+				]
+			},
+			"speaker": "Leo",
+			"transcript": "A small habit can help you do something that looks very difficult.",
+			"scene": "/stories/ten-minutes-a-day/the-presentation/bg.webp",
+			"audioUrl": "/stories/ten-minutes-a-day-a2-v4/the-presentation/audio/leo-05.mp3"
+		},
+		{
+			"id": 19,
+			"dialogueLineId": 14,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Thầy Daniel nói câu chuyện thế nào?",
+			"options": [
+				"Dài và chán",
+				"Vui và ồn",
+				"Rõ ràng, thật thà và dễ hiểu",
+				"Buồn và chậm"
+			],
+			"answer": "Rõ ràng, thật thà và dễ hiểu",
+			"optionFeedback": [
+				"Thầy không nói chán.",
+				"Thầy không nói ồn.",
+				"Đúng. Thầy khen câu chuyện rõ ràng, thật thà.",
+				"Thầy không nói buồn."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Thầy Daniel nói câu chuyện thế nào?",
+					"en": "How does Mr. Daniel describe the story?"
+				},
+				"options": [
+					{
+						"vi": "Dài và chán",
+						"en": "Long and boring"
+					},
+					{
+						"vi": "Vui và ồn",
+						"en": "Funny and loud"
+					},
+					{
+						"vi": "Rõ ràng, thật thà và dễ hiểu",
+						"en": "Clear, honest and easy to understand"
+					},
+					{
+						"vi": "Buồn và chậm",
+						"en": "Sad and slow"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Thầy không nói chán.",
+						"en": "He does not say boring."
+					},
+					{
+						"vi": "Thầy không nói ồn.",
+						"en": "He does not say loud."
+					},
+					{
+						"vi": "Đúng. Thầy khen câu chuyện rõ ràng, thật thà.",
+						"en": "Correct. He praises it as clear and honest."
+					},
+					{
+						"vi": "Thầy không nói buồn.",
+						"en": "He does not say sad."
 					}
 				]
 			},

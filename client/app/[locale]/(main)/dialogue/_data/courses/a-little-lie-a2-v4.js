@@ -20,7 +20,7 @@ const lieA2V4Course = {
 	id: courseConfig.courseId,
 	contentType: "story",
 	heroImage: lessonDrafts[0].metadata.scene,
-	image: "/stories/a-little-lie/thumbnails/the-broken-window.png",
+	image: "/stories/a-little-lie/thumbnails/the-broken-window.webp",
 	title: courseConfig.title,
 	description: courseConfig.description,
 	localized: {

@@ -7,7 +7,7 @@
 		"situation": "Mizuki bảo Naruto lấy cuộn giấy cấm để đậu kỳ thi, và dặn giữ bí mật.",
 		"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
 		"thumbnail": "/stories/naruto-season-1/thumbnails/the-forbidden-scroll.webp",
-		"a2ContentRulesVersion": 4,
+		"a2ContentRulesVersion": 5,
 		"localizationVersion": 1,
 		"localized": {
 			"courseTitle": {
@@ -247,31 +247,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“heard” = đã nghe.",
-						"“pass” = đậu.",
-						"“test” = bài thi."
+						"`pass the test` = đậu bài kiểm tra. Naruto đã thi trượt."
 					],
 					"en": [
 						"“heard” is the past of hear.",
-						"“pass” means succeed.",
-						"“test” checks what you know."
+						"`pass the test` means succeed in the exam. Naruto failed."
 					]
 				}
 			},
 			"parts": [
 				"Naruto, I ",
 				" that you didn't ",
-				" the ",
 				"."
 			],
 			"answers": [
 				"heard",
-				"pass",
-				"test"
+				"pass the test"
 			],
 			"blankFeedback": [
 				"“heard” = đã nghe.",
-				"“pass” = đậu.",
-				"“test” = bài thi."
+				"`pass the test` = đậu bài kiểm tra. Naruto đã thi trượt."
 			],
 			"speaker": "Mizuki",
 			"transcript": "Naruto, I heard that you didn't pass the test.",
@@ -280,81 +275,6 @@
 		},
 		{
 			"id": 2,
-			"dialogueLineId": 1,
-			"type": "multipleChoice",
-			"quizType": "comprehension",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mizuki đã nghe chuyện gì?",
-			"options": [
-				"Naruto bị ốm",
-				"Naruto thi trượt",
-				"Naruto chuyển nhà",
-				"Naruto đã đậu"
-			],
-			"answer": "Naruto thi trượt",
-			"optionFeedback": [
-				"Chưa đúng. `you didn't pass the test`.",
-				"Đúng. `you didn't pass the test`.",
-				"Chưa đúng. `you didn't pass the test`.",
-				"Chưa đúng. `you didn't pass the test`."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Mizuki đã nghe chuyện gì?",
-					"en": "What has Mizuki heard?"
-				},
-				"options": [
-					{
-						"vi": "Naruto bị ốm",
-						"en": "Naruto is ill"
-					},
-					{
-						"vi": "Naruto thi trượt",
-						"en": "Naruto failed"
-					},
-					{
-						"vi": "Naruto chuyển nhà",
-						"en": "Naruto moved"
-					},
-					{
-						"vi": "Naruto đã đậu",
-						"en": "Naruto passed"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Chưa đúng. `you didn't pass the test`.",
-						"en": "Not quite. He heard Naruto failed."
-					},
-					{
-						"vi": "Đúng. `you didn't pass the test`.",
-						"en": "Correct. He heard Naruto failed."
-					},
-					{
-						"vi": "Chưa đúng. `you didn't pass the test`.",
-						"en": "Not quite. He heard Naruto failed."
-					},
-					{
-						"vi": "Chưa đúng. `you didn't pass the test`.",
-						"en": "Not quite. He heard Naruto failed."
-					}
-				]
-			},
-			"speaker": "Mizuki",
-			"transcript": "Naruto, I heard that you didn't pass the test.",
-			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-01.mp3"
-		},
-		{
-			"id": 3,
 			"dialogueLineId": 2,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -402,24 +322,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-01.mp3"
 		},
 		{
-			"id": 4,
-			"dialogueLineId": 3,
+			"id": 3,
+			"dialogueLineId": 2,
 			"type": "multipleChoice",
-			"quizType": "intent",
+			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Mizuki nói câu này để làm gì?",
-			"options": [
-				"Để khuyên cậu nghỉ",
-				"Để gọi thầy Iruka",
-				"Để dụ Naruto nghe theo",
-				"Để mắng cậu"
+			"playLineIds": [
+				1,
+				2
 			],
-			"answer": "Để dụ Naruto nghe theo",
+			"question": "Vì sao Naruto buồn?",
+			"options": [
+				"Cậu thi trượt dù đã cố gắng",
+				"Cậu làm mất băng trán",
+				"Cậu cô đơn ở nhà",
+				"Cậu bị lỡ bữa trưa"
+			],
+			"answer": "Cậu thi trượt dù đã cố gắng",
 			"optionFeedback": [
-				"Chưa đúng. Ông ta đang dụ cậu.",
-				"Chưa đúng. Ông ta đang dụ cậu.",
-				"Đúng. Ông ta đang dụ cậu.",
-				"Chưa đúng. Ông ta đang dụ cậu."
+				"Đúng. Naruto nói `I tried so hard`.",
+				"Naruto không nói mất băng trán.",
+				"Naruto không nói về ở nhà.",
+				"Naruto không nói về bữa trưa."
 			],
 			"localized": {
 				"title": {
@@ -431,43 +355,118 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mizuki nói câu này để làm gì?",
-					"en": "Why does Mizuki say this?"
+					"vi": "Vì sao Naruto buồn?",
+					"en": "Why was Naruto sad?"
 				},
 				"options": [
 					{
-						"vi": "Để khuyên cậu nghỉ",
-						"en": "To tell him to rest"
+						"vi": "Cậu thi trượt dù đã cố gắng",
+						"en": "He failed even though he tried hard"
 					},
 					{
-						"vi": "Để gọi thầy Iruka",
-						"en": "To call Iruka"
+						"vi": "Cậu làm mất băng trán",
+						"en": "He lost his headband"
 					},
 					{
-						"vi": "Để dụ Naruto nghe theo",
-						"en": "To tempt Naruto"
+						"vi": "Cậu cô đơn ở nhà",
+						"en": "He was lonely at home"
 					},
 					{
-						"vi": "Để mắng cậu",
-						"en": "To scold him"
+						"vi": "Cậu bị lỡ bữa trưa",
+						"en": "He missed lunch"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Ông ta đang dụ cậu.",
-						"en": "Not quite. He is luring the boy."
+						"vi": "Đúng. Naruto nói `I tried so hard`.",
+						"en": "Correct. Naruto says `I tried so hard`."
 					},
 					{
-						"vi": "Chưa đúng. Ông ta đang dụ cậu.",
-						"en": "Not quite. He is luring the boy."
+						"vi": "Naruto không nói mất băng trán.",
+						"en": "Naruto does not say he lost his headband."
 					},
 					{
-						"vi": "Đúng. Ông ta đang dụ cậu.",
-						"en": "Correct. He is luring the boy."
+						"vi": "Naruto không nói về ở nhà.",
+						"en": "Naruto does not talk about being at home."
 					},
 					{
-						"vi": "Chưa đúng. Ông ta đang dụ cậu.",
-						"en": "Not quite. He is luring the boy."
+						"vi": "Naruto không nói về bữa trưa.",
+						"en": "Naruto does not talk about lunch."
+					}
+				]
+			},
+			"speaker": "Naruto",
+			"transcript": "Yes. I was really sad because I tried so hard.",
+			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-01.mp3"
+		},
+		{
+			"id": 4,
+			"dialogueLineId": 3,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mizuki nói `I know another way to pass` để làm gì?",
+			"options": [
+				"Để nói bài kiểm tra đã xong",
+				"Để bảo Naruto bỏ cuộc",
+				"Để đưa cho Naruto một cách khác",
+				"Để xin tiền Naruto"
+			],
+			"answer": "Để đưa cho Naruto một cách khác",
+			"optionFeedback": [
+				"Mizuki không nói bài kiểm tra xong.",
+				"Mizuki không bảo bỏ cuộc.",
+				"Đúng. Mizuki gợi ý một cách khác.",
+				"Mizuki không xin tiền."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mizuki nói `I know another way to pass` để làm gì?",
+					"en": "Why does Mizuki say `I know another way to pass`?"
+				},
+				"options": [
+					{
+						"vi": "Để nói bài kiểm tra đã xong",
+						"en": "To say the test is over"
+					},
+					{
+						"vi": "Để bảo Naruto bỏ cuộc",
+						"en": "To tell Naruto to give up"
+					},
+					{
+						"vi": "Để đưa cho Naruto một cách khác",
+						"en": "To offer Naruto another way"
+					},
+					{
+						"vi": "Để xin tiền Naruto",
+						"en": "To ask Naruto for money"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mizuki không nói bài kiểm tra xong.",
+						"en": "Mizuki does not say the test is over."
+					},
+					{
+						"vi": "Mizuki không bảo bỏ cuộc.",
+						"en": "Mizuki does not tell him to give up."
+					},
+					{
+						"vi": "Đúng. Mizuki gợi ý một cách khác.",
+						"en": "Correct. Mizuki suggests another way."
+					},
+					{
+						"vi": "Mizuki không xin tiền.",
+						"en": "Mizuki does not ask for money."
 					}
 				]
 			},
@@ -541,31 +540,26 @@
 				"blankFeedback": {
 					"vi": [
 						"“secret” = bí mật.",
-						"“learn” = học.",
-						"“from” = từ."
+						"`could learn from` = có thể học từ. Mizuki nói Naruto học được từ cuộn giấy."
 					],
 					"en": [
 						"“secret” means hidden from others.",
-						"“learn” means get new knowledge.",
-						"“from” shows where it starts."
+						"`could learn from` means might study using. Mizuki says Naruto can study from the scroll."
 					]
 				}
 			},
 			"parts": [
 				"There is a ",
-				" scroll. You could ",
-				" ",
+				" scroll. You ",
 				" it."
 			],
 			"answers": [
 				"secret",
-				"learn",
-				"from"
+				"could learn from"
 			],
 			"blankFeedback": [
 				"“secret” = bí mật.",
-				"“learn” = học.",
-				"“from” = từ."
+				"`could learn from` = có thể học từ. Mizuki nói Naruto học được từ cuộn giấy."
 			],
 			"speaker": "Mizuki",
 			"transcript": "There is a secret scroll. You could learn from it.",
@@ -574,81 +568,6 @@
 		},
 		{
 			"id": 7,
-			"dialogueLineId": 5,
-			"type": "multipleChoice",
-			"quizType": "grammar",
-			"showGrammarBeforeQuestion": true,
-			"question": "Chọn từ đúng: `There is a secret scroll. You ___ learn from it.`",
-			"options": [
-				"`could`",
-				"`could to`",
-				"`coulds`",
-				"`are could`"
-			],
-			"answer": "`could`",
-			"optionFeedback": [
-				"Đúng. `could` + động từ gốc nói một khả năng.",
-				"Chưa đúng. `could` + động từ gốc nói một khả năng.",
-				"Chưa đúng. `could` + động từ gốc nói một khả năng.",
-				"Chưa đúng. `could` + động từ gốc nói một khả năng."
-			],
-			"localized": {
-				"title": {
-					"vi": "Chọn đáp án đúng",
-					"en": "Choose the correct answer"
-				},
-				"instruction": {
-					"vi": "Chọn một đáp án đúng.",
-					"en": "Choose one correct answer."
-				},
-				"question": {
-					"vi": "Chọn từ đúng: `There is a secret scroll. You ___ learn from it.`",
-					"en": "Choose the correct word: `There is a secret scroll. You ___ learn from it.`"
-				},
-				"options": [
-					{
-						"vi": "`could`",
-						"en": "`could`"
-					},
-					{
-						"vi": "`could to`",
-						"en": "`could to`"
-					},
-					{
-						"vi": "`coulds`",
-						"en": "`coulds`"
-					},
-					{
-						"vi": "`are could`",
-						"en": "`are could`"
-					}
-				],
-				"optionFeedback": [
-					{
-						"vi": "Đúng. `could` + động từ gốc nói một khả năng.",
-						"en": "Correct. `could` plus a base verb shows a possibility."
-					},
-					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói một khả năng.",
-						"en": "Not quite. `could` plus a base verb shows a possibility."
-					},
-					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói một khả năng.",
-						"en": "Not quite. `could` plus a base verb shows a possibility."
-					},
-					{
-						"vi": "Chưa đúng. `could` + động từ gốc nói một khả năng.",
-						"en": "Not quite. `could` plus a base verb shows a possibility."
-					}
-				]
-			},
-			"speaker": "Mizuki",
-			"transcript": "There is a secret scroll. You could learn from it.",
-			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-03.mp3"
-		},
-		{
-			"id": 8,
 			"dialogueLineId": 6,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -696,24 +615,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-03.mp3"
 		},
 		{
-			"id": 9,
+			"id": 8,
 			"dialogueLineId": 6,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Thầy Iruka đã dặn gì?",
-			"options": [
-				"Phải đọc kỹ",
-				"Mang đi học",
-				"Đưa cho Mizuki",
-				"Không được đụng vào"
+			"playLineIds": [
+				5,
+				6
 			],
-			"answer": "Không được đụng vào",
+			"question": "Iruka đã nói gì về cuộn giấy?",
+			"options": [
+				"Đọc nó cẩn thận",
+				"Mang nó đến lớp",
+				"Đưa nó cho Mizuki",
+				"Không được chạm vào nó"
+			],
+			"answer": "Không được chạm vào nó",
 			"optionFeedback": [
-				"Chưa đúng. `we must not touch it`.",
-				"Chưa đúng. `we must not touch it`.",
-				"Chưa đúng. `we must not touch it`.",
-				"Đúng. `we must not touch it`."
+				"Iruka không nói vậy.",
+				"Iruka không nói mang đến lớp.",
+				"Iruka không nói đưa cho Mizuki.",
+				"Đúng. Naruto nói `Iruka said we must not touch it`."
 			],
 			"localized": {
 				"title": {
@@ -725,43 +648,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Thầy Iruka đã dặn gì?",
-					"en": "What did Iruka say?"
+					"vi": "Iruka đã nói gì về cuộn giấy?",
+					"en": "What did Iruka say about the scroll?"
 				},
 				"options": [
 					{
-						"vi": "Phải đọc kỹ",
-						"en": "Read it well"
+						"vi": "Đọc nó cẩn thận",
+						"en": "Read it carefully"
 					},
 					{
-						"vi": "Mang đi học",
-						"en": "Take it to class"
+						"vi": "Mang nó đến lớp",
+						"en": "Bring it to class"
 					},
 					{
-						"vi": "Đưa cho Mizuki",
+						"vi": "Đưa nó cho Mizuki",
 						"en": "Give it to Mizuki"
 					},
 					{
-						"vi": "Không được đụng vào",
+						"vi": "Không được chạm vào nó",
 						"en": "Do not touch it"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `we must not touch it`.",
-						"en": "Not quite. It must not be touched."
+						"vi": "Iruka không nói vậy.",
+						"en": "Iruka does not say that."
 					},
 					{
-						"vi": "Chưa đúng. `we must not touch it`.",
-						"en": "Not quite. It must not be touched."
+						"vi": "Iruka không nói mang đến lớp.",
+						"en": "Iruka does not say bring it to class."
 					},
 					{
-						"vi": "Chưa đúng. `we must not touch it`.",
-						"en": "Not quite. It must not be touched."
+						"vi": "Iruka không nói đưa cho Mizuki.",
+						"en": "Iruka does not say give it to Mizuki."
 					},
 					{
-						"vi": "Đúng. `we must not touch it`.",
-						"en": "Correct. It must not be touched."
+						"vi": "Đúng. Naruto nói `Iruka said we must not touch it`.",
+						"en": "Correct. Naruto says `Iruka said we must not touch it`."
 					}
 				]
 			},
@@ -771,7 +694,157 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-03.mp3"
 		},
 		{
+			"id": 9,
+			"dialogueLineId": 7,
+			"type": "multipleChoice",
+			"quizType": "intent",
+			"showGrammarBeforeQuestion": false,
+			"question": "Mizuki nói `This is a special test` để làm gì?",
+			"options": [
+				"Để dọa Naruto",
+				"Để làm Naruto tin là không sao",
+				"Để nói bài kiểm tra dễ",
+				"Để bảo Naruto đi"
+			],
+			"answer": "Để làm Naruto tin là không sao",
+			"optionFeedback": [
+				"Mizuki không dọa Naruto.",
+				"Đúng. Mizuki đang lừa Naruto.",
+				"Mizuki không nói bài kiểm tra dễ ở đây.",
+				"Mizuki muốn Naruto ở lại."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Mizuki nói `This is a special test` để làm gì?",
+					"en": "Why does Mizuki say `This is a special test`?"
+				},
+				"options": [
+					{
+						"vi": "Để dọa Naruto",
+						"en": "To scare Naruto"
+					},
+					{
+						"vi": "Để làm Naruto tin là không sao",
+						"en": "To make Naruto believe it is okay"
+					},
+					{
+						"vi": "Để nói bài kiểm tra dễ",
+						"en": "To say the test is easy"
+					},
+					{
+						"vi": "Để bảo Naruto đi",
+						"en": "To ask Naruto to leave"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mizuki không dọa Naruto.",
+						"en": "Mizuki is not scaring Naruto."
+					},
+					{
+						"vi": "Đúng. Mizuki đang lừa Naruto.",
+						"en": "Correct. Mizuki is tricking Naruto."
+					},
+					{
+						"vi": "Mizuki không nói bài kiểm tra dễ ở đây.",
+						"en": "Mizuki does not say the test is easy here."
+					},
+					{
+						"vi": "Mizuki muốn Naruto ở lại.",
+						"en": "Mizuki wants Naruto to stay."
+					}
+				]
+			},
+			"speaker": "Mizuki",
+			"transcript": "Don't worry about that. This is a special test.",
+			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-04.mp3"
+		},
+		{
 			"id": 10,
+			"dialogueLineId": 8,
+			"type": "multipleChoice",
+			"quizType": "comprehension",
+			"showGrammarBeforeQuestion": false,
+			"question": "Naruto sẽ thành gì nếu học một kỹ thuật?",
+			"options": [
+				"Một giáo viên",
+				"Hokage",
+				"Một ninja",
+				"Một học sinh lại"
+			],
+			"answer": "Một ninja",
+			"optionFeedback": [
+				"Mizuki không nói giáo viên.",
+				"Mizuki không nói Hokage.",
+				"Đúng. Mizuki nói `you will become a ninja`.",
+				"Mizuki không nói vậy."
+			],
+			"localized": {
+				"title": {
+					"vi": "Chọn đáp án đúng",
+					"en": "Choose the correct answer"
+				},
+				"instruction": {
+					"vi": "Chọn một đáp án đúng.",
+					"en": "Choose one correct answer."
+				},
+				"question": {
+					"vi": "Naruto sẽ thành gì nếu học một kỹ thuật?",
+					"en": "What will Naruto become if he learns one technique?"
+				},
+				"options": [
+					{
+						"vi": "Một giáo viên",
+						"en": "A teacher"
+					},
+					{
+						"vi": "Hokage",
+						"en": "The Hokage"
+					},
+					{
+						"vi": "Một ninja",
+						"en": "A ninja"
+					},
+					{
+						"vi": "Một học sinh lại",
+						"en": "A student again"
+					}
+				],
+				"optionFeedback": [
+					{
+						"vi": "Mizuki không nói giáo viên.",
+						"en": "Mizuki does not say teacher."
+					},
+					{
+						"vi": "Mizuki không nói Hokage.",
+						"en": "Mizuki does not say Hokage."
+					},
+					{
+						"vi": "Đúng. Mizuki nói `you will become a ninja`.",
+						"en": "Correct. Mizuki says `you will become a ninja`."
+					},
+					{
+						"vi": "Mizuki không nói vậy.",
+						"en": "Mizuki does not say that."
+					}
+				]
+			},
+			"speaker": "Mizuki",
+			"transcript": "If you learn one technique, you will become a ninja.",
+			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-05.mp3"
+		},
+		{
+			"id": 11,
 			"dialogueLineId": 9,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -819,7 +892,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-04.mp3"
 		},
 		{
-			"id": 11,
+			"id": 12,
 			"dialogueLineId": 10,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -835,30 +908,30 @@
 				"blankFeedback": {
 					"vi": [
 						"“but” = nhưng.",
-						"“take” = lấy.",
+						"`have to` = phải. Mizuki nói Naruto bắt buộc phải lấy trong đêm nay.",
 						"“tonight” = tối nay."
 					],
 					"en": [
 						"“but” adds a different idea.",
-						"“take” means get or use.",
+						"`have to` means must. Mizuki says Naruto must take it tonight.",
 						"“tonight” means this evening."
 					]
 				}
 			},
 			"parts": [
 				"Yes, ",
-				" you have to ",
-				" the scroll ",
+				" you ",
+				" take the scroll ",
 				"."
 			],
 			"answers": [
 				"but",
-				"take",
+				"have to",
 				"tonight"
 			],
 			"blankFeedback": [
 				"“but” = nhưng.",
-				"“take” = lấy.",
+				"`have to` = phải. Mizuki nói Naruto bắt buộc phải lấy trong đêm nay.",
 				"“tonight” = tối nay."
 			],
 			"speaker": "Mizuki",
@@ -867,24 +940,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-06.mp3"
 		},
 		{
-			"id": 12,
+			"id": 13,
 			"dialogueLineId": 10,
 			"type": "multipleChoice",
-			"quizType": "intent",
-			"showGrammarBeforeQuestion": false,
-			"question": "Mizuki muốn Naruto làm gì?",
-			"options": [
-				"Tập phân thân",
-				"Lấy cuộn giấy tối nay",
-				"Về nhà ngủ",
-				"Xin lỗi thầy"
+			"quizType": "grammar",
+			"showGrammarBeforeQuestion": true,
+			"playLineIds": [
+				9,
+				10
 			],
-			"answer": "Lấy cuộn giấy tối nay",
+			"question": "Chọn từ đúng: `You ___ be quiet in the library.`",
+			"options": [
+				"`musts`",
+				"`must`",
+				"`must to`",
+				"`musting`"
+			],
+			"answer": "`must`",
 			"optionFeedback": [
-				"Chưa đúng. `take the scroll tonight`.",
-				"Đúng. `take the scroll tonight`.",
-				"Chưa đúng. `take the scroll tonight`.",
-				"Chưa đúng. `take the scroll tonight`."
+				"`musts` không phải là từ đúng.",
+				"Đúng. `must` + động từ nguyên mẫu để nói điều bắt buộc.",
+				"Sau `must` không dùng `to`.",
+				"`musting` không phải là từ đúng."
 			],
 			"localized": {
 				"title": {
@@ -896,43 +973,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Mizuki muốn Naruto làm gì?",
-					"en": "What does Mizuki want?"
+					"vi": "Chọn từ đúng: `You ___ be quiet in the library.`",
+					"en": "Choose the correct word: `You ___ be quiet in the library.`"
 				},
 				"options": [
 					{
-						"vi": "Tập phân thân",
-						"en": "To practice clones"
+						"vi": "`musts`",
+						"en": "`musts`"
 					},
 					{
-						"vi": "Lấy cuộn giấy tối nay",
-						"en": "To take the scroll tonight"
+						"vi": "`must`",
+						"en": "`must`"
 					},
 					{
-						"vi": "Về nhà ngủ",
-						"en": "To go to bed"
+						"vi": "`must to`",
+						"en": "`must to`"
 					},
 					{
-						"vi": "Xin lỗi thầy",
-						"en": "To apologise"
+						"vi": "`musting`",
+						"en": "`musting`"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. `take the scroll tonight`.",
-						"en": "Not quite. He wants the scroll."
+						"vi": "`musts` không phải là từ đúng.",
+						"en": "`musts` is not a correct word."
 					},
 					{
-						"vi": "Đúng. `take the scroll tonight`.",
-						"en": "Correct. He wants the scroll."
+						"vi": "Đúng. `must` + động từ nguyên mẫu để nói điều bắt buộc.",
+						"en": "Correct. `must` + base verb shows something required."
 					},
 					{
-						"vi": "Chưa đúng. `take the scroll tonight`.",
-						"en": "Not quite. He wants the scroll."
+						"vi": "Sau `must` không dùng `to`.",
+						"en": "Do not use `to` after `must`."
 					},
 					{
-						"vi": "Chưa đúng. `take the scroll tonight`.",
-						"en": "Not quite. He wants the scroll."
+						"vi": "`musting` không phải là từ đúng.",
+						"en": "`musting` is not a correct word."
 					}
 				]
 			},
@@ -942,7 +1019,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-06.mp3"
 		},
 		{
-			"id": 13,
+			"id": 14,
 			"dialogueLineId": 12,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -990,24 +1067,28 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-07.mp3"
 		},
 		{
-			"id": 14,
+			"id": 15,
 			"dialogueLineId": 12,
 			"type": "multipleChoice",
 			"quizType": "response",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto nói `Should I ask Iruka before I take it?` Câu đáp nào tự nhiên nhất?",
-			"options": [
-				"Don't be sad. I know another way to pass.",
-				"Don't worry about that. This is a special test.",
-				"No. He will stop you, so keep it a secret.",
-				"Yes, but you have to take the scroll tonight."
+			"playLineIds": [
+				11,
+				12
 			],
-			"answer": "No. He will stop you, so keep it a secret.",
+			"question": "Naruto hỏi `Should I ask Iruka before I take it?` Câu đáp nào hợp nhất?",
+			"options": [
+				"No need. It will be our secret.",
+				"Yes, ask Iruka first.",
+				"The test is tomorrow.",
+				"I do not know him."
+			],
+			"answer": "No need. It will be our secret.",
 			"optionFeedback": [
-				"Chưa đúng. Mizuki cấm cậu hỏi thầy.",
-				"Chưa đúng. Mizuki cấm cậu hỏi thầy.",
-				"Đúng. Mizuki cấm cậu hỏi thầy.",
-				"Chưa đúng. Mizuki cấm cậu hỏi thầy."
+				"Đúng. Mizuki muốn Naruto giữ bí mật.",
+				"Câu này ngược với ý Mizuki.",
+				"Câu này không trả lời câu hỏi.",
+				"Câu này không hợp, Mizuki biết Iruka."
 			],
 			"localized": {
 				"title": {
@@ -1019,43 +1100,43 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto nói `Should I ask Iruka before I take it?` Câu đáp nào tự nhiên nhất?",
-					"en": "Naruto says `Should I ask Iruka before I take it?` Which reply sounds most natural?"
+					"vi": "Naruto hỏi `Should I ask Iruka before I take it?` Câu đáp nào hợp nhất?",
+					"en": "Naruto asks `Should I ask Iruka before I take it?` Which reply fits best?"
 				},
 				"options": [
 					{
-						"vi": "Don't be sad. I know another way to pass.",
-						"en": "Don't be sad. I know another way to pass."
+						"vi": "No need. It will be our secret.",
+						"en": "No need. It will be our secret."
 					},
 					{
-						"vi": "Don't worry about that. This is a special test.",
-						"en": "Don't worry about that. This is a special test."
+						"vi": "Yes, ask Iruka first.",
+						"en": "Yes, ask Iruka first."
 					},
 					{
-						"vi": "No. He will stop you, so keep it a secret.",
-						"en": "No. He will stop you, so keep it a secret."
+						"vi": "The test is tomorrow.",
+						"en": "The test is tomorrow."
 					},
 					{
-						"vi": "Yes, but you have to take the scroll tonight.",
-						"en": "Yes, but you have to take the scroll tonight."
+						"vi": "I do not know him.",
+						"en": "I do not know him."
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Chưa đúng. Mizuki cấm cậu hỏi thầy.",
-						"en": "Not quite. Mizuki says not to ask."
+						"vi": "Đúng. Mizuki muốn Naruto giữ bí mật.",
+						"en": "Correct. Mizuki wants Naruto to keep it secret."
 					},
 					{
-						"vi": "Chưa đúng. Mizuki cấm cậu hỏi thầy.",
-						"en": "Not quite. Mizuki says not to ask."
+						"vi": "Câu này ngược với ý Mizuki.",
+						"en": "This is the opposite of what Mizuki wants."
 					},
 					{
-						"vi": "Đúng. Mizuki cấm cậu hỏi thầy.",
-						"en": "Correct. Mizuki says not to ask."
+						"vi": "Câu này không trả lời câu hỏi.",
+						"en": "This does not answer the question."
 					},
 					{
-						"vi": "Chưa đúng. Mizuki cấm cậu hỏi thầy.",
-						"en": "Not quite. Mizuki says not to ask."
+						"vi": "Câu này không hợp, Mizuki biết Iruka.",
+						"en": "This does not fit, Mizuki knows Iruka."
 					}
 				]
 			},
@@ -1065,7 +1146,7 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-07.mp3"
 		},
 		{
-			"id": 15,
+			"id": 16,
 			"dialogueLineId": 13,
 			"type": "fillBlank",
 			"instruction": "Nghe và điền các từ còn thiếu.",
@@ -1113,24 +1194,24 @@
 			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-08.mp3"
 		},
 		{
-			"id": 16,
-			"dialogueLineId": 13,
+			"id": 17,
+			"dialogueLineId": 14,
 			"type": "multipleChoice",
 			"quizType": "comprehension",
 			"showGrammarBeforeQuestion": false,
-			"question": "Naruto phải gặp Mizuki ở đâu?",
+			"question": "Khi nào Naruto sẽ đi?",
 			"options": [
-				"Trong rừng",
-				"Ở trường",
-				"Ở quán ramen",
-				"Ở nhà"
+				"Tuần sau",
+				"Sau giờ học ngày mai",
+				"Không bao giờ",
+				"Ngay khi cậu có thể"
 			],
-			"answer": "Trong rừng",
+			"answer": "Ngay khi cậu có thể",
 			"optionFeedback": [
-				"Đúng. `in the forest`.",
-				"Chưa đúng. `in the forest`.",
-				"Chưa đúng. `in the forest`.",
-				"Chưa đúng. `in the forest`."
+				"Naruto không nói tuần sau.",
+				"Naruto không nói ngày mai.",
+				"Naruto đồng ý đi.",
+				"Đúng. Naruto nói `as soon as I can`."
 			],
 			"localized": {
 				"title": {
@@ -1142,53 +1223,53 @@
 					"en": "Choose one correct answer."
 				},
 				"question": {
-					"vi": "Naruto phải gặp Mizuki ở đâu?",
-					"en": "Where must Naruto meet him?"
+					"vi": "Khi nào Naruto sẽ đi?",
+					"en": "When will Naruto go?"
 				},
 				"options": [
 					{
-						"vi": "Trong rừng",
-						"en": "In the forest"
+						"vi": "Tuần sau",
+						"en": "Next week"
 					},
 					{
-						"vi": "Ở trường",
-						"en": "At school"
+						"vi": "Sau giờ học ngày mai",
+						"en": "After school tomorrow"
 					},
 					{
-						"vi": "Ở quán ramen",
-						"en": "At the ramen shop"
+						"vi": "Không bao giờ",
+						"en": "Never"
 					},
 					{
-						"vi": "Ở nhà",
-						"en": "At home"
+						"vi": "Ngay khi cậu có thể",
+						"en": "As soon as he can"
 					}
 				],
 				"optionFeedback": [
 					{
-						"vi": "Đúng. `in the forest`.",
-						"en": "Correct. In the forest."
+						"vi": "Naruto không nói tuần sau.",
+						"en": "Naruto does not say next week."
 					},
 					{
-						"vi": "Chưa đúng. `in the forest`.",
-						"en": "Not quite. In the forest."
+						"vi": "Naruto không nói ngày mai.",
+						"en": "Naruto does not say tomorrow."
 					},
 					{
-						"vi": "Chưa đúng. `in the forest`.",
-						"en": "Not quite. In the forest."
+						"vi": "Naruto đồng ý đi.",
+						"en": "Naruto agrees to go."
 					},
 					{
-						"vi": "Chưa đúng. `in the forest`.",
-						"en": "Not quite. In the forest."
+						"vi": "Đúng. Naruto nói `as soon as I can`.",
+						"en": "Correct. Naruto says `as soon as I can`."
 					}
 				]
 			},
-			"speaker": "Mizuki",
-			"transcript": "Meet me in the forest when you have it.",
+			"speaker": "Naruto",
+			"transcript": "Okay! I will go there as soon as I can.",
 			"scene": "/stories/naruto-season-1/the-forbidden-scroll/bg.webp",
-			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/mizuki-08.mp3"
+			"audioUrl": "/stories/naruto-season-1-a2-v4/the-forbidden-scroll/audio/naruto-06.mp3"
 		},
 		{
-			"id": 17,
+			"id": 18,
 			"type": "dialogueCloze",
 			"localized": {
 				"title": {
