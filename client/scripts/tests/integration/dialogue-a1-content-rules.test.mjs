@@ -7,7 +7,7 @@ import coffeeShop from "../../config/dialogues/coffee-shop.mjs";
 import { validateDialogue } from "../../validate-dialogue.mjs";
 
 const sourcePath = new URL(
-	"../../../app/[locale]/(main)/dialogue/_data/dialogues/coffee-shop/ordering-a-coffee.json",
+	"../fixtures/a1-legacy-ordering-a-coffee.json",
 	import.meta.url,
 );
 
@@ -52,25 +52,25 @@ function fixture() {
 	return dialogue;
 }
 
-test("A1 generation prompt defines v3 length, grammar, blanks, MC, and contractions", () => {
+test("A1 generation prompt defines v4 length, grammar, blanks, MC, and contractions", () => {
 	const prompt = buildDialoguePrompt({
 		...coffeeShop,
 		...coffeeShop.dialogues[0],
 	});
 
 	for (const rule of [
-		"Use exactly 1 blank with 1 word by default",
-		"each blank must hide exactly 1 word",
+		"Each Fill Blank task must contain exactly 1 blank with exactly 1 word",
+		"Use at most 1 Fill Blank task per dialogue line, regardless of practicePriority",
+		"Never make a second Fill Blank task for the same dialogue line",
 		"aim for 8 words or fewer per dialogue line",
 		"never exceed 10 words",
 		"Present Simple, Present Continuous",
-		"must never receive a third task",
 		"50–60% comprehension and 40–50% grammar plus usage",
 		'"mcCategory"',
 		'"mcTarget"',
 		"I'm, you're, he's, she's, it's, don't, can't, isn't, aren't",
 		"I'll, we'll, I'd, you'd, I've, we've",
-		'"a1ContentRulesVersion": 3',
+		'"a1ContentRulesVersion": 4',
 	]) {
 		assert.ok(prompt.includes(rule), `Missing A1 prompt rule: ${rule}`);
 	}
@@ -168,7 +168,7 @@ test("A1 v3 validator rejects multi-word blanks while allowing would like", () =
 	assert.equal(result.errors.some((error) => error.includes("A1 v3 allows only")), false);
 });
 
-test("A1 v3 limits veryImportant lines to two Fill Blank tasks", () => {
+test("A1 v3 allows at most one Fill Blank task per line, even for veryImportant lines", () => {
 	const dialogue = fixture();
 	dialogue.metadata.a1ContentRulesVersion = 3;
 	const line = dialogue.dialogue.find((item) => item.practicePriority === "veryImportant");
@@ -177,5 +177,5 @@ test("A1 v3 limits veryImportant lines to two Fill Blank tasks", () => {
 	dialogue.tasks.splice(-1, 0, { ...existing, id: cloze.id });
 	cloze.id += 1;
 	const result = validateDialogue(dialogue);
-	assert.ok(result.errors.some((error) => error.includes("veryImportant): expected 2-2")));
+	assert.ok(result.errors.some((error) => error.includes("veryImportant): expected 0-1")));
 });

@@ -46,6 +46,8 @@ test("every generated Multiple Choice question has an English version", () => {
 			for (const file of readdirSync(join(base, course)).filter((name) => name.endsWith(".json"))) {
 				const dialogue = readJson(`app/[locale]/(main)/dialogue/_data/${storageDirectory}/${course}/${file}`);
 				const mcTasks = (dialogue.tasks || []).filter((task) => task.type === "multipleChoice");
+				// Newer lessons carry English inside each task; the fallback list is then unused.
+				if (mcTasks.length && mcTasks.every((task) => task.localized?.question?.en)) continue;
 				assert.equal(questions[file.slice(0, -5)]?.length, mcTasks.length, `${course}/${file}`);
 				assert.ok(questions[file.slice(0, -5)].every((question) => !/[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/iu.test(question)));
 				for (const task of mcTasks) {

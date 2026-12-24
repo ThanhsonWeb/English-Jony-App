@@ -15,7 +15,7 @@ test("installed Next/native image packages match the lockfile and decode/encode 
 		if (!fs.existsSync(file)) continue; // The platform SWC package differs on Linux/macOS.
 		assert.equal(JSON.parse(fs.readFileSync(file)).version, lock.packages[`node_modules/${name}`].version);
 	}
-	const buffer = await sharp(path.join(root, "public/lugo.png")).resize(64, 64).webp().toBuffer();
+	const buffer = await sharp(path.join(root, "public/jony.png")).resize(64, 64).webp().toBuffer();
 	const metadata = await sharp(buffer).metadata();
 	assert.equal(metadata.format, "webp"); assert.equal(metadata.width, 64); assert.equal(metadata.height, 64);
 });

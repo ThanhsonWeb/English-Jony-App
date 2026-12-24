@@ -14,7 +14,7 @@ test("start is coalesced; successful saves send proof with the server-issued att
 	const attempt = createDialogueAttemptClient("/task"), signal = new AbortController().signal;
 	await Promise.all([attempt.prepare(), attempt.prepare(), attempt.prepare()]);
 	assert.equal(calls.length, 1);
-	assert.deepEqual(await attempt.save(signal, proof), { completedTaskIds: ["1"] });
+	assert.deepEqual(await attempt.save(signal, proof), { progress: { completedTaskIds: ["1"] }, xp: null });
 	assert.deepEqual(JSON.parse(calls[1].options.body), { ...proof, attemptId: "a".repeat(64) });
 	assert.equal(calls[0].options.credentials, "include"); assert.equal(calls[1].options.credentials, "include");
 });

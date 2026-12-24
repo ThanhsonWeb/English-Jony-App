@@ -4,7 +4,7 @@ import fs from "node:fs";
 import { validateDialogue } from "../../validate-dialogue.mjs";
 
 const sourcePath = new URL(
-	"../../../app/[locale]/(main)/dialogue/_data/dialogues/coffee-shop/ordering-a-coffee.json",
+	"../fixtures/a1-legacy-ordering-a-coffee.json",
 	import.meta.url,
 );
 

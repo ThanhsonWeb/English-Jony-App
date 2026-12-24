@@ -41,9 +41,7 @@ for (const dialogueId of ["getting-a-table", "reading-the-menu"]) {
 		);
 		for (const line of [
 			"- Total MC count: 5",
-			"- Comprehension: 3",
-			"- Grammar: 1",
-			"- Usage: 1",
+			"- Legacy categories: comprehension=3, grammar=1, usage=1",
 			"- Translation-only MC count: 0",
 		]) {
 			assert.ok(output.includes(line), `Missing report line: ${line}`);

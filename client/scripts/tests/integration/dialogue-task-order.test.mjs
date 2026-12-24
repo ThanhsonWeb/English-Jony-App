@@ -12,14 +12,14 @@ test("current A2 lesson retains its existing order and IDs", () => {
 	assert.deepEqual(result.map((task) => task.audioUrl), lesson.tasks.map((task) => task.audioUrl));
 });
 
-test("A2 follows the defined sequence and preserves explicit IDs", () => {
+test("A2 puts shuffled tasks back in dialogue-line order and keeps their explicit IDs", () => {
 	const draft = structuredClone(lesson);
 	draft.metadata.level = "A2";
 	[draft.tasks[0], draft.tasks[7]] = [draft.tasks[7], draft.tasks[0]];
 	const result = buildGeneratedDialogueTasks(draft, {});
-	assert.deepEqual(result.map((task) => task.id), draft.tasks.map((task) => String(task.id)));
-	assert.equal(result[0].audioUrl, draft.tasks[0].audioUrl);
-	assert.equal(result[7].audioUrl, draft.tasks[7].audioUrl);
+	// IDs are not renumbered for A2; the order follows the dialogue like the original lesson.
+	assert.deepEqual(result.map((task) => task.id), lesson.tasks.map((task) => String(task.id)));
+	assert.deepEqual(result.map((task) => task.audioUrl), lesson.tasks.map((task) => task.audioUrl));
 });
 
 test("A1 continues sorting by audio, placing review last, and renumbering", () => {

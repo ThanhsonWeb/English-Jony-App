@@ -7,8 +7,8 @@ const baseURL = process.env.STUDYJONY_TEST_URL || "http://localhost:3015";
 const origin = new URL(baseURL).origin;
 assert.ok(["localhost", "127.0.0.1"].includes(new URL(baseURL).hostname), "Use a local test server only");
 const root = path.resolve(__dirname, "../../..");
-const png = fs.readFileSync(path.join(root, "public/lugo.png"));
-const assets = ["/lugo.png", "/dialogue/coffee-shop/thumbnails/coffee-shop.webp", "/stories/ten-minutes-a-day/the-old-book/bg.webp"];
+const png = fs.readFileSync(path.join(root, "public/jony.png"));
+const assets = ["/jony.png", "/dialogue/coffee-shop/thumbnails/coffee-shop.webp", "/stories/ten-minutes-a-day/the-old-book/bg.webp"];
 const audio = "/dialogue/asking-for-directions/finding-a-cafe/audio/ben-01.mp3";
 
 (async () => {

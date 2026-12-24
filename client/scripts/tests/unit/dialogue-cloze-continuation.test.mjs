@@ -26,6 +26,7 @@ test("success is visible and Continue uses the guarded action and Enter shortcut
 test("cloze uses typed inputs and displays the complete non-interactive word bank", () => {
 	assert.match(source, /\.\.\.expectedAnswers,\s*\.\.\.\(Array\.isArray\(task\.distractors\)/);
 	assert.match(source, /<input[\s\S]*?onChange=\{\(event\) =>[\s\S]*?handleTypedAnswerChange/);
-	assert.match(source, /\{wordBank\.map\(\(item\) => \([\s\S]*?<div[\s\S]*?\{item\.word\}/);
+	// Typing mode lists the words as plain, non-clickable chips; tap mode (phones, A1) uses buttons.
+	assert.match(source, /\{wordBank\.map\(\(item\) => \{[\s\S]*?tapToFill \?[\s\S]*?<div key=\{item\.id\} className=\{chip\}>\{item\.word\}<\/div>/);
 	assert.doesNotMatch(source, /assignWord|switchMode|partialClozeHints|chooseWords/);
 });

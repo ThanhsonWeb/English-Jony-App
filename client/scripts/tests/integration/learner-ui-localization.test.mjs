@@ -16,7 +16,8 @@ test("English UI messages contain no Vietnamese text except the intentional mean
 		for (const [key, item] of Object.entries(value)) {
 			const full = path + key;
 			if (typeof item === "object") check(item, `${full}.`);
-			else if (full !== "Notebook.meaningPlaceholder") assert.equal(/[ăâđêôơưàáảãạèéẻẽẹìíỉĩịòóỏõọùúủũụỳýỷỹỵ]/iu.test(item), false, full);
+			// Placeholders that show a Vietnamese example on purpose.
+			else if (!["Notebook.meaningPlaceholder", "Notebook.exampleVietnamesePlaceholder"].includes(full)) assert.equal(/[ăâđêôơưàáảãạèéẻẽẹìíỉĩịòóỏõọùúủũụỳýỷỹỵ]/iu.test(item), false, full);
 		}
 	}
 	check(en);
