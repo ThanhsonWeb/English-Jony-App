@@ -1,5 +1,22 @@
 export const QUIZ_SFX_MUTED_KEY = "studyjony-quiz-sfx-muted";
 
+// The two-note right/wrong beep on an audio context that is already running.
+// `onEnd` runs once it has finished (used to close a one-off context).
+export function playQuizTones(context, correct, onEnd) {
+	const oscillator = context.createOscillator();
+	const gain = context.createGain();
+	const now = context.currentTime;
+	oscillator.type = "triangle";
+	oscillator.frequency.setValueAtTime(correct ? 523.25 : 329.63, now);
+	oscillator.frequency.setValueAtTime(correct ? 783.99 : 261.63, now + 0.125);
+	gain.gain.setValueAtTime(0.0001, now);
+	gain.gain.exponentialRampToValueAtTime(0.5, now + 0.02);
+	gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.25);
+	oscillator.connect(gain); gain.connect(context.destination);
+	if (onEnd) oscillator.onended = onEnd;
+	oscillator.start(now); oscillator.stop(now + 0.25);
+}
+
 export async function playQuizSfx(correct) {
 	let context;
 	try {
@@ -7,18 +24,7 @@ export async function playQuizSfx(correct) {
 		if (!AudioContext) return;
 		context = new AudioContext();
 		if (context.state === "suspended") await context.resume();
-		const oscillator = context.createOscillator();
-		const gain = context.createGain();
-		const now = context.currentTime;
-		oscillator.type = "triangle";
-		oscillator.frequency.setValueAtTime(correct ? 523.25 : 329.63, now);
-		oscillator.frequency.setValueAtTime(correct ? 783.99 : 261.63, now + 0.125);
-		gain.gain.setValueAtTime(0.0001, now);
-		gain.gain.exponentialRampToValueAtTime(0.5, now + 0.02);
-		gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.25);
-		oscillator.connect(gain); gain.connect(context.destination);
-		oscillator.onended = () => { void context.close().catch(() => {}); };
-		oscillator.start(now); oscillator.stop(now + 0.25);
+		playQuizTones(context, correct, () => { void context.close().catch(() => {}); });
 	} catch {
 		if (context) void context.close().catch(() => {});
 	}
@@ -32,7 +38,7 @@ async function startContext(context) {
 	return context.state === "running";
 }
 
-function playCelebrationNotes(context) {
+export function playCelebrationNotes(context, close = true) {
 	const start = context.currentTime;
 	const notes = [783.99, 987.77, 1174.66, 1567.98];
 	notes.forEach((frequency, index) => {
@@ -47,7 +53,7 @@ function playCelebrationNotes(context) {
 		gain.gain.exponentialRampToValueAtTime(0.0001, at + (last ? 0.7 : 0.28));
 		oscillator.connect(gain); gain.connect(context.destination);
 		oscillator.start(at); oscillator.stop(at + (last ? 0.72 : 0.3));
-		if (last) oscillator.onended = () => { void context.close().catch(() => {}); };
+		if (last && close) oscillator.onended = () => { void context.close().catch(() => {}); };
 	});
 }
 

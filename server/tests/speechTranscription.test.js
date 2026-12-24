@@ -156,6 +156,14 @@ test("a passed sentence gives 10 XP once; a repeat or a miss gives none", async 
 	assert.equal(await XPEvent.countDocuments({ sourceType: "speaking_practice" }), 1);
 });
 
+test("progress lists the sentences already passed, for this learner only", async () => {
+	const progress = query => fetch(`${url.replace("/transcribe", "/progress")}?${query}`, { headers: { Authorization: `Bearer ${token}` } });
+	const ok = await (await progress(new URLSearchParams(LESSON))).json();
+	assert.deepEqual(ok.data.passed, [0]);
+	assert.equal((await progress(new URLSearchParams({ lessonId: "nope", dialogueId: "x" }))).status, 400);
+	assert.equal((await fetch(`${url.replace("/transcribe", "/progress")}?${new URLSearchParams(LESSON)}`)).status, 401);
+});
+
 test("the sentence comes from the lesson, not from text the browser sends", async () => {
 	speechController.provider.transcribeAudio = async () => "a";
 	const cheat = await (await sendFor(q(2, { target: "a" }))).json();

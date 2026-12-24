@@ -2,7 +2,7 @@ const express = require("express");
 const { rateLimit } = require("express-rate-limit");
 
 const { protect } = require("../controllers/authController.js");
-const { transcribeSpeech } = require("../controllers/speechController");
+const { transcribeSpeech, getSpeakingProgress } = require("../controllers/speechController");
 const { SPEECH_AUDIO_TYPES, MAX_AUDIO_BYTES } = require("../services/speechTranscription");
 
 const router = express.Router();
@@ -31,5 +31,8 @@ router.post(
 	express.raw({ type: SPEECH_AUDIO_TYPES, limit: MAX_AUDIO_BYTES + 1 }),
 	transcribeSpeech,
 );
+
+// Cheap read, so it does not use up the paid transcription limits.
+router.get("/progress", protect, getSpeakingProgress);
 
 module.exports = router;

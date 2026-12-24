@@ -1,7 +1,7 @@
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const speech = require("../services/speechTranscription");
-const { parseSpeakingQuery, awardSpeakingXp } = require("../services/speakingXp");
+const { parseSpeakingQuery, awardSpeakingXp, speakingProgress } = require("../services/speakingXp");
 
 // Replaceable in tests so no real provider call (and no real key) is needed.
 const provider = { transcribeAudio: (...args) => speech.transcribeAudio(...args) };
@@ -39,4 +39,12 @@ exports.transcribeSpeech = catchAsync(async (req, res, next) => {
 		xp = { awarded: 0, reason: "error" };
 	}
 	res.status(200).json({ status: "success", data: { text, xp } });
+});
+
+// Which sentences of a speaking dialogue this learner has already passed, so a return visit
+// can carry on from the first one still to do.
+exports.getSpeakingProgress = catchAsync(async (req, res, next) => {
+	const passed = await speakingProgress(req.user._id, req.query.lessonId, req.query.dialogueId);
+	if (!passed) return next(new AppError("Choose a speaking lesson.", 400));
+	res.status(200).json({ status: "success", data: { passed } });
 });

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, Check, TriangleAlert, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square, Volume2 } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -10,6 +10,7 @@ import { useAuth } from "@/app/_contexts/AuthContext";
 import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
 import { scoreSpeaking } from "@/app/_lib/speakingScore.mjs";
 import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
+import { playCelebrationNotes, playCelebrationSfx, playQuizSfx, playQuizTones, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 
 const MAX_RECORDING_MS = 12000;
 const MAX_ATTEMPTS = 3;
@@ -25,6 +26,11 @@ const SILENCE_STOP_MS = 1500;
 const MIN_RECORDING_MS = 600;
 // Below this loudness for the whole take, nothing was said (kept lower than VOICE_LEVEL for soft voices).
 const SILENT_PEAK = 0.008;
+
+// Same right/wrong sounds as the other exercises, honouring their mute setting.
+function soundsMuted() {
+	try { return localStorage.getItem(QUIZ_SFX_MUTED_KEY) === "1"; } catch { return false; }
+}
 
 // "Chicago." -> "Chicago", for playing and naming a single word.
 function spokenWord(word) {
@@ -83,7 +89,8 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const locale = useLocale();
 	const pathname = usePathname();
 	const { user, loading: authLoading } = useAuth();
-	const sentences = lines.filter((line) => line.text?.trim());
+	const userId = user?._id || user?.id;
+	const sentences = useMemo(() => lines.filter((line) => line.text?.trim()), [lines]);
 	const [index, setIndex] = useState(0);
 	const [phase, setPhase] = useState("idle"); // idle | recording | checking | result
 	const [result, setResult] = useState(null);
@@ -97,6 +104,11 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	// XP the server gave for each sentence (only a first pass counts).
 	const [xpByLine, setXpByLine] = useState({});
 	const [finished, setFinished] = useState(false);
+	// Which learner's saved progress has been loaded; until then the first model line waits,
+	// so a return visit does not play sentence 1 and then jump.
+	const [progressFor, setProgressFor] = useState(null);
+	// After "practise again" every sentence is visited in order, passed ones included.
+	const [reviewAll, setReviewAll] = useState(false);
 	const [countdown, setCountdown] = useState(false);
 	const [seconds, setSeconds] = useState(0);
 	// The character shows up with each new sentence and steps away once the model line has been played.
@@ -108,10 +120,60 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const stopTimer = useRef(null);
 	const meter = useRef(null);
 	const audio = useRef(null);
+	const sfx = useRef(null);
 	const actionRef = useRef(null);
 	const { play: playWord } = useWordPronunciation();
 	const line = sentences[index];
 	const passedCount = outcomes.filter(Boolean).length;
+	const progressReady = !authLoading && (!userId || progressFor === userId);
+
+	// Sentences already said right on an earlier visit: shown green, and the practice starts
+	// at the first one still to do. If they are all done, the summary shows straight away.
+	useEffect(() => {
+		if (authLoading || !userId) return undefined;
+		let active = true;
+		fetch(`/api/v1/speech/progress?${new URLSearchParams({ lessonId, dialogueId })}`, { credentials: "include", cache: "no-store" })
+			.then((response) => (response.ok ? response.json() : null))
+			.then((json) => {
+				if (!active) return;
+				const passed = new Set((json?.data?.passed ?? []).filter((value) => Number.isInteger(value) && value >= 0 && value < sentences.length));
+				if (passed.size) {
+					setOutcomes(sentences.map((_, i) => (passed.has(i) ? true : undefined)));
+					const first = sentences.findIndex((_, i) => !passed.has(i));
+					if (first === -1) setFinished(true);
+					else setIndex(first);
+				}
+			})
+			.catch(() => {})
+			.finally(() => { if (active) setProgressFor(userId); });
+		return () => { active = false; };
+	}, [authLoading, userId, lessonId, dialogueId, sentences]);
+
+	// Sounds play on one audio context started during the learner's tap. A context created later
+	// (after the network answer) can stay silent, above all on iPhone.
+	function unlockSounds() {
+		if (soundsMuted()) return;
+		try {
+			const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+			if (!AudioContextClass) return;
+			if (!sfx.current || sfx.current.state === "closed") sfx.current = new AudioContextClass();
+			if (sfx.current.state !== "running") sfx.current.resume().catch(() => {});
+		} catch { /* Sounds are optional. */ }
+	}
+	function playSound(kind) {
+		if (soundsMuted()) return;
+		const context = sfx.current;
+		if (context?.state === "running") {
+			try {
+				if (kind === "finish") playCelebrationNotes(context, false);
+				else playQuizTones(context, kind === "correct");
+				return;
+			} catch { /* Fall back to a one-off context below. */ }
+		}
+		if (kind === "finish") void playCelebrationSfx();
+		else void playQuizSfx(kind === "correct");
+	}
+	useEffect(() => () => { sfx.current?.close().catch(() => {}); }, []);
 	const totalXp = Object.values(xpByLine).reduce((sum, value) => sum + value, 0);
 
 	useEffect(() => {
@@ -160,13 +222,13 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	// Every new sentence starts by playing the model line on its own (the browser may block the very first one).
 	const modelUrl = line?.audioUrl;
 	useEffect(() => {
-		if (!modelUrl || finished) return;
+		if (!modelUrl || finished || !progressReady) return;
 		audio.current?.pause();
 		const current = new Audio(modelUrl);
 		audio.current = current;
 		current.onended = () => setCharacterVisible(false);
 		current.play().catch(() => {});
-	}, [modelUrl, index, finished]);
+	}, [modelUrl, index, finished, progressReady]);
 
 	async function send(blob) {
 		setPhase("checking");
@@ -192,6 +254,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 			setAttempts((count) => count + 1);
 			if (score.passed) setOutcomes((current) => Object.assign([...current], { [index]: true }));
 			setPhase("result");
+			playSound(score.passed ? "correct" : "wrong");
 		} catch {
 			setError("failed");
 			setPhase("idle");
@@ -258,8 +321,12 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	}
 	function goNext() {
 		setOutcomes((current) => (current[index] ? current : Object.assign([...current], { [index]: false })));
-		if (index + 1 >= sentences.length) { setFinished(true); return; }
-		setIndex(index + 1);
+		if (nextIndex === -1) {
+			setFinished(true);
+			playSound("finish");
+			return;
+		}
+		setIndex(nextIndex);
 		resetLine();
 	}
 	function goTo(target) {
@@ -269,7 +336,9 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	}
 	function restart() {
 		setIndex(0);
-		setOutcomes([]);
+		// Keep the green of sentences already passed; only this round's skips are cleared.
+		setOutcomes((current) => current.map((value) => (value === true ? true : undefined)));
+		setReviewAll(true);
 		setFinished(false);
 		resetLine();
 	}
@@ -278,6 +347,10 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	useDialogueShortcuts({ onEnter: () => { if (!isExitOpen) actionRef.current?.click(); }, onReplay: playModel });
 
 	if (!line) return null;
+	// Next sentence still to do (or simply the next one when practising everything again).
+	const nextIndex = reviewAll
+		? (index + 1 < sentences.length ? index + 1 : -1)
+		: sentences.findIndex((_, i) => i > index && !outcomes[i]);
 
 	const total = sentences.length;
 	const shell = "px-4 py-3 max-sm:py-2 text-white sm:px-8";
@@ -351,7 +424,8 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const sceneUrl = line.scene || scene;
 	const speakerImage = characters[line.speaker];
 	const words = result?.words ?? line.text.split(/\s+/).filter(Boolean).map((word) => ({ word }));
-	const isLast = index + 1 >= total;
+	const isLast = nextIndex === -1;
+	const alreadyPassed = outcomes[index] === true;
 
 	// One big button drives the whole line: speak, stop, try again, then next.
 	let action;
@@ -362,6 +436,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	else action = { mode: "speak", label: t("tapToSpeak"), icon: Mic };
 	const ActionIcon = action.icon;
 	function runAction() {
+		unlockSounds();
 		if (action.mode === "next") goNext();
 		// Trying again starts the microphone at once, no second tap.
 		else if (action.mode === "retry") { setPhase("idle"); setResult(null); startRecording(); }
@@ -403,12 +478,12 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 						<nav className="mb-4 grid w-full grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3 max-sm:mb-1 max-sm:grid-cols-[2rem_1fr_2rem]" aria-label={tAll("exerciseNavigation")}>
 							<button type="button" onClick={() => goTo(index - 1)} disabled={index === 0} aria-label={tAll("previousExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsLeft size={18} className="transition-transform duration-150 group-enabled:group-hover:-translate-x-0.5 motion-reduce:transform-none" /></button>
 							<p className="text-center text-base font-semibold text-main">{t("progress", { current: index + 1, total })}</p>
-							<button type="button" onClick={() => goTo(index + 1)} disabled={isLast} aria-label={tAll("nextExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsRight size={18} className="transition-transform duration-150 group-enabled:group-hover:translate-x-0.5 motion-reduce:transform-none" /></button>
+							<button type="button" onClick={() => goTo(index + 1)} disabled={index + 1 >= total} aria-label={tAll("nextExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsRight size={18} className="transition-transform duration-150 group-enabled:group-hover:translate-x-0.5 motion-reduce:transform-none" /></button>
 						</nav>
 						{/* One segment per sentence: green said right, amber skipped, outlined the current one. */}
 						<div className="mb-3 flex gap-1 max-sm:mb-2" aria-hidden="true">
 							{sentences.map((_, i) => (
-								<span key={i} className={`h-1.5 flex-1 rounded-full ${outcomes[i] ? "bg-emerald-500" : outcomes[i] === false ? "bg-amber-500" : "bg-slate-600/40"} ${i === index ? "h-2 -my-[1px] ring-2 ring-primary" : ""}`} />
+								<span key={i} className={`h-1.5 flex-1 rounded-full ${outcomes[i] ? "bg-emerald-500" : outcomes[i] === false ? "bg-amber-500" : "bg-slate-600/40"} ${i === index ? "ring-2 ring-primary" : ""}`} />
 							))}
 						</div>
 
@@ -463,6 +538,9 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 										</div>
 									) : <p className="mt-1.5 text-sm text-slate-400">{t("nothingHeard")}</p>}
 								</div>
+							)}
+							{phase === "idle" && alreadyPassed && !error && (
+								<p className="mt-3 flex items-center gap-2 text-sm text-slate-400"><CircleCheck size={16} className="shrink-0 text-emerald-400" aria-hidden="true" />{t("alreadyPassed")}</p>
 							)}
 							{phase === "recording" && (
 								<div className="mx-auto mt-5 w-full max-w-md text-center" aria-hidden="true">

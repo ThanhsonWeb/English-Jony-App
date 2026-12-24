@@ -26,9 +26,24 @@ function parseSpeakingQuery(query) {
 	return target ? { lessonId, dialogueId, index, target } : null;
 }
 
+function speakingAwardKey(lessonId, dialogueId, index) {
+	return `speaking:${[lessonId, dialogueId, index].map(encodeURIComponent).join(":")}`;
+}
+
+// Line numbers of a dialogue the learner has already said right (each pass is one XP event).
+async function speakingProgress(userId, lessonId, dialogueId) {
+	if (typeof lessonId !== "string" || typeof dialogueId !== "string") return null;
+	const lines = speakingLines.get(JSON.stringify([lessonId, dialogueId]));
+	if (!lines) return null;
+	const keys = lines.map((_, index) => speakingAwardKey(lessonId, dialogueId, index));
+	const events = await XPEvent.find({ user: userId, awardKey: { $in: keys } }).select("awardKey").lean();
+	const found = new Set(events.map(event => event.awardKey));
+	return keys.flatMap((key, index) => (found.has(key) ? [index] : []));
+}
+
 async function awardSpeakingXp(userId, { lessonId, dialogueId, index, target }, heard, now = new Date()) {
 	if (!speakingPassed(target, heard)) return { awarded: 0, reason: "not_passed" };
-	const awardKey = `speaking:${[lessonId, dialogueId, index].map(encodeURIComponent).join(":")}`;
+	const awardKey = speakingAwardKey(lessonId, dialogueId, index);
 	const dayKey = vietnamDay(now);
 	await Promise.all([XPEvent.init(), StudyActivity.init()]);
 	for (let attempt = 0; attempt < 3; attempt += 1) {
@@ -61,4 +76,4 @@ async function awardSpeakingXp(userId, { lessonId, dialogueId, index, target }, 
 	}
 }
 
-module.exports = { SPEAKING_XP, SPEAKING_DAILY_XP_CAP, speakingPassed, parseSpeakingQuery, awardSpeakingXp };
+module.exports = { SPEAKING_XP, SPEAKING_DAILY_XP_CAP, speakingPassed, parseSpeakingQuery, awardSpeakingXp, speakingProgress };
