@@ -284,13 +284,13 @@ export default function DialogueLessonPage() {
 								>
 									{/* Thumbnail */}
 									{thumbnail && (
-										<span className="relative h-[76px] w-[100px] shrink-0 overflow-hidden rounded-xl border border-slate-700 sm:h-[88px] sm:w-36">
+										<span className="relative h-[68px] w-[84px] shrink-0 overflow-hidden rounded-xl border border-slate-700 sm:h-[88px] sm:w-36">
 											<A2MediaImage
 												src={thumbnail}
 												alt={getLocalizedDialogueValue(dialogue, "title", locale)}
 												fill
 												className="object-cover"
-												sizes="(max-width: 640px) 100px, 144px"
+												sizes="(max-width: 640px) 84px, 144px"
 											/>
 										</span>
 									)}
@@ -315,7 +315,6 @@ export default function DialogueLessonPage() {
 
 									{hasConfirmedProgress && <span data-testid="dialogue-progress-status" className="shrink-0 text-sm font-semibold sm:hidden">
 										{isCompleted && <CheckCircle2 size={22} aria-hidden="true" className="text-success" />}
-										{isInProgress && <span className="text-brand-text">{completedCount}/{totalTasks}</span>}
 										<span className="sr-only">{t(statusKey)}</span>
 									</span>}
 
@@ -323,7 +322,7 @@ export default function DialogueLessonPage() {
 										{dialogue.tasks.length > 0 && (
 											<button type="button" aria-expanded={isOpen} aria-label={`${t("taskList")}: ${getLocalizedDialogueValue(dialogue, "title", locale)}`} onClick={() => setOpenDialogueIds((ids) => (ids.includes(dialogue.id) ? ids.filter((id) => id !== dialogue.id) : [...ids, dialogue.id]))} className={`inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-b-4 px-3 text-sm font-semibold transition min-w-10 justify-center gap-1.5 max-sm:px-0 ${isOpen ? "border-slate-500 bg-slate-800 text-white" : "border-slate-700 text-secondary"} hover:border-slate-500 hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary`}>
 												<ListChecks size={17} aria-hidden="true" className="sm:hidden" />
-												<span aria-hidden="true" className="text-sm font-semibold sm:hidden">{totalTasks}</span>
+												<span aria-hidden="true" className={`text-sm font-semibold sm:hidden ${isInProgress ? "text-brand-text" : ""}`}>{isInProgress ? `${completedCount}/${totalTasks}` : totalTasks}</span>
 												<span className="sr-only">{t("taskList")}</span>
 												<span className={`text-sm font-medium max-sm:hidden ${statusTone}`}>{hasConfirmedProgress && completedCount > 0 ? t("tasksProgress", { completed: completedCount, total: totalTasks }) : t("taskCountOnly", { total: totalTasks })}</span>
 												<ChevronDown size={16} aria-hidden="true" className={`transition-transform max-sm:hidden ${isOpen ? "rotate-180" : ""}`} />

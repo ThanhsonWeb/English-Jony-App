@@ -275,12 +275,12 @@ function Page() {
 							</span>
 			</span>
 
-			<span className={`${styles.face} ${styles.back} px-5 py-8 sm:px-10 sm:py-10`} aria-hidden={!showAnswer}>
+			<span className={`${styles.face} ${styles.back} px-5 pb-8 pt-14 sm:px-10 sm:py-10`} aria-hidden={!showAnswer}>
 							<span className="absolute left-6 top-6 h-2 w-2 rounded-full bg-primary/40" />
 							<span className="absolute right-8 top-8 h-1.5 w-1.5 rounded-full bg-primary/30" />
 							<span className="flex w-full flex-col items-center justify-center">
 								<span className="mb-3 text-sm font-medium text-brand-text">{backContent.context}</span>
-								<span className="max-w-full break-words text-4xl font-bold tracking-tight text-main sm:text-5xl">
+								<span className="max-w-full break-words text-4xl font-bold tracking-tight text-main max-sm:text-3xl sm:text-5xl">
 									{backContent.primary}
 								</span>
 								{backContent.example && (

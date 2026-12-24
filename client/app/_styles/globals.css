@@ -464,7 +464,7 @@ html:is([data-theme="light"], [data-theme="cream"], [data-theme="black"]) .cours
 html:is([data-theme="light"], [data-theme="cream"]) :where(
 	[class~="bg-primary"],
 	[class~="bg-blue-500"], [class~="bg-blue-600"], [class~="bg-blue-700"],
-	[class~="bg-emerald-500"], [class~="bg-emerald-600"],
+	[class~="bg-emerald-500"], [class~="bg-emerald-600"], [class~="bg-emerald-700"],
 	[class~="bg-green-500"], [class~="bg-green-600"]
 ) {
 	color: #ffffff !important;
@@ -474,7 +474,7 @@ html:is([data-theme="light"], [data-theme="cream"]) :where(
 html:is([data-theme="light"], [data-theme="cream"]) :where(
 	[class~="bg-blue-500"], [class~="bg-blue-600"], [class~="bg-blue-700"],
 	[class~="bg-blue-800"], [class~="bg-blue-900"],
-	[class~="bg-emerald-500"], [class~="bg-emerald-600"],
+	[class~="bg-emerald-500"], [class~="bg-emerald-600"], [class~="bg-emerald-700"],
 	[class~="bg-green-500"], [class~="bg-green-600"],
 	[class~="bg-red-500"], [class~="bg-red-600"],
 	[class~="bg-violet-500"], [class~="bg-violet-600"], [class~="bg-primary"],
@@ -483,7 +483,7 @@ html:is([data-theme="light"], [data-theme="cream"]) :where(
 html:is([data-theme="light"], [data-theme="cream"]) :where(
 	[class~="bg-blue-500"], [class~="bg-blue-600"], [class~="bg-blue-700"],
 	[class~="bg-blue-800"], [class~="bg-blue-900"],
-	[class~="bg-emerald-500"], [class~="bg-emerald-600"],
+	[class~="bg-emerald-500"], [class~="bg-emerald-600"], [class~="bg-emerald-700"],
 	[class~="bg-green-500"], [class~="bg-green-600"],
 	[class~="bg-red-500"], [class~="bg-red-600"],
 	[class~="bg-violet-500"], [class~="bg-violet-600"], [class~="bg-primary"],

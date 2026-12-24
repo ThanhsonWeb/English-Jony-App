@@ -701,7 +701,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 											type="button"
 											aria-pressed={isActive}
 											onClick={() => setSelectedCategory(category)}
-											className={`flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl border px-3 py-2 text-left text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary ${isActive ? "border-teal-500/35 bg-teal-500/15 text-brand-text" : "border-transparent text-secondary hover:bg-hover hover:text-main"}`}
+											className={`flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl border px-3 py-2 text-left text-sm font-medium transition-all duration-200 focus-visible:outline-2 focus-visible:outline-primary ${isActive ? "border-teal-500/35 bg-primary-soft text-brand-text" : "border-transparent text-secondary hover:bg-hover hover:text-main"}`}
 										>
 											<Icon className={`h-5 w-5 shrink-0 ${isActive ? "text-primary" : ""}`} strokeWidth={1.8} aria-hidden="true" />
 											<span className="min-w-0 flex-1 truncate">{t(`categories.${category}`)}</span>
@@ -748,7 +748,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 												onClick={() => setSelectedCategory(category)}
 												className={`relative flex min-h-10 shrink-0 cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all duration-200 ${
 													isActive
-														? "border-teal-500/35 bg-teal-500/15 text-brand-text"
+														? "border-teal-500/35 bg-primary-soft text-brand-text"
 														: "border-app bg-surface text-secondary hover:bg-hover hover:text-main"
 												}`}
 											>

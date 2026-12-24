@@ -60,7 +60,7 @@ export default function ProfileStats() {
 					</span>
 					<div className="min-w-0">
 						<p className="truncate text-xl font-bold leading-tight text-white max-sm:text-lg">{value ?? "—"}</p>
-						<p className="mt-1 truncate text-xs text-slate-400">{label}</p>
+						<p className="mt-1 text-xs leading-tight text-slate-400">{label}</p>
 					</div>
 				</div>
 			))}

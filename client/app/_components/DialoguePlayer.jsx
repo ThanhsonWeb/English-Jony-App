@@ -892,7 +892,7 @@ export default function DialoguePlayer({
 								href={continueTask ? `/dialogue/${lessonId}/${dialogueId}/${continueTask.id}` : `/dialogue/${lessonId}`}
 								onPointerEnter={() => { if (continueTask) void preloadTaskImages(continueTask, task.scene); }}
 								onFocus={() => { if (continueTask) void preloadTaskImages(continueTask, task.scene); }}
-								className="group inline-flex w-full items-center justify-center gap-2 rounded-xl border-b-4 border-black/25 bg-emerald-600 px-6 py-3 font-semibold text-white shadow-md shadow-emerald-600/25 transition duration-200 hover:-translate-y-0.5 hover:bg-emerald-500 hover:shadow-lg hover:shadow-emerald-500/40 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-auto"
+								className="group inline-flex w-full items-center justify-center gap-2 rounded-xl border-b-4 border-black/25 bg-emerald-700 px-6 py-3 font-semibold text-white shadow-md shadow-emerald-600/25 transition duration-200 hover:-translate-y-0.5 hover:bg-emerald-600 hover:shadow-lg hover:shadow-emerald-500/40 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:translate-y-0 sm:w-auto"
 							>
 								{continueTask ? t("continueToPractice") : t("completeDialogue")}
 								<ArrowRight size={18} aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0" />

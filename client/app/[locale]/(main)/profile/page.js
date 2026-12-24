@@ -222,7 +222,7 @@ function Page() {
 			<div className="mx-auto flex w-full max-w-md flex-col items-center gap-4 px-4 py-16 text-center">
 				<h1 className="text-xl font-bold text-main">{t("guestTitle")}</h1>
 				<p className="text-secondary">{t("guestBody")}</p>
-				<Link href="/login" className="rounded-xl bg-primary px-6 py-3 font-semibold text-brand-text">{t("guestAction")}</Link>
+				<Link href="/login" className="rounded-xl bg-primary px-6 py-3 font-semibold text-white hover:bg-primary-hover">{t("guestAction")}</Link>
 			</div>
 		);
 	}
@@ -291,7 +291,7 @@ function Page() {
 									✕
 								</button>
 
-								<h2 id="profile-name-title" className="mb-6 text-center text-2xl font-bold text-white">
+								<h2 id="profile-name-title" className="mb-6 px-10 text-center text-2xl font-bold text-white max-sm:text-xl">
 									{t("updateName")}
 								</h2>
 
