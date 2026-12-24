@@ -7,6 +7,10 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 3
+    ignore:
+      # ESLint 10 crashes with eslint-config-next 16 (scopeManager.addGlobals). Retry when Next supports it.
+      - dependency-name: eslint
+        update-types: [version-update:semver-major]
     groups:
       client-minor-and-patch:
         update-types: [minor, patch]
