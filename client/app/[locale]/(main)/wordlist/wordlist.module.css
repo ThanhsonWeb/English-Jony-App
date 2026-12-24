@@ -1314,8 +1314,8 @@
 	.statusTrigger strong, .statusTrigger > svg:last-child { display: none; }
 	.statusTrigger[data-filtered="true"] { border-color: var(--sj-primary); background: var(--sj-primary-soft); }
 	.statusMenu { width: max-content; min-width: 220px; max-width: calc(100vw - 32px); }
-	.mobileFilters { gap: 4px; overflow-x: auto; scrollbar-width: none; }
-	.mobileFilters button { flex: none; min-height: 40px; padding: 0 12px; background: transparent; font-size: 13px; }
+	.mobileFilters { gap: 2px; overflow-x: auto; scrollbar-width: none; }
+	.mobileFilters button { flex: none; min-height: 40px; padding: 0 8px; background: transparent; font-size: 13px; }
 	.mobileFilters button[aria-pressed="true"] { background: var(--sj-primary-soft); color: var(--sj-brand-text); }
 	.filterCount { display: inline; margin-left: 5px; font-weight: 500; opacity: .75; }
 	.toolbar .addButton { display: none; }

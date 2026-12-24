@@ -392,7 +392,7 @@ export default function QuizReviewPage() {
 							</p>
 							{audioFailed && currentQuestion.listening && <p role="status" className="mt-2 text-center text-sm text-secondary">{t("quiz.audioBlocked")}</p>}
 							{(!currentQuestion.listening || lastFeedback) && <>
-							<h2 className="mt-4 break-words text-center text-4xl font-bold tracking-tight max-sm:mt-2 max-sm:text-3xl sm:text-5xl">
+							<h2 className="mt-4 break-words text-center text-4xl font-bold tracking-tight max-sm:mt-8 max-sm:text-3xl sm:text-5xl">
 								{currentQuestion.word.english}
 							</h2>
 							{currentQuestion.word.pronunciation && (
