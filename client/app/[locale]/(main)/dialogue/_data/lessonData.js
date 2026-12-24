@@ -1,3 +1,4 @@
+import { withRemoteMedia } from "@/app/_lib/media.mjs";
 import askingForDirectionsCourse from "./courses/asking-for-directions";
 import atAHotelCourse from "./courses/at-a-hotel";
 import coffeeShopCourse from "./courses/coffee-shop";
@@ -45,7 +46,8 @@ import atTheAirportV6Course from "./courses/at-the-airport-v6";
 import arrivingInChicagoV6Course from "./courses/arriving-in-chicago-v6";
 import arrivingInChicagoA2V4Course from "./courses/arriving-in-chicago-a2-v4";
 
-export const lessonData = {
+// Lesson media paths point at the media host for course folders that have moved there (see app/_lib/media.mjs).
+export const lessonData = withRemoteMedia({
    // [atAHotelCourse.id]: withDialogueLocalization(atAHotelCourse),
    [directionsV6Course.id]: withDialogueLocalization(directionsV6Course),
    [coffeeShopV6Course.id]: withDialogueLocalization(coffeeShopV6Course),
@@ -91,7 +93,7 @@ export const lessonData = {
    [aSmallSurpriseCourse.id]: withDialogueLocalization(aSmallSurpriseCourse),
    [narutoSeason1Course.id]: withDialogueLocalization(narutoSeason1Course),
    [conanSeason1Course.id]: withDialogueLocalization(conanSeason1Course),
-};
+});
 
 // Courses that stay reachable by link but are no longer listed in the catalogue or on the home page.
 export const legacyCourseIds = [groceryStoreCourse.id, coffeeShopCourse.id, coffeeShopA2Course.id, greetingsAndIntroductionsCourse.id, greetingsAndIntroductionsA2Course.id, restaurantCourse.id, askingForDirectionsCourse.id, walkInTheParkCourse.id, gratefulCourse.id, tenMinutesADayCourse.id, aLittleLieCourse.id, aSmallSurpriseCourse.id, narutoSeason1Course.id, conanSeason1Course.id, everydayPlansCourse.id];

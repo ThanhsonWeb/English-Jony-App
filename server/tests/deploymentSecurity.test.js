@@ -153,6 +153,7 @@ function bundleFor(commit = sha) {
 test("source bundles reject traversal, symlinks, dependencies, secrets and duplicate files", () => {
  assert.equal(sourcePath("client/app/_lib/dialogue/a2R2Media.mjs"), true);
  assert.equal(sourcePath("client/app/_lib/speakingEnabled.js"), true);
+ assert.equal(sourcePath("client/app/_lib/media.mjs"), true);
  for (const filename of ["client/app/_lib/dialogue/a2R2Media.mjs/other", "client/app/_lib/dialogue/other.mjs", "client/app/_lib/speakingEnabled.js/other", "client/app/_lib/other.js"]) assert.equal(sourcePath(filename), false, filename);
  for (const filename of ["../server/app.js", "/server/app.js", "server/../app.js", "server\\app.js", "server/.env", "server/.env.production", "server/key.pem", "server/node_modules/a.js", "server/local-avatars/a.png", "server/x\n.js"]) assert.equal(sourcePath(filename), false, filename);
  const valid = bundleFor(); assert.equal(validateBundle(valid, sha), valid);
@@ -201,6 +202,7 @@ test("the extracted committed release resolves every catalogue dependency", t =>
  extract(input, digest, commit, destination);
  assert.ok(fs.existsSync(path.join(destination, "client/app/_lib/dialogue/a2R2Media.mjs")));
  assert.ok(fs.existsSync(path.join(destination, "client/app/_lib/speakingEnabled.js")));
+ assert.ok(fs.existsSync(path.join(destination, "client/app/_lib/media.mjs")));
  const result = spawnSync(process.execPath, ["--experimental-vm-modules", "scripts/generate-dialogue-catalogue.js", "--check"], { cwd: path.join(destination, "server"), encoding: "utf8" });
  assert.equal(result.status, 0, result.stderr);
  assert.match(result.stdout, /Dialogue catalogue: \d+ tasks verified/);

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import A2MediaImage from "./A2MediaImage";
-import { a2LocalFallback } from "../_lib/dialogue/a2R2Media.mjs";
+import { mediaFallback } from "../_lib/media.mjs";
 import {
 	CHARACTER_IMAGE_SIZES,
 	DIALOGUE_IMAGE_QUALITY,
@@ -214,7 +214,7 @@ const TaskAudioScene = forwardRef(function TaskAudioScene({ task, autoPlay = fal
 	useEffect(() => {
 		const audio = audioRef.current;
 		if (!audio) return;
-		const playback = createTaskAudioPlayback(audio, () => playbackRateRef.current, () => setIsPlaying(false), a2LocalFallback);
+		const playback = createTaskAudioPlayback(audio, () => playbackRateRef.current, () => setIsPlaying(false), mediaFallback);
 		playbackRef.current = playback;
 		// A preload error can occur before React attaches its event handler.
 		if (audio.error) playback.handleError();

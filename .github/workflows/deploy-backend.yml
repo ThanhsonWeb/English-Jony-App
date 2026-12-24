@@ -8,6 +8,7 @@ on:
       - "client/app/**/dialogue/_data/**"
       - "client/app/_lib/dialogue/localization.js"
       - "client/app/_lib/speakingEnabled.js"
+      - "client/app/_lib/media.mjs"
       - "client/scripts/config/**"
       - ".github/workflows/deploy-backend.yml"
   push:
@@ -17,6 +18,7 @@ on:
       - "client/app/**/dialogue/_data/**"
       - "client/app/_lib/dialogue/localization.js"
       - "client/app/_lib/speakingEnabled.js"
+      - "client/app/_lib/media.mjs"
       - "client/scripts/config/**"
       - ".github/workflows/deploy-backend.yml"
   workflow_dispatch:

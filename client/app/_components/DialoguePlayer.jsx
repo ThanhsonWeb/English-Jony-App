@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
 import Image from "next/image";
 import A2MediaImage from "./A2MediaImage";
-import { a2LocalFallback } from "../_lib/dialogue/a2R2Media.mjs";
+import { mediaFallback } from "../_lib/media.mjs";
 import { Languages, ArrowLeft, ArrowRight, Mic } from "lucide-react";
 import { findLessonLookup } from "@/app/_lib/dictionary/findLessonLookup";
 import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
@@ -803,7 +803,7 @@ export default function DialoguePlayer({
 					}}
 					onError={(event) => {
 						if (!activeAudioUrlRef.current || event.currentTarget.src !== activeAudioUrlRef.current) return;
-						const fallback = a2LocalFallback(event.currentTarget.src);
+						const fallback = mediaFallback(event.currentTarget.src);
 						if (fallback) {
 							const audio = event.currentTarget;
 							playbackAttemptRef.current += 1;

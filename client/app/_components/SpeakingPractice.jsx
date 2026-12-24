@@ -9,6 +9,7 @@ import A2MediaImage from "@/app/_components/A2MediaImage";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
 import { scoreSpeaking } from "@/app/_lib/speakingScore.mjs";
+import { mediaFallback } from "@/app/_lib/media.mjs";
 import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 import { playCelebrationNotes, playCelebrationSfx, playQuizSfx, playQuizTones, QUIZ_SFX_MUTED_KEY } from "@/app/_lib/quizSfx.mjs";
 
@@ -35,6 +36,20 @@ function soundsMuted() {
 // "Chicago." -> "Chicago", for playing and naming a single word.
 function spokenWord(word) {
 	return word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+}
+
+// Plays lesson audio, switching once to the /public copy if the media host fails.
+function playLessonAudio(url, onEnded) {
+	const player = new Audio(url);
+	player.onended = onEnded;
+	player.onerror = () => {
+		const local = mediaFallback(player.src);
+		if (!local) return;
+		player.onerror = null;
+		player.src = local;
+		player.play().catch(() => {});
+	};
+	return player;
 }
 
 function pickRecorderType() {
@@ -213,9 +228,8 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	function playModel() {
 		if (!line?.audioUrl) return;
 		audio.current?.pause();
-		audio.current = new Audio(line.audioUrl);
+		audio.current = playLessonAudio(line.audioUrl, () => setCharacterVisible(false));
 		const current = audio.current;
-		current.onended = () => setCharacterVisible(false);
 		current.play().then(() => setCharacterVisible(true)).catch(() => {});
 	}
 
@@ -224,9 +238,8 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	useEffect(() => {
 		if (!modelUrl || finished || !progressReady) return;
 		audio.current?.pause();
-		const current = new Audio(modelUrl);
+		const current = playLessonAudio(modelUrl, () => setCharacterVisible(false));
 		audio.current = current;
-		current.onended = () => setCharacterVisible(false);
 		current.play().catch(() => {});
 	}, [modelUrl, index, finished, progressReady]);
 
@@ -484,7 +497,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 						<div className="overflow-hidden rounded-2xl border border-b-4 border-slate-800 bg-slate-950">
 							<div className="relative aspect-[4/3] w-full bg-slate-900">
 								{sceneUrl && <A2MediaImage src={sceneUrl} alt="" fill priority sizes="(min-width: 1024px) 40vw, 100vw" aria-hidden="true" className="object-cover" />}
-								{speakerImage && <span key={index} aria-hidden={!characterVisible} className={`absolute inset-x-0 bottom-0 flex h-[92%] justify-center ${characterVisible ? "sj-char-in" : "sj-char-out pointer-events-none"}`}><Image src={speakerImage} alt={line.speaker} width={400} height={520} sizes="260px" className="h-full w-auto object-contain drop-shadow-2xl" /></span>}
+								{speakerImage && <span key={index} aria-hidden={!characterVisible} className={`absolute inset-x-0 bottom-0 flex h-[92%] justify-center ${characterVisible ? "sj-char-in" : "sj-char-out pointer-events-none"}`}><A2MediaImage src={speakerImage} alt={line.speaker} width={400} height={520} sizes="260px" className="h-full w-auto object-contain drop-shadow-2xl" /></span>}
 							</div>
 							<div className="flex items-center justify-between bg-slate-950 px-4 py-3 max-sm:px-3 max-sm:py-1.5">
 								<div className="flex items-center gap-3">

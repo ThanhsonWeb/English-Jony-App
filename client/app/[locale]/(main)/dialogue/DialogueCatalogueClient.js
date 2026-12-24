@@ -25,7 +25,9 @@ import { useAuth } from "@/app/_contexts/AuthContext";
 import { useCatalogueProgressResource } from "@/app/_lib/useStudyResources";
 import { useRouter } from "@/i18n/navigation";
 import heroStyles from "./dialogue-hero.module.css";
-const courseImages = {
+import { withRemoteMedia } from "@/app/_lib/media.mjs";
+// Moved course folders load their cover from the media host (see app/_lib/media.mjs).
+const courseImages = withRemoteMedia({
 	"everyday-plans": "/dialogue/everyday-plans/thumbnails/making-plans-after-work.webp",
 	"at-the-airport-v6": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
 	"at-the-airport-a2-v4": "/dialogue/at-the-airport-v6/thumbnails/checking-in.webp",
@@ -64,7 +66,7 @@ const courseImages = {
 	"a-little-lie": "/stories/a-little-lie/thumbnails/the-broken-window.webp",
 	"naruto-season-1": "/stories/naruto-season-1/thumbnails/naruto-season-1.webp",
 	"conan-season-1": "/stories/conan-season-1/thumbnails/conan-season-1.png",
-};
+});
 const combinedCourses = {
 	"greetings-and-introductions": "greetings-and-introductions-a2",
 	"coffee-shop": "coffee-shop-a2",

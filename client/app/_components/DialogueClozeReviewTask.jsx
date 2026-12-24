@@ -5,7 +5,7 @@ import { DialogueTaskNavigation } from "./DialogueExerciseHeader";
 import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
 import { useTranslations } from "next-intl";
-import { a2LocalFallback } from "@/app/_lib/dialogue/a2R2Media.mjs";
+import { mediaFallback } from "@/app/_lib/media.mjs";
 import { QUIZ_SFX_MUTED_KEY, playPlaceSfx } from "@/app/_lib/quizSfx.mjs";
 import styles from "./DialogueClozeReviewTask.module.css";
 
@@ -394,7 +394,7 @@ function DialogueClozeReviewTask({
 							</div>
 						</aside>
 
-				<audio ref={audioRef} onError={(event) => { const audio = event.currentTarget; const fallback = a2LocalFallback(audio.src); if (fallback) { audio.src = fallback; void audio.play().catch(() => setAudioError(true)); } else setAudioError(true); }} />
+				<audio ref={audioRef} onError={(event) => { const audio = event.currentTarget; const fallback = mediaFallback(audio.src); if (fallback) { audio.src = fallback; void audio.play().catch(() => setAudioError(true)); } else setAudioError(true); }} />
 				{audioError && <p role="alert" className="mt-2 text-sm text-rose-400">{t("dialogueAudioPlaybackFailed")}</p>}
 				<div className="mt-4 flex flex-wrap items-center justify-between gap-3 max-sm:mt-2">
 				<button type="button" disabled={isComplete} onClick={resetAnswers} className="min-h-11 cursor-pointer rounded-lg px-2 text-sm font-semibold text-primary hover:bg-surface-muted disabled:opacity-40 sm:hidden">{t("resetCloze")}</button>

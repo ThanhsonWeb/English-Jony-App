@@ -10,8 +10,10 @@ const MAX_BYTES = 128 * 1024 * 1024;
 const a2MediaHelper = "client/app/_lib/dialogue/a2R2Media.mjs";
 // The catalogue script reads it to build the speaking-practice sentence list.
 const speakingSwitch = "client/app/_lib/speakingEnabled.js";
-const singleFiles = new Set([a2MediaHelper, speakingSwitch]);
-const sources = ["server", "client/app/[locale]/(main)/dialogue/_data", "client/app/_lib/dialogue/localization.js", a2MediaHelper, speakingSwitch, "client/scripts/config"];
+// Lesson data maps media paths to the media host through it.
+const mediaHelper = "client/app/_lib/media.mjs";
+const singleFiles = new Set([a2MediaHelper, speakingSwitch, mediaHelper]);
+const sources = ["server", "client/app/[locale]/(main)/dialogue/_data", "client/app/_lib/dialogue/localization.js", a2MediaHelper, speakingSwitch, mediaHelper, "client/scripts/config"];
 const hash = value => crypto.createHash("sha256").update(value).digest("hex");
 
 function sourcePath(value) {

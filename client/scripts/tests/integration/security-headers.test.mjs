@@ -22,6 +22,24 @@ for (const development of [false, true]) test(`${development ? "development" : "
 	assert.equal(headers["Referrer-Policy"], "strict-origin-when-cross-origin");
 });
 
+test("the lesson media host, when set, is allowed for images and audio only", () => {
+	const original = process.env.NEXT_PUBLIC_MEDIA_BASE_URL;
+	try {
+		process.env.NEXT_PUBLIC_MEDIA_BASE_URL = "https://media.studyjony.test";
+		const csp = securityHeaders(false).find(item => item.key === "Content-Security-Policy").value;
+		const directives = Object.fromEntries(csp.split("; ").map(value => { const [key, ...sources] = value.split(" "); return [key, sources]; }));
+		assert.ok(directives["img-src"].includes("https://media.studyjony.test"));
+		assert.ok(directives["media-src"].includes("https://media.studyjony.test"));
+		assert.ok(!directives["script-src"].includes("https://media.studyjony.test"));
+		assert.ok(!directives["connect-src"].includes("https://media.studyjony.test"));
+		delete process.env.NEXT_PUBLIC_MEDIA_BASE_URL;
+		assert.ok(!securityHeaders(false).find(item => item.key === "Content-Security-Policy").value.includes("media.studyjony.test"));
+	} finally {
+		if (original === undefined) delete process.env.NEXT_PUBLIC_MEDIA_BASE_URL;
+		else process.env.NEXT_PUBLIC_MEDIA_BASE_URL = original;
+	}
+});
+
 test("Next configuration attaches security headers to every locale without changing API rewrites", async () => {
 	const config = require("../../../next.config.js");
 	const [rule] = await config.headers(); assert.equal(rule.source, "/:path*"); assert.equal(rule.locale, false);
