@@ -1,6 +1,342 @@
 [
 	{
 		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"a-missing-bag"
+		],
+		"lines": [
+			"Excuse me. I waited at belt six, but my suitcase is missing.",
+			"I'm sorry to hear that. Which flight were you on?",
+			"Flight 52. I checked one big black suitcase with a red tag.",
+			"Thank you. Please describe it, and fill out this form.",
+			"It's a big black suitcase with wheels. It weighs forty-eight pounds.",
+			"Write your hotel address and phone number on the form too.",
+			"If you find it today, can you deliver it to the hotel?",
+			"Yes, we can deliver it. Sometimes a bag is delayed for a day.",
+			"Oh no. I don't have any clean clothes, so I'm worried.",
+			"I understand. I can give you a small kit with a toothbrush.",
+			"That would help. Thank you. How will you contact me?",
+			"We'll call you as soon as we find your suitcase.",
+			"Please call Ben's phone, because my battery is low.",
+			"No problem. Here's a copy of the form. Keep it safe."
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"baggage-claim"
+		],
+		"lines": [
+			"This is baggage claim, and our flight is on belt six.",
+			"Great. I packed a heavy suitcase, so I need a cart.",
+			"I'll get a cart while you watch the belt.",
+			"Okay. My suitcase is black, and it has a red bag tag.",
+			"A lot of black suitcases look the same, so check the tag.",
+			"Wait, that one is black. I think it's mine.",
+			"Let me see. The tag is blue, so it isn't yours.",
+			"You're right. Mine has a red tag, not a blue one.",
+			"Many people picked up their bags ten minutes ago.",
+			"I waited here for fifteen minutes, but I still don't see mine.",
+			"Don't worry. Maybe it will come soon. Bags sometimes arrive later.",
+			"Look, the belt is stopping. I think it's finished.",
+			"Oh no. We should ask someone at the airline desk.",
+			"You're right. I hope they can find my suitcase quickly."
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"following-the-signs"
+		],
+		"lines": [
+			"Wow, this terminal is so big, and I'm already a little lost.",
+			"Don't worry. I grew up near here, so I know this airport.",
+			"Great. Which sign should we follow to get to baggage claim?",
+			"Follow the sign that says Arrivals, and then look for Baggage Claim.",
+			"The sign says downstairs. Is there an escalator, or do we need the stairs?",
+			"Yes, it's over there. The escalator is faster than the stairs.",
+			"Good, because my bag is heavy. Should we ask someone about our belt?",
+			"Sure. There is an information desk, so we can ask the staff.",
+			"Excuse me. We just landed on flight 52. Which belt is ours?",
+			"Flight 52 uses belt six, but you have to go downstairs first.",
+			"Is belt six far from here, and which way do we go?",
+			"Not at all. Go straight past the shops, then turn left at the end.",
+			"Thanks a lot. I told you this airport was easy.",
+			"You were right! Thank you, Mark. Goodbye!"
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-a2-v4",
+			"getting-a-taxi"
+		],
+		"lines": [
+			"The taxi stand is outside, but the line looks long.",
+			"That's okay. We're not in a hurry, and I'm tired.",
+			"Hello! Where are you going? Put your bag in the trunk.",
+			"To the Lake Hotel on Main Street. How long will it take?",
+			"About twenty minutes, but there is a lot of traffic downtown.",
+			"No problem. A taxi is more comfortable than the train, anyway.",
+			"That's true. Is this your first visit to Chicago?",
+			"It's my first time, but Ben grew up here. We landed an hour ago.",
+			"Welcome! You should visit the lake. It's beautiful in the evening.",
+			"Thanks. We'll go there tomorrow when we have time.",
+			"Here we are. This is the Lake Hotel. Have a nice stay!",
+			"How much is the fare, please? I'd like to pay in cash.",
+			"It's twenty-two dollars with traffic. Cash is fine, no problem.",
+			"Here's thirty dollars. Keep the change, and thanks for the ride!"
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-v6",
+			"a-missing-bag"
+		],
+		"lines": [
+			"Excuse me. Is this the airline desk?",
+			"Yes, it is. How can I help?",
+			"My suitcase is missing. It's not here.",
+			"I'm sorry. Please describe your suitcase.",
+			"It's big and black with a red tag.",
+			"Thank you. Please fill out this form.",
+			"Write your hotel address and phone number.",
+			"Can you find it today?",
+			"Maybe. Sometimes a bag is delayed.",
+			"We can deliver it to your hotel.",
+			"Good. Please call me when it comes.",
+			"No problem. We have your number."
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-v6",
+			"baggage-claim"
+		],
+		"lines": [
+			"Look, this is baggage claim.",
+			"Our flight is on belt six.",
+			"Good. Let's wait for your suitcase.",
+			"Look, a black suitcase! Is it mine?",
+			"Check the bag tag. Is it yours?",
+			"No. Mine has a red bag tag.",
+			"Okay. Do you want a cart?",
+			"Yes, please. My suitcase is heavy.",
+			"Other people pick up their bags.",
+			"I don't see my suitcase yet.",
+			"Look, the belt is stopping now.",
+			"Oh no! My suitcase isn't here."
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-v6",
+			"following-the-signs"
+		],
+		"lines": [
+			"Wow, this terminal is so big!",
+			"I know this airport. Follow me.",
+			"Okay. Which sign do we follow?",
+			"The sign says Arrivals and Baggage Claim.",
+			"It says downstairs. Is there an escalator?",
+			"Yes, there it is. Let's go!",
+			"Excuse me. Which belt is flight 52?",
+			"Flight 52? That's belt six.",
+			"Is it this way, please?",
+			"Yes, go straight, then turn left.",
+			"Thank you very much. Come on, Emma!",
+			"Thanks for your help. Goodbye!"
+		]
+	},
+	{
+		"ids": [
+			"arriving-in-chicago-v6",
+			"getting-a-taxi"
+		],
+		"lines": [
+			"Look, there's the taxi stand.",
+			"Hello. Can you take us downtown?",
+			"Sure. Put your bag in the trunk.",
+			"It's small. I'll keep it with me.",
+			"Okay. Where can I drop you off?",
+			"At the Lake Hotel, on Main Street.",
+			"No problem. It's a short ride.",
+			"How much is it, please?",
+			"About twenty dollars. There's some traffic.",
+			"That's okay. We're not in a hurry.",
+			"Here we are. Twenty dollars, please.",
+			"Here you are. Keep the change!"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-a-cafe"
+		],
+		"lines": [
+			"Emma, I walked for ten minutes, but I still can't find it.",
+			"Don't worry, I can guide you. What can you see around you?",
+			"I'm standing outside a bookshop, and there's a bank across the street.",
+			"You walked too far when you passed the second corner.",
+			"Should I go back, or is there a quicker way from here?",
+			"Cross the street, because the other side is easier to follow.",
+			"It's darker than I thought, so the signs are hard to read.",
+			"You will see a red roof with warm lights under it.",
+			"I think I see it. Is it the one beside the bakery?",
+			"Yes, and you should come in quickly before your coffee gets cold.",
+			"You ordered for me already? That's really kind of you.",
+			"Of course, because I know you always choose the same drink.",
+			"Great. Can you wave when I walk past the window?",
+			"Sure. I'm at the table by the door, so you can't miss me."
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-the-bus-stop"
+		],
+		"lines": [
+			"Excuse me, could you help me? I think I'm completely lost.",
+			"Sure, I can try. Where do you need to go today?",
+			"I have to get to the town center before my class starts.",
+			"Then you should take the number four bus from this stop.",
+			"I waited across the street, but no bus stopped there.",
+			"That stop was closed last week because they are fixing the road.",
+			"Is the bus faster than walking, or should I just walk?",
+			"The bus is much faster, because walking takes about forty minutes.",
+			"Do you know how often it comes in the afternoon?",
+			"You could check the map on the wall if you're not sure.",
+			"It says every ten minutes, so I didn't miss much.",
+			"Look, here it comes. You should wave, or it won't stop.",
+			"Thank you so much. Where should I get off when we arrive?",
+			"Get off at the library, and you'll see the center right there."
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"finding-the-train-station"
+		],
+		"lines": [
+			"Emma, I'm glad you're here, because this station is really confusing.",
+			"Don't worry, I can help. Where are you trying to go?",
+			"My cousin invited me to Lakeside, so I need a ticket.",
+			"You can buy one at the machine, but it only takes cards.",
+			"That's fine. I brought my card when I left home.",
+			"Did you check the departure board to find the right platform?",
+			"I looked, but the words were smaller than I expected.",
+			"Your train leaves from platform four, so we have to go right.",
+			"Will I have to change trains before I get to Lakeside?",
+			"No, but you should sit near the front if you want to leave quickly.",
+			"Good tip. How long does the whole trip take?",
+			"About twenty minutes, so you could read a book on the way.",
+			"Thanks for coming with me. I couldn't do this without you.",
+			"No problem. Send me a photo when you see the lake."
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-a2-v4",
+			"going-to-the-supermarket"
+		],
+		"lines": [
+			"Hi again! You helped me at the bus stop yesterday.",
+			"Oh, hi! I remember you. Did you find your class in time?",
+			"Yes, I did, but now I need to buy food for dinner.",
+			"There's a big supermarket that is open until ten every night.",
+			"Great, because I finished work late and the small shop was closed.",
+			"Walk along this street and go past the bank on your left.",
+			"Is it farther than the station, or can I walk there?",
+			"It's closer than the station, so you can walk in ten minutes.",
+			"Should I turn at the first traffic lights or the second ones?",
+			"You should turn right at the second lights, next to the bakery.",
+			"Second lights, then right. I think I'll remember that.",
+			"If you get lost, look for the green sign with a cart.",
+			"That's helpful. Do they sell hot food there, too?",
+			"Yes, they do, and it's cheaper than eating at a restaurant."
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-v6",
+			"finding-a-cafe"
+		],
+		"lines": [
+			"Hi, Emma! I can't find the café.",
+			"Hi, Ben! I'm inside. Where are you?",
+			"I'm outside a big bookshop now.",
+			"Can you see the old bank?",
+			"Yes, it's across the street from me.",
+			"Cross the street and walk straight ahead.",
+			"Is the café next to a bakery?",
+			"Yes, and it has small tables outside.",
+			"Oh, I can see the lights now!",
+			"Great. I'm waiting near the front door.",
+			"Thanks for your help. See you soon!",
+			"No problem. I'm ordering your coffee now."
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-v6",
+			"finding-the-bus-stop"
+		],
+		"lines": [
+			"Excuse me. Can you help me?",
+			"Of course. Where are you going?",
+			"I'm looking for the bus stop.",
+			"Do you see the bank over there?",
+			"Yes, I can see it now.",
+			"Turn left next to the bank.",
+			"Is it far from this street?",
+			"No, it takes two minutes on foot.",
+			"Which bus goes to the town center?",
+			"The number four bus goes there.",
+			"You're very helpful. Thank you so much.",
+			"No problem. Have a nice day!"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-v6",
+			"finding-the-train-station"
+		],
+		"lines": [
+			"Hi, Emma! I need a train ticket.",
+			"Hi, Ben! Where are you going today?",
+			"I'm going to Lakeside this morning.",
+			"You can use the ticket machine here.",
+			"How much is a ticket to Lakeside?",
+			"It's five dollars for one way.",
+			"Which platform do I need to take?",
+			"You need platform four, over there.",
+			"What time does the train leave?",
+			"It leaves in ten minutes. Hurry up!",
+			"Thanks. I'm going to run now.",
+			"Okay. Have a good trip, Ben!"
+		]
+	},
+	{
+		"ids": [
+			"asking-for-directions-v6",
+			"going-to-the-supermarket"
+		],
+		"lines": [
+			"Hi again! I'm still learning this city.",
+			"Hi! Where do you want to go?",
+			"I want to find the supermarket.",
+			"Can you see the traffic lights?",
+			"Yes, they are near the corner.",
+			"Walk past them and turn right.",
+			"What does the shop look like?",
+			"It has a big green sign.",
+			"Are there many shopping carts outside?",
+			"Yes, and there are flowers, too.",
+			"Great. I'm going to buy some food.",
+			"Good luck! Enjoy your shopping."
+		]
+	},
+	{
+		"ids": [
 			"at-the-airport-a2-v4",
 			"checking-in"
 		],
@@ -165,6 +501,846 @@
 			"Thanks. Can we go through now?",
 			"Yes, you can go. Have a nice trip!",
 			"Thank you. Goodbye!"
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"asking-about-the-wifi"
+		],
+		"lines": [
+			"I need to send my homework, but my phone has no signal.",
+			"This café has free Wi-Fi, so you don't have to use data.",
+			"That's great. I looked for a password, but I couldn't see one.",
+			"It was on a small card next to the cash register.",
+			"Oh, there it is. Is this the network for guests?",
+			"Yes, it is. The other one is only for the staff.",
+			"The connection is slower than I expected. Is it always like this?",
+			"It gets busy in the afternoon, when many students study here.",
+			"Then I should sit closer to the counter for a better signal.",
+			"Good idea. You could also turn your Wi-Fi off and on again.",
+			"I tried that, and now it's much faster. Thanks for the tip.",
+			"No problem. Did you save the password for next time?",
+			"Not yet, but I'll save it before we leave today.",
+			"Perfect. Send your homework first, and then we can relax."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"choosing-a-snack"
+		],
+		"lines": [
+			"I didn't eat much at lunch, so I'm really hungry now.",
+			"We could share something sweet while we wait for our drinks.",
+			"Good idea. They baked these muffins early this morning.",
+			"The chocolate one looks bigger than the banana one.",
+			"It does, but it also costs a little more money.",
+			"I tried the banana muffin last week, and it was delicious.",
+			"Then we should try the chocolate one for a change.",
+			"Sure. Do they have anything without nuts? I can't eat them.",
+			"I asked the man at the counter, and these cookies are safe.",
+			"Great. I'll take two cookies, because they're small and cheap.",
+			"You're right. We can save one for the walk home.",
+			"That's a good plan. Should we get some napkins too?",
+			"Yes, please. Last time I dropped crumbs all over the table.",
+			"Okay. I'll grab some while you pay for the food."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"fixing-an-order"
+		],
+		"lines": [
+			"Excuse me, I think there is a mistake with my order.",
+			"I'm sorry about that. Can you tell me what happened?",
+			"I asked for a hot latte, but I got an iced one.",
+			"Oh, I see. We were very busy, so I mixed up two orders.",
+			"That's okay. Could you also check if you added any sugar?",
+			"Yes, I added one spoon. Did you want it without sugar?",
+			"I did, because my doctor said I should eat less sugar.",
+			"No problem. I will make a new one right away for you.",
+			"Thank you. How long do I have to wait for it?",
+			"It won't take long, only about three or four minutes.",
+			"Great. Should I wait here or sit down at my table?",
+			"Please sit down. I'll bring it to you when it's ready.",
+			"You're very kind. The service here is better than I expected.",
+			"Thank you. Enjoy your drink, and have a nice afternoon."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-a2-v4",
+			"ordering-a-coffee"
+		],
+		"lines": [
+			"I didn't sleep well last night, so I really need coffee.",
+			"Me too. Let's order before it gets busy.",
+			"Good morning! What would you like to drink today?",
+			"I'll have a large latte with an extra shot, please.",
+			"Sure. And for you? Our iced coffee is very popular.",
+			"I usually get iced coffee, but I want something different today.",
+			"Is your iced tea sweeter than the lemonade?",
+			"No, the lemonade is sweeter because we add honey to it.",
+			"Then I'll try the iced tea. It sounds more refreshing.",
+			"Great choice. That's eleven dollars. Do you want a receipt?",
+			"No, thanks. Let me pay, because you paid last time.",
+			"Thanks! You should try their cookies next time.",
+			"Good idea. We can come back here after work tomorrow.",
+			"Perfect. See you here at five, then."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-v6",
+			"asking-about-the-wifi"
+		],
+		"lines": [
+			"I need Wi-Fi for my phone.",
+			"This café has free Wi-Fi today.",
+			"Great. What's the network name?",
+			"It's Coffee House Guest. Look here.",
+			"I see it. Do you know the password?",
+			"Yes, it's on the small card.",
+			"Can you read it to me, please?",
+			"Sure. It's coffee one two three.",
+			"Thank you. My phone is online now.",
+			"Good. Can you send me a photo?",
+			"Yes, I can send it right now.",
+			"Thanks! Now let's enjoy our coffee."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-v6",
+			"choosing-a-snack"
+		],
+		"lines": [
+			"I'm a little hungry. Let's get snacks.",
+			"Sure. What do you want to eat?",
+			"I want something small and sweet.",
+			"They have muffins and cookies here.",
+			"Which one do you like, Emma?",
+			"I like the chocolate muffin very much.",
+			"Is the chocolate muffin very sweet?",
+			"No, it's soft and a little sweet.",
+			"That sounds good. I'll have one muffin.",
+			"Good choice. I want a cookie too.",
+			"We can share them at our table.",
+			"Great idea. Let's order them now."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-v6",
+			"fixing-an-order"
+		],
+		"lines": [
+			"Excuse me, this isn't my drink.",
+			"Oh, I'm sorry. What do you need?",
+			"I want a small hot latte, please.",
+			"What do you have right now?",
+			"It's a large cold cappuccino.",
+			"You're right. That's not your order.",
+			"Can you check my order, please?",
+			"Of course. Your order is number five.",
+			"Yes, that's right. Number five is mine.",
+			"I can make a new latte now.",
+			"Thank you. I can wait over there.",
+			"No problem. It takes only two minutes."
+		]
+	},
+	{
+		"ids": [
+			"coffee-shop-v6",
+			"ordering-a-coffee"
+		],
+		"lines": [
+			"It's so hot today. Let's get a drink.",
+			"Good idea. I want an iced coffee.",
+			"Hi! What can I get for you?",
+			"Can we have two iced coffees, please?",
+			"Sorry, we don't have iced coffee today.",
+			"Oh no. What cold drinks do you have?",
+			"We have iced tea and lemonade.",
+			"I like lemonade. What about you, Emma?",
+			"Iced tea sounds great. I'll have that.",
+			"Okay, that's nine dollars, please.",
+			"Let me pay today, Emma.",
+			"Thanks, Ben! Next time, it's my turn."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"asking-names-and-countries"
+		],
+		"lines": [
+			"Hi again, Emma. I'm filling in this form, but I need help.",
+			"Sure, I can help you if you show me the paper.",
+			"They want your full name, so how do you spell it?",
+			"My first name is E-M-M-A, and my family name is Tran.",
+			"Did you grow up in Da Nang, or did you move there?",
+			"I grew up there, but I left when I was twenty.",
+			"Is Da Nang bigger than Chicago, or is it smaller?",
+			"It's much smaller, but the beaches are more beautiful.",
+			"I have to visit one day because I really love the sea.",
+			"You should go in April, when the weather is not too hot.",
+			"That sounds perfect. What will I need to bring with me?",
+			"Bring light clothes and a hat, because the sun is strong.",
+			"Thanks. Could you write the names of some good places?",
+			"Of course. I'll write them on the back of this form."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"meeting-for-the-first-time"
+		],
+		"lines": [
+			"Hi, I'm Emma. I came here because I want to learn Spanish.",
+			"Welcome, Emma! I'm Ben, and I sit next to the window.",
+			"Nice to meet you. Do you come here every week?",
+			"Yes, I joined the class last month when I had more time.",
+			"I moved here two months ago, so everything is still new.",
+			"Where did you live before you came to America?",
+			"I lived in Da Nang, which is warmer than this town.",
+			"You will like this class because the teacher is very friendly.",
+			"That's good. I was a little nervous when I walked in.",
+			"You should meet my classmates, because they love helping new students.",
+			"I would love to, but my Spanish isn't very good yet.",
+			"Don't worry. Nobody is perfect here, and we can practice together.",
+			"Thank you. That makes me feel much better about tonight.",
+			"Come on, then. I'll introduce you to everyone before class starts."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"saying-goodbye"
+		],
+		"lines": [
+			"It's getting late, so I should go home soon.",
+			"Thanks for coming tonight. The party was better with you here.",
+			"I had a great time, but my bus leaves at nine.",
+			"If you miss it, I can drive you to your street.",
+			"That's kind, but I don't want to make you go out.",
+			"It's no problem. Did you get everyone's phone number?",
+			"I got more numbers than I expected, so I'm really happy.",
+			"We will meet again next Saturday if the weather is nice.",
+			"Should I bring something, or will there be enough food?",
+			"You could bring some fruit, because people always finish the cake.",
+			"No problem. I'll buy some on my way to the park.",
+			"Send me a message when you get home, okay?",
+			"I will, and please say goodbye to the others for me.",
+			"Sure. Take care, and have a nice weekend, Emma."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-a2-v4",
+			"talking-about-your-job"
+		],
+		"lines": [
+			"You look tired today, Emma. Did you have a busy day?",
+			"Yes, I taught four classes, so my voice is almost gone.",
+			"Teaching sounds hard. Why did you choose that job?",
+			"I chose it because I enjoy helping people learn new things.",
+			"My job is different, but I meet many people too.",
+			"Do you still work at the café near the station?",
+			"Yes, and it's busier than the last place where I worked.",
+			"What do you have to do when the café gets crowded?",
+			"I have to make drinks quickly and remember every order.",
+			"You should take a short break if you feel too tired.",
+			"I know, but there isn't always time for a break.",
+			"Could I visit you after class on Friday afternoon?",
+			"Of course. I'll save a quiet table for you near the window.",
+			"Great, I can mark homework there while you are working."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-v6",
+			"asking-names-and-countries"
+		],
+		"lines": [
+			"Hi, Ben. It's nice to see you.",
+			"You too. How are you today?",
+			"I'm making name cards for everyone.",
+			"Good idea. How do you spell yours?",
+			"It's E-M-M-A. What about yours?",
+			"B-E-N. It's short and easy.",
+			"Are you from Chicago or New York?",
+			"I'm from Chicago. It's windy.",
+			"My city, Da Nang, has nice beaches.",
+			"I want to visit it one day.",
+			"You can come in the summer.",
+			"Great! Please tell me more later."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-v6",
+			"meeting-for-the-first-time"
+		],
+		"lines": [
+			"Hi, I'm new here. My name is Emma.",
+			"Welcome! My name is Ben.",
+			"Nice to meet you, Ben.",
+			"Nice to meet you too, Emma.",
+			"Where do you come from, Emma?",
+			"I come from Da Nang, in Vietnam.",
+			"What about you? Do you live here?",
+			"Yes, I live near this school.",
+			"There's a free chair next to me.",
+			"Thanks. Is the Spanish class hard?",
+			"Don't worry. I can help you.",
+			"Thank you. You're very kind."
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-v6",
+			"saying-goodbye"
+		],
+		"lines": [
+			"It's getting late now, Ben.",
+			"Yes, time goes fast with friends.",
+			"I need to go home now.",
+			"Thank you for coming to the party.",
+			"I'm really happy to be here.",
+			"Are you coming again next week?",
+			"Yes, I'm going to come early.",
+			"We can have coffee before the event.",
+			"That sounds good. I can bring cake.",
+			"Do you need a ride home tonight?",
+			"No, thank you. My bus is coming.",
+			"Okay. Goodbye, Emma. Have a safe trip!"
+		]
+	},
+	{
+		"ids": [
+			"greetings-and-introductions-v6",
+			"talking-about-your-job"
+		],
+		"lines": [
+			"What do you do here, Emma?",
+			"I'm an English teacher now.",
+			"That's great. Do you like your job?",
+			"Yes, I love helping my students.",
+			"What do you do for work?",
+			"I work at a small café.",
+			"Do you make coffee every day?",
+			"Yes, and I talk with many people.",
+			"Are you working this afternoon, Ben?",
+			"Yes, I'm working until six today.",
+			"Then I can visit your café.",
+			"Great! I can make you coffee."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"checking-out"
+		],
+		"lines": [
+			"Hello, welcome back. Did you find everything you needed today?",
+			"Yes, thanks. We looked for olive oil, but we couldn't find it.",
+			"I'm sorry about that. We sold the last bottle this morning.",
+			"That's fine. We can use butter instead, so it isn't a problem.",
+			"Great. Your total is eighteen dollars and fifty cents.",
+			"Can I pay by card, or do you only take cash?",
+			"You can pay either way. Many customers use their phones now.",
+			"Then I'll pay with my phone, because it's faster than a card.",
+			"Perfect. Do you want a paper bag? It costs ten cents.",
+			"No, thanks. We brought our own bags because they are stronger.",
+			"Smart choice. You should keep the receipt in case you return something.",
+			"Good idea. How long can we return things after we buy them?",
+			"You have seven days, but you must bring the receipt with you.",
+			"Thanks for your help today. We will see you again next week."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"choosing-food"
+		],
+		"lines": [
+			"These two cheeses look good, but I can't decide which one to buy.",
+			"The big one is more expensive, but it has a stronger taste.",
+			"Let me read the label first. It says the small one is fresher.",
+			"Then we should take the small one, because we only need a little.",
+			"Good point. Last week we bought too much and threw some away.",
+			"Right. Now let's look at the tomatoes. Are they ripe enough?",
+			"These ones are still hard, but the red ones look softer.",
+			"I'll take six red ones, so we can make a salad tonight.",
+			"That sounds nice. Do we need any lettuce or cucumbers as well?",
+			"We had some yesterday, so I think we have enough at home.",
+			"Okay. Then I'll ask the worker if the bread is fresh today.",
+			"Good idea. I'll wait here with the basket because it is heavy.",
+			"The worker said the bread came out of the oven an hour ago.",
+			"Wonderful. Let's take two loaves and go to the checkout."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"finding-items"
+		],
+		"lines": [
+			"I checked the fridge, but we ran out of milk.",
+			"Let's get eggs too. We need them tomorrow.",
+			"Excuse me, where is the fresh bread? I can't find it.",
+			"The bakery is at the back, next to the fruit.",
+			"And try our strawberries. They are very popular today.",
+			"I usually buy bananas, but I want to try strawberries today.",
+			"Sorry, are these strawberries more expensive than the apples?",
+			"Yes, a little, because they come from a local farm.",
+			"Then I'll buy the apples instead. They look much fresher.",
+			"Great choice. That's twelve dollars. Do you need a bag?",
+			"No, thanks. We brought our own bags from home today.",
+			"We should put the eggs on top.",
+			"Good idea. We can cook pasta at home tonight.",
+			"Perfect. Let's cook together at seven, then."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-a2-v4",
+			"making-a-shopping-list"
+		],
+		"lines": [
+			"Before we go shopping, we should write a list.",
+			"Good idea. Last time we forgot the butter and the onions.",
+			"I looked in the cupboard, and we still have plenty of rice.",
+			"Great. Are we going to make soup for our friends on Saturday?",
+			"Yes, and I want to try a new recipe with chicken.",
+			"Then we need chicken, carrots, and a few fresh herbs.",
+			"Write the herbs first, because we always forget small things.",
+			"Okay. How many carrots do we need for six people?",
+			"I think one bag is enough, but two bags are cheaper.",
+			"Then let's buy two bags. We can use them for lunch too.",
+			"Do we have enough milk for the soup? Please check the fridge.",
+			"I checked it earlier, and there is only a little left.",
+			"Then we should buy two bottles. I'll add them to the list.",
+			"Perfect. The list is ready, so let's go before it gets busy."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"checking-out"
+		],
+		"lines": [
+			"Hi. Is that everything today?",
+			"Yes, that's all. Thank you.",
+			"That's twelve dollars and fifty cents.",
+			"Can I pay by card?",
+			"Yes. Please put your card here.",
+			"Do we need a bag?",
+			"Yes. One bag is enough.",
+			"Okay. The bag is ten cents.",
+			"That's fine. Here is my card.",
+			"Thank you. Here is your receipt.",
+			"Thanks for your help today.",
+			"You're welcome. Have a nice day."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"choosing-food"
+		],
+		"lines": [
+			"These two cheeses look good.",
+			"Which one do you like?",
+			"I like this one. It's three dollars.",
+			"How much is the big one?",
+			"The big one is five dollars.",
+			"We only need a small one.",
+			"Okay. Let's take the small one.",
+			"We need four red tomatoes.",
+			"These tomatoes look fresh. Let's buy them.",
+			"Good. Do we need anything else?",
+			"No. Let's pay for them now.",
+			"Sure. I have my card here."
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"finding-items"
+		],
+		"lines": [
+			"Here is our list. Milk and eggs.",
+			"Okay. Let's look in aisle two.",
+			"Excuse me. Where is the milk, please?",
+			"It's in aisle three, next to the eggs.",
+			"Thank you. We also need some bread.",
+			"Where can we find the bread, please?",
+			"The bread is over there, near the fruit.",
+			"Great. I see apples and bananas too.",
+			"Good. I like apples. Do you want bananas?",
+			"Yes, please. They look fresh today.",
+			"We have everything. Let's go to the checkout.",
+			"Good idea. I'm tired and hungry!"
+		]
+	},
+	{
+		"ids": [
+			"grocery-store-v6",
+			"making-a-shopping-list"
+		],
+		"lines": [
+			"Let's check the fridge first.",
+			"Good idea. I have a pen.",
+			"We have some rice, but no eggs.",
+			"Okay. Write eggs on the list.",
+			"Do we have any milk at home?",
+			"No, we don't. Let's buy two bottles.",
+			"We also need bread and some fruit.",
+			"I like bananas. Let's buy six.",
+			"Let's get orange juice for breakfast.",
+			"Good. Now the list is ready.",
+			"Let's take the list to the store.",
+			"Sure. I'm excited to go shopping!"
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"during-the-meal"
+		],
+		"lines": [
+			"How is your meal? Do you need anything else right now?",
+			"It's delicious, but I think my pasta is a bit cold.",
+			"I'm sorry about that. I'll take it back and heat it up.",
+			"Thank you. You can eat some of my salad while you wait.",
+			"That's nice. Did you enjoy it as much as you expected?",
+			"Yes, I did. The vegetables were fresh and the sauce was great.",
+			"Here is your pasta again. It's much hotter than before.",
+			"Perfect. Could we also have some more napkins when you're free?",
+			"Of course. I'll bring them with a free dessert for your trouble.",
+			"You don't have to do that, but it's very kind of you.",
+			"It's our pleasure, because you waited so politely for your food.",
+			"We'll come again if we're near here. The service is excellent.",
+			"I'm glad to hear that. I'll tell the kitchen you liked everything.",
+			"Please do. We hope they have a quiet night after this."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"getting-a-table"
+		],
+		"lines": [
+			"Good evening. Do you have a booking, or did you just walk in?",
+			"We just walked in, so we don't have one.",
+			"That's no problem, but you may have to wait ten minutes.",
+			"We can wait, because this place looks really nice.",
+			"Did you hear about this place from someone at work?",
+			"Yes, my friend said the food was great and not expensive.",
+			"A table is ready now. It's quieter than the one by the door.",
+			"Great. Could we sit next to the window if it's free?",
+			"Sure, follow me. I'll take your coats if you like.",
+			"Thanks, but I should keep mine because I feel a bit cold.",
+			"I can close the window if the air is too cold for you.",
+			"That would be lovely. We don't want to catch a cold.",
+			"Here are your menus. I'll come back when you're ready.",
+			"Thank you. We might need a few minutes to decide."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"ordering-food"
+		],
+		"lines": [
+			"Are you ready to order, or do you need more time?",
+			"We're ready, but I have a question about the sauce first.",
+			"Of course. What would you like to know about it?",
+			"Does it have nuts? I can't eat them because they make me sick.",
+			"The green sauce does, but the tomato one is completely safe.",
+			"Then I'll have the chicken salad with the tomato sauce, please.",
+			"No problem. That sauce is sweeter than the green one.",
+			"Can I get the mushroom pasta, but without too much cheese?",
+			"Sure. Would you like a drink while the kitchen prepares your food?",
+			"We could try the lemon juice if it isn't too sour.",
+			"It's a little sour, so I can add some honey for you.",
+			"Great, two glasses then. We've walked a lot and we're thirsty.",
+			"Your meals will take about twenty minutes because we're busy tonight.",
+			"That's fine. We have plenty of time, so there's no rush."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-a2-v4",
+			"reading-the-menu"
+		],
+		"lines": [
+			"I'm so hungry because I skipped lunch today. What looks good?",
+			"The chicken salad looks nice if you want something light.",
+			"I need something bigger, so I might choose the mushroom pasta.",
+			"We could share a starter while we wait for the main dishes.",
+			"Good idea. Did you see the price of the seafood plate?",
+			"Yes, it was much higher than I expected, so let's skip it.",
+			"The pasta is cheaper than the steak, and it sounds tasty.",
+			"I can't eat nuts, so I have to ask about the sauce.",
+			"If there are nuts in it, we'll choose a different one.",
+			"You should ask the waiter, because the menu doesn't say.",
+			"Sure, I'll ask about that when Alex comes to our table.",
+			"Thanks. I had a bad reaction last year, so I'm careful.",
+			"I understand. Your health is more important than a nice sauce.",
+			"That's kind. Let's close the menus so Alex knows we're ready."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-v6",
+			"during-the-meal"
+		],
+		"lines": [
+			"This salad is really fresh and tasty.",
+			"My pasta is very hot right now.",
+			"Be careful. You can wait a minute.",
+			"Do you want to try some pasta?",
+			"Yes, please. It smells so good.",
+			"Is everything okay with your meal?",
+			"Yes, but can I have another fork?",
+			"Of course. I'm getting one for you.",
+			"Can we have more water, too?",
+			"Sure. I can bring a big bottle.",
+			"I really like the food here.",
+			"Me too. Let's come here again soon."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-v6",
+			"getting-a-table"
+		],
+		"lines": [
+			"Good evening. Do you have a booking?",
+			"No, we don't have a booking.",
+			"That's fine. How many people are there?",
+			"There are two of us tonight.",
+			"Can we sit near the window?",
+			"Yes, this table is next to it.",
+			"It's very nice and quiet here.",
+			"I'm going to bring you two menus.",
+			"Great. Can we have some water, too?",
+			"I'm really hungry after work today.",
+			"The soup is very popular here.",
+			"That sounds good. We want to try it."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-v6",
+			"ordering-food"
+		],
+		"lines": [
+			"Hi again. Are you ready to order?",
+			"Yes, we're ready to order.",
+			"Can I have the chicken salad, please?",
+			"Do you want any sauce with it?",
+			"Yes, but I want it on the side.",
+			"I want the mushroom pasta, please.",
+			"What do you want to drink?",
+			"Two glasses of water for us, please.",
+			"Sure. Is there anything else for you?",
+			"No, thanks. That's everything for now.",
+			"Your food is coming very soon.",
+			"Thank you. We're not in a hurry."
+		]
+	},
+	{
+		"ids": [
+			"restaurant-v6",
+			"reading-the-menu"
+		],
+		"lines": [
+			"There are many dishes on this menu.",
+			"What do you want to eat?",
+			"I'm looking at the salads now.",
+			"Do you like cheese on your salad?",
+			"Yes, but I don't like raw onions.",
+			"The mushroom pasta looks really good too.",
+			"It's big. Can we share it?",
+			"Sure. We can share both dishes.",
+			"How much does the chicken salad cost?",
+			"It's six dollars. That's not expensive.",
+			"Great. Let's call the waiter now.",
+			"Good idea. I can see Alex over there."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"meeting-at-the-park"
+		],
+		"lines": [
+			"Emma, is that you? I didn't expect to see you here.",
+			"Hi, Ben! I finished class early, so I came for some air.",
+			"I come here every Friday because it helps me relax.",
+			"I can see why. It's much quieter than the streets outside.",
+			"Did you walk here, or did you take the bus?",
+			"I walked, but I didn't bring a hat, and it's hot.",
+			"The path by the lake is cooler than this one.",
+			"Let's go that way if you're not in a hurry.",
+			"I have plenty of time before I meet my neighbor for dinner.",
+			"You should drink some water, because your face looks red.",
+			"I ran a little when I saw the time on my phone.",
+			"Then we'll walk slowly so you can catch your breath.",
+			"Thanks. Look at those flowers near the bench. They're lovely.",
+			"They are. I'll take a picture before the light changes."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-themselves"
+		],
+		"lines": [
+			"What did you like doing when you were a child?",
+			"I loved riding my bike, because my town had many quiet roads.",
+			"I played football, but I was never very good at it.",
+			"Do you still play, or did you stop a long time ago?",
+			"I stopped when I started work, so now I just watch it.",
+			"I started painting last month, although my pictures look strange.",
+			"Painting sounds more interesting than watching football on a screen.",
+			"It helps me relax, especially after I have a long day.",
+			"Could you show me one of your pictures some time?",
+			"Sure, but you shouldn't laugh if the trees look like broccoli.",
+			"I promise I won't. I can't even draw a simple house.",
+			"We could paint by the lake when the weather is cooler.",
+			"That sounds fun, but I'll need to borrow a brush.",
+			"No problem. I have two, so you can use the bigger one."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"talking-about-work"
+		],
+		"lines": [
+			"You sound tired today. Was the café busy this morning?",
+			"Very busy, because our coffee machine stopped working at eight.",
+			"Oh no. What did you do when it happened?",
+			"I called for help, and we served cold drinks while we waited.",
+			"That was smart. Were the customers angry about the change?",
+			"A few were, but most of them were very patient.",
+			"My day was easier than yours, although the children were noisy.",
+			"Do you have to prepare new lessons for them every evening?",
+			"Not every evening, but I'll plan two lessons after this walk.",
+			"You should leave some time to rest, or you'll get sick.",
+			"You're right. I often forget to stop when I'm busy.",
+			"We could walk here once a week, so you have a break.",
+			"I would like that. Friday is better for me than Monday.",
+			"Friday it is. I'll bring coffee from the café next time."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-a2-v4",
+			"weekend-plans"
+		],
+		"lines": [
+			"The sun is going down, so we should head home soon.",
+			"Let's stay a few more minutes. This sunset is amazing.",
+			"Okay. Do you have any plans if it's sunny on Saturday?",
+			"I was going to clean my flat, but that can wait.",
+			"There's a food market by the lake that opens at ten.",
+			"Is it the same market that we saw last spring?",
+			"Yes, but it's bigger than before and has live music now.",
+			"That sounds great. I'll come if I finish my laundry early.",
+			"We can meet at the main gate, where the buses stop.",
+			"You should wear comfortable shoes, because we'll walk a lot.",
+			"Good point. My new ones hurt when I stand too long.",
+			"If it rains, we can go to the museum instead.",
+			"Perfect. I'll check the weather tonight and send you a message.",
+			"Great. Have a safe walk home, and sleep well tonight."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-v6",
+			"meeting-at-the-park"
+		],
+		"lines": [
+			"Hi, Emma! It's nice to see you.",
+			"Hi, Ben! Are you here often?",
+			"I'm going to walk around the lake.",
+			"Do you want to walk together?",
+			"Sure, I can walk with you.",
+			"It's warm and sunny today.",
+			"Yes, and the air is very fresh.",
+			"I can see the city from here.",
+			"Let's sit on that bench for a minute.",
+			"Good idea. My feet are tired.",
+			"I have some water for you.",
+			"Thank you. That's very nice of you."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-v6",
+			"talking-about-themselves"
+		],
+		"lines": [
+			"What do you do in your free time?",
+			"I like cooking dinner at home.",
+			"That sounds fun. I love reading books.",
+			"Do you read in this park?",
+			"Yes, I usually sit near the water.",
+			"I sometimes take photos of the lake.",
+			"Really? Can you show me one?",
+			"Sure. This one has beautiful pink flowers.",
+			"Wow, your photo is very beautiful.",
+			"Thanks. I'm learning to use my camera.",
+			"Can you teach me some day?",
+			"Of course. We can practice here together."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-v6",
+			"talking-about-work"
+		],
+		"lines": [
+			"You look a bit tired today.",
+			"Yes, I have many classes this week.",
+			"How are your students doing now?",
+			"They're doing well. They like English songs.",
+			"Do you work every morning, Ben?",
+			"Yes, I start work at seven.",
+			"That's early! Is the café busy then?",
+			"Yes, many people want coffee before work.",
+			"Do you like working there, Ben?",
+			"I love it. My team is friendly.",
+			"I can visit you on Friday.",
+			"Great! I can make your favorite drink."
+		]
+	},
+	{
+		"ids": [
+			"walk-in-the-park-v6",
+			"weekend-plans"
+		],
+		"lines": [
+			"The sky looks beautiful this evening.",
+			"Yes, I love the sunset here.",
+			"What are you doing this weekend?",
+			"I'm going to ride my bike.",
+			"That sounds fun. Where are you going?",
+			"I'm going to the big market.",
+			"I'm visiting my aunt on Sunday.",
+			"Are you free on Saturday afternoon?",
+			"Yes, I'm free after lunch.",
+			"Let's have coffee near the park.",
+			"Great idea. I can meet you there.",
+			"Perfect. See you on Saturday, Emma."
 		]
 	}
 ]
