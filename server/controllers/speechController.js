@@ -16,6 +16,11 @@ exports.transcribeSpeech = catchAsync(async (req, res, next) => {
 	if (audio.length > speech.MAX_AUDIO_BYTES) {
 		return next(new AppError("The recording is too long.", 413));
 	}
+	// Only lesson sentences open to speaking practice are sent to the paid provider.
+	const sentence = parseSpeakingQuery(req.query);
+	if (!sentence) {
+		return next(new AppError("Choose a sentence from a speaking lesson.", 400));
+	}
 
 	let text;
 	try {
@@ -27,15 +32,11 @@ exports.transcribeSpeech = catchAsync(async (req, res, next) => {
 		}
 		return res.status(502).json({ status: "error", code: "speechFailed", message: "Could not understand the recording. Please try again." });
 	}
-	// Optional: the client names the sentence it was practising, so the server can judge it and give XP.
-	const sentence = parseSpeakingQuery(req.query);
 	let xp;
-	if (sentence) {
-		try {
-			xp = await awardSpeakingXp(req.user._id, sentence, text);
-		} catch {
-			xp = { awarded: 0, reason: "error" };
-		}
+	try {
+		xp = await awardSpeakingXp(req.user._id, sentence, text);
+	} catch {
+		xp = { awarded: 0, reason: "error" };
 	}
-	res.status(200).json({ status: "success", data: { text, ...(xp ? { xp } : {}) } });
+	res.status(200).json({ status: "success", data: { text, xp } });
 });

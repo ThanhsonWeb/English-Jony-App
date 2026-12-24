@@ -43,9 +43,13 @@ after(async () => {
 	else process.env.JWT_SECRET = originalSecret;
 });
 
-const send = (body, type = "audio/webm;codecs=opus", auth = true) => fetch(url, {
+// A real speaking-practice sentence; the server only transcribes lesson sentences.
+const LESSON = { lessonId: "at-the-airport-a2-v4", dialogueId: "checking-in" };
+const LINE_0 = "Good morning. We're checking in for the ten forty-five flight to Chicago.";
+const q = (line, extra = {}) => new URLSearchParams({ ...LESSON, line: String(line), ...extra }).toString();
+const send = (body, type = "audio/webm;codecs=opus", auth = true, query = q(0), bearer = token) => fetch(`${url}?${query}`, {
 	method: "POST",
-	headers: { "Content-Type": type, ...(auth ? { Authorization: `Bearer ${token}` } : {}) },
+	headers: { "Content-Type": type, ...(auth ? { Authorization: `Bearer ${bearer}` } : {}) },
 	body,
 });
 
@@ -61,7 +65,9 @@ test("a recording is turned into text and nothing else is returned", async () =>
 	};
 	const response = await send(Buffer.from("fake audio bytes"));
 	assert.equal(response.status, 200);
-	assert.deepEqual(await response.json(), { status: "success", data: { text: "where is my school bag" } });
+	const { data } = await response.json();
+	assert.equal(data.text, "where is my school bag");
+	assert.equal(data.xp.awarded, 0);
 	assert.deepEqual(received, { size: 16, type: "audio/webm;codecs=opus" });
 });
 
@@ -71,6 +77,24 @@ test("empty, oversized and non-audio uploads are rejected before any provider ca
 	assert.equal((await send(Buffer.alloc(0))).status, 400);
 	assert.equal((await send(Buffer.alloc(MAX_AUDIO_BYTES + 10))).status, 413);
 	assert.equal((await send(Buffer.from("{}"), "application/json")).status, 400);
+	assert.equal(calls, 0);
+});
+
+test("only sentences of a speaking lesson are sent to the provider", async () => {
+	let calls = 0;
+	speechController.provider.transcribeAudio = async () => { calls += 1; return "x"; };
+	// Own learner, so these requests do not use up the per-minute limit of the other tests.
+	const other = await User.create({ name: "Prober", email: "prober@example.com", googleId: "speech-probe" });
+	const otherToken = jwt.sign({ id: other.id }, process.env.JWT_SECRET, { expiresIn: "1h" });
+	for (const query of [
+		"",
+		new URLSearchParams({ ...LESSON, line: "999" }).toString(),
+		new URLSearchParams({ ...LESSON, line: "-1" }).toString(),
+		new URLSearchParams({ lessonId: "walk-in-the-park-v6", dialogueId: "checking-in", line: "0" }).toString(),
+		new URLSearchParams({ lessonId: "at-the-airport-a2-v4", dialogueId: "nope", line: "0" }).toString(),
+	]) {
+		assert.equal((await send(Buffer.from("audio"), "audio/webm", true, query, otherToken)).status, 400, query);
+	}
 	assert.equal(calls, 0);
 });
 
@@ -111,8 +135,6 @@ test("the provider request carries the key, forces English and sends no expected
 });
 
 const XPEvent = require("../models/xpEventModel");
-const q = (line, target = "Next, please. Boarding pass and passport.") =>
-	new URLSearchParams({ lessonId: "at-the-airport-v6", dialogueId: "d1", line: String(line), target }).toString();
 const sendFor = (query, body = Buffer.from("audio")) => fetch(`${url}?${query}`, {
 	method: "POST",
 	headers: { "Content-Type": "audio/webm", Authorization: `Bearer ${token}` },
@@ -120,7 +142,8 @@ const sendFor = (query, body = Buffer.from("audio")) => fetch(`${url}?${query}`,
 });
 
 test("a passed sentence gives 10 XP once; a repeat or a miss gives none", async () => {
-	speechController.provider.transcribeAudio = async () => "Next please boarding pass and passport";
+	// The transcript writes the time in digits; it still counts as the sentence.
+	speechController.provider.transcribeAudio = async () => "Good morning, we're checking in for the 10:45 flight to Chicago.";
 	const first = await (await sendFor(q(0))).json();
 	assert.equal(first.data.xp.awarded, 10);
 	const again = await (await sendFor(q(0))).json();
@@ -131,6 +154,30 @@ test("a passed sentence gives 10 XP once; a repeat or a miss gives none", async 
 	const miss = await (await sendFor(q(1))).json();
 	assert.equal(miss.data.xp.awarded, 0);
 	assert.equal(await XPEvent.countDocuments({ sourceType: "speaking_practice" }), 1);
+});
+
+test("the sentence comes from the lesson, not from text the browser sends", async () => {
+	speechController.provider.transcribeAudio = async () => "a";
+	const cheat = await (await sendFor(q(2, { target: "a" }))).json();
+	assert.equal(cheat.data.xp.awarded, 0);
+	assert.equal(cheat.data.xp.reason, "not_passed");
+});
+
+test("server and client score speech the same way", async () => {
+	const { scoreSpeaking: serverScore } = require("../utils/speakingScore");
+	const { scoreSpeaking: clientScore } = await import("../../client/app/_lib/speakingScore.mjs");
+	for (const [target, heard] of [
+		[LINE_0, "Good morning, we're checking in for the 10:45 flight to Chicago."],
+		["Thanks a lot. Twenty-two dollars.", "Thanks. $22."],
+		["It's forty-eight pounds.", "It is 48 lbs"],
+		["Gate B12.", "gate b twelve"],
+		["I'm in seats 14A and 14B.", "I am in seat 14 a and 14 b"],
+		["OK, thank you.", "okay thank you"],
+		["Passports, please.", "passport please"],
+		["Good morning.", ""],
+	]) {
+		assert.deepEqual(serverScore(target, heard), clientScore(target, heard), `${target} / ${heard}`);
+	}
 });
 
 test("the daily speaking XP stops at 200", async () => {

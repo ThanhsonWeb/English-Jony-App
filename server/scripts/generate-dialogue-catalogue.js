@@ -35,7 +35,13 @@ async function main() {
 	}
 	const entry = await load(path.join(client, "app/[locale]/(main)/dialogue/_data/lessonData.js"));
 	await entry.evaluate({ timeout: 10000 });
+	const speakingModule = await load(path.join(client, "app/_lib/speakingEnabled.js"));
+	await speakingModule.evaluate({ timeout: 10000 });
+	const { isSpeakingEnabled } = speakingModule.namespace;
 	const catalogue = [];
+	// Speaking-practice sentences, numbered the way the client numbers them, so the server
+	// judges the real line instead of trusting the text the browser sends.
+	const speaking = [];
 	const rules = [];
 	const seen = new Set();
 	for (const lesson of Object.values(entry.namespace.lessonData)) {
@@ -44,6 +50,10 @@ async function main() {
 			throw new Error(`Unsupported lesson contentType "${contentType}" for ${lesson.id}`);
 		}
 		for (const dialogue of lesson.dialogues) {
+			if (isSpeakingEnabled(lesson.id)) {
+				const lines = (dialogue.dialogue || []).map(line => line.text).filter(text => typeof text === "string" && text.trim());
+				if (lines.length) speaking.push({ ids: [lesson.id, dialogue.id], lines });
+			}
 			for (const task of dialogue.tasks) {
 				const ids = [lesson.id, dialogue.id, String(task.id)];
 				const key = JSON.stringify(ids);
@@ -73,13 +83,18 @@ async function main() {
 	rules.sort((a, b) => JSON.stringify(a.ids).localeCompare(JSON.stringify(b.ids), "en"));
 	const rulesOutput = JSON.stringify(rules, null, "\t") + "\n";
 	const rulesDestination = path.resolve(__dirname, "../data/dialogueTaskRules.json");
+	speaking.sort((a, b) => JSON.stringify(a.ids).localeCompare(JSON.stringify(b.ids), "en"));
+	const speakingOutput = JSON.stringify(speaking, null, "\t") + "\n";
+	const speakingDestination = path.resolve(__dirname, "../data/speakingLines.json");
 	if (process.argv.includes("--check")) {
 		if (await fs.readFile(destination, "utf8") !== output) throw new Error("Dialogue catalogue is stale. Run npm run dialogue:catalogue from server.");
 		if (await fs.readFile(rulesDestination, "utf8") !== rulesOutput) throw new Error("Dialogue completion rules are stale. Run npm run dialogue:catalogue from server.");
+		if (await fs.readFile(speakingDestination, "utf8").catch(() => "") !== speakingOutput) throw new Error("Speaking lines are stale. Run npm run dialogue:catalogue from server.");
 	} else {
 		await fs.mkdir(path.dirname(destination), { recursive: true });
 		await fs.writeFile(destination, output);
 		await fs.writeFile(rulesDestination, rulesOutput);
+		await fs.writeFile(speakingDestination, speakingOutput);
 	}
 	console.log(`Dialogue catalogue: ${catalogue.length} tasks verified`);
 }

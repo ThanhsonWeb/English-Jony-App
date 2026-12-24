@@ -3,7 +3,7 @@ import test from "node:test";
 import { scoreSpeaking } from "./speakingScore.mjs";
 
 test("a sentence said exactly passes, whatever the capitals or punctuation", () => {
-	const result = scoreSpeaking("Good morning. We're checking in for Chicago.", "good morning were checking in for chicago");
+	const result = scoreSpeaking("Good morning. We're checking in for Chicago.", "good morning we're checking in for chicago");
 	assert.equal(result.passed, true);
 	assert.equal(result.accuracy, 1);
 	assert.ok(result.words.every((item) => item.ok));
@@ -30,6 +30,35 @@ test("a missing word does not shift the colours of the words after it", () => {
 
 test("numbers match whether they are said as words or digits", () => {
 	assert.equal(scoreSpeaking("I have two bags.", "I have 2 bags").passed, true);
+});
+
+test("times, prices and numbers count whether the transcript writes them in digits or words", () => {
+	for (const [target, heard] of [
+		["The flight leaves at ten forty-five.", "The flight leaves at 10:45."],
+		["Thanks a lot. Twenty-two dollars.", "Thanks a lot. $22."],
+		["Gate forty-eight is that way.", "Gate 48 is that way."],
+		["It's at nine o'clock.", "It's at 9:00."],
+		["Boarding starts at 9:05 a.m.", "boarding starts at nine oh five am"],
+		["It costs one thousand two hundred dollars.", "It costs $1,200."],
+		["Your seat is twenty-one A.", "Your seat is 21A."],
+		["It's on the second floor.", "It's on the 2nd floor."],
+	]) {
+		const result = scoreSpeaking(target, heard);
+		assert.equal(result.accuracy, 1, `${target} / ${heard}`);
+	}
+});
+
+test("a time is two numbers, not their sum", () => {
+	assert.equal(scoreSpeaking("ten forty-five", "55").passed, false);
+	assert.equal(scoreSpeaking("ten forty-five", "10 45").passed, true);
+});
+
+test("short and long forms count as the same words", () => {
+	for (const [target, heard] of [["I'm from Vietnam.", "I am from Vietnam."], ["I am from Vietnam.", "I'm from Vietnam."], ["Don't worry.", "do not worry"], ["OK, thank you.", "Okay, thank you."], ["I can't find it.", "I cant find it"]]) {
+		assert.equal(scoreSpeaking(target, heard).accuracy, 1, `${target} / ${heard}`);
+	}
+	// "Anna's" is not "Anna is".
+	assert.equal(scoreSpeaking("Anna's bag", "Anna is bag").passed, false);
 });
 
 test("silence or nothing recognised fails and says nothing was heard", () => {

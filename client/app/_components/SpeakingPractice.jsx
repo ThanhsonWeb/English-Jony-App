@@ -3,20 +3,77 @@
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, Check, TriangleAlert, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square } from "lucide-react";
+import { ArrowLeft, ClipboardList, X, Eye, EyeOff, ChevronsLeft, ChevronsRight, Check, TriangleAlert, CircleCheck, CircleX, LoaderCircle, MessagesSquare, Mic, Play, RotateCcw, Square, Volume2 } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import A2MediaImage from "@/app/_components/A2MediaImage";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import useDialogueShortcuts from "@/app/_hooks/useDialogueShortcuts";
 import { scoreSpeaking } from "@/app/_lib/speakingScore.mjs";
+import { useWordPronunciation } from "@/app/_lib/useWordPronunciation.mjs";
 
 const MAX_RECORDING_MS = 12000;
 const MAX_ATTEMPTS = 3;
 const RECORDER_TYPES = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+// Speech only needs a small file: faster upload and cheaper transcription.
+const RECORDER_BITRATE = 32000;
+// The mic level is checked a few times a second: recording stops by itself once the learner
+// has spoken and then been quiet for a moment, and a take with no voice is not sent at all.
+const LEVEL_CHECK_MS = 50;
+const VOICE_LEVEL = 0.02;
+const VOICE_MIN_MS = 150;
+const SILENCE_STOP_MS = 1500;
+const MIN_RECORDING_MS = 600;
+// Below this loudness for the whole take, nothing was said (kept lower than VOICE_LEVEL for soft voices).
+const SILENT_PEAK = 0.008;
+
+// "Chicago." -> "Chicago", for playing and naming a single word.
+function spokenWord(word) {
+	return word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+}
 
 function pickRecorderType() {
 	if (typeof MediaRecorder === "undefined") return null;
 	return RECORDER_TYPES.find((type) => MediaRecorder.isTypeSupported(type)) ?? "";
+}
+
+// Follows the mic loudness. `works` stays false when the browser gives no level readings
+// (for example a suspended audio context); then the take is handled exactly as before.
+function watchLevel(source, onSilence) {
+	const state = { works: false, voice: false, peak: 0, timer: null, context: null };
+	const AudioContextClass = typeof window === "undefined" ? null : window.AudioContext || window.webkitAudioContext;
+	if (!AudioContextClass) return state;
+	try {
+		const context = new AudioContextClass();
+		state.context = context;
+		context.resume?.().catch(() => {});
+		const analyser = context.createAnalyser();
+		analyser.fftSize = 1024;
+		context.createMediaStreamSource(source).connect(analyser);
+		const samples = new Float32Array(analyser.fftSize);
+		let loudSince = 0;
+		let quietSince = 0;
+		state.timer = setInterval(() => {
+			analyser.getFloatTimeDomainData(samples);
+			let sum = 0;
+			for (const value of samples) sum += value * value;
+			const level = Math.sqrt(sum / samples.length);
+			const now = Date.now();
+			if (level > 0.0005) state.works = true;
+			state.peak = Math.max(state.peak, level);
+			if (level >= VOICE_LEVEL) {
+				quietSince = 0;
+				loudSince ||= now;
+				if (now - loudSince >= VOICE_MIN_MS) state.voice = true;
+			} else {
+				loudSince = 0;
+				quietSince ||= now;
+				if (state.voice && now - quietSince >= SILENCE_STOP_MS) onSilence();
+			}
+		}, LEVEL_CHECK_MS);
+	} catch {
+		// No level meter: record until the learner taps stop, as before.
+	}
+	return state;
 }
 
 // One sentence at a time: hear the model, say it, see which words were right.
@@ -49,8 +106,10 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const recorder = useRef(null);
 	const stream = useRef(null);
 	const stopTimer = useRef(null);
+	const meter = useRef(null);
 	const audio = useRef(null);
 	const actionRef = useRef(null);
+	const { play: playWord } = useWordPronunciation();
 	const line = sentences[index];
 	const passedCount = outcomes.filter(Boolean).length;
 	const totalXp = Object.values(xpByLine).reduce((sum, value) => sum + value, 0);
@@ -63,8 +122,16 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 		return () => window.removeEventListener("keydown", onKeyDown);
 	}, [isExitOpen]);
 
+	// On a phone the result can push the main button below the fold; bring it back into view.
+	useEffect(() => {
+		if (phase === "result") actionRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+	}, [phase]);
+
 	const releaseMic = useCallback(() => {
 		clearTimeout(stopTimer.current);
+		clearInterval(meter.current?.timer);
+		meter.current?.context?.close().catch(() => {});
+		meter.current = null;
 		stream.current?.getTracks().forEach((track) => track.stop());
 		stream.current = null;
 	}, []);
@@ -104,7 +171,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	async function send(blob) {
 		setPhase("checking");
 		try {
-			const response = await fetch(`/api/v1/speech/transcribe?${new URLSearchParams({ lessonId, dialogueId, line: String(index), target: line.text })}`, {
+			const response = await fetch(`/api/v1/speech/transcribe?${new URLSearchParams({ lessonId, dialogueId, line: String(index) })}`, {
 				method: "POST",
 				credentials: "include",
 				headers: { "Content-Type": blob.type || "audio/webm" },
@@ -147,14 +214,26 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 			return;
 		}
 		const chunks = [];
-		const media = new MediaRecorder(stream.current, type ? { mimeType: type } : undefined);
+		let media;
+		try {
+			media = new MediaRecorder(stream.current, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: RECORDER_BITRATE });
+		} catch {
+			media = new MediaRecorder(stream.current, type ? { mimeType: type } : undefined);
+		}
 		recorder.current = media;
+		const level = watchLevel(stream.current, () => media.state === "recording" && media.stop());
+		meter.current = level;
+		let startedAt = 0;
+		media.onstart = (event) => { startedAt = event.timeStamp; };
 		media.ondataavailable = (event) => { if (event.data.size) chunks.push(event.data); };
-		media.onstop = () => {
+		media.onstop = (event) => {
+			const silent = level.works && level.peak < SILENT_PEAK;
 			releaseMic();
 			setCountdown(false);
 			const blob = new Blob(chunks, { type: media.mimeType || type || "audio/webm" });
 			if (blob.size === 0) { setPhase("idle"); setError("failed"); return; }
+			// A slip of the finger or a take with no voice is not worth a paid transcription.
+			if (silent || event.timeStamp - startedAt < MIN_RECORDING_MS) { setPhase("idle"); setError("nothingHeard"); return; }
 			send(blob);
 		};
 		media.start();
@@ -284,7 +363,8 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 	const ActionIcon = action.icon;
 	function runAction() {
 		if (action.mode === "next") goNext();
-		else if (action.mode === "retry") { setPhase("idle"); setResult(null); }
+		// Trying again starts the microphone at once, no second tap.
+		else if (action.mode === "retry") { setPhase("idle"); setResult(null); startRecording(); }
 		else if (action.mode === "stop") stopRecording();
 		else if (action.mode === "speak") startRecording();
 	}
@@ -313,7 +393,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 								{line.speaker && <span className="text-sm font-semibold text-slate-400">{line.speaker}</span>}
 							</div>
 						</div>
-						<div className="mt-2 hidden flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-secondary opacity-60 sm:flex">
+						<div className="mt-2 hidden flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-secondary sm:flex">
 							<span><kbd className="font-mono font-semibold text-main">Ctrl</kbd> {tAll("replayShortcut")}</span>
 							<span><kbd className="font-mono font-semibold text-main">↵ Enter</kbd> {t("enterShortcut")}</span>
 						</div>
@@ -325,6 +405,12 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 							<p className="text-center text-base font-semibold text-main">{t("progress", { current: index + 1, total })}</p>
 							<button type="button" onClick={() => goTo(index + 1)} disabled={isLast} aria-label={tAll("nextExercise")} className="flex h-10 w-10 max-sm:h-8 max-sm:w-8 cursor-pointer items-center justify-center rounded-xl border border-b-4 border-app bg-surface text-secondary transition group transition duration-150 hover:-translate-y-0.5 hover:bg-hover hover:shadow-md hover:shadow-black/20 active:translate-y-0 active:scale-90 motion-reduce:transform-none hover:border-primary hover:text-primary disabled:hover:translate-y-0 disabled:hover:shadow-none disabled:cursor-default disabled:opacity-30 disabled:hover:border-app disabled:hover:text-secondary"><ChevronsRight size={18} className="transition-transform duration-150 group-enabled:group-hover:translate-x-0.5 motion-reduce:transform-none" /></button>
 						</nav>
+						{/* One segment per sentence: green said right, amber skipped, outlined the current one. */}
+						<div className="mb-3 flex gap-1 max-sm:mb-2" aria-hidden="true">
+							{sentences.map((_, i) => (
+								<span key={i} className={`h-1.5 flex-1 rounded-full ${outcomes[i] ? "bg-emerald-500" : outcomes[i] === false ? "bg-amber-500" : "bg-slate-600/40"} ${i === index ? "h-2 -my-[1px] ring-2 ring-primary" : ""}`} />
+							))}
+						</div>
 
 						<div className="mt-2 flex items-center justify-between gap-3 max-sm:flex-col max-sm:items-start max-sm:gap-1">
 							<p className="text-slate-400">{t("instruction")}</p>
@@ -337,12 +423,18 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 						<div className="mt-4 min-w-0 rounded-2xl border-2 border-b-[6px] border-slate-600 bg-slate-900/60 p-6 max-sm:mt-2 max-sm:p-4 sm:mt-6">
 							{sentenceVisible ? (
 								phase === "result" ? (
-									<p className="flex flex-wrap gap-2 text-lg font-semibold sm:text-xl">
-										{words.map((item, i) => (
-											<span key={i} className={`inline-flex items-center gap-1.5 rounded-xl border border-b-4 px-3 py-1.5 ${item.ok ? "border-emerald-500/60 bg-emerald-500/10 text-emerald-400" : "border-amber-500/60 bg-amber-500/10 text-amber-400"}`}>
+									<p className="flex flex-wrap gap-1.5 text-base font-semibold sm:gap-2 sm:text-xl">
+										{words.map((item, i) => item.ok ? (
+											<span key={i} className="inline-flex items-center gap-1 rounded-xl border border-b-4 border-emerald-500/60 bg-emerald-500/10 px-2.5 py-1 text-emerald-400 sm:gap-1.5 sm:px-3 sm:py-1.5">
 												{item.word}
-												{item.ok ? <Check size={16} aria-label={t("wordOk")} /> : <TriangleAlert size={16} aria-label={t("wordMissed")} />}
+												<Check size={16} aria-label={t("wordOk")} />
 											</span>
+										) : (
+											// A missed word can be tapped to hear how it is said.
+											<button key={i} type="button" onClick={() => { audio.current?.pause(); playWord({ english: spokenWord(item.word) }); }} aria-label={t("hearWord", { word: spokenWord(item.word) })} title={t("hearWord", { word: spokenWord(item.word) })} className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-b-4 border-amber-500/60 bg-amber-500/10 px-2.5 py-1 text-amber-400 transition hover:bg-amber-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current sm:gap-1.5 sm:px-3 sm:py-1.5">
+												{item.word}
+												<Volume2 size={16} aria-hidden="true" />
+											</button>
 										))}
 									</p>
 								) : (
@@ -357,14 +449,15 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 						<div className="min-h-[3.5rem]" role="status" aria-live="polite">
 							{phase === "result" && (
 								<div className="mt-3">
-									<p className={`flex items-center gap-2 text-base font-semibold ${passed ? "text-green-500" : "text-red-400"}`}>
+									<p className={`flex items-center gap-2 text-base font-semibold ${passed ? "text-emerald-400" : "text-red-400"}`}>
 										{passed ? <CircleCheck size={17} aria-hidden="true" /> : <CircleX size={17} aria-hidden="true" />}
 										{passed ? t("correct") : t("tryAgain")}
 										<span className="font-medium text-slate-400">· {t("wordsCorrect", { correct: result.words.filter((item) => item.ok).length, total: result.words.length })}</span>
 										{passed && xpByLine[index] > 0 && <span className="rounded-full bg-amber-400/15 px-2 py-0.5 text-sm font-bold text-amber-400">{t("xpGained", { xp: xpByLine[index] })}</span>}
 									</p>
+									{!passed && result.words.some((item) => !item.ok) && <p className="mt-1 text-sm text-slate-400">{t("missedHint")}</p>}
 									{result.heardAnything ? (
-										<div className="mt-3 rounded-2xl border border-b-4 border-slate-600 bg-slate-900/60 px-4 py-3">
+										<div className="mt-3 rounded-2xl border border-b-4 border-slate-600 bg-slate-900/60 px-4 py-3 max-sm:mt-2 max-sm:py-2">
 											<p className="text-xs text-slate-400">{t("youSaidLabel")}</p>
 											<p className="mt-1 italic text-slate-200">“{heard}”</p>
 										</div>
@@ -375,6 +468,7 @@ export default function SpeakingPractice({ lessonId, dialogueId, lines, scene, c
 								<div className="mx-auto mt-5 w-full max-w-md text-center" aria-hidden="true">
 									<p className="mb-2 text-base font-bold tabular-nums text-main">{seconds}s / {MAX_RECORDING_MS / 1000}s</p>
 									<div className="h-3 w-full overflow-hidden rounded-full bg-emerald-500/15"><div className="h-full rounded-full bg-emerald-500" style={{ width: countdown ? "100%" : "0%", transition: `width ${MAX_RECORDING_MS}ms linear` }} /></div>
+									<p className="mt-2 text-sm text-slate-400">{t("autoStop")}</p>
 								</div>
 							)}
 							{error && (

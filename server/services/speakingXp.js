@@ -4,45 +4,26 @@ const XPEvent = require("../models/xpEventModel");
 const StudyActivity = require("../models/studyActivityModel");
 const awardXp = require("./awardXp");
 const { markQualifiedStudy, vietnamDay } = require("./studyStreak");
-const { fillBlankAnswersMatch } = require("../utils/fillBlankAnswer");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
+const { scoreSpeaking } = require("../utils/speakingScore");
+const speakingLines = new Map(require("../data/speakingLines.json").map(entry => [JSON.stringify(entry.ids), entry.lines]));
 
 const SPEAKING_XP = 10;
 const SPEAKING_DAILY_XP_CAP = 200;
-const PASS_RATIO = 0.8;
-const MAX_TARGET_LENGTH = 300;
 
-function normalize(value) {
-	return String(value ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-		.replace(/[’‘]/g, "'").replace(/'/g, "").replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
-}
-
-// Same idea as the client: share of the sentence's words said in order (LCS).
+// Same scoring as the client, so a line the learner sees as passed also earns XP.
 function speakingPassed(target, heard) {
-	const targetWords = normalize(target).split(" ").filter(Boolean);
-	const heardWords = normalize(heard).split(" ").filter(Boolean);
-	if (!targetWords.length || !heardWords.length) return false;
-	const rows = targetWords.length;
-	const cols = heardWords.length;
-	const table = Array.from({ length: rows + 1 }, () => new Array(cols + 1).fill(0));
-	for (let i = rows - 1; i >= 0; i -= 1) {
-		for (let j = cols - 1; j >= 0; j -= 1) {
-			table[i][j] = fillBlankAnswersMatch(heardWords[j], targetWords[i])
-				? table[i + 1][j + 1] + 1
-				: Math.max(table[i + 1][j], table[i][j + 1]);
-		}
-	}
-	return table[0][0] / rows >= PASS_RATIO;
+	return scoreSpeaking(target, heard).passed;
 }
 
-// Returns null when the request has no valid sentence info (plain transcription only).
+// The sentence comes from the lesson data, never from the request, so XP needs the real line.
+// Returns null for anything that is not a speaking-practice sentence.
 function parseSpeakingQuery(query) {
-	const { lessonId, dialogueId, line, target } = query || {};
+	const { lessonId, dialogueId, line } = query || {};
+	if (typeof lessonId !== "string" || typeof dialogueId !== "string" || typeof line !== "string" || !/^\d{1,3}$/.test(line)) return null;
 	const index = Number(line);
-	if ([lessonId, dialogueId, target].some(v => typeof v !== "string" || !v.trim()) ||
-		lessonId.length > 80 || dialogueId.length > 80 || target.length > MAX_TARGET_LENGTH ||
-		!Number.isInteger(index) || index < 0 || index > 200) return null;
-	return { lessonId, dialogueId, index, target };
+	const target = speakingLines.get(JSON.stringify([lessonId, dialogueId]))?.[index];
+	return target ? { lessonId, dialogueId, index, target } : null;
 }
 
 async function awardSpeakingXp(userId, { lessonId, dialogueId, index, target }, heard, now = new Date()) {
