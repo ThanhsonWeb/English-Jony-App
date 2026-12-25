@@ -89,7 +89,7 @@ export default function ThemeSelector({ borderless = false, showLabel = false })
 				<div
 					role="menu"
 					aria-label={t("choose")}
-					className={`absolute right-0 z-[60] w-56 overflow-hidden rounded-xl border border-app bg-elevated p-1.5 shadow-xl ${showLabel ? "bottom-full mb-2" : "top-full mt-2"}`}
+					className={`sj-dropdown absolute right-0 z-[60] w-56 overflow-hidden rounded-xl border border-app bg-elevated p-1.5 shadow-xl ${showLabel ? "sj-dropdown-up bottom-full mb-2" : "top-full mt-2"}`}
 				>
 					{themeOptions.map((option) => {
 						const OptionIcon = option.Icon;

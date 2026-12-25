@@ -4,6 +4,7 @@ const mongoose = require("mongoose");
 const User = require("../models/userModel.js");
 const XPEvent = require("../models/xpEventModel.js");
 const awardXp = require("../services/awardXp.js");
+const { claimQuestBonus } = require("../services/learnerGoals.js");
 const AppError = require("../utils/appError.js");
 const StudyActivity = require("../models/studyActivityModel");
 const { markQualifiedStudy } = require("../services/studyStreak");
@@ -117,6 +118,8 @@ exports.completeTask = catchAsync(async (req, res, next) => {
 			if (error.code !== 11000 || (!progressCollision && !awardCollision && !activityCollision) || attempt === 2) throw error;
 		}
 	}
+
+	if (result.xp.awarded) result.xp.total += await claimQuestBonus(req.user._id, { now: studiedAt });
 
 	res.status(200).json({
 		status: "success",

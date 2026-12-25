@@ -1,6 +1,7 @@
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const { getLeaderboard, getPublicPreview } = require("../services/leaderboard");
+const { getLearnerGoals } = require("../services/learnerGoals");
 
 exports.getLeaderboard = catchAsync(async (req, res) => {
 	const { period = "month", timeframe = "current", limit = "10" } = req.query;
@@ -29,4 +30,10 @@ exports.getPreview = catchAsync(async (req, res) => {
 	const leaderboard = await getPublicPreview({ limit: 3 });
 	res.set("Cache-Control", "public, max-age=300");
 	res.status(200).json({ status: "success", data: { leaderboard } });
+});
+
+exports.getGoals = catchAsync(async (req, res) => {
+	const data = await getLearnerGoals({ userId: req.user._id });
+	res.set("Cache-Control", "private, no-store");
+	res.status(200).json({ status: "success", data });
 });

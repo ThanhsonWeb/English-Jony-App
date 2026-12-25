@@ -906,3 +906,22 @@ html:is([data-theme="dark"], [data-theme="black"]) [data-listen-level="a2"] {
 	--listen-accent: #c4b5fd;
 	--listen-on-accent: #1e1240;
 }
+
+/* Dropdown menus ease in when opened. `transform` composes with Tailwind's `translate` utilities. */
+@keyframes sj-dropdown-in {
+	from { opacity: 0; transform: translateY(var(--sj-dropdown-shift, -6px)) scale(0.96); }
+}
+
+.sj-dropdown {
+	animation: sj-dropdown-in 0.18s cubic-bezier(0.2, 0.8, 0.2, 1);
+	transform-origin: top right;
+}
+
+.sj-dropdown-up {
+	--sj-dropdown-shift: 6px;
+	transform-origin: bottom right;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.sj-dropdown { animation: none; }
+}

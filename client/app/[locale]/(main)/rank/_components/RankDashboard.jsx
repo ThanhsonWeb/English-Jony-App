@@ -6,9 +6,9 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
-import { useLeaderboardResource } from "@/app/_lib/useStudyResources";
+import { useLeaderboardResource, useLearnerGoalsResource } from "@/app/_lib/useStudyResources";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
-import { Award, Check, Flame, Info, Medal, Star, Trophy, X } from "lucide-react";
+import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
 import RankGuestView from "./RankGuestView";
 
@@ -61,6 +61,85 @@ function LeaderboardRow({ user, t, format, onOpenProfile }) {
 			</div></th>
 			<td className={styles.rowKn}>{format(user.periodXp)} KN</td>
 		</tr>
+	);
+}
+
+// The next step up: how much XP the learner needs to pass the person just above.
+function RankChase({ currentUser, leaderboard, t, format }) {
+	const mine = currentUser.periodXp;
+	const { rank } = currentUser;
+	// Outside the loaded rows, aim for the last one shown instead.
+	const inList = rank != null && rank <= leaderboard.length + 1;
+	const target = rank == null || rank === 1 ? null : leaderboard[(inList ? rank - 1 : leaderboard.length) - 1];
+	// XP comes in steps of 5, and a tie is not enough to pass.
+	const need = target ? (Math.floor(Math.max(target.periodXp - mine, 0) / 5) + 1) * 5 : 0;
+	const rich = { b: chunks => <b>{chunks}</b> };
+	const title = rank === 1 ? t("chaseFirst")
+		: !target ? t("chaseStart")
+			: inList ? t.rich("chaseNext", { ...rich, kn: format(need), name: target.name })
+				: t.rich("chaseTop", { ...rich, kn: format(need), top: target.rank });
+	const hint = rank === 1 ? t("chaseFirstHint")
+		: !target ? t("chaseStartHint")
+			: need <= 200 ? t("chaseHint", { rank, count: Math.ceil(need / 10) })
+				: t("chaseRank", { rank });
+	return (
+		<section className={styles.chaseCard} aria-labelledby="rank-chase-title">
+			<h2 id="rank-chase-title"><span aria-hidden="true">{rank === 1 ? "👑" : "🔥"} </span>{title}</h2>
+			{target && <progress className={styles.chaseProgress} value={mine} max={mine + need} aria-labelledby="rank-chase-title" />}
+			<p>{hint}</p>
+		</section>
+	);
+}
+
+// Reward shown per quest: what finishing it earns at least (20 per exercise, 5 per word, 10 per sentence).
+const QUESTS = [
+	{ key: "dialogue", label: "questDialogue", goal: 1, xp: 20, href: "/dialogue", icon: "💬" },
+	{ key: "vocabulary", label: "questWords", goal: 10, xp: 50, href: "/wordlist", icon: "📚" },
+	{ key: "speaking", label: "questSpeaking", goal: 3, xp: 30, href: "/dialogue", icon: "🎤" },
+];
+const BADGES = [
+	{ label: "badgeStreak", icon: "🔥", earned: badges => badges.longestStreak >= 7 },
+	{ label: "badgeWords", icon: "📚", earned: badges => badges.masteredWords >= 50 },
+	{ label: "badgeSpeaking", icon: "🎤", earned: badges => badges.spokenSentences >= 100 },
+	{ label: "badgeTop", icon: "👑", earned: badges => badges.toppedAWeek },
+];
+
+function RankQuests({ today, t }) {
+	const done = QUESTS.filter(quest => today[quest.key] >= quest.goal).length;
+	return (
+		<section className={`${styles.sideCard} ${styles.questCard}`} aria-labelledby="rank-quests-title">
+			<h2 id="rank-quests-title">{t("questsTitle")}</h2>
+			<p className={styles.questSummary}>{done === QUESTS.length ? t("questsAllDone") : t("questsDone", { done, total: QUESTS.length })}</p>
+			<ul className={styles.questList}>
+				{QUESTS.map(({ key, label, goal, xp, href, icon }) => {
+					const value = Math.min(today[key], goal);
+					return <li key={key}><Link href={href} className={styles.quest} data-done={value >= goal}>
+						<span className={styles.questIcon} aria-hidden="true">{value >= goal ? <Check size={20} strokeWidth={3} /> : icon}</span>
+						<span className={styles.questBody}>
+							<span className={styles.questLine}><span>{t(label)}</span><small>{value}/{goal}</small></span>
+							<progress className={styles.questProgress} value={value} max={goal} aria-label={t(label)} />
+						</span>
+						<span className={styles.questReward}>+{xp}</span>
+					</Link></li>;
+				})}
+			</ul>
+			<p className={styles.questGift}><span aria-hidden="true">🎁 </span>{t(today.bonus ? "questBonusEarned" : "questBonus", { kn: 50 })}</p>
+		</section>
+	);
+}
+
+function RankBadges({ badges, t }) {
+	return (
+		<section className={`${styles.sideCard} ${styles.badgeCard}`} aria-labelledby="rank-badges-title">
+			<h2 id="rank-badges-title">{t("badgesTitle")}</h2>
+			<ul className={styles.badgeList}>
+				{BADGES.map(({ label, icon, earned }) => <li key={label} data-earned={earned(badges)}>
+					<span className={styles.badgeIcon} aria-hidden="true">{icon}</span>
+					<span>{t(label)}</span>
+					<span className="sr-only">{t(earned(badges) ? "badgeEarned" : "badgeLocked")}</span>
+				</li>)}
+			</ul>
+		</section>
 	);
 }
 
@@ -151,15 +230,14 @@ export default function RankDashboard() {
 	const t = useTranslations("Rank");
 	const locale = useLocale();
 	const { user: signedInUser, loading: authLoading } = useAuth();
-	const [period, setPeriod] = useState("all");
+	const [period, setPeriod] = useState("week");
 	const [limit, setLimit] = useState(15);
 	const [selectedUser, setSelectedUser] = useState(null);
 	const openerRef = useRef(null);
-	// Phones keep the points guide behind the info button.
-	const [showPoints, setShowPoints] = useState(false);
 	const { data, error: loadError, loading: queryLoading, refresh } = useLeaderboardResource(
 		signedInUser?._id || signedInUser?.id, period, "current", !authLoading && Boolean(signedInUser), limit,
 	);
+	const { data: goals } = useLearnerGoalsResource(signedInUser?._id || signedInUser?.id, !authLoading);
 	const loading = authLoading || queryLoading;
 	const error = data === undefined && loadError ? (loadError.message === "signIn" ? "signIn" : "loadError") : null;
 	const withCurrentAvatar = profile => profile?.isCurrentUser && signedInUser
@@ -173,7 +251,8 @@ export default function RankDashboard() {
 	if (currentUser && !podiumIds.has(currentUser.id) && !rows.some(user => user.id === currentUser.id)) rows.push(currentUser);
 
 	const format = value => new Intl.NumberFormat(locale).format(value);
-	const activePeriod = t(period === "all" ? "allTime" : "thisMonth");
+	const activePeriod = t({ week: "thisWeek", month: "thisMonth", all: "allTime" }[period]);
+	const scoreLabel = t({ week: "weekKn", month: "monthKn", all: "totalKn" }[period]);
 
 	function openProfile(user, event) {
 		openerRef.current = event.currentTarget;
@@ -189,15 +268,14 @@ export default function RankDashboard() {
 			<div className={styles.heading}>
 				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>
-			{signedInUser && <button type="button" className={styles.pointsToggle} aria-label={t("pointsGuideTitle")} aria-expanded={showPoints} aria-controls="rank-points" onClick={() => setShowPoints(open => !open)}><Info size={20} aria-hidden="true" /></button>}
 			{signedInUser ? <div className={styles.periodSwitch} role="group" aria-label={t("periodLabel")}>
-				{["month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(15); }}>{t(value === "all" ? "allTimeShort" : "month")}</button>)}
+				{["week", "month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(15); }}>{t(value === "all" ? "allTimeShort" : value)}</button>)}
 			</div> : null}
 		</header>
 	);
 
 	return (
-		<main className={styles.page}>
+		<main className={`${styles.page} ${signedInUser ? styles.dashboard : ""}`}>
 			<div className={styles.container}>
 				{pageHeader}
 
@@ -220,10 +298,12 @@ export default function RankDashboard() {
 					{[leaderboard[1], leaderboard[0], leaderboard[2]].filter(Boolean).map(user => <RankTopCard key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}
 				</section>
 
+				{currentUser && <RankChase currentUser={currentUser} leaderboard={leaderboard} t={t} format={format} />}
+
 				<section aria-label={t("leaderboard")} className={styles.leaderboardPanel}>
 					<table className={styles.leaderboard}>
 						<caption className="sr-only">{t("leaderboard")} — {activePeriod}</caption>
-						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{t(period === "all" ? "totalKn" : "monthKn")}</th></tr></thead>
+						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{scoreLabel}</th></tr></thead>
 						<tbody>{rows.map(user => <LeaderboardRow key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}</tbody>
 					</table>
 					{data && leaderboard.length < data.totalRanked && limit < 100 && (
@@ -234,28 +314,8 @@ export default function RankDashboard() {
 				</section>
 				</div>
 				<aside className={styles.sideColumn}>
-				<section className={`${styles.sideCard} ${styles.studyCard}`} aria-labelledby="rank-study-title">
-					<h2 id="rank-study-title">{t("studyGoalTitle")}</h2>
-					<p className={styles.streakCount}><Flame size={22} aria-hidden="true" />{currentUser ? t("days", { count: currentUser.streakDays }) : "—"}</p>
-					<ul className={styles.studyDays} aria-label={t("studyWeek")}>
-						{t.raw("weekdays").map((day, index) => {
-							const completed = currentUser?.completedWeekdays?.[index];
-							return <li key={day} aria-label={`${day}: ${t(currentUser ? (completed ? "completed" : "notCompleted") : "unavailable")}`}>
-								<span className={completed ? styles.studyDayComplete : styles.studyDayPending}>{completed ? <Check size={15} strokeWidth={3} aria-hidden="true" /> : <span aria-hidden="true">—</span>}</span>
-								<span>{day}</span>
-							</li>;
-						})}
-					</ul>
-					<p className={styles.dailyXpUnavailable}>{t("dailyXpUnavailable")}</p>
-					<Link href="/dialogue" className={styles.studyAction} aria-label={t("practiceForXp")}><span className={styles.studyActionFull}>{t("practiceForXp")}</span><span className={styles.studyActionShort}>{t("studyShort")}</span> <span aria-hidden="true">→</span></Link>
-				</section>
-				<section id="rank-points" className={`${styles.sideCard} ${styles.pointsCard}`} data-open={showPoints} aria-labelledby="rank-points-title">
-					<h2 id="rank-points-title">{t("pointsGuideTitle")}</h2>
-					<ul className={styles.pointsGuide}>
-						{[["pointsDialogue", 20], ["pointsQuiz", 10], ["pointsFlashcard", 5], ["pointsSpeaking", 10]].map(([key, points]) => <li key={key}><span>{t(key)}</span><strong className={styles.pointsBadge}>{t("pointsBadge", { points })}</strong></li>)}
-					</ul>
-					<p className={styles.pointsNote}>{t("pointsLimit")}</p>
-				</section>
+				{goals && <RankQuests today={goals.today} t={t} />}
+				{goals && <RankBadges badges={goals.badges} t={t} />}
 				</aside>
                 </div>
 				</>}

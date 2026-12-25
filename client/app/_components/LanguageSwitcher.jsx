@@ -123,7 +123,7 @@ export default function LanguageSwitcher({ variant = "compact" }) {
 			{isOpen && (
 				<div
 					role="menu"
-					className={`absolute right-0 top-full z-[60] mt-2 overflow-hidden border border-app bg-surface p-1.5 shadow-xl ${
+					className={`sj-dropdown absolute right-0 top-full z-[60] mt-2 overflow-hidden border border-app bg-surface p-1.5 shadow-xl ${
 						isSettingsVariant ? "w-56 rounded-2xl" : "w-44 rounded-xl"
 					}`}
 				>

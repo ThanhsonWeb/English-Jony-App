@@ -501,7 +501,11 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 											<button
 												key={value}
 												type="button"
-												onClick={() => setCaptionMode(value)}
+												onClick={() => {
+													setCaptionMode(value);
+													// Show the text in one place only: the transcript column takes over when captions are off.
+													setSideView(value === "off" ? "transcript" : "playlist");
+												}}
 												aria-pressed={captionMode === value}
 												className={`min-h-9 whitespace-nowrap rounded-full px-2.5 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${captionMode === value ? "bg-primary-soft text-brand-text" : "text-secondary hover:text-main"}`}
 											>

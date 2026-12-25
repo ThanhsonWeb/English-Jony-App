@@ -8,7 +8,7 @@ import { useRouter } from "@/i18n/navigation";
 import styles from "./flashcard.module.css";
 import { loadVocabulary, isReviewDue, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
 import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
-import { isFreePractice, makePracticeBatch } from "@/app/_lib/notebookPractice.mjs";
+import { isFreePractice, makePracticeBatch, practiceSize } from "@/app/_lib/notebookPractice.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { getFlashcardFaceContent } from "@/app/_lib/flashcardFace.mjs";
@@ -34,6 +34,7 @@ function Page() {
 	const searchParams = useSearchParams();
 	const dueOnly = searchParams.get("reviewMode") === "due" || searchParams.get("status") === "review";
 	const filterQuery = searchParams.toString();
+	const batchSize = practiceSize(searchParams.get("limit"));
 	const reviewKey = `${userId}:${topicId}:${filterQuery}`;
 	const router = useRouter();
 	const [practiceMode, setPracticeMode] = useState(false);
@@ -91,7 +92,7 @@ function Page() {
 		const controller = new AbortController();
 		function installBatch(vocabulary) {
 			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
-			const batch = makePracticeBatch(candidates, dueOnly);
+			const batch = makePracticeBatch(candidates, dueOnly, batchSize);
 			setPracticeMode(isFreePractice(batch.selected, dueOnly));
 			setRemainingWords(batch.remaining);
 			originalWords.current = batch.selected;
@@ -121,7 +122,7 @@ function Page() {
 
 		fetchWords();
 		return () => controller.abort();
-	}, [topicId, dueOnly, userId, authLoading, reviewKey, filterQuery, loadRetryCount]);
+	}, [topicId, dueOnly, userId, authLoading, reviewKey, filterQuery, loadRetryCount, batchSize]);
 
 	function retryVocabularyLoad() {
 		if (!userId) return;
@@ -177,7 +178,7 @@ function Page() {
 		return <>
 			<ReviewCompletion
 				onContinue={remainingWords.some(word => isReviewDue(word)) ? () => {
-					const batch = makePracticeBatch(remainingWords, dueOnly);
+					const batch = makePracticeBatch(remainingWords, dueOnly, batchSize);
 					setRemainingWords(batch.remaining);
 					originalWords.current = batch.selected;
 					resetAnswers(); setHasFlipped(false); setWords(batch.selected); setUncertainWords([]); setPracticeMode(false);

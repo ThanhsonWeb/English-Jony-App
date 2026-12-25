@@ -9,6 +9,7 @@ const XPEvent = require("../models/xpEventModel");
 const { getPeriodBounds, getLeaderboard } = require("../services/leaderboard");
 const leaderboardRoutes = require("../routes/leaderboardRoutes");
 const StudyActivity = require("../models/studyActivityModel");
+const { claimQuestBonus, getLearnerGoals } = require("../services/learnerGoals");
 
 const NOW = new Date("2026-09-18T12:00:00Z");
 const PUBLIC_KEYS = ["avatar", "completedWeekdays", "currentLevelXp", "id", "isCurrentUser", "level", "lifetimeXp", "name", "nextLevelTotalXp", "nextLevelXp", "periodXp", "progressPercent", "rank", "streakDays", "xpToNextLevel"];
@@ -346,4 +347,49 @@ test("public preview needs no login and exposes only the masked all-time top thr
 	assert.deepEqual(rows.map(row => [row.rank, row.name, row.periodXp]), [[1, "An N.", 9000], [2, "Single", 7000], [3, "Binh T.", 6000]]);
 	for (const row of rows) assert.deepEqual(Object.keys(row).sort(), ["avatar", "level", "name", "periodXp", "photo", "rank", "streakDays"]);
 	assert.doesNotMatch(JSON.stringify(response.body), /example\.com|private-|Nguyễn|Current Learner/);
+});
+
+test("goals count only the signed-in learner's Vietnam day and badge totals", async () => {
+	const other = await learner("Someone Else");
+	const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
+	await XPEvent.create([user, user, other].map(owner => ({
+		user: owner._id, awardKey: String(new mongoose.Types.ObjectId()), sourceType: "speaking_practice",
+		sourceId: "test/line", amount: 10, earnedAt: new Date(), dayKey: today, ruleVersion: 1,
+	})));
+	await event(user, 20, new Date("2026-01-05T12:00:00Z"));
+	await StudyActivity.create(["2026-01-01", "2026-01-02", "2026-01-03", "2026-01-05"]
+		.map(date => ({ user: user._id, date, hasQualifiedStudy: true })));
+
+	assert.equal((await fetch(`${baseUrl}/goals`)).status, 401);
+	const response = await fetch(`${baseUrl}/goals`, { headers: { Authorization: `Bearer ${token}` } });
+	assert.equal(response.status, 200);
+	assert.deepEqual((await response.json()).data, {
+		today: { dialogue: 0, vocabulary: 0, speaking: 2, bonus: false },
+		badges: { longestStreak: 3, masteredWords: 0, spokenSentences: 2, toppedAWeek: true },
+	});
+});
+
+test("the quest bonus is paid once, only when all three quests are done", async () => {
+	const add = (sourceType, count) => XPEvent.create(Array.from({ length: count }, () => ({
+		user: user._id, awardKey: String(new mongoose.Types.ObjectId()), sourceType,
+		sourceId: "test/quest", amount: 10, earnedAt: NOW, dayKey: "2026-09-18", ruleVersion: 1,
+	})));
+	await add("dialogue_task", 1);
+	await add("vocabulary_review", 10);
+	await add("speaking_practice", 2);
+	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 0);
+	await add("speaking_practice", 1);
+	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 50);
+	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 0);
+	assert.equal((await User.findById(user._id).lean()).totalXp, 5050);
+});
+
+test("the weekly-winner badge looks at finished weeks only", async () => {
+	const other = await learner("Rival");
+	await event(user, 50);
+	await event(other, 20);
+	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).badges.toppedAWeek, false);
+	const nextWeek = new Date("2026-09-25T12:00:00Z");
+	assert.equal((await getLearnerGoals({ userId: user._id, now: nextWeek })).badges.toppedAWeek, true);
+	assert.equal((await getLearnerGoals({ userId: other._id, now: nextWeek })).badges.toppedAWeek, false);
 });

@@ -117,7 +117,7 @@ function Header() {
 
 							{/* DropdownList */}
 							{isDropdownOpen && (
-								<div id="header-account-menu" className="absolute right-0 top-full z-50 mt-3 w-64 overflow-hidden rounded-2xl border border-app bg-surface shadow-2xl">
+								<div id="header-account-menu" className="sj-dropdown absolute right-0 top-full z-50 mt-3 w-64 overflow-hidden rounded-2xl border border-app bg-surface shadow-2xl">
 									{/* User Info */}
 									<div className="border-b border-app px-4 py-4">
 										<p className="text-sm font-semibold text-main">

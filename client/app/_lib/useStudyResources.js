@@ -48,3 +48,12 @@ export function useStudyActivitiesResource(userId, enabled = true) {
 			return (await response.json()).data.activities || [];
 		} });
 }
+
+export function useLearnerGoalsResource(userId, enabled = true) {
+	return useCachedResource({ userId: userId || "guest", key: "leaderboard:goals",
+		enabled: enabled && Boolean(userId), staleTime: 30_000, fetcher: async () => {
+			const response = await fetch("/api/v1/leaderboard/goals", { credentials: "include", cache: "no-store" });
+			if (!response.ok) throw new Error(response.status === 401 ? "unauthorized" : "loadError");
+			return (await response.json()).data;
+		} });
+}

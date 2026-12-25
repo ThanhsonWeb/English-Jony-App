@@ -96,3 +96,13 @@ the earliest and latest completion timestamps. Qualification never increments
 zero. The legacy activity endpoint still increments count without qualifying
 the day. Old activity records are not backfilled into streaks. No vocabulary
 XP changes are included.
+
+## Daily quests and badges
+
+`GET /api/v1/leaderboard/goals` (login required) returns the signed-in learner's counts only:
+`today` (`dialogue`, `vocabulary`, `speaking`, `bonus`; Vietnam day) and `badges`
+(`longestStreak`, `masteredWords`, `spokenSentences`, `toppedAWeek`). The endpoint is read-only.
+
+The quests are 1 new dialogue exercise, 10 rewarded word reviews and 3 passed spoken sentences.
+Finishing all three pays +50 XP once per day (`sourceType: "daily_quest"`), right after the
+learning action that completes the last one.

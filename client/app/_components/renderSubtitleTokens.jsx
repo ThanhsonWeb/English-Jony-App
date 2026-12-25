@@ -42,7 +42,7 @@ export default function renderSubtitleTokens(text, onWordClick, activeWordRange)
 		);
 	}
 
-	return segments.map((segment, index) => {
+	const rendered = segments.map((segment, index) => {
 		if (index === phraseStart) {
 			return (
 				<span
@@ -68,4 +68,14 @@ export default function renderSubtitleTokens(text, onWordClick, activeWordRange)
 			activeWordRange.endWordIndex === segment.wordIndex;
 		return renderWordButton(segment, isActive);
 	});
+
+	// A word button may wrap apart from the "?" or "," after it, so keep them on one line.
+	for (let index = 1; index < rendered.length; index += 1) {
+		const punctuation = typeof rendered[index] === "string" && rendered[index].match(/^[^\s\p{L}\p{N}]+/u)?.[0];
+		const previous = rendered[index - 1];
+		if (!punctuation || !previous || typeof previous === "string") continue;
+		rendered[index - 1] = <span key={`keep-${index}`} className="whitespace-nowrap">{previous}{punctuation}</span>;
+		rendered[index] = rendered[index].slice(punctuation.length);
+	}
+	return rendered;
 }

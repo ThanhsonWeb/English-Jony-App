@@ -64,7 +64,7 @@ function Word({ word, onDelete, onFix, variant = "list", parts = [], menuOpen, o
 					<span className={styles.badge} data-status={wordStatus}>{notebookT(wordStatus)}</span>
 					<div className={styles.topicMobileActions} data-topic-word-menu={menuOpen ? "" : undefined}>
 						<button type="button" onClick={onMenuToggle} aria-label={notebookT("wordActions", { word: word.english })} aria-expanded={menuOpen} aria-haspopup="true"><MoreVertical size={20} aria-hidden="true" /></button>
-						{menuOpen && <div className={styles.topicWordMenu}>
+						{menuOpen && <div className={`sj-dropdown ${styles.topicWordMenu}`}>
 							<button type="button" disabled={masteredPending} onClick={() => { onMenuClose(); onToggleMastered(); }}><span aria-hidden="true">✓</span>{notebookT(isMastered ? "menuUnmaster" : "menuMaster")}</button>
 							<button type="button" onClick={() => { onMenuClose(); openEditor(); }}><Edit2 size={17} aria-hidden="true" />{notebookT("menuEdit")}</button>
 							<button type="button" onClick={() => { onMenuClose(); onDelete(word._id); }}><Trash2 size={17} aria-hidden="true" />{notebookT("remove")}</button>

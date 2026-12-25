@@ -15,6 +15,7 @@ import {
 	LoaderCircle,
 	Plane,
 	Search,
+	X,
 	Sun,
 } from "lucide-react";
 import { lessonData, legacyCourseIds } from "./_data/lessonData";
@@ -197,6 +198,9 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const startIntentHandled = useRef(false);
 	const categoryNavRef = useRef(null);
 	const searchRef = useRef(null);
+	// Large screens show search as an icon in the filter row; clicking it opens the input in place.
+	const [searchOpen, setSearchOpen] = useState(false);
+	const searchToggleRef = useRef(null);
 	const [categoryScroll, setCategoryScroll] = useState({
 		left: false,
 		right: false,
@@ -226,9 +230,10 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 			if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.isComposing || event.repeat) return;
 			if (event.target instanceof HTMLElement && event.target.closest("input, textarea, select, [contenteditable]:not([contenteditable='false']), [role='dialog']")) return;
 			if (document.querySelector("dialog[open], [role='dialog'][aria-modal='true']")) return;
-			if (!searchRef.current) return;
+			if (!searchRef.current && !searchToggleRef.current) return;
 			event.preventDefault();
-			searchRef.current.focus();
+			if (searchRef.current) searchRef.current.focus();
+			else searchToggleRef.current.click();
 		}
 		window.addEventListener("keydown", focusSearch);
 		return () => window.removeEventListener("keydown", focusSearch);
@@ -491,7 +496,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				<ChevronDown className={`h-4 w-4 shrink-0 text-secondary transition-transform ${levelMenuOpen ? "rotate-180" : ""}`} />
 			</button>
 			{levelMenuOpen && (
-				<div role="listbox" aria-label={t("levelFilter")} className={`absolute right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-app bg-surface p-1 shadow-xl ${compact ? "w-max min-w-44" : "w-full"}`}>
+				<div role="listbox" aria-label={t("levelFilter")} className={`sj-dropdown absolute right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-app bg-surface p-1 shadow-xl ${compact ? "w-max min-w-44" : "w-full"}`}>
 					{levelOptions.map(option => (
 						<button
 							key={option.value}
@@ -583,7 +588,14 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		);
 	};
 
-	const renderSearch = () => (
+	const showSearchRow = Boolean(continueTarget && isWide && (searchOpen || search));
+	const closeSearch = () => {
+		setSearch("");
+		setSearchOpen(false);
+		requestAnimationFrame(() => searchToggleRef.current?.focus());
+	};
+
+	const renderSearch = ({ autoFocus = false, compact = false } = {}) => (
 		<div className="flex gap-2">
 			<label className="relative block min-w-0 flex-1">
 				<span className="sr-only">{t("searchLabel")}</span>
@@ -591,10 +603,11 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 				<input
 					ref={searchRef}
 					type="search"
+					autoFocus={autoFocus}
 					value={search}
 					onChange={(event) => setSearch(event.target.value)}
 					placeholder={t(isPhone ? "searchPlaceholderShort" : "searchPlaceholder")}
-					className="h-12 w-full rounded-xl border border-app bg-surface pl-11 pr-4 max-sm:pr-2 text-sm text-main shadow-sm outline-none transition placeholder:text-secondary focus:border-primary focus:ring-2 focus:ring-primary/15"
+					className={`w-full text-sm text-main outline-none transition placeholder:text-secondary pl-11 ${compact ? "h-10 rounded-full border border-transparent bg-surface-muted pr-11 focus:border-primary/50 focus-visible:!outline-none [&::-webkit-search-cancel-button]:hidden" : "h-12 rounded-xl border border-app bg-surface pr-4 max-sm:pr-2 shadow-sm focus:border-primary focus:ring-2 focus:ring-primary/15"}`}
 				/>
 			</label>
 			<div className="sm:hidden">{renderLevelFilter(true)}</div>
@@ -716,7 +729,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 					</aside>
 					<div className="min-w-0">
 						<div style={{ top: headerHeight }} className={`mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2 lg:transition-all lg:duration-300 motion-reduce:transition-none ${filterHidden && !levelMenuOpen ? "lg:pointer-events-none lg:-translate-y-full lg:opacity-0" : ""}`}>
-							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:flex-1 xl:truncate">{t("explore")}</h2>
+							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:truncate">{t("explore")}</h2>
 							<div className="flex min-w-0 flex-1 items-center gap-1 xl:hidden">
 								{categoryScroll.left && (
 									<button
@@ -784,8 +797,32 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 									</button>
 								)}
 							</div>
-							{continueTarget && isWide && <div className="w-64 shrink-0 xl:w-80">{renderSearch()}</div>}
-							<div className="max-sm:hidden">{renderLevelFilter()}</div>
+							{continueTarget && isWide && (
+							// The wrapper's width animates, so the search grows out of the icon and shrinks back.
+							<div className={`-m-1 shrink-0 overflow-hidden p-1 transition-[width] duration-300 ease-out motion-reduce:transition-none ${showSearchRow ? "w-[16.5rem] xl:w-[18.5rem]" : "w-12"}`}>
+							{showSearchRow ? (
+								<div
+									className="relative"
+									onKeyDown={(event) => { if (event.key === "Escape") closeSearch(); }}
+									onBlur={(event) => { if (!search && !event.currentTarget.contains(event.relatedTarget)) setSearchOpen(false); }}
+								>
+									{renderSearch({ autoFocus: searchOpen, compact: true })}
+									<button type="button" onClick={closeSearch} aria-label={t("searchClose")} title={t("searchClose")} className="absolute right-2 top-1/2 flex h-8 w-8 -translate-y-1/2 cursor-pointer items-center justify-center rounded-lg text-secondary transition hover:text-main focus-visible:outline-2 focus-visible:outline-primary">
+										<X className="h-4 w-4" aria-hidden="true" />
+									</button>
+								</div>
+							) : (
+								<button ref={searchToggleRef} type="button" onClick={() => setSearchOpen(true)} aria-label={t("searchLabel")} title={t("searchLabel")} className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full text-brand-text transition hover:scale-110 hover:bg-primary-soft focus-visible:outline-2 focus-visible:outline-primary motion-reduce:hover:scale-100">
+									{/* A rounder, filled magnifier than the stock icon. */}
+									<svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+										<circle cx="10.5" cy="10.5" r="6.5" fill="currentColor" fillOpacity="0.2" />
+										<path d="m15.5 15.5 5 5" strokeWidth="3.2" />
+									</svg>
+								</button>
+							)}
+							</div>
+							)}
+							<div className="max-sm:hidden xl:ml-auto">{renderLevelFilter()}</div>
 						</div>
 						<div className="min-w-0">
 							{visibleCourses.length > 0 ? (

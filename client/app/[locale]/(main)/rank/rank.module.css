@@ -437,13 +437,7 @@
 .sideColumn { position: sticky; top: 84px; display: flex; min-width: 0; flex-direction: column; gap: 16px; }
 .sideCard { min-width: 0; padding: 20px; border: 1px solid var(--sj-border); border-radius: 16px; background: var(--sj-surface); }
 .sideCard h2 { margin: 0; font-size: 0.9375rem; font-weight: 700; line-height: 1.4; }
-.streakCount { margin: 12px 0; color: var(--sj-brand-text); font-size: 1.5rem; font-weight: 700; }
-.studyDays { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; margin: 0; padding: 0; list-style: none; }
-.studyDays li { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 5px; color: var(--sj-text-secondary); font-size: 0.6875rem; }
-.studyDayComplete, .studyDayPending { display: grid; width: 26px; height: 26px; place-items: center; border-radius: 50%; }
-.studyDayComplete { color: #fff; background: var(--sj-primary); }
-.studyDayPending { border: 1px solid var(--sj-border-strong); color: var(--sj-text-muted); }
-.dailyXpUnavailable, .pointsNote { margin: 16px 0 0; color: var(--sj-text-secondary); font-size: 0.75rem; line-height: 1.5; }
+.pointsNote { margin: 16px 0 0; color: var(--sj-text-secondary); font-size: 0.75rem; line-height: 1.5; }
 .studyAction { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; padding: 10px 12px; border-radius: 12px; background: var(--sj-primary); color: #fff; font-size: 0.8125rem; font-weight: 700; text-align: center; transition: background-color 200ms; }
 .studyAction:hover { background: var(--sj-primary-hover); }
 .studyAction:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 3px; }
@@ -470,12 +464,8 @@
 .profileStats .profileHighlight dd { color: var(--sj-brand-text); }
 @media (max-width: 639px) { .profileBackdrop { align-items: center; padding: 16px; } .profileDialog { width: min(420px, 100%); max-height: calc(100dvh - 32px); padding: 22px 20px; border-radius: 20px; } }
 @media (prefers-reduced-motion: reduce) { .profileBackdrop, .profileDialog, .profileBackdrop[data-closing="true"], .profileBackdrop[data-closing="true"] .profileDialog { animation: none; } }
-/* Streak and points accents follow the current theme tokens. */
+/* Side card accents follow the current theme tokens. */
 .sideCard { border-color: color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border)); box-shadow: 0 8px 24px -20px var(--sj-shadow-color); }
-.streakCount { display: flex; align-items: center; gap: 8px; }
-.streakCount svg { color: var(--rank-fire); fill: color-mix(in srgb, var(--rank-fire) 20%, transparent); }
-.studyDayComplete { box-shadow: 0 0 0 2px color-mix(in srgb, var(--sj-brand-text) 25%, transparent); }
-.dailyXpUnavailable { padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--sj-surface-muted) 65%, var(--sj-surface)); }
 .studyAction { box-shadow: 0 6px 14px -5px color-mix(in srgb, var(--sj-primary) 45%, transparent); transition: filter 200ms, transform 200ms, box-shadow 200ms; }
 .studyAction:hover { background: var(--sj-primary); filter: brightness(1.1); }
 .studyAction:active { transform: scale(.98); }
@@ -486,24 +476,17 @@
 .pointsNote { padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--sj-border) 75%, transparent); }
 @media (prefers-reduced-motion: reduce) { .studyAction { transition: none; } .studyAction:active { transform: none; } }
 
-.pointsToggle, .studyActionShort { display: none; }
-/* Phones: the ranking comes first; the streak is a slim strip and the points guide is on demand. */
+/* Phones: the ranking comes first. */
 @media (max-width: 639px) {
-	.pointsToggle { display: inline-grid; flex: none; place-items: center; width: 40px; height: 40px; margin-right: auto; border-radius: 50%; color: var(--sj-text-secondary); cursor: pointer; }
-	.pointsToggle[aria-expanded="true"] { background: var(--sj-primary-soft); color: var(--sj-brand-text); }
 	.pageHeader { flex-wrap: nowrap; margin-bottom: 12px; }
 	.raceLayout { display: flex; flex-direction: column; align-items: stretch; gap: 14px; }
 	.heading h1 { gap: 6px; font-size: 1.125rem; white-space: nowrap; }
 	.heading h1 img { width: 26px; height: 26px; }
 	.pageHeader { gap: 4px; }
-	.pointsToggle { width: 32px; height: 40px; }
 	.periodSwitch button { min-width: 46px; padding-inline: 8px; }
 	.leaderboardRow th > div { flex-wrap: nowrap; }
 	.raceMain, .sideColumn { display: contents; }
-	.pointsCard { order: 0; }
-	.pointsCard:not([data-open="true"]) { display: none; }
 	.podium { order: 1; }
-	.studyCard { order: 2; }
 	.leaderboardPanel { order: 3; }
 
 	.podium { grid-template-columns: 1fr 1.15fr 1fr; align-items: end; gap: 6px; margin: 0; padding: 4px 0 0; }
@@ -517,16 +500,6 @@
 	.podium .rowLevel { display: none; }
 	.podium .compactMedal { top: auto; bottom: 3px; left: 50%; transform: translateX(-50%); }
 
-	.studyCard { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 10px; }
-	.studyCard h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-	.studyCard .streakCount { gap: 4px; margin: 0; font-size: 0.875rem; white-space: nowrap; }
-	.studyCard .streakCount svg { width: 18px; }
-	.studyCard .studyDays { gap: 1px; }
-	.studyCard .studyDays li { gap: 2px; font-size: 0.5625rem; }
-	.studyCard .studyDayComplete, .studyCard .studyDayPending { width: 20px; height: 20px; }
-	.studyCard .dailyXpUnavailable, .studyActionFull { display: none; }
-	.studyActionShort { display: inline; }
-	.studyCard .studyAction { width: auto; min-height: 40px; gap: 4px; margin: 0; padding: 8px 10px; white-space: nowrap; }
 }
 
 /* Guest on phones: no card, features or preview; picture, short invitation and buttons fill the screen. */
@@ -573,3 +546,86 @@
 .loadMore button,
 .statusMessage button { border-bottom-width: 4px; }
 .studyAction:active { transform: translateY(2px); }
+
+.chaseCard { margin-block: 14px; padding: 18px 20px; border: 1px solid color-mix(in srgb, var(--rank-gold) 50%, var(--sj-border)); border-radius: 16px; background: linear-gradient(100deg, color-mix(in srgb, var(--rank-gold) 16%, var(--sj-surface)), var(--rank-panel) 80%); }
+.chaseCard h2 { font-size: 1.0625rem; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
+.chaseCard h2 b { font-weight: 800; color: var(--rank-gold); }
+.chaseCard p { margin-top: 8px; font-size: 0.8125rem; line-height: 1.5; color: var(--sj-text-secondary); }
+.chaseProgress { display: block; width: 100%; height: 8px; margin-top: 11px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.chaseProgress::-webkit-progress-bar { background: var(--sj-surface-muted); }
+.chaseProgress::-webkit-progress-value { background: var(--rank-gold); border-radius: 20px; }
+.chaseProgress::-moz-progress-bar { background: var(--rank-gold); border-radius: 20px; }
+
+.questSummary { margin-top: 4px; font-size: 0.75rem; color: var(--sj-text-secondary); }
+.questList { display: grid; gap: 4px; margin: 10px 0 0; padding: 0; list-style: none; }
+.questReward { flex-shrink: 0; min-width: 32px; text-align: right; font-size: 0.875rem; font-weight: 700; color: var(--sj-brand-text); }
+.questGift { margin-top: 12px; padding: 11px 13px; border-radius: 12px; font-size: 0.8125rem; font-weight: 600; line-height: 1.45; background: color-mix(in srgb, var(--rank-violet) 16%, var(--sj-surface)); color: color-mix(in srgb, var(--rank-violet) 45%, var(--sj-text)); }
+.quest { display: flex; align-items: center; gap: 10px; padding: 8px 6px; margin-inline: -6px; border-radius: 12px; transition: background .18s; }
+.quest:hover { background: var(--sj-hover); }
+.quest:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+.questIcon { display: grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; border-radius: 12px; font-size: 1.125rem; color: var(--sj-text-secondary); background: var(--sj-surface-muted); }
+.quest[data-done="true"] .questIcon { color: #fff; background: var(--sj-primary); }
+.questBody { display: block; min-width: 0; flex: 1; }
+.questLine { display: flex; justify-content: space-between; gap: 8px; font-size: 0.8125rem; font-weight: 600; line-height: 1.4; }
+.questLine small { flex-shrink: 0; font-weight: 400; color: var(--sj-text-secondary); }
+.questProgress { display: block; width: 100%; height: 6px; margin-top: 6px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.questProgress::-webkit-progress-bar { background: var(--sj-surface-muted); }
+.questProgress::-webkit-progress-value { background: var(--sj-primary); border-radius: 20px; }
+.questProgress::-moz-progress-bar { background: var(--sj-primary); border-radius: 20px; }
+.badgeList { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
+.badgeList li { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 0.6875rem; line-height: 1.35; }
+.badgeIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; font-size: 1.375rem; border: 2px solid var(--sj-brand-text); background: var(--sj-primary-soft); }
+.badgeList li[data-earned="false"] { color: var(--sj-text-muted); }
+.badgeList li[data-earned="false"] .badgeIcon { border-color: var(--sj-border-strong); background: var(--sj-surface-muted); filter: grayscale(1); opacity: .5; }
+@media (max-width: 639px) {
+	.questCard { order: 2; }
+	.chaseCard { order: 3; margin-block: 0; }
+	.leaderboardPanel { order: 4; }
+	.badgeCard { order: 5; }
+}
+
+/* Signed-in ranking on tablets and desktops, sized after the approved sample. Phones keep their own layout. */
+@media (min-width: 768px) {
+	.dashboard .container { max-width: 1200px; }
+	.dashboard .pageHeader { margin-bottom: 26px; }
+	.dashboard .heading h1 { font-size: 2rem; }
+	.dashboard .periodSwitch { padding: 4px; border-radius: 14px; }
+	.dashboard .periodSwitch button { padding: 9px 18px; border-radius: 10px; font-size: 0.9375rem; }
+	.dashboard .raceLayout { grid-template-columns: minmax(0, 1fr) minmax(270px, 390px); gap: 26px; }
+	.dashboard .podium { display: flex; justify-content: center; align-items: flex-end; gap: 12px; margin: 0; padding: 0; }
+	.dashboard .topCard { flex: 0 1 190px; min-width: 0; min-height: 0; padding: 18px 10px; border-radius: 18px; border-color: color-mix(in srgb, var(--medal) 85%, var(--sj-border)); background: var(--sj-surface); }
+	.dashboard .winner { padding-block: 26px; }
+	.dashboard .topCard .avatarLarge { width: 68px; height: 68px; border: 3px solid var(--medal); box-shadow: none; }
+	.dashboard .topCard h3 { max-width: 100%; margin-top: 4px; font-size: 0.9375rem; overflow-wrap: anywhere; text-align: center; }
+	.dashboard .topStats { gap: 4px; margin-top: 4px; font-size: 0.9375rem; }
+	.dashboard .topStats strong { font-weight: 400; }
+	.dashboard .compactMedal { display: none; }
+	.dashboard .chaseCard { margin-block: 22px 7px; }
+	/* Automatic layout keeps the rank column narrow once the header row is hidden. */
+	.dashboard .leaderboard { table-layout: auto; width: 100%; border-spacing: 0 9px; }
+	.dashboard .leaderboard tbody th { width: auto; }
+	.dashboard .leaderboard tbody td:first-child { width: 68px; }
+	.dashboard .leaderboard tbody td:last-child { width: 130px; padding-right: 18px; white-space: nowrap; }
+	/* The sample has no visible column titles; they stay available to screen readers. */
+	.dashboard .leaderboard thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.dashboard .leaderboard th, .dashboard .leaderboard td { height: 72px; }
+	.dashboard .leaderboard tbody .userName, .dashboard .leaderboard tbody td { font-size: 0.9375rem; }
+	.dashboard .leaderboard tbody .rowLevel { font-size: 0.8125rem; }
+	.dashboard .leaderboard tbody .avatar { width: 42px; height: 42px; }
+	.dashboard .sideColumn { gap: 18px; }
+	.dashboard .sideCard { padding: 22px; border-radius: 18px; }
+	.dashboard .sideCard h2 { font-size: 1.125rem; }
+	.dashboard .questSummary { font-size: 0.875rem; }
+	.dashboard .questList { gap: 0; margin-top: 12px; }
+	.dashboard .quest { gap: 12px; }
+	.dashboard .questIcon { width: 40px; height: 40px; font-size: 1.1875rem; }
+	.dashboard .questLine { font-size: 0.9375rem; }
+	.dashboard .questProgress { height: 8px; margin-top: 7px; }
+	.dashboard .questProgress::-webkit-progress-value { background: var(--sj-brand-text); }
+	.dashboard .questProgress::-moz-progress-bar { background: var(--sj-brand-text); }
+	.dashboard .questReward { min-width: 36px; font-size: 0.9375rem; }
+	.dashboard .questGift { padding: 12px 14px; font-size: 0.9375rem; }
+	.dashboard .badgeList { gap: 8px; }
+	.dashboard .badgeList li { gap: 7px; font-size: 0.75rem; }
+	.dashboard .badgeIcon { width: 54px; height: 54px; font-size: 1.5rem; }
+}

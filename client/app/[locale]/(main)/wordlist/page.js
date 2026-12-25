@@ -1,4 +1,6 @@
 "use client";
+
+import { DEFAULT_PRACTICE_SIZE, PRACTICE_SIZES } from "@/app/_lib/notebookPractice.mjs";
 import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
@@ -29,7 +31,7 @@ import {
 	Clapperboard,
 	Briefcase,
 	Utensils,
-	Folder,
+	Folder, Brain,
 } from "lucide-react";
 
 // One icon per topic, matching the dialogue catalogue where a topic exists there.
@@ -127,7 +129,7 @@ function StatusFilter({ value, onChange, t, options }) {
 			</button>
 			{isOpen && (
 				<div
-					className={styles.statusMenu}
+					className={`sj-dropdown ${styles.statusMenu}`}
 					role="listbox"
 					aria-label={t("topicFilter")}
 				>
@@ -295,10 +297,13 @@ export default function WordlistPage() {
 	const categoryOptions = ["daily", "travel", "story", "anime", "office", "food"]
 		.filter((key) => tDialogue.has(`categories.${key}`))
 		.map((key) => ({ value: key, label: tDialogue(`categories.${key}`) }));
-	const reviewFilters = { status: activeFilter, ...(selectedSource === "custom" ? { sourceType: "custom" } : selectedSource !== "all" ? { category: selectedSource } : {}) };
+	// With nothing due, "practice" must still work: drop the empty "due" filter and keep the topic.
+	const practiceStatus = activeFilter === "review" && scopedCounts.review === 0 ? "all" : activeFilter;
+	const reviewFilters = { status: practiceStatus, ...(selectedSource === "custom" ? { sourceType: "custom" } : selectedSource !== "all" ? { category: selectedSource } : {}) };
 	const explicitFilters = searchParams.has("status") || selectedSource !== "all";
 	const selectedReviewWords = explicitFilters ? selectFilteredReviewWords(words, {}, reviewFilters) : null;
 	const queue = selectReviewWords(words, { global: true, now });
+	const [wordsPerSession, setWordsPerSession] = useState(DEFAULT_PRACTICE_SIZE);
 	const practiceCount = selectedReviewWords ? selectedReviewWords.length : counts.review > 0
 		? selectReviewWords(words, { global: true, dueOnly: true, now }).length
 		: queue.length;
@@ -483,27 +488,39 @@ export default function WordlistPage() {
 									if (link) { event.preventDefault(); link.click(); }
 								}}>
 										<div className={styles.practiceHeader}>
-											<div><span className={styles.practiceChip}>{t("practiceModes")}</span><h2 id="practice-title">{t("practice")}</h2><p>{t("choosePracticeMode")}</p><span className={styles.practiceCount}>{t("wordsReady", { count: practiceCount })}</span></div>
+											<div><h2 id="practice-title">{t("practiceHeadline")} <Brain aria-hidden="true" size={26} className={styles.practiceIcon} /></h2>
+												{/* Only offer sizes that make sense for the words that are ready. */}
+												{practiceCount > PRACTICE_SIZES[0] ? (
+													<div className={styles.practiceSizes} role="group" aria-label={t("wordsPerSession")}>
+														<span>{t("wordsPerSession")}</span>
+														{PRACTICE_SIZES.filter((size) => size === "all" || size < practiceCount).map((size) => (
+															<button key={size} type="button" aria-pressed={size === "all" ? wordsPerSession === "all" || wordsPerSession >= practiceCount : wordsPerSession === size} onClick={() => setWordsPerSession(size)}>
+																{size === "all" ? `${t("allSizes")} (${practiceCount})` : size}
+															</button>
+														))}
+													</div>
+												) : (
+													<div className={styles.practiceSizes}><span>{t("wordsThisRound", { count: practiceCount })}</span></div>
+												)}</div>
 											<button type="button" aria-label={t("close")} onClick={() => setPracticeOpen(false)}><X size={20} /></button>
 										</div>
-										<div className={styles.practiceGrid}>{reviewModes.map(({ value, Icon }, index) => {
+										<div className={styles.practiceGrid}>{reviewModes.map(({ value, Icon }) => {
 											const available = practiceCount > 0 && (value !== "quiz" || canQuiz);
 											const params = new URLSearchParams();
+											if (wordsPerSession !== DEFAULT_PRACTICE_SIZE) params.set("limit", wordsPerSession);
 											if (explicitFilters) {
-												if (activeFilter !== "all") params.set("status", activeFilter);
+												if (practiceStatus !== "all") params.set("status", practiceStatus);
 												if (reviewFilters.sourceType) params.set("sourceType", reviewFilters.sourceType);
 												if (reviewFilters.category) params.set("category", reviewFilters.category);
 											} else if (counts.review > 0) params.set("reviewMode", "due");
 											const href = `/wordlist/review/${value}${params.size ? `?${params}` : ""}`;
 											const contents = (
 												<>
-																			<span className={styles.practiceKey} aria-hidden="true">{index + 1}</span>
-															<span className={styles.practicePreview} aria-hidden="true">
-																{value === "flashcard" ? <span className={styles.previewFlash}><small>ENGLISH</small><b>same team</b><small>{t("previewFlip")}</small></span> : value === "quiz" ? <span className={styles.previewQuiz}><b>same team</b><span>✓ {t("previewAnswer")}</span><span>○ {t("previewOther")}</span><span>○ {t("previewHome")}</span></span> : <span className={styles.previewWrite}><small>{t("previewMeaning")}</small><b>{t("previewAnswer")}</b><span>đ　 ộ　 i</span></span>}
-															</span>
-															<span className={styles.reviewModeHeading}><span className={styles.reviewModeIcon} aria-hidden="true"><Icon size={23} strokeWidth={1.9} /></span><span className={styles.reviewModeCopy}><strong>{t(value)}</strong><span className={styles.reviewTag}>{t(`${value}Tag`)}</span></span></span>
-															<span className={styles.reviewDescription}>{t(`${value}Description`)}</span>
-															<span className={styles.reviewFooter}>{t("practiceStart")}<span className={styles.reviewModeArrow}><ChevronRight size={19} aria-hidden="true" /></span></span>
+														<span className={styles.practicePreview} aria-hidden="true">
+															{value === "flashcard" ? <span className={styles.previewFlash}><small>ENGLISH</small><b>same team</b><small>{t("previewFlip")}</small></span> : value === "quiz" ? <span className={styles.previewQuiz}><b>same team</b><span>✓ {t("previewAnswer")}</span><span>○ {t("previewOther")}</span><span>○ {t("previewHome")}</span></span> : <span className={styles.previewWrite}><small>{t("previewMeaning")}</small><b>{t("previewAnswer")}</b><span>đ　 ộ　 i</span></span>}
+														</span>
+														<span className={styles.reviewModeIcon} aria-hidden="true"><Icon size={21} strokeWidth={1.9} /></span>
+														<span className={styles.reviewModeCopy}><strong>{t(value)}</strong></span>
 												</>
 											);
 											return available ? (
@@ -678,7 +695,7 @@ export default function WordlistPage() {
 																		</div>
 																		<div className={styles.mobileActions} ref={openWordMenu === word._id ? wordMenuRef : null}>
 																			<button type="button" aria-label={t("wordActions", { word: word.english })} aria-expanded={openWordMenu === word._id} aria-haspopup="true" onClick={() => setOpenWordMenu(openWordMenu === word._id ? null : word._id)}><MoreVertical size={20} aria-hidden="true" /></button>
-																			{openWordMenu === word._id && <div className={styles.wordMenu}>
+																			{openWordMenu === word._id && <div className={`sj-dropdown ${styles.wordMenu}`}>
 																				<button type="button" disabled={masteredPending[word._id] !== undefined} onClick={() => { setOpenWordMenu(null); void toggleMastered(word); }}><CheckCircle2 size={17} aria-hidden="true" />{t(isMastered ? "menuUnmaster" : "menuMaster")}</button>
 																				<button type="button" onClick={() => { setOpenWordMenu(null); setEditor({ word }); }}><Pencil size={17} aria-hidden="true" />{t("menuEdit")}</button>
 																				<button type="button" onClick={() => { setOpenWordMenu(null); setDeleting(word); }}><Trash2 size={17} aria-hidden="true" />{t("remove")}</button>

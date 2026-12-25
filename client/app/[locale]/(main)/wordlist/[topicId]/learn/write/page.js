@@ -7,7 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import { loadVocabulary, isReviewDue, vocabularyKey } from "@/app/_lib/vocabulary.mjs";
 import { practiceCandidates } from "@/app/_lib/wordlistSourceFilter.mjs";
-import { isFreePractice, makePracticeBatch, normalizeWritingAnswer } from "@/app/_lib/notebookPractice.mjs";
+import { isFreePractice, makePracticeBatch, practiceSize, normalizeWritingAnswer } from "@/app/_lib/notebookPractice.mjs";
 import { useCorrectFeedback } from "@/app/_lib/useCorrectFeedback.mjs";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -45,6 +45,7 @@ export default function WriteReviewPage() {
 	const searchParams = useSearchParams();
 	const dueOnly = searchParams.get("reviewMode") === "due" || searchParams.get("status") === "review";
 	const filterQuery = searchParams.toString();
+	const batchSize = practiceSize(searchParams.get("limit"));
 	const reviewKey = `${userId}:${topicId}:${filterQuery}`;
 	const router = useRouter();
 	const inputRef = useRef(null);
@@ -120,7 +121,7 @@ export default function WriteReviewPage() {
 		const cached = resourceCache.read(userId, vocabularyKey(topicId), true).data;
 		function installWords(vocabulary) {
 			const candidates = practiceCandidates(vocabulary, { topicId, dueOnly, filters: Object.fromEntries(new URLSearchParams(filterQuery)) });
-			const batch = makePracticeBatch(candidates, dueOnly);
+			const batch = makePracticeBatch(candidates, dueOnly, batchSize);
 			setPracticeMode(isFreePractice(batch.selected, dueOnly));
 			setRemainingWords(batch.remaining);
 			originalWordsRef.current = batch.selected;
@@ -157,7 +158,7 @@ export default function WriteReviewPage() {
 		return () => {
 			cancelled = true;
 		};
-	}, [topicId, dueOnly, userId, authLoading, reviewKey, filterQuery, loadRetryCount]);
+	}, [topicId, dueOnly, userId, authLoading, reviewKey, filterQuery, loadRetryCount, batchSize]);
 
 	function retryVocabularyLoad() {
 		if (!userId) return;
@@ -275,7 +276,7 @@ export default function WriteReviewPage() {
 		return <>
 			<ReviewCompletion
 				onContinue={remainingWords.some(word => isReviewDue(word)) ? () => {
-					const batch = makePracticeBatch(remainingWords, dueOnly);
+					const batch = makePracticeBatch(remainingWords, dueOnly, batchSize);
 					setRemainingWords(batch.remaining);
 					originalWordsRef.current = batch.selected;
 					restartReview(batch.selected, false);
