@@ -149,6 +149,8 @@ test("a passed sentence gives 10 XP once; a repeat or a miss gives none", async 
 	const again = await (await sendFor(q(0))).json();
 	assert.equal(again.data.xp.awarded, 0);
 	assert.equal(again.data.xp.reason, "already_awarded");
+	const activity = await mongoose.connection.collection("studyactivities").findOne({});
+	assert.equal(activity.questSentences.length, 1);
 
 	speechController.provider.transcribeAudio = async () => "borrowing bears a password";
 	const miss = await (await sendFor(q(1))).json();

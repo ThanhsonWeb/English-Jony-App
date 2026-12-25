@@ -4,7 +4,7 @@ const mongoose = require("mongoose");
 const User = require("../models/userModel.js");
 const XPEvent = require("../models/xpEventModel.js");
 const awardXp = require("../services/awardXp.js");
-const { claimQuestBonus } = require("../services/learnerGoals.js");
+const { claimQuestBonus, recordQuestActivity } = require("../services/learnerGoals.js");
 const AppError = require("../utils/appError.js");
 const StudyActivity = require("../models/studyActivityModel");
 const { markQualifiedStudy } = require("../services/studyStreak");
@@ -81,7 +81,11 @@ exports.completeTask = catchAsync(async (req, res, next) => {
 					{ returnDocument: "after", upsert: true, runValidators: true, session });
 
 				// A lost-response retry is not new activity, including after midnight.
-				if (claim.fresh) await markQualifiedStudy(req.user._id, { session, now: studiedAt });
+				if (claim.fresh) {
+					await markQualifiedStudy(req.user._id, { session, now: studiedAt });
+					await recordQuestActivity(req.user._id, "questDialogues",
+						[lessonId, dialogueId, taskId].map(encodeURIComponent).join("/"), { session, now: studiedAt });
+				}
 				if (alreadyCompleted) {
 					// Old completions with no XP event are replays, not new rewards.
 					const user = await User.findById(req.user._id).select("totalXp").session(session).lean();
@@ -119,7 +123,8 @@ exports.completeTask = catchAsync(async (req, res, next) => {
 		}
 	}
 
-	if (result.xp.awarded) result.xp.total += await claimQuestBonus(req.user._id, { now: studiedAt });
+	// A replay earns no XP but can still finish the last quest.
+	result.xp.total += await claimQuestBonus(req.user._id, { now: studiedAt });
 
 	res.status(200).json({
 		status: "success",

@@ -22,16 +22,29 @@ function longestRun(days) {
 	return best;
 }
 
+// A replayed exercise or sentence earns no XP, so it is noted here for the daily quests.
+async function recordQuestActivity(userId, field, item, { session, now = new Date() } = {}) {
+	await StudyActivity.updateOne({ user: userId, date: vietnamDay(now) }, {
+		$addToSet: { [field]: item },
+		$setOnInsert: { count: 0 },
+	}, { upsert: true, session });
+}
+
 async function todayActivity(user, now) {
-	const rows = await XPEvent.aggregate([
-		{ $match: { user, dayKey: vietnamDay(now) } },
-		{ $group: { _id: "$sourceType", count: { $sum: 1 } } },
+	const day = vietnamDay(now);
+	const [rows, activity] = await Promise.all([
+		XPEvent.aggregate([
+			{ $match: { user, dayKey: day } },
+			{ $group: { _id: "$sourceType", count: { $sum: 1 } } },
+		]),
+		StudyActivity.findOne({ user, date: day }).select("+questDialogues +questSentences").lean(),
 	]);
 	const count = type => rows.find(row => row._id === type)?.count ?? 0;
 	return {
-		dialogue: count("dialogue_task"),
+		// XP events cover work saved before replays were recorded.
+		dialogue: Math.max(count("dialogue_task"), activity?.questDialogues?.length ?? 0),
 		vocabulary: count("vocabulary_review"),
-		speaking: count("speaking_practice"),
+		speaking: Math.max(count("speaking_practice"), activity?.questSentences?.length ?? 0),
 		bonus: count("daily_quest") > 0,
 	};
 }
@@ -94,4 +107,4 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 	};
 }
 
-module.exports = { getLearnerGoals, claimQuestBonus, longestRun, QUEST_BONUS_XP };
+module.exports = { getLearnerGoals, claimQuestBonus, recordQuestActivity, longestRun, QUEST_BONUS_XP };

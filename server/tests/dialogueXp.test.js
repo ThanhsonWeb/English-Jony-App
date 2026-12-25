@@ -152,6 +152,10 @@ test("replaying an earlier task after completing another task gives zero XP", as
 	success(await complete("2"));
 	assert.deepEqual(success(await complete("1")).xp, { awarded: 0, total: 40, reason: "already_completed" });
 	await assertState(["1", "2"], 40, 2);
+	// Yesterday the replay would be the only work: it still counts for today's quest.
+	await XPEvent.deleteMany({});
+	success(await complete("2"));
+	assert.equal((await StudyActivity.findOne().select("+questDialogues").lean()).questDialogues.length, 2);
 });
 
 test("legacy completion without an XP event does not receive a replay reward", async () => {

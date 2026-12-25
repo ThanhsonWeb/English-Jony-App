@@ -9,7 +9,7 @@ const XPEvent = require("../models/xpEventModel");
 const { getPeriodBounds, getLeaderboard } = require("../services/leaderboard");
 const leaderboardRoutes = require("../routes/leaderboardRoutes");
 const StudyActivity = require("../models/studyActivityModel");
-const { claimQuestBonus, getLearnerGoals } = require("../services/learnerGoals");
+const { claimQuestBonus, recordQuestActivity, getLearnerGoals } = require("../services/learnerGoals");
 
 const NOW = new Date("2026-09-18T12:00:00Z");
 const PUBLIC_KEYS = ["avatar", "completedWeekdays", "currentLevelXp", "id", "isCurrentUser", "level", "lifetimeXp", "name", "nextLevelTotalXp", "nextLevelXp", "periodXp", "progressPercent", "rank", "streakDays", "xpToNextLevel"];
@@ -382,6 +382,14 @@ test("the quest bonus is paid once, only when all three quests are done", async 
 	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 50);
 	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 0);
 	assert.equal((await User.findById(user._id).lean()).totalXp, 5050);
+});
+
+test("replayed exercises and sentences count for quests, once each", async () => {
+	for (const item of ["a", "a", "b"]) await recordQuestActivity(user._id, "questSentences", item, { now: NOW });
+	await recordQuestActivity(user._id, "questDialogues", "lesson/dialogue/task", { now: NOW });
+	const { today } = await getLearnerGoals({ userId: user._id, now: NOW });
+	assert.equal(today.speaking, 2);
+	assert.equal(today.dialogue, 1);
 });
 
 test("the weekly-winner badge looks at finished weeks only", async () => {

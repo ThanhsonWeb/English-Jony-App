@@ -39,7 +39,8 @@ exports.transcribeSpeech = catchAsync(async (req, res, next) => {
 	} catch {
 		xp = { awarded: 0, reason: "error" };
 	}
-	if (xp.awarded) xp.total += await claimQuestBonus(req.user._id);
+	// Any passed sentence, replayed ones too, can finish the last quest.
+	if (xp.total !== undefined) xp.total += await claimQuestBonus(req.user._id);
 	res.status(200).json({ status: "success", data: { text, xp } });
 });
 

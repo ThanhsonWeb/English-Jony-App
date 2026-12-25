@@ -103,6 +103,8 @@ XP changes are included.
 `today` (`dialogue`, `vocabulary`, `speaking`, `bonus`; Vietnam day) and `badges`
 (`longestStreak`, `masteredWords`, `spokenSentences`, `toppedAWeek`). The endpoint is read-only.
 
-The quests are 1 new dialogue exercise, 10 rewarded word reviews and 3 passed spoken sentences.
+The quests are 1 dialogue exercise, 10 rewarded word reviews and 3 passed spoken sentences.
+Replayed exercises and sentences count too (once each per day, kept in
+`StudyActivity.questDialogues` / `questSentences`) but earn no XP of their own.
 Finishing all three pays +50 XP once per day (`sourceType: "daily_quest"`), right after the
 learning action that completes the last one.

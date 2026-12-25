@@ -3,6 +3,7 @@ const User = require("../models/userModel");
 const XPEvent = require("../models/xpEventModel");
 const StudyActivity = require("../models/studyActivityModel");
 const awardXp = require("./awardXp");
+const { recordQuestActivity } = require("./learnerGoals");
 const { markQualifiedStudy, vietnamDay } = require("./studyStreak");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
 const { scoreSpeaking } = require("../utils/speakingScore");
@@ -52,6 +53,8 @@ async function awardSpeakingXp(userId, { lessonId, dialogueId, index, target }, 
 				await fenceActiveAccountWrite(userId, session);
 				const user = await User.findById(userId).select("totalXp").session(session).lean();
 				if (!user) return { awarded: 0, reason: "no_user" };
+				await recordQuestActivity(userId, "questSentences",
+					[lessonId, dialogueId, index].map(encodeURIComponent).join("/"), { session, now });
 				if (await XPEvent.exists({ user: userId, awardKey }).session(session)) {
 					return { awarded: 0, total: user.totalXp ?? 0, reason: "already_awarded" };
 				}
