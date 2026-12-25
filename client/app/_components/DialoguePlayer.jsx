@@ -19,6 +19,7 @@ import {
 	PLAYBACK_RATES,
 	saveDialoguePlaybackRate,
 } from "@/app/_lib/dialogue/playbackRate.mjs";
+import { getCharacterHeightStyle } from "@/app/_lib/dialogue/characterHeight.mjs";
 import { getDialogueAudioFailureKind } from "@/app/_lib/dialogue/dialogueAudioFailure.mjs";
 import {
 	CHARACTER_IMAGE_SIZES,
@@ -541,7 +542,7 @@ export default function DialoguePlayer({
 				{/* Player */}
 				<div className="mt-5 overflow-hidden rounded-2xl border border-slate-800 bg-[#0b1020] shadow-xl max-sm:mt-3 md:mt-8">
 					{/* Scene */}
-					<div className="relative h-[360px] bg-cover bg-center max-sm:h-auto md:h-[460px]">
+					<div className="relative h-[360px] bg-cover bg-center max-sm:h-auto sm:h-[440px] md:h-[540px]">
 						<div className={styles.stage}>
 						{[sceneLayers.previous, sceneLayers.current].filter(Boolean).map((src) => (
 							<A2MediaImage
@@ -577,8 +578,8 @@ export default function DialoguePlayer({
 							const characterSize =
 								characterCount > 2
 									? isActive
-										? "h-[300px] scale-105 brightness-110 sm:h-[360px]"
-										: "h-[280px] scale-100 brightness-75 sm:h-[340px]"
+										? "h-[300px] scale-105 brightness-110 sm:h-[370px] md:h-[400px]"
+										: "h-[280px] scale-100 brightness-75 sm:h-[350px] md:h-[380px]"
 									: isActive
 										? "h-[68vw] max-h-[290px] scale-100 brightness-110 sm:h-[420px] sm:max-h-none sm:scale-105"
 										: "h-[66vw] max-h-[280px] scale-100 brightness-75 sm:h-[395px] sm:max-h-none";
@@ -596,11 +597,12 @@ export default function DialoguePlayer({
 									quality={DIALOGUE_IMAGE_QUALITY}
 									style={{
 										"--slot": `${((characterIndex + 0.5) / characterCount) * 100}%`,
+										...getCharacterHeightStyle(characterName, characters.map(([name]) => name)),
 										...(usesSpeakerSpecificScenes && hasStarted && !dialogueFinished
 											? { animation: "dialogue-speaker-fade-in 450ms ease-out both" }
 											: {}),
 									}}
-									className={`${styles.character} absolute bottom-0 w-auto object-contain transition-all duration-700 ease-out ${getCharacterPosition(characterIndex)} ${
+									className={`${styles.character} absolute bottom-0 w-auto sm:bottom-[88px] object-contain transition-all duration-700 ease-out ${getCharacterPosition(characterIndex)} ${
 										hasStarted && !dialogueFinished
 											? "translate-x-0 opacity-100"
 											: isRightSide
@@ -641,7 +643,7 @@ export default function DialoguePlayer({
 												: "justify-start"
 										}`}
 									>
-										<p className="dialogue-subtitle-text text-[18px] leading-[1.45] text-white md:max-w-2xl md:text-xl md:leading-relaxed">
+										<p className="dialogue-subtitle-text text-[1.125rem] leading-[1.45] text-white md:max-w-2xl md:text-xl md:leading-relaxed">
 											{activeLine?.text &&
 												renderSubtitleTokens(
 													activeLine.text,
