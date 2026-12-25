@@ -49,7 +49,7 @@ function StatCard({ title, value, subtitle, icon, accent = "blue" }) {
 
 			<div className="relative z-10 flex min-w-0 items-start justify-between gap-1 sm:gap-4">
 				<div className="min-w-0">
-					<p className="min-h-6 text-[9px] font-medium uppercase leading-3 tracking-normal text-slate-400 sm:min-h-0 sm:text-[14px] sm:leading-normal sm:tracking-wide">
+					<p className="min-h-6 text-[0.5625rem] font-medium uppercase leading-3 tracking-normal text-slate-400 sm:min-h-0 sm:text-[0.875rem] sm:leading-normal sm:tracking-wide">
 						{title}
 					</p>
 
@@ -58,7 +58,7 @@ function StatCard({ title, value, subtitle, icon, accent = "blue" }) {
 							{value}
 						</p>
 
-						<p className="truncate pb-px text-[9px] font-medium text-slate-400 sm:pb-[2px] sm:text-[12px]">
+						<p className="truncate pb-px text-[0.5625rem] font-medium text-slate-400 sm:pb-[2px] sm:text-[0.75rem]">
 							từ
 						</p>
 					</div>

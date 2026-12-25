@@ -4,6 +4,7 @@ import StudyHeatmap from "@/app/_components/StudyHeatmap";
 import ProfileStats from "@/app/_components/ProfileStats";
 import LanguageSwitcher from "@/app/_components/LanguageSwitcher";
 import ThemeSelector from "@/app/_components/ThemeSelector";
+import TextSizeSelector from "@/app/_components/TextSizeSelector";
 import MobileDialogOverlay from "@/app/_components/MobileDialogOverlay";
 import AvatarCropper from "@/app/_components/AvatarCropper";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -27,6 +28,7 @@ import {
 	LoaderCircle,
 	Languages,
 	Moon,
+	ALargeSmall,
 	LogOut,
 } from "lucide-react";
 
@@ -36,6 +38,7 @@ const MAX_UPLOAD_BYTES = 2 * 1024 * 1024;
 
 function Page() {
 	const t = useTranslations("Profile");
+	const tTextSize = useTranslations("TextSize");
 	const locale = useLocale();
 	const { user, loading: authLoading, captureSession, isCurrentSession, updateUserForSession } = useAuth();
 	const [isEditingName, setIsEditingName] = useState(false);
@@ -365,6 +368,15 @@ function Page() {
 					</div>
 
 					<ThemeSelector showLabel />
+				</div>
+
+				<div className="flex flex-wrap items-center justify-between gap-3 p-5 max-sm:px-4 max-sm:py-3 sm:flex-nowrap sm:gap-0">
+					<div className="flex items-center gap-4">
+						<ALargeSmall className="text-primary" />
+						<span className="font-medium">{tTextSize("largeText")}</span>
+					</div>
+
+					<TextSizeSelector />
 				</div>
 				</div></div>
 

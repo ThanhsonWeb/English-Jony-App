@@ -563,7 +563,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						<h3 className="min-w-0 flex-1 line-clamp-2 break-words text-lg font-bold leading-snug text-slate-50 max-sm:text-base transition-colors duration-200 group-hover:text-teal-600 dark:group-hover:text-teal-400 motion-reduce:transition-none">
 							{getLocalizedCourseValue(course, "title")}
 						</h3>
-						<span className="mt-0.5 shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-400">
+						<span className="mt-0.5 shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-[0.6875rem] font-semibold text-emerald-400">
 							{course.catalogueLevelLabel || getCefrLevelLabel(course.level)}
 						</span>
 					</div>

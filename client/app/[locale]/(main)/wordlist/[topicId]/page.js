@@ -553,7 +553,7 @@ export default function WordPage() {
 				>
 					{/* table Header */}
 					{viewMode === "list" && (
-						<div className="hidden grid-cols-12 items-center border-b border-slate-800/70 px-5 pb-4 pt-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-500 md:grid">
+						<div className="hidden grid-cols-12 items-center border-b border-slate-800/70 px-5 pb-4 pt-2 text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-slate-500 md:grid">
 							<div className="col-span-2">{t("word")}</div>
 							<div className="col-span-2">IPA</div>
 							<div className="col-span-2">{t("meaning")}</div>

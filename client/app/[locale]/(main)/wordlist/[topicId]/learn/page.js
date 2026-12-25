@@ -108,7 +108,7 @@ export default function LearnPage() {
 											<Icon className="h-6 w-6" />
 										</div>
 										{mode.recommended && (
-											<span className="rounded-full border border-emerald-400/20 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-300">
+											<span className="rounded-full border border-emerald-400/20 bg-emerald-500/10 px-2.5 py-1 text-[0.6875rem] font-semibold text-emerald-300">
 												{t("recommended")}
 											</span>
 										)}

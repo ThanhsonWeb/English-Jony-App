@@ -5,8 +5,9 @@ import AuthButtons from "./AuthButtons";
 import { useAuth } from "../_contexts/AuthContext";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { useEffect, useRef, useState } from "react";
-import { User, LogOut, MessageSquare, MessageSquareText, ChevronDown } from "lucide-react";
+import { User, LogOut, MessageSquare, MessageSquareText, ChevronDown, ALargeSmall } from "lucide-react";
 import { OPEN_FEEDBACK_EVENT } from "./FeedbackWidget";
+import TextSizeSelector from "./TextSizeSelector";
 import ThemeSelector from "./ThemeSelector";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useTranslations } from "next-intl";
@@ -40,6 +41,7 @@ function UserAvatar({ user, avatarAlt }) {
 function Header() {
 	const t = useTranslations("Header");
 	const tFeedback = useTranslations("Feedback");
+	const tTextSize = useTranslations("TextSize");
 	const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 	const dropdownRef = useRef(null);
 	const router = useRouter();
@@ -125,7 +127,7 @@ function Header() {
 										<p className="mt-1 truncate text-xs text-secondary">
 											{user.email}
 										</p>
-											{(Number.isFinite(progress?.level) || Number.isFinite(progress?.streakDays)) && <div className="mt-2 flex items-center gap-2">{Number.isFinite(progress?.level) && <span className="rounded-full bg-teal-500/15 px-2 py-0.5 text-[11px] font-semibold text-teal-500">Lv. {progress.level}</span>}{Number.isFinite(progress?.streakDays) && <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[11px] font-semibold text-amber-500">🔥 {t("streakDays", { count: progress.streakDays })}</span>}</div>}
+											{(Number.isFinite(progress?.level) || Number.isFinite(progress?.streakDays)) && <div className="mt-2 flex items-center gap-2">{Number.isFinite(progress?.level) && <span className="rounded-full bg-teal-500/15 px-2 py-0.5 text-[0.6875rem] font-semibold text-teal-500">Lv. {progress.level}</span>}{Number.isFinite(progress?.streakDays) && <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[0.6875rem] font-semibold text-amber-500">🔥 {t("streakDays", { count: progress.streakDays })}</span>}</div>}
 									</div>
 									{/* Profile & Settings */}
 									<div className="p-2">
@@ -162,6 +164,11 @@ function Header() {
 												{t("adminFeedback")}
 											</button>
 										)}
+									</div>
+									{/* Text size for the whole site */}
+									<div className="flex items-center justify-between gap-3 border-t border-app px-5 py-3">
+										<span className="flex items-center gap-3 text-sm text-secondary"><ALargeSmall size={18} aria-hidden="true" />{tTextSize("largeText")}</span>
+										<TextSizeSelector />
 									</div>
 									{/* log out */}
 									<div className="border-t border-app p-2">

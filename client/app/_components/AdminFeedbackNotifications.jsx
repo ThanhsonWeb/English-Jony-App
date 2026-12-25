@@ -67,7 +67,7 @@ export default function AdminFeedbackNotifications({ onNavigate }) {
 				<span
 					data-testid="admin-feedback-unread-count"
 					aria-hidden="true"
-					className="absolute -right-0.5 -top-0.5 flex min-h-5 min-w-5 items-center justify-center rounded-full bg-red-600 px-1 text-[10px] font-bold leading-none text-white ring-2 ring-surface"
+					className="absolute -right-0.5 -top-0.5 flex min-h-5 min-w-5 items-center justify-center rounded-full bg-red-600 px-1 text-[0.625rem] font-bold leading-none text-white ring-2 ring-surface"
 				>
 					{count > 99 ? "99+" : count}
 				</span>

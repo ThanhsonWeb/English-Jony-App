@@ -71,12 +71,12 @@ export default function DialogueWordPopup({ lookup, popupRef, onPronounce, onSwi
 			aria-label={t("meaningOf", { word: lookup.result.text })}
 			className={lookup.isMobile
 				? "dialogue-word-popup fixed inset-x-3 bottom-3 z-[100] rounded-2xl border border-stone-200 bg-[#FFFDF9] px-3.5 py-3 text-left text-sm text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl"
-				: `dialogue-word-popup fixed z-[100] ${compact ? "w-48 max-sm:w-48 rounded-lg px-2.5 py-2 text-[13px]" : "w-64 max-sm:w-52 rounded-xl px-3.5 py-3 max-sm:px-2.5 max-sm:py-2 text-sm max-sm:text-[13px]"} border border-stone-200 bg-[#FFFDF9] text-left text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl ${lookup.position.opensAbove ? "-translate-y-full" : ""}`}
+				: `dialogue-word-popup fixed z-[100] ${compact ? "w-48 max-sm:w-48 rounded-lg px-2.5 py-2 text-[0.8125rem]" : "w-64 max-sm:w-52 rounded-xl px-3.5 py-3 max-sm:px-2.5 max-sm:py-2 text-sm max-sm:text-[0.8125rem]"} border border-stone-200 bg-[#FFFDF9] text-left text-stone-800 shadow-lg backdrop-blur-md dark:border-slate-700/80 dark:bg-slate-950/95 dark:text-slate-200 dark:shadow-2xl ${lookup.position.opensAbove ? "-translate-y-full" : ""}`}
 			style={lookup.isMobile ? undefined : { left: lookup.position.left, top: lookup.position.top }}
 		>
 			<div className="flex flex-wrap items-center gap-x-2 gap-y-1">
 				<div className="flex items-center gap-1.5">
-					<strong className={`text-white ${compact ? "text-[15px]" : "text-base max-sm:text-[15px]"}`}>{lookup.result.text}</strong>
+					<strong className={`text-white ${compact ? "text-[0.9375rem]" : "text-base max-sm:text-[0.9375rem]"}`}>{lookup.result.text}</strong>
 					<button type="button" onClick={onPronounce}
 						aria-label={t("pronounceWord", { word: lookup.result.text })}
 						className="inline-flex h-7 w-7 max-sm:h-6 max-sm:w-6 cursor-pointer items-center justify-center rounded-full text-cyan-300 transition hover:bg-cyan-400/15 hover:text-cyan-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300/70">

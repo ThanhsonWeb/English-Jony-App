@@ -279,7 +279,7 @@ function DialogueClozeReviewTask({
 						</div>
 						<span className="sr-only" role="status" aria-live="polite">{t("clozeProgress", { filled: filledCount, total: answers.length })}</span>
 					<section
-						className={`${styles.dialogueScroll} rounded-lg rounded-l-none border border-l-0 border-border-strong/60 bg-surface shadow-lg shadow-black/10 p-4 pl-5 sm:p-6 sm:pl-7 lg:max-h-[calc(100dvh-23.5rem)] lg:overflow-y-auto`}
+						className={`${styles.dialogueScroll} rounded-lg rounded-l-none border border-l-0 border-border-strong/60 bg-surface shadow-lg shadow-black/10 p-4 pl-5 sm:p-6 sm:pl-7 lg:max-h-[calc(100dvh-21rem)] lg:overflow-y-auto`}
 						aria-label={t("reviewDialogue")}
 					>
 						<div className="space-y-7">

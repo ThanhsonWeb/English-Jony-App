@@ -99,26 +99,26 @@ function Word({ word, onDelete, onFix, variant = "list", parts = [], menuOpen, o
 								<Volume2 className="h-3.5 w-3.5" />
 							</button>
 
-							<span className="min-w-0 truncate font-mono text-[11px] text-slate-500">
+							<span className="min-w-0 truncate font-mono text-[0.6875rem] text-slate-500">
 								{word.pronunciation || "—"}
 							</span>
 						</div>
 
 						<div className="flex shrink-0 items-center gap-1.5">
 							{wordStatus === "new" && (
-								<span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-400">
+								<span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[0.625rem] font-medium text-emerald-400">
 									{t("new")}
 								</span>
 							)}
 
 							{(wordStatus === "learning" || wordStatus === "mastered") && (
-								<span className="rounded-full border border-blue-500/30 bg-blue-500/10 px-2 py-0.5 text-[10px] font-medium text-blue-400">
+								<span className="rounded-full border border-blue-500/30 bg-blue-500/10 px-2 py-0.5 text-[0.625rem] font-medium text-blue-400">
 									{wordStatus === "mastered" ? notebookT("mastered") : t("learning")}
 								</span>
 							)}
 
 							{wordStatus === "review" && (
-								<span className="rounded-full border border-orange-500/30 bg-orange-500/10 px-2 py-0.5 text-[10px] font-medium text-orange-400">
+								<span className="rounded-full border border-orange-500/30 bg-orange-500/10 px-2 py-0.5 text-[0.625rem] font-medium text-orange-400">
 									{t("review")}
 								</span>
 							)}

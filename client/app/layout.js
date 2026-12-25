@@ -7,6 +7,7 @@ import "./_styles/globals.css";
 import { AuthProvider } from "./_contexts/AuthContext";
 import { ThemeProvider } from "./_contexts/ThemeContext";
 import { themeScript } from "./_lib/theme.mjs";
+import { textSizeScript } from "./_lib/textSize.mjs";
 
 const inter = Inter({
 	subsets: ["latin", "vietnamese"],
@@ -35,6 +36,7 @@ export default async function RootLayout({ children }) {
 			<head>
 				{/* Runs before first paint so the page never shows the wrong theme. */}
 				<script dangerouslySetInnerHTML={{ __html: themeScript }} />
+				<script dangerouslySetInnerHTML={{ __html: textSizeScript }} />
 			</head>
 			<body className="flex min-h-full flex-col bg-page text-main">
 				<AuthProvider>
