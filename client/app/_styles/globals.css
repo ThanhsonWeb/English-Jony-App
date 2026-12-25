@@ -890,3 +890,19 @@ html:is([data-theme="light"], [data-theme="cream"]) .dialogue-word-popup {
 html[data-text-size="large"]:has([data-keep-text-size]) {
 	font-size: 106.25% !important;
 }
+
+/* The listen-to-all page turns violet for A2 courses, matching the course page. */
+[data-listen-level="a2"] {
+	--sj-primary: #7c3aed;
+	--sj-primary-soft: rgb(139 92 246 / 16%);
+	--sj-brand-text: #6d28d9;
+	--color-emerald-500: #7c3aed;
+	--sj-success: #7c3aed; /* light themes paint green buttons with this */
+	--listen-on-accent: #ffffff;
+	--listen-counter: #c4b5fd;
+}
+html:is([data-theme="dark"], [data-theme="black"]) [data-listen-level="a2"] {
+	--sj-brand-text: #c4b5fd;
+	--listen-accent: #c4b5fd;
+	--listen-on-accent: #1e1240;
+}

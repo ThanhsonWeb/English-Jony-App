@@ -6,6 +6,7 @@ import useDialogueAutoAdvance from "../_hooks/useDialogueAutoAdvance";
 import useDialogueShortcuts from "../_hooks/useDialogueShortcuts";
 import { useTranslations } from "next-intl";
 import { mediaFallback } from "@/app/_lib/media.mjs";
+import { getSpeakerColor } from "@/app/_lib/dialogue/speakerColor.mjs";
 import { QUIZ_SFX_MUTED_KEY, playPlaceSfx } from "@/app/_lib/quizSfx.mjs";
 import styles from "./DialogueClozeReviewTask.module.css";
 
@@ -60,23 +61,6 @@ function getBlankIndex(lines, lineIndex, partIndex) {
 		.filter((part) => typeof part === "object").length;
 
 	return previousLineBlanks + previousPartBlanks;
-}
-
-const SPEAKER_STYLES = {
-	emma: "text-teal-700 dark:text-teal-300",
-	ben: "text-amber-700 dark:text-amber-300",
-};
-const FALLBACK_SPEAKER_STYLES = [
-	"text-sky-700 dark:text-sky-300",
-	"text-rose-700 dark:text-rose-300",
-	"text-violet-700 dark:text-violet-300",
-];
-
-// The same speaker always gets the same name colour.
-function getSpeakerStyle(speaker) {
-	const key = String(speaker || "?").toLocaleLowerCase("en");
-	const hash = [...key].reduce((total, character) => total + character.charCodeAt(0), 0);
-	return SPEAKER_STYLES[key] || FALLBACK_SPEAKER_STYLES[hash % FALLBACK_SPEAKER_STYLES.length];
 }
 
 function DialogueClozeReviewTask({
@@ -285,7 +269,7 @@ function DialogueClozeReviewTask({
 						<div className="space-y-7">
 							{task.lines.map((line, lineIndex) => (
 								<div key={`${line.speaker}-${lineIndex}`} data-cloze-line className={task.lines[0]?.speaker !== line.speaker ? "ml-auto max-w-[90%] text-right max-sm:ml-0 max-sm:max-w-full max-sm:text-left" : "max-w-[90%] max-sm:max-w-full"}>
-									<div className={`flex items-center gap-2 text-sm font-semibold ${task.lines[0]?.speaker !== line.speaker ? "justify-end max-sm:justify-start" : ""} ${getSpeakerStyle(line.speaker)}`}>
+									<div className={`flex items-center gap-2 text-sm font-semibold ${task.lines[0]?.speaker !== line.speaker ? "justify-end max-sm:justify-start" : ""} ${getSpeakerColor(line.speaker).text}`}>
 										<span>{line.speaker}</span>
 										{(() => {
 											const text = line.parts.map(part => typeof part === "string" ? part : part.blank).join("");

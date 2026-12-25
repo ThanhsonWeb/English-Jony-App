@@ -3,13 +3,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { ArrowLeft, Captions, Pause, Play, SkipBack, SkipForward, Volume1, Volume2, VolumeX } from "lucide-react";
+import { ArrowLeft, MessagesSquare, Pause, Play, SkipBack, SkipForward, Volume1, Volume2, VolumeX } from "lucide-react";
 import styles from "./DialoguePlayer.module.css";
 import A2MediaImage from "./A2MediaImage";
 import DialogueWordPopup from "./DialogueWordPopup";
 import renderSubtitleTokens from "./renderSubtitleTokens";
 import { findLessonLookup } from "@/app/_lib/dictionary/findLessonLookup";
 import { mediaFallback } from "../_lib/media.mjs";
+import { buildSpeakerColors, getSpeakerColor } from "@/app/_lib/dialogue/speakerColor.mjs";
 import { getCharacterHeightStyle } from "@/app/_lib/dialogue/characterHeight.mjs";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 import { getDialogueAudioFailureKind } from "@/app/_lib/dialogue/dialogueAudioFailure.mjs";
@@ -20,6 +21,11 @@ import { CHARACTER_IMAGE_SIZES, DIALOGUE_IMAGE_QUALITY, SCENE_IMAGE_SIZES } from
 
 const LINE_GAP_MS = 300;
 const DIALOGUE_GAP_MS = 900;
+const CAPTION_MODES = [
+	{ value: "off", labelKey: "listenAllCaptionsOff" },
+	{ value: "english", labelKey: "listenAllCaptionsEnglish" },
+	{ value: "both", labelKey: "listenAllCaptionsBoth" },
+];
 
 // Plays every dialogue of a course one after another, reusing the lines' own audio files.
 export default function CourseListenPlayer({ lesson, lessonId, levelPair = null }) {
@@ -30,6 +36,7 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 	const playbackRate = useDialoguePlaybackRate();
 
 	const dialogues = useMemo(() => lesson.dialogues.filter((item) => item.dialogue?.length > 0), [lesson]);
+	const speakerColors = useMemo(() => buildSpeakerColors(dialogues.flatMap((item) => item.dialogue.map((line) => line.speaker))), [dialogues]);
 	const queue = useMemo(
 		() => dialogues.flatMap((dialogue, di) => dialogue.dialogue.map((line, li) => ({ di, li, line }))),
 		[dialogues],
@@ -38,10 +45,12 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 
 	const [cursor, setCursor] = useState(0);
 	const [isPlaying, setIsPlaying] = useState(false);
-	const [showTranslation, setShowTranslation] = useState(false);
+	const [captionMode, setCaptionMode] = useState("english");
+	const showTranslation = captionMode === "both";
 	const [audioError, setAudioError] = useState(null);
 	const [hasStarted, setHasStarted] = useState(false);
-	const [showLowerSubtitles, setShowLowerSubtitles] = useState(false);
+	const [sideView, setSideView] = useState("playlist");
+	const transcriptRef = useRef(null);
 	const [volume, setVolume] = useState(1);
 	const [muted, setMuted] = useState(false);
 	const [lineTime, setLineTime] = useState(0);
@@ -121,6 +130,7 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 		}
 		cursorRef.current = 0;
 		setCursor(0);
+		setLineTime(0);
 		setIsPlaying(false);
 		setHasStarted(false);
 	}
@@ -139,6 +149,7 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 		const attempt = ++attemptRef.current;
 		cursorRef.current = index;
 		setCursor(index);
+		setLineTime(0);
 		setHasStarted(true);
 		setAudioError(null);
 		audio.pause();
@@ -198,6 +209,15 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 	function handleNext() {
 		if (cursor < queue.length - 1) playAt(cursor + 1);
 	}
+
+	// Keep the spoken line in view by scrolling only the transcript, never the page.
+	useEffect(() => {
+		const list = transcriptRef.current;
+		const active = list?.querySelector('[aria-current="true"]');
+		if (!active) return;
+		const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		list.scrollTo({ top: active.offsetTop - (list.clientHeight - active.offsetHeight) / 2, behavior: reduceMotion ? "auto" : "smooth" });
+	}, [cursor, sideView]);
 
 	// Close the word card on outside click, Escape, resize or scroll, like the single-dialogue page.
 	useEffect(() => {
@@ -292,47 +312,41 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 		if (characterIndex === characterCount - 1) return "right-[3%] sm:right-[6%]";
 		return characterIndex % 2 === 1 ? "left-[25%] sm:left-[28%]" : "right-[25%] sm:right-[28%]";
 	}
-	// Three subtitle lines at a time, with the one being spoken highlighted.
-	const lines = currentDialogue.dialogue;
-	const windowStart = Math.min(Math.max(0, current.li - 1), Math.max(0, lines.length - 3));
-	const visibleLines = lines.slice(windowStart, windowStart + 3).map((line, offset) => ({ line, index: windowStart + offset }));
 
-	// Time already listened: finished lines and their pauses, plus the line playing now.
-	const elapsedSeconds = queue.slice(0, cursor).reduce((sum, _, index) => sum + (lineSeconds[index] || 0) + LINE_GAP_MS / 1000, 0) + (hasStarted ? lineTime : 0);
+	// Time already listened in this dialogue: finished lines and their pauses, plus the line playing now.
+	const dialogueElapsed = queue
+		.slice(firstIndexOf[current.di], cursor)
+		.reduce((sum, _, offset) => sum + (lineSeconds[firstIndexOf[current.di] + offset] || 0) + LINE_GAP_MS / 1000, 0) + (hasStarted ? lineTime : 0);
+	const elapsedSeconds = dialogueSeconds.slice(0, current.di).reduce((sum, value) => sum + (value || 0) + DIALOGUE_GAP_MS / 1000, 0) + dialogueElapsed;
+	// Until the audio lengths are known, fall back to counting finished lines.
+	const dialogueProgress = dialogueSeconds[current.di]
+		? Math.min(100, (dialogueElapsed / dialogueSeconds[current.di]) * 100)
+		: (current.li / currentDialogue.dialogue.length) * 100;
 
 	return (
-		<div data-keep-text-size className="min-h-screen px-4 pb-12 pt-6 text-main sm:px-10">
-			<div className="mx-auto flex max-w-[1800px] flex-col gap-6">
-				<div className="flex flex-wrap items-center gap-3.5">
-					<Link href={`/dialogue/${lessonId}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-app bg-surface px-4 text-base font-semibold text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-						<ArrowLeft size={20} aria-hidden="true" />
-						{t("back")}
+		<div data-keep-text-size data-listen-level={lesson.level?.toLowerCase()} className="min-h-screen px-4 pb-12 pt-3 text-main sm:px-10">
+			<div className="mx-auto flex max-w-[1800px] flex-col gap-3">
+				{/* Same breadcrumb as the exercise pages. */}
+				<div className="flex min-w-0 items-center gap-3">
+					<Link href={`/dialogue/${lessonId}`} className="-ml-2 inline-flex min-h-10 shrink-0 items-center gap-2 rounded-lg px-2 text-sm font-semibold text-secondary transition hover:bg-surface-muted hover:text-main">
+						<ArrowLeft size={18} aria-hidden="true" />
+						{t("exit")}
 					</Link>
-					<h1 className="m-0 text-2xl font-bold sm:text-[1.875rem] sm:leading-tight">{t("listenAllTitle")}</h1>
-					{["a1", "a2"].includes(lesson.level?.toLowerCase()) && (
-						<span className={`rounded-full px-3 py-0.5 text-sm font-bold ${lesson.level.toLowerCase() === "a2" ? "bg-violet-500/15 text-violet-700 dark:text-violet-300" : "bg-emerald-500/15 text-emerald-700 dark:bg-[#0f3d33] dark:text-[#34e0b0]"}`}>
-							{lesson.level.toUpperCase()}
-						</span>
-					)}
-					<span className="text-sm text-secondary sm:text-base">
-						{getLocalizedDialogueValue(lesson, "title", locale)} · {t("listenAllSubtitle", { count: dialogues.length })}
-					</span>
-					{levelPair && (
-						<nav aria-label={t("levelNavLabel")} className="relative ml-auto inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
-							<span aria-hidden="true" className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${levelPair[1] === lessonId ? "translate-x-full bg-violet-500/15 ring-1 ring-inset ring-violet-500/40" : "translate-x-0 bg-primary/15 ring-1 ring-inset ring-primary/40"}`} />
-							{levelPair.map((id, index) => (
-								<Link key={id} href={`/dialogue/${id}/listen-all`} aria-current={lessonId === id ? "page" : undefined} className={`relative z-10 whitespace-nowrap rounded-full px-4 py-2 text-center font-semibold transition-colors duration-300 ${lessonId === id ? (index === 1 ? "text-violet-700 dark:text-violet-300" : "text-primary") : "text-secondary hover:text-main"}`}>
-									{index === 0 ? t("levelBasic") : t("levelExtended")}
-								</Link>
-							))}
-						</nav>
-					)}
+					<div className="flex min-w-0 items-center gap-2 text-sm sm:text-base">
+						<MessagesSquare size={20} className="shrink-0 text-muted" aria-hidden="true" />
+						<span className="hidden truncate text-muted sm:inline">{getLocalizedDialogueValue(lesson, "title", locale)}</span>
+						<span className="hidden text-muted sm:inline">/</span>
+						<h1 className="m-0 truncate text-sm font-bold text-main sm:text-base">{t("listenAllTitle")}</h1>
+						{/* The level switch on the picture already names the level; show it here only without one. */}
+						{!levelPair && ["a1", "a2"].includes(lesson.level?.toLowerCase()) && <span className="shrink-0 text-muted">· {lesson.level.toUpperCase()}</span>}
+					</div>
 				</div>
 
 				<div className="flex flex-wrap items-start gap-6">
 					<div className="flex min-w-0 flex-[1.7_1_560px] flex-col gap-4">
 					{/* Player */}
-					<div className="theme-dark-overlay overflow-hidden rounded-2xl border border-app bg-[#0b1020] shadow-xl">
+					<div className="overflow-hidden rounded-2xl border border-app bg-surface shadow-xl">
+					<div className="theme-dark-overlay overflow-hidden bg-[#0b1020]">
 						<div onClick={(event) => { if (!event.target.closest?.('[data-dictionary-token="true"]')) togglePlay(); }} className="relative h-[360px] cursor-pointer bg-cover bg-center max-sm:h-auto md:h-[460px] xl:aspect-video xl:h-auto xl:max-h-[72svh]">
 							<div className={styles.stage}>
 								{scene && (
@@ -351,9 +365,20 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 								)}
 								<div className="absolute inset-0 bg-black/5" />
 								<div className="absolute left-3 top-3 z-10 max-w-[calc(100%-1.5rem)] truncate rounded-full bg-black/70 px-3.5 py-1.5 text-base font-semibold text-white sm:text-lg">
-									<span className="text-[#6ee7b7]">{current.di + 1}/{dialogues.length}</span><span className="sr-only"> · {dialogueTitle(currentDialogue)}</span>
+									<span className="text-[color:var(--listen-counter,#6ee7b7)]">{current.di + 1}/{dialogues.length}</span><span className="sr-only"> · {dialogueTitle(currentDialogue)}</span>
 								</div>
 	
+								{/* Level switch on the picture, mirroring the counter on the other corner. */}
+								{levelPair && (
+									<nav aria-label={t("levelNavLabel")} onClick={(event) => event.stopPropagation()} className="absolute right-3 top-3 z-30 flex gap-1 rounded-full bg-black/70 p-1 text-sm font-semibold backdrop-blur-sm">
+										{levelPair.map((id, index) => (
+											<Link key={id} href={`/dialogue/${id}/listen-all`} aria-label={index === 0 ? t("levelBasic") : t("levelExtended")} title={index === 0 ? t("levelBasic") : t("levelExtended")} aria-current={lessonId === id ? "page" : undefined} className={`grid h-9 min-w-11 place-items-center rounded-full px-3 transition-colors focus-visible:outline-2 focus-visible:outline-white ${lessonId !== id ? "text-white hover:bg-white/15" : index === 1 ? "bg-[#c4b5fd] !text-[#1e1240]" : "bg-[#34d399] !text-[#062a21]"}`}>
+												{index === 0 ? "A1" : "A2"}
+											</Link>
+										))}
+									</nav>
+								)}
+
 								{characters.map(([characterName, imageUrl], characterIndex) => {
 									if (usesSpeakerSpecificScenes && activeLine.speaker !== characterName) return null;
 									const isRightSide = characterCount > 1 && characterIndex === characterCount - 1;
@@ -390,9 +415,9 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 							</div>
 	
 							{/* Subtitle on the picture, shown once playback has started */}
-							{hasStarted && (
+							{hasStarted && captionMode !== "off" && (
 								<div className="theme-dark-overlay absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/90 via-black/75 to-transparent px-4 pb-3 pt-16 text-center text-white [text-shadow:0_2px_8px_rgba(0,0,0,0.85)] md:px-12">
-									<p className="text-sm font-bold uppercase tracking-wide text-[#34d399]">{activeLine.speaker}</p>
+									<p className={`text-sm font-bold uppercase tracking-wide ${getSpeakerColor(activeLine.speaker, speakerColors).onImage}`}>{activeLine.speaker}</p>
 									<p className="dialogue-subtitle-text mt-0.5 text-lg font-semibold leading-snug md:text-2xl">{activeLine.text && renderSubtitleTokens(activeLine.text, handleSubtitleWordClick, selectedLookup?.lineIndex === cursor ? selectedLookup : null)}</p>
 									{showTranslation && activeLine.translation && <p className="mt-1 text-base leading-snug text-white md:text-lg">{activeLine.translation}</p>}
 								</div>
@@ -400,43 +425,29 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 						</div>
 					</div>
 
-						{/* Subtitle card */}
-						{showLowerSubtitles && (
-							<div className="flex flex-col gap-3.5 rounded-2xl border border-app bg-surface px-6 py-5">
-								{visibleLines.map(({ line, index }) => {
-									const active = index === current.li;
-									return (
-										<div key={`${current.di}-${index}`} className={`flex flex-col gap-1 rounded-[10px] px-3.5 py-2.5 transition-[background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${active ? "bg-primary-soft opacity-100" : "bg-transparent opacity-[.62]"}`}>
-											<span className="text-xs font-bold uppercase tracking-[0.04em] text-emerald-700 dark:text-[#34e0b0]">{line.speaker}</span>
-											<span className="text-xl font-semibold leading-[1.4] text-main">{line.text}</span>
-											{showTranslation && line.translation && <span className="text-base leading-[1.4] text-secondary">{line.translation}</span>}
-										</div>
-									);
-								})}
-							</div>
-						)}
-
 						{/* Progress and controls */}
-						<div className="flex flex-col gap-4 rounded-2xl border border-app bg-surface px-6 py-[18px]">
+						<div className="flex flex-col gap-1 px-4 pb-3 pt-1.5 sm:px-5">
 							<div className="flex gap-1">
 								{dialogues.map((dialogue, di) => {
-									const done = di < current.di ? 100 : di === current.di ? Math.round(((current.li + 1) / dialogue.dialogue.length) * 100) : 0;
+									const done = di < current.di ? 100 : di === current.di ? dialogueProgress : 0;
 									return (
 										<button
 											key={dialogue.id}
 											type="button"
 											onClick={() => goToDialogue(di)}
 											aria-label={`${di + 1}. ${dialogueTitle(dialogue)}`}
-											className="relative h-3 min-w-0 flex-1 overflow-hidden rounded-md bg-surface-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+											className="group/bar flex h-5 min-w-0 flex-1 cursor-pointer items-center rounded-full focus-visible:outline-2 focus-visible:outline-primary"
 											style={{ flexGrow: dialogue.dialogue.length }}
 										>
-											<span className="absolute inset-y-0 left-0 bg-emerald-500 transition-[width] duration-300 motion-reduce:transition-none dark:bg-[#34e0b0]" style={{ width: `${done}%` }} />
+											<span className="relative block h-1 w-full overflow-hidden rounded-full bg-slate-500/25 transition-[height] group-hover/bar:h-1.5 motion-reduce:transition-none">
+												<span className="absolute inset-y-0 left-0 rounded-full bg-emerald-500 transition-[width] duration-300 motion-reduce:transition-none dark:bg-[var(--listen-accent,#34e0b0)]" style={{ width: `${done}%` }} />
+											</span>
 										</button>
 									);
 								})}
 							</div>
-							<div className="flex flex-wrap items-center justify-between gap-4">
-								<div className="flex min-w-[110px] items-center gap-3 text-sm text-secondary">
+							<div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 max-sm:justify-center lg:grid lg:grid-cols-[1fr_auto_1fr]">
+								<div className="flex items-center gap-1.5 text-sm tabular-nums text-secondary">
 									<div className="group flex items-center gap-1" >
 										<button
 											type="button"
@@ -444,7 +455,7 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 											aria-pressed={muted}
 											aria-label={t("listenAllVolume")}
 											title={t("listenAllVolume")}
-											className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-app text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+											className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-secondary transition hover:text-main hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
 										>
 											{muted || volume === 0 ? <VolumeX size={18} aria-hidden="true" /> : volume < 0.5 ? <Volume1 size={18} aria-hidden="true" /> : <Volume2 size={18} aria-hidden="true" />}
 										</button>
@@ -460,52 +471,48 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 												setMuted(next === 0);
 											}}
 											aria-label={t("listenAllVolume")}
-											className="hidden h-1.5 w-0 cursor-pointer opacity-0 accent-emerald-500 transition-all duration-300 group-focus-within:w-20 group-focus-within:opacity-100 group-hover:w-20 group-hover:opacity-100 motion-reduce:transition-none sm:block dark:accent-[#34e0b0]"
+											className="hidden h-1.5 w-0 cursor-pointer opacity-0 accent-emerald-500 transition-all duration-300 group-focus-within:w-20 group-focus-within:opacity-100 group-hover:w-20 group-hover:opacity-100 motion-reduce:transition-none sm:block dark:accent-[var(--listen-accent,#34e0b0)]"
 										/>
 									</div>
 									<span>{totalSeconds !== null ? `${formatTime(Math.min(elapsedSeconds, totalSeconds))} / ${formatTime(totalSeconds)}` : null}</span>
 								</div>
-								<div className="flex items-center gap-[18px]">
-									<button type="button" onClick={handlePrevious} disabled={cursor === 0} aria-label={t("previousDialogueLine")} title={t("previousDialogueLine")} className="grid h-11 w-11 place-items-center rounded-full border border-app text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40">
+								<div className="flex items-center gap-2">
+									<button type="button" onClick={handlePrevious} disabled={cursor === 0} aria-label={t("previousDialogueLine")} title={t("previousDialogueLine")} className="grid h-11 w-11 place-items-center rounded-full text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40">
 										<SkipBack size={20} fill="currentColor" aria-hidden="true" />
 									</button>
-									<button type="button" onClick={togglePlay} aria-label={t(isPlaying ? "listenAllPause" : "listenAllPlay")} className="grid h-[60px] w-[60px] place-items-center rounded-full bg-emerald-500 text-[#062a21] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-[#34e0b0]">
-										{isPlaying ? <Pause size={26} fill="currentColor" aria-hidden="true" /> : <Play size={26} fill="currentColor" aria-hidden="true" />}
+									<button type="button" onClick={togglePlay} aria-label={t(isPlaying ? "listenAllPause" : "listenAllPlay")} className="grid h-[52px] w-[52px] place-items-center rounded-full bg-emerald-500 text-[color:var(--listen-on-accent,#062a21)] transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:bg-[var(--listen-accent,#34e0b0)]">
+										{isPlaying ? <Pause size={22} fill="currentColor" aria-hidden="true" /> : <Play size={22} fill="currentColor" aria-hidden="true" className="ml-0.5" />}
 									</button>
-									<button type="button" onClick={handleNext} disabled={cursor >= queue.length - 1} aria-label={t("nextDialogueLine")} title={t("nextDialogueLine")} className="grid h-11 w-11 place-items-center rounded-full border border-app text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40">
+									<button type="button" onClick={handleNext} disabled={cursor >= queue.length - 1} aria-label={t("nextDialogueLine")} title={t("nextDialogueLine")} className="grid h-11 w-11 place-items-center rounded-full text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40">
 										<SkipForward size={20} fill="currentColor" aria-hidden="true" />
 									</button>
 								</div>
-								<div className="flex min-w-[110px] items-center justify-end gap-2.5">
+								<div className="flex items-center justify-end gap-2">
 									<button
 										type="button"
 										onClick={cycleSpeed}
 										aria-label={t("listenAllSpeed")}
-										className="min-h-11 rounded-full border border-app px-4 text-sm font-semibold text-main transition hover:bg-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+										className="min-h-11 min-w-11 rounded-full px-2 text-sm font-semibold tabular-nums text-secondary transition hover:bg-hover hover:text-main focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
 									>
 										{playbackRate}x
 									</button>
-									<button
-										type="button"
-										onClick={() => setShowLowerSubtitles((open) => !open)}
-										aria-pressed={showLowerSubtitles}
-										aria-label={t("listenAllLowerCaptions")}
-										title={t("listenAllLowerCaptions")}
-										className={`grid h-11 w-11 place-items-center rounded-full border transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${showLowerSubtitles ? "border-emerald-500 bg-emerald-500 text-[#062a21] dark:border-[#34e0b0] dark:bg-[#34e0b0]" : "border-app text-main hover:bg-hover"}`}
-									>
-										<Captions size={18} aria-hidden="true" />
-									</button>
-									<button
-										type="button"
-										onClick={() => setShowTranslation((open) => !open)}
-										aria-pressed={showTranslation}
-										className={`min-h-11 rounded-full border px-4 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${showTranslation ? "border-emerald-500 bg-emerald-500 text-[#062a21] dark:border-[#34e0b0] dark:bg-[#34e0b0]" : "border-app text-main hover:bg-hover"}`}
-									>
-										{t("listenAllTranslation")}
-									</button>
+									<div role="group" aria-label={t("listenAllCaptions")} className="inline-flex rounded-full bg-surface-muted p-0.5 text-xs font-semibold">
+										{CAPTION_MODES.map(({ value, labelKey }) => (
+											<button
+												key={value}
+												type="button"
+												onClick={() => setCaptionMode(value)}
+												aria-pressed={captionMode === value}
+												className={`min-h-9 whitespace-nowrap rounded-full px-2.5 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${captionMode === value ? "bg-primary-soft text-brand-text" : "text-secondary hover:text-main"}`}
+											>
+												{t(labelKey)}
+											</button>
+										))}
+									</div>
 								</div>
 							</div>
 						</div>
+					</div>
 
 					<audio
 						ref={audioRef}
@@ -543,31 +550,63 @@ export default function CourseListenPlayer({ lesson, lessonId, levelPair = null 
 
 					{/* Playlist */}
 					<div className="flex min-w-0 flex-[1_1_320px] flex-col gap-3">
-						<h2 className="m-0 text-xl font-bold text-main">{t("listenAllPlaylist")}</h2>
-						<ul className="m-0 flex list-none flex-col gap-3 p-0">
-							{dialogues.map((dialogue, di) => {
-								const active = di === current.di;
-								const done = di < current.di;
-								return (
-									<li key={dialogue.id}>
-										<button
-											type="button"
-											onClick={() => goToDialogue(di)}
-											aria-current={active ? "true" : undefined}
-											className={`flex min-h-16 w-full items-center gap-3.5 rounded-[14px] border px-4 py-3.5 text-left text-main transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${active ? "border-emerald-500 bg-primary-soft dark:border-[#34e0b0]" : "border-app bg-surface hover:bg-hover"}`}
-										>
-											<span className={`grid h-9 w-9 shrink-0 place-items-center rounded-full text-base font-bold ${done ? "bg-emerald-500 text-[#062a21] dark:bg-[#34e0b0]" : "bg-surface-muted text-main"}`}>{di + 1}</span>
-											<span className="flex min-w-0 flex-1 flex-col gap-1">
-												<span className="truncate text-lg font-semibold">{dialogueTitle(dialogue)}</span>
-												<span className="text-sm text-secondary">{dialogueSeconds[di] !== null ? formatTime(dialogueSeconds[di]) : t("listenAllLineCount", { count: dialogue.dialogue.length })}</span>
-											</span>
-											{active && isPlaying && <span className="shrink-0 text-sm font-semibold text-emerald-700 dark:text-[#34e0b0]">{t("listenAllNowPlaying")}</span>}
-										</button>
-									</li>
-								);
-							})}
-						</ul>
-						<p className="m-0 px-0.5 py-1 text-sm leading-normal text-secondary">{t("listenAllHint")}</p>
+						<div className="overflow-hidden rounded-2xl border border-app bg-surface">
+							<div className="grid grid-cols-2 border-b border-app text-base font-semibold">
+								{[["playlist", "listenAllPlaylist"], ["transcript", "listenAllTranscript"]].map(([value, labelKey]) => (
+									<button
+										key={value}
+										type="button"
+										onClick={() => setSideView(value)}
+										aria-pressed={sideView === value}
+										className={`-mb-px min-h-12 border-b-2 px-3 transition focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary ${sideView === value ? "border-primary text-brand-text" : "border-transparent text-secondary hover:text-main"}`}
+									>
+										{t(labelKey)}
+									</button>
+								))}
+							</div>
+							{sideView === "transcript" ? (
+								<ol ref={transcriptRef} className="relative m-0 flex max-h-[60svh] list-none flex-col overflow-y-auto p-0 [scrollbar-color:rgb(100_116_139/0.4)_transparent] [scrollbar-width:thin]">
+									{currentDialogue.dialogue.map((line, li) => {
+										const active = li === current.li;
+										return (
+											<li key={`${current.di}-${li}`} className="border-b border-app last:border-b-0">
+												<button
+													type="button"
+													onClick={() => playAt(firstIndexOf[current.di] + li)}
+													aria-current={active ? "true" : undefined}
+													className={`flex w-full flex-col gap-0.5 px-4 py-3 text-left transition-colors duration-300 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary motion-reduce:transition-none ${active ? "bg-primary-soft text-main" : "text-secondary hover:bg-[color-mix(in_srgb,var(--sj-primary)_7%,transparent)] hover:text-main"}`}
+												>
+													<span className={`text-[0.8125rem] font-medium ${getSpeakerColor(line.speaker, speakerColors).text}`}>{line.speaker}</span>
+													<span className="text-base font-normal leading-normal">{line.text}</span>
+													{showTranslation && line.translation && <span className="text-sm leading-snug text-secondary">{line.translation}</span>}
+												</button>
+											</li>
+										);
+									})}
+								</ol>
+							) : (
+								<ul className="m-0 flex list-none flex-col p-0">
+									{dialogues.map((dialogue, di) => {
+										const active = di === current.di;
+										return (
+											<li key={dialogue.id} className="border-b border-app last:border-b-0">
+												<button
+													type="button"
+													onClick={() => goToDialogue(di)}
+													aria-current={active ? "true" : undefined}
+													className={`flex min-h-16 w-full items-center gap-4 px-4 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-primary ${active ? "bg-primary-soft text-brand-text" : "text-main hover:bg-[color-mix(in_srgb,var(--sj-primary)_7%,transparent)]"}`}
+												>
+													<span className={`w-5 shrink-0 text-center text-base font-semibold tabular-nums ${active ? "" : "text-secondary"}`}>{di + 1}</span>
+													<span className="min-w-0 flex-1 truncate text-lg font-semibold">{dialogueTitle(dialogue)}</span>
+													{active && isPlaying && <span className="shrink-0 text-sm font-semibold">{t("listenAllNowPlaying")}</span>}
+													<span className="shrink-0 text-sm tabular-nums text-secondary">{dialogueSeconds[di] !== null ? formatTime(dialogueSeconds[di]) : t("listenAllLineCount", { count: dialogue.dialogue.length })}</span>
+												</button>
+											</li>
+										);
+									})}
+								</ul>
+							)}
+						</div>
 					</div>
 				</div>
 
