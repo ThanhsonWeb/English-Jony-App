@@ -11,8 +11,10 @@ import {
 	Headphones,
 	ListChecks,
 	LoaderCircle,
+	Play,
 } from "lucide-react";
 import { lessonData } from "../_data/lessonData";
+import { levelPairs } from "../_data/levelPairs";
 import { getLocalizedDialogueValue } from "@/app/_lib/dialogue/localization";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -25,24 +27,6 @@ export default function DialogueLessonPage() {
 	const t = useTranslations("DialogueFeature");
 	const { lessonId } = useParams();
 	const lesson = lessonData[lessonId];
-	const levelPairs = [
-		["greetings-and-introductions", "greetings-and-introductions-a2"],
-		["coffee-shop", "coffee-shop-a2"],
-		["coffee-shop-v6", "coffee-shop-a2-v4"],
-		["walk-in-the-park-v6", "walk-in-the-park-a2-v4"],
-		["a-small-surprise-v6", "a-small-surprise-a2-v4"],
-		["a-little-lie-v6", "a-little-lie-a2-v4"],
-		["ten-minutes-a-day-v6", "ten-minutes-a-day-a2-v4"],
-		["grateful-v6", "grateful-a2-v4"],
-		["asking-for-directions-v6", "asking-for-directions-a2-v4"],
-		["restaurant-v6", "restaurant-a2-v4"],
-		["greetings-and-introductions-v6", "greetings-and-introductions-a2-v4"],
-		["grocery-store-v6", "grocery-store-a2-v4"],
-		["conan-season-1-v6", "conan-season-1-a2-v4"],
-		["naruto-season-1-v6", "naruto-season-1-a2-v4"],
-		["at-the-airport-v6", "at-the-airport-a2-v4"],
-		["arriving-in-chicago-v6", "arriving-in-chicago-a2-v4"],
-	];
 	const levelPair = levelPairs.find((pair) => pair.includes(lessonId) && pair.every((id) => lessonData[id]));
 	// Phones show one line of the course description until it is tapped.
 	const [showDescription, setShowDescription] = useState(false);
@@ -86,6 +70,8 @@ export default function DialogueLessonPage() {
 	const progress = { [lessonId]: Object.fromEntries(progressEntries.map(item => [item.dialogueId, item.completedTaskIds || []])) };
 
 	const totalDialogueCount = lesson?.dialogues.length || 0;
+	// The picture button needs a wide screen; phones get a button next to the level switch instead.
+	const canListenAll = (lesson?.dialogues.filter((item) => item.dialogue?.length > 0).length || 0) > 1;
 	const completedDialogueCount =
 		lesson?.dialogues.filter((dialogue) => {
 			const completedIds = new Set(progress[lessonId]?.[dialogue.id] || []);
@@ -150,6 +136,21 @@ export default function DialogueLessonPage() {
 							className="object-cover object-[50%_10%]"
 							sizes="50vw"
 						/>
+						{canListenAll && (
+							<Link
+								href={`/dialogue/${lessonId}/listen-all`}
+								aria-label={t("listenAllButton")}
+								className="group absolute inset-0 z-10 flex items-center justify-center bg-gradient-to-t from-black/45 via-transparent to-black/10 transition-colors hover:bg-black/20 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
+							>
+								<span className="grid h-[84px] w-[84px] place-items-center rounded-full bg-white/95 text-slate-900 shadow-2xl shadow-black/40 transition duration-200 group-hover:scale-110 group-active:scale-95 motion-reduce:transition-none">
+									<Play size={36} fill="currentColor" aria-hidden="true" className="ml-1.5" />
+								</span>
+								<span className="absolute bottom-4 right-6 inline-flex items-center gap-2 rounded-lg bg-black/75 px-3 py-1.5 text-sm font-semibold text-white">
+									<Headphones size={16} aria-hidden="true" />
+									{t("listenAllButton")}
+								</span>
+							</Link>
+						)}
 
 						{/* The edge fades with a mask, so the picture keeps its own colours (no cream layer on top) */}
 						
@@ -221,6 +222,16 @@ export default function DialogueLessonPage() {
 				<section className="mt-10 max-sm:mt-4">
 					<div className="flex flex-wrap items-center justify-between gap-3 max-sm:mb-3">
 						<h2 className="text-xl font-semibold max-sm:sr-only">{t("dialoguesHeading")}</h2>
+						<div className="flex flex-wrap items-center gap-3 max-sm:w-full max-sm:justify-between">
+						{canListenAll && (
+							<Link
+								href={`/dialogue/${lessonId}/listen-all`}
+								className="inline-flex min-h-11 items-center gap-2 md:hidden rounded-full border border-primary/50 bg-primary-soft px-4 text-sm font-semibold text-brand-text transition hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+							>
+								<Headphones size={18} aria-hidden="true" />
+								{t("listenAllButton")}
+							</Link>
+						)}
 						{levelPair && (
 							<nav aria-label={t("levelNavLabel")} className="relative inline-grid shrink-0 grid-cols-2 items-center rounded-full border border-app bg-surface p-1 text-sm">
 								<span aria-hidden="true" suppressHydrationWarning className={`absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full transition-all duration-300 ease-out motion-reduce:transition-none ${indicatorIndex === 1 ? "translate-x-full bg-violet-500/15 ring-1 ring-inset ring-violet-500/40" : "translate-x-0 bg-primary/15 ring-1 ring-inset ring-primary/40"}`} />
@@ -231,6 +242,7 @@ export default function DialogueLessonPage() {
 								))}
 							</nav>
 						)}
+						</div>
 					</div>
 
 					<div className="mt-4 space-y-3 max-sm:mt-0">
