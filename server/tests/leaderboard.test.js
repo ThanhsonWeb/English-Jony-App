@@ -13,7 +13,7 @@ const StudyActivity = require("../models/studyActivityModel");
 const { claimQuestBonus, recordQuestActivity, questsForDay, getLearnerGoals } = require("../services/learnerGoals");
 
 const NOW = new Date("2026-09-18T12:00:00Z");
-const PUBLIC_KEYS = ["avatar", "completedWeekdays", "currentLevelXp", "id", "isCurrentUser", "level", "lifetimeXp", "name", "nextLevelTotalXp", "nextLevelXp", "periodXp", "progressPercent", "rank", "streakDays", "xpToNextLevel"];
+const PUBLIC_KEYS = ["avatar", "completedWeekdays", "currentLevelXp", "id", "isCurrentUser", "isPro", "level", "lifetimeXp", "name", "nextLevelTotalXp", "nextLevelXp", "periodXp", "progressPercent", "rank", "streakDays", "xpToNextLevel"];
 let replicaSet;
 let server;
 let baseUrl;
@@ -113,7 +113,7 @@ test("all-time rank uses saved totals even without events and excludes inactive 
 	assert.equal((await ranking()).leaderboard[0].id, recent.id);
 
 	const profile = await request(`/users/${leader.id}?period=all`);
-	assert.deepEqual(Object.keys(profile.body.data.profile).sort(), ["avatar", "id", "level", "lifetimeXp", "name", "rank", "streakDays"]);
+	assert.deepEqual(Object.keys(profile.body.data.profile).sort(), ["avatar", "id", "isPro", "level", "lifetimeXp", "name", "rank", "streakDays"]);
 	assert.equal(profile.body.data.profile.rank, 1);
 	assert.equal(profile.body.data.profile.lifetimeXp, 9000);
 });
@@ -291,7 +291,7 @@ test("public profile endpoint returns only current-month leaderboard fields", as
 	assert.equal(response.status, 200);
 	assert.equal(response.headers.get("cache-control"), "private, no-store");
 	let body = await response.json();
-	assert.deepEqual(Object.keys(body.data.profile).sort(), ["avatar", "id", "level", "monthlyRank", "monthlyXp", "name", "streakDays"]);
+	assert.deepEqual(Object.keys(body.data.profile).sort(), ["avatar", "id", "isPro", "level", "monthlyRank", "monthlyXp", "name", "streakDays"]);
 	assert.deepEqual([body.data.profile.name, body.data.profile.monthlyRank, body.data.profile.monthlyXp], ["Public Learner", 1, 35]);
 	assert.doesNotMatch(JSON.stringify(body), /private-hash|private-reset-token|@example.com|googleId|password|email/);
 	response = await fetch(`${baseUrl}/users/${user.id}`, { headers });
@@ -402,6 +402,22 @@ test("replayed exercises and sentences count for quests, once each", async () =>
 	const { today } = await getLearnerGoals({ userId: user._id, now: NOW });
 	assert.equal(today.speaking, 2);
 	assert.equal(today.dialogue, 1);
+});
+
+test("rankings show active Pro only, without its end date", async () => {
+	const active = await learner("Active Pro");
+	const expired = await learner("Expired Pro");
+	await User.updateOne({ _id: active._id }, { proUntil: new Date(NOW.getTime() + 1000) });
+	await User.updateOne({ _id: expired._id }, { proUntil: new Date(NOW.getTime() - 1000) });
+	await event(active, 30);
+	await event(expired, 20);
+	for (const period of ["month", "all"]) {
+		for (const [account, isPro] of [[active, true], [expired, false], [user, false]]) {
+			const result = await getLeaderboard({ userId: account._id, period, now: NOW });
+			assert.equal(result.currentUser.isPro, isPro);
+			assert.equal(JSON.stringify(result).includes("proUntil"), false);
+		}
+	}
 });
 
 test("new words count for the quest on the Vietnam day they were added", async () => {

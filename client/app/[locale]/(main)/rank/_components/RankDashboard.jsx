@@ -7,6 +7,7 @@ import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useLeaderboardResource, useLearnerGoalsResource } from "@/app/_lib/useStudyResources";
+import ProBadge from "@/app/_components/ProBadge";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
 import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
@@ -40,6 +41,7 @@ function RankTopCard({ user, t, format, onOpenProfile }) {
 			<div className={styles.topStats}>
 				<strong>{format(user.periodXp)} KN</strong>
 				<span className={styles.rowLevel}>Lv. {user.level}</span>
+				{user.isPro && <ProBadge />}
 			</div>
 		</article>
 	);
@@ -57,6 +59,7 @@ function LeaderboardRow({ user, t, format, onOpenProfile }) {
 						<RankAvatar user={user} /><span className={styles.userName}>{user.name}</span>
 					</button>}
 				<span className={styles.rowLevel}>Lv. {user.level}</span>
+				{user.isPro && <ProBadge />}
 				{user.isCurrentUser && <span className={styles.youBadge}>{t("you")}</span>}
 			</div></th>
 			<td className={styles.rowKn}>{format(user.periodXp)} KN</td>
@@ -224,6 +227,7 @@ function RankProfilePopup({ selectedUser, onClose, t, format }) {
 					<div className={styles.profileName}>
 						<h2 id="rank-profile-title">{profile?.name || selectedUser.name}</h2>
 						<span className={styles.profileLevel}>Lv. {profile?.level ?? selectedUser.level}</span>
+						{(profile ?? selectedUser).isPro && <ProBadge />}
 					</div>
 				</div>
 				{request.status === "loading" && <p className={styles.profileStatus} role="status">{t("profileLoading")}</p>}

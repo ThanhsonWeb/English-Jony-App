@@ -112,3 +112,5 @@ Replayed exercises, sentences, Quiz and Writing words count too (once each per d
 `StudyActivity.quest*` fields) but earn no XP of their own.
 Finishing all three pays +50 XP once per day (`sourceType: "daily_quest"`), right after the
 learning action that completes the last one.
+
+Entries, `currentUser` and public profiles include `isPro` (Pro active now). The end date is never returned here.

@@ -698,19 +698,84 @@
 	},
 	"Pro": {
 		"title": "StudyJony Pro",
-		"comingSoon": "Đang chuẩn bị",
-		"intro": "Mình đang tính làm gói Pro. Bạn thấy muốn dùng thì bấm nút bên dưới để mình biết nhé.",
-		"lessonsTitle": "Thêm bài học mới",
-		"lessonsText": "Nhiều hội thoại hơn để luyện nghe và phản xạ.",
-		"speakingTitle": "Luyện nói nhiều hơn",
-		"speakingText": "Thêm lượt luyện nói mỗi ngày.",
-		"interested": "Mình quan tâm",
-		"saving": "Đang lưu...",
-		"thanks": "Cảm ơn bạn! Mình đã ghi lại là bạn quan tâm đến Pro.",
-		"failed": "Chưa lưu được. Bạn thử lại nhé.",
-		"signIn": "Đăng nhập để bấm quan tâm",
-		"noCharge": "Không mất phí và chưa phải mua gì.",
-		"active": "Bạn đang dùng Pro đến ngày {date}. Bạn được luyện nói nhiều hơn mỗi ngày.",
+		"intro": "Luyện nói nhiều gấp 3 mỗi ngày.",
+		"active": "Bạn đang dùng Pro đến ngày {date}.",
+		"extend": "Nếu gia hạn thêm, số ngày mới sẽ được cộng dồn vào hạn dùng hiện tại.",
+		"choose": "Chọn gói của bạn",
+		"plans": {
+			"month": "Pro 1 tháng",
+			"year": "Pro 1 năm"
+		},
+		"save": "Tiết kiệm {percent}%",
+		"days": "Dùng {days} ngày",
+		"perMonth": "Khoảng {price}/tháng, dùng {days} ngày",
+		"oneTime": "Thanh toán 1 lần, không tự động gia hạn",
+		"pick": "Chọn gói này",
+		"chosen": "Đang chọn",
+		"compare": {
+			"title": "So sánh quyền lợi",
+			"benefit": "Quyền lợi",
+			"free": "Miễn phí",
+			"lessons": {
+				"name": "Bài hội thoại A1–A2 và Sổ tay từ vựng",
+				"free": "Đầy đủ",
+				"pro": "Đầy đủ"
+			},
+			"speaking": {
+				"name": "Lượt luyện nói mỗi ngày",
+				"free": "50 lượt/ngày",
+				"pro": "150 lượt/ngày"
+			},
+			"badge": {
+				"name": "Huy hiệu PRO trên hồ sơ và Bảng xếp hạng",
+				"free": "Không",
+				"pro": "Có"
+			},
+			"renewal": {
+				"name": "Tự động gia hạn",
+				"free": "Không",
+				"pro": "Không",
+				"note": "Hết hạn tự về Miễn phí, giữ nguyên tiến độ học"
+			}
+		},
+		"payment": {
+			"title": {
+				"month": "Thanh toán Pro 1 tháng",
+				"year": "Thanh toán Pro 1 năm"
+			},
+			"qrAlt": "Mã QR chuyển khoản cho StudyJony Pro",
+			"qrMissing": "Chưa tải được mã QR. Bạn khoan chuyển tiền, hãy nhắn hỗ trợ bên dưới nhé.",
+			"download": "Tải ảnh QR",
+			"zoom": "Phóng to",
+			"amount": "Số tiền cần chuyển",
+			"account": "Tài khoản nhận tiền",
+			"memo": "Nội dung chuyển khoản",
+			"copy": "Sao chép",
+			"copied": "Đã chép",
+			"noAt": "Nếu app ngân hàng không nhận ký tự đặc biệt, hãy bỏ dấu @: {memo}",
+			"guest": "Ghi email tài khoản StudyJony của bạn. <login>Đăng nhập</login> để lấy sẵn nội dung này.",
+			"steps": {
+				"scan": "Quét mã QR hoặc nhập số tài khoản, rồi chuyển đúng {price}.",
+				"note": "Ghi email đăng nhập StudyJony vào nội dung chuyển khoản.",
+				"wait": "Admin xác nhận và bật PRO cho bạn trong vài giờ."
+			},
+			"support": "Cần mở gấp? Nhắn hỗ trợ"
+		},
+		"faq": {
+			"title": "Câu hỏi thường gặp",
+			"progress": {
+				"question": "Hết hạn Pro có mất tiến độ học không?",
+				"answer": "Không. Tài khoản tự về Miễn phí, từ vựng và lịch sử học vẫn giữ nguyên."
+			},
+			"stack": {
+				"question": "Còn hạn Pro mà mua thêm thì sao?",
+				"answer": "Số ngày mới được cộng dồn vào hạn dùng hiện tại."
+			},
+			"charge": {
+				"question": "Có tự động trừ tiền khi hết hạn không?",
+				"answer": "Không. Bạn chỉ thanh toán 1 lần, muốn dùng tiếp thì mua thêm."
+			}
+		},
 		"admin": {
 			"title": "Quản lý Pro",
 			"email": "Email người học",
@@ -811,6 +876,7 @@
 		"joined": "Ngày tham gia",
 		"editName": "Chỉnh sửa tên",
 		"uploadAvatar": "Tải ảnh đại diện lên",
+		"viewAvatar": "Xem ảnh đại diện",
 		"uploadingAvatar": "Đang tải ảnh lên...",
 		"avatarTypeError": "Chọn ảnh JPG, PNG hoặc WebP.",
 		"avatarSizeError": "Chọn ảnh nhỏ hơn 10 MB.",

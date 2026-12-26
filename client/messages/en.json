@@ -698,19 +698,84 @@
 	},
 	"Pro": {
 		"title": "StudyJony Pro",
-		"comingSoon": "Coming soon",
-		"intro": "We are thinking about a Pro plan. If you would use it, press the button below to let us know.",
-		"lessonsTitle": "More lessons",
-		"lessonsText": "More dialogues for listening and quick replies.",
-		"speakingTitle": "More speaking practice",
-		"speakingText": "Extra speaking attempts every day.",
-		"interested": "I'm interested",
-		"saving": "Saving...",
-		"thanks": "Thank you! We noted that you are interested in Pro.",
-		"failed": "That did not save. Please try again.",
-		"signIn": "Sign in to show interest",
-		"noCharge": "Free to press. Nothing to buy yet.",
-		"active": "You have Pro until {date}. You get more speaking practice every day.",
+		"intro": "Three times more speaking practice every day.",
+		"active": "You have Pro until {date}.",
+		"extend": "If you renew, the new days are added to your current end date.",
+		"choose": "Choose your plan",
+		"plans": {
+			"month": "Pro 1 month",
+			"year": "Pro 1 year"
+		},
+		"save": "Save {percent}%",
+		"days": "{days} days of Pro",
+		"perMonth": "About {price}/month, {days} days of Pro",
+		"oneTime": "One payment, no automatic renewal",
+		"pick": "Choose this plan",
+		"chosen": "Selected",
+		"compare": {
+			"title": "Compare plans",
+			"benefit": "What you get",
+			"free": "Free",
+			"lessons": {
+				"name": "A1–A2 dialogues and vocabulary notebook",
+				"free": "Full access",
+				"pro": "Full access"
+			},
+			"speaking": {
+				"name": "Speaking attempts per day",
+				"free": "50 a day",
+				"pro": "150 a day"
+			},
+			"badge": {
+				"name": "PRO badge on your profile and the leaderboard",
+				"free": "No",
+				"pro": "Yes"
+			},
+			"renewal": {
+				"name": "Automatic renewal",
+				"free": "No",
+				"pro": "No",
+				"note": "When Pro ends, you return to Free and keep your progress"
+			}
+		},
+		"payment": {
+			"title": {
+				"month": "Pay for Pro 1 month",
+				"year": "Pay for Pro 1 year"
+			},
+			"qrAlt": "Bank transfer QR code for StudyJony Pro",
+			"qrMissing": "The QR code did not load. Please do not transfer yet; contact support below.",
+			"download": "Download QR",
+			"zoom": "Enlarge",
+			"amount": "Amount to transfer",
+			"account": "Receiving account",
+			"memo": "Transfer note",
+			"copy": "Copy",
+			"copied": "Copied",
+			"noAt": "If your banking app does not allow special characters, leave out the @: {memo}",
+			"guest": "Write the email of your StudyJony account. <login>Sign in</login> to get this note ready to copy.",
+			"steps": {
+				"scan": "Scan the QR code or enter the account number, then transfer exactly {price}.",
+				"note": "Put your StudyJony login email in the transfer note.",
+				"wait": "An admin confirms it and turns on PRO within a few hours."
+			},
+			"support": "In a hurry? Contact support"
+		},
+		"faq": {
+			"title": "Common questions",
+			"progress": {
+				"question": "Do I lose my progress when Pro ends?",
+				"answer": "No. Your account returns to Free and keeps your words and study history."
+			},
+			"stack": {
+				"question": "What if I buy more while Pro is still on?",
+				"answer": "The new days are added to your current end date."
+			},
+			"charge": {
+				"question": "Will I be charged automatically when it ends?",
+				"answer": "No. You pay once, and buy again only if you want to."
+			}
+		},
 		"admin": {
 			"title": "Manage Pro",
 			"email": "Learner's email",
@@ -811,6 +876,7 @@
 		"joined": "Joined",
 		"editName": "Edit name",
 		"uploadAvatar": "Upload a profile photo",
+		"viewAvatar": "View profile photo",
 		"uploadingAvatar": "Uploading your photo...",
 		"avatarTypeError": "Choose a JPG, PNG, or WebP image.",
 		"avatarSizeError": "Choose an image smaller than 10 MB.",

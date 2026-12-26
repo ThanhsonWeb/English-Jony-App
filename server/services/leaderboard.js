@@ -2,6 +2,7 @@ const mongoose = require("mongoose");
 const XPEvent = require("../models/xpEventModel");
 const User = require("../models/userModel");
 const AppError = require("../utils/appError");
+const { isPro } = require("../utils/pro");
 const { getLearnerLevel } = require("../utils/learnerLevel");
 const { getStudyStreaks } = require("./studyStreak");
 const { activeAccountFilter } = require("../utils/accountLifecycle");
@@ -56,13 +57,15 @@ async function getLeaderboard({ userId, period = "month", timeframe = "current",
 			"$profile.avatar",
 			{ $ifNull: ["$profile.photo", ""] },
 		] },
+		// Only whether Pro is active; the end date stays private.
+		isPro: { $gt: ["$profile.proUntil", now] },
 		periodXp: 1,
 		lifetimeXp: { $ifNull: ["$profile.totalXp", 0] },
 		isCurrentUser: { $eq: ["$_id", currentUserId] },
 	};
 	const source = allTime ? [
 		{ $match: { totalXp: { $gt: 0 }, ...activeAccountFilter() } },
-		{ $project: { periodXp: "$totalXp", profile: { name: "$name", avatar: "$avatar", photo: "$photo", totalXp: "$totalXp" } } },
+		{ $project: { periodXp: "$totalXp", profile: { name: "$name", avatar: "$avatar", photo: "$photo", totalXp: "$totalXp", proUntil: "$proUntil" } } },
 	] : [
 		{ $match: { earnedAt: { $gte: bounds.start, $lt: bounds.end } } },
 		{ $group: { _id: "$user", periodXp: { $sum: "$amount" } } },
@@ -71,7 +74,7 @@ async function getLeaderboard({ userId, period = "month", timeframe = "current",
 			from: User.collection.name,
 			localField: "_id",
 			foreignField: "_id",
-			pipeline: [{ $project: { name: 1, photo: 1, avatar: 1, totalXp: 1 } }],
+			pipeline: [{ $project: { name: 1, photo: 1, avatar: 1, totalXp: 1, proUntil: 1 } }],
 			as: "profile",
 		} },
 		// Deleted users must not occupy positions or leave gaps in the ranking.
@@ -95,11 +98,11 @@ async function getLeaderboard({ userId, period = "month", timeframe = "current",
 
 	let currentUser = result.currentUser[0];
 	if (!currentUser) {
-		const profile = await User.findOne({ _id: currentUserId, ...(allTime ? activeAccountFilter() : {}) }).select("name photo avatar totalXp").lean();
+		const profile = await User.findOne({ _id: currentUserId, ...(allTime ? activeAccountFilter() : {}) }).select("name photo avatar totalXp proUntil").lean();
 		if (!profile) throw new AppError("User not found", 404);
 		currentUser = {
 			id: String(profile._id), rank: null, name: profile.name ?? "Learner",
-			avatar: profile.avatar || profile.photo || "", periodXp: 0, lifetimeXp: profile.totalXp ?? 0, isCurrentUser: true,
+			avatar: profile.avatar || profile.photo || "", periodXp: 0, lifetimeXp: profile.totalXp ?? 0, isPro: isPro(profile, now), isCurrentUser: true,
 		};
 	}
 	const streaks = await getStudyStreaks([...new Set([...result.leaderboard.map(profile => profile.id), currentUser.id])], now);

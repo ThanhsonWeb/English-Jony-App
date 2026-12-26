@@ -11,6 +11,7 @@ import TextSizeSelector from "./TextSizeSelector";
 import ThemeSelector from "./ThemeSelector";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useLocale, useTranslations } from "next-intl";
+import ProBadge from "./ProBadge";
 import { isProActive } from "../_lib/pro.mjs";
 import { resolveAvatarUrl } from "../_lib/resolveAvatarUrl";
 import { useLeaderboardResource } from "../_lib/useStudyResources";
@@ -129,7 +130,7 @@ function Header() {
 										<p className="mt-1 truncate text-xs text-secondary">
 											{user.email}
 										</p>
-											{isProActive(user) && <p className="mt-2 flex items-center gap-2 text-xs text-secondary"><span className="rounded-full bg-amber-400 px-2 py-0.5 text-[0.6875rem] font-bold" style={{ color: "#0f172a" }}>PRO</span>{t("proUntil", { date: new Date(user.proUntil).toLocaleDateString(locale) })}</p>}
+											{isProActive(user) && <p className="mt-2 flex items-center gap-2 text-xs text-secondary"><ProBadge />{t("proUntil", { date: new Date(user.proUntil).toLocaleDateString(locale) })}</p>}
 											{(Number.isFinite(progress?.level) || Number.isFinite(progress?.streakDays)) && <div className="mt-2 flex items-center gap-2">{Number.isFinite(progress?.level) && <span className="rounded-full bg-teal-500/15 px-2 py-0.5 text-[0.6875rem] font-semibold text-teal-500">Lv. {progress.level}</span>}{Number.isFinite(progress?.streakDays) && <span className="rounded-full bg-amber-500/15 px-2 py-0.5 text-[0.6875rem] font-semibold text-amber-500">🔥 {t("streakDays", { count: progress.streakDays })}</span>}</div>}
 									</div>
 									{/* Profile & Settings */}

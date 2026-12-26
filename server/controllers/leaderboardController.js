@@ -18,10 +18,10 @@ exports.getPublicProfile = catchAsync(async (req, res) => {
 	if (!/^[a-f\d]{24}$/i.test(userId)) throw new AppError("Invalid user ID", 400);
 	const allTime = req.query?.period === "all";
 	const { currentUser } = await getLeaderboard({ userId, period: allTime ? "all" : "month", timeframe: "current", limit: 1 });
-	const { id, name, avatar, level, rank, periodXp, lifetimeXp, streakDays } = currentUser;
+	const { id, name, avatar, level, rank, periodXp, lifetimeXp, streakDays, isPro } = currentUser;
 	res.set("Cache-Control", "private, no-store");
 	res.status(200).json({ status: "success", data: { profile: {
-		id, name, avatar, level, streakDays,
+		id, name, avatar, level, streakDays, isPro: Boolean(isPro),
 		...(allTime ? { rank, lifetimeXp } : { monthlyRank: rank, monthlyXp: periodXp }),
 	} } });
 });

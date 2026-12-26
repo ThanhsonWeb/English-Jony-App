@@ -7,6 +7,8 @@ import ThemeSelector from "@/app/_components/ThemeSelector";
 import TextSizeSelector from "@/app/_components/TextSizeSelector";
 import MobileDialogOverlay from "@/app/_components/MobileDialogOverlay";
 import AvatarCropper from "@/app/_components/AvatarCropper";
+import ProBadge from "@/app/_components/ProBadge";
+import { isProActive } from "@/app/_lib/pro.mjs";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
 import { useEffect, useRef, useState } from "react";
@@ -47,6 +49,7 @@ function Page() {
 	const [isSavingName, setIsSavingName] = useState(false);
 	const nameSavingRef = useRef(false);
 	const avatarInputRef = useRef(null);
+	const avatarViewRef = useRef(null);
 	const avatarRequestId = useRef(0);
 	const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
 	const [avatarError, setAvatarError] = useState("");
@@ -236,13 +239,22 @@ function Page() {
 			<div className="mb-10 flex flex-col items-center gap-6 max-sm:mb-0 max-sm:flex-row max-sm:gap-4 sm:flex-row">
 				<div className="relative">
 					{avatarUrl ? (
-						<img
-							src={avatarUrl}
-							alt={user.name}
-							referrerPolicy="no-referrer"
-							onError={() => setFailedAvatarUrls((urls) => [...urls, avatarUrl])}
-							className="h-36 w-36 rounded-full border-4 border-gray-300 object-cover max-sm:h-20 max-sm:w-20 max-sm:border-2"
-						/>
+						<button
+							type="button"
+							aria-haspopup="dialog"
+							aria-label={t("viewAvatar")}
+							title={t("viewAvatar")}
+							onClick={() => avatarViewRef.current?.showModal()}
+							className="block cursor-zoom-in rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+						>
+							<img
+								src={avatarUrl}
+								alt={user.name}
+								referrerPolicy="no-referrer"
+								onError={() => setFailedAvatarUrls((urls) => [...urls, avatarUrl])}
+								className="h-36 w-36 rounded-full border-4 border-gray-300 object-cover max-sm:h-20 max-sm:w-20 max-sm:border-2"
+							/>
+						</button>
 					) : (
 						<div className="flex h-36 w-36 items-center justify-center rounded-full border-4 border-blue-200 bg-slate-800 text-4xl font-bold max-sm:h-20 max-sm:w-20 max-sm:border-2 max-sm:text-2xl">
 							{user?.name?.charAt(0).toUpperCase()}
@@ -271,6 +283,7 @@ function Page() {
 				<div className="mt-5 flex flex-col items-center text-center sm:mt-0 sm:items-start sm:text-left max-md:min-w-0 max-md:max-w-full max-sm:mt-0 max-sm:items-start max-sm:text-left">
 					<div className="flex items-center gap-3">
 						<h1 className="text-3xl font-bold max-sm:text-xl max-md:min-w-0 max-md:[overflow-wrap:anywhere]">{user?.name}</h1>
+						{isProActive(user) && <ProBadge />}
 						<button
 							aria-label={t("updateName")}
 							onClick={() => {
@@ -342,6 +355,26 @@ function Page() {
 				<p role={avatarError ? "alert" : "status"} className={`mb-6 text-center text-sm ${avatarError ? "text-red-400" : "text-secondary"}`}>
 					{avatarError || t("uploadingAvatar")}
 				</p>
+			)}
+			{/* A native dialog gives Escape and focus handling; a click anywhere closes it. */}
+			{avatarUrl && (
+				<dialog
+					ref={avatarViewRef}
+					aria-label={user.name}
+					onClick={(event) => event.currentTarget.close()}
+					className="m-auto cursor-zoom-out overflow-visible border-0 bg-transparent p-0 backdrop:bg-black/80"
+				>
+					{/* Google serves a 96px photo by default, so ask for a larger one here. */}
+					<img
+						src={avatarUrl.replace(/=s\d+-c$/, "=s640-c")}
+						alt={user.name}
+						referrerPolicy="no-referrer"
+						className="aspect-square w-[min(85vw,75dvh,30rem)] rounded-full object-cover"
+					/>
+					<button type="button" aria-label={t("close")} className="absolute right-3 top-3 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-xl" style={{ backgroundColor: "rgba(0,0,0,0.6)", color: "#fff" }}>
+						✕
+					</button>
+				</dialog>
 			)}
 			{cropRequest && <AvatarCropper file={cropRequest.file} t={t} busy={isUploadingAvatar} onCancel={() => setCropRequest(null)} onSave={saveCroppedAvatar} />}
 

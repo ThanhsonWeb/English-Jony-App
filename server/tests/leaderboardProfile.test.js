@@ -27,7 +27,7 @@ test("public profile returns current-month values and only approved fields", asy
 		return { currentUser: {
 			id, name: "Learner", avatar: "/avatar.png", level: 5,
 			rank: 12, periodXp: 456, streakDays: 3,
-			email: "private@example.com", password: "private", lifetimeXp: 2000,
+			isPro: true, proUntil: new Date(), email: "private@example.com", password: "private", lifetimeXp: 2000,
 		} };
 	};
 	const result = await request(id);
@@ -36,9 +36,9 @@ test("public profile returns current-month values and only approved fields", asy
 	assert.equal(result.headers["Cache-Control"], "private, no-store");
 	assert.deepEqual(result.body.data.profile, {
 		id, name: "Learner", avatar: "/avatar.png", level: 5,
-		monthlyRank: 12, monthlyXp: 456, streakDays: 3,
+		monthlyRank: 12, monthlyXp: 456, streakDays: 3, isPro: true,
 	});
-	assert.doesNotMatch(JSON.stringify(result.body), /private|email|password|lifetimeXp/);
+	assert.doesNotMatch(JSON.stringify(result.body), /private|email|password|lifetimeXp|proUntil/);
 });
 
 test("public profile rejects invalid and unknown user IDs", async () => {
