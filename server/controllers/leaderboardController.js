@@ -1,8 +1,9 @@
 const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const { getLeaderboard, getPublicPreview } = require("../services/leaderboard");
-const { getLearnerGoals } = require("../services/learnerGoals");
-const { getGarden, plantTree, waterTree } = require("../services/studyTree");
+const mongoose = require("mongoose");
+const { getBadges, getLearnerGoals } = require("../services/learnerGoals");
+const { getGarden, getPublicTree, plantTree, waterTree } = require("../services/studyTree");
 
 exports.getLeaderboard = catchAsync(async (req, res) => {
 	const { period = "month", timeframe = "current", limit = "10" } = req.query;
@@ -20,10 +21,14 @@ exports.getPublicProfile = catchAsync(async (req, res) => {
 	const allTime = req.query?.period === "all";
 	const { currentUser } = await getLeaderboard({ userId, period: allTime ? "all" : "month", timeframe: "current", limit: 1 });
 	const { id, name, avatar, level, rank, periodXp, lifetimeXp, streakDays, isPro } = currentUser;
+	// Only the profile popup asks for all time, and only it shows badges and the tree.
+	const extras = allTime ? await Promise.all([getBadges(new mongoose.Types.ObjectId(userId)), getPublicTree(userId)])
+		.then(([badges, plant]) => ({ badges, ...plant })) : {};
 	res.set("Cache-Control", "private, no-store");
 	res.status(200).json({ status: "success", data: { profile: {
 		id, name, avatar, level, streakDays, isPro: Boolean(isPro),
 		...(allTime ? { rank, lifetimeXp } : { monthlyRank: rank, monthlyXp: periodXp }),
+		...extras,
 	} } });
 });
 

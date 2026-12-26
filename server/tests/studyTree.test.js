@@ -117,3 +117,18 @@ test("deleting an account removes its tree only, and a deleting account gets no 
 	await assert.rejects(waterTree(user._id), error => error.statusCode === 401);
 	assert.deepEqual([await StudyTree.countDocuments({ user: user._id }), await StudyTree.countDocuments({ user: other._id })], [0, 1]);
 });
+
+test("another learner sees badges and the plant, never the water", async () => {
+	await grantQuestWater(other._id, { day: DAY, questIds: ["a", "b"] });
+	await StudyTree.updateOne({ user: other._id }, { $set: { growth: 12, kind: "cactus", garden: [{ kind: "peach", finishedAt: NOW }] } });
+	const profile = async query => (await (await fetch(`http://127.0.0.1:${server.address().port}/api/v1/leaderboard/users/${other.id}${query}`, {
+		headers: { Authorization: `Bearer ${jwt.sign({ id: user.id }, process.env.JWT_SECRET, { expiresIn: "1h" })}` },
+	})).json()).data.profile;
+	const full = await profile("?period=all");
+	assert.deepEqual(full.tree, { kind: "cactus", stage: 2, growth: 12, stageStart: 10, nextAt: 25 });
+	assert.equal(full.treesGrown, 1);
+	assert.deepEqual(full.badges, { longestStreak: 0, masteredWords: 0, spokenSentences: 0, toppedAWeek: false });
+	assert.doesNotMatch(JSON.stringify(full), /water|finishedAt|email|garden/);
+	assert.equal((await profile("")).tree, undefined);
+	assert.equal((await getTree(other._id)).water, 2);
+});

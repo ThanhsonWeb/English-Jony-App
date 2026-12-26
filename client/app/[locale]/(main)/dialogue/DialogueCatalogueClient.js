@@ -241,7 +241,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		return () => window.removeEventListener("keydown", focusSearch);
 	}, []);
 
-	// The filter row sticks right under the site header, whose height varies.
+	// The desktop category menu sticks right under the site header, whose height varies.
 	const [headerHeight, setHeaderHeight] = useState(64);
 	useEffect(() => {
 		const header = document.querySelector("header");
@@ -251,21 +251,6 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		observer.observe(header);
 		update();
 		return () => observer.disconnect();
-	}, []);
-
-	// Large screens: the sticky filter row slides away while scrolling down and returns when scrolling up.
-	const [filterHidden, setFilterHidden] = useState(false);
-	useEffect(() => {
-		let lastY = window.scrollY;
-		const onScroll = () => {
-			const y = window.scrollY;
-			const delta = y - lastY;
-			if (Math.abs(delta) < 8) return;
-			lastY = y;
-			setFilterHidden(y >= 200 && delta > 0);
-		};
-		window.addEventListener("scroll", onScroll, { passive: true });
-		return () => window.removeEventListener("scroll", onScroll);
 	}, []);
 
 	useEffect(() => {
@@ -745,7 +730,7 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 						</div>
 					</aside>
 					<div className="min-w-0">
-						<div style={{ top: headerHeight }} className={`mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:sticky lg:z-10 lg:bg-page lg:py-2 lg:transition-all lg:duration-300 motion-reduce:transition-none ${filterHidden && !levelMenuOpen ? "lg:pointer-events-none lg:-translate-y-full lg:opacity-0" : ""}`}>
+						<div className="mb-5 flex min-w-0 items-center gap-3 max-sm:mb-3 lg:relative lg:z-10 lg:py-2">
 							<h2 className="sr-only text-2xl font-bold text-main xl:not-sr-only xl:min-w-0 xl:truncate">{t("explore")}</h2>
 							<div className="flex min-w-0 flex-1 items-center gap-1 xl:hidden">
 								{categoryScroll.left && (

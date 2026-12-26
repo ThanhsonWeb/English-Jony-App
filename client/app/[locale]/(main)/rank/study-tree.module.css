@@ -1,5 +1,9 @@
 /* Phones: small picture beside the text. From 768px the picture sits on top. */
-.card { display: grid; order: 2; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; min-width: 0; padding: 14px; border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border)); border-radius: 16px; background: var(--sj-surface); box-shadow: 0 8px 24px -20px var(--sj-shadow-color); }
+.card { display: grid; order: 2; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; min-width: 0; padding: 14px; border: 0; border-radius: 16px; background: linear-gradient(170deg, var(--garden-top), var(--garden-bottom)); box-shadow: 0 8px 24px -20px var(--sj-shadow-color); }
+/* The card takes its colours from the garden scene: sky at the top, grass below. */
+.card { --garden-top: #e3f5fc; --garden-bottom: #dff1dc; }
+:global(html[data-theme="cream"]) .card { --garden-top: #fcefd4; --garden-bottom: #e9efd3; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .card { --garden-top: color-mix(in srgb, #1b2743 35%, var(--sj-surface)); --garden-bottom: color-mix(in srgb, #17352d 35%, var(--sj-surface)); }
 .scene { position: relative; overflow: hidden; min-height: 124px; border-radius: 12px; }
 .sky, .moonShade { fill: #bfe6f5; }
 .sun { fill: #ffd873; }
@@ -7,19 +11,56 @@
 .hill { fill: #a5d8a7; }
 .ground { fill: #c79a6b; }
 .groundTop { fill: #dcb489; }
+.grass { fill: #6cbb6f; }
 .stars, .moonShade { display: none; }
 :global(html[data-theme="cream"]) :is(.sky, .moonShade) { fill: #f8e3bd; }
 :global(html[data-theme="cream"]) .sun { fill: #f6b450; }
 :global(html[data-theme="cream"]) .hill { fill: #b7cf94; }
+:global(html[data-theme="cream"]) .grass { fill: #8fae60; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) :is(.sky, .moonShade) { fill: #1d2b4a; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .sun { fill: #f4ebc0; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .cloud { fill: #8ea2c8; opacity: .22; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .hill { fill: #25503f; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .grass { fill: #3c7a54; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .ground { fill: #4d3a2b; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .groundTop { fill: #68503a; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) :is(.stars, .moonShade) { display: inline; fill-opacity: 1; }
 :global(html:is([data-theme="dark"], [data-theme="black"])) .stars { fill: #e8edff; opacity: .8; }
 .picture { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+/* Phones have a narrow scene, so the mascots only appear once it is wide. */
+.boy, .cat { position: absolute; bottom: 8px; width: auto; display: none; pointer-events: none; }
+/* He stands just left of the pot, high enough for the water to land in it. */
+.boy { bottom: 14px; left: max(12px, calc(50% - 123px)); height: 76%; aspect-ratio: 212 / 360; }
+.boy img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+/* He holds the can level until he waters. The waiting picture is wider on the left, so his shoes stay put. */
+.boy .ready { left: -13.21%; width: 113.21%; max-width: none; }
+.boy .pouring { opacity: 0; }
+.boy[data-pouring] .ready { animation: pose-hide 2.8s; }
+.boy[data-pouring] .pouring { animation: pose-show 2.8s; }
+@keyframes pose-hide { from, to { opacity: 0; } }
+@keyframes pose-show { from, to { opacity: 1; } }
+.pour i { position: absolute; top: 61%; left: 94%; width: 5px; height: 8px; border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%; background: #4fb6f0; opacity: 0; animation: can-pour 900ms linear 3; }
+.pour i:nth-child(2) { animation-delay: 225ms; }
+.pour i:nth-child(3) { animation-delay: 450ms; }
+.pour i:nth-child(4) { animation-delay: 675ms; }
+@keyframes can-pour {
+	0% { opacity: 0; transform: translate(0, 0) rotate(-70deg); }
+	15% { opacity: 1; }
+	50% { transform: translate(15px, -2px) rotate(-45deg); }
+	85% { opacity: 1; }
+	100% { opacity: 0; transform: translate(33px, 13px) rotate(-15deg); }
+}
+.cat { right: 8%; height: 40%; aspect-ratio: 275 / 325; }
+.cat img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.boy .lids { left: -13.21%; width: 113.21%; max-width: none; opacity: 0; animation: blink-close 4.2s step-end infinite; }
+.boy[data-pouring] .lids { animation: pose-hide 2.8s, blink-close 4.2s step-end 2.8s infinite; }
+.catEyes { animation: blink-open 5.3s step-end infinite; }
+@keyframes blink-close { 0% { opacity: 0; } 94% { opacity: 1; } 98% { opacity: 0; } }
+@keyframes blink-open { 0% { opacity: 1; } 95% { opacity: 0; } 99% { opacity: 1; } }
+:global(html:is([data-theme="dark"], [data-theme="black"])) :is(.boy, .cat) { filter: brightness(.85); }
+/* His artwork is richer than the cat's, so it is softened to sit with the scene. */
+.boy { filter: brightness(1.12) saturate(.85); }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .boy { filter: brightness(1.02) saturate(.85); }
 .plant { transform-box: fill-box; transform-origin: 50% 100%; animation: plant-grow 600ms cubic-bezier(.2, 1.4, .4, 1) both; }
 .size { transition: transform 600ms cubic-bezier(.2, 1.4, .4, 1) 450ms; }
 .nudge { transform-box: fill-box; transform-origin: 50% 100%; animation: plant-nudge 600ms ease-out 450ms; }
@@ -32,8 +73,8 @@
 .heading h2 { font-size: 0.9375rem; font-weight: 700; line-height: 1.4; }
 .heading h2::first-letter { text-transform: uppercase; }
 .stage { padding: 2px 9px; border-radius: 8px; background: color-mix(in srgb, var(--sj-primary) 15%, transparent); color: var(--sj-brand-text); font-size: 0.75rem; font-weight: 700; }
-.progress { display: block; width: 100%; height: 8px; margin-top: 9px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
-.progress::-webkit-progress-bar { background: var(--sj-surface-muted); }
+.progress { display: block; width: 100%; height: 8px; margin-top: 9px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: color-mix(in srgb, var(--sj-text) 14%, transparent); }
+.progress::-webkit-progress-bar { background: transparent; }
 .progress::-webkit-progress-value { background: var(--sj-brand-text); border-radius: 20px; transition: width 400ms ease; }
 .progress::-moz-progress-bar { background: var(--sj-brand-text); border-radius: 20px; }
 .next, .hint, .error { margin-top: 6px; font-size: 0.8125rem; line-height: 1.45; color: var(--sj-text-secondary); }
@@ -41,7 +82,7 @@
 .water { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-top: 10px; border-radius: 12px; background: var(--sj-primary); color: #fff; font-size: 0.875rem; font-weight: 700; cursor: pointer; transition: transform .12s, opacity .18s; }
 .water:active { transform: scale(.98); }
 .water:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
-.water[data-empty] { background: var(--sj-surface-muted); color: var(--sj-text-secondary); cursor: default; transform: none; }
+.water[data-empty] { background: color-mix(in srgb, var(--sj-text) 9%, transparent); color: var(--sj-text-secondary); cursor: default; transform: none; }
 .count { min-width: 22px; padding: 1px 7px; border-radius: 20px; background: rgb(0 0 0 / 22%); text-align: center; font-variant-numeric: tabular-nums; }
 .water[data-empty] .count { background: var(--sj-surface); }
 .gardenLink { display: inline-flex; align-items: center; gap: 3px; min-height: 32px; margin-top: 4px; font-size: 0.8125rem; font-weight: 600; color: var(--sj-brand-text); }
@@ -73,11 +114,41 @@
 }
 @media (min-width: 768px) {
 	.card { order: 0; grid-template-columns: minmax(0, 1fr); padding: 16px; border-radius: 18px; }
-	.scene { min-height: 0; height: 210px; border-radius: 13px; }
+	.scene { min-height: 0; height: 170px; border-radius: 13px; }
+	.boy, .cat { display: block; }
+	.splash { display: none; }
 	.body { align-self: auto; padding: 0 6px 4px; }
 	.heading h2 { font-size: 1.125rem; }
 }
 @keyframes plant-grow { from { transform: scale(.7); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @keyframes plant-nudge { 0%, 100% { transform: none; } 30% { transform: scale(1.06, .94); } 60% { transform: scale(.96, 1.07); } }
 @keyframes water-fall { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(100px); } }
-@media (prefers-reduced-motion: reduce) { .plant, .nudge, .splash i { animation: none; } .size, .progress::-webkit-progress-value, .water { transition: none; } }
+/* A little life in the card scene. These use translate, rotate and scale, so they stack
+   with the transforms that place and grow each part. */
+.card .cloud { animation: cloud-drift 9s ease-in-out infinite alternate; }
+.card .cloud:nth-of-type(even) { animation-duration: 13s; animation-delay: -6s; }
+.card .stars circle { animation: star-twinkle 2.4s ease-in-out infinite alternate; }
+.card .stars circle:nth-child(2n) { animation-delay: -1.1s; }
+.card .stars circle:nth-child(3n) { animation-delay: -1.9s; }
+.card .plant { transform-origin: 50% 100%; animation: plant-grow 600ms cubic-bezier(.2, 1.4, .4, 1) both, plant-sway 4s ease-in-out 1s infinite; }
+.card .nudge { animation: plant-nudge 600ms ease-out 450ms, plant-sway 4s ease-in-out 1.2s infinite; }
+.card .grass path { transform-box: fill-box; transform-origin: 50% 100%; animation: grass-sway 3s ease-in-out infinite alternate; }
+.card .grass path:nth-child(2n) { animation-delay: -1.4s; }
+.card .grass path:nth-child(3n) { animation-delay: -2.2s; }
+.boy, .cat { transform-origin: 50% 100%; }
+.boy { animation: boy-wait 3.2s ease-in-out infinite; }
+.boy[data-pouring] { animation: boy-pour 900ms ease-in-out 3, boy-wait 3.2s ease-in-out 2.9s infinite; }
+.cat { animation: cat-breathe 2.6s ease-in-out infinite; }
+
+@keyframes cloud-drift { from { translate: -10px 0; } to { translate: 10px 0; } }
+@keyframes star-twinkle { from { opacity: .25; } to { opacity: 1; } }
+@keyframes grass-sway { from { rotate: -7deg; } to { rotate: 7deg; } }
+@keyframes plant-sway { 0%, 100% { rotate: 0deg; } 25% { rotate: -2.5deg; } 75% { rotate: 2.5deg; } }
+@keyframes boy-wait { 0%, 100% { scale: 1 1; } 50% { scale: 1.015 .985; } }
+@keyframes boy-pour { 0%, 100% { rotate: 0deg; translate: 0 0; } 50% { rotate: 2.5deg; translate: 0 -1px; } }
+@keyframes cat-breathe { 0%, 100% { scale: 1 1; } 50% { scale: 1.03 .97; } }
+
+@media (prefers-reduced-motion: reduce) { .plant, .nudge, .splash i, .boy, .cat, .card :is(.cloud, .plant, .nudge, .stars circle, .grass path) { animation: none; }
+	.pour { display: none; }
+	.boy .lids, .catEyes { animation: none; }
+	.boy[data-pouring] :is(.ready, .pouring) { animation: none; } .size, .progress::-webkit-progress-value, .water { transition: none; } }

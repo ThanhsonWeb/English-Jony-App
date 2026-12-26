@@ -113,7 +113,7 @@ test("all-time rank uses saved totals even without events and excludes inactive 
 	assert.equal((await ranking()).leaderboard[0].id, recent.id);
 
 	const profile = await request(`/users/${leader.id}?period=all`);
-	assert.deepEqual(Object.keys(profile.body.data.profile).sort(), ["avatar", "id", "isPro", "level", "lifetimeXp", "name", "rank", "streakDays"]);
+	assert.deepEqual(Object.keys(profile.body.data.profile).sort(), ["avatar", "badges", "id", "isPro", "level", "lifetimeXp", "name", "rank", "streakDays", "tree", "treesGrown"]);
 	assert.equal(profile.body.data.profile.rank, 1);
 	assert.equal(profile.body.data.profile.lifetimeXp, 9000);
 });

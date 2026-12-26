@@ -113,6 +113,8 @@ At 50 growth the tree is full-grown and takes no more water. `POST /api/v1/leade
 spare water stays. It returns 409 before the tree is full-grown. `GET /api/v1/leaderboard/tree` returns the
 growing tree and the garden, newest first.
 
+The public profile with `?period=all` also returns `badges`, the growing `tree` (no water or dates) and `treesGrown`.
+
 Each Vietnam day everyone gets the same three quests, one per group (`questsForDay`): dialogue
 (1 exercise, 3 exercises, or 1 fill-in / word-order exercise), vocabulary (10 rewarded reviews,
 5 right Quiz answers, 3 words written right, or 3 new words) and speaking (3 or 5 passed

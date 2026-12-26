@@ -1,4 +1,4 @@
-// Inline colours keep the badge readable in every theme.
+// Small plain letters, no box: visible when you look for it, quiet otherwise.
 export default function ProBadge() {
-	return <span className="shrink-0 rounded-full px-2 py-0.5 text-[0.6875rem] font-bold leading-normal" style={{ backgroundColor: "#fbbf24", color: "#0f172a" }}>PRO</span>;
+	return <span className="shrink-0 text-[0.625rem] font-semibold tracking-wider" style={{ color: "color-mix(in srgb, #d97706 55%, var(--sj-text-secondary))" }}>PRO</span>;
 }

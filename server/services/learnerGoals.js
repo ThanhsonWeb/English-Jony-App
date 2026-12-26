@@ -124,17 +124,21 @@ async function hasToppedAWeek(user, now) {
 	return rows.length > 0;
 }
 
-// Today's quest counts, badge totals and the tree. Awards no XP; it only adds water that a
-// finished quest should already have given.
-async function getLearnerGoals({ userId, now = new Date() }) {
-	const user = new mongoose.Types.ObjectId(String(userId));
-	const [today, spokenSentences, masteredWords, activities, toppedAWeek] = await Promise.all([
-		todayActivity(user, now),
+async function getBadges(user, now = new Date()) {
+	const [spokenSentences, masteredWords, activities, toppedAWeek] = await Promise.all([
 		XPEvent.countDocuments({ user, sourceType: "speaking_practice" }),
 		Vocab.countDocuments({ user, status: true }),
 		StudyActivity.find({ user, hasQualifiedStudy: true }).select("date -_id").lean(),
 		hasToppedAWeek(user, now),
 	]);
+	return { longestStreak: longestRun(activities.map(activity => activity.date)), masteredWords, spokenSentences, toppedAWeek };
+}
+
+// Today's quest counts, badge totals and the tree. Awards no XP; it only adds water that a
+// finished quest should already have given.
+async function getLearnerGoals({ userId, now = new Date() }) {
+	const user = new mongoose.Types.ObjectId(String(userId));
+	const [today, badges] = await Promise.all([todayActivity(user, now), getBadges(user, now)]);
 	const { dialogue, vocabulary, speaking, bonus } = today;
 	const day = vietnamDay(now);
 	const quests = questsForDay(day);
@@ -145,14 +149,9 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 			dialogue, vocabulary, speaking, bonus,
 			quests: quests.map(({ id, source, goal }) => ({ id, goal, value: today[source] })),
 		},
-		badges: {
-			longestStreak: longestRun(activities.map(activity => activity.date)),
-			masteredWords,
-			spokenSentences,
-			toppedAWeek,
-		},
+		badges,
 		tree: await getTree(user),
 	};
 }
 
-module.exports = { getLearnerGoals, claimQuestBonus, recordQuestActivity, questsForDay, longestRun, QUEST_BONUS_XP };
+module.exports = { getBadges, getLearnerGoals, claimQuestBonus, recordQuestActivity, questsForDay, longestRun, QUEST_BONUS_XP };

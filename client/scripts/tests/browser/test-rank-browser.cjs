@@ -63,7 +63,7 @@ async function run() {
 			await page.getByRole("cell", { name: "#42", exact: true }).waitFor();
 			assert.deepEqual(requests.at(-1), { period: "all", timeframe: "current", limit: "15" });
 			assert.equal(await page.locator("tbody tr").count(), 13);
-			assert.equal(await page.locator("tbody tr").first().locator("td").first().innerText(), "#4");
+			assert.equal(await page.locator("tbody tr").first().locator("td").first().innerText(), "4");
 			await page.getByRole("button", { name: "Show more" }).click();
 			await page.getByRole("cell", { name: "#25", exact: true }).waitFor();
 			assert.equal(requests.at(-1).limit, "25");

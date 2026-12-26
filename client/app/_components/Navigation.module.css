@@ -15,6 +15,12 @@
 	border-radius: 12px;
 }
 
+/* Hover: each tab gets a soft background in the colour of its icon. */
+.navLink[data-tab="dialogue"] { --tab: #14b8a6; }
+.navLink[data-tab="notebook"] { --tab: #0ea5e9; }
+.navLink[data-tab="rank"] { --tab: #f59e0b; }
+.navLink:hover, .navLink:focus-visible { background: color-mix(in srgb, var(--tab) 16%, transparent); }
+
 @media (prefers-reduced-motion: reduce) {
 	.drawerPanel { animation: none; }
 }

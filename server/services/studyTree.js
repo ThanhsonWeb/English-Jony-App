@@ -60,6 +60,13 @@ async function getGarden(userId) {
 	return { tree: describeTree(tree), garden: [...(tree?.garden ?? [])].reverse() };
 }
 
+// What other learners may see: the plant and how many were grown, never the water or dates.
+async function getPublicTree(userId) {
+	const tree = await StudyTree.findOne({ user: userId }).lean();
+	const { kind, stage, growth, stageStart, nextAt, finished } = describeTree(tree);
+	return { tree: { kind, stage, growth, stageStart, nextAt }, treesGrown: finished };
+}
+
 // A full-grown tree takes no more water, so spare drops wait for the next one.
 async function waterTree(userId) {
 	const tree = await mongoose.connection.transaction(async session => {
@@ -90,4 +97,4 @@ async function plantTree(userId, kind, now = new Date()) {
 	return describeTree(tree);
 }
 
-module.exports = { getGarden, plantTree, describeTree, grantQuestWater, getTree, waterTree, STAGE_GROWTH };
+module.exports = { getPublicTree, getGarden, plantTree, describeTree, grantQuestWater, getTree, waterTree, STAGE_GROWTH };

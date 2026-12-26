@@ -85,25 +85,29 @@ function Plant({ kind, stage, progress }) {
 	);
 }
 
+// Grass tufts along the ground: where each one stands and how tall it is.
+const GRASS = Array.from({ length: 60 }, (_, i) => [-590 + i * 20 + (i * 7) % 11, [1, .75, 1.2, .9][i % 4]]);
+
 // A small window scene: day, warm evening or night, coloured by the theme in the stylesheet.
 // The view box holds the whole plant; the scenery runs past it to fill wide and tall frames.
-export default function TreePicture({ tree, watered = 0 }) {
+export default function TreePicture({ tree, watered = 0, align = "xMidYMax" }) {
 	const { stage, growth, stageStart, nextAt } = tree;
 	const kind = TREE_KINDS.includes(tree.kind) ? tree.kind : "peach";
 	const progress = nextAt === null ? 1 : (growth - stageStart) / (nextAt - stageStart);
 	const [from, to] = SIZES[kind][stage];
 	const size = from + (to - from) * progress;
 	return (
-		<svg viewBox="42 2 116 158" preserveAspectRatio="xMidYMax meet" aria-hidden="true" className={styles.picture}>
-			<rect x="-200" y="-140" width="600" height="300" className={styles.sky} />
+		<svg viewBox="42 2 116 158" preserveAspectRatio={`${align} meet`} aria-hidden="true" className={styles.picture}>
+			<rect x="-600" y="-140" width="1200" height="300" className={styles.sky} />
 			<g className={styles.stars}>{[[58, 16], [82, 40], [116, 12], [48, 58], [152, 52], [-20, 20], [220, 18]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.3" />)}</g>
 			<circle cx="142" cy="22" r="12" className={styles.sun} />
 			{/* Covers part of the sun to make a crescent moon at night. */}
 			<circle cx="136" cy="18" r="10" className={styles.moonShade} />
 			{[[62, 24], [-8, 48], [212, 40]].map(([x, y]) => <g key={x} className={styles.cloud}><ellipse cx={x} cy={y} rx="14" ry="6" /><ellipse cx={x + 7} cy={y - 5} rx="9" ry="6" /></g>)}
-			<path d="M-200 112Q-130 88 -60 110T60 108T200 104T400 108V160H-200Z" className={styles.hill} />
-			<rect x="-200" y="142" width="600" height="18" className={styles.ground} />
-			<rect x="-200" y="142" width="600" height="3" className={styles.groundTop} />
+			<path d="M-600 112H-200Q-130 88 -60 110T60 108T200 104T400 108V160H-600Z" className={styles.hill} />
+			<rect x="-600" y="142" width="1200" height="18" className={styles.ground} />
+			<rect x="-600" y="142" width="1200" height="3" className={styles.groundTop} />
+			<g className={styles.grass}>{GRASS.map(([x, height]) => <path key={x} d={`M${x - 5} 145q0 ${-6 * height} -3 ${-9 * height}q5 ${3 * height} 5 ${6 * height}q0 ${-8 * height} 2 ${-12 * height}q3 ${6 * height} 2 ${11 * height}q1 ${-5 * height} 6 ${-8 * height}q-3 ${5 * height} -2 ${12 * height}z`} />)}</g>
 			<g key={`${kind}-${stage}`} className={styles.size} style={{ transform: `translate(100px, 114px) scale(${size}) translate(-100px, -114px)` }}>
 				<g key={watered} className={watered && growth > stageStart ? styles.nudge : styles.plant}>
 					<Plant kind={kind} stage={stage} progress={progress} />

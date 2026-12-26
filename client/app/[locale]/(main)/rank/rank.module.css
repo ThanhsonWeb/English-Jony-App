@@ -198,6 +198,7 @@
 .leaderboardRow > * { transition: background .18s; }
 .leaderboardRow:hover > * { background: var(--sj-hover); }
 .rankNumber { color: var(--sj-text-secondary); font-size: 0.9375rem; }
+.rankNumber span { display: inline-block; min-width: 34px; text-align: center; font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .rowUser { display: flex; align-items: center; gap: 18px; min-width: 0; }
 .userName { overflow-wrap: anywhere; }
 .rowLevel { color: color-mix(in srgb, var(--sj-brand-text) 78%, var(--sj-text-secondary)); white-space: nowrap; font-size: 0.75rem; font-variant-numeric: tabular-nums; }
@@ -206,7 +207,6 @@
 .leaderboard .currentUser > * { background: color-mix(in srgb, var(--sj-primary) 12%, var(--rank-panel)); border-color: var(--sj-primary); }
 .leaderboard .currentUser > :first-child, .leaderboard .currentUser > :last-child { border-color: var(--sj-primary); }
 .currentUser .rankNumber, .currentUser .streak { color: var(--sj-brand-text); }
-.currentUser .rankNumber { font-weight: 700; }
 .statusMessage { padding: 20px; text-align: center; color: var(--sj-text-secondary); }
 .statusMessage button { margin-top: 10px; padding: 7px 16px; border: 1px solid var(--sj-border); border-radius: 20px; background: var(--sj-primary-soft); color: var(--sj-brand-text); cursor: pointer; }
 .profileTrigger { display: inline-flex; align-items: center; gap: 18px; min-width: 0; color: inherit; text-align: left; cursor: pointer; }
@@ -217,14 +217,6 @@
 .profileDialog { position: relative; width: min(420px, 100%); max-height: calc(100dvh - 32px); overflow-y: auto; border: 1px solid var(--sj-border); border-radius: 20px; padding: 24px; background: var(--sj-surface); color: var(--sj-text); box-shadow: 0 24px 70px rgb(0 0 0 / 35%); }
 .profileClose { position: absolute; top: 16px; right: 16px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: var(--sj-text-secondary); cursor: pointer; }
 .profileClose:hover { background: var(--sj-hover); color: var(--sj-text); }
-.profileEyebrow { margin: 0 42px 18px 0; color: var(--sj-text-secondary); font-size: 0.8125rem; }
-.profileIdentity { display: flex; align-items: center; gap: 16px; min-width: 0; }
-.profileIdentity .avatarLarge { width: 64px; height: 64px; border: 2px solid var(--sj-primary); box-shadow: none; font-size: 1.5625rem; }
-.profileIdentity h2 { min-width: 0; margin: 0; font-size: 1.25rem; font-weight: 700; overflow-wrap: anywhere; }
-.profileStats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 22px 0 0; }
-.profileStats > div { min-width: 0; padding: 12px; border: 1px solid var(--sj-border); border-radius: 12px; background: var(--sj-surface-muted); }
-.profileStats dt { color: var(--sj-text-secondary); font-size: 0.75rem; }
-.profileStats dd { margin: 5px 0 0; font-size: 1.0625rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .profileStatus { margin: 22px 0 0; color: var(--sj-text-secondary); font-size: 0.875rem; }
 .profileStatus button { margin-top: 12px; padding: 8px 14px; border-radius: 10px; background: var(--sj-primary-soft); color: var(--sj-brand-text); cursor: pointer; }
 
@@ -393,7 +385,16 @@
 .winner { min-height: 190px; padding-top: 18px; }
 .topCard h3 { font-size: 0.875rem; }
 .topStats { gap: 6px; flex-direction: column; }
-.compactMedal { position: absolute; top: 9px; left: 9px; display: grid; place-items: center; width: 28px; height: 28px; color: var(--medal); }
+.compactMedal { position: absolute; top: 6px; left: 8px; width: 34px; height: 39px; overflow: visible; filter: drop-shadow(0 2px 2px rgb(0 0 0 / 25%)); }
+/* Medals keep bright metal colours in every theme. */
+.topCard { --metal: #b9cbdc; --metal-deep: #5f7a93; --metal-light: #e8f1f8; }
+.topCard[data-medal="gold"] { --metal: #ffc61a; --metal-deep: #b97800; --metal-light: #ffe680; }
+.topCard[data-medal="bronze"] { --metal: #e09a61; --metal-deep: #98552a; --metal-light: #fbcfa6; }
+.medalRibbon { fill: var(--metal-deep); }
+.medalRim { fill: var(--metal); }
+.medalFace { fill: var(--metal-light); }
+.medalShine { fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; opacity: .9; }
+.compactMedal text { fill: var(--metal-deep); font-size: 18px; font-weight: 900; text-anchor: middle; }
 .avatarLarge, .winner .avatarLarge { width: 64px; height: 64px; font-size: 1.5rem; }
 .leaderboardPanel { padding: 0; border: 0; background: transparent; }
 .leaderboard { border-spacing: 0 8px; }
@@ -418,9 +419,8 @@
  .winner { min-height: 174px; }
  .avatarLarge, .winner .avatarLarge { width: 48px; height: 48px; font-size: 1.125rem; }
  .topCard h3 { font-size: 0.75rem; }
- .compactMedal { top: 5px; left: 5px; width: 22px; height: 22px; }
- .compactMedal img, .compactMedal svg { width: 22px; height: 22px; }
- .leaderboard th:first-child, .leaderboard td:first-child { width: 38px; }
+ .compactMedal { top: 3px; left: 5px; width: 26px; height: 30px; }
+  .leaderboard th:first-child, .leaderboard td:first-child { width: 38px; }
  .leaderboard th:last-child, .leaderboard td:last-child { width: 83px; padding-right: 7px; font-size: 0.75rem; }
  .leaderboard th, .leaderboard td { padding: 7px 5px; }
  .rowUser, .profileTrigger { gap: 5px; }
@@ -452,16 +452,9 @@
 .profileDialog { width: min(420px, 100%); max-height: calc(100dvh - 32px); padding: 24px; border-radius: 20px; background: var(--sj-surface); color: var(--sj-text); border-color: var(--sj-border); isolation: isolate; animation: profile-dialog-enter 200ms ease both; }
 .profileBackdrop[data-closing="true"] { animation: profile-backdrop-enter 200ms ease reverse both; }
 .profileBackdrop[data-closing="true"] .profileDialog { animation: profile-dialog-enter 200ms ease reverse both; }
-.profileBanner { position: absolute; z-index: -1; inset: 0 0 auto; height: 108px; background: linear-gradient(115deg, color-mix(in srgb, var(--sj-primary) 20%, transparent), color-mix(in srgb, var(--sj-primary) 5%, transparent), transparent); pointer-events: none; }
 .profileClose { z-index: 1; border-radius: 50%; background: var(--sj-surface-muted); }
-.profileEyebrow { margin-bottom: 16px; }
-.profileIdentity .avatarLarge { width: 64px; height: 64px; flex-shrink: 0; border: 2px solid var(--sj-surface); box-shadow: 0 0 0 2px color-mix(in srgb, var(--sj-primary) 40%, transparent); }
 .profileName { min-width: 0; }
 .profileLevel { display: inline-block; margin-top: 7px; padding: 3px 9px; border-radius: 8px; background: color-mix(in srgb, var(--sj-primary) 15%, transparent); color: var(--sj-brand-text); font-size: 0.75rem; font-weight: 700; }
-.profileStats > div { background: color-mix(in srgb, var(--sj-surface-muted) 50%, var(--sj-surface)); }
-.profileStats dt { display: flex; align-items: center; gap: 6px; line-height: 1.4; }
-.profileStats dt svg { flex-shrink: 0; color: var(--sj-brand-text); }
-.profileStats .profileHighlight dd { color: var(--sj-brand-text); }
 @media (max-width: 639px) { .profileBackdrop { align-items: center; padding: 16px; } .profileDialog { width: min(420px, 100%); max-height: calc(100dvh - 32px); padding: 22px 20px; border-radius: 20px; } }
 @media (prefers-reduced-motion: reduce) { .profileBackdrop, .profileDialog, .profileBackdrop[data-closing="true"], .profileBackdrop[data-closing="true"] .profileDialog { animation: none; } }
 /* Side card accents follow the current theme tokens. */
@@ -547,44 +540,46 @@
 .statusMessage button { border-bottom-width: 4px; }
 .studyAction:active { transform: translateY(2px); }
 
-.chaseCard { margin-block: 14px; padding: 18px 20px; border: 1px solid color-mix(in srgb, var(--rank-gold) 50%, var(--sj-border)); border-radius: 16px; background: linear-gradient(100deg, color-mix(in srgb, var(--rank-gold) 16%, var(--sj-surface)), var(--rank-panel) 80%); }
-.chaseCard h2 { font-size: 1.0625rem; font-weight: 600; line-height: 1.45; overflow-wrap: anywhere; }
+.chaseCard { margin-block: 12px; padding: 12px 16px; border: 1px solid color-mix(in srgb, var(--rank-gold) 50%, var(--sj-border)); border-radius: 16px; background: linear-gradient(100deg, color-mix(in srgb, var(--rank-gold) 16%, var(--sj-surface)), var(--rank-panel) 80%); }
+.chaseCard h2 { font-size: 0.9375rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 .chaseCard h2 b { font-weight: 800; color: var(--rank-gold); }
 .chaseCard p { margin-top: 8px; font-size: 0.8125rem; line-height: 1.5; color: var(--sj-text-secondary); }
-.chaseFooter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-top: 10px; }
+.chaseFooter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin-top: 6px; }
 .chaseCard .chaseFooter p { flex: 1 1 180px; margin: 0; }
-.chaseAction { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; padding: 0 12px 0 16px; border: 1px solid color-mix(in srgb, var(--rank-gold) 65%, transparent); border-radius: 12px; background: color-mix(in srgb, var(--rank-gold) 20%, var(--sj-surface)); color: var(--sj-text); font-size: 0.875rem; font-weight: 700; white-space: nowrap; transition: background .18s; }
+.chaseAction { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 36px; padding: 0 10px 0 14px; border: 1px solid color-mix(in srgb, var(--rank-gold) 65%, transparent); border-radius: 10px; background: color-mix(in srgb, var(--rank-gold) 20%, var(--sj-surface)); color: var(--sj-text); font-size: 0.8125rem; font-weight: 700; white-space: nowrap; transition: background .18s; }
 .chaseAction:hover { background: color-mix(in srgb, var(--rank-gold) 32%, var(--sj-surface)); }
 .chaseAction:focus-visible { outline: 2px solid var(--rank-gold); outline-offset: 2px; }
-.chaseProgress { display: block; width: 100%; height: 8px; margin-top: 11px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.chaseProgress { display: block; width: 100%; height: 6px; margin-top: 8px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
 .chaseProgress::-webkit-progress-bar { background: var(--sj-surface-muted); }
 .chaseProgress::-webkit-progress-value { background: var(--rank-gold); border-radius: 20px; }
 .chaseProgress::-moz-progress-bar { background: var(--rank-gold); border-radius: 20px; }
 
 .questSummary { margin-top: 4px; font-size: 0.75rem; color: var(--sj-text-secondary); }
-.questList { display: grid; gap: 4px; margin: 10px 0 0; padding: 0; list-style: none; }
-.questWater { display: flex; align-items: center; justify-content: flex-end; gap: 2px; font-size: 0.75rem; color: color-mix(in srgb, #2f9fe0 70%, var(--sj-text)); }
-.questArrow { flex-shrink: 0; margin-left: -4px; color: var(--sj-text-secondary); transition: transform .18s; }
-.quest:hover .questArrow { transform: translateX(2px); }
-.questReward { flex-shrink: 0; min-width: 32px; text-align: right; font-size: 0.875rem; font-weight: 700; color: var(--sj-brand-text); }
+.questHead { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.questTime { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; font-size: 0.8125rem; font-weight: 700; color: color-mix(in srgb, #f59e0b 65%, var(--sj-text)); }
+.questList { margin: 10px 0 0; padding: 0; list-style: none; }
+.questList li + li { border-top: 1px solid var(--sj-border); }
+.questReward { flex-shrink: 0; font-size: 0.8125rem; font-weight: 700; color: var(--sj-brand-text); }
 .questGift { margin-top: 12px; padding: 11px 13px; border-radius: 12px; font-size: 0.8125rem; font-weight: 600; line-height: 1.45; background: color-mix(in srgb, var(--rank-violet) 16%, var(--sj-surface)); color: color-mix(in srgb, var(--rank-violet) 45%, var(--sj-text)); }
-.quest { display: flex; align-items: center; gap: 10px; padding: 8px 6px; margin-inline: -6px; border-radius: 12px; transition: background .18s; }
+.quest { display: flex; align-items: center; gap: 12px; padding: 12px 6px; margin-inline: -6px; border-radius: 12px; transition: background .18s; }
 .quest:hover { background: var(--sj-hover); }
-.quest:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
-.questIcon { display: grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; border-radius: 12px; font-size: 1.125rem; color: var(--sj-text-secondary); background: var(--sj-surface-muted); }
-.quest[data-done="true"] .questIcon { color: #fff; background: var(--sj-primary); }
+.quest:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: -2px; }
+.questIcon { display: grid; place-items: center; width: 40px; flex-shrink: 0; font-size: 1.875rem; line-height: 1; }
 .questBody { display: block; min-width: 0; flex: 1; }
-.questLine { display: flex; justify-content: space-between; gap: 8px; font-size: 0.8125rem; font-weight: 600; line-height: 1.4; }
-.questLine small { flex-shrink: 0; font-weight: 400; color: var(--sj-text-secondary); }
-.questProgress { display: block; width: 100%; height: 6px; margin-top: 6px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.questLine { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 0.875rem; font-weight: 700; line-height: 1.4; }
+.questTrack { position: relative; display: flex; align-items: center; height: 32px; margin-top: 4px; }
+.questProgress { display: block; width: calc(100% - 14px); height: 20px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
 .questProgress::-webkit-progress-bar { background: var(--sj-surface-muted); }
-.questProgress::-webkit-progress-value { background: var(--sj-primary); border-radius: 20px; }
-.questProgress::-moz-progress-bar { background: var(--sj-primary); border-radius: 20px; }
+.questProgress::-webkit-progress-value { background: color-mix(in srgb, var(--sj-brand-text) 40%, var(--sj-surface-muted)); border-radius: 20px; }
+.questProgress::-moz-progress-bar { background: color-mix(in srgb, var(--sj-brand-text) 40%, var(--sj-surface-muted)); border-radius: 20px; }
+.questCount { position: absolute; inset: 0 14px 0 0; display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; color: var(--sj-text); }
+.questPrize { position: absolute; right: 0; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; border: 2px solid var(--sj-border); background: var(--sj-surface); font-size: 1rem; }
+.quest[data-done="true"] .questPrize { color: #fff; border-color: var(--sj-primary); background: var(--sj-primary); }
 .badgeList { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
 .badgeList li { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 0.6875rem; line-height: 1.35; }
-.badgeIcon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; font-size: 1.375rem; border: 2px solid var(--sj-brand-text); background: var(--sj-primary-soft); }
+.badgeIcon { width: 60px; height: auto; max-width: 100%; aspect-ratio: 1; border-radius: 50%; }
 .badgeList li[data-earned="false"] { color: var(--sj-text-muted); }
-.badgeList li[data-earned="false"] .badgeIcon { border-color: var(--sj-border-strong); background: var(--sj-surface-muted); filter: grayscale(1); opacity: .5; }
+.badgeList li[data-earned="false"] .badgeIcon { filter: grayscale(1); opacity: .45; }
 @media (max-width: 639px) {
 	.questCard { order: 2; }
 	.chaseCard { order: 3; margin-block: 0; }
@@ -594,20 +589,22 @@
 
 /* Signed-in ranking on tablets and desktops, sized after the approved sample. Phones keep their own layout. */
 @media (min-width: 768px) {
-	.dashboard .container { max-width: 1200px; }
+	.dashboard .container { max-width: 1280px; }
 	.dashboard .pageHeader { margin-bottom: 26px; }
 	.dashboard .heading h1 { font-size: 2rem; }
 	.dashboard .periodSwitch { padding: 4px; border-radius: 14px; }
 	.dashboard .periodSwitch button { padding: 9px 18px; border-radius: 10px; font-size: 0.9375rem; }
-	.dashboard .raceLayout { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 26px; }
+	.dashboard .raceLayout { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; }
+	/* A narrower gap on tablets, where space is tight. */
+	@media (max-width: 1023px) { .dashboard .raceLayout { gap: 30px; } }
 	.dashboard .podium { display: flex; justify-content: center; align-items: flex-end; gap: 12px; margin: 0; padding: 0; }
-	.dashboard .topCard { flex: 0 1 190px; min-width: 0; min-height: 0; padding: 18px 10px; border-radius: 18px; border-color: color-mix(in srgb, var(--medal) 85%, var(--sj-border)); background: var(--sj-surface); }
+	.dashboard .topCard { flex: 0 1 190px; min-width: 0; min-height: 0; padding: 18px 10px; border-radius: 18px; border-color: color-mix(in srgb, var(--medal) 85%, var(--sj-border)); background: var(--sj-surface); overflow: visible; }
 	.dashboard .winner { padding-block: 26px; }
 	.dashboard .topCard .avatarLarge { width: 68px; height: 68px; border: 3px solid var(--medal); box-shadow: none; }
 	.dashboard .topCard h3 { max-width: 100%; margin-top: 4px; font-size: 0.9375rem; overflow-wrap: anywhere; text-align: center; }
 	.dashboard .topStats { gap: 4px; margin-top: 4px; font-size: 0.9375rem; }
 	.dashboard .topStats strong { font-weight: 400; }
-	.dashboard .compactMedal { display: none; }
+	.dashboard .compactMedal { top: 16px; left: 8px; width: min(40px, 22%); height: auto; aspect-ratio: 40 / 46; transform: none; }
 	.dashboard .chaseCard { margin-block: 22px 7px; }
 	/* Automatic layout keeps the rank column narrow once the header row is hidden. */
 	.dashboard .leaderboard { table-layout: auto; width: 100%; border-spacing: 0 9px; }
@@ -624,16 +621,58 @@
 	.dashboard .sideCard { padding: 22px; border-radius: 18px; }
 	.dashboard .sideCard h2 { font-size: 1.125rem; }
 	.dashboard .questSummary { font-size: 0.875rem; }
-	.dashboard .questList { gap: 0; margin-top: 12px; }
-	.dashboard .quest { gap: 12px; }
-	.dashboard .questIcon { width: 40px; height: 40px; font-size: 1.1875rem; }
+	.dashboard .questList { margin-top: 12px; }
 	.dashboard .questLine { font-size: 0.9375rem; }
-	.dashboard .questProgress { height: 8px; margin-top: 7px; }
-	.dashboard .questProgress::-webkit-progress-value { background: var(--sj-brand-text); }
-	.dashboard .questProgress::-moz-progress-bar { background: var(--sj-brand-text); }
-	.dashboard .questReward { min-width: 36px; font-size: 0.9375rem; }
 	.dashboard .questGift { padding: 12px 14px; font-size: 0.9375rem; }
 	.dashboard .badgeList { gap: 8px; }
 	.dashboard .badgeList li { gap: 7px; font-size: 0.75rem; }
-	.dashboard .badgeIcon { width: 54px; height: 54px; font-size: 1.5rem; }
+	.dashboard .badgeIcon { width: 72px; }
 }
+
+/* The popup opens with the learner's own plant as its cover. */
+.profileDialog { overflow-x: hidden; padding: 0; }
+.profileBanner { position: relative; height: 150px; overflow: hidden; background: linear-gradient(115deg, color-mix(in srgb, var(--sj-primary) 24%, var(--sj-surface)), color-mix(in srgb, var(--sj-primary) 8%, var(--sj-surface))); }
+.profileBanner svg { right: 56px; left: auto; width: calc(100% - 56px); }
+.profileClose { position: absolute; top: 12px; right: 12px; background: rgb(0 0 0 / 45%); color: #fff; }
+.profileClose:hover { background: rgb(0 0 0 / 65%); color: #fff; }
+.profileBody { padding: 0 24px 22px; }
+.profilePhoto { position: relative; width: max-content; margin-top: -46px; border: 4px solid var(--sj-surface); border-radius: 50%; }
+.profilePhoto .avatarLarge { width: 88px; height: 88px; border: 0; box-shadow: none; font-size: 1.875rem; }
+.profileName { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; }
+.profileName h2 { min-width: 0; margin: 0; font-size: 1.375rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
+.profileName .profileLevel { margin-top: 0; }
+.profileStreak { font-size: 0.8125rem; font-weight: 600; color: var(--sj-text-secondary); }
+.profileStats { display: flex; margin: 16px 0 0; border-radius: 14px; background: var(--sj-surface-muted); }
+.profileStats > div { display: flex; flex: 1; min-width: 0; flex-direction: column-reverse; align-items: center; justify-content: flex-end; gap: 2px; padding: 12px 6px; text-align: center; }
+.profileStats dt { font-size: 0.75rem; color: var(--sj-text-secondary); }
+.profileStats dd { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 1.1875rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.profileStats dd svg { flex-shrink: 0; color: var(--rank-gold, #d9a521); }
+.profileHeading { margin: 18px 0 0; font-size: 0.9375rem; font-weight: 700; }
+.profileBody .badgeList { margin-top: 10px; }
+@media (max-width: 639px) { .profileDialog { padding: 0; } .profileBanner { height: 128px; } .profileBody { padding: 0 18px 20px; } }
+
+/* A small sliding switch beside the title. Equal columns let the thumb move by its own width. */
+.dashboard .pageHeader { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px 16px; }
+.dashboard .periodSwitch { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 3px; border-radius: 30px; background: var(--sj-surface-muted); }
+.dashboard .periodSwitch::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: 30px; background: var(--sj-primary); transition: transform .22s ease; }
+.dashboard .periodSwitch[data-period="month"]::before { transform: translateX(100%); }
+.dashboard .periodSwitch[data-period="all"]::before { transform: translateX(200%); }
+.dashboard .periodSwitch button { position: relative; min-width: 56px; min-height: 32px; padding: 4px 10px; border-radius: 30px; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
+.dashboard .periodSwitch button[aria-pressed="true"] { background: transparent; box-shadow: none; }
+.dashboard .periodSwitch button:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 1px; }
+@media (max-width: 639px) { .dashboard .pageHeader { gap: 8px; } .dashboard .periodSwitch button { min-width: 46px; padding-inline: 6px; font-size: 0.75rem; } }
+@media (prefers-reduced-motion: reduce) { .dashboard .periodSwitch::before { transition: none; } }
+
+/* More breathing room between the title, the top three, the next step and the list. */
+@media (min-width: 768px) {
+	.dashboard .pageHeader { column-gap: 28px; }
+	.dashboard .podium { gap: 8px; }
+	.dashboard .chaseCard { margin-block: 16px 12px; }
+}
+
+/* The title row lives in the ranking column, so the switch ends where the ranking ends. */
+.dashboard .pageHeader { justify-content: space-between; }
+@media (min-width: 768px) { .dashboard .pageHeader { margin-bottom: 28px; } }
+.mainTop { min-width: 0; }
+@media (max-width: 767px) { .dashboard .mainTop { order: -1; } .dashboard .mainTop .pageHeader { margin-bottom: 0; } }
+@media (min-width: 768px) and (max-width: 1023px) { .dashboard .heading h1 { font-size: 1.5rem; gap: 8px; } .dashboard .periodSwitch button { min-width: 46px; padding-inline: 6px; } .dashboard .pageHeader { column-gap: 8px; } }

@@ -126,7 +126,8 @@ function Navigation() {
 								<Link
 									href={href}
 									aria-current={isActive ? "page" : undefined}
-									className={`group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-all duration-200 ease-out active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white"}`}
+									data-tab={icon}
+									className={`${styles.navLink} group inline-flex h-10 items-center gap-2.5 whitespace-nowrap rounded-xl border-0 px-3 text-base transition-all duration-200 ease-out active:scale-[0.98] motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 xl:px-4 ${isActive ? "bg-primary/12 font-semibold text-primary dark:bg-primary/15" : "bg-transparent font-medium text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-white/5 dark:hover:text-white"}`}
 								>
 									<NavigationIcon icon={icon} active={isActive} />
 									<span>{t(key)}</span>

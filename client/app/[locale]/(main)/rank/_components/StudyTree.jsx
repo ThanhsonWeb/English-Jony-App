@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { ChevronRight, Droplet } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
@@ -76,6 +77,20 @@ export default function StudyTree({ goals, userId, questsDone, next, refresh, t 
 		<section className={styles.card} aria-labelledby="rank-tree-title">
 			<div className={styles.scene}>
 				<TreePicture tree={tree} watered={drops} />
+				{/* The mascots keep the learner company beside the pot. */}
+				{/* He waits with the can and pours only after the learner waters. The key restarts the pour each time. */}
+				<span key={`boy-${drops}`} className={styles.boy} data-pouring={drops > 0 || undefined} aria-hidden="true">
+					<Image className={styles.ready} src="/images/garden/boy-wait.webp" width={240} height={360} alt="" unoptimized />
+					{/* Closed eyelids only, shown for a moment to blink. */}
+					<Image className={styles.lids} src="/images/garden/boy-blink.webp" width={240} height={360} alt="" unoptimized />
+					<Image className={styles.pouring} src="/images/garden/boy.webp" width={212} height={360} alt="" unoptimized />
+					{drops > 0 && <span className={styles.pour}><i /><i /><i /><i /></span>}
+				</span>
+				<span className={styles.cat} aria-hidden="true">
+					{/* The drawing smiles with closed eyes; the open eyes sit on top and hide to blink. */}
+					<Image src="/images/garden/cat.webp" width={275} height={325} alt="" unoptimized />
+					<Image className={styles.catEyes} src="/images/garden/cat-eyes.webp" width={275} height={325} alt="" unoptimized />
+				</span>
 				{drops > 0 && <span key={drops} className={styles.splash} aria-hidden="true"><i /><i /><i /></span>}
 			</div>
 			<div className={styles.body}>
@@ -98,7 +113,7 @@ export default function StudyTree({ goals, userId, questsDone, next, refresh, t 
 				</button>}
 				{failed ? <p role="alert" className={styles.error}>{t("treeError")}</p>
 					: finished ? tree.water > 0 && <p className={styles.hint}>{t("treeSpare", { count: tree.water })}</p>
-						: !tree.water && <p className={styles.hint}>{questsDone ? t("treeTomorrow") : next ? t("treeNextQuest", { quest: next.name }) : t("treeEmpty")}</p>}
+						: !tree.water && !getWater && <p className={styles.hint}>{questsDone ? t("treeTomorrow") : t("treeEmpty")}</p>}
 				{tree.kind && <Link href="/rank/garden" className={styles.gardenLink}>{t("gardenLink", { count: tree.finished })}<ChevronRight size={16} aria-hidden="true" /></Link>}
 			</div>
 			{picking && <SeedPicker tree={tree} t={t} onPlanted={planted} onStale={() => refresh(true)}
