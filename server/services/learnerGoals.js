@@ -81,6 +81,8 @@ async function todayActivity(user, now) {
 }
 
 const finishedQuests = (quests, today) => quests.filter(({ source, goal }) => today[source] >= goal).map(({ id }) => id);
+// Finishing the whole set gives one extra drop.
+const waterIds = (quests, questIds) => (questIds.length === quests.length ? [...questIds, "all"] : questIds);
 
 // Gives the tree its water, then pays the bonus once per Vietnam day when all three quests are done. It runs after a
 // learning action has been saved, so a failure here must never break that action.
@@ -90,7 +92,7 @@ async function claimQuestBonus(userId, { now = new Date() } = {}) {
 		const day = vietnamDay(now);
 		const quests = questsForDay(day);
 		const questIds = finishedQuests(quests, today);
-		await grantQuestWater(userId, { day, questIds });
+		await grantQuestWater(userId, { day, questIds: waterIds(quests, questIds) });
 		if (today.bonus || questIds.length < quests.length) return 0;
 		const result = await awardXp({
 			userId, awardKey: `quest:${day}`, sourceType: "daily_quest", sourceId: day, amount: QUEST_BONUS_XP,
@@ -136,7 +138,7 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 	const { dialogue, vocabulary, speaking, bonus } = today;
 	const day = vietnamDay(now);
 	const quests = questsForDay(day);
-	await grantQuestWater(user, { day, questIds: finishedQuests(quests, today) });
+	await grantQuestWater(user, { day, questIds: waterIds(quests, finishedQuests(quests, today)) });
 	return {
 		// The three plain counts stay for pages that loaded before the quests started rotating.
 		today: {

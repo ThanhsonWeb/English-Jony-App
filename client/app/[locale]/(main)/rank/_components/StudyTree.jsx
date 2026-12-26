@@ -16,7 +16,7 @@ const Leaf = ({ x, y, turn, size = 1, fill = "#4caf6d" }) => (
 	<path d="M0 0C6-11 20-12 27-4 20 6 8 7 0 0Z" fill={fill} transform={`translate(${x} ${y}) rotate(${turn}) scale(${size})`} />
 );
 
-// Fixed daylight colours: the picture is a small window scene and looks the same in every theme.
+// A small window scene: day, warm evening or night, coloured by the theme in the stylesheet.
 // The view box holds the whole plant; the scenery runs past it to fill wide and tall frames.
 function TreePicture({ tree, watered }) {
 	const { stage, growth, stageStart, nextAt } = tree;
@@ -26,12 +26,15 @@ function TreePicture({ tree, watered }) {
 	const buds = stage === 3 ? FLOWERS.slice(0, Math.floor(progress * (FLOWERS.length + 1))) : [];
 	return (
 		<svg viewBox="42 2 116 158" preserveAspectRatio="xMidYMax meet" aria-hidden="true" className={styles.picture}>
-			<rect x="-200" y="-140" width="600" height="300" fill="#bfe6f5" />
-			<circle cx="142" cy="22" r="12" fill="#ffd873" />
-			{[[62, 24], [-8, 48], [212, 40]].map(([x, y]) => <g key={x} fill="#fff" opacity=".85"><ellipse cx={x} cy={y} rx="14" ry="6" /><ellipse cx={x + 7} cy={y - 5} rx="9" ry="6" /></g>)}
-			<path d="M-200 112Q-130 88 -60 110T60 108T200 104T400 108V160H-200Z" fill="#a5d8a7" />
-			<rect x="-200" y="142" width="600" height="18" fill="#c79a6b" />
-			<rect x="-200" y="142" width="600" height="3" fill="#dcb489" />
+			<rect x="-200" y="-140" width="600" height="300" className={styles.sky} />
+			<g className={styles.stars}>{[[58, 16], [82, 40], [116, 12], [48, 58], [152, 52], [-20, 20], [220, 18]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.3" />)}</g>
+			<circle cx="142" cy="22" r="12" className={styles.sun} />
+			{/* Covers part of the sun to make a crescent moon at night. */}
+			<circle cx="136" cy="18" r="10" className={styles.moonShade} />
+			{[[62, 24], [-8, 48], [212, 40]].map(([x, y]) => <g key={x} className={styles.cloud}><ellipse cx={x} cy={y} rx="14" ry="6" /><ellipse cx={x + 7} cy={y - 5} rx="9" ry="6" /></g>)}
+			<path d="M-200 112Q-130 88 -60 110T60 108T200 104T400 108V160H-200Z" className={styles.hill} />
+			<rect x="-200" y="142" width="600" height="18" className={styles.ground} />
+			<rect x="-200" y="142" width="600" height="3" className={styles.groundTop} />
 			<g key={stage} className={styles.size} style={{ transform: `translate(100px, 114px) scale(${size}) translate(-100px, -114px)` }}>
 			<g key={watered} className={watered && growth > stageStart ? styles.nudge : styles.plant}>
 				{stage === 0 && <><ellipse cx="100" cy="102" rx="11" ry="8" fill="#b9824f" /><path d="M94 99q5-4 10-1" stroke="#e3b98a" strokeWidth="2" fill="none" strokeLinecap="round" /><path d="M100 95Q99 90 103 87" stroke="#4caf6d" strokeWidth="3" fill="none" strokeLinecap="round" /></>}

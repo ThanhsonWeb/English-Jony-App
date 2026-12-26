@@ -1,6 +1,24 @@
 /* Phones: small picture beside the text. From 768px the picture sits on top. */
 .card { display: grid; order: 2; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; min-width: 0; padding: 14px; border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border)); border-radius: 16px; background: var(--sj-surface); box-shadow: 0 8px 24px -20px var(--sj-shadow-color); }
 .scene { position: relative; overflow: hidden; min-height: 124px; border-radius: 12px; }
+.sky, .moonShade { fill: #bfe6f5; }
+.sun { fill: #ffd873; }
+.cloud { fill: #fff; opacity: .85; }
+.hill { fill: #a5d8a7; }
+.ground { fill: #c79a6b; }
+.groundTop { fill: #dcb489; }
+.stars, .moonShade { display: none; }
+:global(html[data-theme="cream"]) :is(.sky, .moonShade) { fill: #f8e3bd; }
+:global(html[data-theme="cream"]) .sun { fill: #f6b450; }
+:global(html[data-theme="cream"]) .hill { fill: #b7cf94; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) :is(.sky, .moonShade) { fill: #1d2b4a; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .sun { fill: #f4ebc0; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .cloud { fill: #8ea2c8; opacity: .22; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .hill { fill: #25503f; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .ground { fill: #4d3a2b; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .groundTop { fill: #68503a; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) :is(.stars, .moonShade) { display: inline; fill-opacity: 1; }
+:global(html:is([data-theme="dark"], [data-theme="black"])) .stars { fill: #e8edff; opacity: .8; }
 .picture { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .plant { transform-box: fill-box; transform-origin: 50% 100%; animation: plant-grow 600ms cubic-bezier(.2, 1.4, .4, 1) both; }
 .size { transition: transform 600ms cubic-bezier(.2, 1.4, .4, 1) 450ms; }

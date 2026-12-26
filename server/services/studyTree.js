@@ -9,7 +9,7 @@ const transactionOptions = {
 	writeConcern: { w: "majority" },
 };
 // Growth needed for each stage: seed, sprout, small plant, big tree, in bloom.
-const STAGE_GROWTH = [0, 3, 15, 45, 100];
+const STAGE_GROWTH = [0, 3, 10, 25, 50];
 
 function describeTree(tree) {
 	const water = tree?.water ?? 0;
@@ -25,7 +25,7 @@ const unpaidQuests = (tree, day, questIds) => {
 	return questIds.filter(id => !paid.includes(id));
 };
 
-// One drop per finished quest, once. It runs after learning was saved, so it never throws.
+// One drop per id, once a day: each finished quest, and "all" for the whole set. It runs after learning was saved, so it never throws.
 async function grantQuestWater(userId, { day, questIds }) {
 	try {
 		if (!questIds.length || !unpaidQuests(await StudyTree.findOne({ user: userId }).lean(), day, questIds).length) return;

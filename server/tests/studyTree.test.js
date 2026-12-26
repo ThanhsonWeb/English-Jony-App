@@ -34,9 +34,9 @@ beforeEach(async () => {
 });
 
 test("stages start at their thresholds and the last one has no next", () => {
-	assert.deepEqual([0, 2, 3, 14, 15, 44, 45, 99, 100, 500].map(growth => describeTree({ growth }).stage), [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
+	assert.deepEqual([0, 2, 3, 9, 10, 24, 25, 49, 50, 500].map(growth => describeTree({ growth }).stage), [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
 	assert.deepEqual(describeTree(null), { water: 0, growth: 0, stage: 0, stageStart: 0, nextAt: 3 });
-	assert.equal(describeTree({ growth: 100 }).nextAt, null);
+	assert.equal(describeTree({ growth: 50 }).nextAt, null);
 });
 
 test("a finished quest gives one drop, once, and unfinished ones give none", async () => {
@@ -49,6 +49,10 @@ test("a finished quest gives one drop, once, and unfinished ones give none", asy
 	for (const word of ["a", "b", "c"]) await recordQuestActivity(user._id, "questWriting", word, { now: NOW });
 	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).tree.water, 2);
 	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).tree.water, 2);
+	// The last quest gives its own drop and one more for the whole set, once.
+	for (const sentence of ["a", "b", "c"]) await recordQuestActivity(user._id, "questSentences", sentence, { now: NOW });
+	await Promise.all([1, 2, 3].map(() => claimQuestBonus(user._id, { now: NOW })));
+	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).tree.water, 4);
 	assert.equal((await getTree(other._id)).water, 0);
 });
 
@@ -71,7 +75,7 @@ test("watering uses only the signed-in learner's drops, even with fast clicks, a
 	assert.equal((await water(other)).status, 409);
 	const results = await Promise.all([1, 2, 3, 4, 5].map(() => water(user)));
 	assert.deepEqual(results.map(result => result.status).sort(), [200, 200, 200, 409, 409]);
-	assert.deepEqual(await getTree(user._id), { water: 0, growth: 3, stage: 1, stageStart: 3, nextAt: 15 });
+	assert.deepEqual(await getTree(user._id), { water: 0, growth: 3, stage: 1, stageStart: 3, nextAt: 10 });
 	assert.equal((await User.findById(user._id).lean()).totalXp ?? 0, 0);
 });
 

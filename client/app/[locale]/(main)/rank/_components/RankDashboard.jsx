@@ -166,7 +166,7 @@ function RankQuests({ today, givesWater, t }) {
 					</Link></li>;
 				})}
 			</ul>
-			<p className={styles.questGift}><span aria-hidden="true">🎁 </span>{t(today.bonus ? "questBonusEarned" : "questBonus", { kn: 50 })}</p>
+			<p className={styles.questGift}><span aria-hidden="true">🎁 </span>{t(today.bonus ? "questBonusEarned" : "questBonus", { kn: 50, water: givesWater ? "yes" : "no" })}</p>
 		</section>
 	);
 }

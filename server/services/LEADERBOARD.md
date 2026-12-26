@@ -103,9 +103,9 @@ XP changes are included.
 `today` (`dialogue`, `vocabulary`, `speaking`, `bonus`; Vietnam day) and `badges`
 (`longestStreak`, `masteredWords`, `spokenSentences`, `toppedAWeek`) and `tree`.
 
-The tree: each finished quest gives 1 drop of water (once a day, kept until used), and
+The tree: each finished quest gives 1 drop of water, and all three give 1 more (once a day, kept until used), and
 `POST /api/v1/leaderboard/tree/water` turns 1 drop into 1 growth (409 when there is none). Stages
-start at 0, 3, 15, 45 and 100 growth. Water is granted after each learning action; reading the goals
+start at 0, 3, 10, 25 and 50 growth. Water is granted after each learning action; reading the goals
 also adds any drop that was missed. The tree never shrinks and gives no XP.
 
 Each Vietnam day everyone gets the same three quests, one per group (`questsForDay`): dialogue
