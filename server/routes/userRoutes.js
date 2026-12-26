@@ -1,7 +1,7 @@
 const express = require("express");
 const { rateLimit } = require("express-rate-limit");
 const path = require("node:path");
-const { getAllUsers, getMe, updateAvatar, updateTheme, updateLanguage, requestAccountDeletion } = require("../controllers/userController");
+const { getAllUsers, getMe, updateAvatar, updateTheme, updateLanguage, requestAccountDeletion, getProInterest, saveProInterest } = require("../controllers/userController");
 const { localAvatarDirectory } = require("../services/avatarUpload");
 const { recoveryIpLimiter } = require("../middleware/recoveryRateLimit");
 const {
@@ -38,6 +38,7 @@ const avatarLimiter = rateLimit({
 router.get("/me", protect, getMe);
 router.patch("/theme", protect, updateTheme);
 router.patch("/language", protect, updateLanguage);
+router.route("/pro-interest").get(protect, getProInterest).post(protect, saveProInterest);
 router.get("/avatar-files/:filename", (req, res, next) => {
 	if (process.env.NODE_ENV !== "development" ||
 		!/^user_[0-9a-f]{24}_[0-9a-f-]{36}\.(jpg|png|webp)$/.test(req.params.filename)) {

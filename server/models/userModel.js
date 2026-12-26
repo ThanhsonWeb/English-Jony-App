@@ -95,6 +95,9 @@ const userSchema = new mongoose.Schema(
 			},
 		},
 
+		// When the learner said they would like a paid Pro plan. No payment is involved.
+		proInterestAt: { type: Date, select: false },
+
 		passwordChangedAt: Date,
 		passwordSessionVersion: String,
 		passwordResetToken: String,

@@ -5,7 +5,7 @@ import AuthButtons from "./AuthButtons";
 import { useAuth } from "../_contexts/AuthContext";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { useEffect, useRef, useState } from "react";
-import { User, LogOut, MessageSquare, MessageSquareText, ChevronDown, ALargeSmall } from "lucide-react";
+import { User, LogOut, MessageSquare, MessageSquareText, ChevronDown, ALargeSmall, Sparkles } from "lucide-react";
 import { OPEN_FEEDBACK_EVENT } from "./FeedbackWidget";
 import TextSizeSelector from "./TextSizeSelector";
 import ThemeSelector from "./ThemeSelector";
@@ -140,6 +140,16 @@ function Header() {
 										>
 											<User size={18} />
 											{t("profile")}
+										</button>
+										<button
+											onClick={() => {
+												setIsDropdownOpen(false);
+												router.push("/pro");
+											}}
+											className="flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm text-secondary transition hover:bg-surface-muted hover:text-main"
+										>
+											<Sparkles size={18} aria-hidden="true" className="text-amber-500" />
+											{t("pro")}
 										</button>
 										<button
 											onClick={() => {

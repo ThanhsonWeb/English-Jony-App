@@ -37,6 +37,35 @@ exports.getMe = catchAsync(async (req, res, next) => {
 	});
 });
 
+// Whether this learner asked about Pro. Admins also see who did.
+exports.getProInterest = catchAsync(async (req, res) => {
+	const me = await User.findById(req.user.id).select("+proInterestAt").lean();
+	const data = { interested: Boolean(me?.proInterestAt) };
+	if (req.user.role === "admin") {
+		const asked = { proInterestAt: { $exists: true } };
+		const [total, users] = await Promise.all([
+			User.countDocuments(asked),
+			User.find(asked).select("name email +proInterestAt").sort({ proInterestAt: -1 }).limit(50).lean(),
+		]);
+		data.total = total;
+		data.users = users.map(user => ({ name: user.name, email: user.email, at: user.proInterestAt }));
+	}
+	res.status(200).json({ status: "success", data });
+});
+
+exports.saveProInterest = catchAsync(async (req, res) => {
+	await mongoose.connection.transaction(async session => {
+		await fenceActiveAccountWrite(req.user.id, session);
+		// The first press keeps its date; later presses change nothing.
+		await User.updateOne(
+			{ _id: req.user.id, proInterestAt: { $exists: false } },
+			{ $set: { proInterestAt: new Date() } },
+			{ session },
+		);
+	}, ACCOUNT_WRITE_TRANSACTION_OPTIONS);
+	res.status(200).json({ status: "success", data: { interested: true } });
+});
+
 exports.updateTheme = catchAsync(async (req, res, next) => {
 	const { theme, expectedUserId } = req.body || {};
 	if (typeof theme !== "string" || !User.schema.path("theme").enumValues.includes(theme)) {
