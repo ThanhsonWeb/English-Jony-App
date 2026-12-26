@@ -6,6 +6,7 @@ import { ChevronRight, Droplet } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { resourceCache } from "@/app/_lib/resourceCache.mjs";
+import CatWord from "./CatWord";
 import SeedPicker from "./SeedPicker";
 import TreePicture, { TREE_NAMES } from "./TreePicture";
 import styles from "../study-tree.module.css";
@@ -91,6 +92,7 @@ export default function StudyTree({ goals, userId, questsDone, next, refresh, t 
 					<Image src="/images/garden/cat.webp" width={275} height={325} alt="" unoptimized />
 					<Image className={styles.catEyes} src="/images/garden/cat-eyes.webp" width={275} height={325} alt="" unoptimized />
 				</span>
+				<CatWord userId={userId} t={t} />
 				{drops > 0 && <span key={drops} className={styles.splash} aria-hidden="true"><i /><i /><i /></span>}
 			</div>
 			<div className={styles.body}>
@@ -115,8 +117,7 @@ export default function StudyTree({ goals, userId, questsDone, next, refresh, t 
 					{!tree.water && <span id="rank-water-tip" role="tooltip" className={styles.tip}>{t(questsDone ? "treeTipTomorrow" : "treeTipQuest")}</span>}
 				</div>}
 				{failed ? <p role="alert" className={styles.error}>{t("treeError")}</p>
-					: finished ? tree.water > 0 && <p className={styles.hint}>{t("treeSpare", { count: tree.water })}</p>
-						: !tree.water && !getWater && <p className={styles.hint}>{questsDone ? t("treeTomorrow") : t("treeEmpty")}</p>}
+					: finished && tree.water > 0 && <p className={styles.hint}>{t("treeSpare", { count: tree.water })}</p>}
 				{tree.kind && <Link href="/rank/garden" className={styles.gardenLink}>{t("gardenLink", { count: tree.finished })}<ChevronRight size={16} aria-hidden="true" /></Link>}
 			</div>
 			{picking && <SeedPicker tree={tree} t={t} onPlanted={planted} onStale={() => refresh(true)}

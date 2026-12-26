@@ -50,7 +50,8 @@
 	85% { opacity: 1; }
 	100% { opacity: 0; transform: translate(33px, 13px) rotate(-15deg); }
 }
-.cat { right: 8%; height: 40%; aspect-ratio: 275 / 325; }
+/* The cat sits by the pot, level with the boy, so the scene does not look stretched. */
+.cat { left: calc(50% + 58px); height: 40%; aspect-ratio: 275 / 325; }
 .cat img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
 .boy .lids { left: -13.21%; width: 113.21%; max-width: none; opacity: 0; animation: blink-close 4.2s step-end infinite; }
 .boy[data-pouring] .lids { animation: pose-hide 2.8s, blink-close 4.2s step-end 2.8s infinite; }
@@ -156,3 +157,11 @@
 	.pour { display: none; }
 	.boy .lids, .catEyes { animation: none; }
 	.boy[data-pouring] :is(.ready, .pouring) { animation: none; } .size, .progress::-webkit-progress-value, .water { transition: none; } }
+
+/* The cat's word bubble; like the mascots, it only fits the wide scene. */
+.bubble { display: none; position: absolute; left: calc(50% + 42px); bottom: calc(40% + 18px); max-width: calc(50% - 46px); padding: 5px 10px; border: 1px solid var(--sj-border); border-radius: 12px; background: var(--sj-surface); color: var(--sj-text); font-size: 0.75rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; cursor: pointer; box-shadow: 0 6px 14px -8px var(--sj-shadow-color); }
+.bubble::after { content: ""; position: absolute; left: 36px; bottom: -5px; width: 8px; height: 8px; border-right: 1px solid var(--sj-border); border-bottom: 1px solid var(--sj-border); background: inherit; transform: rotate(45deg); }
+.bubble[data-shown] { color: var(--sj-brand-text); }
+.bubble:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+@media (min-width: 768px) { .bubble { display: block; } }
+@media (min-width: 768px) and (max-width: 1023px) { .bubble { padding-inline: 6px; font-size: 0.6875rem; } }

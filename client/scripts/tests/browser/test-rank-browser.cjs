@@ -61,15 +61,10 @@ async function run() {
 			const open = () => page.goto(`${process.env.RANK_TEST_URL || "http://localhost:3000"}/en/rank`);
 			await open();
 			await page.getByRole("cell", { name: "42", exact: true }).waitFor();
-			assert.ok(requests.some(request => request.period === "all" && request.timeframe === "current" && request.limit === "10"));
-			assert.equal(await page.locator("tbody tr").count(), 13);
+			assert.ok(requests.some(request => request.period === "all" && request.timeframe === "current" && request.limit === "50"));
+			assert.equal(await page.locator("tbody tr").count(), 25);
 			assert.equal(await page.locator("tbody tr").first().locator("td").first().innerText(), "4");
-			await page.getByRole("button", { name: "Show more" }).click();
-			await page.getByRole("cell", { name: "20", exact: true }).waitFor();
-			assert.equal(requests.at(-1).limit, "20");
-			assert.equal(await page.locator("tbody tr").count(), 23);
-			await page.getByRole("button", { name: "Show more" }).click();
-			await page.getByRole("cell", { name: "27", exact: true }).waitFor();
+			// All 27 ranked learners fit in the first page, so there is nothing more to load.
 			assert.equal(await page.getByRole("button", { name: "Show more" }).count(), 0);
 			assert.equal(await page.locator("article").count(), 3);
 			assert.equal(await page.locator('tr[aria-current="true"]').count(), 1);
@@ -122,7 +117,7 @@ async function run() {
 			await page.getByRole("columnheader", { name: "Monthly KN" }).waitFor();
 			await page.getByRole("article", { name: "Rank 1: Learner 1" }).getByText("1,190 KN").waitFor();
 			assert.equal(requests.at(-1).period, "month");
-			await page.getByRole("button", { name: "Month", exact: true }).click();
+			await page.getByRole("button", { name: "Total", exact: true }).click();
 			await page.getByRole("columnheader", { name: "Total KN" }).waitFor();
 			assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
 			await page.screenshot({ path: path.join(os.tmpdir(), `studyjony-rank-${width}.png`), fullPage: true });

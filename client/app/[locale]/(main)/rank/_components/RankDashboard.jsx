@@ -102,8 +102,8 @@ function RankChase({ currentUser, leaderboard, t, format }) {
 
 // The server picks three of these each day. `xp` is what new material earns at least
 // (20 per exercise, 5 per word, 10 per sentence); adding words earns none.
-// Top 10 first, so the list does not run far past the side column.
-const PAGE_SIZE = 10;
+// The list scrolls inside its own frame, so it can load a long page without stretching the screen.
+const LIST_SIZE = 50;
 
 const QUEST_TYPES = {
 	dialogue1: { label: "questDialogue", xp: 20, href: "/dialogue", icon: "💬" },
@@ -151,7 +151,7 @@ function RankQuests({ today, givesWater, t }) {
 		<section className={`${styles.sideCard} ${styles.questCard}`} aria-labelledby="rank-quests-title">
 			<div className={styles.questHead}>
 				<h2 id="rank-quests-title">{t("questsTitle")}</h2>
-				<span className={styles.questTime}><Clock size={16} aria-hidden="true" />{t("questTimeLeft", { hours })}</span>
+				<span className={styles.questTime}><Clock size={16} aria-hidden="true" />{t(done === quests.length ? "questNewIn" : "questTimeLeft", { hours })}</span>
 			</div>
 			<p className={styles.questSummary}>{done === quests.length ? t("questsAllDone") : givesWater ? t("questWaterEach") : t("questsDone", { done, total: quests.length })}</p>
 			<ul className={styles.questList}>
@@ -295,15 +295,15 @@ export default function RankDashboard() {
 	const locale = useLocale();
 	const { user: signedInUser, loading: authLoading } = useAuth();
 	const [period, setPeriod] = useState("all");
-	const [limit, setLimit] = useState(PAGE_SIZE);
+	const [limit, setLimit] = useState(LIST_SIZE);
 	const [selectedUser, setSelectedUser] = useState(null);
 	const openerRef = useRef(null);
 	const { data, error: loadError, loading: queryLoading, refresh } = useLeaderboardResource(
 		signedInUser?._id || signedInUser?.id, period, "current", !authLoading && Boolean(signedInUser), limit,
 	);
 	const signedInId = signedInUser?._id || signedInUser?.id;
-	// The next step up is always this week's race: an all-time gap can look hopeless to a new learner.
-	const { data: weekData } = useLeaderboardResource(signedInId, "week", "current", !authLoading && Boolean(signedInUser), PAGE_SIZE);
+	// The next step up is always this month's race: an all-time gap can look hopeless to a new learner.
+	const { data: monthData } = useLeaderboardResource(signedInId, "month", "current", !authLoading && Boolean(signedInUser), 10);
 	const { data: goals, refresh: refreshGoals } = useLearnerGoalsResource(signedInId, !authLoading);
 	const loading = authLoading || queryLoading;
 	const error = data === undefined && loadError ? (loadError.message === "signIn" ? "signIn" : "loadError") : null;
@@ -336,8 +336,7 @@ export default function RankDashboard() {
 				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>
 			{signedInUser ? <div className={styles.periodSwitch} role="group" aria-label={t("periodLabel")} data-period={period}>
-				{/* The ranking shows all time; pressing a chosen button again goes back to it. */}
-				{["week", "month"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(period === value ? "all" : value); setLimit(PAGE_SIZE); }}>{t(value)}</button>)}
+				{["month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(LIST_SIZE); }}>{t(value === "all" ? "allTimeShort" : value)}</button>)}
 			</div> : null}
 		</header>
 	);
@@ -369,20 +368,21 @@ export default function RankDashboard() {
 					{[leaderboard[1], leaderboard[0], leaderboard[2]].filter(Boolean).map(user => <RankTopCard key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}
 				</section>
 
-				{weekData?.currentUser && <RankChase currentUser={weekData.currentUser} leaderboard={weekData.leaderboard} t={t} format={format} />}
+				{monthData?.currentUser && <RankChase currentUser={monthData.currentUser} leaderboard={monthData.leaderboard} t={t} format={format} />}
 
 				<section aria-label={t("leaderboard")} className={styles.leaderboardPanel}>
+					<div className={styles.listScroll}>
 					<table className={styles.leaderboard}>
 						<caption className="sr-only">{t("leaderboard")} — {activePeriod}</caption>
 						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{scoreLabel}</th></tr></thead>
 						<tbody>{rows.map(user => <LeaderboardRow key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}</tbody>
 					</table>
-					{data && (limit > PAGE_SIZE || leaderboard.length < data.totalRanked) && (
+					{data && leaderboard.length < data.totalRanked && limit < 100 && (
 						<div className={styles.loadMore}>
-							{leaderboard.length < data.totalRanked && limit < 100 && <button type="button" disabled={loading} onClick={() => setLimit(current => Math.min(current + 10, 100))}>{t("showMore")}</button>}
-							{limit > PAGE_SIZE && <button type="button" onClick={() => setLimit(PAGE_SIZE)}>{t("showLess")}</button>}
+							<button type="button" disabled={loading} onClick={() => setLimit(100)}>{t("showMore")}</button>
 						</div>
 					)}
+					</div>
 				</section>
 				</div>
 				<aside className={styles.sideColumn}>
