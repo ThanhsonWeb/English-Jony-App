@@ -2,7 +2,7 @@ const catchAsync = require("../utils/catchAsync");
 const AppError = require("../utils/appError");
 const { getLeaderboard, getPublicPreview } = require("../services/leaderboard");
 const { getLearnerGoals } = require("../services/learnerGoals");
-const { waterTree } = require("../services/studyTree");
+const { getGarden, plantTree, waterTree } = require("../services/studyTree");
 
 exports.getLeaderboard = catchAsync(async (req, res) => {
 	const { period = "month", timeframe = "current", limit = "10" } = req.query;
@@ -41,6 +41,18 @@ exports.getGoals = catchAsync(async (req, res) => {
 
 exports.waterTree = catchAsync(async (req, res) => {
 	const tree = await waterTree(req.user._id);
+	res.set("Cache-Control", "private, no-store");
+	res.status(200).json({ status: "success", data: { tree } });
+});
+
+exports.getGarden = catchAsync(async (req, res) => {
+	const data = await getGarden(req.user._id);
+	res.set("Cache-Control", "private, no-store");
+	res.status(200).json({ status: "success", data });
+});
+
+exports.plantTree = catchAsync(async (req, res) => {
+	const tree = await plantTree(req.user._id, req.body?.kind);
 	res.set("Cache-Control", "private, no-store");
 	res.status(200).json({ status: "success", data: { tree } });
 });

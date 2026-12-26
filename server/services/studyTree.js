@@ -10,12 +10,17 @@ const transactionOptions = {
 };
 // Growth needed for each stage: seed, sprout, small plant, big tree, in bloom.
 const STAGE_GROWTH = [0, 3, 10, 25, 50];
+const FULL_GROWTH = STAGE_GROWTH.at(-1);
+const { TREE_KINDS } = StudyTree;
 
 function describeTree(tree) {
 	const water = tree?.water ?? 0;
 	const growth = tree?.growth ?? 0;
 	const stage = STAGE_GROWTH.findLastIndex(needed => growth >= needed);
-	return { water, growth, stage, stageStart: STAGE_GROWTH[stage], nextAt: STAGE_GROWTH[stage + 1] ?? null };
+	return {
+		water, growth, stage, stageStart: STAGE_GROWTH[stage], nextAt: STAGE_GROWTH[stage + 1] ?? null, goal: FULL_GROWTH,
+		kind: tree?.kind ?? TREE_KINDS[0], finished: tree?.garden?.length ?? 0,
+	};
 }
 
 const unpaidQuests = (tree, day, questIds) => {
@@ -50,17 +55,39 @@ async function getTree(userId) {
 	return describeTree(await StudyTree.findOne({ user: userId }).lean());
 }
 
+async function getGarden(userId) {
+	const tree = await StudyTree.findOne({ user: userId }).lean();
+	return { tree: describeTree(tree), garden: [...(tree?.garden ?? [])].reverse() };
+}
+
+// A full-grown tree takes no more water, so spare drops wait for the next one.
 async function waterTree(userId) {
 	const tree = await mongoose.connection.transaction(async session => {
 		await fenceActiveAccountWrite(userId, session);
 		return StudyTree.findOneAndUpdate(
-			{ user: userId, water: { $gte: 1 } },
+			{ user: userId, water: { $gte: 1 }, growth: { $lt: FULL_GROWTH } },
 			{ $inc: { water: -1, growth: 1 } },
 			{ returnDocument: "after", session },
 		).lean();
 	}, transactionOptions);
-	if (!tree) throw new AppError("No water left", 409);
+	if (!tree) throw new AppError("No water left or the tree is full-grown", 409);
 	return describeTree(tree);
 }
 
-module.exports = { describeTree, grantQuestWater, getTree, waterTree, STAGE_GROWTH };
+// Moves the full-grown tree to the garden and starts a new one from seed. Water stays.
+async function plantTree(userId, kind, now = new Date()) {
+	if (!TREE_KINDS.includes(kind)) throw new AppError("Invalid tree kind", 400);
+	const tree = await mongoose.connection.transaction(async session => {
+		await fenceActiveAccountWrite(userId, session);
+		const grown = await StudyTree.findOne({ user: userId, growth: { $gte: FULL_GROWTH } }).session(session).lean();
+		if (!grown) return null;
+		return StudyTree.findOneAndUpdate({ user: userId }, {
+			$set: { kind, growth: 0 },
+			$push: { garden: { kind: grown.kind ?? TREE_KINDS[0], finishedAt: now } },
+		}, { returnDocument: "after", session }).lean();
+	}, transactionOptions);
+	if (!tree) throw new AppError("The tree is not full-grown yet", 409);
+	return describeTree(tree);
+}
+
+module.exports = { getGarden, plantTree, describeTree, grantQuestWater, getTree, waterTree, STAGE_GROWTH };

@@ -1,0 +1,27 @@
+.page { min-height: calc(100vh - 65px); padding: 20px 32px 40px; color: var(--sj-text); background: radial-gradient(ellipse at 70% 0%, color-mix(in srgb, var(--sj-primary) 5%, transparent), transparent 50%), var(--sj-page); }
+.container { max-width: 1200px; margin: 0 auto; }
+.back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-left: -4px; padding-right: 8px; border-radius: 10px; font-size: 0.875rem; font-weight: 600; color: var(--sj-brand-text); }
+.back:hover { text-decoration: underline; text-underline-offset: 3px; }
+.page h1 { margin-top: 4px; font-size: 2rem; font-weight: 750; line-height: 1.2; letter-spacing: -.025em; }
+.summary { margin-top: 8px; font-size: 0.9375rem; line-height: 1.5; color: var(--sj-text-secondary); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin: 22px 0 0; padding: 0; list-style: none; }
+.plot { display: block; height: 100%; padding: 12px 12px 14px; border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border)); border-radius: 18px; background: var(--sj-surface); }
+.growing { border: 2px dashed var(--sj-primary); padding: 11px 11px 13px; transition: background .18s; }
+.growing:hover { background: var(--sj-hover); }
+.back:focus-visible, .growing:focus-visible, .action:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+.picture { position: relative; display: block; height: 176px; overflow: hidden; border-radius: 12px; }
+.name { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 10px 4px 0; font-weight: 700; line-height: 1.4; }
+.note { display: block; margin: 2px 4px 0; font-size: 0.8125rem; line-height: 1.45; color: var(--sj-text-secondary); }
+.message { padding: 48px 16px; text-align: center; color: var(--sj-text-secondary); }
+.action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 14px; padding: 0 22px; border-radius: 12px; background: var(--sj-primary); color: #fff; font-size: 0.9375rem; font-weight: 700; cursor: pointer; }
+
+@media (max-width: 767px) {
+	.page { padding: 10px 14px 28px; }
+	.page h1 { font-size: 1.375rem; }
+	.summary { font-size: 0.875rem; }
+	.grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+	.plot { padding: 8px 8px 11px; border-radius: 15px; }
+	.growing { padding: 7px 7px 10px; }
+	.picture { height: 140px; }
+	.name { margin-top: 8px; font-size: 0.9375rem; }
+}

@@ -30,6 +30,7 @@
 .body { min-width: 0; align-self: center; }
 .heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; }
 .heading h2 { font-size: 0.9375rem; font-weight: 700; line-height: 1.4; }
+.heading h2::first-letter { text-transform: uppercase; }
 .stage { padding: 2px 9px; border-radius: 8px; background: color-mix(in srgb, var(--sj-primary) 15%, transparent); color: var(--sj-brand-text); font-size: 0.75rem; font-weight: 700; }
 .progress { display: block; width: 100%; height: 8px; margin-top: 9px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
 .progress::-webkit-progress-bar { background: var(--sj-surface-muted); }
@@ -43,6 +44,27 @@
 .water[data-empty] { background: var(--sj-surface-muted); color: var(--sj-text-secondary); cursor: default; transform: none; }
 .count { min-width: 22px; padding: 1px 7px; border-radius: 20px; background: rgb(0 0 0 / 22%); text-align: center; font-variant-numeric: tabular-nums; }
 .water[data-empty] .count { background: var(--sj-surface); }
+.gardenLink { display: inline-flex; align-items: center; gap: 3px; min-height: 32px; margin-top: 4px; font-size: 0.8125rem; font-weight: 600; color: var(--sj-brand-text); }
+.gardenLink:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gardenLink:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; border-radius: 6px; }
+
+.picker { width: min(30rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; overflow-y: auto; border: 1px solid var(--sj-border-strong); border-radius: 20px; background: var(--sj-surface); color: var(--sj-text); }
+.picker::backdrop { background: rgb(0 0 0 / 65%); }
+.pickerForm { padding: 18px; }
+.pickerHeading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pickerHeading h2 { font-size: 1.1875rem; font-weight: 700; line-height: 1.35; }
+.pickerClose { display: grid; place-items: center; width: 44px; height: 44px; margin: -8px -8px -8px 0; flex-shrink: 0; border-radius: 12px; color: var(--sj-text-secondary); cursor: pointer; }
+.pickerClose:hover { background: var(--sj-hover); }
+.pickerClose:focus-visible { outline: 2px solid var(--sj-brand-text); }
+.pickerText { margin-top: 4px; font-size: 0.875rem; line-height: 1.5; color: var(--sj-text-secondary); }
+.seeds { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.seed { position: relative; display: block; padding: 6px 6px 8px; border: 2px solid var(--sj-border); border-radius: 16px; text-align: center; cursor: pointer; transition: border-color .15s, background .15s; }
+.seed:hover { background: var(--sj-hover); }
+.seed:has(input:checked) { border-color: var(--sj-brand-text); background: color-mix(in srgb, var(--sj-primary) 12%, transparent); }
+.seed:has(input:focus-visible) { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+.seed input { position: absolute; opacity: 0; pointer-events: none; }
+.seedPicture { position: relative; display: block; height: 124px; overflow: hidden; border-radius: 11px; }
+.seedName { display: block; margin-top: 6px; font-size: 0.875rem; font-weight: 700; }
 
 /* The quest link has a longer label; on phones it drops the droplet to stay on one line. */
 @media (max-width: 767px) {

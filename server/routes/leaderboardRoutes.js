@@ -1,7 +1,7 @@
 const express = require("express");
 const { rateLimit } = require("express-rate-limit");
 const { protect } = require("../controllers/authController");
-const { getLeaderboard, getPublicProfile, getPreview, getGoals, waterTree } = require("../controllers/leaderboardController");
+const { getLeaderboard, getPublicProfile, getPreview, getGoals, getGarden, plantTree, waterTree } = require("../controllers/leaderboardController");
 const { getFollow, follow, unfollow } = require("../controllers/followController");
 
 // Enough for normal use, too little to spam follows.
@@ -21,7 +21,9 @@ router.get("/preview", getPreview);
 router.use(protect);
 router.get("/", getLeaderboard);
 router.get("/goals", getGoals);
+router.get("/tree", getGarden);
 router.post("/tree/water", waterTree);
+router.post("/tree/plant", plantTree);
 router.get("/users/:userId", getPublicProfile);
 router.route("/users/:userId/follow")
 	.get(getFollow)

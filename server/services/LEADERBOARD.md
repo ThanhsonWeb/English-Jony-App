@@ -108,6 +108,11 @@ The tree: each finished quest gives 1 drop of water, and all three give 1 more (
 start at 0, 3, 10, 25 and 50 growth. Water is granted after each learning action; reading the goals
 also adds any drop that was missed. The tree never shrinks and gives no XP.
 
+At 50 growth the tree is full-grown and takes no more water. `POST /api/v1/leaderboard/tree/plant` with a
+`kind` (`peach`, `orange`, `sunflower` or `cactus`) moves it to the learner's garden and starts a new seed;
+spare water stays. It returns 409 before the tree is full-grown. `GET /api/v1/leaderboard/tree` returns the
+growing tree and the garden, newest first.
+
 Each Vietnam day everyone gets the same three quests, one per group (`questsForDay`): dialogue
 (1 exercise, 3 exercises, or 1 fill-in / word-order exercise), vocabulary (10 rewarded reviews,
 5 right Quiz answers, 3 words written right, or 3 new words) and speaking (3 or 5 passed

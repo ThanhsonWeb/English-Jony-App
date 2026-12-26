@@ -9,7 +9,7 @@ const StudyActivity = require("../models/studyActivityModel");
 const { initiateAccountDeletion } = require("../services/accountDeletion");
 const { deleteStudyTree } = require("../services/deleteStudyTree");
 const { claimQuestBonus, recordQuestActivity, getLearnerGoals } = require("../services/learnerGoals");
-const { describeTree, grantQuestWater, getTree, waterTree } = require("../services/studyTree");
+const { describeTree, grantQuestWater, getGarden, getTree, plantTree, waterTree } = require("../services/studyTree");
 
 // 18 September 2026 asks for 1 fill-in task, 3 written words and 3 spoken sentences.
 const NOW = new Date("2026-09-18T05:00:00Z");
@@ -35,7 +35,7 @@ beforeEach(async () => {
 
 test("stages start at their thresholds and the last one has no next", () => {
 	assert.deepEqual([0, 2, 3, 9, 10, 24, 25, 49, 50, 500].map(growth => describeTree({ growth }).stage), [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
-	assert.deepEqual(describeTree(null), { water: 0, growth: 0, stage: 0, stageStart: 0, nextAt: 3 });
+	assert.deepEqual(describeTree(null), { water: 0, growth: 0, stage: 0, stageStart: 0, nextAt: 3, goal: 50, kind: "peach", finished: 0 });
 	assert.equal(describeTree({ growth: 50 }).nextAt, null);
 });
 
@@ -75,8 +75,37 @@ test("watering uses only the signed-in learner's drops, even with fast clicks, a
 	assert.equal((await water(other)).status, 409);
 	const results = await Promise.all([1, 2, 3, 4, 5].map(() => water(user)));
 	assert.deepEqual(results.map(result => result.status).sort(), [200, 200, 200, 409, 409]);
-	assert.deepEqual(await getTree(user._id), { water: 0, growth: 3, stage: 1, stageStart: 3, nextAt: 10 });
+	assert.deepEqual(await getTree(user._id), { water: 0, growth: 3, stage: 1, stageStart: 3, nextAt: 10, goal: 50, kind: "peach", finished: 0 });
 	assert.equal((await User.findById(user._id).lean()).totalXp ?? 0, 0);
+});
+
+test("a full-grown tree moves to the garden once, keeps spare water and starts the chosen seed", async () => {
+	await grantQuestWater(user._id, { day: DAY, questIds: ["a", "b", "c"] });
+	await assert.rejects(plantTree(user._id, "orange"), error => error.statusCode === 409);
+	await StudyTree.updateOne({ user: user._id }, { $set: { growth: 49 } });
+	assert.equal((await waterTree(user._id)).nextAt, null);
+	// No drop is wasted on a full-grown tree.
+	await assert.rejects(waterTree(user._id), error => error.statusCode === 409);
+	const plant = async kind => (await fetch(`http://127.0.0.1:${server.address().port}/api/v1/leaderboard/tree/plant`, {
+		method: "POST", body: JSON.stringify({ kind }),
+		headers: { "Content-Type": "application/json", Authorization: `Bearer ${jwt.sign({ id: user.id }, process.env.JWT_SECRET, { expiresIn: "1h" })}` },
+	})).status;
+	for (const kind of ["rose", undefined, { $ne: 1 }, ["orange"]]) assert.equal(await plant(kind), 400);
+	assert.deepEqual((await Promise.all(["orange", "orange", "orange"].map(plant))).sort(), [200, 409, 409]);
+	const { tree, garden } = await getGarden(user._id);
+	assert.deepEqual(tree, { water: 2, growth: 0, stage: 0, stageStart: 0, nextAt: 3, goal: 50, kind: "orange", finished: 1 });
+	assert.deepEqual(garden.map(item => item.kind), ["peach"]);
+	await StudyTree.updateOne({ user: user._id }, { $set: { growth: 50 } });
+	await plantTree(user._id, "cactus");
+	assert.deepEqual((await getGarden(user._id)).garden.map(item => item.kind), ["orange", "peach"]);
+	assert.deepEqual((await getGarden(other._id)).garden, []);
+});
+
+test("a tree saved before kinds existed counts as a peach", async () => {
+	await StudyTree.collection.insertOne({ user: user._id, water: 1, growth: 50, day: DAY, paidQuests: [] });
+	assert.equal((await getTree(user._id)).kind, "peach");
+	await plantTree(user._id, "sunflower");
+	assert.deepEqual((await getGarden(user._id)).garden.map(item => item.kind), ["peach"]);
 });
 
 test("deleting an account removes its tree only, and a deleting account gets no water", async () => {
