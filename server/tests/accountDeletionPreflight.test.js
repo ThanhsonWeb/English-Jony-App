@@ -73,6 +73,8 @@ test("fences a deleting account and checks readiness on the same transaction ses
 						vocabularies: 0,
 						vocabularyReviewEvents: 0,
 						xpEvents: 0,
+
+						follows: 0,
 					},
 				});
 				assert.equal(session.inTransaction(), true);

@@ -8,6 +8,7 @@ const dialogueProgress = require("./deleteDialogueProgress");
 const studyActivities = require("./deleteStudyActivities");
 const xpEvents = require("./deleteXpEvents");
 const dialogueAttempts = require("./deleteDialogueAttempts");
+const follows = require("./deleteFollows");
 const avatarIntents = require("./deleteCompletedAvatarIntents");
 const readiness = require("./accountDeletionReadiness");
 const finalization = require("./finalizeAccountDeletion");
@@ -20,6 +21,7 @@ const cleanupSteps = [
 	["studyActivities", userId => studyActivities.deleteStudyActivities(userId)],
 	["xpEvents", userId => xpEvents.deleteXpEvents(userId)],
 	["dialogueAttempts", userId => dialogueAttempts.deleteDialogueAttempts(userId)],
+	["follows", userId => follows.deleteFollows(userId)],
 	["avatarIntents", userId => avatarIntents.deleteCompletedAvatarIntents(userId)],
 ];
 

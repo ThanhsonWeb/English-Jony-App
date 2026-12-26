@@ -28,6 +28,7 @@ const emptyCounts = {
 	vocabularies: 0,
 	vocabularyReviewEvents: 0,
 	xpEvents: 0,
+	follows: 0,
 };
 before(async () => {
 	db = await MongoMemoryReplSet.create({ binary: { version: "7.0.14" }, replSet: { count: 1, storageEngine: "wiredTiger" } });

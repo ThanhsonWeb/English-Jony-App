@@ -8,6 +8,8 @@ const Topic = require("../models/topicModel");
 const Vocab = require("../models/vocabModel");
 const VocabularyReviewEvent = require("../models/vocabularyReviewEventModel");
 const XPEvent = require("../models/xpEventModel");
+const Follow = require("../models/followModel");
+const { followsOf } = require("./deleteFollows");
 const AppError = require("../utils/appError");
 
 const ownedRecordModels = {
@@ -61,6 +63,7 @@ async function readAccountDeletionReadiness(userId, session) {
 	for (const [key, Model] of Object.entries(ownedRecordModels)) {
 		remainingCounts[key] = await Model.countDocuments({ user: userId }).session(session);
 	}
+	remainingCounts.follows = await Follow.countDocuments(followsOf(userId)).session(session);
 	const blockers = new Set();
 	if (user.legacyAvatar !== undefined && user.legacyAvatar !== "") blockers.add("legacy_avatar_unresolved");
 	if (user.lifecycleState !== "deleting") blockers.add("account_not_deleting");

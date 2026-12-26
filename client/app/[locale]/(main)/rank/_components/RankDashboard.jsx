@@ -8,22 +8,25 @@ import { useLocale, useTranslations } from "next-intl";
 import { useAuth } from "@/app/_contexts/AuthContext";
 import { useLeaderboardResource, useLearnerGoalsResource } from "@/app/_lib/useStudyResources";
 import ProBadge from "@/app/_components/ProBadge";
+import AvatarZoom from "@/app/_components/AvatarZoom";
+import FollowBar from "@/app/_components/FollowBar";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
 import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
 import RankGuestView from "./RankGuestView";
 
-function RankAvatar({ user, large = false }) {
+function RankAvatar({ user, large = false, zoomable = false }) {
 	const [failedAvatarUrls, setFailedAvatarUrls] = useState([]);
 	const avatarUrl = resolveAvatarUrl(user, failedAvatarUrls);
 	const initials = user.name.trim().split(/\s+/).slice(0, 2).map(part => part[0]).join("").toUpperCase() || "?";
-	return (
+	const avatar = (
 		<span className={`${styles.avatar} ${large ? styles.avatarLarge : ""}`} data-tone="cyan">
 			{avatarUrl ? (
 				<Image src={avatarUrl} alt="" fill unoptimized onError={() => setFailedAvatarUrls((urls) => [...urls, avatarUrl])} sizes={large ? "88px" : "38px"} />
 			) : <span aria-hidden="true">{initials}</span>}
 		</span>
 	);
+	return zoomable && avatarUrl ? <AvatarZoom url={avatarUrl} name={user.name}>{avatar}</AvatarZoom> : avatar;
 }
 
 function RankTopCard({ user, t, format, onOpenProfile }) {
@@ -223,13 +226,14 @@ function RankProfilePopup({ selectedUser, onClose, t, format }) {
 				<div className={styles.profileBanner} aria-hidden="true" />
 				<p className={styles.profileEyebrow}>{t("profileTitle")}</p>
 				<div className={styles.profileIdentity}>
-					<RankAvatar user={profile || selectedUser} large />
+					<RankAvatar user={profile || selectedUser} large zoomable />
 					<div className={styles.profileName}>
 						<h2 id="rank-profile-title">{profile?.name || selectedUser.name}</h2>
 						<span className={styles.profileLevel}>Lv. {profile?.level ?? selectedUser.level}</span>
 						{(profile ?? selectedUser).isPro && <ProBadge />}
 					</div>
 				</div>
+				<FollowBar userId={selectedUser.id} name={selectedUser.name} className="mt-4" />
 				{request.status === "loading" && <p className={styles.profileStatus} role="status">{t("profileLoading")}</p>}
 				{request.status === "error" && <div className={styles.profileStatus} role="alert">
 					<p>{t("profileError")}</p>

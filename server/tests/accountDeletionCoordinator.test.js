@@ -8,6 +8,7 @@ const dialogueProgress = require("../services/deleteDialogueProgress");
 const studyActivities = require("../services/deleteStudyActivities");
 const xpEvents = require("../services/deleteXpEvents");
 const dialogueAttempts = require("../services/deleteDialogueAttempts");
+const follows = require("../services/deleteFollows");
 const avatarIntents = require("../services/deleteCompletedAvatarIntents");
 const readiness = require("../services/accountDeletionReadiness");
 const finalization = require("../services/finalizeAccountDeletion");
@@ -22,6 +23,7 @@ const stepServices = [
 	[studyActivities, "deleteStudyActivities"],
 	[xpEvents, "deleteXpEvents"],
 	[dialogueAttempts, "deleteDialogueAttempts"],
+	[follows, "deleteFollows"],
 	[avatarIntents, "deleteCompletedAvatarIntents"],
 ];
 
@@ -139,6 +141,7 @@ test("all cleanup steps run in order before readiness and finalization", async t
 		"deleteStudyActivities",
 		"deleteXpEvents",
 		"deleteDialogueAttempts",
+		"deleteFollows",
 		"deleteCompletedAvatarIntents",
 		"readiness",
 		"finalize",

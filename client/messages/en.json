@@ -578,6 +578,14 @@
 		"wordlist": "Wordlist",
 		"rank": "Rankings"
 	},
+	"Follow": {
+		"followers": "<b>{count, number}</b> {count, plural, one {follower} other {followers}}",
+		"following": "<b>{count, number}</b> following",
+		"follow": "Follow",
+		"isFollowing": "Following",
+		"followUser": "Follow {name}",
+		"saveError": "Couldn't save. Please try again."
+	},
 	"Rank": {
 		"badgeLocked": "Not earned yet",
 		"badgeTop": "Weekly top 1",
