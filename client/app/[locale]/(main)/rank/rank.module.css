@@ -313,7 +313,7 @@
 	.page *, .page *::before, .page *::after { transition: none; }
 }
 
-.loadMore { display: flex; justify-content: center; padding: 12px; }
+.loadMore { display: flex; justify-content: center; gap: 8px; padding: 12px; }
 .loadMore button { padding: 9px 20px; border: 1px solid var(--sj-primary); border-radius: 999px; color: var(--sj-brand-text); cursor: pointer; }
 .loadMore button:hover { background: var(--sj-primary-soft); }
 .loadMore button:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
@@ -434,7 +434,7 @@
  .leaderboard tr > * { height: auto; background: transparent; }
  .leaderboardPanel { padding: 0; }
 }
-.sideColumn { position: sticky; top: 84px; display: flex; min-width: 0; flex-direction: column; gap: 16px; }
+.sideColumn { align-self: start; display: flex; min-width: 0; flex-direction: column; gap: 16px; }
 .sideCard { min-width: 0; padding: 20px; border: 1px solid var(--sj-border); border-radius: 16px; background: var(--sj-surface); }
 .sideCard h2 { margin: 0; font-size: 0.9375rem; font-weight: 700; line-height: 1.4; }
 .pointsNote { margin: 16px 0 0; color: var(--sj-text-secondary); font-size: 0.75rem; line-height: 1.5; }
@@ -540,16 +540,14 @@
 .statusMessage button { border-bottom-width: 4px; }
 .studyAction:active { transform: translateY(2px); }
 
-.chaseCard { margin-block: 12px; padding: 12px 16px; border: 1px solid color-mix(in srgb, var(--rank-gold) 50%, var(--sj-border)); border-radius: 16px; background: linear-gradient(100deg, color-mix(in srgb, var(--rank-gold) 16%, var(--sj-surface)), var(--rank-panel) 80%); }
+.chaseCard { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; align-items: center; column-gap: 14px; margin-block: 12px; padding: 10px 14px; border: 1px solid color-mix(in srgb, var(--rank-gold) 50%, var(--sj-border)); border-radius: 16px; background: linear-gradient(100deg, color-mix(in srgb, var(--rank-gold) 16%, var(--sj-surface)), var(--rank-panel) 80%); }
 .chaseCard h2 { font-size: 0.9375rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 .chaseCard h2 b { font-weight: 800; color: var(--rank-gold); }
-.chaseCard p { margin-top: 8px; font-size: 0.8125rem; line-height: 1.5; color: var(--sj-text-secondary); }
-.chaseFooter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin-top: 6px; }
-.chaseCard .chaseFooter p { flex: 1 1 180px; margin: 0; }
-.chaseAction { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 36px; padding: 0 10px 0 14px; border: 1px solid color-mix(in srgb, var(--rank-gold) 65%, transparent); border-radius: 10px; background: color-mix(in srgb, var(--rank-gold) 20%, var(--sj-surface)); color: var(--sj-text); font-size: 0.8125rem; font-weight: 700; white-space: nowrap; transition: background .18s; }
+/* The button sits beside the title and the bar. */
+.chaseAction { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 36px; padding: 0 10px 0 14px; border: 1px solid color-mix(in srgb, var(--rank-gold) 65%, transparent); border-radius: 10px; background: color-mix(in srgb, var(--rank-gold) 20%, var(--sj-surface)); color: var(--sj-text); font-size: 0.8125rem; font-weight: 700; white-space: nowrap; transition: background .18s; }
 .chaseAction:hover { background: color-mix(in srgb, var(--rank-gold) 32%, var(--sj-surface)); }
 .chaseAction:focus-visible { outline: 2px solid var(--rank-gold); outline-offset: 2px; }
-.chaseProgress { display: block; width: 100%; height: 6px; margin-top: 8px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.chaseProgress { grid-column: 1; display: block; width: 100%; height: 6px; margin-top: 7px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
 .chaseProgress::-webkit-progress-bar { background: var(--sj-surface-muted); }
 .chaseProgress::-webkit-progress-value { background: var(--rank-gold); border-radius: 20px; }
 .chaseProgress::-moz-progress-bar { background: var(--rank-gold); border-radius: 20px; }
@@ -577,7 +575,7 @@
 .quest[data-done="true"] .questPrize { color: #fff; border-color: var(--sj-primary); background: var(--sj-primary); }
 .badgeList { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
 .badgeList li { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 0.6875rem; line-height: 1.35; }
-.badgeIcon { width: 60px; height: auto; max-width: 100%; aspect-ratio: 1; border-radius: 50%; }
+.badgeIcon { width: 60px; height: auto; max-width: 100%; aspect-ratio: 1; }
 .badgeList li[data-earned="false"] { color: var(--sj-text-muted); }
 .badgeList li[data-earned="false"] .badgeIcon { filter: grayscale(1); opacity: .45; }
 @media (max-width: 639px) {
@@ -626,7 +624,7 @@
 	.dashboard .questGift { padding: 12px 14px; font-size: 0.9375rem; }
 	.dashboard .badgeList { gap: 8px; }
 	.dashboard .badgeList li { gap: 7px; font-size: 0.75rem; }
-	.dashboard .badgeIcon { width: 72px; }
+	.dashboard .badgeIcon { width: 80px; }
 }
 
 /* The popup opens with the learner's own plant as its cover. */
@@ -653,15 +651,13 @@
 
 /* A small sliding switch beside the title. Equal columns let the thumb move by its own width. */
 .dashboard .pageHeader { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px 16px; }
-.dashboard .periodSwitch { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 3px; border-radius: 30px; background: var(--sj-surface-muted); }
-.dashboard .periodSwitch::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc((100% - 6px) / 3); border-radius: 30px; background: var(--sj-primary); transition: transform .22s ease; }
-.dashboard .periodSwitch[data-period="month"]::before { transform: translateX(100%); }
-.dashboard .periodSwitch[data-period="all"]::before { transform: translateX(200%); }
-.dashboard .periodSwitch button { position: relative; min-width: 56px; min-height: 32px; padding: 4px 10px; border-radius: 30px; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
-.dashboard .periodSwitch button[aria-pressed="true"] { background: transparent; box-shadow: none; }
-.dashboard .periodSwitch button:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 1px; }
-@media (max-width: 639px) { .dashboard .pageHeader { gap: 8px; } .dashboard .periodSwitch button { min-width: 46px; padding-inline: 6px; font-size: 0.75rem; } }
-@media (prefers-reduced-motion: reduce) { .dashboard .periodSwitch::before { transition: none; } }
+/* Two separate chips: each one turns on and off by itself. */
+.dashboard .periodSwitch { display: flex; gap: 8px; padding: 0; border: 0; border-radius: 0; background: none; }
+.dashboard .periodSwitch button { min-width: 0; min-height: 34px; padding: 5px 14px; border: 1px solid var(--sj-border-strong); border-radius: 10px; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; color: var(--sj-text-secondary); background: transparent; box-shadow: none; }
+.dashboard .periodSwitch button:hover { background: var(--sj-hover); }
+.dashboard .periodSwitch button[aria-pressed="true"] { border-color: var(--sj-brand-text); color: var(--sj-brand-text); background: var(--sj-primary-soft); box-shadow: none; }
+.dashboard .periodSwitch button:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+@media (max-width: 639px) { .dashboard .pageHeader { gap: 8px; } .dashboard .periodSwitch { gap: 6px; } .dashboard .periodSwitch button { padding-inline: 9px; font-size: 0.75rem; } }
 
 /* More breathing room between the title, the top three, the next step and the list. */
 @media (min-width: 768px) {
@@ -675,4 +671,4 @@
 @media (min-width: 768px) { .dashboard .pageHeader { margin-bottom: 28px; } }
 .mainTop { min-width: 0; }
 @media (max-width: 767px) { .dashboard .mainTop { order: -1; } .dashboard .mainTop .pageHeader { margin-bottom: 0; } }
-@media (min-width: 768px) and (max-width: 1023px) { .dashboard .heading h1 { font-size: 1.5rem; gap: 8px; } .dashboard .periodSwitch button { min-width: 46px; padding-inline: 6px; } .dashboard .pageHeader { column-gap: 8px; } }
+@media (min-width: 768px) and (max-width: 1023px) { .dashboard .heading h1 { font-size: 1.5rem; gap: 8px; } .dashboard .pageHeader { column-gap: 8px; } }

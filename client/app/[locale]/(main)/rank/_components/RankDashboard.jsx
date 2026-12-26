@@ -51,7 +51,6 @@ function RankTopCard({ user, t, format, onOpenProfile }) {
 			<div className={styles.topStats}>
 				<strong>{format(user.periodXp)} KN</strong>
 				<span className={styles.rowLevel}>Lv. {user.level}</span>
-				{user.isPro && <ProBadge />}
 			</div>
 		</article>
 	);
@@ -69,7 +68,6 @@ function LeaderboardRow({ user, t, format, onOpenProfile }) {
 						<RankAvatar user={user} /><span className={styles.userName}>{user.name}</span>
 					</button>}
 				<span className={styles.rowLevel}>Lv. {user.level}</span>
-				{user.isPro && <ProBadge />}
 				{user.isCurrentUser && <span className={styles.youBadge}>{t("you")}</span>}
 			</div></th>
 			<td className={styles.rowKn}>{format(user.periodXp)} KN</td>
@@ -93,24 +91,20 @@ function RankChase({ currentUser, leaderboard, t, format }) {
 				: t.rich("chaseTop", { ...rich, kn: format(need), top: target.rank });
 	// A small gap is quickest to close with words the learner already has.
 	const reviewWords = Boolean(target) && need <= 200;
-	const hint = rank === 1 ? t("chaseFirstHint")
-		: !target ? t("chaseStartHint")
-			: reviewWords ? t("chaseHint", { rank, count: Math.ceil(need / 10) })
-				: t("chaseRank", { rank });
 	return (
 		<section className={styles.chaseCard} aria-labelledby="rank-chase-title">
 			<h2 id="rank-chase-title"><span aria-hidden="true">{rank === 1 ? "👑" : "🔥"} </span>{title}</h2>
 			{target && <progress className={styles.chaseProgress} value={mine} max={mine + need} aria-labelledby="rank-chase-title" />}
-			<div className={styles.chaseFooter}>
-				<p>{hint}</p>
-				<Link href={reviewWords ? "/wordlist" : "/dialogue"} className={styles.chaseAction}>{t(reviewWords ? "chaseReview" : "chaseStudy")}<ChevronRight size={16} aria-hidden="true" /></Link>
-			</div>
+			<Link href={reviewWords ? "/wordlist" : "/dialogue"} className={styles.chaseAction}>{t(reviewWords ? "chaseReview" : "chaseStudy")}<ChevronRight size={16} aria-hidden="true" /></Link>
 		</section>
 	);
 }
 
 // The server picks three of these each day. `xp` is what new material earns at least
 // (20 per exercise, 5 per word, 10 per sentence); adding words earns none.
+// Top 10 first, so the list does not run far past the side column.
+const PAGE_SIZE = 10;
+
 const QUEST_TYPES = {
 	dialogue1: { label: "questDialogue", xp: 20, href: "/dialogue", icon: "💬" },
 	dialogue3: { label: "questDialogue", xp: 60, href: "/dialogue", icon: "💬" },
@@ -300,14 +294,16 @@ export default function RankDashboard() {
 	const t = useTranslations("Rank");
 	const locale = useLocale();
 	const { user: signedInUser, loading: authLoading } = useAuth();
-	const [period, setPeriod] = useState("week");
-	const [limit, setLimit] = useState(15);
+	const [period, setPeriod] = useState("all");
+	const [limit, setLimit] = useState(PAGE_SIZE);
 	const [selectedUser, setSelectedUser] = useState(null);
 	const openerRef = useRef(null);
 	const { data, error: loadError, loading: queryLoading, refresh } = useLeaderboardResource(
 		signedInUser?._id || signedInUser?.id, period, "current", !authLoading && Boolean(signedInUser), limit,
 	);
 	const signedInId = signedInUser?._id || signedInUser?.id;
+	// The next step up is always this week's race: an all-time gap can look hopeless to a new learner.
+	const { data: weekData } = useLeaderboardResource(signedInId, "week", "current", !authLoading && Boolean(signedInUser), PAGE_SIZE);
 	const { data: goals, refresh: refreshGoals } = useLearnerGoalsResource(signedInId, !authLoading);
 	const loading = authLoading || queryLoading;
 	const error = data === undefined && loadError ? (loadError.message === "signIn" ? "signIn" : "loadError") : null;
@@ -340,7 +336,8 @@ export default function RankDashboard() {
 				<h1><Image src="/icons/nav/leaderboard.webp" width={38} height={38} alt="" />{t("title")}</h1>
 			</div>
 			{signedInUser ? <div className={styles.periodSwitch} role="group" aria-label={t("periodLabel")} data-period={period}>
-				{["week", "month", "all"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(value); setLimit(15); }}>{t(value === "all" ? "allTimeShort" : value)}</button>)}
+				{/* The ranking shows all time; pressing a chosen button again goes back to it. */}
+				{["week", "month"].map(value => <button key={value} type="button" aria-pressed={period === value} onClick={() => { setPeriod(period === value ? "all" : value); setLimit(PAGE_SIZE); }}>{t(value)}</button>)}
 			</div> : null}
 		</header>
 	);
@@ -372,7 +369,7 @@ export default function RankDashboard() {
 					{[leaderboard[1], leaderboard[0], leaderboard[2]].filter(Boolean).map(user => <RankTopCard key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}
 				</section>
 
-				{currentUser && <RankChase currentUser={currentUser} leaderboard={leaderboard} t={t} format={format} />}
+				{weekData?.currentUser && <RankChase currentUser={weekData.currentUser} leaderboard={weekData.leaderboard} t={t} format={format} />}
 
 				<section aria-label={t("leaderboard")} className={styles.leaderboardPanel}>
 					<table className={styles.leaderboard}>
@@ -380,9 +377,10 @@ export default function RankDashboard() {
 						<thead><tr><th scope="col">#</th><th scope="col">{t("user")}</th><th scope="col">{scoreLabel}</th></tr></thead>
 						<tbody>{rows.map(user => <LeaderboardRow key={user.id} user={user} t={t} format={format} onOpenProfile={openProfile} />)}</tbody>
 					</table>
-					{data && leaderboard.length < data.totalRanked && limit < 100 && (
+					{data && (limit > PAGE_SIZE || leaderboard.length < data.totalRanked) && (
 						<div className={styles.loadMore}>
-							<button type="button" disabled={loading} onClick={() => setLimit(current => Math.min(current + 10, 100))}>{t("showMore")}</button>
+							{leaderboard.length < data.totalRanked && limit < 100 && <button type="button" disabled={loading} onClick={() => setLimit(current => Math.min(current + 10, 100))}>{t("showMore")}</button>}
+							{limit > PAGE_SIZE && <button type="button" onClick={() => setLimit(PAGE_SIZE)}>{t("showLess")}</button>}
 						</div>
 					)}
 				</section>

@@ -107,10 +107,13 @@ export default function StudyTree({ goals, userId, questsDone, next, refresh, t 
 				</button> : getWater ? <Link ref={actionRef} href={next.href} className={styles.water}>
 					<Droplet size={17} aria-hidden="true" />{t("treeGetWater")}<ChevronRight size={17} aria-hidden="true" />
 				</Link> :
-				/* aria-disabled keeps keyboard focus here after the last drop. */
-				<button ref={actionRef} type="button" className={styles.water} aria-disabled={busy || !tree.water} data-empty={!tree.water || undefined} onClick={water}>
-					<Droplet size={17} aria-hidden="true" />{t("treeWater")}<span className={styles.count}>{tree.water}<span className="sr-only"> {t("treeDrops")}</span></span>
-				</button>}
+				/* aria-disabled keeps keyboard focus here after the last drop. With no water, a small bubble says why. */
+				<div className={styles.waterWrap}>
+					<button ref={actionRef} type="button" className={styles.water} aria-disabled={busy || !tree.water} data-empty={!tree.water || undefined} aria-describedby={!tree.water ? "rank-water-tip" : undefined} onClick={water}>
+						<Droplet size={17} aria-hidden="true" />{t("treeWater")}<span className={styles.count}>{tree.water}<span className="sr-only"> {t("treeDrops")}</span></span>
+					</button>
+					{!tree.water && <span id="rank-water-tip" role="tooltip" className={styles.tip}>{t(questsDone ? "treeTipTomorrow" : "treeTipQuest")}</span>}
+				</div>}
 				{failed ? <p role="alert" className={styles.error}>{t("treeError")}</p>
 					: finished ? tree.water > 0 && <p className={styles.hint}>{t("treeSpare", { count: tree.water })}</p>
 						: !tree.water && !getWater && <p className={styles.hint}>{questsDone ? t("treeTomorrow") : t("treeEmpty")}</p>}
