@@ -8,6 +8,7 @@ const VocabularyReviewEvent = require("../models/vocabularyReviewEventModel");
 const AppError = require("../utils/appError");
 const awardXp = require("./awardXp");
 const { markQualifiedStudy, vietnamDay } = require("./studyStreak");
+const { recordQuestActivity } = require("./learnerGoals");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
 
 const normalizeAnswer = text => text.trim().toLowerCase();
@@ -129,6 +130,10 @@ async function reviewVocabulary(userId, wordId, input, { now = new Date() } = {}
 				await StudyActivity.updateOne({ user: userId, date: dayKey }, {
 					$inc: { vocabularyReviewVersion: 1, ...(!practice ? { count: 1 } : {}) },
 				}, { session });
+				// Right Quiz and Writing answers feed the daily quests, practice runs included.
+				if (correct && mode !== "flashcard") {
+					await recordQuestActivity(userId, mode === "quiz" ? "questQuiz" : "questWriting", String(wordId), { session, now });
+				}
 				const user = await User.findById(userId).select("totalXp").session(session).lean();
 				if (!user) throw new AppError("User not found", 404);
 				let xp = { awarded: 0, total: user.totalXp ?? 0, reason: "incorrect" };

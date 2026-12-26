@@ -8,7 +8,7 @@ const { claimQuestBonus, recordQuestActivity } = require("../services/learnerGoa
 const AppError = require("../utils/appError.js");
 const StudyActivity = require("../models/studyActivityModel");
 const { markQualifiedStudy } = require("../services/studyStreak");
-const { isKnownDialogueTask } = require("../utils/dialogueCatalogue");
+const { isKnownDialogueTask, getDialogueTaskRule } = require("../utils/dialogueCatalogue");
 const DialogueAttempt = require("../models/dialogueAttemptModel");
 const { startDialogueAttempt, claimDialogueAttempt } = require("../services/dialogueAttempt");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
@@ -56,6 +56,8 @@ exports.getLatestProgress = catchAsync(async (req, res, next) => {
 
 // PATCH /api/v1/dialogue-progress/:lessonId/:dialogueId/tasks/:taskId
 const DIALOGUE_TASK_XP = 20;
+// Exercises where the learner builds the sentence: the "fill in or order words" quest.
+const BUILD_TASK_TYPES = ["fillBlank", "arrangeWords", "dialogueCloze"];
 
 exports.completeTask = catchAsync(async (req, res, next) => {
 	checkProgressAccount(req);
@@ -83,8 +85,11 @@ exports.completeTask = catchAsync(async (req, res, next) => {
 				// A lost-response retry is not new activity, including after midnight.
 				if (claim.fresh) {
 					await markQualifiedStudy(req.user._id, { session, now: studiedAt });
-					await recordQuestActivity(req.user._id, "questDialogues",
-						[lessonId, dialogueId, taskId].map(encodeURIComponent).join("/"), { session, now: studiedAt });
+					const item = [lessonId, dialogueId, taskId].map(encodeURIComponent).join("/");
+					await recordQuestActivity(req.user._id, "questDialogues", item, { session, now: studiedAt });
+					if (BUILD_TASK_TYPES.includes(getDialogueTaskRule(lessonId, dialogueId, taskId)?.type)) {
+						await recordQuestActivity(req.user._id, "questBuilds", item, { session, now: studiedAt });
+					}
 				}
 				if (alreadyCompleted) {
 					// Old completions with no XP event are replays, not new rewards.

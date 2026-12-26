@@ -103,6 +103,20 @@ test("cross-mode and same-day duplicates share the first reward, including dupli
 	assert.equal((await User.findById(user._id)).totalXp, 5);
 	assert.equal(stableWordKey("  Take   OFF "), stableWordKey("take off"));
 });
+test("only right Quiz and Writing answers are noted for the daily quests", async () => {
+	const noted = async () => {
+		const activity = await StudyActivity.findOne().select("+questQuiz +questWriting").lean();
+		return [activity.questQuiz?.length ?? 0, activity.questWriting?.length ?? 0];
+	};
+	await review({ mode: "quiz", answer: "wrong" });
+	await review(flashcard);
+	assert.deepEqual(await noted(), [0, 0]);
+	await review(quiz);
+	await review(quiz);
+	await review(writing);
+	assert.deepEqual(await noted(), [1, 1]);
+});
+
 test("incorrect and Again award zero but qualify for study, without consuming the word reward", async () => {
 	for (const input of [{ mode: "quiz", answer: "wrong", correct: true, amount: 999 }, { mode: "writing", answer: "wrong" }, { mode: "flashcard", rating: "again" }]) {
 		const result = await review(input);

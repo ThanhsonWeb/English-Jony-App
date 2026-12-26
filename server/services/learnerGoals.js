@@ -7,7 +7,24 @@ const { getPeriodBounds } = require("./leaderboard");
 const awardXp = require("./awardXp");
 
 const DAY_MS = 24 * 60 * 60 * 1000;
-const QUEST_GOALS = { dialogue: 1, vocabulary: 10, speaking: 3 };
+// One quest per group each day. `source` names the count in todayActivity that it follows.
+const QUEST_GROUPS = [
+	[
+		{ id: "dialogue1", source: "dialogue", goal: 1 },
+		{ id: "dialogue3", source: "dialogue", goal: 3 },
+		{ id: "build1", source: "build", goal: 1 },
+	],
+	[
+		{ id: "review10", source: "vocabulary", goal: 10 },
+		{ id: "quiz5", source: "quiz", goal: 5 },
+		{ id: "write3", source: "writing", goal: 3 },
+		{ id: "newWords3", source: "newWords", goal: 3 },
+	],
+	[
+		{ id: "speak3", source: "speaking", goal: 3 },
+		{ id: "speak5", source: "speaking", goal: 5 },
+	],
+];
 const QUEST_BONUS_XP = 50;
 
 // Longest run of consecutive "YYYY-MM-DD" days, so an earned streak badge is never lost.
@@ -22,6 +39,13 @@ function longestRun(days) {
 	return best;
 }
 
+// The same three quests for everyone on a Vietnam day. Each group takes turns, so a
+// group never repeats the day before.
+function questsForDay(day) {
+	const number = Math.round(Date.parse(`${day}T00:00:00Z`) / DAY_MS);
+	return QUEST_GROUPS.map(group => group[number % group.length]);
+}
+
 // A replayed exercise or sentence earns no XP, so it is noted here for the daily quests.
 async function recordQuestActivity(userId, field, item, { session, now = new Date() } = {}) {
 	await StudyActivity.updateOne({ user: userId, date: vietnamDay(now) }, {
@@ -32,12 +56,14 @@ async function recordQuestActivity(userId, field, item, { session, now = new Dat
 
 async function todayActivity(user, now) {
 	const day = vietnamDay(now);
-	const [rows, activity] = await Promise.all([
+	const [rows, activity, newWords] = await Promise.all([
 		XPEvent.aggregate([
 			{ $match: { user, dayKey: day } },
 			{ $group: { _id: "$sourceType", count: { $sum: 1 } } },
 		]),
-		StudyActivity.findOne({ user, date: day }).select("+questDialogues +questSentences").lean(),
+		StudyActivity.findOne({ user, date: day })
+			.select("+questDialogues +questSentences +questBuilds +questQuiz +questWriting").lean(),
+		Vocab.countDocuments({ user, createdAt: { $gte: new Date(`${day}T00:00:00+07:00`), $lte: now } }),
 	]);
 	const count = type => rows.find(row => row._id === type)?.count ?? 0;
 	return {
@@ -45,6 +71,10 @@ async function todayActivity(user, now) {
 		dialogue: Math.max(count("dialogue_task"), activity?.questDialogues?.length ?? 0),
 		vocabulary: count("vocabulary_review"),
 		speaking: Math.max(count("speaking_practice"), activity?.questSentences?.length ?? 0),
+		build: activity?.questBuilds?.length ?? 0,
+		quiz: activity?.questQuiz?.length ?? 0,
+		writing: activity?.questWriting?.length ?? 0,
+		newWords,
 		bonus: count("daily_quest") > 0,
 	};
 }
@@ -54,8 +84,8 @@ async function todayActivity(user, now) {
 async function claimQuestBonus(userId, { now = new Date() } = {}) {
 	try {
 		const today = await todayActivity(new mongoose.Types.ObjectId(String(userId)), now);
-		if (today.bonus || Object.entries(QUEST_GOALS).some(([key, goal]) => today[key] < goal)) return 0;
 		const day = vietnamDay(now);
+		if (today.bonus || questsForDay(day).some(({ source, goal }) => today[source] < goal)) return 0;
 		const result = await awardXp({
 			userId, awardKey: `quest:${day}`, sourceType: "daily_quest", sourceId: day, amount: QUEST_BONUS_XP,
 		}, { now });
@@ -96,8 +126,13 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 		StudyActivity.find({ user, hasQualifiedStudy: true }).select("date -_id").lean(),
 		hasToppedAWeek(user, now),
 	]);
+	const { dialogue, vocabulary, speaking, bonus } = today;
 	return {
-		today,
+		// The three plain counts stay for pages that loaded before the quests started rotating.
+		today: {
+			dialogue, vocabulary, speaking, bonus,
+			quests: questsForDay(vietnamDay(now)).map(({ id, source, goal }) => ({ id, goal, value: today[source] })),
+		},
 		badges: {
 			longestStreak: longestRun(activities.map(activity => activity.date)),
 			masteredWords,
@@ -107,4 +142,4 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 	};
 }
 
-module.exports = { getLearnerGoals, claimQuestBonus, recordQuestActivity, longestRun, QUEST_BONUS_XP };
+module.exports = { getLearnerGoals, claimQuestBonus, recordQuestActivity, questsForDay, longestRun, QUEST_BONUS_XP };

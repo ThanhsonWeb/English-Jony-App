@@ -91,11 +91,24 @@ function RankChase({ currentUser, leaderboard, t, format }) {
 	);
 }
 
-// Reward shown per quest: what finishing it earns at least (20 per exercise, 5 per word, 10 per sentence).
-const QUESTS = [
-	{ key: "dialogue", label: "questDialogue", goal: 1, xp: 20, href: "/dialogue", icon: "💬" },
-	{ key: "vocabulary", label: "questWords", goal: 10, xp: 50, href: "/wordlist", icon: "📚" },
-	{ key: "speaking", label: "questSpeaking", goal: 3, xp: 30, href: "/dialogue", icon: "🎤" },
+// The server picks three of these each day. `xp` is what new material earns at least
+// (20 per exercise, 5 per word, 10 per sentence); adding words earns none.
+const QUEST_TYPES = {
+	dialogue1: { label: "questDialogue", xp: 20, href: "/dialogue", icon: "💬" },
+	dialogue3: { label: "questDialogue", xp: 60, href: "/dialogue", icon: "💬" },
+	build1: { label: "questBuild", xp: 20, href: "/dialogue", icon: "🧩" },
+	review10: { label: "questWords", xp: 50, href: "/wordlist", icon: "📚" },
+	quiz5: { label: "questQuiz", xp: 50, href: "/wordlist", icon: "🎯" },
+	write3: { label: "questWriting", xp: 30, href: "/wordlist", icon: "✍️" },
+	newWords3: { label: "questNewWords", href: "/dialogue", icon: "➕" },
+	speak3: { label: "questSpeaking", xp: 30, href: "/dialogue", icon: "🎤" },
+	speak5: { label: "questSpeaking", xp: 50, href: "/dialogue", icon: "🎤" },
+};
+// A server still on the old fixed quests sends only the three counts.
+const defaultQuests = today => [
+	{ id: "dialogue1", goal: 1, value: today.dialogue },
+	{ id: "review10", goal: 10, value: today.vocabulary },
+	{ id: "speak3", goal: 3, value: today.speaking },
 ];
 const BADGES = [
 	{ label: "badgeStreak", icon: "🔥", earned: badges => badges.longestStreak >= 7 },
@@ -105,21 +118,24 @@ const BADGES = [
 ];
 
 function RankQuests({ today, t }) {
-	const done = QUESTS.filter(quest => today[quest.key] >= quest.goal).length;
+	const quests = (today.quests ?? defaultQuests(today)).filter(quest => QUEST_TYPES[quest.id]);
+	const done = quests.filter(quest => quest.value >= quest.goal).length;
 	return (
 		<section className={`${styles.sideCard} ${styles.questCard}`} aria-labelledby="rank-quests-title">
 			<h2 id="rank-quests-title">{t("questsTitle")}</h2>
-			<p className={styles.questSummary}>{done === QUESTS.length ? t("questsAllDone") : t("questsDone", { done, total: QUESTS.length })}</p>
+			<p className={styles.questSummary}>{done === quests.length ? t("questsAllDone") : t("questsDone", { done, total: quests.length })}</p>
 			<ul className={styles.questList}>
-				{QUESTS.map(({ key, label, goal, xp, href, icon }) => {
-					const value = Math.min(today[key], goal);
-					return <li key={key}><Link href={href} className={styles.quest} data-done={value >= goal}>
+				{quests.map(({ id, goal, value: count }) => {
+					const { label, xp, href, icon } = QUEST_TYPES[id];
+					const value = Math.min(count, goal);
+					const name = t(label, { count: goal });
+					return <li key={id}><Link href={href} className={styles.quest} data-done={value >= goal}>
 						<span className={styles.questIcon} aria-hidden="true">{value >= goal ? <Check size={20} strokeWidth={3} /> : icon}</span>
 						<span className={styles.questBody}>
-							<span className={styles.questLine}><span>{t(label)}</span><small>{value}/{goal}</small></span>
-							<progress className={styles.questProgress} value={value} max={goal} aria-label={t(label)} />
+							<span className={styles.questLine}><span>{name}</span><small>{value}/{goal}</small></span>
+							<progress className={styles.questProgress} value={value} max={goal} aria-label={name} />
 						</span>
-						<span className={styles.questReward}>+{xp}</span>
+						<span className={styles.questReward}>{xp ? `+${xp}` : ""}</span>
 					</Link></li>;
 				})}
 			</ul>

@@ -6,6 +6,7 @@ const AppError = require("../utils/appError");
 const { fenceActiveAccountWrite } = require("../utils/accountLifecycle");
 const { isKnownDialogue } = require("../utils/dialogueCatalogue");
 const { isVocabularyDue, masteredSchedule } = require("../services/vocabularyReview");
+const { claimQuestBonus } = require("../services/learnerGoals");
 
 const ACCOUNT_WRITE_TRANSACTION_OPTIONS = {
 	readPreference: "primary",
@@ -150,6 +151,7 @@ exports.createNewVocab = catchAsync(async (req, res, next) => {
 		}], { session });
 		return created;
 	}, ACCOUNT_WRITE_TRANSACTION_OPTIONS);
+	await claimQuestBonus(req.user._id); // A new word can finish the last quest.
 
 	res.status(201).json({
 		status: "success",

@@ -8,8 +8,9 @@ const User = require("../models/userModel");
 const XPEvent = require("../models/xpEventModel");
 const { getPeriodBounds, getLeaderboard } = require("../services/leaderboard");
 const leaderboardRoutes = require("../routes/leaderboardRoutes");
+const Vocab = require("../models/vocabModel");
 const StudyActivity = require("../models/studyActivityModel");
-const { claimQuestBonus, recordQuestActivity, getLearnerGoals } = require("../services/learnerGoals");
+const { claimQuestBonus, recordQuestActivity, questsForDay, getLearnerGoals } = require("../services/learnerGoals");
 
 const NOW = new Date("2026-09-18T12:00:00Z");
 const PUBLIC_KEYS = ["avatar", "completedWeekdays", "currentLevelXp", "id", "isCurrentUser", "level", "lifetimeXp", "name", "nextLevelTotalXp", "nextLevelXp", "periodXp", "progressPercent", "rank", "streakDays", "xpToNextLevel"];
@@ -364,18 +365,23 @@ test("goals count only the signed-in learner's Vietnam day and badge totals", as
 	const response = await fetch(`${baseUrl}/goals`, { headers: { Authorization: `Bearer ${token}` } });
 	assert.equal(response.status, 200);
 	assert.deepEqual((await response.json()).data, {
-		today: { dialogue: 0, vocabulary: 0, speaking: 2, bonus: false },
+		today: {
+			dialogue: 0, vocabulary: 0, speaking: 2, bonus: false,
+			quests: questsForDay(today).map(({ id, source, goal }) => ({ id, goal, value: source === "speaking" ? 2 : 0 })),
+		},
 		badges: { longestStreak: 3, masteredWords: 0, spokenSentences: 2, toppedAWeek: true },
 	});
 });
 
-test("the quest bonus is paid once, only when all three quests are done", async () => {
+test("the quest bonus is paid once, only when all of the day's quests are done", async () => {
 	const add = (sourceType, count) => XPEvent.create(Array.from({ length: count }, () => ({
 		user: user._id, awardKey: String(new mongoose.Types.ObjectId()), sourceType,
 		sourceId: "test/quest", amount: 10, earnedAt: NOW, dayKey: "2026-09-18", ruleVersion: 1,
 	})));
-	await add("dialogue_task", 1);
-	await add("vocabulary_review", 10);
+	// 18 September 2026 asks for 1 fill-in task, 3 written words and 3 spoken sentences.
+	assert.deepEqual(questsForDay("2026-09-18").map(quest => quest.id), ["build1", "write3", "speak3"]);
+	await recordQuestActivity(user._id, "questBuilds", "lesson/dialogue/task", { now: NOW });
+	for (const word of ["a", "b", "c"]) await recordQuestActivity(user._id, "questWriting", word, { now: NOW });
 	await add("speaking_practice", 2);
 	assert.equal(await claimQuestBonus(user._id, { now: NOW }), 0);
 	await add("speaking_practice", 1);
@@ -384,12 +390,26 @@ test("the quest bonus is paid once, only when all three quests are done", async 
 	assert.equal((await User.findById(user._id).lean()).totalXp, 5050);
 });
 
+test("quests rotate daily and no group repeats the day before", () => {
+	const days = Array.from({ length: 30 }, (_, i) => questsForDay(new Date(Date.UTC(2026, 11, 20 + i)).toISOString().slice(0, 10)));
+	for (let i = 1; i < days.length; i += 1) days[i].forEach((quest, group) => assert.notEqual(quest.id, days[i - 1][group].id));
+	assert.equal(new Set(days.flat().map(quest => quest.id)).size, 9);
+});
+
 test("replayed exercises and sentences count for quests, once each", async () => {
 	for (const item of ["a", "a", "b"]) await recordQuestActivity(user._id, "questSentences", item, { now: NOW });
 	await recordQuestActivity(user._id, "questDialogues", "lesson/dialogue/task", { now: NOW });
 	const { today } = await getLearnerGoals({ userId: user._id, now: NOW });
 	assert.equal(today.speaking, 2);
 	assert.equal(today.dialogue, 1);
+});
+
+test("new words count for the quest on the Vietnam day they were added", async () => {
+	const add = (english, createdAt) => Vocab.create({ user: user._id, english, vietnamese: "nghĩa", createdAt });
+	await add("yesterday", new Date("2026-12-27T16:59:00Z"));
+	await add("today", new Date("2026-12-27T17:00:00Z"));
+	const { today } = await getLearnerGoals({ userId: user._id, now: new Date("2026-12-28T03:00:00Z") });
+	assert.deepEqual(today.quests[1], { id: "newWords3", goal: 3, value: 1 });
 });
 
 test("the weekly-winner badge looks at finished weeks only", async () => {
