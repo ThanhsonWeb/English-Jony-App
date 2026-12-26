@@ -97,6 +97,8 @@ const userSchema = new mongoose.Schema(
 
 		// When the learner said they would like a paid Pro plan. No payment is involved.
 		proInterestAt: { type: Date, select: false },
+		// Pro lasts until this moment; no value or a past one means the free tier.
+		proUntil: Date,
 
 		passwordChangedAt: Date,
 		passwordSessionVersion: String,

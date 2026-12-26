@@ -80,3 +80,35 @@ test("interest is saved once per learner and only admins see who asked", async (
 	assert.equal(seen.total, 1);
 	assert.deepEqual(seen.users.map(user => user.email), ["pro-a@example.com"]);
 });
+
+test("only admins switch Pro on; renewing adds days and off ends it", async () => {
+	const learner = await login("pro-a@example.com");
+	const admin = await login("pro-b@example.com");
+	const setPro = (cookie, body) => fetch(`${baseUrl}/users/pro`, {
+		method: "PATCH", headers: { Cookie: cookie, Origin: trustedOrigin, "Content-Type": "application/json" }, body: JSON.stringify(body),
+	});
+	const daysLeft = async () => {
+		const { user } = (await (await fetch(`${baseUrl}/users/me`, { headers: { Cookie: learner.cookie } })).json()).data;
+		return user.proUntil ? Math.round((new Date(user.proUntil) - Date.now()) / 86400000) : 0;
+	};
+	assert.equal((await setPro(learner.cookie, { email: "pro-a@example.com", plan: "year" })).status, 403);
+	// The general profile update cannot be used to grant Pro either.
+	await fetch(`${baseUrl}/users/updateMe`, {
+		method: "PATCH", headers: { Cookie: learner.cookie, Origin: trustedOrigin, "Content-Type": "application/json" },
+		body: JSON.stringify({ name: "Learner A", proUntil: "2099-01-01" }),
+	});
+	assert.equal(await daysLeft(), 0);
+
+	for (const body of [{ email: "pro-a@example.com", plan: "forever" }, { email: { $ne: "" }, plan: "month" }, {}]) {
+		assert.equal((await setPro(admin.cookie, body)).status, 400);
+	}
+	assert.equal((await setPro(admin.cookie, { email: "nobody@example.com", plan: "month" })).status, 404);
+	assert.equal((await setPro(admin.cookie, { email: " Pro-A@example.com ", plan: "month" })).status, 200);
+	assert.equal(await daysLeft(), 30);
+	await setPro(admin.cookie, { email: "pro-a@example.com", plan: "year" });
+	assert.equal(await daysLeft(), 395);
+	assert.deepEqual((await proInterest(admin.cookie)).data.pros.map(user => user.email), ["pro-a@example.com"]);
+	assert.equal((await proInterest(learner.cookie)).data.pros, undefined);
+	await setPro(admin.cookie, { email: "pro-a@example.com", plan: "off" });
+	assert.equal(await daysLeft(), 0);
+});

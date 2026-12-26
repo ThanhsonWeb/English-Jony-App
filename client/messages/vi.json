@@ -710,10 +710,30 @@
 		"failed": "Chưa lưu được. Bạn thử lại nhé.",
 		"signIn": "Đăng nhập để bấm quan tâm",
 		"noCharge": "Không mất phí và chưa phải mua gì.",
-		"adminTotal": "Người quan tâm: {count}"
+		"active": "Bạn đang dùng Pro đến ngày {date}. Bạn được luyện nói nhiều hơn mỗi ngày.",
+		"admin": {
+			"title": "Quản lý Pro",
+			"email": "Email người học",
+			"month": "Bật 1 tháng",
+			"year": "Bật 1 năm",
+			"off": "Tắt Pro",
+			"needEmail": "Nhập email trước nhé.",
+			"notFound": "Không có tài khoản nào dùng email này.",
+			"failed": "Chưa lưu được. Bạn thử lại nhé.",
+			"turnedOn": "Đã bật Pro cho {email} đến ngày {date}.",
+			"turnedOff": "Đã tắt Pro của {email}.",
+			"active": "Đang dùng Pro: {count}",
+			"interested": "Người quan tâm: {count}",
+			"confirm": {
+				"month": "Bật Pro 1 tháng cho {email}?",
+				"year": "Bật Pro 1 năm cho {email}?",
+				"off": "Tắt Pro của {email}?"
+			}
+		}
 	},
 	"Header": {
 		"pro": "StudyJony Pro",
+		"proUntil": "đến {date}",
 		"online": "Trực tuyến",
 		"accountMenu": "M\u1edf t\u00e0i kho\u1ea3n c\u1ee7a {name}",
 		"avatar": "Ảnh đại diện",

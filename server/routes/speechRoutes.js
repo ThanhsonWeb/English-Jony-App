@@ -3,6 +3,7 @@ const { rateLimit } = require("express-rate-limit");
 
 const { protect } = require("../controllers/authController.js");
 const { transcribeSpeech, getSpeakingProgress } = require("../controllers/speechController");
+const { isPro } = require("../utils/pro");
 const { SPEECH_AUDIO_TYPES, MAX_AUDIO_BYTES } = require("../services/speechTranscription");
 
 const router = express.Router();
@@ -21,7 +22,9 @@ function limiter(windowMs, limit, code) {
 }
 // Each recording costs money, so cap both bursts and the daily total per learner.
 const perMinute = limiter(60 * 1000, 10, "speechRateLimited");
-const perDay = limiter(24 * 60 * 60 * 1000, Number(process.env.SPEECH_DAILY_LIMIT) || 50, "speechDailyLimit");
+const FREE_DAILY = Number(process.env.SPEECH_DAILY_LIMIT) || 50;
+const PRO_DAILY = Number(process.env.SPEECH_PRO_DAILY_LIMIT) || 150;
+const perDay = limiter(24 * 60 * 60 * 1000, req => (isPro(req.user) ? PRO_DAILY : FREE_DAILY), "speechDailyLimit");
 
 router.post(
 	"/transcribe",

@@ -7,6 +7,7 @@ const { isValidAvatar, uploadAvatar, getAvatarStorageProvider } = require("../se
 const { reserveAvatarUpload, beginAvatarUpload, recordUploadOutcome, attachAvatarUpload } = require("../services/avatarUploadIntent");
 const { CLIENT_USER_FIELDS, clientUser } = require("../utils/clientUser");
 const { isActiveAccount, activeAccountFilter, fenceActiveAccountWrite } = require("../utils/accountLifecycle");
+const { PRO_PLAN_DAYS, extendPro } = require("../utils/pro");
 const { initiateAccountDeletion } = require("../services/accountDeletion");
 
 const ACCOUNT_WRITE_TRANSACTION_OPTIONS = {
@@ -43,12 +44,14 @@ exports.getProInterest = catchAsync(async (req, res) => {
 	const data = { interested: Boolean(me?.proInterestAt) };
 	if (req.user.role === "admin") {
 		const asked = { proInterestAt: { $exists: true } };
-		const [total, users] = await Promise.all([
+		const [total, users, pros] = await Promise.all([
 			User.countDocuments(asked),
 			User.find(asked).select("name email +proInterestAt").sort({ proInterestAt: -1 }).limit(50).lean(),
+			User.find({ proUntil: { $gt: new Date() } }).select("name email proUntil").sort({ proUntil: 1 }).lean(),
 		]);
 		data.total = total;
 		data.users = users.map(user => ({ name: user.name, email: user.email, at: user.proInterestAt }));
+		data.pros = pros.map(user => ({ name: user.name, email: user.email, until: user.proUntil }));
 	}
 	res.status(200).json({ status: "success", data });
 });
@@ -64,6 +67,23 @@ exports.saveProInterest = catchAsync(async (req, res) => {
 		);
 	}, ACCOUNT_WRITE_TRANSACTION_OPTIONS);
 	res.status(200).json({ status: "success", data: { interested: true } });
+});
+
+// Admin only (see the route): switch Pro on after a payment, or off again.
+exports.setPro = catchAsync(async (req, res) => {
+	const { email, plan } = req.body || {};
+	if (typeof email !== "string" || !email.trim() || (plan !== "off" && !Object.hasOwn(PRO_PLAN_DAYS, plan))) {
+		throw new AppError("Send an email and a plan: month, year or off.", 400);
+	}
+	const proUntil = await mongoose.connection.transaction(async session => {
+		const target = await User.findOne({ email: email.trim().toLowerCase() }).select("proUntil").session(session).lean();
+		if (!target) throw new AppError("No account uses that email.", 404);
+		await fenceActiveAccountWrite(target._id, session);
+		const until = plan === "off" ? null : extendPro(target, plan);
+		await User.updateOne({ _id: target._id }, until ? { $set: { proUntil: until } } : { $unset: { proUntil: 1 } }, { session });
+		return until;
+	}, ACCOUNT_WRITE_TRANSACTION_OPTIONS);
+	res.status(200).json({ status: "success", data: { proUntil } });
 });
 
 exports.updateTheme = catchAsync(async (req, res, next) => {

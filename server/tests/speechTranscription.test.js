@@ -201,3 +201,15 @@ test("the daily speaking XP stops at 200", async () => {
 	assert.equal(results[20].reason, "daily_cap");
 	assert.equal((await User.findById(user._id)).totalXp, 200);
 });
+
+test("the daily speaking limit is 50 for free and expired accounts, 150 for Pro", async () => {
+	speechController.provider.transcribeAudio = async () => "hello";
+	const day = 24 * 60 * 60 * 1000;
+	for (const [name, proUntil, limit] of [["free", undefined, 50], ["expired", new Date(Date.now() - day), 50], ["active", new Date(Date.now() + day), 150]]) {
+		const user = await User.create({ name, email: `${name}@example.com`, googleId: `speech-${name}`, proUntil });
+		const bearer = jwt.sign({ id: user.id }, process.env.JWT_SECRET, { expiresIn: "1h" });
+		const response = await send(Buffer.from("audio"), "audio/webm", true, q(0), bearer);
+		assert.equal(response.status, 200);
+		assert.match(response.headers.get("ratelimit-policy"), new RegExp(`q=${limit}; w=86400`), name);
+	}
+});

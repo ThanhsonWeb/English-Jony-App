@@ -710,10 +710,30 @@
 		"failed": "That did not save. Please try again.",
 		"signIn": "Sign in to show interest",
 		"noCharge": "Free to press. Nothing to buy yet.",
-		"adminTotal": "Interested learners: {count}"
+		"active": "You have Pro until {date}. You get more speaking practice every day.",
+		"admin": {
+			"title": "Manage Pro",
+			"email": "Learner's email",
+			"month": "Add 1 month",
+			"year": "Add 1 year",
+			"off": "Turn off Pro",
+			"needEmail": "Enter an email first.",
+			"notFound": "No account uses this email.",
+			"failed": "That did not save. Please try again.",
+			"turnedOn": "Pro is on for {email} until {date}.",
+			"turnedOff": "Pro is off for {email}.",
+			"active": "Using Pro: {count}",
+			"interested": "Interested learners: {count}",
+			"confirm": {
+				"month": "Add 1 month of Pro for {email}?",
+				"year": "Add 1 year of Pro for {email}?",
+				"off": "Turn off Pro for {email}?"
+			}
+		}
 	},
 	"Header": {
 		"pro": "StudyJony Pro",
+		"proUntil": "until {date}",
 		"online": "Online",
 		"avatar": "User avatar",
 		"accountMenu": "Account menu for {name}",

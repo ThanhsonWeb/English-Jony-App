@@ -6,6 +6,8 @@ import { useLocale, useTranslations } from "next-intl";
 import { BookOpen, Check, Mic, Sparkles } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { useAuth } from "@/app/_contexts/AuthContext";
+import { isProActive } from "@/app/_lib/pro.mjs";
+import ProAdminPanel from "./ProAdminPanel";
 
 const BENEFITS = [
 	{ icon: BookOpen, title: "lessonsTitle", text: "lessonsText", tone: "bg-teal-500/15 text-teal-500" },
@@ -20,7 +22,7 @@ async function request(method) {
 }
 
 // Keyed by account, so one learner's answer is never shown to the next.
-function InterestPanel({ isAdmin, note }) {
+function InterestPanel({ user, note }) {
 	const t = useTranslations("Pro");
 	const locale = useLocale();
 	const [data, setData] = useState(null);
@@ -49,7 +51,11 @@ function InterestPanel({ isAdmin, note }) {
 
 	return (
 		<>
-			{data?.interested ? (
+			{isProActive(user) ? (
+				<p className="flex items-start gap-3 rounded-xl border border-app bg-surface-muted px-4 py-4 text-sm font-medium text-main">
+					<Sparkles size={20} aria-hidden="true" className="mt-px shrink-0 text-amber-500" />{t("active", { date: new Date(user.proUntil).toLocaleDateString(locale) })}
+				</p>
+			) : data?.interested ? (
 				<p role="status" className="flex items-start gap-3 rounded-xl border border-app bg-surface-muted px-4 py-4 text-sm font-medium text-main">
 					<Check size={20} aria-hidden="true" className="mt-px shrink-0 text-emerald-600" />{t("thanks")}
 				</p>
@@ -59,21 +65,9 @@ function InterestPanel({ isAdmin, note }) {
 				</button>
 			)}
 			{failed && <p role="alert" className="mt-3 text-center text-sm text-rose-500">{t("failed")}</p>}
-			{note}
+			{!isProActive(user) && note}
 
-			{isAdmin && data?.users && (
-				<section className="mt-6 border-t border-app pt-5" aria-labelledby="pro-interest-title">
-					<h2 id="pro-interest-title" className="text-sm font-bold text-main">{t("adminTotal", { count: data.total })}</h2>
-					<ul className="mt-3 space-y-2">
-						{data.users.map(person => (
-							<li key={person.email} className="flex items-baseline justify-between gap-3 text-sm">
-								<span className="min-w-0 truncate text-main">{person.name} <span className="text-secondary">{person.email}</span></span>
-								<time dateTime={person.at} className="shrink-0 text-xs text-secondary">{new Date(person.at).toLocaleDateString(locale)}</time>
-							</li>
-						))}
-					</ul>
-				</section>
-			)}
+			{user.role === "admin" && data?.pros && <ProAdminPanel data={data} onChanged={() => request("GET").then(setData).catch(() => {})} />}
 		</>
 	);
 }
@@ -114,7 +108,7 @@ export default function ProPage() {
 					{loading ? (
 						<div className="h-12 animate-pulse rounded-xl bg-surface-muted" />
 					) : user ? (
-						<InterestPanel key={user._id || user.id} isAdmin={user.role === "admin"} note={note} />
+						<InterestPanel key={user._id || user.id} user={user} note={note} />
 					) : (
 						<>
 							<Link href="/login" className={button}>{t("signIn")}</Link>
