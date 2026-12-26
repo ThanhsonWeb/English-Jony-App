@@ -199,23 +199,22 @@ test("a completion already holding the account fence commits before deletion", a
 		await releaseActivityWrite;
 		return result;
 	};
-	const order = [];
+	let savedBeforeDeletion;
 	try {
-		const completion = sendProof(ids, proof).then(result => { order.push("completion"); return result; });
+		const completion = sendProof(ids, proof);
 		await enteredActivityWrite;
 		const deletionCommandSent = waitForUserFenceWrite();
 		const deletion = mongoose.connection.transaction(async session => {
 			const account = await User.findOneAndUpdate({ _id: user._id, lifecycleState: "active" }, { $set: { lifecycleState: "deleting" } }, { session, returnDocument: "after" });
 			assert.ok(account);
-		}).then(() => { order.push("deletion"); });
+		}).then(async () => { savedBeforeDeletion = await DialogueProgress.countDocuments({ user: user._id }); });
 		await deletionCommandSent;
 		release();
 		const response = await completion;
 		await deletion;
 		assert.equal(response.status, 200);
 		assert.deepEqual(response.body.data.xp, { awarded: 20, total: 20, reason: "awarded" });
-		assert.deepEqual(order, ["completion", "deletion"]);
-		assert.equal(await DialogueProgress.countDocuments({ user: user._id }), 1);
+		assert.equal(savedBeforeDeletion, 1);
 		assert.equal(await XPEvent.countDocuments({ user: user._id }), 1);
 	} finally {
 		release();

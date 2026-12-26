@@ -370,6 +370,7 @@ test("goals count only the signed-in learner's Vietnam day and badge totals", as
 			quests: questsForDay(today).map(({ id, source, goal }) => ({ id, goal, value: source === "speaking" ? 2 : 0 })),
 		},
 		badges: { longestStreak: 3, masteredWords: 0, spokenSentences: 2, toppedAWeek: true },
+		tree: { water: 0, growth: 0, stage: 0, stageStart: 0, nextAt: 3 },
 	});
 });
 

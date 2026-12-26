@@ -101,7 +101,12 @@ XP changes are included.
 
 `GET /api/v1/leaderboard/goals` (login required) returns the signed-in learner's counts only:
 `today` (`dialogue`, `vocabulary`, `speaking`, `bonus`; Vietnam day) and `badges`
-(`longestStreak`, `masteredWords`, `spokenSentences`, `toppedAWeek`). The endpoint is read-only.
+(`longestStreak`, `masteredWords`, `spokenSentences`, `toppedAWeek`) and `tree`.
+
+The tree: each finished quest gives 1 drop of water (once a day, kept until used), and
+`POST /api/v1/leaderboard/tree/water` turns 1 drop into 1 growth (409 when there is none). Stages
+start at 0, 3, 15, 45 and 100 growth. Water is granted after each learning action; reading the goals
+also adds any drop that was missed. The tree never shrinks and gives no XP.
 
 Each Vietnam day everyone gets the same three quests, one per group (`questsForDay`): dialogue
 (1 exercise, 3 exercises, or 1 fill-in / word-order exercise), vocabulary (10 rewarded reviews,

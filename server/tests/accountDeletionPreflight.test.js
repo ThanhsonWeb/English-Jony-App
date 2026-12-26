@@ -75,6 +75,7 @@ test("fences a deleting account and checks readiness on the same transaction ses
 						xpEvents: 0,
 
 						follows: 0,
+						studyTrees: 0,
 					},
 				});
 				assert.equal(session.inTransaction(), true);

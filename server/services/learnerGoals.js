@@ -5,6 +5,7 @@ const StudyActivity = require("../models/studyActivityModel");
 const { vietnamDay } = require("./studyStreak");
 const { getPeriodBounds } = require("./leaderboard");
 const awardXp = require("./awardXp");
+const { getTree, grantQuestWater } = require("./studyTree");
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 // One quest per group each day. `source` names the count in todayActivity that it follows.
@@ -79,13 +80,18 @@ async function todayActivity(user, now) {
 	};
 }
 
-// Pays the bonus once per Vietnam day when all three quests are done. It runs after a
+const finishedQuests = (quests, today) => quests.filter(({ source, goal }) => today[source] >= goal).map(({ id }) => id);
+
+// Gives the tree its water, then pays the bonus once per Vietnam day when all three quests are done. It runs after a
 // learning action has been saved, so a failure here must never break that action.
 async function claimQuestBonus(userId, { now = new Date() } = {}) {
 	try {
 		const today = await todayActivity(new mongoose.Types.ObjectId(String(userId)), now);
 		const day = vietnamDay(now);
-		if (today.bonus || questsForDay(day).some(({ source, goal }) => today[source] < goal)) return 0;
+		const quests = questsForDay(day);
+		const questIds = finishedQuests(quests, today);
+		await grantQuestWater(userId, { day, questIds });
+		if (today.bonus || questIds.length < quests.length) return 0;
 		const result = await awardXp({
 			userId, awardKey: `quest:${day}`, sourceType: "daily_quest", sourceId: day, amount: QUEST_BONUS_XP,
 		}, { now });
@@ -116,7 +122,8 @@ async function hasToppedAWeek(user, now) {
 	return rows.length > 0;
 }
 
-// Today's quest counts and badge totals, all read from existing records. Awards nothing.
+// Today's quest counts, badge totals and the tree. Awards no XP; it only adds water that a
+// finished quest should already have given.
 async function getLearnerGoals({ userId, now = new Date() }) {
 	const user = new mongoose.Types.ObjectId(String(userId));
 	const [today, spokenSentences, masteredWords, activities, toppedAWeek] = await Promise.all([
@@ -127,11 +134,14 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 		hasToppedAWeek(user, now),
 	]);
 	const { dialogue, vocabulary, speaking, bonus } = today;
+	const day = vietnamDay(now);
+	const quests = questsForDay(day);
+	await grantQuestWater(user, { day, questIds: finishedQuests(quests, today) });
 	return {
 		// The three plain counts stay for pages that loaded before the quests started rotating.
 		today: {
 			dialogue, vocabulary, speaking, bonus,
-			quests: questsForDay(vietnamDay(now)).map(({ id, source, goal }) => ({ id, goal, value: today[source] })),
+			quests: quests.map(({ id, source, goal }) => ({ id, goal, value: today[source] })),
 		},
 		badges: {
 			longestStreak: longestRun(activities.map(activity => activity.date)),
@@ -139,6 +149,7 @@ async function getLearnerGoals({ userId, now = new Date() }) {
 			spokenSentences,
 			toppedAWeek,
 		},
+		tree: await getTree(user),
 	};
 }
 

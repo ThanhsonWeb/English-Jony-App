@@ -4,6 +4,7 @@ const AvatarUploadIntent = require("../models/avatarUploadIntentModel");
 const DialogueAttempt = require("../models/dialogueAttemptModel");
 const DialogueProgress = require("../models/dialogueProgressModel");
 const StudyActivity = require("../models/studyActivityModel");
+const StudyTree = require("../models/studyTreeModel");
 const Topic = require("../models/topicModel");
 const Vocab = require("../models/vocabModel");
 const VocabularyReviewEvent = require("../models/vocabularyReviewEventModel");
@@ -17,6 +18,7 @@ const ownedRecordModels = {
 	dialogueAttempts: DialogueAttempt,
 	dialogueProgress: DialogueProgress,
 	studyActivities: StudyActivity,
+	studyTrees: StudyTree,
 	topics: Topic,
 	vocabularies: Vocab,
 	vocabularyReviewEvents: VocabularyReviewEvent,

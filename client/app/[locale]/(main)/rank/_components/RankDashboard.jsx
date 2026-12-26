@@ -11,9 +11,10 @@ import ProBadge from "@/app/_components/ProBadge";
 import AvatarZoom from "@/app/_components/AvatarZoom";
 import FollowBar from "@/app/_components/FollowBar";
 import { resolveAvatarUrl } from "@/app/_lib/resolveAvatarUrl";
-import { Award, Check, Flame, Medal, Star, Trophy, X } from "lucide-react";
+import { Award, Check, ChevronRight, Droplet, Flame, Medal, Star, Trophy, X } from "lucide-react";
 import styles from "../rank.module.css";
 import RankGuestView from "./RankGuestView";
+import StudyTree from "./StudyTree";
 
 function RankAvatar({ user, large = false, zoomable = false }) {
 	const [failedAvatarUrls, setFailedAvatarUrls] = useState([]);
@@ -84,15 +85,20 @@ function RankChase({ currentUser, leaderboard, t, format }) {
 		: !target ? t("chaseStart")
 			: inList ? t.rich("chaseNext", { ...rich, kn: format(need), name: target.name })
 				: t.rich("chaseTop", { ...rich, kn: format(need), top: target.rank });
+	// A small gap is quickest to close with words the learner already has.
+	const reviewWords = Boolean(target) && need <= 200;
 	const hint = rank === 1 ? t("chaseFirstHint")
 		: !target ? t("chaseStartHint")
-			: need <= 200 ? t("chaseHint", { rank, count: Math.ceil(need / 10) })
+			: reviewWords ? t("chaseHint", { rank, count: Math.ceil(need / 10) })
 				: t("chaseRank", { rank });
 	return (
 		<section className={styles.chaseCard} aria-labelledby="rank-chase-title">
 			<h2 id="rank-chase-title"><span aria-hidden="true">{rank === 1 ? "👑" : "🔥"} </span>{title}</h2>
 			{target && <progress className={styles.chaseProgress} value={mine} max={mine + need} aria-labelledby="rank-chase-title" />}
-			<p>{hint}</p>
+			<div className={styles.chaseFooter}>
+				<p>{hint}</p>
+				<Link href={reviewWords ? "/wordlist" : "/dialogue"} className={styles.chaseAction}>{t(reviewWords ? "chaseReview" : "chaseStudy")}<ChevronRight size={16} aria-hidden="true" /></Link>
+			</div>
 		</section>
 	);
 }
@@ -123,8 +129,19 @@ const BADGES = [
 	{ label: "badgeTop", icon: "👑", earned: badges => badges.toppedAWeek },
 ];
 
-function RankQuests({ today, t }) {
-	const quests = (today.quests ?? defaultQuests(today)).filter(quest => QUEST_TYPES[quest.id]);
+const questsOf = today => (today.quests ?? defaultQuests(today)).filter(quest => QUEST_TYPES[quest.id]);
+
+// The unfinished quest closest to done, for the tree's "get water" link.
+function nextQuest(today, t) {
+	const share = quest => quest.value / quest.goal;
+	const [quest] = questsOf(today).filter(item => item.value < item.goal).sort((a, b) => share(b) - share(a));
+	if (!quest) return null;
+	const { label, href } = QUEST_TYPES[quest.id];
+	return { href, name: `${t(label, { count: quest.goal })} (${quest.value}/${quest.goal})` };
+}
+
+function RankQuests({ today, givesWater, t }) {
+	const quests = questsOf(today);
 	const done = quests.filter(quest => quest.value >= quest.goal).length;
 	return (
 		<section className={`${styles.sideCard} ${styles.questCard}`} aria-labelledby="rank-quests-title">
@@ -141,7 +158,11 @@ function RankQuests({ today, t }) {
 							<span className={styles.questLine}><span>{name}</span><small>{value}/{goal}</small></span>
 							<progress className={styles.questProgress} value={value} max={goal} aria-label={name} />
 						</span>
-						<span className={styles.questReward}>{xp ? `+${xp}` : ""}</span>
+						<span className={styles.questReward}>
+							{xp && <span>+{xp}<span className="sr-only"> KN</span></span>}
+							{givesWater && <span className={styles.questWater}>+1<Droplet size={13} fill="currentColor" aria-hidden="true" /><span className="sr-only"> {t("treeDrops")}</span></span>}
+						</span>
+						<ChevronRight className={styles.questArrow} size={18} aria-hidden="true" />
 					</Link></li>;
 				})}
 			</ul>
@@ -261,7 +282,8 @@ export default function RankDashboard() {
 	const { data, error: loadError, loading: queryLoading, refresh } = useLeaderboardResource(
 		signedInUser?._id || signedInUser?.id, period, "current", !authLoading && Boolean(signedInUser), limit,
 	);
-	const { data: goals } = useLearnerGoalsResource(signedInUser?._id || signedInUser?.id, !authLoading);
+	const signedInId = signedInUser?._id || signedInUser?.id;
+	const { data: goals, refresh: refreshGoals } = useLearnerGoalsResource(signedInId, !authLoading);
 	const loading = authLoading || queryLoading;
 	const error = data === undefined && loadError ? (loadError.message === "signIn" ? "signIn" : "loadError") : null;
 	const withCurrentAvatar = profile => profile?.isCurrentUser && signedInUser
@@ -338,7 +360,9 @@ export default function RankDashboard() {
 				</section>
 				</div>
 				<aside className={styles.sideColumn}>
-				{goals && <RankQuests today={goals.today} t={t} />}
+				{goals?.tree && <StudyTree goals={goals} userId={signedInId} refresh={refreshGoals} t={t} next={nextQuest(goals.today, t)}
+					questsDone={Boolean(goals.today.quests?.every(quest => quest.value >= quest.goal))} />}
+				{goals && <RankQuests today={goals.today} givesWater={Boolean(goals.tree)} t={t} />}
 				{goals && <RankBadges badges={goals.badges} t={t} />}
 				</aside>
                 </div>

@@ -1,0 +1,86 @@
+const assert = require("node:assert/strict");
+const { before, after, beforeEach, test } = require("node:test");
+const mongoose = require("mongoose");
+const jwt = require("jsonwebtoken");
+const { MongoMemoryReplSet } = require("mongodb-memory-server");
+const User = require("../models/userModel");
+const StudyTree = require("../models/studyTreeModel");
+const StudyActivity = require("../models/studyActivityModel");
+const { initiateAccountDeletion } = require("../services/accountDeletion");
+const { deleteStudyTree } = require("../services/deleteStudyTree");
+const { claimQuestBonus, recordQuestActivity, getLearnerGoals } = require("../services/learnerGoals");
+const { describeTree, grantQuestWater, getTree, waterTree } = require("../services/studyTree");
+
+// 18 September 2026 asks for 1 fill-in task, 3 written words and 3 spoken sentences.
+const NOW = new Date("2026-09-18T05:00:00Z");
+const DAY = "2026-09-18";
+let db, server, user, other;
+const env = { JWT_SECRET: process.env.JWT_SECRET, FRONTEND_URL: process.env.FRONTEND_URL };
+before(async () => {
+	Object.assign(process.env, { JWT_SECRET: "tree-test-signing-key", FRONTEND_URL: "http://localhost:3000" });
+	db = await MongoMemoryReplSet.create({ binary: { version: "7.0.14" }, replSet: { count: 1, storageEngine: "wiredTiger" } });
+	await mongoose.connect(db.getUri(), { dbName: "study_tree" });
+	await Promise.all([User, StudyTree, StudyActivity].map(Model => Model.init()));
+	server = await new Promise(resolve => { const listener = require("../app").listen(0, "127.0.0.1", () => resolve(listener)); });
+}, { timeout: 180000 });
+after(async () => {
+	if (server) await new Promise(resolve => server.close(resolve));
+	await mongoose.disconnect(); await db?.stop();
+	for (const [key, value] of Object.entries(env)) { if (value === undefined) delete process.env[key]; else process.env[key] = value; }
+});
+beforeEach(async () => {
+	await Promise.all([User, StudyTree, StudyActivity].map(Model => Model.deleteMany({})));
+	[user, other] = await User.create(["tree-a", "tree-b"].map(name => ({ name, email: `${name}@example.test`, googleId: name })));
+});
+
+test("stages start at their thresholds and the last one has no next", () => {
+	assert.deepEqual([0, 2, 3, 14, 15, 44, 45, 99, 100, 500].map(growth => describeTree({ growth }).stage), [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
+	assert.deepEqual(describeTree(null), { water: 0, growth: 0, stage: 0, stageStart: 0, nextAt: 3 });
+	assert.equal(describeTree({ growth: 100 }).nextAt, null);
+});
+
+test("a finished quest gives one drop, once, and unfinished ones give none", async () => {
+	await claimQuestBonus(user._id, { now: NOW });
+	assert.equal((await getTree(user._id)).water, 0);
+	await recordQuestActivity(user._id, "questBuilds", "lesson/dialogue/1", { now: NOW });
+	await Promise.all([1, 2, 3].map(() => claimQuestBonus(user._id, { now: NOW })));
+	assert.equal((await getTree(user._id)).water, 1);
+	// Reading the goals adds a drop that an interrupted request missed, and only once.
+	for (const word of ["a", "b", "c"]) await recordQuestActivity(user._id, "questWriting", word, { now: NOW });
+	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).tree.water, 2);
+	assert.equal((await getLearnerGoals({ userId: user._id, now: NOW })).tree.water, 2);
+	assert.equal((await getTree(other._id)).water, 0);
+});
+
+test("water is kept for the next day and a late request cannot reopen a closed day", async () => {
+	await grantQuestWater(user._id, { day: DAY, questIds: ["build1"] });
+	await grantQuestWater(user._id, { day: "2026-09-19", questIds: ["build1"] });
+	assert.equal((await getTree(user._id)).water, 2);
+	await grantQuestWater(user._id, { day: DAY, questIds: ["write3"] });
+	assert.equal((await getTree(user._id)).water, 2);
+});
+
+test("watering uses only the signed-in learner's drops, even with fast clicks, and gives no XP", async () => {
+	await grantQuestWater(user._id, { day: DAY, questIds: ["a", "b", "c"] });
+	const water = async who => {
+		const response = await fetch(`http://127.0.0.1:${server.address().port}/api/v1/leaderboard/tree/water`, {
+			method: "POST", headers: { Authorization: `Bearer ${jwt.sign({ id: who.id }, process.env.JWT_SECRET, { expiresIn: "1h" })}` },
+		});
+		return { status: response.status, body: await response.json() };
+	};
+	assert.equal((await water(other)).status, 409);
+	const results = await Promise.all([1, 2, 3, 4, 5].map(() => water(user)));
+	assert.deepEqual(results.map(result => result.status).sort(), [200, 200, 200, 409, 409]);
+	assert.deepEqual(await getTree(user._id), { water: 0, growth: 3, stage: 1, stageStart: 3, nextAt: 15 });
+	assert.equal((await User.findById(user._id).lean()).totalXp ?? 0, 0);
+});
+
+test("deleting an account removes its tree only, and a deleting account gets no water", async () => {
+	for (const owner of [user, other]) await grantQuestWater(owner._id, { day: DAY, questIds: ["a"] });
+	await assert.rejects(deleteStudyTree(user.id), error => error.statusCode === 409);
+	await initiateAccountDeletion(user.id);
+	assert.deepEqual(await deleteStudyTree(user.id), { deletedCount: 1, hasMore: false });
+	await grantQuestWater(user._id, { day: DAY, questIds: ["a"] });
+	await assert.rejects(waterTree(user._id), error => error.statusCode === 401);
+	assert.deepEqual([await StudyTree.countDocuments({ user: user._id }), await StudyTree.countDocuments({ user: other._id })], [0, 1]);
+});

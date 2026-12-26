@@ -1,0 +1,43 @@
+/* Phones: small picture beside the text. From 768px the picture sits on top. */
+.card { display: grid; order: 2; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; min-width: 0; padding: 14px; border: 1px solid color-mix(in srgb, var(--sj-border-strong) 45%, var(--sj-border)); border-radius: 16px; background: var(--sj-surface); box-shadow: 0 8px 24px -20px var(--sj-shadow-color); }
+.scene { position: relative; overflow: hidden; min-height: 124px; border-radius: 12px; }
+.picture { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.plant { transform-box: fill-box; transform-origin: 50% 100%; animation: plant-grow 600ms cubic-bezier(.2, 1.4, .4, 1) both; }
+.size { transition: transform 600ms cubic-bezier(.2, 1.4, .4, 1) 450ms; }
+.nudge { transform-box: fill-box; transform-origin: 50% 100%; animation: plant-nudge 600ms ease-out 450ms; }
+.splash { position: absolute; inset: 0; pointer-events: none; }
+.splash i { position: absolute; top: 0; left: 50%; width: 7px; height: 10px; border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%; background: #2f9fe0; opacity: 0; animation: water-fall 650ms ease-in both; }
+.splash i:nth-child(2) { left: 40%; animation-delay: 110ms; }
+.splash i:nth-child(3) { left: 58%; animation-delay: 200ms; }
+.body { min-width: 0; align-self: center; }
+.heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; }
+.heading h2 { font-size: 0.9375rem; font-weight: 700; line-height: 1.4; }
+.stage { padding: 2px 9px; border-radius: 8px; background: color-mix(in srgb, var(--sj-primary) 15%, transparent); color: var(--sj-brand-text); font-size: 0.75rem; font-weight: 700; }
+.progress { display: block; width: 100%; height: 8px; margin-top: 9px; appearance: none; border: 0; border-radius: 20px; overflow: hidden; background: var(--sj-surface-muted); }
+.progress::-webkit-progress-bar { background: var(--sj-surface-muted); }
+.progress::-webkit-progress-value { background: var(--sj-brand-text); border-radius: 20px; transition: width 400ms ease; }
+.progress::-moz-progress-bar { background: var(--sj-brand-text); border-radius: 20px; }
+.next, .hint, .error { margin-top: 6px; font-size: 0.8125rem; line-height: 1.45; color: var(--sj-text-secondary); }
+.error { color: #ef4444; }
+.water { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-top: 10px; border-radius: 12px; background: var(--sj-primary); color: #fff; font-size: 0.875rem; font-weight: 700; cursor: pointer; transition: transform .12s, opacity .18s; }
+.water:active { transform: scale(.98); }
+.water:focus-visible { outline: 2px solid var(--sj-brand-text); outline-offset: 2px; }
+.water[data-empty] { background: var(--sj-surface-muted); color: var(--sj-text-secondary); cursor: default; transform: none; }
+.count { min-width: 22px; padding: 1px 7px; border-radius: 20px; background: rgb(0 0 0 / 22%); text-align: center; font-variant-numeric: tabular-nums; }
+.water[data-empty] .count { background: var(--sj-surface); }
+
+/* The quest link has a longer label; on phones it drops the droplet to stay on one line. */
+@media (max-width: 767px) {
+	a.water { gap: 3px; padding-inline: 6px; font-size: 0.8125rem; text-align: center; }
+	a.water svg:first-child { display: none; }
+}
+@media (min-width: 768px) {
+	.card { order: 0; grid-template-columns: minmax(0, 1fr); padding: 16px; border-radius: 18px; }
+	.scene { min-height: 0; height: 210px; border-radius: 13px; }
+	.body { align-self: auto; padding: 0 6px 4px; }
+	.heading h2 { font-size: 1.125rem; }
+}
+@keyframes plant-grow { from { transform: scale(.7); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes plant-nudge { 0%, 100% { transform: none; } 30% { transform: scale(1.06, .94); } 60% { transform: scale(.96, 1.07); } }
+@keyframes water-fall { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(100px); } }
+@media (prefers-reduced-motion: reduce) { .plant, .nudge, .splash i { animation: none; } .size, .progress::-webkit-progress-value, .water { transition: none; } }
