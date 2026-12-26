@@ -191,6 +191,8 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 	const hasConfirmedProgress = !isProgressLoading && (!userId || progressSnapshot !== undefined);
 	const progressUnavailable = Boolean(userId && progressError && progressSnapshot === undefined);
 	const progressRefreshFailed = Boolean(userId && progressError && progressSnapshot !== undefined);
+	// Until sign-in and progress are known, neither banner is right, so a placeholder holds the space.
+	const isBannerPending = !hasConfirmedProgress && !progressUnavailable;
 	const [search, setSearch] = useState("");
 	const [selectedLevel, setSelectedLevel] = useState("all");
 	const [levelMenuOpen, setLevelMenuOpen] = useState(false);
@@ -618,72 +620,87 @@ export default function DialogueCatalogueClient({ isStartIntent = false, initial
 		<main data-testid="dialogue-catalogue" className="min-h-screen bg-page px-4 pb-10 text-main sm:px-6 lg:px-8">
 			<div className="mx-auto max-w-[1548px]">
 				{/* ==================== HERO SECTION ==================== */}
-				<section className={`relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center ${continueTarget ? "max-sm:hidden sm:mt-5 sm:rounded-3xl sm:border sm:border-b-4 sm:border-primary/40" : ""}`}>
-					{continueTarget ? (
-						// The banner shows the course being studied. Its art fills the left side (one third on large screens) and fades into the banner right where
-						// the text begins, so text and picture read as one block.
-						<div className="absolute inset-y-0 left-0 w-1/2 max-sm:hidden lg:w-2/5 xl:w-1/3" style={{ maskImage: "linear-gradient(270deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(270deg, transparent, black 9%)" }} aria-hidden="true">
-							<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="(min-width: 1280px) 34vw, (min-width: 1024px) 40vw, 50vw" className="object-cover object-[50%_10%]" />
+				{isBannerPending ? (
+					<section data-testid="dialogue-banner-pending" className="overflow-hidden rounded-3xl border border-b-4 border-app bg-hero max-sm:hidden sm:mt-5 sm:flex sm:min-h-[190px] md:min-h-[220px]">
+						<h1 className="sr-only">{t.rich("title", { accent: (text) => text })}</h1>
+						<div aria-hidden="true" className="w-1/2 animate-pulse bg-surface-muted motion-reduce:animate-none lg:w-2/5 xl:w-1/3" />
+						<div aria-hidden="true" className="flex flex-1 animate-pulse flex-col justify-center gap-4 px-8 motion-reduce:animate-none xl:px-10">
+							<div className="h-3 w-24 rounded-full bg-surface-muted" />
+							<div className="h-8 w-1/2 rounded-lg bg-surface-muted" />
+							<div className="h-3 w-3/4 rounded-full bg-surface-muted" />
+							<div className="h-2 w-full rounded-full bg-surface-muted" />
 						</div>
-					) : (
-						<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
-					)}
-					<div className={`${continueTarget ? heroStyles.overlayEnd : heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
-					{continueTarget && (
-						// A soft glow of the theme colour rising from the bottom-right gives the text side some depth (dark themes only, see the stylesheet).
-						<div className={heroStyles.glow} aria-hidden="true" />
-					)}
-					<div className={`relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 lg:px-8 ${continueTarget ? "" : "sm:py-7"}`}>
-						<div className={`min-w-0 ${continueTarget ? "md:ml-[50%] md:pl-4 lg:ml-[40%] lg:pl-8 xl:ml-[33.333%] xl:pl-10" : "max-w-lg md:max-w-[44%]"}`}>
-							<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
-								{t.rich("title", {
-									accent: (text) => (
-										<span className="text-brand-text">{text}</span>
-									),
-								})}
-							</h1>
-							{continueTarget ? (
-								// The course being studied is the headline, matching the picture beside it.
-								<>
-									<p className="text-xs font-semibold uppercase tracking-wide text-brand-text">{t("learning")}</p>
-									<div className="mt-1 flex min-w-0 items-center gap-3">
-										<h2 className="min-w-0 truncate text-2xl font-bold tracking-tight text-main sm:text-3xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
-										<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
-									</div>
-									<p className="mt-3 hidden truncate text-sm text-secondary lg:block">{getLocalizedCourseValue(continueTarget.course, "description")}</p>
-									{/* Large screens put the button beside the progress, so the banner stays as tall as the guest one (220px). */}
-									<div className="mt-3 lg:mt-5 lg:flex lg:items-end lg:gap-8">
-										<div className="min-w-0 flex-1">
-											<div className="flex items-baseline justify-between gap-3 text-sm">
-												<span className="min-w-0 truncate font-medium text-main">
-													{continueTarget.nextDialogue && getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale)}
-												</span>
-												<span className="shrink-0 font-semibold tabular-nums text-secondary">
-													{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
-												</span>
+					</section>
+				) : (
+					<section className={`relative overflow-hidden bg-hero max-sm:overflow-visible max-sm:bg-transparent md:flex md:min-h-[220px] md:items-center ${continueTarget ? "max-sm:hidden sm:mt-5 sm:rounded-3xl sm:border sm:border-b-4 sm:border-primary/40" : ""}`}>
+						{continueTarget ? (
+							// The banner shows the course being studied. Its art fills the left side (one third on large screens) and fades into the banner right where
+							// the text begins, so text and picture read as one block.
+							<div className="absolute inset-y-0 left-0 w-1/2 max-sm:hidden lg:w-2/5 xl:w-1/3" style={{ maskImage: "linear-gradient(270deg, transparent, black 9%)", WebkitMaskImage: "linear-gradient(270deg, transparent, black 9%)" }} aria-hidden="true">
+								<Image src={getCourseImage(continueTarget.imageId)} alt="" fill priority sizes="(min-width: 1280px) 34vw, (min-width: 1024px) 40vw, 50vw" className="object-cover object-[50%_10%]" />
+							</div>
+						) : (
+							<Image src="/images/banners/dialogue-winter-banner-v2.webp" alt="" fill priority sizes="100vw" className="object-cover object-[85%_65%] max-sm:hidden" aria-hidden="true" />
+						)}
+						<div className={`${continueTarget ? heroStyles.overlayEnd : heroStyles.overlay} max-sm:hidden`} aria-hidden="true" />
+						{continueTarget && (
+							// A soft glow of the theme colour rising from the bottom-right gives the text side some depth (dark themes only, see the stylesheet).
+							<div className={heroStyles.glow} aria-hidden="true" />
+						)}
+						<div className={`relative w-full px-5 py-6 max-sm:px-0 max-sm:pb-0 max-sm:pt-4 sm:px-8 lg:px-8 ${continueTarget ? "" : "sm:py-7"}`}>
+							<div className={`min-w-0 ${continueTarget ? "md:ml-[50%] md:pl-4 lg:ml-[40%] lg:pl-8 xl:ml-[33.333%] xl:pl-10" : "max-w-lg md:max-w-[44%]"}`}>
+								<h1 className={continueTarget ? "sr-only" : "text-3xl font-bold tracking-tight text-main max-sm:text-2xl sm:text-4xl"}>
+									{t.rich("title", {
+										accent: (text) => (
+											<span className="text-brand-text">{text}</span>
+										),
+									})}
+								</h1>
+								{continueTarget ? (
+									// The course being studied is the headline, matching the picture beside it.
+									<>
+										<p className="text-xs font-semibold uppercase tracking-wide text-brand-text">{t("learning")}</p>
+										<div className="mt-1 flex min-w-0 items-center gap-3">
+											<h2 className="min-w-0 truncate text-2xl font-bold tracking-tight text-main sm:text-3xl">{getLocalizedCourseValue(continueTarget.course, "title")}</h2>
+											<span className="shrink-0 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-brand-text">{getCefrLevelLabel(continueTarget.course.level)}</span>
+										</div>
+										<p className="mt-3 hidden truncate text-sm text-secondary lg:block">{getLocalizedCourseValue(continueTarget.course, "description")}</p>
+										{/* Large screens put the button beside the progress, so the banner stays as tall as the guest one (220px). */}
+										<div className="mt-3 lg:mt-5 lg:flex lg:items-end lg:gap-8">
+											<div className="min-w-0 flex-1">
+												<div className="flex items-baseline justify-between gap-3 text-sm">
+													<span className="min-w-0 truncate font-medium text-main">
+														{continueTarget.nextDialogue && getLocalizedDialogueValue(continueTarget.nextDialogue, "title", locale)}
+													</span>
+													<span className="shrink-0 font-semibold tabular-nums text-secondary">
+														{t("completedCount", { completed: continueTarget.progress.completedTaskCount, total: continueTarget.progress.totalTaskCount })}
+													</span>
+												</div>
+												<div className={`mt-2.5 h-2 overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
+													<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
+												</div>
 											</div>
-											<div className={`mt-2.5 h-2 overflow-hidden rounded-full bg-surface-muted ${heroStyles.progressTrack}`}>
-												<div className="h-full rounded-full bg-primary transition-all duration-500" style={{ width: `${continueTarget.progress.progressPercent}%` }} />
+											<div className="mt-3 flex min-w-0 justify-end lg:mt-0">
+												{continueButton}
 											</div>
 										</div>
-										<div className="mt-3 flex min-w-0 justify-end lg:mt-0">
-											{continueButton}
-										</div>
-									</div>
-								</>
-							) : (
-								<>
-									<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
-										{t("subtitle")}
-									</p>
-									<div className="mt-4 max-sm:mt-3">{renderSearch()}</div>
-								</>
-							)}
+									</>
+								) : (
+									<>
+										<p className="mt-1.5 max-w-2xl text-sm leading-6 text-secondary max-sm:hidden sm:text-base">
+											{t("subtitle")}
+										</p>
+										<div className="mt-4 max-sm:mt-3">{renderSearch()}</div>
+									</>
+								)}
+							</div>
 						</div>
-					</div>
-				</section>
+					</section>
+				)}
 				{/* While the banner shows the course being studied, search sits below it (on large screens it joins the filter row; the desktop sidebar has no search). */}
 				{continueTarget && !isWide && <div className="mt-4 max-sm:mt-3">{renderSearch()}</div>}
+				{/* Phones hide the placeholder, so search keeps the top of the page while loading. */}
+				{isBannerPending && <div className="mt-3 sm:hidden">{renderSearch()}</div>}
 				{isProgressLoading && (
 					<div role="status" aria-live="polite" className="sr-only">
 						<LoaderCircle size={17} aria-hidden="true" className="shrink-0 animate-spin text-brand-text" />
